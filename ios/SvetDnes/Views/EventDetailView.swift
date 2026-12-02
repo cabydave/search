@@ -14,12 +14,18 @@ struct EventDetailView: View {
                 }
                 stats
                 sources
-                Text(event.aiSummary
-                     ? "Shrnutí vytvořila AI pouze z titulků a perexů uvedených článků. Podrobnosti ověřuj v originále."
-                     : "Shrnutí je převzaté z původního článku, AI shrnutí pro tuto událost nebylo k dispozici.")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-                    .padding(.horizontal, 4)
+                Group {
+                    if event.aiSummary {
+                        Text("Summarised by AI from the headlines and standfirsts of the articles below. Check the originals for details.",
+                             comment: "Disclaimer under an AI-written summary")
+                    } else {
+                        Text("This summary is taken from one of the original articles.",
+                             comment: "Disclaimer when no AI summary was available")
+                    }
+                }
+                .font(.footnote)
+                .foregroundStyle(.secondary)
+                .padding(.horizontal, 4)
             }
             .padding(.horizontal, Design.screenPadding)
             .padding(.bottom, 32)
@@ -57,9 +63,13 @@ struct EventDetailView: View {
 
     private func callout(_ text: String) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Label("Proč je to důležité", systemImage: "lightbulb.fill")
-                .font(.subheadline.weight(.semibold))
-                .foregroundStyle(event.category.tint)
+            Label {
+                Text("Why it matters", comment: "Heading of the box explaining an event's significance")
+            } icon: {
+                Image(systemName: "lightbulb.fill")
+            }
+            .font(.subheadline.weight(.semibold))
+            .foregroundStyle(event.category.tint)
             Text(text)
                 .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
@@ -67,20 +77,23 @@ struct EventDetailView: View {
         .card(tint: event.category.tint)
     }
 
+    /// Popisky jsou podstatná jména bez čísla ve větě, takže žádné skloňování.
     private var stats: some View {
         HStack(spacing: 10) {
-            StatTile(value: "\(event.sourceCount)", label: Czech.word(event.sourceCount, "zdroj", "zdroje", "zdrojů"))
-            StatTile(value: "\(event.regions.count)", label: Czech.word(event.regions.count, "region", "regiony", "regionů"))
-            StatTile(value: ReportDate.time(event.lastSeen), label: "poslední zpráva")
+            StatTile(value: event.sourceCount.formatted(),
+                     label: String(localized: "Sources", comment: "Stat tile label under a count of news sources"))
+            StatTile(value: event.regions.count.formatted(),
+                     label: String(localized: "Regions", comment: "Stat tile label under a count of world regions"))
+            StatTile(value: ReportDate.time(event.lastSeen),
+                     label: String(localized: "Latest report", comment: "Stat tile label under the time of the newest article"))
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("\(event.coverageText), poslední zpráva v \(ReportDate.time(event.lastSeen))")
     }
 
     private var sources: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(alignment: .firstTextBaseline) {
-                Text("Zdroje")
+                Text("Sources", comment: "Heading of the list of original articles")
                     .font(.title3.weight(.bold))
                 Spacer()
                 Text(event.regions.map(\.title).joined(separator: " · "))
@@ -124,6 +137,7 @@ private struct StatTile: View {
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
+                .minimumScaleFactor(0.8)
         }
         .padding(14)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -145,7 +159,7 @@ private struct ArticleRow: View {
                             .font(.caption.weight(.semibold))
                             .foregroundStyle(.secondary)
                         if let published = article.publishedAt {
-                            Text("· \(ReportDate.relative(published))")
+                            Text(verbatim: "· \(ReportDate.relative(published))")
                                 .font(.caption)
                                 .foregroundStyle(.tertiary)
                         }
@@ -168,7 +182,7 @@ private struct ArticleRow: View {
         }
         .buttonStyle(.plain)
         .disabled(article.link == nil)
-        .accessibilityHint("Otevře článek")
+        .accessibilityHint(Text("Opens the article", comment: "VoiceOver hint on a source article row"))
     }
 }
 
@@ -188,8 +202,9 @@ struct SafariView: UIViewControllerRepresentable {
 }
 
 extension WorldEvent {
+    /// Pro VoiceOver: čísla za dvojtečkou, žádné skloňování.
     var coverageText: String {
-        Czech.count(sourceCount, "nezávislý zdroj", "nezávislé zdroje", "nezávislých zdrojů")
-            + " · " + Czech.count(regions.count, "region", "regiony", "regionů")
+        String(localized: "Sources: \(sourceCount), regions: \(regions.count), latest \(ReportDate.relative(lastSeen))",
+               comment: "VoiceOver description of an event's coverage; counts and a relative time")
     }
 }

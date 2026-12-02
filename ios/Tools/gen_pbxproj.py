@@ -6,7 +6,7 @@ ROOT_FILES = {
     "App": ["SvetDnesApp.swift", "AppConfig.swift"],
     "Model": ["Report.swift"],
     "Data": ["ReportAPI.swift", "ReportStore.swift"],
-    "Support": ["Formatting.swift", "DailyReminder.swift"],
+    "Support": ["Formatting.swift", "DailyReminder.swift", "AppLanguage.swift"],
     "Views": ["DesignSystem.swift", "LiquidGlass.swift", "Mark.swift", "IntroViews.swift", "TodayView.swift", "EventDetailView.swift", "ArchiveView.swift", "SettingsView.swift"],
 }
 ASSETS = "Resources/Assets.xcassets"
@@ -22,6 +22,8 @@ SRC_PHASE = oid("sources"); RES_PHASE = oid("resources"); FW_PHASE = oid("framew
 PCL = oid("pcl"); TCL = oid("tcl")
 PDBG = oid("pdbg"); PREL = oid("prel"); TDBG = oid("tdbg"); TREL = oid("trel")
 RESGRP = oid("resgroup"); ASSETREF = oid("assetref"); ASSETBF = oid("assetbf")
+STRREF = oid("xcstringsref"); STRBF = oid("xcstringsbf")
+LANGS = ["en", "Base", "cs", "sk", "pl", "hu", "ro", "de", "fr", "es", "pt-BR", "it", "nl", "sv", "da", "nb", "fi", "ru", "uk", "tr", "el", "ja", "ko", "zh-Hans", "zh-Hant", "ar", "he", "hi", "id", "th", "vi"]
 
 out = []
 w = out.append
@@ -35,6 +37,7 @@ for grp, names in ROOT_FILES.items():
 for g, n, ref, bf in files:
     w(f"\t\t{bf} /* {n} in Sources */ = {{isa = PBXBuildFile; fileRef = {ref} /* {n} */; }};\n")
 w(f"\t\t{ASSETBF} /* Assets.xcassets in Resources */ = {{isa = PBXBuildFile; fileRef = {ASSETREF} /* Assets.xcassets */; }};\n")
+w(f"\t\t{STRBF} /* Localizable.xcstrings in Resources */ = {{isa = PBXBuildFile; fileRef = {STRREF} /* Localizable.xcstrings */; }};\n")
 w("/* End PBXBuildFile section */\n")
 
 w("\n/* Begin PBXFileReference section */\n")
@@ -42,6 +45,7 @@ w(f"\t\t{APP} /* SvetDnes.app */ = {{isa = PBXFileReference; explicitFileType = 
 for g, n, ref, bf in files:
     w(f"\t\t{ref} /* {n} */ = {{isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = {n}; sourceTree = \"<group>\"; }};\n")
 w(f"\t\t{ASSETREF} /* Assets.xcassets */ = {{isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = \"<group>\"; }};\n")
+w(f"\t\t{STRREF} /* Localizable.xcstrings */ = {{isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = \"<group>\"; }};\n")
 w("/* End PBXFileReference section */\n")
 
 w(f"\n/* Begin PBXFrameworksBuildPhase section */\n\t\t{FW_PHASE} = {{isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; }};\n/* End PBXFrameworksBuildPhase section */\n")
@@ -54,7 +58,7 @@ w(f"\t\t{APPGRP} /* SvetDnes */ = {{isa = PBXGroup; children = ({', '.join(subgr
 for g in ROOT_FILES:
     kids = ", ".join(ref for gg, n, ref, bf in files if gg == g)
     w(f"\t\t{oid('grp', g)} /* {g} */ = {{isa = PBXGroup; children = ({kids}); path = {g}; sourceTree = \"<group>\"; }};\n")
-w(f"\t\t{RESGRP} /* Resources */ = {{isa = PBXGroup; children = ({ASSETREF}); path = Resources; sourceTree = \"<group>\"; }};\n")
+w(f"\t\t{RESGRP} /* Resources */ = {{isa = PBXGroup; children = ({ASSETREF}, {STRREF}); path = Resources; sourceTree = \"<group>\"; }};\n")
 w("/* End PBXGroup section */\n")
 
 w("\n/* Begin PBXNativeTarget section */\n")
@@ -62,10 +66,10 @@ w(f"\t\t{TARGET} /* SvetDnes */ = {{isa = PBXNativeTarget; buildConfigurationLis
 w("/* End PBXNativeTarget section */\n")
 
 w("\n/* Begin PBXProject section */\n")
-w(f"\t\t{P} /* Project object */ = {{isa = PBXProject; attributes = {{BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; TargetAttributes = {{{TARGET} = {{CreatedOnToolsVersion = 15.0; }}; }}; }}; buildConfigurationList = {PCL}; compatibilityVersion = \"Xcode 14.0\"; developmentRegion = cs; hasScannedForEncodings = 0; knownRegions = (cs, Base); mainGroup = {MAIN}; productRefGroup = {PRODUCTS}; projectDirPath = \"\"; projectRoot = \"\"; targets = ({TARGET}); }};\n")
+w(f"\t\t{P} /* Project object */ = {{isa = PBXProject; attributes = {{BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; TargetAttributes = {{{TARGET} = {{CreatedOnToolsVersion = 15.0; }}; }}; }}; buildConfigurationList = {PCL}; compatibilityVersion = \"Xcode 14.0\"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = ({", ".join(chr(34)+l+chr(34) if "-" in l else l for l in LANGS)}); mainGroup = {MAIN}; productRefGroup = {PRODUCTS}; projectDirPath = \"\"; projectRoot = \"\"; targets = ({TARGET}); }};\n")
 w("/* End PBXProject section */\n")
 
-w(f"\n/* Begin PBXResourcesBuildPhase section */\n\t\t{RES_PHASE} = {{isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ({ASSETBF}); runOnlyForDeploymentPostprocessing = 0; }};\n/* End PBXResourcesBuildPhase section */\n")
+w(f"\n/* Begin PBXResourcesBuildPhase section */\n\t\t{RES_PHASE} = {{isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ({ASSETBF}, {STRBF}); runOnlyForDeploymentPostprocessing = 0; }};\n/* End PBXResourcesBuildPhase section */\n")
 w(f"\n/* Begin PBXSourcesBuildPhase section */\n\t\t{SRC_PHASE} = {{isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ({', '.join(bf for g, n, ref, bf in files)}); runOnlyForDeploymentPostprocessing = 0; }};\n/* End PBXSourcesBuildPhase section */\n")
 
 common_proj = (
@@ -81,7 +85,7 @@ target_common = (
     "INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; "
     "LD_RUNPATH_SEARCH_PATHS = (\"$(inherited)\", \"@executable_path/Frameworks\"); MARKETING_VERSION = 1.0; "
     "PRODUCT_BUNDLE_IDENTIFIER = cz.bedigit.svetdnes; PRODUCT_NAME = \"$(TARGET_NAME)\"; "
-    "SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = 1; "
+    "SWIFT_EMIT_LOC_STRINGS = YES; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; TARGETED_DEVICE_FAMILY = 1; "
 )
 w("\n/* Begin XCBuildConfiguration section */\n")
 w(f"\t\t{PDBG} /* Debug */ = {{isa = XCBuildConfiguration; buildSettings = {{{common_proj}DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = \"DEBUG $(inherited)\"; SWIFT_OPTIMIZATION_LEVEL = \"-Onone\"; }}; name = Debug; }};\n")

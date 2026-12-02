@@ -1,9 +1,9 @@
 import Foundation
 
-/// Reporty jsou datované podle pražského času (tak je generuje pipeline).
+/// Reporty jsou datované podle pražského času (tak je generuje pipeline),
+/// formát a jazyk dat se řídí jazykem aplikace.
 enum ReportDate {
     static let timeZone = TimeZone(identifier: "Europe/Prague")!
-    static let locale = Locale(identifier: "cs_CZ")
 
     private static let parser: DateFormatter = {
         let f = DateFormatter()
@@ -14,56 +14,42 @@ enum ReportDate {
         return f
     }()
 
-    private static let longFormatter: DateFormatter = {
+    private static func formatter(_ template: String) -> DateFormatter {
         let f = DateFormatter()
-        f.locale = locale
+        f.locale = .autoupdatingCurrent
         f.timeZone = timeZone
-        f.setLocalizedDateFormatFromTemplate("EEEEdMMMM")
+        f.setLocalizedDateFormatFromTemplate(template)
         return f
-    }()
+    }
 
-    private static let shortFormatter: DateFormatter = {
-        let f = DateFormatter()
-        f.locale = locale
-        f.timeZone = timeZone
-        f.setLocalizedDateFormatFromTemplate("dMMMMyyyy")
-        return f
-    }()
+    private static let longFormatter = formatter("EEEEdMMMM")
+    private static let shortFormatter = formatter("dMMMMyyyy")
+    private static let dayFormatter = formatter("d")
+    private static let monthFormatter = formatter("LLL")
+    private static let weekdayFormatter = formatter("EEEE")
 
     private static let relativeFormatter: RelativeDateTimeFormatter = {
         let f = RelativeDateTimeFormatter()
-        f.locale = locale
+        f.locale = .autoupdatingCurrent
         f.unitsStyle = .short
         return f
     }()
 
     static func today(now: Date = .now) -> String { parser.string(from: now) }
 
-    /// „Středa 2. prosince“
+    /// „Středa 2. prosince“ / „Wednesday, December 2“
     static func long(_ date: String) -> String {
         guard let d = parser.date(from: date) else { return date }
         return longFormatter.string(from: d).capitalizedFirst
     }
 
-    /// „2. prosince 2026“
+    /// „2. prosince 2026“ / „December 2, 2026“
     static func short(_ date: String) -> String {
         guard let d = parser.date(from: date) else { return date }
         return shortFormatter.string(from: d)
     }
 
-    private static func formatter(_ template: String) -> DateFormatter {
-        let f = DateFormatter()
-        f.locale = locale
-        f.timeZone = timeZone
-        f.setLocalizedDateFormatFromTemplate(template)
-        return f
-    }
-
-    private static let dayFormatter = formatter("d")
-    private static let monthFormatter = formatter("LLL")
-    private static let weekdayFormatter = formatter("EEEE")
-
-    /// Části data pro kalendářový štítek v archivu: („2“, „PRO“, „Středa“).
+    /// Části data pro kalendářový štítek v archivu.
     static func parts(_ date: String) -> (day: String, month: String, weekday: String)? {
         guard let d = parser.date(from: date) else { return nil }
         return (dayFormatter.string(from: d).trimmingCharacters(in: CharacterSet(charactersIn: ".")),
@@ -76,22 +62,11 @@ enum ReportDate {
     }
 
     static func time(_ date: Date) -> String {
-        date.formatted(Date.FormatStyle(date: .omitted, time: .shortened).locale(locale))
+        date.formatted(date: .omitted, time: .shortened)
     }
 
     static func dateTime(_ date: Date) -> String {
-        date.formatted(Date.FormatStyle(date: .abbreviated, time: .shortened).locale(locale))
-    }
-}
-
-enum Czech {
-    /// 1 zdroj, 2–4 zdroje, 5+ zdrojů
-    static func count(_ n: Int, _ one: String, _ few: String, _ many: String) -> String {
-        "\(n) \(word(n, one, few, many))"
-    }
-
-    static func word(_ n: Int, _ one: String, _ few: String, _ many: String) -> String {
-        n == 1 ? one : (2...4).contains(n) ? few : many
+        date.formatted(date: .abbreviated, time: .shortened)
     }
 }
 

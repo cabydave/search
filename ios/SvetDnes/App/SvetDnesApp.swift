@@ -52,13 +52,13 @@ struct MainTabs: View {
     var body: some View {
         TabView(selection: $tab) {
             TodayView()
-                .tabItem { Label("Dnes", systemImage: "globe.europe.africa") }
+                .tabItem { Label { Text("Today", comment: "Tab bar item") } icon: { Image(systemName: "globe.europe.africa") } }
                 .tag(0)
             ArchiveView()
-                .tabItem { Label("Archiv", systemImage: "calendar") }
+                .tabItem { Label { Text("Archive", comment: "Tab bar item") } icon: { Image(systemName: "calendar") } }
                 .tag(1)
             SettingsView()
-                .tabItem { Label("Nastavení", systemImage: "gearshape") }
+                .tabItem { Label { Text("Settings", comment: "Tab bar item") } icon: { Image(systemName: "gearshape") } }
                 .tag(2)
         }
         .onChange(of: scenePhase, initial: true) { _, phase in

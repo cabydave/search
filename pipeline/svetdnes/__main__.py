@@ -45,7 +45,8 @@ def main(argv=None) -> int:
     events = rank_events(clusters, now, date, top_n=args.top)
     log.info("článků %d, shluků %d, vybráno %d", len(articles), len(clusters), len(events))
 
-    overview, method = summarize(events, use_ai=not args.no_ai)
+    result = summarize(events, use_ai=not args.no_ai)
+    overview, method = result.overview, result.method
 
     if args.dry_run:
         for e in events:
@@ -55,15 +56,18 @@ def main(argv=None) -> int:
                 print(f"     - {a.source.id}: {a.title}")
         if overview:
             print("\nPŘEHLED:", overview)
+        for lang, t in sorted(result.translations.items()):
+            first = next(iter(t.events.values()), {})
+            print(f"  [{lang}] {first.get('title', '')}")
         return 0
 
     report = build_report(date, now, events, overview, method, {
         "sources": len(ok),
         "articles": len(articles),
         "clusters": len(clusters),
-    })
-    publish(args.out, report)
-    log.info("report %s zapsán do %s (%s)", date, args.out, method)
+    }, languages=list(result.translations))
+    publish(args.out, report, result.translations)
+    log.info("report %s zapsán do %s (%s, jazyků %d)", date, args.out, method, len(result.translations) + 1)
     return 0
 
 

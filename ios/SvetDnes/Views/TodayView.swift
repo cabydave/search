@@ -7,7 +7,7 @@ struct TodayView: View {
     var body: some View {
         NavigationStack {
             content
-                .navigationTitle("Svět dnes")
+                .navigationTitle(Text(verbatim: "Svět dnes"))
                 .background(Color(.systemGroupedBackground))
                 .navigationDestination(item: $debugEvent) { EventDetailView(event: $0) }
                 .onChange(of: store.latest?.date, initial: true) { _, _ in
@@ -21,38 +21,53 @@ struct TodayView: View {
     @ViewBuilder
     private var content: some View {
         if let report = store.latest {
-            ReportFeed(report: report, notice: notice(for: report))
+            ReportFeed(report: report, notices: notices)
                 .refreshable { await store.refreshLatest() }
         } else if case .failed(let message) = store.latestPhase {
             ContentUnavailableView {
-                Label("Přehled není k dispozici", systemImage: "wifi.exclamationmark")
+                Label {
+                    Text("Briefing unavailable", comment: "Empty state title when today's report can't be shown")
+                } icon: {
+                    Image(systemName: "wifi.exclamationmark")
+                }
             } description: {
                 Text(message)
             } actions: {
-                Button("Zkusit znovu") { Task { await store.refreshLatest() } }
-                    .buttonStyle(.borderedProminent)
+                Button { Task { await store.refreshLatest() } } label: {
+                    Text("Try Again", comment: "Button that retries loading")
+                }
+                .buttonStyle(.borderedProminent)
             }
         } else {
-            ProgressView("Načítám přehled…")
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            ProgressView {
+                Text("Loading the briefing…", comment: "Shown while the first report loads")
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
     }
 
-    private func notice(for report: DailyReport) -> String? {
+    private var notices: [String] {
+        var result: [String] = []
         if case .failed(let message) = store.latestPhase {
-            return "\(message) Zobrazuji uloženou verzi."
+            result.append(message + " " + String(localized: "Showing the saved copy.",
+                                                  comment: "Appended to an error when cached data is shown"))
         }
         if !store.isShowingToday {
-            return "Dnešní přehled vzniká každé ráno kolem 6:00. Zatím zobrazuji poslední hotový."
+            result.append(String(localized: "Today's briefing is ready around 6 a.m. Central European Time. Until then, this is the latest one.",
+                                 comment: "Notice when the newest report is from a previous day"))
         }
-        return nil
+        if store.isMissingTranslation {
+            result.append(String(localized: "This briefing isn't available in your language yet. Showing English.",
+                                 comment: "Notice when no translation exists for the chosen news language"))
+        }
+        return result
     }
 }
 
 /// Feed jednoho dne – sdílí ho Dnes i Archiv.
 struct ReportFeed: View {
     let report: DailyReport
-    var notice: String? = nil
+    var notices: [String] = []
     @Namespace private var zoom
 
     var body: some View {
@@ -62,8 +77,8 @@ struct ReportFeed: View {
                     .padding(.horizontal, 4)
                     .padding(.bottom, 4)
 
-                if let notice {
-                    Label(notice, systemImage: "clock.arrow.circlepath")
+                ForEach(notices, id: \.self) { notice in
+                    Label(notice, systemImage: "info.circle")
                         .font(.footnote)
                         .foregroundStyle(.orange)
                         .card(tint: .orange)
@@ -74,7 +89,7 @@ struct ReportFeed: View {
                 }
 
                 if report.events.count > 1 {
-                    Text("Další události")
+                    Text("More stories", comment: "Section heading above events 2-10")
                         .font(.title3.weight(.bold))
                         .padding(.top, 14)
                         .padding(.horizontal, 4)
@@ -83,7 +98,7 @@ struct ReportFeed: View {
                     }
                 }
 
-                Text(footer)
+                footer
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity)
@@ -122,10 +137,13 @@ struct ReportFeed: View {
         .buttonStyle(PressableCardStyle())
     }
 
-    private var footer: String {
-        "Podle \(Czech.count(report.stats.sources, "zdroje", "zdrojů", "zdrojů")) a "
-            + "\(Czech.count(report.stats.articles, "článku", "článků", "článků")) · "
-            + "vygenerováno \(ReportDate.time(report.generatedAt))"
+    private var footer: some View {
+        VStack(spacing: 4) {
+            Text("Sources: \(report.stats.sources) · Articles: \(report.stats.articles)",
+                 comment: "Footer of the daily feed; both values are counts")
+            Text("Generated at \(ReportDate.time(report.generatedAt))",
+                 comment: "Footer of the daily feed; the value is a time of day")
+        }
     }
 }
 
@@ -135,7 +153,7 @@ private struct HeroCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack {
-                Text("HLAVNÍ UDÁLOST DNE")
+                Text("TOP STORY", comment: "Label above the most significant event of the day; shown in capitals")
                     .font(.caption.weight(.bold))
                     .kerning(0.5)
                     .foregroundStyle(event.category.tint)
@@ -167,13 +185,13 @@ private struct EventCard: View {
 
     var body: some View {
         HStack(alignment: .firstTextBaseline, spacing: 14) {
-            Text("\(event.rank)")
+            Text(event.rank, format: .number)
                 .font(.title.weight(.bold))
                 .fontDesign(.rounded)
                 .monospacedDigit()
                 .foregroundStyle(event.category.tint)
                 .frame(minWidth: 30, alignment: .leading)
-                .accessibilityLabel("\(event.rank). místo")
+                .accessibilityHidden(true)
 
             VStack(alignment: .leading, spacing: 6) {
                 CategoryLabel(category: event.category, location: event.location)
@@ -195,21 +213,18 @@ private struct EventCard: View {
     }
 }
 
+/// Bez čísel uvnitř vět: „📰 10 · 🌐 5“ – žádné skloňování v 30 jazycích.
 struct CoverageRow: View {
     let event: WorldEvent
 
     var body: some View {
-        ViewThatFits(in: .horizontal) {
-            HStack(spacing: 14) { chips }
-            VStack(alignment: .leading, spacing: 4) { chips }
+        HStack(spacing: 14) {
+            MetaChip(text: event.sourceCount.formatted(), symbol: "newspaper")
+            MetaChip(text: event.regions.count.formatted(), symbol: "globe")
+            MetaChip(text: ReportDate.relative(event.lastSeen), symbol: "clock")
         }
-    }
-
-    @ViewBuilder
-    private var chips: some View {
-        MetaChip(text: Czech.count(event.sourceCount, "zdroj", "zdroje", "zdrojů"), symbol: "newspaper")
-        MetaChip(text: Czech.count(event.regions.count, "region", "regiony", "regionů"), symbol: "globe")
-        MetaChip(text: ReportDate.relative(event.lastSeen), symbol: "clock")
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(event.coverageText)
     }
 }
 
@@ -223,7 +238,7 @@ struct CategoryLabel: View {
                 .foregroundStyle(category.tint)
                 .kerning(0.3)
             if let location {
-                Text("·").foregroundStyle(.tertiary)
+                Text(verbatim: "·").foregroundStyle(.tertiary)
                 Text(location).foregroundStyle(.secondary)
             }
         }
@@ -235,16 +250,16 @@ struct CategoryLabel: View {
 extension EventCategory {
     var title: String {
         switch self {
-        case .konflikt: "Konflikty"
-        case .politika: "Politika"
-        case .ekonomika: "Ekonomika"
-        case .katastrofa: "Neštěstí"
-        case .zdravi: "Zdraví"
-        case .veda: "Věda a technologie"
-        case .klima: "Klima a příroda"
-        case .pravo: "Právo"
-        case .spolecnost: "Společnost"
-        case .ostatni: "Ostatní"
+        case .konflikt: String(localized: "Conflict", comment: "News category")
+        case .politika: String(localized: "Politics", comment: "News category")
+        case .ekonomika: String(localized: "Economy", comment: "News category")
+        case .katastrofa: String(localized: "Disasters", comment: "News category: accidents and natural disasters")
+        case .zdravi: String(localized: "Health", comment: "News category")
+        case .veda: String(localized: "Science & Tech", comment: "News category")
+        case .klima: String(localized: "Climate", comment: "News category: climate and nature")
+        case .pravo: String(localized: "Justice", comment: "News category: courts, crime and law")
+        case .spolecnost: String(localized: "Society", comment: "News category")
+        case .ostatni: String(localized: "Other", comment: "News category for everything else")
         }
     }
 

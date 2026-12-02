@@ -1,14 +1,17 @@
-"""České shrnutí událostí.
+"""Shrnutí událostí ve 30 jazycích.
 
-LLM přes libovolné OpenAI-kompatibilní API, výchozí je Google Gemini (free
-tier, klíč z AI Studia v secretu GEMINI_API_KEY). Free limity jsou nízké
-a mění se, proto celý den = JEDEN požadavek: všech N událostí + úvod najednou.
-Když klíč chybí nebo volání selže, report se dokončí extraktivně (původní
-anglický titulek a perex) – vznikne vždy.
+1. Anglický základ: jeden požadavek se všemi událostmi → titulek, shrnutí,
+   proč je to důležité, místo, kategorie + úvod dne.
+2. Překlady: anglický základ (malý JSON) se přeloží po dávkách
+   TRANSLATE_BATCH jazyků na požadavek.
+
+Při free tieru Gemini je to 1 + ceil(29 / 4) = 9 požadavků denně. Když cokoli
+selže, report vznikne stejně: bez základu extraktivně (původní titulky),
+bez překladu jazyka aplikace ukáže angličtinu.
 
 Konfigurace (proměnné prostředí):
   GEMINI_API_KEY        klíč (bez něj se AI přeskočí)
-  SVETDNES_LLM_BASE_URL výchozí Gemini OpenAI-compat endpoint
+  SVETDNES_LLM_BASE_URL OpenAI-kompatibilní endpoint (výchozí Gemini)
   SVETDNES_MODEL        ID modelu; prázdné = vybere se automaticky
 """
 
@@ -19,6 +22,7 @@ import re
 import time
 import urllib.error
 import urllib.request
+from dataclasses import dataclass, field
 
 from .categories import CATEGORIES, guess_category
 from .models import Event
@@ -28,37 +32,75 @@ log = logging.getLogger(__name__)
 DEFAULT_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
 MAX_ARTICLES = 6
 MAX_SNIPPET = 350
+TRANSLATE_BATCH = 4
+PAUSE_S = 6.0
 
-SYSTEM_PROMPT = """Jsi editor denního přehledu světových událostí pro české čtenáře.
-Píšeš věcně, srozumitelně a spisovnou češtinou. Nehodnotíš, nespekuluješ, nepřidáváš
-fakta, která nejsou v podkladech. Když se zdroje v podstatných údajích (čísla obětí,
-odpovědnost) rozcházejí, výslovně to uveď. Jména a místa piš v obvyklém českém tvaru
-(Kim Čong-un, Si Ťin-pching, Kyjev). Odpovídáš výhradně validním JSON objektem."""
+# Stejná sada jako u ostatních aplikací (KdyNaposled, WhereWasI) + angličtina.
+LANGUAGES: dict[str, str] = {
+    "cs": "Czech", "sk": "Slovak", "pl": "Polish", "hu": "Hungarian", "ro": "Romanian",
+    "de": "German", "fr": "French", "es": "Spanish", "pt-BR": "Brazilian Portuguese",
+    "it": "Italian", "nl": "Dutch", "sv": "Swedish", "da": "Danish", "nb": "Norwegian Bokmål",
+    "fi": "Finnish", "ru": "Russian", "uk": "Ukrainian", "tr": "Turkish", "el": "Greek",
+    "ja": "Japanese", "ko": "Korean", "zh-Hans": "Simplified Chinese",
+    "zh-Hant": "Traditional Chinese", "ar": "Arabic", "he": "Hebrew", "hi": "Hindi",
+    "id": "Indonesian", "th": "Thai", "vi": "Vietnamese",
+}
 
-BATCH_PROMPT = """Níže je {n} nejvýznamnějších událostí dne. U každé jsou titulky a perexy
-článků různých redakcí. Pořadí je dané a neměň ho.
+SYSTEM_PROMPT = """You are the editor of a daily digest of the world's most significant news.
+Write factual, neutral, plain English. Use only facts present in the source material;
+never add, speculate or editorialize. If sources disagree on key facts (casualty
+figures, responsibility), say so explicitly. Reply with one valid JSON object only."""
+
+BATCH_PROMPT = """Below are today's {n} most significant events, each with headlines and
+standfirsts from different newsrooms. The order is fixed; do not change it.
 
 {blocks}
 
-Vrať JSON objekt:
+Return a JSON object:
 {{
-  "overview": "2–3 věty úvodu přehledu: co dnes ve světě dominuje (nevyjmenovávej vše)",
+  "overview": "2-3 sentences introducing the digest: what dominates the world today (do not list everything)",
   "events": [
     {{
-      "id": "id události přesně podle podkladů",
-      "title": "český titulek, max 90 znaků, věcný, bez tečky na konci",
-      "summary": "2–3 věty: co se stalo, kde, kdo je zapojen – jen fakta z podkladů",
-      "why": "jedna věta, proč je to významné – jen pokud to plyne z podkladů, jinak \\"\\"",
-      "location": "země nebo region česky (např. \\"Ukrajina\\"), nebo \\"\\"",
-      "category": "jedna z: {categories}"
+      "id": "event id exactly as given",
+      "title": "headline, max 90 characters, factual, no trailing period",
+      "summary": "2-3 sentences: what happened, where, who is involved - only facts from the sources",
+      "why": "one sentence on why it matters - only if the sources support it, otherwise \\"\\"",
+      "location": "country or region (e.g. \\"Ukraine\\"), or \\"\\"",
+      "category": "one of: {categories}"
     }}
   ]
 }}
-Pole "events" musí obsahovat všech {n} událostí."""
+"events" must contain all {n} events."""
+
+TRANSLATOR_PROMPT = """You are a professional news translator. Translate faithfully and naturally
+for native readers, keeping a neutral news register. Use each language's established
+names for people and places (e.g. Czech "Kim Čong-un", "Kyjev"; German "Kiew").
+Do not add or drop information. Reply with one valid JSON object only."""
+
+TRANSLATE_PROMPT = """Translate this news digest into these languages: {languages}.
+
+{source}
+
+Return a JSON object whose keys are exactly these language codes: {codes}.
+Each value: {{"overview": "...", "events": [{{"id": "...", "title": "...", "summary": "...", "why": "...", "location": "..."}}]}}
+Keep every id unchanged and translate every event. Empty strings stay empty."""
 
 
 class AIUnavailable(Exception):
     pass
+
+
+@dataclass
+class Translation:
+    overview: str | None = None
+    events: dict[str, dict] = field(default_factory=dict)
+
+
+@dataclass
+class SummaryResult:
+    overview: str | None
+    method: str
+    translations: dict[str, Translation] = field(default_factory=dict)
 
 
 class ChatClient:
@@ -67,9 +109,10 @@ class ChatClient:
     def __init__(self, base_url: str, key: str, model: str | None = None):
         self.base_url = base_url.rstrip("/")
         self.key = key
+        self._last_call = 0.0
         self.model = model or self._pick_model()
 
-    def _request(self, path: str, body: dict | None = None, timeout: int = 120) -> dict:
+    def _request(self, path: str, body: dict | None = None, timeout: int = 180) -> dict:
         req = urllib.request.Request(
             f"{self.base_url}{path}",
             data=json.dumps(body).encode() if body is not None else None,
@@ -98,7 +141,7 @@ class ChatClient:
         version = lambda i: [int(x) for x in re.findall(r"\d+", i)[:2]] or [0]  # noqa: E731
         return max(stable, key=version)
 
-    def complete_json(self, system: str, user: str, max_tokens: int = 6000) -> dict:
+    def complete_json(self, system: str, user: str, max_tokens: int = 8000) -> dict:
         body = {
             "model": self.model,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
@@ -108,10 +151,15 @@ class ChatClient:
         }
         last: Exception | None = None
         for attempt in range(3):
+            wait = PAUSE_S - (time.monotonic() - self._last_call)
+            if wait > 0:
+                time.sleep(wait)
             try:
                 data = self._request("/chat/completions", body)
+                self._last_call = time.monotonic()
                 return _parse_json(data["choices"][0]["message"]["content"])
             except (AIUnavailable, KeyError, IndexError, json.JSONDecodeError) as exc:
+                self._last_call = time.monotonic()
                 last = exc
                 transient = isinstance(exc, AIUnavailable) and re.search(r"HTTP (429|5\d\d)", str(exc))
                 if not transient and not isinstance(exc, json.JSONDecodeError):
@@ -150,7 +198,7 @@ def _event_block(event: Event) -> str:
         lines.append(f"- [{a.source.name}] {a.title} — {_clip(a.summary, MAX_SNIPPET)}")
         if len(lines) >= MAX_ARTICLES:
             break
-    return f"### Událost {event.rank} (id: {event.id})\n" + "\n".join(lines)
+    return f"### Event {event.rank} (id: {event.id})\n" + "\n".join(lines)
 
 
 def apply_extractive(event: Event) -> None:
@@ -178,6 +226,19 @@ def apply_ai_item(event: Event, item: dict) -> bool:
     return True
 
 
+def _clean_text_item(item: dict) -> dict | None:
+    title = str(item.get("title", "")).strip().rstrip(".")
+    summary = str(item.get("summary", "")).strip()
+    if not title or not summary:
+        return None
+    return {
+        "title": _clip(title, 160),
+        "summary": _clip(summary, 900),
+        "whyItMatters": str(item.get("why", "")).strip() or None,
+        "location": str(item.get("location", "")).strip() or None,
+    }
+
+
 def make_client() -> ChatClient | None:
     key = os.environ.get("GEMINI_API_KEY") or os.environ.get("SVETDNES_LLM_KEY")
     if not key:
@@ -186,28 +247,82 @@ def make_client() -> ChatClient | None:
                       os.environ.get("SVETDNES_MODEL") or None)
 
 
-def summarize(events: list[Event], use_ai: bool = True) -> tuple[str | None, str]:
-    """Vyplní texty událostí. Vrací (úvodní přehled, popis použité metody)."""
+def _summarize_english(events: list[Event], client: ChatClient) -> tuple[str | None, int]:
+    prompt = BATCH_PROMPT.format(n=len(events), blocks="\n\n".join(_event_block(e) for e in events),
+                                 categories=", ".join(CATEGORIES))
+    out = client.complete_json(SYSTEM_PROMPT, prompt)
+    items = {str(i.get("id")): i for i in out.get("events", []) if isinstance(i, dict)}
+    done = sum(apply_ai_item(e, items[e.id]) for e in events if e.id in items)
+    overview = str(out.get("overview", "")).strip() or None
+    return (overview if done else None), done
+
+
+def _translate(events: list[Event], overview: str | None, client: ChatClient,
+               languages: list[str]) -> dict[str, Translation]:
+    source = json.dumps({
+        "overview": overview or "",
+        "events": [{"id": e.id, "title": e.title, "summary": e.summary,
+                    "why": e.why_it_matters or "", "location": e.location or ""} for e in events],
+    }, ensure_ascii=False)
+    result: dict[str, Translation] = {}
+    for start in range(0, len(languages), TRANSLATE_BATCH):
+        batch = languages[start:start + TRANSLATE_BATCH]
+        names = ", ".join(f"{LANGUAGES[c]} ({c})" for c in batch)
+        try:
+            out = client.complete_json(
+                TRANSLATOR_PROMPT,
+                TRANSLATE_PROMPT.format(languages=names, source=source, codes=", ".join(batch)),
+                max_tokens=24000,
+            )
+        except AIUnavailable as exc:
+            log.warning("překlad %s selhal: %s", batch, exc)
+            if "HTTP 429" in str(exc):
+                log.warning("limit vyčerpán, další jazyky dnes vynechávám")
+                break
+            continue
+        for code in batch:
+            block = out.get(code)
+            if not isinstance(block, dict):
+                continue
+            t = Translation(overview=(str(block.get("overview", "")).strip() or None) if overview else None)
+            for item in block.get("events", []):
+                if isinstance(item, dict) and (clean := _clean_text_item(item)):
+                    t.events[str(item.get("id"))] = clean
+            if t.events:
+                result[code] = t
+    return result
+
+
+def summarize(events: list[Event], use_ai: bool = True,
+              languages: list[str] | None = None) -> SummaryResult:
     for e in events:
         apply_extractive(e)
     if not use_ai or not events:
-        return None, "extractive"
+        return SummaryResult(None, "extractive")
     try:
         client = make_client()
-        if client is None:
-            log.info("bez API klíče – extraktivní režim")
-            return None, "extractive"
-        prompt = BATCH_PROMPT.format(n=len(events), blocks="\n\n".join(_event_block(e) for e in events),
-                                     categories=", ".join(CATEGORIES))
-        out = client.complete_json(SYSTEM_PROMPT, prompt)
-    except Exception as exc:  # noqa: BLE001 – AI je bonus, report musí vzniknout
-        log.warning("AI shrnutí selhalo, zůstává extraktivní: %s", exc)
-        return None, "extractive"
+    except Exception as exc:  # noqa: BLE001
+        log.warning("AI klient nejde vytvořit: %s", exc)
+        return SummaryResult(None, "extractive")
+    if client is None:
+        log.info("bez API klíče – extraktivní režim, jen angličtina")
+        return SummaryResult(None, "extractive")
 
-    items = {str(i.get("id")): i for i in out.get("events", []) if isinstance(i, dict)}
-    done = sum(apply_ai_item(e, items[e.id]) for e in events if e.id in items)
-    if done < len(events):
-        log.warning("AI vrátila %d/%d událostí, zbytek extraktivně", done, len(events))
-    overview = str(out.get("overview", "")).strip() or None
-    method = f"llm:{client.model}" if done == len(events) else f"mixed:{client.model}:{done}/{len(events)}"
-    return (overview if done else None), (method if done else "extractive")
+    overview, done = None, 0
+    try:
+        overview, done = _summarize_english(events, client)
+        if done < len(events):
+            log.warning("AI vrátila %d/%d událostí, zbytek extraktivně", done, len(events))
+    except AIUnavailable as exc:
+        log.warning("anglické shrnutí selhalo, zůstává extraktivní: %s", exc)
+
+    translations = _translate(events, overview, client, list(languages or LANGUAGES))
+    log.info("přeloženo do %d/%d jazyků", len(translations), len(languages or LANGUAGES))
+
+    if done == len(events):
+        method = f"llm:{client.model}"
+    elif done:
+        method = f"mixed:{client.model}:{done}/{len(events)}"
+    else:
+        method = "extractive"
+    return SummaryResult(overview, method, translations)

@@ -57,7 +57,7 @@ struct WelcomeView: View {
                         .padding(.top, 56)
                     Wordmark(size: 34)
                         .padding(.top, 22)
-                    Text("Každé ráno to nejdůležitější ze světa. Na pět minut.")
+                    Text("The world's most important news, every morning. In five minutes.", comment: "Welcome screen tagline")
                         .font(.title3)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
@@ -65,14 +65,14 @@ struct WelcomeView: View {
 
                     VStack(alignment: .leading, spacing: 24) {
                         Feature(symbol: "sunrise.fill",
-                                title: "Hotovo kolem šesté",
-                                text: "Deset událostí, o kterých dnes píše celý svět.")
+                                title: String(localized: "Ready by 6 a.m.", comment: "Welcome feature title; Central European morning"),
+                                text: String(localized: "Ten stories the whole world is writing about today.", comment: "Welcome feature text"))
                         Feature(symbol: "globe.europe.africa.fill",
-                                title: "Pořadí určuje svět, ne algoritmus",
-                                text: "Rozhoduje, kolik nezávislých redakcí z kolika kontinentů o události píše.")
+                                title: String(localized: "Ranked by the world, not a feed", comment: "Welcome feature title"),
+                                text: String(localized: "What counts is how many independent newsrooms on how many continents cover a story.", comment: "Welcome feature text"))
                         Feature(symbol: "link",
-                                title: "Česky a vždy se zdroji",
-                                text: "Krátké shrnutí a odkazy na původní články.")
+                                title: String(localized: "In your language, with sources", comment: "Welcome feature title"),
+                                text: String(localized: "A short summary and links to the original articles.", comment: "Welcome feature text"))
                     }
                     .padding(.top, 44)
                 }
@@ -84,7 +84,7 @@ struct WelcomeView: View {
                 Button {
                     Task { await enableReminder() }
                 } label: {
-                    Text("Zapnout ranní upozornění")
+                    Text("Turn On Morning Notification", comment: "Welcome screen primary button")
                         .font(.headline)
                         .foregroundStyle(.white)
                         .frame(maxWidth: .infinity, minHeight: 54)
@@ -92,7 +92,9 @@ struct WelcomeView: View {
                 }
                 .buttonStyle(PressableCardStyle())
 
-                Button("Teď ne", action: onFinish)
+                Button(action: onFinish) {
+                    Text("Not Now", comment: "Welcome screen secondary button")
+                }
                     .font(.body.weight(.medium))
                     .frame(minHeight: 44)
             }

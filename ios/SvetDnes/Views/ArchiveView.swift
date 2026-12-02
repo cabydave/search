@@ -6,7 +6,7 @@ struct ArchiveView: View {
     var body: some View {
         NavigationStack {
             content
-                .navigationTitle("Archiv")
+                .navigationTitle(Text("Archive", comment: "Title of the archive tab"))
                 .navigationDestination(for: ReportIndex.Entry.self) { ArchiveReportView(date: $0.date) }
                 .task { await store.refreshIndex() }
         }
@@ -26,14 +26,26 @@ struct ArchiveView: View {
             switch store.indexPhase {
             case .failed(let message):
                 ContentUnavailableView {
-                    Label("Archiv není k dispozici", systemImage: "calendar.badge.exclamationmark")
+                    Label {
+                        Text("Archive unavailable", comment: "Empty state title when the archive can't load")
+                    } icon: {
+                        Image(systemName: "calendar.badge.exclamationmark")
+                    }
                 } description: {
                     Text(message)
                 } actions: {
-                    Button("Zkusit znovu") { Task { await store.refreshIndex() } }
+                    Button { Task { await store.refreshIndex() } } label: {
+                        Text("Try Again", comment: "Button that retries loading")
+                    }
                 }
             case .loaded:
-                ContentUnavailableView("Archiv je zatím prázdný", systemImage: "calendar")
+                ContentUnavailableView {
+                    Label {
+                        Text("The archive is empty", comment: "Empty state when there are no past reports")
+                    } icon: {
+                        Image(systemName: "calendar")
+                    }
+                }
             case .idle, .loading:
                 ProgressView()
             }
@@ -74,7 +86,7 @@ private struct ArchiveRow: View {
         }
         .padding(.vertical, 4)
         .accessibilityElement(children: .combine)
-        .accessibilityLabel(Text("\(ReportDate.long(entry.date)). \(entry.topTitle ?? "")"))
+        .accessibilityLabel(Text(verbatim: "\(ReportDate.long(entry.date)). \(entry.topTitle ?? "")"))
     }
 }
 
@@ -90,19 +102,25 @@ struct ArchiveReportView: View {
                 ReportFeed(report: report)
             } else if let errorMessage {
                 ContentUnavailableView {
-                    Label("Přehled nelze načíst", systemImage: "exclamationmark.triangle")
+                    Label {
+                        Text("Couldn't load this briefing", comment: "Error title for a past report")
+                    } icon: {
+                        Image(systemName: "exclamationmark.triangle")
+                    }
                 } description: {
                     Text(errorMessage)
                 } actions: {
-                    Button("Zkusit znovu") { Task { await load() } }
+                    Button { Task { await load() } } label: {
+                        Text("Try Again", comment: "Button that retries loading")
+                    }
                 }
             } else {
                 ProgressView()
             }
         }
-        .navigationTitle(ReportDate.short(date))
+        .navigationTitle(Text(verbatim: ReportDate.short(date)))
         .navigationBarTitleDisplayMode(.inline)
-        .task { await load() }
+        .task(id: store.language) { await load() }
     }
 
     private func load() async {

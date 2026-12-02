@@ -96,7 +96,7 @@ struct Wordmark: View {
     var size: CGFloat = 28
 
     var body: some View {
-        Text("Svět dnes")
+        Text(verbatim: "Svět dnes")
             .font(.system(size: size, weight: .bold, design: .rounded))
             .accessibilityAddTraits(.isHeader)
     }

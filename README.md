@@ -2,7 +2,7 @@
 
 Denní přehled nejvýznamnějších světových událostí: každé ráno se stáhnou
 zprávy 27 zahraničních redakcí, seskupí se do událostí, seřadí podle
-nezávislého pokrytí napříč regiony a shrnou česky. Výsledek je statické
+nezávislého pokrytí napříč regiony a shrnou ve 30 jazycích. Výsledek je statické
 JSON API na GitHub Pages, které čte nativní iOS aplikace.
 
 Provoz je zdarma: GitHub Actions (cron), GitHub Pages (hosting) a Google
@@ -13,8 +13,8 @@ RSS 27 redakcí ──► pipeline (Python, GitHub Actions 04:17 UTC)
                     ├─ filtr (sport, kultura, komentáře, placený obsah)
                     ├─ TF-IDF + centroidový clustering → události
                     ├─ skóre: nezávislé hlasy × diverzita regionů × čerstvost
-                    ├─ české shrnutí: Gemini (1 dávka/den), fallback extraktivně
-                    └─ docs/api/{latest,index}.json + reports/YYYY-MM-DD.json
+                    ├─ shrnutí EN (1 požadavek) + překlady do 29 jazyků (4 jazyky/požadavek)
+                    └─ docs/api/latest.json + latest.<lang>.json, reports/, index(.<lang>).json
                                    │
                          GitHub Pages ◄── iOS app (SwiftUI, iOS 17+)
 ```
@@ -37,11 +37,14 @@ RSS 27 redakcí ──► pipeline (Python, GitHub Actions 04:17 UTC)
 
 Jiný název repa nebo účtu = uprav `ios/SvetDnes/App/AppConfig.swift`.
 
-### České shrnutí (Gemini, zdarma)
+### Shrnutí a překlady (Gemini, zdarma)
 
 GitHub Models skončil 30. 7. 2026, shrnutí proto jde přes Google Gemini API
-(free tier, bez platební karty). Celý den je **jeden požadavek** – všech
-10 událostí a úvod najednou – takže se vejde i do přiškrcených free limitů.
+(free tier, bez platební karty). Anglický základ je jeden požadavek (všech
+10 událostí a úvod najednou), překlady do 29 jazyků po čtyřech na požadavek –
+celkem 9 požadavků denně. Když limit dojde, zbylé jazyky aplikace ukáže
+anglicky. Články a odkazy jsou jen v základním souboru, jazykové soubory
+nesou jen texty, takže repo neroste 30×.
 
 1. Klíč: https://aistudio.google.com/apikey → *Create API key*
 2. `gh secret set GEMINI_API_KEY -R cabydave/search` (vloží se klíč)
@@ -67,6 +70,26 @@ Projektový soubor se generuje skriptem (nový soubor = přidat do seznamu):
 ```bash
 python3 ios/Tools/gen_pbxproj.py > ios/SvetDnes.xcodeproj/project.pbxproj
 ```
+
+### Jazyky
+
+Rozhraní i zprávy ve 30 jazycích (stejná sada jako KdyNaposled a WhereWasI).
+Výchozí je jazyk, který vybere iOS; v Nastavení aplikace jde zvlášť zvolit
+jazyk zpráv, jazyk rozhraní se mění v Nastavení iOS (jako u aplikací Applu).
+Zdrojový jazyk kódu je angličtina; čísla nikdy nejsou uvnitř věty
+(„Zdroje: 10“), takže není potřeba skloňování.
+
+Překlady rozhraní: `Tools/i18n/keys.json` (id → anglický klíč) a
+`Tools/i18n/<jazyk>.json`. Po buildu:
+
+```bash
+python3 Tools/i18n/build_catalog.py /tmp/svd-dd
+```
+
+Skript skončí chybou, když v kódu přibude nepřeložený řetězec nebo nesedí
+zástupné znaky (`%lld`, `%@`).
+
+Screenshot v jiném jazyce: přidej `-AppleLanguages "(de)" -AppleLocale de_DE`.
 
 ### Značka
 

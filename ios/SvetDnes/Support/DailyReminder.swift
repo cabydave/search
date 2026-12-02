@@ -26,7 +26,8 @@ enum DailyReminder {
     static func schedule(minutes: Int) async {
         let content = UNMutableNotificationContent()
         content.title = "Svět dnes"
-        content.body = "Ranní přehled nejvýznamnějších světových událostí je připravený."
+        content.body = String(localized: "Your morning briefing of the world's most significant news is ready.",
+                              comment: "Body of the daily notification")
         content.sound = .default
 
         var components = DateComponents()
