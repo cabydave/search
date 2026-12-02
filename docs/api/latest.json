@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T21:13:33Z",
+  "generatedAt": "2026-12-02T21:40:01Z",
   "summarizer": "extractive",
   "overview": null,
   "stats": {
-    "sources": 27,
-    "articles": 557,
-    "clusters": 389
+    "sources": 26,
+    "articles": 539,
+    "clusters": 375
   },
   "events": [
     {
-      "id": "59b9e1a1a7fb",
+      "id": "a64f39496227",
       "rank": 1,
       "score": 11.412,
       "category": "ekonomika",
-      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+      "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
+      "summary": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill. A day after Huang’s marathon interview, Nvidia General Counsel Tim Teter sat for a similar closed-door, transcribed interview with the House…",
       "whyItMatters": null,
       "location": null,
       "sourceCount": 10,
@@ -27,7 +27,7 @@
         "mideast",
         "africa"
       ],
-      "firstSeen": "2026-12-01T15:21:29Z",
+      "firstSeen": "2026-12-01T15:47:34Z",
       "lastSeen": "2026-12-02T21:04:02Z",
       "aiSummary": false,
       "articles": [
@@ -54,12 +54,6 @@
           "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
           "publishedAt": "2026-12-02T20:50:22Z"
-        },
-        {
-          "source": "Africanews",
-          "title": "Nvidia CEO faces US Congress grilling over national security risks of affair",
-          "url": "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
-          "publishedAt": "2026-12-01T15:21:29Z"
         },
         {
           "source": "The Hindu",
@@ -114,6 +108,12 @@
           "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
           "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
           "publishedAt": "2026-12-02T17:48:47Z"
+        },
+        {
+          "source": "CNBC",
+          "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+          "publishedAt": "2026-12-02T20:21:38Z"
         },
         {
           "source": "CNBC",
@@ -494,12 +494,12 @@
       ]
     },
     {
-      "id": "128a04dd2537",
+      "id": "2ac59b0b97c7",
       "rank": 6,
       "score": 8.249,
       "category": "konflikt",
-      "title": "German embassy damaged in wave of Russian attacks on Kyiv",
-      "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called on western diplomats to evacuate the city. The strike came during a wave of…",
+      "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+      "summary": "At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy.",
       "whyItMatters": null,
       "location": null,
       "sourceCount": 11,
@@ -509,7 +509,7 @@
         "asia"
       ],
       "firstSeen": "2026-12-02T09:50:29Z",
-      "lastSeen": "2026-12-02T21:09:42Z",
+      "lastSeen": "2026-12-02T21:23:48Z",
       "aiSummary": false,
       "articles": [
         {
@@ -552,7 +552,7 @@
           "source": "BBC News",
           "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
           "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-02T21:09:42Z"
+          "publishedAt": "2026-12-02T21:23:48Z"
         },
         {
           "source": "The Straits Times",
@@ -598,7 +598,7 @@
         },
         {
           "source": "Kyiv Independent",
-          "title": "'Center of Kyiv burning' as Russian drones kill 8, injure at least 47 in daytime attack",
+          "title": "'Center of Kyiv burning' as Russian drones kill 9, including 16-year-old, injure 59 others in daytime attack",
           "url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
           "publishedAt": "2026-12-02T12:44:13Z"
         },
@@ -611,90 +611,8 @@
       ]
     },
     {
-      "id": "323c29895d4f",
-      "rank": 7,
-      "score": 7.776,
-      "category": "konflikt",
-      "title": "Israeli settler attacks on West Bank churches spark outcry",
-      "summary": "The violence drew a rebuke from Israeli caretaker Prime Minister Benjamin Netanyahu, who called on law enforcement to find those responsible.",
-      "whyItMatters": null,
-      "location": null,
-      "sourceCount": 6,
-      "regions": [
-        "americas",
-        "asia",
-        "europe",
-        "mideast"
-      ],
-      "firstSeen": "2026-12-01T15:19:00Z",
-      "lastSeen": "2026-12-02T19:03:13Z",
-      "aiSummary": false,
-      "articles": [
-        {
-          "source": "BBC News",
-          "title": "Inside a West Bank church set on fire by Israeli extremists",
-          "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-01T19:05:05Z"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Israeli Extremists Attack 2 Churches in West Bank",
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-          "publishedAt": "2026-12-02T03:35:59Z"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Will condemnation of Israeli settler attacks change anything?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2?traffic_source=rss",
-          "publishedAt": "2026-12-02T17:41:56Z"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Israeli authorities demolish settler outposts after church attacks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/israeli-authorities-demolish-settler-outposts-after-church-attacks?traffic_source=rss",
-          "publishedAt": "2026-12-02T18:51:38Z"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "King Charles speaks out against Israeli settler attacks on churches",
-          "url": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
-          "publishedAt": "2026-12-02T19:03:13Z"
-        },
-        {
-          "source": "The Straits Times",
-          "title": "Pope Leo decries 'racist' attacks on Palestinian churches",
-          "url": "https://www.straitstimes.com/world/europe/pope-leo-decries-racist-attacks-on-palestinian-churches",
-          "publishedAt": "2026-12-02T10:27:54Z"
-        },
-        {
-          "source": "CBS News",
-          "title": "U.S. envoy condemns \"Israeli terrorists\" for church arson attacks",
-          "url": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/",
-          "publishedAt": "2026-12-01T15:19:00Z"
-        },
-        {
-          "source": "The Hindu",
-          "title": "Israeli settler attacks on West Bank churches spark outcry",
-          "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
-          "publishedAt": "2026-12-01T17:33:14Z"
-        },
-        {
-          "source": "The Japan Times",
-          "title": "Israeli settler attacks on West Bank churches spark outcry",
-          "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
-          "publishedAt": "2026-12-02T05:49:00Z"
-        },
-        {
-          "source": "The Hindu",
-          "title": "Pope slams ‘racist’ attacks on churches in West Bank",
-          "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-          "publishedAt": "2026-12-02T10:33:12Z"
-        }
-      ]
-    },
-    {
       "id": "5d23f32e7ef2",
-      "rank": 8,
+      "rank": 7,
       "score": 7.648,
       "category": "katastrofa",
       "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
@@ -752,7 +670,7 @@
     },
     {
       "id": "d57cb3da69a6",
-      "rank": 9,
+      "rank": 8,
       "score": 7.181,
       "category": "politika",
       "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
@@ -828,7 +746,7 @@
     },
     {
       "id": "94eced9cc62e",
-      "rank": 10,
+      "rank": 9,
       "score": 6.944,
       "category": "pravo",
       "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
@@ -887,6 +805,82 @@
           "title": "Paraguay charges ex-first lady with laundering $350,000 in cash used to furnish summer home",
           "url": "https://abcnews.com/International/wireStory/paraguay-charges-lady-laundering-350000-cash-furnish-summer-138603979",
           "publishedAt": "2026-12-02T17:48:57Z"
+        }
+      ]
+    },
+    {
+      "id": "323c29895d4f",
+      "rank": 10,
+      "score": 6.848,
+      "category": "konflikt",
+      "title": "Israeli settler attacks on West Bank churches spark outcry",
+      "summary": "The violence drew a rebuke from Israeli caretaker Prime Minister Benjamin Netanyahu, who called on law enforcement to find those responsible.",
+      "whyItMatters": null,
+      "location": null,
+      "sourceCount": 5,
+      "regions": [
+        "europe",
+        "mideast",
+        "americas",
+        "asia"
+      ],
+      "firstSeen": "2026-12-01T17:33:14Z",
+      "lastSeen": "2026-12-02T19:03:13Z",
+      "aiSummary": false,
+      "articles": [
+        {
+          "source": "BBC News",
+          "title": "Inside a West Bank church set on fire by Israeli extremists",
+          "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-01T19:05:05Z"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Israeli Extremists Attack 2 Churches in West Bank",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+          "publishedAt": "2026-12-02T03:35:59Z"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Will condemnation of Israeli settler attacks change anything?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2?traffic_source=rss",
+          "publishedAt": "2026-12-02T17:41:56Z"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Israeli authorities demolish settler outposts after church attacks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/israeli-authorities-demolish-settler-outposts-after-church-attacks?traffic_source=rss",
+          "publishedAt": "2026-12-02T18:51:38Z"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "King Charles speaks out against Israeli settler attacks on churches",
+          "url": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
+          "publishedAt": "2026-12-02T19:03:13Z"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Israeli settler attacks on West Bank churches spark outcry",
+          "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+          "publishedAt": "2026-12-01T17:33:14Z"
+        },
+        {
+          "source": "The Japan Times",
+          "title": "Israeli settler attacks on West Bank churches spark outcry",
+          "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
+          "publishedAt": "2026-12-02T05:49:00Z"
+        },
+        {
+          "source": "Euronews",
+          "title": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
+          "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
+          "publishedAt": "2026-12-02T08:53:13Z"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+          "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+          "publishedAt": "2026-12-02T10:33:12Z"
         }
       ]
     }
