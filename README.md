@@ -31,18 +31,9 @@ RSS 27 redakcí ──► pipeline (Python, GitHub Actions 04:17 UTC)
 
 ## Nasazení
 
-```bash
-cd ~/search
-git init -b main
-git add .
-git commit -m "Initial commit"
-gh repo create search --public --source . --push
-```
-
-1. Repo musí být **public** – GitHub Pages na free účtu jinak nejde.
-2. *Settings → Pages → Build and deployment → Source: GitHub Actions.*
-3. *Actions → Denní report → Run workflow* (první běh ručně).
-4. Ověř `https://cabydave.github.io/search/api/latest.json`.
+- Repo: https://github.com/cabydave/search (public – Pages na free účtu jinak nejde)
+- Pages: zdroj *GitHub Actions*, API na https://cabydave.github.io/search/api/latest.json
+- Ruční běh: `gh workflow run daily-report.yml -R cabydave/search`
 
 Jiný název repa nebo účtu = uprav `ios/SvetDnes/App/AppConfig.swift`.
 
@@ -108,15 +99,13 @@ xcrun simctl io booted screenshot detail.png
 ## Lokální běh pipeline
 
 ```bash
-cd pipeline
+cd pipeline                      # Python 3.10+ (systémový 3.9 na Macu nestačí)
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 python -m unittest discover -s tests
 python -m svetdnes --out /tmp/api --no-ai --dry-run   # jen vypíše žebříček
-GITHUB_TOKEN=$(gh auth token) python -m svetdnes --out ../docs/api   # s AI
+GEMINI_API_KEY=… python -m svetdnes --out /tmp/api --dry-run   # s AI
 ```
-
-Lokálně s AI je potřeba token s oprávněním `models:read`.
 
 ## Omezení, o kterých je dobré vědět
 
