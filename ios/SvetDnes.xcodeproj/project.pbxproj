@@ -1,0 +1,85 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2884D9D52A5255317143E75D /* SvetDnesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D0B994F3888B40F325973C /* SvetDnesApp.swift */; };
+		F823D5B256AA13FF2ABDA37F /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B4DEDAB2FEBFAD86CA3F91 /* AppConfig.swift */; };
+		B7A9561787DD4754B1869FA3 /* Report.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA817D16C302D1934A56837F /* Report.swift */; };
+		65D3DA195F202C5A5F37540D /* ReportAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E76AABA553649E2665874D7C /* ReportAPI.swift */; };
+		1342DF5F53B5901ECE08A782 /* ReportStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7BC29AF18B102B5B091ACF5 /* ReportStore.swift */; };
+		5F1250D54DE01E8F39633AA2 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81E545C4954D3FEBA529B2C9 /* Formatting.swift */; };
+		585E8F4257D37A7E69D7B30C /* DailyReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9EE4AFB3F60C7161715711 /* DailyReminder.swift */; };
+		F2F41DADF119B2B2DA5D7F7A /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA876DBC5CF657F521C033AD /* TodayView.swift */; };
+		104E9205B193EC921CD0070A /* EventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C702FCCB277722E636791960 /* EventDetailView.swift */; };
+		B6B05C3FA14FB43308CBC6BB /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7784F841258798479EB821BA /* ArchiveView.swift */; };
+		BF15821EDC3FF1F4B2CA8EC6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A48239CF8D5ECC7BE906E01 /* SettingsView.swift */; };
+		A25DE41345F3FE070725F50B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5808DF2EEAD1128BC9B65697 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F5BF48AA40CAD7891EB709FC /* SvetDnes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SvetDnes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6D0B994F3888B40F325973C /* SvetDnesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SvetDnesApp.swift; sourceTree = "<group>"; };
+		13B4DEDAB2FEBFAD86CA3F91 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		BA817D16C302D1934A56837F /* Report.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Report.swift; sourceTree = "<group>"; };
+		E76AABA553649E2665874D7C /* ReportAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportAPI.swift; sourceTree = "<group>"; };
+		B7BC29AF18B102B5B091ACF5 /* ReportStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportStore.swift; sourceTree = "<group>"; };
+		81E545C4954D3FEBA529B2C9 /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		BB9EE4AFB3F60C7161715711 /* DailyReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReminder.swift; sourceTree = "<group>"; };
+		AA876DBC5CF657F521C033AD /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		C702FCCB277722E636791960 /* EventDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailView.swift; sourceTree = "<group>"; };
+		7784F841258798479EB821BA /* ArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveView.swift; sourceTree = "<group>"; };
+		5A48239CF8D5ECC7BE906E01 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5808DF2EEAD1128BC9B65697 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {isa = PBXGroup; children = (20F4BD606C0F6D1645AE4919, 86024CAD1E83101D97359D73); sourceTree = "<group>"; };
+		86024CAD1E83101D97359D73 /* Products */ = {isa = PBXGroup; children = (F5BF48AA40CAD7891EB709FC); name = Products; sourceTree = "<group>"; };
+		20F4BD606C0F6D1645AE4919 /* SvetDnes */ = {isa = PBXGroup; children = (6ED158BDE7F15E06BC406599, F6E34422B104FB00EE947BA2, FD06377E1F78AA8DF09F7D1E, 3086E4781C77EFC907364D7A, 8E552F34C7F3F9437768C1DD, 307A90002D1285ED8C05A9E0); path = SvetDnes; sourceTree = "<group>"; };
+		6ED158BDE7F15E06BC406599 /* App */ = {isa = PBXGroup; children = (D6D0B994F3888B40F325973C, 13B4DEDAB2FEBFAD86CA3F91); path = App; sourceTree = "<group>"; };
+		F6E34422B104FB00EE947BA2 /* Model */ = {isa = PBXGroup; children = (BA817D16C302D1934A56837F); path = Model; sourceTree = "<group>"; };
+		FD06377E1F78AA8DF09F7D1E /* Data */ = {isa = PBXGroup; children = (E76AABA553649E2665874D7C, B7BC29AF18B102B5B091ACF5); path = Data; sourceTree = "<group>"; };
+		3086E4781C77EFC907364D7A /* Support */ = {isa = PBXGroup; children = (81E545C4954D3FEBA529B2C9, BB9EE4AFB3F60C7161715711); path = Support; sourceTree = "<group>"; };
+		8E552F34C7F3F9437768C1DD /* Views */ = {isa = PBXGroup; children = (AA876DBC5CF657F521C033AD, C702FCCB277722E636791960, 7784F841258798479EB821BA, 5A48239CF8D5ECC7BE906E01); path = Views; sourceTree = "<group>"; };
+		307A90002D1285ED8C05A9E0 /* Resources */ = {isa = PBXGroup; children = (5808DF2EEAD1128BC9B65697); path = Resources; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* SvetDnes */ = {isa = PBXNativeTarget; buildConfigurationList = DD5B959833E219C36151D647; buildPhases = (F2AB5FB218DA8B84623F4557, 4F6F5CC3FCCF73F75AE9CCF4, 55B558C7EF820E6E00E5993B); buildRules = (); dependencies = (); name = SvetDnes; productName = SvetDnes; productReference = F5BF48AA40CAD7891EB709FC; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; TargetAttributes = {42AEFBAE01D2DFD981F7DA7D = {CreatedOnToolsVersion = 15.0; }; }; }; buildConfigurationList = 2CA666E9AB7FD185F98B8152; compatibilityVersion = "Xcode 14.0"; developmentRegion = cs; hasScannedForEncodings = 0; knownRegions = (cs, Base); mainGroup = 2B731CEFC6751AAE0EC69B98; productRefGroup = 86024CAD1E83101D97359D73; projectDirPath = ""; projectRoot = ""; targets = (42AEFBAE01D2DFD981F7DA7D); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A25DE41345F3FE070725F50B); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (2884D9D52A5255317143E75D, F823D5B256AA13FF2ABDA37F, B7A9561787DD4754B1869FA3, 65D3DA195F202C5A5F37540D, 1342DF5F53B5901ECE08A782, 5F1250D54DE01E8F39633AA2, 585E8F4257D37A7E69D7B30C, F2F41DADF119B2B2DA5D7F7A, 104E9205B193EC921CD0070A, B6B05C3FA14FB43308CBC6BB, BF15821EDC3FF1F4B2CA8EC6); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		638A1DC68E43C0A57EEF0228 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; GCC_NO_COMMON_BLOCKS = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		2B645610CD3D8D67581A2E9D /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; GCC_NO_COMMON_BLOCKS = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+		ADF8D10C1FBA999C12F23879 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Svět dnes"; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = cz.bedigit.svetdnes; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+		6791BF1F1E8A3A0981023556 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Svět dnes"; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = cz.bedigit.svetdnes; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CA666E9AB7FD185F98B8152 = {isa = XCConfigurationList; buildConfigurations = (638A1DC68E43C0A57EEF0228, 2B645610CD3D8D67581A2E9D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		DD5B959833E219C36151D647 = {isa = XCConfigurationList; buildConfigurations = (ADF8D10C1FBA999C12F23879, 6791BF1F1E8A3A0981023556); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

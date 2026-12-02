@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.tmp
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
+ios/build/
