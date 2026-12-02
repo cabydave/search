@@ -5,15 +5,15 @@ zprávy 27 zahraničních redakcí, seskupí se do událostí, seřadí podle
 nezávislého pokrytí napříč regiony a shrnou česky. Výsledek je statické
 JSON API na GitHub Pages, které čte nativní iOS aplikace.
 
-Provoz je zdarma: GitHub Actions (cron), GitHub Pages (hosting) a GitHub
-Models (LLM přes `GITHUB_TOKEN`, free tier).
+Provoz je zdarma: GitHub Actions (cron), GitHub Pages (hosting) a Google
+Gemini API ve free tieru (jeden požadavek denně).
 
 ```
 RSS 27 redakcí ──► pipeline (Python, GitHub Actions 04:17 UTC)
                     ├─ filtr (sport, kultura, komentáře, placený obsah)
                     ├─ TF-IDF + centroidový clustering → události
                     ├─ skóre: nezávislé hlasy × diverzita regionů × čerstvost
-                    ├─ české shrnutí: GitHub Models, fallback extraktivně
+                    ├─ české shrnutí: Gemini (1 dávka/den), fallback extraktivně
                     └─ docs/api/{latest,index}.json + reports/YYYY-MM-DD.json
                                    │
                          GitHub Pages ◄── iOS app (SwiftUI, iOS 17+)
@@ -27,7 +27,7 @@ RSS 27 redakcí ──► pipeline (Python, GitHub Actions 04:17 UTC)
 | `pipeline/tests/` | unit testy (`python -m unittest discover -s tests`) |
 | `.github/workflows/daily-report.yml` | denní běh pipeline + nasazení Pages |
 | `docs/` | obsah GitHub Pages, `docs/api/` generuje pipeline |
-| `ios/` | SwiftUI aplikace, `SvetDnes.xcodeproj` |
+| `ios/` | SwiftUI aplikace `SvetDnes.xcodeproj`, `Tools/` (ikona, projekt) |
 
 ## Nasazení
 
@@ -46,8 +46,21 @@ gh repo create search --public --source . --push
 
 Jiný název repa nebo účtu = uprav `ios/SvetDnes/App/AppConfig.swift`.
 
-Model se dá změnit bez úprav kódu: *Settings → Secrets and variables →
-Actions → Variables →* `SVETDNES_MODEL` (výchozí `openai/gpt-4.1-mini`).
+### České shrnutí (Gemini, zdarma)
+
+GitHub Models skončil 30. 7. 2026, shrnutí proto jde přes Google Gemini API
+(free tier, bez platební karty). Celý den je **jeden požadavek** – všech
+10 událostí a úvod najednou – takže se vejde i do přiškrcených free limitů.
+
+1. Klíč: https://aistudio.google.com/apikey → *Create API key*
+2. `gh secret set GEMINI_API_KEY -R cabydave/search` (vloží se klíč)
+3. `gh workflow run daily-report.yml -R cabydave/search`
+
+Bez klíče report vzniká dál, jen s původními anglickými titulky. Model se
+vybírá automaticky (nejnovější stabilní „flash“); natvrdo ho jde určit
+proměnnou `SVETDNES_MODEL` v *Settings → Secrets and variables → Actions*.
+Free tier Gemini smí Google používat ke zlepšování modelů – posílají se jen
+veřejné titulky a perexy článků, nic osobního.
 
 ## iOS aplikace
 
@@ -55,8 +68,37 @@ Actions → Variables →* `SVETDNES_MODEL` (výchozí `openai/gpt-4.1-mini`).
 open ios/SvetDnes.xcodeproj
 ```
 
-V Xcode nastav Team v *Signing & Capabilities* a spusť. Adresa API je
-v `ios/SvetDnes/App/AppConfig.swift`.
+Tým je nastavený na `AKN6X6J6TD`, minimum iOS 17, Liquid Glass na iOS 26+.
+Adresa API je v `ios/SvetDnes/App/AppConfig.swift`.
+
+Projektový soubor se generuje skriptem (nový soubor = přidat do seznamu):
+
+```bash
+python3 ios/Tools/gen_pbxproj.py > ios/SvetDnes.xcodeproj/project.pbxproj
+```
+
+### Značka
+
+Kruh je svět, tečka na jeho okraji je dnešek – ranní slunce nad obzorem,
+ve chvíli kdy vzniká přehled. Stejná geometrie na mřížce 1024 žije
+v `Views/Mark.swift` a `Tools/MakeIcon.swift`, takže ikona, splash i uvítací
+obrazovka jsou jeden tvar. Ikona (light / dark / tinted):
+
+```bash
+cd ios && swift Tools/MakeIcon.swift .
+```
+
+Sklo jen na plovoucí vrstvě (tab bar, hlavní tlačítko), obsahové karty jsou
+plné plochy jako v Apple News. Písmo systémové, číslice SF Rounded.
+
+### Screenshoty bez klikání
+
+Argumenty spuštění přeskočí intro a otevřou konkrétní obrazovku:
+
+```bash
+xcrun simctl launch booted cz.bedigit.svetdnes -skipIntro YES -skipAnimations YES -debugOpenTop YES
+xcrun simctl io booted screenshot detail.png
+```
 
 - **Dnes** – úvodní přehled + 10 událostí, pull-to-refresh, offline záloha
 - **Detail** – shrnutí, proč je to důležité, pokrytí, odkazy na všechny zdroje (Safari v aplikaci), sdílení
@@ -80,10 +122,10 @@ Lokálně s AI je potřeba token s oprávněním `models:read`.
 
 - **Žebříček měří pokrytí, ne „objektivní důležitost“.** Co řeší světová média,
   to vyhrává. Málo sledované regiony a pomalé krize jsou podhodnocené.
-- **GitHub Models free tier** má denní limity a GitHub je může změnit. Při
-  vyčerpání se report dokončí extraktivně (anglické titulky); nikdy nevypadne.
+- **Gemini free tier** má nízké a proměnlivé limity. Při chybě se report
+  dokončí extraktivně (anglické titulky); nikdy nevypadne.
 - **Cron v GitHub Actions** se umí zpozdit i o desítky minut, proto běží 04:17 UTC
   a upozornění v aplikaci je výchozí v 7:00.
 - **Některé weby blokují cloudové IP.** Výpadek zdroje je jen varování; když
   funguje méně než 8 zdrojů, report se nezveřejní (`--min-sources-ok`).
-- Aplikace zatím nemá ikonu (`Assets.xcassets/AppIcon`).
+- The Times of Israel blokuje IP GitHubu – v Actions běží 26 z 27 zdrojů.

@@ -66,7 +66,7 @@ enum ReportDate {
     /// Části data pro kalendářový štítek v archivu: („2“, „PRO“, „Středa“).
     static func parts(_ date: String) -> (day: String, month: String, weekday: String)? {
         guard let d = parser.date(from: date) else { return nil }
-        return (dayFormatter.string(from: d),
+        return (dayFormatter.string(from: d).trimmingCharacters(in: CharacterSet(charactersIn: ".")),
                 monthFormatter.string(from: d).replacingOccurrences(of: ".", with: "").uppercased(),
                 weekdayFormatter.string(from: d).capitalizedFirst)
     }

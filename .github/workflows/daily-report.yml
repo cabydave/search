@@ -22,7 +22,6 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: write   # commit archivu reportů
-      models: read      # GitHub Models zdarma přes GITHUB_TOKEN
     steps:
       - uses: actions/checkout@v4
 
@@ -42,8 +41,8 @@ jobs:
       - name: Vygenerovat report
         working-directory: pipeline
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SVETDNES_MODEL: ${{ vars.SVETDNES_MODEL || 'openai/gpt-4.1-mini' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SVETDNES_MODEL: ${{ vars.SVETDNES_MODEL }}
         run: |
           python -m svetdnes --out ../docs/api ${{ inputs.no_ai && '--no-ai' || '' }}
 

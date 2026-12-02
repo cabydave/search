@@ -96,13 +96,25 @@ class FeedParsingTest(unittest.TestCase):
         self.assertFalse(items[1].date_known)
 
 
+class FakeClient:
+    model = "gemini-test-flash"
+
+    def __init__(self, reply=None, error=None):
+        self.reply, self.error = reply, error
+
+    def complete_json(self, system, user, max_tokens=6000):
+        if self.error:
+            raise self.error
+        return self.reply
+
+
 class SummarizeTest(unittest.TestCase):
     def _events(self):
         arts = [art(EU1, "Volcano erupts in Iceland", "Lava reached the town."),
                 art(US1, "Iceland volcano eruption", "Residents were evacuated.")]
         return rank_events(cluster_articles(arts), NOW, "2026-12-02", top_n=1)
 
-    def test_without_token_is_extractive(self):
+    def test_without_key_is_extractive(self):
         with mock.patch.dict("os.environ", {}, clear=True):
             events = self._events()
             overview, method = summ.summarize(events)
@@ -111,22 +123,21 @@ class SummarizeTest(unittest.TestCase):
         self.assertFalse(events[0].ai_summary)
         self.assertEqual(events[0].category, "katastrofa")
 
-    def test_ai_quota_falls_back(self):
+    def test_ai_failure_falls_back(self):
         events = self._events()
-        with mock.patch.dict("os.environ", {"GITHUB_TOKEN": "x"}), \
-                mock.patch.object(summ.GitHubModels, "complete_json", side_effect=summ.AIUnavailable("429")):
+        with mock.patch.object(summ, "make_client", return_value=FakeClient(error=summ.AIUnavailable("429"))):
             overview, method = summ.summarize(events)
         self.assertEqual(method, "extractive")
         self.assertTrue(events[0].title)
+        self.assertFalse(events[0].ai_summary)
 
-    def test_ai_output_is_validated(self):
+    def test_batch_output_is_validated(self):
         events = self._events()
-        reply = {"title": "Na Islandu vybuchla sopka.", "summary": "Láva zasáhla město.",
-                 "why": "", "location": "Island", "category": "nesmysl"}
-        with mock.patch.dict("os.environ", {"GITHUB_TOKEN": "x"}), \
-                mock.patch.object(summ.GitHubModels, "complete_json",
-                                  side_effect=[reply, {"overview": "Dnes dominuje sopka."}]), \
-                mock.patch("time.sleep"):
+        reply = {"overview": "Dnes dominuje sopka.", "events": [
+            {"id": events[0].id, "title": "Na Islandu vybuchla sopka.", "summary": "Láva zasáhla město.",
+             "why": "", "location": "Island", "category": "nesmysl"},
+            {"id": "neexistuje", "title": "x", "summary": "y"}]}
+        with mock.patch.object(summ, "make_client", return_value=FakeClient(reply)):
             overview, method = summ.summarize(events)
         e = events[0]
         self.assertTrue(e.ai_summary)
@@ -135,7 +146,31 @@ class SummarizeTest(unittest.TestCase):
         self.assertEqual(e.location, "Island")
         self.assertIn(e.category, summ.CATEGORIES)
         self.assertEqual(overview, "Dnes dominuje sopka.")
-        self.assertTrue(method.startswith("github-models:"))
+        self.assertEqual(method, "llm:gemini-test-flash")
+
+    def test_missing_events_stay_extractive(self):
+        events = self._events()
+        with mock.patch.object(summ, "make_client", return_value=FakeClient({"overview": "x", "events": []})):
+            overview, method = summ.summarize(events)
+        self.assertEqual(method, "extractive")
+        self.assertIsNone(overview)
+        self.assertFalse(events[0].ai_summary)
+
+    def test_model_autopick_prefers_newest_stable_flash(self):
+        models = {"data": [{"id": "models/gemini-2.5-flash"}, {"id": "models/gemini-3-flash"},
+                           {"id": "models/gemini-3-flash-lite"}, {"id": "models/gemini-3.5-flash-preview"},
+                           {"id": "models/gemini-3-pro"}, {"id": "models/text-embedding-004"}]}
+        with mock.patch.object(summ.ChatClient, "_request", return_value=models):
+            self.assertEqual(summ.ChatClient("https://x", "k").model, "gemini-3-flash")
+
+    def test_non_json_api_response_is_reported(self):
+        class Resp:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return b"OK"
+        with mock.patch("urllib.request.urlopen", return_value=Resp()):
+            with self.assertRaises(summ.AIUnavailable):
+                summ.ChatClient("https://x", "k", model="m")._request("/chat/completions", {})
 
 
 class PublishTest(unittest.TestCase):

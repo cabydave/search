@@ -12,18 +12,54 @@ struct SvetDnesApp: App {
     }
 }
 
+/// Splash → uvítání (jen poprvé) → aplikace.
 struct RootView: View {
-    @Environment(ReportStore.self) private var store
-    @Environment(\.scenePhase) private var scenePhase
+    @AppStorage("hasSeenIntro") private var hasSeenIntro = false
+    @State private var phase = Phase.splash
+
+    private enum Phase { case splash, welcome, main }
 
     var body: some View {
-        TabView {
+        ZStack {
+            switch phase {
+            case .splash:
+                SplashView { advance() }
+                    .transition(.opacity)
+            case .welcome:
+                WelcomeView {
+                    hasSeenIntro = true
+                    withAnimation(.easeInOut(duration: 0.35)) { phase = .main }
+                }
+                .transition(.opacity)
+            case .main:
+                MainTabs()
+                    .transition(.opacity)
+            }
+        }
+    }
+
+    private func advance() {
+        let next: Phase = (hasSeenIntro || LaunchOptions.skipIntro) ? .main : .welcome
+        withAnimation(.easeInOut(duration: 0.35)) { phase = next }
+    }
+}
+
+struct MainTabs: View {
+    @Environment(ReportStore.self) private var store
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var tab = LaunchOptions.tab
+
+    var body: some View {
+        TabView(selection: $tab) {
             TodayView()
                 .tabItem { Label("Dnes", systemImage: "globe.europe.africa") }
+                .tag(0)
             ArchiveView()
                 .tabItem { Label("Archiv", systemImage: "calendar") }
+                .tag(1)
             SettingsView()
                 .tabItem { Label("Nastavení", systemImage: "gearshape") }
+                .tag(2)
         }
         .onChange(of: scenePhase, initial: true) { _, phase in
             guard phase == .active else { return }
