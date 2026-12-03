@@ -5,6 +5,9 @@ on:
     # 04:17 UTC = 05:17 v zimě / 06:17 v létě (Praha). GitHub cron se může
     # zpozdit i o desítky minut, proto rezerva před ranní notifikací v 7:00.
     - cron: "17 4 * * *"
+    # Záloha: GitHub plánované běhy občas vynechá (hlavně u nových rep).
+    # Druhý termín se přeskočí, když dnešní report už existuje.
+    - cron: "47 5 * * *"
   workflow_dispatch:
     inputs:
       no_ai:
@@ -17,7 +20,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: docs/api/latest.json
+          sparse-checkout-cone-mode: false
+      - id: guard
+        name: Je dnešní report hotový?
+        run: |
+          today=$(TZ=Europe/Prague date +%F)
+          done=$(python3 -c "import json;print(json.load(open('docs/api/latest.json'))['date'])" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$done" = "$today" ]; then
+            echo "Report $today už existuje, přeskakuji."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
