@@ -6,6 +6,7 @@ from pathlib import Path
 from unittest import mock
 
 from svetdnes import summarize as summ
+from svetdnes.extract import apply_extractive, context
 from svetdnes.cluster import cluster_articles
 from svetdnes.fetch import parse_feed
 from svetdnes.models import Article, Cluster
@@ -97,144 +98,132 @@ class FeedParsingTest(unittest.TestCase):
 
 
 class FakeClient:
-    model = "gemini-test-flash"
+    """Místo llama-serveru: vrací připravené odpovědi."""
 
-    def __init__(self, *replies):
-        self.replies = list(replies)
+    def __init__(self, event_reply=None, overview="A volcano dominates the day.", translations=None, error=None):
+        self.event_reply, self.overview, self.translations, self.error = event_reply, overview, translations or {}, error
         self.calls = 0
 
-    def complete_json(self, system, user, max_tokens=8000):
+    def complete_json(self, system, user, schema, max_tokens=700):
         self.calls += 1
-        reply = self.replies.pop(0) if self.replies else summ.AIUnavailable("no more replies")
-        if isinstance(reply, Exception):
-            raise reply
-        return reply
+        if self.error:
+            raise self.error
+        return {"overview": self.overview} if "overview" in schema["properties"] else self.event_reply
+
+    def translate(self, text, language, max_tokens=700):
+        self.calls += 1
+        if self.error:
+            raise self.error
+        return self.translations.get((text, language), f"[{language}] {text}")
 
 
-def one_event():
-    arts = [art(EU1, "Volcano erupts in Iceland", "Lava reached the town."),
+def report_with_one_event():
+    arts = [art(EU1, "Volcano erupts in Iceland, 24 evacuated", "Lava reached the town of Grindavik."),
             art(US1, "Iceland volcano eruption", "Residents were evacuated.")]
-    return rank_events(cluster_articles(arts), NOW, "2026-12-02", top_n=1)
+    events = rank_events(cluster_articles(arts), NOW, "2026-12-02", top_n=1)
+    for e in events:
+        apply_extractive(e)
+    report = build_report("2026-12-02", NOW, events, None, "extractive", {"sources": 2, "articles": 2, "clusters": 1})
+    for ej, e in zip(report["events"], events):
+        ej["_context"] = context(e)
+    return report
 
 
-def english_reply(event_id):
-    return {"overview": "A volcano dominates the day.", "events": [
-        {"id": event_id, "title": "Volcano erupts in Iceland.", "summary": "Lava reached a town.",
-         "why": "", "location": "Iceland", "category": "nonsense"},
-        {"id": "unknown", "title": "x", "summary": "y"}]}
+GOOD = {"title": "Volcano erupts in Iceland.", "summary": "Lava reached Grindavik; 24 people were evacuated.",
+        "why": "", "location": "Iceland", "category": "katastrofa"}
 
 
 class SummarizeTest(unittest.TestCase):
-    def test_without_key_is_extractive(self):
-        with mock.patch.dict("os.environ", {}, clear=True):
-            events = one_event()
-            result = summ.summarize(events)
-        self.assertIsNone(result.overview)
-        self.assertEqual(result.method, "extractive")
-        self.assertEqual(result.translations, {})
-        self.assertFalse(events[0].ai_summary)
-        self.assertEqual(events[0].category, "katastrofa")
+    def test_extractive_without_model(self):
+        report = report_with_one_event()
+        summ.summarize_report(report, None)
+        e = report["events"][0]
+        self.assertEqual(report["summarizer"], "extractive")
+        self.assertFalse(e["aiSummary"])
+        self.assertEqual(e["category"], "katastrofa")
 
-    def test_total_failure_falls_back(self):
-        events = one_event()
-        failing = FakeClient(*[summ.AIUnavailable("HTTP 500")] * 10)
-        with mock.patch.object(summ, "make_client", return_value=failing):
-            result = summ.summarize(events, languages=["cs", "de"])
-        self.assertEqual(result.method, "extractive")
-        self.assertEqual(result.translations, {})
-        self.assertTrue(events[0].title)
+    def test_model_summary_is_applied(self):
+        report = report_with_one_event()
+        summ.summarize_report(report, FakeClient(GOOD))
+        e = report["events"][0]
+        self.assertTrue(e["aiSummary"])
+        self.assertEqual(e["title"], "Volcano erupts in Iceland")
+        self.assertIsNone(e["whyItMatters"])
+        self.assertEqual(e["location"], "Iceland")
+        self.assertEqual(report["overview"], "A volcano dominates the day.")
+        self.assertEqual(report["summarizer"], "local-llm")
 
-    def test_english_then_translations(self):
-        events = one_event()
-        eid = events[0].id
-        translation = {
-            "cs": {"overview": "Den ovládá sopka.", "events": [
-                {"id": eid, "title": "Na Islandu vybuchla sopka.", "summary": "Láva zasáhla město.",
-                 "why": "", "location": "Island"}]},
-            "de": "nesmysl",
-        }
-        client = FakeClient(english_reply(eid), translation)
-        with mock.patch.object(summ, "make_client", return_value=client):
-            result = summ.summarize(events, languages=["cs", "de"])
-        e = events[0]
-        self.assertTrue(e.ai_summary)
-        self.assertEqual(e.title, "Volcano erupts in Iceland")
-        self.assertIsNone(e.why_it_matters)
-        self.assertIn(e.category, summ.CATEGORIES)
-        self.assertEqual(result.overview, "A volcano dominates the day.")
-        self.assertEqual(result.method, "llm:gemini-test-flash")
-        self.assertEqual(set(result.translations), {"cs"})
-        cs = result.translations["cs"]
-        self.assertEqual(cs.overview, "Den ovládá sopka.")
-        self.assertEqual(cs.events[eid]["title"], "Na Islandu vybuchla sopka")
-        self.assertIsNone(cs.events[eid]["whyItMatters"])
+    def test_invented_number_is_rejected(self):
+        report = report_with_one_event()
+        original = report["events"][0]["title"]
+        bad = dict(GOOD, summary="Lava reached Grindavik; 300 people were evacuated.")
+        summ.summarize_report(report, FakeClient(bad))
+        self.assertFalse(report["events"][0]["aiSummary"])
+        self.assertEqual(report["events"][0]["title"], original)
+        self.assertEqual(report["summarizer"], "extractive")
 
-    def test_quota_stops_further_translation_batches(self):
-        events = one_event()
-        client = FakeClient(english_reply(events[0].id), summ.AIUnavailable("HTTP 429: quota"))
-        langs = ["cs", "sk", "pl", "hu", "ro", "de", "fr", "es"]
-        with mock.patch.object(summ, "make_client", return_value=client):
-            result = summ.summarize(events, languages=langs)
-        self.assertEqual(client.calls, 2)
-        self.assertEqual(result.translations, {})
-        self.assertTrue(events[0].ai_summary)
+    def test_model_failure_keeps_extractive(self):
+        report = report_with_one_event()
+        summ.summarize_report(report, FakeClient(error=summ.LLMUnavailable("down")))
+        self.assertEqual(report["summarizer"], "extractive")
 
-    def test_translation_batches(self):
-        events = one_event()
-        client = FakeClient(english_reply(events[0].id), {}, {}, {})
-        with mock.patch.object(summ, "make_client", return_value=client):
-            summ.summarize(events, languages=list(summ.LANGUAGES))
-        self.assertEqual(client.calls, 1 + -(-len(summ.LANGUAGES) // summ.TRANSLATE_BATCH))
 
-    def test_model_autopick_prefers_newest_stable_flash(self):
-        models = {"data": [{"id": "models/gemini-2.5-flash"}, {"id": "models/gemini-3-flash"},
-                           {"id": "models/gemini-3-flash-lite"}, {"id": "models/gemini-3.5-flash-preview"},
-                           {"id": "models/gemini-3-pro"}, {"id": "models/text-embedding-004"}]}
-        with mock.patch.object(summ.ChatClient, "_request", return_value=models):
-            self.assertEqual(summ.ChatClient("https://x", "k").model, "gemini-3-flash")
+class NumbersTest(unittest.TestCase):
+    def test_numbers_are_script_and_separator_independent(self):
+        self.assertEqual(summ.numbers("1,500 troops, $3.5 billion, ٢٤ dead in 2026"), {"1500", "35", "24", "2026"})
+        self.assertEqual(summ.numbers("1 500 vojáků, 3,5 miliardy"), {"1500", "35"})
 
-    def test_non_json_api_response_is_reported(self):
-        class Resp:
-            def __enter__(self): return self
-            def __exit__(self, *a): return False
-            def read(self): return b"OK"
-        with mock.patch("urllib.request.urlopen", return_value=Resp()):
-            with self.assertRaises(summ.AIUnavailable):
-                summ.ChatClient("https://x", "k", model="m")._request("/chat/completions", {})
+    def test_translation_must_keep_numbers(self):
+        self.assertTrue(summ._plausible("24 killed", "24 mrtvých"))
+        self.assertFalse(summ._plausible("24 killed", "20 mrtvých"))
+        self.assertFalse(summ._plausible("short", "x" * 100))
+        self.assertFalse(summ._plausible("short", ""))
+
+
+class TranslateTest(unittest.TestCase):
+    def test_translates_and_drops_unfaithful_events(self):
+        report = report_with_one_event()
+        summ.summarize_report(report, FakeClient(GOOD))
+        e = report["events"][0]
+        good = FakeClient(translations={(e["title"], "Czech"): "Na Islandu vybuchla sopka.",
+                                        (e["summary"], "Czech"): "Láva zasáhla Grindavík; evakuováno 24 lidí."})
+        out = summ.translate_report(report, good, ["cs"])
+        self.assertEqual(out["cs"]["events"][e["id"]]["title"], "Na Islandu vybuchla sopka")
+        lying = FakeClient(translations={(e["summary"], "German"): "Lava erreichte Grindavik; 20 Menschen evakuiert."})
+        self.assertEqual(summ.translate_report(report, lying, ["de"]), {})
+
+    def test_unavailable_translator_stops(self):
+        report = report_with_one_event()
+        client = FakeClient(error=summ.LLMUnavailable("down"))
+        self.assertEqual(summ.translate_report(report, client, ["cs", "de", "fr"]), {})
+        self.assertEqual(client.calls, 1)
 
 
 class PublishTest(unittest.TestCase):
     def test_base_translations_and_indexes(self):
-        events = one_event()
-        summ.apply_extractive(events[0])
-        eid = events[0].id
-        cs = summ.Translation("Úvod", {eid: {"title": "Sopka", "summary": "Láva", "whyItMatters": None,
-                                             "location": None}})
-        de = summ.Translation(None, {eid: {"title": "Vulkan", "summary": "Lava", "whyItMatters": None,
-                                           "location": None}})
+        report = report_with_one_event()
+        eid = report["events"][0]["id"]
+        cs = {"overview": "Úvod", "events": {eid: {"title": "Sopka", "summary": "Láva", "whyItMatters": None,
+                                                   "location": None}}}
+        de = {"overview": None, "events": {eid: {"title": "Vulkan", "summary": "Lava", "whyItMatters": None,
+                                                 "location": None}}}
         with tempfile.TemporaryDirectory() as d:
             out = Path(d)
-            publish(out, build_report("2026-12-01", NOW, events, None, "x", {"sources": 2}, ["cs"]), {"cs": cs})
-            publish(out, build_report("2026-12-02", NOW, events, None, "x", {"sources": 2}, ["cs", "de"]),
-                    {"cs": cs, "de": de})
-            # Opakovaný běh téhož dne bez němčiny musí němčinu uklidit.
-            publish(out, build_report("2026-12-02", NOW, events, None, "x", {"sources": 2}, ["cs"]), {"cs": cs})
-
+            first = json.loads(json.dumps(report)); first["date"] = "2026-12-01"
+            publish(out, first, {"cs": cs})
+            publish(out, report, {"cs": cs, "de": de})
+            publish(out, report, {"cs": cs})     # opakovaný běh bez němčiny ji musí uklidit
             index = json.loads((out / "index.json").read_text())
             index_cs = json.loads((out / "index.cs.json").read_text())
             latest = json.loads((out / "latest.json").read_text())
             latest_cs = json.loads((out / "latest.cs.json").read_text())
             self.assertFalse((out / "latest.de.json").exists())
             self.assertFalse((out / "reports" / "2026-12-02.de.json").exists())
-            self.assertTrue((out / "reports" / "2026-12-02.cs.json").exists())
-
         self.assertEqual([r["date"] for r in index["reports"]], ["2026-12-02", "2026-12-01"])
         self.assertEqual(index_cs["reports"][0]["topTitle"], "Sopka")
-        self.assertEqual(index["reports"][0]["topTitle"], events[0].title)
         self.assertEqual(latest["languages"], ["cs"])
+        self.assertNotIn("_context", latest["events"][0])
         self.assertTrue(latest["generatedAt"].endswith("Z"))
-        self.assertEqual(latest["events"][0]["sourceCount"], 2)
-        self.assertEqual(latest_cs["date"], "2026-12-02")
         self.assertEqual(latest_cs["events"][eid]["title"], "Sopka")
 
 

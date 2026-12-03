@@ -21,7 +21,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .models import Event
-from .summarize import Translation
 
 SCHEMA_VERSION = 1
 _LANG_FILE = re.compile(r"^(\d{4}-\d{2}-\d{2})\.([A-Za-z-]+)\.json$")
@@ -73,9 +72,9 @@ def build_report(date: str, generated_at: datetime, events: list[Event], overvie
     }
 
 
-def translation_to_json(date: str, language: str, t: Translation) -> dict:
+def translation_to_json(date: str, language: str, t: dict) -> dict:
     return {"schemaVersion": SCHEMA_VERSION, "language": language, "date": date,
-            "overview": t.overview, "events": t.events}
+            "overview": t.get("overview"), "events": t["events"]}
 
 
 def _write(path: Path, data: dict) -> None:
@@ -92,8 +91,11 @@ def _read(path: Path) -> dict | None:
         return None
 
 
-def publish(out_dir: Path, report: dict, translations: dict[str, Translation] | None = None) -> None:
+def publish(out_dir: Path, report: dict, translations: dict[str, dict] | None = None) -> None:
     translations = translations or {}
+    report = {k: v for k, v in report.items()}
+    report["events"] = [{k: v for k, v in e.items() if not k.startswith("_")} for e in report["events"]]
+    report["languages"] = sorted(translations)
     date = report["date"]
     reports = out_dir / "reports"
     reports.mkdir(parents=True, exist_ok=True)
