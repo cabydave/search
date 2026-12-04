@@ -2,61 +2,67 @@
  "schemaVersion": 1,
  "language": "da",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Verdensbegivenheder i dag omfatter politisk manøvrering i Israel og diplomatiske spændinger mellem Rusland, Storbritannien og Frankrig. I andre væsentlige nyheder viste den amerikanske økonomi svagere beskæftigelsesvækst end forventet, mens retsforløbet blev afsluttet for en tidligere rådgiver for national sikkerhed.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 døde efter brand ved russisk forskningscenter for kernevåben",
-   "summary": "Fem medarbejdere ved et russisk forskningscenter for kernevåben blev dræbt, efter at en pulverladning på en produktionsanlæg for konventionel ammunition spontant eksploderede og startede en brand, sagde embedsmænd fredag. Hændelsen, som fandt sted torsdag aften ved det Russiske Føderale Kernekraftcenter i Sarov, 400 km…",
-   "whyItMatters": null,
+   "title": "Fem dræbt i brand ved det russiske forskningscenter for kernevåben i Sarov",
+   "summary": "Fem personer blev dræbt i en hændelse ved det russiske Føderale Nukleare Center i Sarov, som udvikler kernevåben og konventionelle våben. Tjenestemænd udtalte, at hændelsen involverede en pulverladning på et produktionsanlæg for konventionelt ammunition, som spontant eksploderede og forårsagede en brand.",
+   "whyItMatters": "Anlægget er en lukket by, der er central for Ruslands kernevåbenprogram.",
+   "location": "Russland"
+  },
+  "0544be86a363": {
+   "title": "Nvidias CEO Jensen Huang vidner for Senatet om chipforsyningskæden og påstande",
+   "summary": "Nvidias CEO Jensen Huang vidnede for udvalg i det amerikanske senat om rapporter om begrænsede AI-chipper, der når Kina gennem \"lækager\" i forsyningskæden. Under høringen stillede senatorer spørgsmål til Huang om disse sikkerhedslækager og hans forhold til en mistænkt kinesisk efterretningskilde. Præsident Donald Trump kommenterede også gennemgangen af Huang.",
+   "whyItMatters": "Vidnesbyrdet behandlede bekymringer for national sikkerhed vedrørende strømmen af restriktiv teknologi til Kina.",
+   "location": "Forenede Stater"
+  },
+  "2e7de556b3ae": {
+   "title": "Russland står i konflikt med Storbritannien og Frankrig om en påstået transskription af et telefonsamtal",
+   "summary": "Russland har reageret på en påstået transskription af et telefonopkald mellem Storbritanniens premierminister Andy Burnham og Frankrigs præsident Emmanuel Macron. Både Storbritannien og Frankrig har afvist transskriptionen som falsk, hvilket har ført til diplomatiske tiltag, herunder at Frankrig har kaldt en højtstående russisk diplomat til samtale i Paris og at Russland har kaldt Storbritanniens og Frankrigs ambassadører til samtale i Moskva.",
+   "whyItMatters": "Transkriptet skulle ifølge påstanden vise, at Frankrigs og Storbritanniens ledere ønskede at forlænge krigen i Ukraine i flere år.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Russland, Storbritannien og Frankrig udveksler skarpe bemærkninger, indkaldelser på grund af påstået opkaldstransskript",
-   "summary": "En diplomatisk tvist med Rusland om en transskription af et telefonsamtal eskalerede på fredag, hvor Storbritanniens ambassadør i Moskva sagde, at den var \"fake\", mens Frankrig indkaldte en højtstående russisk diplomat til Paris for at protestere mod Moskaus klager. Rusland siger, at det er overbevist om, at transskriptionen af et påstået telefonsamtal den 16. oktober…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot søger at danne en israelsk regering uden Netanyahu",
+   "summary": "Gadi Eisenkot, leder af Yashar-partiet, forsøger at danne en regering i Israel før en frist på søndag. Eisenkot har indgået aftaler med arabiske og ultraortodokse partier, og nogle parlamentsmedlemmer har brudt med Naftali Bennetts parti Together for at støtte hans forsøg på at fjerne premierminister Benjamin Netanyahu.",
+   "whyItMatters": "Dannelsen af en ny regering uden Netanyahu er den centrale politiske udvikling i Israel.",
+   "location": "Israel"
   },
-  "40f255c5172f": {
-   "title": "Hongkongs socialité Abby Choi's eksmand og tidligere svigerforældre fundet skyldige i mord",
-   "summary": "Et jurymedlem i Hongkong har fundet den tidligere ægtemand og tidligere svigerforældre til den hongkonganske socialité Abby Choi skyldige i mord.",
-   "whyItMatters": null,
-   "location": null
+  "45dac8b473ed": {
+   "title": "Frankrig returnerer resterne af seks oprindelige mennesker fra det 19. århundredes 'menneskezoologiske have' i Paris",
+   "summary": "Frankrig har returneret resterne af seks oprindelige folk, som døde, mens de var udstillet i et \"menneskezoo\" i Paris i det 19. århundrede, til Fransk Guyana. Resterne blev opbevaret i museumskamre i 134 år. Præsident Emmanuel Macron beskrev overdragelsen som en \"handling af sandhed\" eller en \"handling af retfærdighed\".",
+   "whyItMatters": "Efterkommere af de pågældende individer har anmodet den franske stat om en formel undskyldning.",
+   "location": "Frankrig"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang siger, at AI-chipper blev smuglet ind i Kina under en hård Senatshøring",
-   "summary": "Nvidias chef blev udsat for intens efterforskning fra amerikanske lovgivere på grund af smugling af AI-chipper, hans forhold til en formodet kinesisk spion og bekymringer om national sikkerhed.",
+  "8015c130af54": {
+   "title": "Fly kaster flyveblade over Havana og opfordrer til frie valg",
+   "summary": "To små fly kastede flyveblade over Havana på Cuba og opfordrede til frie valg og rettigheder som ytringsfrihed. Den cubanske præsident Miguel Diaz-Canal beskrev hændelsen som eskalerende aggression og en regeringsmodsigende provokation. Myndighederne fordømte også en overtrædelse af øens luftrum, efter at et cubansk militærfly havde fløjet lavt over.",
+   "whyItMatters": "Nogle opfattede begivenheden som en udfordring af det kommunistiske styre og som noget, der potentielt kunne eskalere spændingerne mellem Havana og Washington.",
+   "location": "Kuba"
+  },
+  "9635033daf49": {
+   "title": "John Bolton idømt seks måneder for misbrug af fortrolige oplysninger",
+   "summary": "John Bolton, tidligere rådgiver for national sikkerhed for Donald Trump, blev idømt seks måneders fængsel i en føderal fængselsanstalt. I juni erkendte Bolton sig skyldig i en anklage om ulovligt at have beholdt fortrolige oplysninger, hvilket kilder oplyser var forbundet med forberedelsen af et erindringsværk.",
    "whyItMatters": null,
-   "location": null
+   "location": "Forenede Stater"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, Venezuelas valgvinder, vender tilbage fra eksil i Spanien",
-   "summary": "González, den pensionerede ambassadør, som bredt anerkendes som vinderen af Venezuelas sidste præsidentvalg, vendte torsdag tilbage fra eksil, mere end to år efter at han forlod landet for at undgå anholdelse.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Venezuelas oppositionsleder Edmundo González vender tilbage fra eksil",
+   "summary": "Edmundo González, der er anerkendt som vinderen af Venezuelas præsidentvalg i 2024, vendte tilbage til Venezuela fra eksil i Spanien. Han forlod landet to år tidligere, efter at venezuelanske myndigheder havde hævdet, at Nicolás Maduro var vinderen, og udstedt en anholdelsesordre mod ham. González blev mødt med velkomst af tilhængere ved sin ankomst.",
+   "whyItMatters": "Hans tilbagevenden følger efter hans allieredes, María Corina Machados, tilbagevenden.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot på tærsklen til en ny israelsk regering efter at torpedoforsøget har virket mod sig",
-   "summary": "Gadi Eisenkot kom igen på sporet onsdag i sit forsøg på at fjerne Israels premierminister Benjamin Netanyahu fra magten, efter at en gruppe allierede parlamentsmedlemmer gik imod deres partileders afvisning af at danne en koalition, som er afhængig af Israels største arabiske fraktioner.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "Den amerikanske økonomi mister 6.000 job i november og underskrider forventningerne",
+   "summary": "Regeringsdata offentliggjort på fredag viste, at USA mistede 6.000 jobs i november, mens arbejdsløshedsgraden faldt til 4,0 procent. Økonomer havde forventet en jobvækst på 86.000 til 90.000 for måneden.",
+   "whyItMatters": "Rapporten kommer, mens beslutningstagere i Federal Reserve forbereder sig på et vigtigt møde om fastsættelse af renter næste uge.",
+   "location": "Forenede Stater"
   },
-  "adfa7552cfe6": {
-   "title": "Tusindvis savnes, siden flodkatastrofen i Nepal er erklæret død",
-   "summary": "Meddelelse fra nepalesiske myndigheder bringer dødstallet fra augustkatastrofen op på mere end 5.000. Nepal har erklæret tusindvis af mennesker for døde, som forsvandt under de katastrofale floder i august, hvilket løfter dødstallet fra en af de værste naturkatastrofer, der har ramt det himalayanske land, op på mere end 5.000. For…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Filippinsk vicepræsident vidner i afsetelsessagen under anklage om at have uforklarlig formue",
-   "summary": "Filippinske vicepræsident Sara Duterte har trådt op som vidne i sin afsetelsessag.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "Hvad vi ved om tragedien med migrantbåden fra Senegal",
-   "summary": "Der frygtes, at mere end 100 mennesker er døde, efter et overfyldt båd, der transporterede migranter fra Senegal, er gået på grund.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "US-dommer tillader Kennedy Center at lukke i to år til renovering",
+   "summary": "En føderal dommer i Washington tillod John F. Kennedy Center for the Performing Arts at lukke sit hovedbygning for en toårig renovering. Beslutningen kom efter, at præsident Donald Trump havde presset på for lukningen som led i bestræbelserne på at forvandle landets hovedstad.",
+   "whyItMatters": "Renoveringen er en del af præsident Trumps bestræbelser på at efterlade et varigt arkitektonisk aftryk i landets hovedstad.",
+   "location": "Forenede Stater"
   }
  }
 }

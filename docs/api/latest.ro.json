@@ -2,67 +2,61 @@
  "schemaVersion": 1,
  "language": "ro",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Evenimentele globale din această zi includ manevre politice în Israel și tensiuni diplomatice care implică Rusia, Marea Britanie și Franța. În alte știri semnificative, economia SUA a înregistrat o creștere a locurilor de muncă mai slabă decât se preconiza, în timp ce procedurile judiciare s-au încheiat pentru un fost consilier pentru securitate națională.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 morți după un incendiu la centrul rus de cercetare în domeniul armelor nucleare",
-   "summary": "Cinci angajați ai unui centru rus de cercetare în domeniul armelor nucleare au fost uciși după ce o încărcătură de pulbere dintr-o unitate de producție pentru muniție convențională a detonat spontan și a provocat un incendiu, au declarat vineri oficialii. Incidentul, care a avut loc joi seară la Centrul Federal Nuclear Rus din Sarov, la 400 km…",
-   "whyItMatters": null,
+   "title": "Cinci persoane ucise într-un incendiu la centrul rus de cercetare a armelor nucleare din Sarov",
+   "summary": "Cinci persoane au fost ucise într-un incident la Centrul Federal Nuclear Rus din Sarov, care dezvoltă arme nucleare și convenționale. Oficialii au declarat că evenimentul a implicat o încărcătură de pulbere la o unitate de producție pentru muniție convențională, care a detonat spontan și a provocat un incendiu.",
+   "whyItMatters": "Instalația este un oraș închis, central pentru programul rus de arme nucleare.",
+   "location": "Rusia"
+  },
+  "0544be86a363": {
+   "title": "Directorul executiv al Nvidia, Jensen Huang, depune mărturie în fața Senatului despre lanțul de aprovizionare cu cipuri și acuzațiile",
+   "summary": "Directorul executiv al Nvidia, Jensen Huang, a depus mărturie în fața comisiilor Senatului SUA cu privire la rapoartele conform cărora cipuri AI restricționate ajung în China prin „scurgeri” din lanțul de aprovizionare. În timpul audierii, senatorii l-au întrebat pe Huang despre aceste deficiențe de securitate și despre relația sa cu un presupus agent al serviciilor de informații chineze. Președintele Donald Trump a comentat, de asemenea, interogatoriul intens la care a fost supus Huang.",
+   "whyItMatters": "Mărturia a abordat preocupările privind securitatea națională legate de fluxul de tehnologie restricționată către China.",
+   "location": "Statele Unite"
+  },
+  "2e7de556b3ae": {
+   "title": "Rusia intră în conflict cu Marea Britanie și Franța din cauza presupusei transcrieri a unei convorbiri telefonice",
+   "summary": "Rusia a reacționat la o presupusă transcriere a unei convorbiri telefonice dintre prim-ministrul Regatului Unit, Andy Burnham, și președintele Franței, Emmanuel Macron. Atât Regatul Unit, cât și Franța au respins transcrierea ca fiind falsă, ceea ce a dus la acțiuni diplomatice, inclusiv chemarea la Paris a unui diplomat rus de rang înalt de către Franța și chemarea la Moscova a ambasadorilor Regatului Unit și ai Franței de către Rusia.",
+   "whyItMatters": "Transcrierea ar fi pretins să arate că liderii Franței și ai Marii Britanii doreau să prelungească războiul din Ucraina timp de ani de zile.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Rusia, Marea Britanie și Franța se aruncă replici ascuțite, convocări în legătură cu presupusa transcriere a unei convorbiri",
-   "summary": "O dispută diplomatică cu Rusia privind o transcriere a unei convorbiri telefonice s-a intensificat vineri, ambasadorul Marii Britanii la Moscova declarând că este o „falsificare“, în timp ce Franța l-a convocat la Paris pe un diplomat rus de rang înalt pentru a protesta împotriva plângerilor Moscovei. Rusia afirmă că este convinsă că transcrierea unei presupuse convorbiri telefonice din 16 octombrie…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot încearcă să formeze guvernul israelian fără Netanyahu",
+   "summary": "Gadi Eisenkot, liderul partidului Yashar, încearcă să formeze un guvern în Israel înainte de termenul limită de duminică. Eisenkot a încheiat acorduri cu partide arabe și ultraortodoxe, iar unii parlamentari s-au rupt de partidul Together al lui Naftali Bennett pentru a-l sprijini în încercarea sa de a-l înlătura pe prim-ministrul Benjamin Netanyahu.",
+   "whyItMatters": "Formarea unui nou guvern fără Netanyahu este dezvoltarea politică centrală din Israel.",
+   "location": "Israel"
   },
-  "40f255c5172f": {
-   "title": "Fostul soț și foștii soți ai mamei și tatălui soției, membri ai elitei sociale din Hong Kong, Abby Choi, găsiți vinovați de crimă",
-   "summary": "Un juriu din Hong Kong l-a găsit vinovat de crimă pe fostul soț și foștii soți ai mamei sale, soții Choi, ai socialitei din Hong Kong Abby Choi.",
-   "whyItMatters": null,
-   "location": null
+  "8015c130af54": {
+   "title": "Avioane aruncă fluturași deasupra Havanei, chemând la alegeri libere",
+   "summary": "Două avioane mici au aruncat fluturasi pe deasupra Havanei, Cuba, cerând alegeri libere și drepturi precum libertatea de exprimare. Președintele cubanez Miguel Diaz-Canal a descris incidentul ca fiind o agresiune în creștere și o provocare anti-guvernamentală. Autoritățile au condamnat, de asemenea, o încălcare a spațiului aerian al insulei după ce un avion militar cubanez a zburat la mică altitudine deasupra.",
+   "whyItMatters": "Unii au considerat că evenimentul reprezenta o provocare la adresa regimului comunist și ar putea escalada tensiunile dintre Havana și Washington.",
+   "location": "Cuba"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang spune că cipurile de inteligență artificială au fost introduse ilegal în China într-o audiere dură din Senat",
-   "summary": "Șeful Nvidia a fost supus unor interogatorii intense din partea legislatorilor americani în legătură cu contrabanda de cipuri AI, aventura sa cu o presupusă spioană chineză și preocupările privind securitatea națională.",
+  "9635033daf49": {
+   "title": "John Bolton condamnat la șase luni pentru gestionarea necorespunzătoare a informațiilor clasificate",
+   "summary": "John Bolton, fost consilier pentru securitate națională al lui Donald Trump, a fost condamnat la șase luni de închisoare federală. Bolton s-a declarat vinovat în iunie de o acuzație de păstrare ilegală a informațiilor clasificate, despre care sursele afirmă că era legată de pregătirea unei memoriuri.",
    "whyItMatters": null,
-   "location": null
+   "location": "Statele Unite"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, câștigătorul alegerilor din Venezuela, se întoarce din exil în Spania",
-   "summary": "González, ambasadorul pensionat recunoscut pe scară largă ca fiind câștigătorul ultimei alegeri prezidențiale din Venezuela, s-a întors din exil joi, la mai bine de doi ani după ce a părăsit țara pentru a evita arestarea.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Liderul opoziției din Venezuela, Edmundo González, se întoarce din exil",
+   "summary": "Edmundo González, recunoscut ca câștigătorul alegerilor prezidențiale din Venezuela din 2024, s-a întors în Venezuela din exilul din Spania. A părăsit țara cu doi ani mai devreme, după ce autoritățile venezuelene au afirmat că Nicolás Maduro era câștigător și au emis un mandat de arestare pe numele său. González a fost întâmpinat de susținători la sosirea sa.",
+   "whyItMatters": "Întoarcerea sa urmează celei ale aliatei sale, María Corina Machado.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot la pragul unei noi guvernări israeliene după ce tentativa de torpilare a dat rezultatul invers",
-   "summary": "Gadi Eisenkot a revenit pe drumul cel bun joi în încercarea sa de a-l răsturna din funcție pe prim-ministrul israelian Benjamin Netanyahu, după ce un grup de parlamentari aliați s-au rupt de respingerea liderului lor de partid privind formarea unei coaliții care depinde de principalele facțiuni arabe din Israel.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "Economia SUA pierde 6.000 de locuri de muncă în noiembrie, sub așteptări",
+   "summary": "Datele guvernamentale publicate vineri au arătat că Statele Unite au pierdut 6.000 de locuri de muncă în noiembrie, rata șomajului scăzând la 4,0 la sută. Economiștii anticipaseră o creștere a numărului de locuri de muncă între 86.000 și 90.000 pentru luna respectivă.",
+   "whyItMatters": "Raportul apare în contextul în care factorii de decizie ai Rezervei Federale se pregătesc pentru o ședință cheie privind stabilirea ratelor, săptămâna viitoare.",
+   "location": "Statele Unite"
   },
-  "c52c8017770f": {
-   "title": "Comandantul Marinei printre cei 4 ofițeri sirieni uciși într-un atac al houthiilor în Arabia Saudită, spun oficialii",
-   "summary": "Patru ofițeri militari sirieni, inclusiv comandantul marinei, au fost uciși joi într-un atac al houthiilor asupra unei baze militare saudite.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "adfa7552cfe6": {
-   "title": "Mii de persoane dispărute după ce dezastrul inundațiilor din Nepal a fost declarat deces",
-   "summary": "Anunțul autorităților nepaleze ridică numărul deceselor din catastrofa din august la peste 5.000. Nepalul a declarat decedați mii de oameni care au dispărut în timpul inundațiilor catastrofale din august, ridicând astfel numărul deceselor dintr-una dintre cele mai grave dezastre naturale care au lovit țara din Himalaya la peste 5.000. Pentru…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Vicepreședintele Filipinelor depune mărturie în procesul de destituire, sub acuzația că deține averi neexplicate",
-   "summary": "Vicepreședinta Filipinelor, Sara Duterte, a urcat pe banca martorilor în procesul ei de destituire.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "Ce știm despre tragedia barcii cu migranți din Senegal",
-   "summary": "Se teme că peste 100 de persoane au murit după ce o barcă supraaglomerată care transporta migranți din Senegal s-a răsturnat.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Un judecător american permite Centrului Kennedy să se închidă pentru renovare timp de doi ani",
+   "summary": "Un judecător federal din Washington a permis Centrului John F. Kennedy pentru Arte Spectacolului să închidă clădirea sa principală pentru o renovare de doi ani. Decizia a venit după ce președintele Donald Trump a insistat pentru închidere, ca parte a eforturilor de a transforma capitala națiunii.",
+   "whyItMatters": "Renovarea face parte din eforturile președintelui Trump de a lăsa o amprentă arhitecturală durabilă asupra capitalei națiunii.",
+   "location": "Statele Unite"
   }
  }
 }

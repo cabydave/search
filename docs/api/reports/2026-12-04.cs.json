@@ -2,61 +2,67 @@
  "schemaVersion": 1,
  "language": "cs",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Mezi globální události tohoto dne patří politické manévrování v Izraeli a diplomatické napětí zahrnující Rusko, Spojené království a Francii. Mezi další významné zprávy patří, že americká ekonomika vykázala slabší než očekávaný růst zaměstnanosti, zatímco soudní řízení bylo ukončeno ve věci bývalého poradce pro národní bezpečnost.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 mrtvých po požáru v ruském výzkumném centru pro jaderné zbraně",
-   "summary": "Pět zaměstnanců ruského výzkumného centra pro jaderné zbraně zahynulo poté, co výbušná nálož ve výrobním zařízení na konvenční munici spontánně explodovala a vyvolala požár, uvedli v pátek úředníci. K incidentu došlo ve čtvrtek večer v Ruském federálním jaderném centru v Sarově, 400 km…",
-   "whyItMatters": null,
+   "title": "Pět mrtvých při požáru v ruském výzkumném centru jaderných zbraní v Sarovu",
+   "summary": "Při incidentu v Ruském federálním jaderném centru v Sarovu, které vyvíjí jaderné a konvenční zbraně, zahynulo pět lidí. Úředníci uvedli, že při události došlo k samovolnému výbuchu prachové nálože v závodě na výrobu konvenční munice, což způsobilo požár.",
+   "whyItMatters": "Toto zařízení je uzavřené město, které je ústředním bodem ruského programu jaderných zbraní.",
+   "location": "Rusko"
+  },
+  "0544be86a363": {
+   "title": "Generální ředitel Nvidie Jensen Huang vypovídá před Senátem o dodavatelském řetězci čipů a obviněních",
+   "summary": "Generální ředitel Nvidia Jensen Huang vypovídal před výbory amerického Senátu ohledně zpráv o tom, že omezené čipy pro umělou inteligenci se dostávají do Číny prostřednictvím „úniků“ v dodavatelském řetězci. Během slyšení se senátoři Huang zeptali na tyto bezpečnostní nedostatky a na jeho vztah s podezřelou osobou čínských zpravodajských služeb. Prezident Donald Trump se také vyjádřil k tomuto důkladnému výslechu Huang.",
+   "whyItMatters": "Svědectví se zabývalo otázkami národní bezpečnosti týkajícími se toku omezených technologií do Číny.",
+   "location": "Spojené státy"
+  },
+  "2e7de556b3ae": {
+   "title": "Rusko se střetává s Británií a Francií kvůli údajnému přepisu telefonního hovoru",
+   "summary": "Rusko zareagovalo na údajný přepis telefonního hovoru mezi britským premiérem Andym Burnhamem a francouzským prezidentem Emmanuelem Macronem. Jak Spojené království, tak Francie tento přepis označily za falešný, což vedlo k diplomatickým krokům, včetně toho, že Francie předvolala vysoce postaveného ruského diplomata do Paříže a Rusko předvolalo britského a francouzského velvyslance do Moskvy.",
+   "whyItMatters": "Transkrip údajně měl ukazovat, že vůdci Francie a Británie chtějí válku na Ukrajině protahovat po celá léta.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Rusko, Spojené království a Francie si vyměňují jízlivosti, svolání kvůli údajnému přepisu hovoru",
-   "summary": "Diplomatický spor s Ruskem ohledně přepisu hovoru se v pátek vyhrotil, britský velvyslanec v Moskvě uvedl, že jde o „faleš“, zatímco Francie předvolala vysokého ruského diplomata do Paříže na protest proti moskevským stížnostem. Rusko tvrdí, že je přesvědčeno, že přepis údajného telefonního hovoru ze 16. října…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot usiluje o sestavení izraelské vlády bez Netanjahua",
+   "summary": "Gadi Eisenkot, vůdce strany Jašar, se snaží v Izraeli sestavit vládu před nedělní lhůtou. Eisenkot uzavřel dohody s arabskými a ultraortodoxními stranami a někteří poslanci se odtrhli od Bennettovy strany Společně, aby podpořili jeho snahu sesadit premiéra Benjamina Netanjahua.",
+   "whyItMatters": "Vytvoření nové vlády bez Netanjahua je ústředním politickým vývojem v Izraeli.",
+   "location": "Izrael"
   },
-  "40f255c5172f": {
-   "title": "Bývalý manžel a bývalí tchán s tchyní hongkongské společenské celebritky Abby Choi uznáni vinnými z vraždy",
-   "summary": "Porota v Hongkongu shledala bývalého manžela a bývalé tchánovce hongkongské společenské osobnosti Abby Choi vinnými z vraždy.",
-   "whyItMatters": null,
-   "location": null
+  "45dac8b473ed": {
+   "title": "Francie vrací ostatky šesti domorodých lidí z „lidské zoo“ v Paříži z 19. století",
+   "summary": "Francie vrátila ostatky šesti domorodých lidí, kteří zemřeli, když byli vystaveni v „lidské zoo“ v Paříži v 19. století, do Francouzské Guyany. Ostatky byly po dobu 134 let uloženy ve sklepích muzea. Prezident Emmanuel Macron označil předání za „akt pravdy“ nebo „akt spravedlnosti“.",
+   "whyItMatters": "Potomci těchto jedinců požádali francouzský stát o formální omluvu.",
+   "location": "Francie"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang tvrdí, že čipy pro umělou inteligenci byly pašovány do Číny během bolestivého slyšení v Senátu",
-   "summary": "Šéf Nvidie čelil intenzivnímu výslechu ze strany amerických zákonodárců kvůli pašování čipů pro umělou inteligenci, svému poměru s údajnou čínskou špionkou a obavám o národní bezpečnost.",
+  "8015c130af54": {
+   "title": "Letadla shazují letáky nad Havanou s výzvou k volným volbám",
+   "summary": "Dvě malá letadla shodila letáky nad Havanou na Kubě s výzvou k volným volbám a právům, jako je svoboda projevu. Kubánský prezident Miguel Díaz-Canal označil tento incident za eskalující agresi a protivládní provokaci. Úřady také odsoudily porušení vzdušného prostoru ostrova poté, co kubánský vojenský letoun letěl nízko nad hlavami.",
+   "whyItMatters": "Někteří vnímali tuto událost jako zpochybňování komunistické vlády a potenciální eskalaci napětí mezi Havanou a Washingtonem.",
+   "location": "Kuba"
+  },
+  "9635033daf49": {
+   "title": "John Bolton odsouzen k šesti měsícům za nevhodné nakládání se tajnými informacemi",
+   "summary": "John Bolton, bývalý poradce Donalda Trumpa pro národní bezpečnost, byl odsouzen k šesti měsícům ve federálním vězení. Bolton se v červnu přiznal k obvinění z nezákonného uchovávání utajovaných informací, které podle zdrojů souviselo s přípravou pamětí.",
    "whyItMatters": null,
-   "location": null
+   "location": "Spojené státy"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, vítěz voleb ve Venezuele, se vrací z exilu ve Španělsku",
-   "summary": "González, penzionovaný velvyslanec, který je široce uznáván jako vítěz posledních prezidentských voleb ve Venezuele, se ve čtvrtek vrátil z exilu, více než dva roky poté, co opustil zemi, aby se vyhnul zatčení.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Venezuelský vůdce opozice Edmundo González se vrací z exilu",
+   "summary": "Edmundo González, uznán jako vítěz venezuelských prezidentských voleb v roce 2024, se vrátil do Venezuely z exilu ve Španělsku. Zemi opustil o dva roky dříve poté, co venezuelské úřady prohlásily Nicolása Madura za vítěze a vydaly na něj zatykač. Po svém příjezdu ho přivítali jeho podporovatelé.",
+   "whyItMatters": "Jeho návrat přichází po návratu jeho spojenkyně Maríe Coriny Machado.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot na prahu nové izraelské vlády poté, co se pokus o torpédování obrátil proti němu",
-   "summary": "Gadi Eisenkot se ve čtvrtek znovu vrátil na správnou kolej ve svém úsilí sesadit izraelského premiéra Benjamina Netanjahua poté, co skupina spojeneckých poslanců se odtrhla od odmítnutí svého stranického vůdce vytvořit koalici, která je závislá na hlavních arabských frakcích v Izraeli.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "Americká ekonomika v listopadu ztratila 6 000 pracovních míst, nedosáhla očekávání",
+   "summary": "V pátek zveřejněná vládní data ukázala, že Spojené státy v listopadu ztratily 6 000 pracovních míst a míra nezaměstnanosti klesla na 4,0 procenta. Ekonomové očekávali za tento měsíc nárůst počtu pracovních míst o 86 000 až 90 000.",
+   "whyItMatters": "Zpráva přichází v době, kdy se činitelé Federálního rezervního systému připravují na klíčové zasedání o stanovení sazeb příští týden.",
+   "location": "Spojené státy"
   },
-  "adfa7552cfe6": {
-   "title": "Tisíce pohřešovaných od vyhlášení úmrtí v důsledku povodňové katastrofy v Nepálu",
-   "summary": "Oznámení nepálských úřadů zvyšuje počet obětí srpnové katastrofy na více než 5 000. Nepál prohlásil za mrtvé tisíce lidí, kteří během katastrofálních povodní v srpnu zmizeli, čímž se počet obětí jedné z nejhorších přírodních katastrof, které postihly tuto himálajskou zemi, zvýšil na více než 5 000. Pro…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Filipínský viceprezident vypovídá v procesu o impeachmentu kvůli obvinění z nevysvětlitelného majetku",
-   "summary": "Filipínská viceprezidentka Sara Duterte usedla na lavici svědků ve svém procesu o impeachmentu.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "Co víme o tragédii se senegalskou migrantní lodí",
-   "summary": "Obává se, že zahynulo více než 100 lidí poté, co se přeplněná loď převážející migranty ze Senegalu potopila o břeh.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Americký soudce povolil Kennedy Center uzavřít na dvouletou rekonstrukci",
+   "summary": "Federální soudce ve Washingtonu povolil Centru Johna F. Kennedyho pro výkonná umění uzavřít svou hlavní budovu na dvouletou rekonstrukci. Rozhodnutí přišlo poté, co prezident Donald Trump prosazoval uzavření jako součást snah o transformaci hlavního města země.",
+   "whyItMatters": "Renovace je součástí snah prezidenta Trumpa zanechat trvalou architektonickou stopu v hlavním městě národa.",
+   "location": "Spojené státy"
   }
  }
 }

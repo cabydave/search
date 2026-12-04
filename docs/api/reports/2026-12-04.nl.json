@@ -2,61 +2,67 @@
  "schemaVersion": 1,
  "language": "nl",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Wereldwijde gebeurtenissen vandaag omvatten politiek manoeuvreren in Israël en diplomatieke spanningen tussen Rusland, het Verenigd Koninkrijk en Frankrijk. In ander belangrijk nieuws liet de Amerikaanse economie zwakkere dan verwachte banengroei zien, terwijl de rechtszaak tegen een voormalige nationale veiligheidsadviseur is afgerond.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 doden na brand bij Russisch onderzoekscentrum voor kernwapens",
-   "summary": "Vijf medewerkers van een Russisch onderzoeksinstituut voor kernwapens zijn om het leven gekomen nadat een poederlading in een productiefaciliteit voor conventionele munitie spontaan was ontploft en brand had veroorzaakt, zeiden functionarissen vrijdag. Het incident, dat donderdagavond plaatsvond bij het Russische Federale Kerncentrum in Sarov, 400 km…",
-   "whyItMatters": null,
+   "title": "Vijf doden bij brand in Russisch onderzoekscentrum voor kernwapens in Sarov",
+   "summary": "Vijf mensen zijn om het leven gekomen bij een incident in het Russische Federale Kerncentrum in Sarov, dat kern- en conventionele wapens ontwikkelt. Functionarissen verklaarden dat het voorval betrekking had op een poederlading in een productiefaciliteit voor conventionele munitie die spontaan ontplofte en brand veroorzaakte.",
+   "whyItMatters": "De faciliteit is een afgesloten stad die centraal staat in het nucleaire wapenprogramma van Rusland.",
+   "location": "Rusland"
+  },
+  "0544be86a363": {
+   "title": "Nvidia-CEO Jensen Huang getuigt voor de Senaat over de chiptoeleveringsketen en beschuldigingen",
+   "summary": "Nvidia-ceo Jensen Huang getuigde voor commissies van de Amerikaanse Senaat over berichten dat beperkte AI-chips China bereiken via 'lekken' in de toeleveringsketen. Tijdens de hoorzitting ondervroegen senatoren Huang over deze veiligheidsmislukkingen en zijn relatie met een vermoedelijk Chinees inlichtingenpersoneelslid. President Donald Trump reageerde ook op de ondervraging van Huang.",
+   "whyItMatters": "Het getuigenis ging over zorgen rond de nationale veiligheid met betrekking tot de stroom van beperkte technologie naar China.",
+   "location": "Verenigde Staten"
+  },
+  "2e7de556b3ae": {
+   "title": "Rusland in conflict met VK en Frankrijk over vermeende transcriptie van telefoongesprek",
+   "summary": "Rusland heeft gereageerd op een vermeende transcriptie van een telefoongesprek tussen de Britse premier Andy Burnham en de Franse president Emmanuel Macron. Zowel het Verenigd Koninkrijk als Frankrijk hebben de transcriptie als nep bestempeld, wat tot diplomatieke acties heeft geleid, waaronder het oproepen van een hoge Russische diplomaat in Parijs door Frankrijk en het oproepen van de Britse en Franse ambassadeurs in Moskou door Rusland.",
+   "whyItMatters": "Het transcript zou naar verluidt aantonen dat de leiders van Frankrijk en Groot-Brittannië de oorlog in Oekraïne jarenlang wilden voortzetten.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Rusland, het Verenigd Koninkrijk en Frankrijk wisselen scherpe opmerkingen uit, oproepen naar aanleiding van vermeende gespreksopname",
-   "summary": "Een diplomatiek geschil met Rusland over een transcript van een telefoongesprek escaleerde vrijdag, waarbij de Britse ambassadeur in Moskou zei dat het een “vervalsing” was, terwijl Frankrijk een hoge Russische diplomaat naar Parijs ontbood om te protesteren tegen de klachten van Moskou. Rusland zegt ervan overtuigd te zijn dat het transcript van een vermeend telefoongesprek op 16 oktober…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot streeft ernaar een Israëlische regering te vormen zonder Netanyahu",
+   "summary": "Gadi Eisenkot, leider van de Yashar-partij, probeert vóór een deadline op zondag een regering in Israël te vormen. Eisenkot heeft deals gesloten met Arabische en ultra-orthodoxe partijen, en sommige parlementsleden hebben zich losgemaakt van de Together-partij van Naftali Bennett om zijn poging te steunen om premier Benjamin Netanyahu af te zetten.",
+   "whyItMatters": "De vorming van een nieuwe regering zonder Netanyahu is de centrale politieke ontwikkeling in Israël.",
+   "location": "Israël"
   },
-  "40f255c5172f": {
-   "title": "Ex-man en voormalige schoonfamilieleden van de Hongkongse societyvrouw Abby Choi schuldig bevonden aan moord",
-   "summary": "Een jury in Hongkong heeft de ex-man en voormalige schoonfamilieleden van de Hongkongse societyvrouw Abby Choi schuldig bevonden aan moord.",
-   "whyItMatters": null,
-   "location": null
+  "45dac8b473ed": {
+   "title": "Frankrijk geeft resten terug van zes inheemse mensen uit de 'mensenzoo' van Parijs in de 19e eeuw",
+   "summary": "Frankrijk heeft de resten van zes inheemse mensen die zijn overleden terwijl ze tentoongesteld waren in een \"mensenzoo\" in Parijs in de 19e eeuw, teruggegeven aan Frans-Guyana. De resten werden 134 jaar lang bewaard in museumkluisjes. President Emmanuel Macron noemde de overdracht een \"daad van waarheid\" of een \"daad van rechtvaardigheid\".",
+   "whyItMatters": "De nakomelingen van de betrokken personen hebben een formele verontschuldiging van de Franse staat gevraagd.",
+   "location": "Frankrijk"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang zegt dat AI-chips smokkeld werden naar China tijdens een verhitte hoorzitting in de Senaat",
-   "summary": "De baas van Nvidia werd zwaar onder vuur genomen door Amerikaanse wetgevers vanwege smokkel van AI-chips, zijn affaire met een vermeende Chinese spion en zorgen over de nationale veiligheid.",
+  "8015c130af54": {
+   "title": "Vliegtuigen strooien pamfletten boven Havana uit met oproep tot vrije verkiezingen",
+   "summary": "Twee kleine vliegtuigen wierpen pamfletten over Havana, Cuba, waarin werd opgeroepen tot vrije verkiezingen en rechten zoals vrijheid van meningsuiting. De Cubaanse president Miguel Diaz-Canal noemde het incident escalerende agressie en een anti-regeringsprovocatie. De autoriteiten veroordeelden ook een schending van de luchtruim van het eiland, nadat een Cubaans militair vliegtuig laag over het gebied was gevlogen.",
+   "whyItMatters": "Het evenement werd door sommigen gezien als een uitdaging van het communistische bewind en mogelijk als een escalatie van de spanningen tussen Havana en Washington.",
+   "location": "Cuba"
+  },
+  "9635033daf49": {
+   "title": "John Bolton veroordeeld tot zes maanden wegens verkeerd omgaan met vertrouwelijke informatie",
+   "summary": "John Bolton, voormalig nationaal veiligheidsadviseur van Donald Trump, is veroordeeld tot zes maanden federale gevangenisstraf. Bolton bekende zich in juni schuldig aan het illegaal bewaren van vertrouwelijke informatie, wat volgens bronnen verband hield met de voorbereiding van een memoires.",
    "whyItMatters": null,
-   "location": null
+   "location": "Verenigde Staten"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, de verkiezingswinnaar van Venezuela, keert terug uit ballingschap in Spanje",
-   "summary": "González, de gepensioneerde ambassadeur die algemeen wordt erkend als winnaar van de laatste presidentsverkiezingen in Venezuela, keerde donderdag terug uit ballingschap, meer dan twee jaar nadat hij het land had verlaten om arrestatie te vermijden.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Venezolaanse oppositieleider Edmundo González keert terug uit ballingschap",
+   "summary": "Edmundo González, erkend als winnaar van de Venezolaanse presidentsverkiezingen van 2024, keerde terug naar Venezuela uit ballingschap in Spanje. Hij verliet het land twee jaar eerder nadat de Venezolaanse autoriteiten hadden verklaard dat Nicolás Maduro de winnaar was en een arrestatiebevel tegen hem hadden uitgevaardigd. Bij zijn aankomst werd González door aanhangers verwelkomd.",
+   "whyItMatters": "Zijn terugkeer volgt op die van zijn bondgenote María Corina Machado.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot op het punt van een nieuwe Israëlische regering na mislukte torpedo-poging",
-   "summary": "Gadi Eisenkot kwam donderdag weer op koers in zijn poging Israëlische premier Benjamin Netanyahu af te zetten, nadat een groep alliantieparlementariërs zich had afgekeerd van de weigering van hun partijleider om een coalitie te vormen die afhankelijk is van de belangrijkste Arabische facties in Israël.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "Amerikaanse economie verliest in november 6.000 banen, mist verwachtingen",
+   "summary": "Regeringsgegevens die vrijdag werden vrijgegeven, lieten zien dat de Verenigde Staten in november 6.000 banen verloren, terwijl het werkloosheidspercentage daalde naar 4,0 procent. Economen hadden voor de maand een toename van het aantal banen van 86.000 tot 90.000 verwacht.",
+   "whyItMatters": "Het rapport komt op een moment dat beleidsmakers van de Federal Reserve zich voorbereiden op een belangrijke vergadering over het vaststellen van rentetarieven volgende week.",
+   "location": "Verenigde Staten"
   },
-  "adfa7552cfe6": {
-   "title": "Duizenden vermist sinds overstromingsramp in Nepal als dood verklaard",
-   "summary": "Aankondiging van de Nepalese autoriteiten brengt dodental door augustusramp op meer dan 5.000\nNepal heeft duizenden mensen dood verklaard die tijdens de catastrofale overstromingen in augustus vermist raakten, waardoor het dodental van een van de ergste natuurrampen die het Himalayaland hebben getroffen op meer dan 5.000 komt. Voor…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Filipijnse vicepresident getuigt in afzettingsproces wegens beschuldiging van onverklaarbaar vermogen",
-   "summary": "De Filipijnse vicepresident Sara Duterte heeft de getuigenbank betreden in haar afzettingsproces.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "Wat we weten over de tragedie met het migrantenschip uit Senegal",
-   "summary": "Naar verluidt zijn meer dan 100 mensen om het leven gekomen nadat een overvol bootje met migranten uit Senegal op de grond is gelopen.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Amerikaanse rechter staat Kennedy Center toe om twee jaar te sluiten voor renovatie",
+   "summary": "Een federale rechter in Washington heeft het John F. Kennedy Centre for the Performing Arts toegestaan zijn hoofdgebouw te sluiten voor een renovatie van twee jaar. De beslissing kwam nadat president Donald Trump had aangedrongen op de sluiting als onderdeel van de inspanningen om de hoofdstad van het land te transformeren.",
+   "whyItMatters": "De renovatie maakt deel uit van de inspanningen van president Trump om een blijvende architectonische stempel op de hoofdstad van het land achter te laten.",
+   "location": "Verenigde Staten"
   }
  }
 }

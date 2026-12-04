@@ -2,61 +2,61 @@
  "schemaVersion": 1,
  "language": "es",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Los acontecimientos mundiales de hoy incluyen maniobras políticas en Israel y tensiones diplomáticas que involucran a Rusia, el Reino Unido y Francia. En otras noticias relevantes, la economía estadounidense mostró un crecimiento del empleo más débil de lo esperado, mientras que concluyeron los procedimientos judiciales contra un exasesor de seguridad nacional.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 muertos tras un incendio en el centro ruso de investigación de armas nucleares",
-   "summary": "Cinco empleados de un centro ruso de investigación de armas nucleares murieron tras la detonación espontánea de una carga de polvo en una instalación de fabricación de munición convencional, lo que provocó un incendio, informaron funcionarios el viernes. El incidente, ocurrido el jueves por la noche en el Centro Federal Nuclear de Rusia en Sarov, a 400 km…",
-   "whyItMatters": null,
+   "title": "Cinco muertos en un incendio en el centro ruso de investigación de armas nucleares de Sarov",
+   "summary": "Cinco personas murieron en un incidente en el Centro Nuclear Federal de Rusia en Sarov, que desarrolla armas nucleares y convencionales. Las autoridades indicaron que el suceso involucró una carga de polvo en una instalación de fabricación de munición convencional que detonó espontáneamente y provocó un incendio.",
+   "whyItMatters": "La instalación es una ciudad cerrada que ocupa un lugar central en el programa de armas nucleares de Rusia.",
+   "location": "Rusia"
+  },
+  "0544be86a363": {
+   "title": "El director ejecutivo de Nvidia, Jensen Huang, declara ante el Senado sobre la cadena de suministro de chips y las acusaciones",
+   "summary": "El director ejecutivo de Nvidia, Jensen Huang, declaró ante comités del Senado de EE. UU. en relación con informes sobre chips de IA restringidos que llegan a China mediante \"filtraciones\" en la cadena de suministro. Durante la audiencia, los senadores cuestionaron a Huang sobre estas fallas de seguridad y su relación con un presunto agente de inteligencia chino. El presidente Donald Trump también comentó el interrogatorio a Huang.",
+   "whyItMatters": "El testimonio abordó preocupaciones de seguridad nacional en relación con el flujo de tecnología restringida hacia China.",
+   "location": "Estados Unidos"
+  },
+  "2e7de556b3ae": {
+   "title": "Rusia se enfrenta a Reino Unido y Francia por la supuesta transcripción de una llamada telefónica",
+   "summary": "Rusia ha reaccionado ante una supuesta transcripción de una llamada telefónica entre el primer ministro del Reino Unido, Andy Burnham, y el presidente de Francia, Emmanuel Macron. Tanto el Reino Unido como Francia han desestimado la transcripción como falsa, lo que ha dado lugar a acciones diplomáticas, incluida la convocatoria por parte de Francia de un alto diplomático ruso en París y la convocatoria por parte de Rusia de los embajadores del Reino Unido y de Francia en Moscú.",
+   "whyItMatters": "Se suponía que la transcripción indicaba que los líderes de Francia y el Reino Unido querían prolongar la guerra en Ucrania durante años.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Rusia, el Reino Unido y Francia se lanzan pullas y se citan por un presunto transcripción de llamada",
-   "summary": "Una disputa diplomática con Rusia por una transcripción de una llamada se intensificó el viernes, cuando el embajador británico en Moscú afirmó que era un \"falso\", mientras Francia convocó a un alto diplomático ruso en París para protestar contra las quejas de Moscú. Rusia afirma estar convencida de que la transcripción de una presunta llamada telefónica del 16 de octubre…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot busca formar el Gobierno israelí sin Netanyahu",
+   "summary": "Gadi Eisenkot, líder del partido Yashar, intenta formar un gobierno en Israel antes de un plazo que vence el domingo. Eisenkot ha cerrado acuerdos con partidos árabes y ultraortodoxos, y algunos parlamentarios se han separado del partido Unidos de Naftali Bennett para apoyar su intento de derrocar al primer ministro Benjamin Netanyahu.",
+   "whyItMatters": "La formación de un nuevo gobierno sin Netanyahu es el desarrollo político central en Israel.",
+   "location": "Israel"
   },
-  "40f255c5172f": {
-   "title": "Exmarido y antiguos suegros de la socialité de Hong Kong Abby Choi, declarados culpables de asesinato",
-   "summary": "Un jurado de Hong Kong ha declarado culpables de asesinato al exmarido y a los antiguos suegros de la socialité de Hong Kong Abby Choi.",
-   "whyItMatters": null,
-   "location": null
+  "8015c130af54": {
+   "title": "Aviones lanzan folletos sobre La Habana llamando a elecciones libres",
+   "summary": "Dos aviones pequeños lanzaron folletos sobre La Habana, Cuba, exigiendo elecciones libres y derechos como la libertad de expresión. El presidente cubano, Miguel Díaz-Canel, calificó el incidente como una agresión en aumento y una provocación contra el Gobierno. Las autoridades también condenaron una violación del espacio aéreo de la isla tras el vuelo a baja altura sobre ella de un avión militar cubano.",
+   "whyItMatters": "Algunos consideraron que el evento suponía un desafío al régimen comunista y podía intensificar las tensiones entre La Habana y Washington.",
+   "location": "Cuba"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang afirma que los chips de IA fueron introducidos de contrabando en China en una dolorosa audiencia del Senado",
-   "summary": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de legisladores estadounidenses por el contrabando de chips de IA, su relación con una supuesta espía china y las preocupaciones sobre la seguridad nacional.",
+  "9635033daf49": {
+   "title": "Condenan a John Bolton a seis meses por mal manejo de información confidencial",
+   "summary": "John Bolton, exasesor de seguridad nacional de Donald Trump, fue condenado a seis meses de prisión federal. Bolton se declaró culpable en junio de un cargo por retener ilegalmente información clasificada, que fuentes indican que estaba relacionado con la preparación de unas memorias.",
    "whyItMatters": null,
-   "location": null
+   "location": "Estados Unidos"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, ganador de las elecciones en Venezuela, regresa del exilio en España",
-   "summary": "González, el embajador retirado ampliamente reconocido como ganador de las últimas elecciones presidenciales de Venezuela, regresó del exilio el jueves, más de dos años después de que abandonara el país para evitar ser detenido.",
-   "whyItMatters": null,
-   "location": null
+   "title": "El líder de la oposición venezolana, Edmundo González, regresa del exilio",
+   "summary": "Edmundo González, reconocido como ganador de las elecciones presidenciales de Venezuela de 2024, regresó a Venezuela desde el exilio en España. Abandonó el país dos años antes, después de que las autoridades venezolanas afirmaran que Nicolás Maduro era el ganador y emitieran una orden de arresto contra él. González fue recibido por sus seguidores a su llegada.",
+   "whyItMatters": "Su regreso se produce tras el de su aliada, María Corina Machado.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot al borde de un nuevo gobierno israelí tras el fracaso del intento de torpedo",
-   "summary": "Gadi Eisenkot volvió a encarrilarse el jueves en su intento de derrocar al primer ministro israelí, Benjamín Netanyahu, después de que un grupo de legisladores aliados rompiera con la postura de su líder partidario de rechazar la formación de una coalición que depende de las principales facciones árabes de Israel.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "La economía estadounidense pierde 6.000 empleos en noviembre y decepciona las expectativas",
+   "summary": "Los datos oficiales publicados el viernes mostraron que Estados Unidos perdió 6.000 empleos en noviembre, con la tasa de desempleo descendiendo al 4,0 por ciento. Los economistas habían previsto un crecimiento del empleo de entre 86.000 y 90.000 puestos para el mes.",
+   "whyItMatters": "El informe llega en un momento en que los responsables de política monetaria de la Reserva Federal se preparan para una reunión clave sobre fijación de tipos la próxima semana.",
+   "location": "Estados Unidos"
   },
-  "adfa7552cfe6": {
-   "title": "Miles desaparecidos desde que se declararon fallecidos a causa del desastre por inundaciones en Nepal",
-   "summary": "Anuncio de las autoridades nepalíes eleva a más de 5.000 el número de muertos por la catástrofe de agosto. Nepal ha declarado fallecidas a miles de personas que desaparecieron durante las catastróficas inundaciones de agosto, lo que eleva a más de 5.000 el número de muertos por uno de los peores desastres naturales que ha azotado al país del Himalaya. Para…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Vicepresidente filipino declara en juicio de destitución por acusación de tener riqueza inexplicable",
-   "summary": "La vicepresidenta filipina Sara Duterte ha subido al estrado de los testigos en su juicio político.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "Lo que sabemos sobre la tragedia del barco con migrantes de Senegal",
-   "summary": "Se teme que más de 100 personas hayan muerto tras encallar una embarcación abarrotada que transportaba migrantes desde Senegal.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Un juez estadounidense permite el cierre del Kennedy Center para su renovación durante dos años",
+   "summary": "Un juez federal de Washington permitió que el Centro John F. Kennedy de las Artes Escénicas cerrara su edificio principal para una renovación de dos años. La decisión se produjo después de que el presidente Donald Trump impulsara el cierre como parte de los esfuerzos por transformar la capital del país.",
+   "whyItMatters": "La renovación forma parte de los esfuerzos del presidente Trump por dejar una huella arquitectónica duradera en la capital de la nación.",
+   "location": "Estados Unidos"
   }
  }
 }

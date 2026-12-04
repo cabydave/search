@@ -2,67 +2,61 @@
  "schemaVersion": 1,
  "language": "pt-BR",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Os eventos globais de hoje incluem manobras políticas em Israel e tensões diplomáticas envolvendo Rússia, Reino Unido e França. Em outras notícias importantes, a economia dos EUA apresentou crescimento do emprego mais fraco do que o esperado, enquanto os procedimentos legais foram encerrados para um ex-assessor de segurança nacional.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 mortos após incêndio em centro russo de pesquisa de armas nucleares",
-   "summary": "Cinco funcionários de um centro russo de pesquisa em armas nucleares morreram após uma carga de pólvora em uma instalação de fabricação de munição convencional ter detonado espontaneamente e provocado um incêndio, disseram autoridades na sexta-feira. O incidente, ocorrido na noite de quinta-feira no Centro Federal Nuclear Russo em Sarov, a 400 km…",
-   "whyItMatters": null,
+   "title": "Cinco mortos em incêndio no centro de pesquisa de armas nucleares russo em Sarov",
+   "summary": "Cinco pessoas morreram em um incidente no Centro Nuclear Federal Russo em Sarov, que desenvolve armas nucleares e convencionais. Autoridades afirmaram que o evento envolveu uma carga de pólvora em uma instalação de fabricação de munição convencional que detonou espontaneamente e causou um incêndio.",
+   "whyItMatters": "A instalação é uma cidade fechada, central para o programa de armas nucleares da Rússia.",
+   "location": "Rússia"
+  },
+  "0544be86a363": {
+   "title": "CEO da Nvidia, Jensen Huang, Deprende perante o Senado sobre Cadeia de Suprimentos de Chips e Alegações",
+   "summary": "O CEO da Nvidia, Jensen Huang, testemunhou perante comitês do Senado dos EUA a respeito de relatos de chips de IA restritos chegando à China por meio de \"vazamentos\" na cadeia de suprimentos. Durante a audiência, os senadores questionaram Huang sobre essas falhas de segurança e seu relacionamento com um suposto agente da inteligência chinesa. O presidente Donald Trump também comentou sobre o interrogatório a Huang.",
+   "whyItMatters": "O testemunho abordou preocupações com a segurança nacional relacionadas ao fluxo de tecnologia restrita para a China.",
+   "location": "Estados Unidos"
+  },
+  "2e7de556b3ae": {
+   "title": "Rússia entra em conflito com Reino Unido e França por suposta transcrição de ligação telefônica",
+   "summary": "A Rússia reagiu a uma suposta transcrição de uma ligação telefônica entre o primeiro-ministro do Reino Unido, Andy Burnham, e o presidente da França, Emmanuel Macron. Tanto o Reino Unido quanto a França descartaram a transcrição como falsa, o que levou a ações diplomáticas, incluindo a convocação por parte da França de um alto diplomata russo em Paris e a convocação pela Rússia dos embaixadores do Reino Unido e da França em Moscou.",
+   "whyItMatters": "A transcrição supostamente indicava que os líderes da França e do Reino Unido queriam prolongar a guerra na Ucrânia por anos.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Rússia, Reino Unido e França trocam farpas, convocam por suposta transcrição de ligação",
-   "summary": "Uma disputa diplomática com a Rússia sobre uma transcrição de uma ligação se intensificou na sexta-feira, com o embaixador do Reino Unido em Moscou afirmando que era um “falso”, enquanto a França convocou um alto diplomata russo em Paris para protestar contra as reclamações de Moscou. A Rússia diz estar convencida de que a transcrição de uma suposta ligação telefônica de 16 de outubro…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot busca formar governo israelense sem Netanyahu",
+   "summary": "Gadi Eisenkot, líder do partido Yashar, está tentando formar um governo em Israel antes do prazo de domingo. Eisenkot fez acordos com partidos árabes e ultraortodoxos, e alguns parlamentares romperam com o partido Unidos, de Naftali Bennett, para apoiar sua tentativa de derrubar o primeiro-ministro Benjamin Netanyahu.",
+   "whyItMatters": "A formação de um novo governo sem Netanyahu é o principal desdobramento político em Israel.",
+   "location": "Israel"
   },
-  "40f255c5172f": {
-   "title": "Ex-marido e ex-sogros da socialite de Hong Kong Abby Choi foram considerados culpados de homicídio",
-   "summary": "Um júri de Hong Kong considerou o ex-marido e os ex-sogros da socialite de Hong Kong Abby Choi culpados de homicídio.",
-   "whyItMatters": null,
-   "location": null
+  "8015c130af54": {
+   "title": "Aviões lançam panfletos sobre Havana convocando eleições livres",
+   "summary": "Dois pequenos aviões lançaram panfletos sobre Havana, Cuba, pedindo eleições livres e direitos como a liberdade de expressão. O presidente cubano Miguel Diaz-Canal descreveu o incidente como uma agressão crescente e uma provocação contra o governo. As autoridades também condenaram uma violação do espaço aéreo da ilha após um jato militar cubano voar baixo sobre ela.",
+   "whyItMatters": "O evento foi visto por alguns como um desafio ao regime comunista e potencialmente capaz de intensificar as tensões entre Havana e Washington.",
+   "location": "Cuba"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em audiência conturbada no Senado",
-   "summary": "O chefe da Nvidia enfrentou um interrogatório intenso de legisladores dos EUA sobre contrabando de chips de IA, seu caso com uma suposta espiã chinesa e preocupações com a segurança nacional.",
+  "9635033daf49": {
+   "title": "John Bolton é condenado a seis meses por má gestão de informações confidenciais",
+   "summary": "John Bolton, ex-conselheiro de segurança nacional de Donald Trump, foi condenado a seis meses de prisão federal. Em junho, Bolton se declarou culpado por uma acusação de reter ilegalmente informações sigilosas, que, segundo fontes, estavam relacionadas à preparação de uma obra de memórias.",
    "whyItMatters": null,
-   "location": null
+   "location": "Estados Unidos"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, vencedor das eleições na Venezuela, retorna do exílio na Espanha",
-   "summary": "González, o embaixador aposentado amplamente reconhecido como vencedor da última eleição presidencial da Venezuela, retornou do exílio na quinta-feira, mais de dois anos depois de deixar o país para evitar prisão.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Líder da Oposição Venezuelana, Edmundo González, Retorna do Exílio",
+   "summary": "Edmundo González, reconhecido como vencedor da eleição presidencial venezuelana de 2024, retornou à Venezuela do exílio na Espanha. Ele deixou o país dois anos antes, após as autoridades venezuelanas declararem Nicolás Maduro como vencedor e emitirem um mandado de prisão contra ele. González foi recebido por apoiadores ao chegar.",
+   "whyItMatters": "Seu retorno ocorre após o de sua aliada, María Corina Machado.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot à beira de um novo governo israelense após tentativa de torpedo dar errado",
-   "summary": "Gadi Eisenkot voltou aos trilhos na quinta-feira em sua tentativa de derrubar o primeiro-ministro israelense, Benjamin Netanyahu, depois que um grupo de parlamentares aliados rompeu com a rejeição do líder de seu partido à formação de uma coalizão que depende das principais facções árabes de Israel.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "Economia dos EUA perde 6.000 empregos em novembro, abaixo das expectativas",
+   "summary": "Dados governamentais divulgados na sexta-feira mostraram que os Estados Unidos perderam 6.000 empregos em novembro, com a taxa de desemprego caindo para 4,0%. Economistas haviam previsto um crescimento de 86.000 a 90.000 vagas no mês.",
+   "whyItMatters": "O relatório surge enquanto os formuladores de políticas do Federal Reserve se preparam para uma reunião crucial de definição da taxa na próxima semana.",
+   "location": "Estados Unidos"
   },
-  "c52c8017770f": {
-   "title": "Comandante da Marinha está entre 4 oficiais sírios mortos em ataque dos houthis na Arábia Saudita, dizem autoridades",
-   "summary": "Quatro oficiais militares sírios, incluindo o comandante da marinha, foram mortos na quinta-feira em um ataque dos houthis contra uma base militar saudita.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "adfa7552cfe6": {
-   "title": "Milhares desaparecidos desde que o desastre das enchentes no Nepal foi declarado fatal",
-   "summary": "Anúncio das autoridades nepalesas eleva número de mortos da catástrofe de agosto para mais de 5.000. O Nepal declarou mortas milhares de pessoas que desapareceram durante as enchentes catastróficas em agosto, elevando o número de mortos em um dos piores desastres naturais a atingir o país do Himalaia para mais de 5.000. Para…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Vice-presidente filipino testemunha em julgamento de impeachment sob acusação de ter riqueza inexplicável",
-   "summary": "A vice-presidente das Filipinas, Sara Duterte, subiu ao banco das testemunhas em seu julgamento de impeachment.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "O que sabemos sobre a tragédia do barco de migrantes no Senegal",
-   "summary": "Acredita-se que mais de 100 pessoas tenham morrido após um barco superlotado que transportava migrantes do Senegal encalhar.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Juiz dos EUA permite que o Kennedy Center feche para reforma de dois anos",
+   "summary": "Um juiz federal em Washington autorizou o Centro John F. Kennedy de Artes Cênicas a fechar seu edifício principal para uma reforma de dois anos. A decisão veio após o presidente Donald Trump pressionar pelo fechamento como parte dos esforços para transformar a capital nacional.",
+   "whyItMatters": "A renovação faz parte dos esforços do presidente Trump para deixar uma marca arquitetônica duradoura na capital da nação.",
+   "location": "Estados Unidos"
   }
  }
 }

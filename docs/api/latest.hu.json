@@ -2,55 +2,61 @@
  "schemaVersion": 1,
  "language": "hu",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "A nap globális eseményei közé tartozik a politikai manőverezés Izraelben, valamint az Oroszországot, az Egyesült Királyságot és Franciaországot érintő diplomáciai feszültségek. További jelentős hír, hogy az amerikai gazdaság vártnál gyengébb munkahelynövekedést mutatott, miközben lezárultak egy korábbi nemzetbiztonsági tanácsadó elleni jogi eljárások.",
  "events": {
-  "570f3265eb80": {
-   "title": "Oroszország, az Egyesült Királyság és Franciaország éles szavakat cserélnek, idézést rendelnek el állítólagos híváslejegyzés miatt",
-   "summary": "A Oroszországgal folyó diplomáciai vita egy telefonhívás lejegyzése körüli ügyben pénteken fokozódott: Nagy-Britannia moszkvai nagykövete azt mondta, hogy „hamis”, míg Franciaország egy magas rangú orosz diplomatát idézett Párizsba, tiltakozva Moszkva panaszai ellen. Oroszország szerint meg van győződve arról, hogy a 2023. október 16-i állítólagos telefonhívás lejegyzése…",
-   "whyItMatters": null,
+  "b26369c4dfcd": {
+   "title": "Öt ember halt meg tűzvészben a szarovi orosz nukleáris fegyverek kutatóközpontjában",
+   "summary": "Öt ember halt meg egy eseményben a sarovi Oroszországi Szövetségi Nukleáris Központban, amely nukleáris és hagyományos fegyvereket fejleszt. Tisztviselők szerint az esemény során egy hagyományos lőszer gyártó létesítményében porrobbanás történt, amely önként robbant fel és tűz keletkezett.",
+   "whyItMatters": "A létesítmény egy zárt város, amely központi szerepet tölt be Oroszország nukleáris fegyver-programjában.",
+   "location": "Oroszország"
+  },
+  "0544be86a363": {
+   "title": "Az Nvidia vezérigazgatója, Jensen Huang tanúskodik a Szenátus előtt a chipellátási láncról és az állításokról",
+   "summary": "Az Nvidia vezérigazgatója, Jensen Huang tanúskodott az amerikai Szenátus bizottságai előtt a korlátozott MI-chipek ellátási láncbeli „szivárgások” útján Kínába jutásáról szóló jelentések kapcsán. A meghallgatáson a szenátorok Huangot kérdezték ezekről a biztonsági hiányosságokról, valamint egy gyanús kínai hírszerzési forrással fennálló kapcsolatáról. Donald Trump elnök is kommentálta Huang kihallgatását.",
+   "whyItMatters": "A vallomás a korlátozott technológia Kínába irányuló áramlásával kapcsolatos nemzeti biztonsági aggályokat tárgyalta.",
+   "location": "Egyesült Államok"
+  },
+  "2e7de556b3ae": {
+   "title": "Oroszország összetűzik az Egyesült Királysággal és Franciaországgal egy állítólagos telefonbeszélgetés leiratát illetően",
+   "summary": "Oroszország reagált az Egyesült Királyság miniszterelnöke, Andy Burnham és Franciaország elnöke, Emmanuel Macron között állítólagos telefonbeszélgetés leiratára. Mind az Egyesült Királyság, mind Franciaország hamisnak minősítette a leiratot, ami diplomáciai lépésekhez vezetett, többek között ahhoz, hogy Franciaország egy magas rangú orosz diplomatát idézett be Párizsba, Oroszország pedig az Egyesült Királyság és Franciaország nagyköveteit idézte be Moszkvába.",
+   "whyItMatters": "A lejegyzés állítólag azt akarta bemutatni, hogy Franciaország és Nagy-Britannia vezetői évekig hosszabbítanák meg az ukrajnai háborút.",
    "location": null
   },
-  "40f255c5172f": {
-   "title": "Hongkongi társasági hölgy, Abby Choi volt férje és korábbi családtagjai gyilkosságban bűnösnek találták",
-   "summary": "Egy hongkongi zsűri bűnösnek találta gyilkosságban Hongkongi társasági hölgy, Abby Choi volt férjét és korábbi sógornemeit.",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot arra törekszik, hogy Netanjahu nélkül alakítson izraeli kormányt",
+   "summary": "Gadi Eisenkot, a Jaszár párt vezetője arra törekszik, hogy vasárnapig kormányt alakítson Izraelben. Eisenkot megállapodásokat kötött arab és ultraortodox pártokkal, és néhány törvényhozó elszakadt Naftali Bennett Egységben pártjától, hogy támogassa azon törekvését, hogy leváltsa Benjamin Netanjahu miniszterelnököt.",
+   "whyItMatters": "Egy új kormány kialakulása Netanjahu nélkül Izrael központi politikai fejleménye.",
+   "location": "Izrael"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang szerint mesterséges intelligencia-chipeket csempésztettek Kínába egy heves szenátusi meghallgatáson",
-   "summary": "Az Nvidia vezetője intenzív kihallgatásnak tett szembe az amerikai törvényhozók részéről a mesterséges intelligencia-chipek csempészése, egy állítólagos kínai hírszerzővel folytatott kapcsolata és a nemzetbiztonsági aggodalmak miatt.",
+  "8015c130af54": {
+   "title": "Repülőgépek hirdetőlapokat dobnak Havanna felett, szabad választásokat sürgetve",
+   "summary": "Két kis repülőgép szórólapokat dobott le Havanna felett, Kubán, szabad választásokat és olyan jogokat követelve, mint a szólásszabadság. Kuba elnöke, Miguel Díaz-Canel az eseményt fokozódó agresszióként és kormányellenes provokációnak minősítette. A hatóságok elítélték a sziget légtérének megsértését is miután egy kubai hadijármű alacsonyan repült felettük.",
+   "whyItMatters": "Egyesek úgy értékelték, hogy az esemény kihívást jelentett a kommunista uralom számára, és potenciálisan fokozhatta a feszültséget Havanna és Washington között.",
+   "location": "Kuba"
+  },
+  "9635033daf49": {
+   "title": "John Bolton hat hónapos börtönbüntetést kapott titkosított információk helytelen kezelése miatt",
+   "summary": "John Bolton, Donald Trump korábbi nemzetbiztonsági tanácsadója hat hónapos szövetségi börtönbüntetésre ítélték. Bolton júniusban beismerő vallomást tett egy titkosított információ jogellenes megtartásával vádolt cselekménnyel kapcsolatban; források szerint ez a memoár írásához kapcsolódott.",
    "whyItMatters": null,
-   "location": null
+   "location": "Egyesült Államok"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, Venezuela választási győztese Spanyolországban töltött száműzetéséből visszatér",
-   "summary": "González, a nyugdíjas nagykövet, akit széles körben Venezuela utolsó elnökválasztásának győzteseként ismernek el, csütörtökön tért vissza az exilból, több mint két évvel azután, hogy elhagyta az országot, hogy elkerülje a letartóztatást.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Venezuela ellenzéki vezetője, Edmundo González visszatér a száműzetésből",
+   "summary": "Edmundo González, aki Venezuelában 2024-ben tartott elnökválasztás győzteseként ismerték el, Spanyolországban töltött száműzetésből visszatért Venezuelába. Két évvel korábban hagyta el az országot, miután a venezuelai hatóságok azt állították, Nicolás Maduro a győztes, és letartóztatási parancsot adtak ki ellene. Gonzálezt támogatói fogadták szeretettel érkezésekor.",
+   "whyItMatters": "Visszatérése szövetségese, María Corina Machado visszatérését követi.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot új izraeli kormány küszöbén áll a torpedókísérlet visszaütközése után",
-   "summary": "Gadi Eisenkot csütörtökön visszatért a helyes pályára abban a törekvésében, hogy lemozdítsa Izrael miniszterelnökét, Benjámin Netanjahut, miután egy csoport szövetséges törvényhozó szakított pártvezetőjüknek azzal a elutasításával, hogy koalíciót alakítsanak Izrael fő arab csoportosulatainak támogatására épülve.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "Az amerikai gazdaság novemberben 6000 munkahelyet veszített, nem teljesítette a várakozásokat",
+   "summary": "Az ötödik napon közzétett kormányzati adatok szerint az Egyesült Államok novemberben 6000 munkahelyet vesztett, a munkanélküliségi ráta pedig 4,0 százalékra csökkent. A közgazdászok a hónapra 86 000–90 000 munkahely-növekedést vártak.",
+   "whyItMatters": "A jelentés akkor lát napvilágot, amikor a Federal Reserve döntéshozói felkészülnek a jövő héten tartandó kulcsfontosságú kamatmeghatározó ülésre.",
+   "location": "Egyesült Államok"
   },
-  "adfa7552cfe6": {
-   "title": "Ezrek hiányoznak azóta, hogy a nepáli árvízkatasztrófát halottnak nyilvánították",
-   "summary": "A nepáli hatóságok közleménye miatt az augusztusi katasztrófa halálos áldozatainak száma meghaladta a 5000-et. Nepál ezerökre halottnak nyilvánította azokat, akik augusztusban a pusztító árvizek során eltűntek, így a himalájai országot sújtó egyik legrosszabb természeti katasztrófa halálos áldozatainak száma meghaladta a 5000-et. Mivel…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "A filippínó alelnök vallomást tesz az impeachment-perben arról, hogy magyarázat nélküli vagyonnal rendelkezik",
-   "summary": "A filippínó alelnök, Sara Duterte a megvádolási perében tanúszékre lépett.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "Amit a szénégali migránshajó-tragédiáról tudunk",
-   "summary": "Félnek attól, hogy több mint 100 ember halt meg miután egy túlzsúfolt, migránsokat szállító hajó parton maradt.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Az amerikai bíró engedélyezi, hogy a Kennedy Center két évre bezárjon felújítás miatt",
+   "summary": "Egy washingtoni szövetségi bíró engedélyezte, hogy a John F. Kennedy Színházi Művészetek Központja két éves felújítás céljából bezárja főépületét. A döntés akkor született, miután Donald Trump elnök a nemzeti főváros átalakítása érdekében tett erőfeszítések részeként sürgette a bezárást.",
+   "whyItMatters": "A felújítás része Trump elnöknek azon erőfeszítéseinek, hogy tartós építészeti nyomot hagyjon az ország fővárosában.",
+   "location": "Egyesült Államok"
   }
  }
 }

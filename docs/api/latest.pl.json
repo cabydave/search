@@ -2,67 +2,61 @@
  "schemaVersion": 1,
  "language": "pl",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Do globalnych wydarzeń tego dnia należą manewry polityczne w Izraelu oraz napięcia dyplomatyczne z udziałem Rosji, Wielkiej Brytanii i Francji. W innych istotnych wiadomościach gospodarka USA odnotowała wolniejszy niż oczekiwano wzrost zatrudnienia, natomiast postępowania sądowe zakończyły się w sprawie byłego doradcy ds. bezpieczeństwa narodowego.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 osób zginęło w pożarze w rosyjskim centrum badań nad bronią jądrową",
-   "summary": "Pięciu pracowników rosyjskiego ośrodka badawczego broni jądrowej zginęło po tym, jak ładunek prochowy w zakładzie produkcyjnym amunicji konwencjonalnej samorzutnie wybuchł i wywołał pożar – poinformowali w piątek urzędnicy. Do zdarzenia doszło w czwartek wieczorem w Rosyjskim Federalnym Centrum Jądrowym w Sarowie, 400 km…",
-   "whyItMatters": null,
+   "title": "Pięć osób zginęło w pożarze w rosyjskim centrum badań nad bronią jądrową w Sarowie",
+   "summary": "Pięć osób zginęło w incydencie w Rosyjskim Federalnym Centrum Jądrowym w Sarowie, które opracowuje broń jądrową i konwencjonalną. Urzędnicy poinformowali, że do zdarzenia doszło w wyniku eksplozji ładunku prochowego w zakładzie produkcyjnym amunicji konwencjonalnej, który samorzutnie wybuchł i spowodował pożar.",
+   "whyItMatters": "Obiekt jest zamkniętym miastem stanowiącym kluczowy element rosyjskiego programu broni jądrowej.",
+   "location": "Rosja"
+  },
+  "0544be86a363": {
+   "title": "Dyrektor generalny Nvidii Jensen Huang zeznaje przed Senatem w sprawie łańcucha dostaw chipów i zarzutów",
+   "summary": "Dyrektor generalny Nvidia Jensen Huang zeznawał przed komisjami Senatu USA w sprawie doniesień o tym, że ograniczone chipy AI trafiają do Chin poprzez „wycieki” w łańcuchu dostaw. Podczas wysłuchania senatorzy pytali Huanga o te luki w bezpieczeństwie oraz o jego relacje z podejrzanym chińskim agentem wywiadowczym. Prezydent Donald Trump również skomentował przesłuchanie Huanga.",
+   "whyItMatters": "Zeznania dotyczyły kwestii bezpieczeństwa narodowego związanych z przepływem ograniczonej technologii do Chin.",
+   "location": "Stany Zjednoczone"
+  },
+  "2e7de556b3ae": {
+   "title": "Rosja w sporze z Wielką Brytanią i Francją o rzekomy zapis rozmowy telefonicznej",
+   "summary": "Rosja zareagowała na rzekomy zapis rozmowy telefonicznej między premierem Wielkiej Brytanii Andy'm Burnhamem a prezydentem Francji Emmanuelem Macronem. Zarówno Wielka Brytania, jak i Francja odrzuciły ten zapis jako sfałszowany, co doprowadziło do działań dyplomatycznych, w tym do wezwania przez Francję wysokiego rangą rosyjskiego dyplomaty do Paryża oraz do wezwania przez Rosję ambasadorów Wielkiej Brytanii i Francji do Moskwy.",
+   "whyItMatters": "Transkrypt rzekomo miał pokazywać, że przywódcy Francji i Wielkiej Brytanii chcą przedłużyć wojnę na Ukrainie przez lata.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Rosja, Wielka Brytania i Francja wymieniają się zjadliwościami, wzywają do udzielenia wyjaśnień w sprawie rzekomego zapisu rozmowy",
-   "summary": "Spór dyplomatyczny z Rosją w sprawie transkrypcji rozmowy eskalował w piątek; ambasador Wielkiej Brytanii w Moskwie nazwał ją „fałszywą”, natomiast Francja wezwała wysokiego rangą rosyjskiego dyplomatę do Paryża, aby zaprotestować przeciwko skargom Moskwy. Rosja twierdzi, że jest przekonana, iż transkrypcja rzekomej rozmowy telefonicznej z 16 października…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot dąży do utworzenia rządu Izraela bez Netanjahu",
+   "summary": "Gadi Eisenkot, lider partii Jaszer, próbuje utworzyć rząd w Izraelu przed niedzielnym terminem. Eisenkot zawarł porozumienia z partiami arabskimi i ultraortodoksyjnymi, a niektórzy posłowie zerwali z partią Razem Naftalego Bennetta, aby poprzeć jego starania o obalenie premiera Benjamina Netanjahu.",
+   "whyItMatters": "Utworzenie nowego rządu bez Netanjahu jest centralnym wydarzeniem politycznym w Izraelu.",
+   "location": "Izrael"
   },
-  "40f255c5172f": {
-   "title": "Były mąż i byli teściowie hongkońskiej światowej damy Abby Choi uznani za winnych morderstwa",
-   "summary": "Ława przysięgłych w Hongkongu uznała byłego męża i byłych teściów hongkońskiej socjety Abby Choi za winnych morderstwa.",
-   "whyItMatters": null,
-   "location": null
+  "8015c130af54": {
+   "title": "Samoloty zrzucają ulotki nad Hawaną wzywające do wolnych wyborów",
+   "summary": "Dwa małe samoloty zrzuciły ulotki nad Hawaną na Kubie, wzywając do wolnych wyborów i praw takich jak wolność słowa. Prezydent Kuby Miguel Díaz-Canel określił ten incydent jako eskalującą agresję i prowokację antyrządową. Władze potępiły również naruszenie przestrzeni powietrznej wyspy po tym, jak kubański samolot wojskowy przeleciał nisko nad nią.",
+   "whyItMatters": "Niektórzy postrzegali to wydarzenie jako kwestionowanie komunistycznego ustroju i potencjalne eskalowanie napięć między Hawaną a Waszyngtonem.",
+   "location": "Kuba"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang twierdzi, że chipy AI zostały przemycane do Chin podczas burzliwego wysłuchania w Senacie",
-   "summary": "Szef Nvidii stanął w obliczu intensywnych pytań ze strony amerykańskich ustawodawców dotyczących przemytu chipów AI, jego romansu z domniemanym chińskim szpiegiem oraz kwestii bezpieczeństwa narodowego.",
+  "9635033daf49": {
+   "title": "John Bolton skazany na sześć miesięcy za niewłaściwe postępowanie z informacjami niejawnymi",
+   "summary": "John Bolton, były doradca ds. bezpieczeństwa narodowego Donalda Trumpa, został skazany na sześć miesięcy więzienia federalnego. W czerwcu Bolton przyznał się do winy w zarzucie nielegalnego przechowywania informacji poufnych, co według źródeł wiązało się z przygotowaniem wspomnień.",
    "whyItMatters": null,
-   "location": null
+   "location": "Stany Zjednoczone"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, zwycięzca wyborów w Wenezueli, powraca z wygnania w Hiszpanii",
-   "summary": "González, emerytowany ambasador powszechnie uznawany za zwycięzcę ostatnich wyborów prezydenckich w Wenezueli, wrócił z wygnania w czwartek, ponad dwa lata po tym, jak opuścił kraj, aby uniknąć aresztowania.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Lider opozycji w Wenezueli Edmundo González wraca z wygnania",
+   "summary": "Edmundo González, uznany za zwycięzcę wyborów prezydenckich w Wenezueli w 2024 roku, powrócił do Wenezueli z wygnania w Hiszpanii. Opuścił kraj dwa lata wcześniej, po tym jak władze Wenezueli ogłosiły, że zwycięzcą jest Nicolás Maduro, i wydały na niego nakaz aresztowania. Po przybyciu González został powitany przez zwolenników.",
+   "whyItMatters": "Jego powrót następuje po powrocie jego sojuszniczki, Maríi Coriny Machado.",
+   "location": "Wenezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot na progu nowego rządu Izraela po tym, jak próba torpedowania przyniosła odwrotny skutek",
-   "summary": "Gadi Eisenkot wrócił w czwartek na właściwe tory w swojej próbie obalenia premiera Izraela Benjamina Netanjahu, po tym jak grupa sprzymierzonych posłów zerwała z odrzuceniem przez przywódcę swojej partii utworzenia koalicji opierającej się na głównych arabskich ugrupowaniach Izraela.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "Gospodarka USA traci 6000 miejsc pracy w listopadzie, nie spełnia oczekiwań",
+   "summary": "Opublikowane w piątek dane rządowe pokazały, że Stany Zjednoczone straciły 6000 miejsc pracy w listopadzie, a stopa bezrobocia spadła do 4,0 procenta. Analitycy prognozowali wzrost zatrudnienia o 86 000–90 000 miejsc pracy w tym miesiącu.",
+   "whyItMatters": "Raport pojawia się w momencie, gdy decydenci Rezerwy Federalnej przygotowują się do kluczowego posiedzenia dotyczącego ustalania stóp procentowych w przyszłym tygodniu.",
+   "location": "Stany Zjednoczone"
   },
-  "c52c8017770f": {
-   "title": "Dowódca marynarki wojennej wśród 4 syryjskich oficerów zabitych w ataku Huti w Arabii Saudyjskiej – twierdzą urzędnicy",
-   "summary": "Czterech syryjskich oficerów wojskowych, w tym dowódca marynarki wojennej, zginęło w czwartek w ataku Huti na saudyjską bazę wojskową.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "adfa7552cfe6": {
-   "title": "Tysiące osób uznanych za zmarłe od czasu ogłoszenia katastrofy powodziowej w Nepalu",
-   "summary": "Ogłoszenie władz Nepalu podnosi liczbę ofiar katastrofy z sierpnia do ponad 5000. Nepal ogłosił śmierć tysięcy osób, które zaginęły podczas katastrofalnych powodzi w sierpniu, co podniosło liczbę ofiar jednej z najgorszych klęsk żywiołowych, jakie dotknęły ten kraj w Himalajach, do ponad 5000. Dla…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Wiceprezydent Filipin składa zeznania w procesie impeachmentu pod zarzutem posiadania nieuzasadnionego majątku",
-   "summary": "Wiceprezydent Filipin Sara Duterte stanęła na ławie świadków w swoim procesie o impeachment.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "To, co wiemy o tragedii związanej z łodzią migrantów z Senegalu",
-   "summary": "Obawia się, że ponad 100 osób zginęło po tym, jak przeludniona łódź przewożąca migrantów z Senegalu rozbiła się o brzeg.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Sędzia USA zezwala Kennedy Center na zamknięcie na dwa lata w celu remontu",
+   "summary": "Federalny sędzia w Waszyngtonie zezwolił Centrum Sztuk Performatywnych im. Johna F. Kennedy'ego na zamknięcie swojego głównego budynku na dwa lata remontu. Decyzja zapadła po tym, jak prezydent Donald Trump domagał się zamknięcia w ramach działań na rzecz przekształcenia stolicy kraju.",
+   "whyItMatters": "Renowacja jest częścią działań prezydenta Trumpa zmierzających do pozostawienia trwałego śladu architektonicznego w stolicy kraju.",
+   "location": "Stany Zjednoczone"
   }
  }
 }

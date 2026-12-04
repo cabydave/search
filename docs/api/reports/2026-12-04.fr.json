@@ -2,61 +2,61 @@
  "schemaVersion": 1,
  "language": "fr",
  "date": "2026-12-04",
- "overview": null,
+ "overview": "Parmi les événements mondiaux de la journée figurent des manœuvres politiques en Israël ainsi que des tensions diplomatiques impliquant la Russie, le Royaume-Uni et la France. Autre information importante : l'économie américaine a affiché une croissance de l'emploi plus faible que prévu, tandis que les procédures judiciaires se sont conclues pour un ancien conseiller à la sécurité nationale.",
  "events": {
   "b26369c4dfcd": {
-   "title": "5 morts après un incendie au centre russe de recherche sur les armes nucléaires",
-   "summary": "Cinq employés d'un centre de recherche russe sur les armes nucléaires ont été tués après qu'une charge de poudre dans un site de fabrication d'armement conventionnel ait détoné spontanément et provoqué un incendie, ont indiqué vendredi des responsables. L'incident, survenu jeudi soir au Centre fédéral russe de l'énergie nucléaire de Sarov, à 400 km…",
-   "whyItMatters": null,
+   "title": "Cinq morts dans un incendie au centre de recherche sur les armes nucléaires russe de Sarov",
+   "summary": "Cinq personnes ont été tuées dans un incident au Centre fédéral nucléaire russe de Sarov, qui développe des armes nucléaires et conventionnelles. Les autorités ont indiqué que l'incident impliquait une charge de poudre dans un site de fabrication d'armement conventionnel qui a détoné spontanément et provoqué un incendie.",
+   "whyItMatters": "Le site est une ville fermée au cœur du programme d'armes nucléaires de la Russie.",
+   "location": "Russie"
+  },
+  "0544be86a363": {
+   "title": "Le PDG de Nvidia, Jensen Huang, témoigne devant le Sénat sur la chaîne d'approvisionnement en puces et les allégations",
+   "summary": "Le PDG de Nvidia, Jensen Huang, a témoigné devant les commissions du Sénat américain au sujet de rapports faisant état de puces d'IA restreintes parvenant en Chine via des « fuites » dans la chaîne d'approvisionnement. Lors de l'audition, les sénateurs ont interrogé Huang sur ces failles de sécurité et sur ses liens avec un suspect considéré comme un agent des services de renseignement chinois. Le président Donald Trump s'est également exprimé sur ce contre-interrogatoire de Huang.",
+   "whyItMatters": "Le témoignage abordait des préoccupations en matière de sécurité nationale concernant le flux de technologies restreintes vers la Chine.",
+   "location": "États-Unis"
+  },
+  "2e7de556b3ae": {
+   "title": "La Russie entre en conflit avec le Royaume-Uni et la France au sujet d'une transcription présumée d'un appel téléphonique",
+   "summary": "La Russie a réagi à une prétendue transcription d'un appel téléphonique entre le Premier ministre britannique Andy Burnham et le président français Emmanuel Macron. Le Royaume-Uni comme la France ont qualifié cette transcription de fausse, ce qui a entraîné des mesures diplomatiques, notamment le rappel à Paris d'un haut diplomate russe par la France et le rappel à Moscou des ambassadeurs britannique et français par la Russie.",
+   "whyItMatters": "La transcription aurait prétendument montré que les dirigeants de la France et du Royaume-Uni voulaient prolonger la guerre en Ukraine pendant des années.",
    "location": null
   },
-  "570f3265eb80": {
-   "title": "Russie, Royaume-Uni et France s'échangent des piques, saisies judiciaires au sujet d'une transcription présumée d'appel",
-   "summary": "Un différend diplomatique avec la Russie au sujet d'une transcription d'un appel s'est aggravé vendredi, l'ambassadeur britannique à Moscou affirmant qu'il s'agissait d'un « faux », tandis que la France a convoqué à Paris un haut diplomate russe pour protester contre les plaintes de Moscou. La Russie affirme être convaincue que la transcription d'un prétendu appel téléphonique du 16 octobre…",
-   "whyItMatters": null,
-   "location": null
+  "1ab0e0decc27": {
+   "title": "Gadi Eisenkot cherche à former un gouvernement israélien sans Netanyahu",
+   "summary": "Gadi Eisenkot, chef du parti Yashar, tente de former un gouvernement en Israël avant une échéance fixée au dimanche. Eisenkot a conclu des accords avec des partis arabes et ultra-orthodoxes, et certains parlementaires ont rompu avec le parti Ensemble de Naftali Bennett pour soutenir sa tentative de destituer le Premier ministre Benjamin Netanyahu.",
+   "whyItMatters": "La formation d'un nouveau gouvernement sans Netanyahu est l'évolution politique centrale en Israël.",
+   "location": "Israël"
   },
-  "40f255c5172f": {
-   "title": "L'ex-mari et les anciens beaux-parents de la mondaine hongkongaise Abby Choi reconnus coupables de meurtre",
-   "summary": "Un jury de Hong Kong a reconnu coupable de meurtre l'ex-mari et les anciens beaux-parents de la mondaine hongkongaise Abby Choi.",
-   "whyItMatters": null,
-   "location": null
+  "8015c130af54": {
+   "title": "Des avions larguent des tracts au-dessus de La Havane appelant à des élections libres",
+   "summary": "Deux petits avions ont largué des tracts au-dessus de La Havane, à Cuba, appelant à des élections libres et à des droits tels que la liberté d'expression. Le président cubain Miguel Diaz-Canal a qualifié l'incident d'agression croissante et de provocation anti-gouvernementale. Les autorités ont également condamné une violation de l'espace aérien de l'île après qu'un avion militaire cubain a volé à basse altitude au-dessus de la zone.",
+   "whyItMatters": "Cet événement a été perçu par certains comme une remise en cause du régime communiste et comme susceptible d'exacerber les tensions entre La Havane et Washington.",
+   "location": "Cuba"
   },
-  "64a1d6723076": {
-   "title": "Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audition houleuse au Sénat",
-   "summary": "Le patron de Nvidia a été vivement interrogé par des législateurs américains au sujet du trafic de puces d'IA, de sa liaison avec une prétendue espionne chinoise et des préoccupations en matière de sécurité nationale.",
+  "9635033daf49": {
+   "title": "John Bolton condamné à six mois pour mauvaise gestion d'informations classifiées",
+   "summary": "John Bolton, ancien conseiller à la sécurité nationale de Donald Trump, a été condamné à six mois de prison fédérale. En juin, Bolton s'est reconnu coupable d'une accusation de détention illégale d'informations classifiées, qui, selon des sources, était liée à la préparation de mémoires.",
    "whyItMatters": null,
-   "location": null
+   "location": "États-Unis"
   },
   "19eaf011a254": {
-   "title": "Edmundo González, vainqueur de l'élection au Venezuela, revient de son exil en Espagne",
-   "summary": "González, l'ambassadeur à la retraite largement reconnu comme vainqueur de la dernière élection présidentielle du Venezuela, est revenu de l'exil jeudi, plus de deux ans après avoir quitté le pays pour éviter son arrestation.",
-   "whyItMatters": null,
-   "location": null
+   "title": "Le chef de l'opposition vénézuélienne Edmundo González revient de l'exil",
+   "summary": "Edmundo González, reconnu comme vainqueur de l'élection présidentielle vénézuélienne de 2024, est revenu au Venezuela depuis son exil en Espagne. Il avait quitté le pays deux ans plus tôt après que les autorités vénézuéliennes ont affirmé que Nicolás Maduro était le vainqueur et émis un mandat d'arrêt contre lui. González a été accueilli par ses partisans à son arrivée.",
+   "whyItMatters": "Son retour intervient après celui de son alliée, María Corina Machado.",
+   "location": "Venezuela"
   },
-  "4d9d87bcedc9": {
-   "title": "Eisenkot sur le point de former un nouveau gouvernement israélien après l’échec d’une tentative de torpillage",
-   "summary": "Gadi Eisenkot est revenu sur la bonne voie jeudi dans sa tentative de démettre le Premier ministre israélien Benjamin Netanyahu, après qu'un groupe de parlementaires alliés a rompu avec le refus de leur chef de parti de former une coalition dépendant des principales factions arabes d'Israël.",
-   "whyItMatters": null,
-   "location": null
+  "cf6e09606624": {
+   "title": "L'économie américaine perd 6 000 emplois en novembre, décevant les attentes",
+   "summary": "Des données gouvernementales publiées vendredi ont montré que les États-Unis avaient perdu 6 000 emplois en novembre, le taux de chômage tombant à 4,0 %. Les économistes tablaient sur une création d'emplois de 86 000 à 90 000 pour ce mois.",
+   "whyItMatters": "Ce rapport intervient alors que les responsables de la Réserve fédérale se préparent à une réunion cruciale sur les taux d'intérêt la semaine prochaine.",
+   "location": "États-Unis"
   },
-  "adfa7552cfe6": {
-   "title": "Des milliers de disparus depuis que la catastrophe des inondations au Népal a été déclarée mortelle",
-   "summary": "Annonce des autorités népalaises porte le bilan humain de la catastrophe d’août à plus de 5 000. Le Népal a déclaré morts des milliers de personnes disparues lors des inondations catastrophiques d’août, portant ainsi le bilan de l’une des pires catastrophes naturelles à frapper ce pays de l’Himalaya à plus de 5 000. Pour…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "96d962a6ab8d": {
-   "title": "Le vice-président philippin témoigne lors du procès en destitution, accusé de posséder des richesses inexplicables",
-   "summary": "La vice-présidente philippine Sara Duterte a pris la parole en tant que témoin lors de son procès en destitution.",
-   "whyItMatters": null,
-   "location": null
-  },
-  "51a5f68709db": {
-   "title": "Ce que nous savons sur la tragédie du bateau de migrants sénégalais",
-   "summary": "On craint que plus de 100 personnes ne soient mortes après qu'un bateau surchargé transportant des migrants du Sénégal s'est échoué.",
-   "whyItMatters": null,
-   "location": null
+  "d2e8759e0962": {
+   "title": "Un juge américain autorise la fermeture du Kennedy Center pour des travaux de rénovation d'une durée de deux ans",
+   "summary": "Un juge fédéral de Washington a autorisé le Centre John F. Kennedy des arts de la scène à fermer son bâtiment principal pour une rénovation de deux ans. Cette décision intervient après que le président Donald Trump a plaidé en faveur de cette fermeture dans le cadre des efforts visant à transformer la capitale nationale.",
+   "whyItMatters": "La rénovation s'inscrit dans les efforts du président Trump visant à laisser une empreinte architecturale durable sur la capitale nationale.",
+   "location": "États-Unis"
   }
  }
 }
