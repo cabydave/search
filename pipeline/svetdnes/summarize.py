@@ -100,7 +100,16 @@ class ChatClient:
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as resp:
                     data = json.loads(resp.read())
-                return data["choices"][0]["message"]["content"] or ""
+                choice = data["choices"][0]
+                message = choice["message"]
+                content = (message.get("content") or "").strip()
+                if not content:
+                    # Model si celý limit „promyslel“ a na odpověď nezbylo – víc
+                    # pokusů nepomůže, ale z úvah se dá vytáhnout hotový JSON.
+                    log.warning("prázdná odpověď (finish_reason=%s, reasoning %d znaků)",
+                                choice.get("finish_reason"), len(message.get("reasoning_content") or ""))
+                    content = (message.get("reasoning_content") or "").strip()
+                return content
             except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError, IndexError) as exc:
                 last = exc
                 time.sleep(5 * (attempt + 1))
@@ -109,8 +118,15 @@ class ChatClient:
     def complete_json(self, system: str | None, user: str, schema: dict, max_tokens: int = 700) -> dict:
         messages = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": user}]
         body = {"model": "local", "messages": messages, "temperature": 0.2, "max_tokens": max_tokens,
-                "response_format": {"type": "json_object", "schema": schema}}
-        return _parse_json(self._post(body))
+                "response_format": {"type": "json_object", "schema": schema},
+                # Gemma 4 jinak nejdřív „přemýšlí“ a sežere tím celý limit tokenů.
+                "chat_template_kwargs": {"enable_thinking": False}}
+        content = self._post(body)
+        try:
+            return _parse_json(content)
+        except json.JSONDecodeError:
+            log.warning("neplatný JSON od modelu: %r", content[:300])
+            raise
 
     def translate(self, text: str, language: str, max_tokens: int = 700) -> str:
         body = {"model": "local", "temperature": 0.3, "top_p": 0.6, "top_k": 20, "repeat_penalty": 1.05,

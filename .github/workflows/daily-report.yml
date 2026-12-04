@@ -35,6 +35,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Aktuální main, ne commit z doby naplánování: GitHub cron umí
+          # zpozdit i o hodiny a druhý běh by jinak report spočítal znovu.
+          ref: main
           sparse-checkout: docs/api/latest.json
           sparse-checkout-cone-mode: false
       - id: guard
@@ -95,7 +98,7 @@ jobs:
           SERVER=$(find /tmp/llama -name llama-server -type f | head -1)
           mkdir -p /tmp/models && curl -sfL -o /tmp/models/model.gguf "$GEMMA_URL"
           LD_LIBRARY_PATH=$(dirname "$SERVER") nohup "$SERVER" -m /tmp/models/model.gguf --port 8080 \
-            -c 8192 -t "$(nproc)" --jinja > /tmp/server.log 2>&1 &
+            -c 8192 -t "$(nproc)" --jinja --reasoning-budget 0 > /tmp/server.log 2>&1 &
           for i in $(seq 1 180); do curl -sf localhost:8080/health >/dev/null && break; sleep 2; done
           curl -sf localhost:8080/health || { tail -50 /tmp/server.log; exit 1; }
       - name: Anglická shrnutí
@@ -193,7 +196,10 @@ jobs:
             echo "Beze změn."
           else
             git commit -m "report: $(TZ=Europe/Prague date +%F)"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase -q -X ours && git push && break
+              sleep 10
+            done
           fi
       - uses: actions/upload-pages-artifact@v3
         with:
