@@ -1,66 +1,60 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "overview": null,
  "events": {
-  "8d162252d973": {
-   "title": "Hlavný právnik Nvidie sa v svedectve rozchádzal s generálnym riaditeľom Huangom, uvádzajú americkí zákonodarcovia",
-   "summary": "Tim Teter poskytol zákonodarcom deväťhodinový rozhovor v čase preskúmavania amerického vývozu čipov do Číny.",
+  "b26369c4dfcd": {
+   "title": "5 mŕtvych po požiari v ruskom výskumnom centre pre jadrové zbrane",
+   "summary": "Päť zamestnancov ruskej výskumnej centrálne jadrových zbraní zahynulo potom, čo sa nálož prášku v závode na výrobu konvenčnej munície spontánne vybuchla a spôsobila požiar, uviedli v piatok úradníci. K incidentu došlo vo štvrtok večer v Ruskom federálnom jadrovom centre v Sarove, 400 km…",
    "whyItMatters": null,
    "location": null
   },
-  "598d420c88e0": {
-   "title": "Americký Kongres posiela návrh zákona, ktorý má vynútiť Trumpovi zverejnenie ďalších Epsteinových spisov, potom čo bol schválený v Senáte",
-   "summary": "Senát jednomyseľne schválil zákon o transparentnosti Epsteinových spisov II bez zaznamenaného hlasovania, deň potom, čo ho prešiel Predstaviteľský dom drtivou väčšinou 419 hlasov proti 4. Teraz ide k Trumpovi, ktorý ešte neuviedol, či ho podpíše.",
+  "570f3265eb80": {
+   "title": "Rusko, Veľká Británia a Francúzsko si vymieňajú ostré poznámky, súdne povolania kvôli údajnému záznamu hovoru",
+   "summary": "Diplomatický spor s Ruskom ohľadom prepisu hovoru sa v piatok vyhrotol, pričom britský veľvyslanec v Moskve uviedol, že ide o „faloš“, zatiaľ čo Francúzsko vyzvalo vysokého ruského diplomata do Paríža na protest proti moskovským sťažnostiam. Rusko tvrdí, že je presvedčené, že prepis údajného telefónneho hovoru z 16. októbra…",
    "whyItMatters": null,
    "location": null
   },
-  "c3056f96e8cb": {
-   "title": "Ruské údery zabili najmenej dve desiatky ľudí po celej Ukrajine, poškodili nemeckú ambasádu v Kyjeve",
-   "summary": "Aspoň 24 ľudí zahynulo v utorok pri ruských útokoch dronmi a raketami po celej Ukrajine, ktoré spôsobili požiar v blízkosti známeho operného domu ukrajinskej hlavného mesta a poškodili nemeckú ambasádu.",
+  "40f255c5172f": {
+   "title": "Bývalý manžel a bývalí rodinní príslušníci manžela hongkongskej spoločenskej osobnosti Abby Choi uznáni vinnými z vraždy",
+   "summary": "Porota v Hongkongu uznala bývalého manžela a bývalých rodinných príslušníkov manželky hongkongskej spoločenskej osobnosti Abby Choi vinnými z vraždy.",
    "whyItMatters": null,
    "location": null
   },
-  "21e7ff787736": {
-   "title": "Čína a Severná Kórea sa spájajú bližšie, keďže Si a Kim súhlasia s prehlbením spolupráce",
-   "summary": "Čína a Severná Kórea v stredu ocenili hlbujúcu spoluprácu v druhý deň prvej štátnej návštevy severokórejského vodcu Kim Čong Una v Číne, keď sa Peking a Pchjongjang stále viac zbližujú.",
+  "64a1d6723076": {
+   "title": "Jensen Huang tvrdí, že čipy AI boli pašované do Číny na bolestivom vypočutí v Senáte",
+   "summary": "Šéf Nvidie čelil intenzívnemu preverovaniu zo strany amerických zákonodarcov kvôli pašovaniu čipov pre umeleú inteligenciu, svojmu vzťahu s údajnou čínskou špionkou a obavám o národnú bezpečnosť.",
    "whyItMatters": null,
    "location": null
   },
-  "d2281747161d": {
-   "title": "Americký odvolací súd povolil pokračovať v poprave strelca z Fort Hood",
-   "summary": "Nidal Hasan bol obvinený z zabitia 13 ľudí a zranenia 31 ľudí pri streľbe v novembri 2009 vo Fort Hood v Texase.",
+  "19eaf011a254": {
+   "title": "Edmundo González, víťaz voľieb vo Venezuele, sa vracia z exilu v Španielsku",
+   "summary": "González, vyslanec v dôchodku, ktorý je všeobecne uznávaný ako víťaz posledných prezidentských volieb vo Venezuele, sa vo štvrtok vrátil z exilu, viac ako dva roky potom, čo opustil krajinu, aby sa vyhol zatknutiu.",
    "whyItMatters": null,
    "location": null
   },
-  "41020be0910f": {
-   "title": "Investičná legenda a miliardársky filantrop Warren Buffett zomrel vo veku 96 rokov",
-   "summary": "Buffett, známy ako „Orákulum z Omahy“, strávil viac ako šesť desaťročí budovaním Berkshire Hathaway na rozsiahly koncern v hodnote približne 1 bilióna dolárov. Forbes odhadol jeho osobný majetok k úterku na 157,5 miliardy dolárov.",
+  "4d9d87bcedc9": {
+   "title": "Eisenkot na prahu novej izraelskej vlády po tom, ako sa pokus o torpédovanie obrátil proti nemu",
+   "summary": "Gadi Eisenkot sa v stredu opäť vrátil na správnu koľaj vo svojom úsilí svrhnúť izraelského premiéra Benjamina Netanjahua, potom čo skupina spojených poslancov sa odklonila od odmietnutia vodcu svojej strany vytvoriť koalíciu, ktorá závisí od hlavných arabských frakcií v Izraeli.",
    "whyItMatters": null,
    "location": null
   },
-  "98b5ec183b28": {
-   "title": "Big Tech vyzýva na prehodnotenie šifrovania v súvislosti s hrozbou umelej inteligencie",
-   "summary": "Amazon, Apple, Google, Microsoft a ďalší vyzvali na rýchlejšiu zmenu na postkvantové šifrovanie, ktoré chce EÚ prijať aj do roku 2030.",
+  "adfa7552cfe6": {
+   "title": "Tisíce ľudí považovaných za mŕtvych od vyhlásenia povodňovej katastrofy v Nepále za mŕtvych",
+   "summary": "Oznámenie nepálskych úradov zvyšuje počet obetí augustovej katastrofy na viac ako 5 000. Nepál vyhlásil za mŕtvych tisíce ľudí, ktorí sa počas katastrofálnych povodní v auguste stratili, čím počet obetí jednej z najhorších prírodných katastrof, ktoré zasiahli túto himálajskú krajinu, vzrástol na viac ako 5 000. Pre…",
    "whyItMatters": null,
    "location": null
   },
-  "f2591d98c22d": {
-   "title": "Štyria zranení, keď strelivo z zachyteného raketu Húsíov zasiahlo kancelársku vežu v Rijáde",
-   "summary": "Medzi zranenými boli dvaja saudskí občania a dvaja egyptskí rezidenti s ľahkými až stredne ťažkými zraneniami.",
+  "96d962a6ab8d": {
+   "title": "Filipínsky viceprezident svedčí v procese o impeachmente vo veci obvinenia z nevysvetliteľného majetku",
+   "summary": "Filipínska viceprezidentka Sara Duterte vstúpila na miesto svedka vo svojom procese o impeachmente.",
    "whyItMatters": null,
    "location": null
   },
-  "f77dbd67a331": {
-   "title": "Cesta Eisenkota k svrheniu izraelskeho premiéra Netanjahua sa zužuje po novej požiadavke kľúčového spojenca",
-   "summary": "Cesta izraelského bývalého vojenského šéfa Gadiho Eisenkota k moci sa v stredu stala ťažšou potom, čo koaličný partner vylúčil menšinovú vládu podporovanú hlavnými arabskými frakciami v Izraeli, čím sa skomplikoval jeho pokus o svrhnutie premiéra Benjamina Netanjahua. Eisenkot bol blízky tomu, aby vytvoril vládu po nevyhnutnom…",
-   "whyItMatters": null,
-   "location": null
-  },
-  "a8091bb0f3cd": {
-   "title": "Rubio varuje, že riziká vojny na Ukrajine sa môžu rozšíriť do iných krajín",
-   "summary": "Americký minister zahraničných vecí hovoril na summite NATO v Bruseli, keďže medzi spojencami narastá obava, že nepriateľské akcie by sa mohli šíriť na území NATO.",
+  "51a5f68709db": {
+   "title": "Čo vieme o tragédii s migrantmi na lodi v Senegale",
+   "summary": "Obáva sa, že zahynulo viac ako 100 ľudí potom, čo sa preplnená loď prepravujúca migrantov zo Senegalu rozbiela o breh.",
    "whyItMatters": null,
    "location": null
   }

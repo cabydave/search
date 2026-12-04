@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-03",
- "generatedAt": "2026-12-03T09:35:01Z",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T13:47:02Z",
  "summarizer": "extractive",
  "overview": null,
  "stats": {
   "sources": 26,
-  "articles": 507,
-  "clusters": 361
+  "articles": 542,
+  "clusters": 373
  },
  "languages": [
   "ar",
@@ -42,761 +42,772 @@
  ],
  "events": [
   {
-   "id": "8d162252d973",
+   "id": "b26369c4dfcd",
    "rank": 1,
-   "score": 11.629,
-   "category": "veda",
-   "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
-   "summary": "Tim Teter gives nine-hour interview to lawmakers amid scrutiny of US chip exports to China.",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 10,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast",
-    "africa",
-    "americas"
-   ],
-   "firstSeen": "2026-12-02T08:02:05Z",
-   "lastSeen": "2026-12-03T08:49:53Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-02T16:12:07Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
-     "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
-     "publishedAt": "2026-12-02T20:09:48Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Jensen Huang jokes about ouster in surprise Nvidia appearance",
-     "url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance",
-     "publishedAt": "2026-12-02T22:19:54Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-     "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
-     "publishedAt": "2026-12-03T01:38:26Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-     "publishedAt": "2026-12-03T02:59:55Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Nvidia CEO considered hiring suspected Chinese spy for government relations role, US lawmaker says",
-     "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role",
-     "publishedAt": "2026-12-03T03:47:31Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
-     "publishedAt": "2026-12-03T04:54:52Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-03T05:14:35Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
-     "publishedAt": "2026-12-03T08:49:53Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "US lawmakers say Nvidia’s top lawyer contradicted Jensen Huang, alleged spy asked CEO for job",
-     "url": "https://www.straitstimes.com/world/united-states/alleged-chinese-spy-asked-huang-for-an-nvidia-job-us-lawmaker-says",
-     "publishedAt": "2026-12-03T01:49:38Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion",
-     "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-vows-to-get-to-the-bottom-of-chip-diversion",
-     "publishedAt": "2026-12-03T04:25:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
-     "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
-     "publishedAt": "2026-12-02T08:02:05Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "US lawmakers frustrated by Nvidia CEO's 'willful blindness' over China security threat",
-     "url": "http://www.africanews.com/2026/12/02/us-lawmakers-frustrated-by-nvidia-ceos-willful-blindness-over-china-security-threat/",
-     "publishedAt": "2026-12-02T12:00:52Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Nvidia CEO Jensen Huang makes surprise appearance at Washington conference",
-     "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference",
-     "publishedAt": "2026-12-02T18:21:06Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
-     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
-     "publishedAt": "2026-12-03T06:13:42Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
-     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-     "publishedAt": "2026-12-02T22:41:51Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-     "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-     "publishedAt": "2026-12-02T22:46:46Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-     "publishedAt": "2026-12-03T03:51:36Z"
-    }
-   ]
-  },
-  {
-   "id": "598d420c88e0",
-   "rank": 2,
-   "score": 8.57,
-   "category": "politika",
-   "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
-   "summary": "The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote. It now goes to Trump, who has not said whether he will sign it.",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 8,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-02T06:18:09Z",
-   "lastSeen": "2026-12-03T05:09:00Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
-     "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
-     "publishedAt": "2026-12-02T17:05:21Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Epstein bill heads to Trump’s desk after approval by US Congress",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
-     "publishedAt": "2026-12-02T17:20:29Z"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "US Congress seeks further 'Epstein files' release",
-     "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-02T19:43:00Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Congress votes to release more Epstein files",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
-     "publishedAt": "2026-12-03T04:31:51Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "U.S. House approves Bill to force release of more Epstein files",
-     "url": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
-     "publishedAt": "2026-12-02T06:18:09Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "US House of Representatives passes bill to compel the release of more Epstein records",
-     "url": "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
-     "publishedAt": "2026-12-02T07:25:56Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
-     "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
-     "publishedAt": "2026-12-02T19:06:41Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
-     "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
-     "publishedAt": "2026-12-03T04:12:37Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "New Epstein disclosure bill passes Senate, goes to Trump",
-     "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/",
-     "publishedAt": "2026-12-03T05:09:00Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-     "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
-     "publishedAt": "2026-12-02T18:15:59Z"
-    }
-   ]
-  },
-  {
-   "id": "c3056f96e8cb",
-   "rank": 3,
-   "score": 7.896,
+   "score": 10.57,
    "category": "konflikt",
-   "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
-   "summary": "At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy.",
+   "title": "5 dead after fire at Russian nuclear arms research centre",
+   "summary": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire, officials said on Friday. The incident, which ‌occurred on Thursday evening at the Russian Federal Nuclear Centre in Sarov, 400km…",
    "whyItMatters": null,
    "location": null,
-   "sourceCount": 10,
+   "sourceCount": 12,
    "regions": [
     "europe",
-    "asia",
-    "americas"
-   ],
-   "firstSeen": "2026-12-02T12:44:13Z",
-   "lastSeen": "2026-12-03T09:14:40Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
-     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
-     "publishedAt": "2026-12-02T16:30:06Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Russian strikes kill at least 24 across Ukraine, damage German embassy",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
-     "publishedAt": "2026-12-02T17:51:41Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "The Aftermath of a Strike in Central Kyiv",
-     "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-     "publishedAt": "2026-12-02T23:08:03Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Strike in Kyiv kills 10, damages another European diplomatic building",
-     "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
-     "publishedAt": "2026-12-02T23:54:35Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
-     "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
-     "publishedAt": "2026-12-03T07:02:53Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-     "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-     "publishedAt": "2026-12-03T08:18:49Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-     "publishedAt": "2026-12-03T09:14:40Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks",
-     "url": "https://www.straitstimes.com/world/europe/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks",
-     "publishedAt": "2026-12-03T08:11:54Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv",
-     "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description",
-     "publishedAt": "2026-12-03T06:48:00Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv",
-     "url": "http://www.africanews.com/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description/",
-     "publishedAt": "2026-12-03T08:02:25Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
-     "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy",
-     "publishedAt": "2026-12-02T22:14:10Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "Russian drone strikes kill 17 across Ukraine, damage German embassy in Kyiv",
-     "url": "https://timesofindia.indiatimes.com/world/europe/russian-drone-strikes-kill-17-across-ukraine-damage-german-embassy-in-kyiv/articleshow/136396348.cms",
-     "publishedAt": "2026-12-03T01:29:32Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "'Deliberate, brazen, vile': German embassy hit in Russian hellfire on Kyiv",
-     "url": "https://timesofindia.indiatimes.com/world/europe/deliberate-brazen-vile-german-embassy-hit-in-russian-hellfire-on-kyiv/articleshow/136400011.cms",
-     "publishedAt": "2026-12-03T04:15:36Z"
-    },
-    {
-     "source": "Kyiv Independent",
-     "title": "'Center of Kyiv burning' as Russian drones kill 10, including 16-year-old, injure 59 others in daytime attack",
-     "url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
-     "publishedAt": "2026-12-02T12:44:13Z"
-    },
-    {
-     "source": "Kyiv Independent",
-     "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
-     "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
-     "publishedAt": "2026-12-02T19:06:41Z"
-    }
-   ]
-  },
-  {
-   "id": "21e7ff787736",
-   "rank": 4,
-   "score": 6.832,
-   "category": "politika",
-   "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-   "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 8,
-   "regions": [
     "asia",
     "americas",
-    "europe"
+    "mideast"
    ],
-   "firstSeen": "2026-12-02T05:04:02Z",
-   "lastSeen": "2026-12-03T08:26:25Z",
+   "firstSeen": "2026-12-04T06:23:00Z",
+   "lastSeen": "2026-12-04T13:27:38Z",
    "aiSummary": false,
    "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+     "publishedAt": "2026-12-04T08:54:56Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "5 dead after fire at Russian nuclear arms research centre",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+     "publishedAt": "2026-12-04T10:02:02Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+     "publishedAt": "2026-12-04T13:08:09Z"
+    },
     {
      "source": "BBC News",
-     "title": "North Korea and China pledged closer ties in Kim's first state visit",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-02T05:04:02Z"
+     "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T13:27:11Z"
     },
     {
-     "source": "South China Morning Post",
-     "title": "North Korean leader Kim tours Tianjin on final stop of China state visit",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
-     "publishedAt": "2026-12-02T17:32:17Z"
-    },
-    {
-     "source": "NPR",
-     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-     "publishedAt": "2026-12-02T10:22:26Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "North Korea’s Kim tells Xi ties with China are ‘first strategic task’",
-     "url": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
-     "publishedAt": "2026-12-02T07:05:57Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
-     "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
-     "publishedAt": "2026-12-02T11:06:26Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "China and North Korea draw closer as leaders pledge deeper cooperation",
-     "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
-     "publishedAt": "2026-12-02T11:50:10Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
-     "url": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
-     "publishedAt": "2026-12-03T04:34:20Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "China has not accepted North as nuclear weapons state, South Korea official says",
-     "url": "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/china-north-korea-nuclear-weapons-state/",
-     "publishedAt": "2026-12-03T05:40:00Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit",
-     "url": "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
-     "publishedAt": "2026-12-03T08:26:25Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-     "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-     "publishedAt": "2026-12-02T09:18:21Z"
-    }
-   ]
-  },
-  {
-   "id": "d2281747161d",
-   "rank": 5,
-   "score": 5.963,
-   "category": "pravo",
-   "title": "US appeals court allows execution of Fort Hood shooter to proceed",
-   "summary": "Nidal Hasan had been charged with killing 13 people and wounding 31 in a November 2009 shooting spree at Fort Hood, Texas.",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 7,
-   "regions": [
-    "asia",
-    "europe",
-    "americas"
-   ],
-   "firstSeen": "2026-12-02T22:30:51Z",
-   "lastSeen": "2026-12-03T04:14:00Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "US Army sets new date for firing squad execution of Fort Hood mass shooter",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
-     "publishedAt": "2026-12-02T23:01:15Z"
-    },
-    {
-     "source": "France 24",
-     "title": "US Army says it will execute Fort Hood shooter by firing squad Saturday after appeals court ruling",
-     "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
-     "publishedAt": "2026-12-03T02:15:18Z"
+     "source": "The Guardian",
+     "title": "Five killed in fire at Russian nuclear research centre",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+     "publishedAt": "2026-12-04T13:27:38Z"
     },
     {
      "source": "The Straits Times",
-     "title": "US appeals court allows execution of Fort Hood shooter to proceed",
-     "url": "https://www.straitstimes.com/world/united-states/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed",
-     "publishedAt": "2026-12-02T22:30:51Z"
+     "title": "5 killed as blast sparks fire at Russian nuclear weapons centre",
+     "url": "https://www.straitstimes.com/world/europe/russian-nuclear-research-centre-reports-serious-incident-but-says-there-is-no-risk-to-the-public",
+     "publishedAt": "2026-12-04T07:32:54Z"
     },
     {
-     "source": "The Hindu",
-     "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
-     "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
-     "publishedAt": "2026-12-02T22:58:45Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "12/2: CBS Evening News",
-     "url": "https://www.cbsnews.com/video/120226-cbs-evening-news/",
-     "publishedAt": "2026-12-02T23:30:00Z"
+     "source": "The Straits Times",
+     "title": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
+     "url": "https://www.straitstimes.com/world/europe/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed",
+     "publishedAt": "2026-12-04T10:12:59Z"
     },
     {
      "source": "Sky News",
-     "title": "Fort Hood mass killer to be executed on Saturday by method not used since Second World War",
-     "url": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
-     "publishedAt": "2026-12-03T04:14:00Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "US court clears way for firing squad execution of Fort Hood shooter Nidal Hasan",
-     "url": "https://timesofindia.indiatimes.com/world/us/us-court-clears-way-for-firing-squad-execution-of-fort-hood-shooter-nidal-hasan/articleshow/136395764.cms",
-     "publishedAt": "2026-12-03T00:48:24Z"
-    }
-   ]
-  },
-  {
-   "id": "41020be0910f",
-   "rank": 6,
-   "score": 5.695,
-   "category": "ekonomika",
-   "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
-   "summary": "Known as the \"Oracle of Omaha,\" Buffett spent more than six decades building Berkshire Hathaway into a sprawling conglomerate worth about $1 trillion. Forbes estimated his personal fortune at $157.5 billion as of Tuesday.",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 6,
-   "regions": [
-    "europe",
-    "asia",
-    "africa"
-   ],
-   "firstSeen": "2026-12-02T04:06:01Z",
-   "lastSeen": "2026-12-03T05:12:47Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-02T09:37:40Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Where will Warren Buffett's billions go?",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-02T13:11:25Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Warren Buffet:The billionaire investor has died at the age of 96",
-     "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
-     "publishedAt": "2026-12-02T16:10:59Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Warren Buffett’s death isn’t expected to lead to big changes at Berkshire Hathaway right away",
-     "url": "https://www.straitstimes.com/world/united-states/warren-buffetts-death-isnt-expected-to-lead-to-big-changes-at-berkshire-hathaway-right-away",
-     "publishedAt": "2026-12-02T23:00:00Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Warren Buffett’s suits? They were made in China",
-     "url": "https://www.straitstimes.com/world/united-states/warren-buffetts-suits-they-were-made-in-china",
-     "publishedAt": "2026-12-03T04:54:00Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "How Warren Buffett made philanthropy the billionaire endgame",
-     "url": "https://www.straitstimes.com/world/how-warren-buffett-made-philanthropy-the-billionaire-endgame",
-     "publishedAt": "2026-12-03T05:12:47Z"
+     "title": "Five die after gunpowder spontaneously ignites at Russian nuclear arms centre",
+     "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+     "publishedAt": "2026-12-04T06:23:00Z"
     },
     {
      "source": "Euronews",
-     "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
-     "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
-     "publishedAt": "2026-12-02T04:06:01Z"
+     "title": "Fire kills five at Russia's main nuclear weapons research centre",
+     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+     "publishedAt": "2026-12-04T09:16:00Z"
     },
     {
      "source": "The Hindu",
-     "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
-     "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
-     "publishedAt": "2026-12-02T05:49:17Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
-     "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
-     "publishedAt": "2026-12-02T10:33:04Z"
-    }
-   ]
-  },
-  {
-   "id": "98b5ec183b28",
-   "rank": 7,
-   "score": 5.32,
-   "category": "veda",
-   "title": "Big Tech urges encryption overhaul over AI threat",
-   "summary": "Amazon, Apple, Google, Microsoft and others urged a faster switch to post-quantum encryption, which the EU also wants to adopt by 2030.",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-03T07:04:45Z",
-   "lastSeen": "2026-12-03T08:50:51Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
-     "publishedAt": "2026-12-03T07:04:45Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-     "publishedAt": "2026-12-03T08:21:15Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "‘Do not ignore this’: Tech giants urge encryption overhaul after AI warning",
-     "url": "https://www.straitstimes.com/world/do-not-ignore-this-tech-giants-urge-encryption-overhaul-after-ai-warning",
-     "publishedAt": "2026-12-03T08:20:52Z"
+     "title": "Emergency at Russia's main nuclear research centre leaves five dead",
+     "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+     "publishedAt": "2026-12-04T10:59:23Z"
     },
     {
      "source": "The Japan Times",
-     "title": "U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’",
-     "url": "https://www.japantimes.co.jp/news/2026/12/03/world/science-health/tech-companies-advanced-encryption-warning/",
-     "publishedAt": "2026-12-03T08:22:00Z"
+     "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+     "publishedAt": "2026-12-04T11:04:00Z"
     },
     {
-     "source": "Politico Europe",
-     "title": "Big Tech urges encryption overhaul over AI threat",
-     "url": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "publishedAt": "2026-12-03T08:50:51Z"
+     "source": "CBS News",
+     "title": "Russian officials say fire at nuclear research facility kills 5",
+     "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+     "publishedAt": "2026-12-04T12:37:49Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
+     "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
+     "publishedAt": "2026-12-04T08:58:24Z"
     }
    ]
   },
   {
-   "id": "f2591d98c22d",
-   "rank": 8,
-   "score": 4.956,
-   "category": "konflikt",
-   "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
-   "summary": "The wounded included two Saudi citizens and two Egyptian residents with minor to moderate injuries.",
+   "id": "570f3265eb80",
+   "rank": 2,
+   "score": 10.034,
+   "category": "politika",
+   "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
+   "summary": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain’s ambassador in Moscow saying it was a “fake”, while France summoned a senior Russian diplomat in Paris to protest against Moscow’s complaints. Russia says it is convinced that the transcript of an alleged October 16 phone call…",
    "whyItMatters": null,
    "location": null,
-   "sourceCount": 4,
+   "sourceCount": 11,
    "regions": [
-    "asia",
     "europe",
+    "asia",
+    "americas",
     "mideast"
    ],
-   "firstSeen": "2026-12-03T02:25:00Z",
-   "lastSeen": "2026-12-03T04:41:00Z",
+   "firstSeen": "2026-12-03T18:48:17Z",
+   "lastSeen": "2026-12-04T13:39:23Z",
    "aiSummary": false,
    "articles": [
     {
-     "source": "South China Morning Post",
-     "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack",
-     "publishedAt": "2026-12-03T02:26:10Z"
+     "source": "BBC News",
+     "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T18:48:17Z"
     },
     {
      "source": "France 24",
-     "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
-     "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
-     "publishedAt": "2026-12-03T03:53:58Z"
+     "title": "Live: French envoy arrives at Russian foreign ministry amid 'fake' Macron-Burnham transcript row",
+     "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+     "publishedAt": "2026-12-04T06:37:57Z"
     },
     {
      "source": "Al Jazeera",
-     "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-     "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
-     "publishedAt": "2026-12-03T04:41:00Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
-     "url": "https://www.straitstimes.com/world/middle-east/four-injured-as-shrapnel-from-intercepted-houthi-missile-hits-riyadh-office-tower",
-     "publishedAt": "2026-12-03T02:25:00Z"
-    }
-   ]
-  },
-  {
-   "id": "f77dbd67a331",
-   "rank": 9,
-   "score": 4.783,
-   "category": "politika",
-   "title": "Eisenkot’s path to ousting Israel PM Netanyahu narrows after key ally’s new demand",
-   "summary": "Israeli ex-military chief Gadi Eisenkot’s path to power grew more difficult on Wednesday after a coalition partner ruled out a minority government backed by Israel’s main Arab factions, complicating his attempt to oust Prime Minister Benjamin Netanyahu. Eisenkot was close to forming a government following inconclusive…",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 5,
-   "regions": [
-    "asia",
-    "americas",
-    "europe"
-   ],
-   "firstSeen": "2026-12-02T05:11:24Z",
-   "lastSeen": "2026-12-03T00:37:39Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "The New York Times",
-     "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-     "publishedAt": "2026-12-02T05:11:24Z"
-    },
-    {
-     "source": "France 24",
-     "title": "'Last-ditch attempt'? Political tensions soar in Israel with Eisenkot poised to oust Netanyahu",
-     "url": "https://www.france24.com/en/middle-east/20261202-last-ditch-attempt-political-tensions-soar-in-israel-with-eisenkot-poised-to-oust-netanyahu",
-     "publishedAt": "2026-12-02T19:10:59Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
-     "publishedAt": "2026-12-02T21:06:36Z"
+     "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+     "publishedAt": "2026-12-04T10:24:28Z"
     },
     {
      "source": "South China Morning Post",
-     "title": "Eisenkot’s path to ousting Israel PM Netanyahu narrows after key ally’s new demand",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3376635/eisenkots-path-ousting-israel-pm-netanyahu-narrows-after-key-allys-new-demand",
-     "publishedAt": "2026-12-02T22:13:53Z"
+     "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
+     "publishedAt": "2026-12-04T11:30:24Z"
     },
     {
      "source": "France 24",
-     "title": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
-     "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support",
-     "publishedAt": "2026-12-02T23:08:44Z"
+     "title": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
+     "url": "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france",
+     "publishedAt": "2026-12-04T12:43:19Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+     "publishedAt": "2026-12-04T12:56:09Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Russia: Diplomatic row over alleged Macron-Burnham transcript",
+     "url": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript",
+     "publishedAt": "2026-12-04T13:39:23Z"
     },
     {
      "source": "The Straits Times",
-     "title": "Gadi Eisenkot’s path to ousting Netanyahu narrows as coalition ally sets new demand",
-     "url": "https://www.straitstimes.com/world/middle-east/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand",
-     "publishedAt": "2026-12-02T21:48:05Z"
+     "title": "Russia trades barbs and diplomatic summons with UK and France over alleged call transcript",
+     "url": "https://www.straitstimes.com/world/europe/russia-trades-barbs-and-diplomatic-summons-with-uk-and-france-over-alleged-call-transcript",
+     "publishedAt": "2026-12-04T09:56:58Z"
     },
     {
      "source": "The Hindu",
-     "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-     "url": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
-     "publishedAt": "2026-12-03T00:37:39Z"
+     "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+     "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+     "publishedAt": "2026-12-03T19:21:22Z"
+    },
+    {
+     "source": "RFI",
+     "title": "France summons Russian envoy over Macron-Burnham 'fake' transcript",
+     "url": "https://www.rfi.fr/en/france/20261204-france-summons-russian-envoy-over-macron-burnham-fake-transcript",
+     "publishedAt": "2026-12-04T10:46:14Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia summons UK, French ambassadors over Macron-Burnham transcript branded fake",
+     "url": "https://abcnews.com/International/wireStory/russia-summons-uk-french-ambassadors-alleged-macron-burnham-138658515",
+     "publishedAt": "2026-12-04T11:34:46Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+     "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
+     "publishedAt": "2026-12-03T20:22:44Z"
+    },
+    {
+     "source": "Politico Europe",
+     "title": "Macron, Burnham and the bogus phone call",
+     "url": "https://www.politico.eu/article/emmanuel-macron-andy-burnham-and-the-unlikely-phone-call/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "publishedAt": "2026-12-04T03:00:00Z"
     }
    ]
   },
   {
-   "id": "a8091bb0f3cd",
-   "rank": 10,
-   "score": 4.438,
-   "category": "konflikt",
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+   "id": "40f255c5172f",
+   "rank": 3,
+   "score": 8.941,
+   "category": "pravo",
+   "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+   "summary": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
    "whyItMatters": null,
    "location": null,
-   "sourceCount": 6,
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "asia",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-04T04:04:23Z",
+   "lastSeen": "2026-12-04T12:21:09Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Guilty of ‘butchery’: ex-husband, 2 former in-laws convicted of murdering Abby Choi",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+     "publishedAt": "2026-12-04T04:04:23Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T04:38:48Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+     "publishedAt": "2026-12-04T05:24:48Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Trial shows how ‘sensible arrangement’ between Abby Choi, partner, ex-husband fell apart",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376843/trial-shows-how-sensible-arrangement-between-abby-choi-partner-ex-husband-fell-apart",
+     "publishedAt": "2026-12-04T07:20:46Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+     "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+     "publishedAt": "2026-12-04T08:20:17Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Tears and cheers after marathon trial that brought Abby Choi’s killers to justice",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
+     "publishedAt": "2026-12-04T10:25:18Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Ex-husband and in-laws of Hong Kong model found guilty of murder",
+     "url": "https://news.sky.com/story/ex-husband-and-in-laws-of-hong-kong-model-abby-choi-found-guilty-of-murder-13619792",
+     "publishedAt": "2026-12-04T04:40:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+     "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
+     "publishedAt": "2026-12-04T10:38:25Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Model Abby Choi's ex-husband, in-laws found guilty of murder",
+     "url": "https://www.cbsnews.com/news/abby-choi-murder-ex-husband-in-laws-found-guilty-hong-kong/",
+     "publishedAt": "2026-12-04T11:40:30Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Abby Choi murder: Ex-husband, two former in-laws found guilty nearly four years after Hong Kong model's killing over property dispute; 'This wasn't just murder, it was butchery'",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/abby-choi-murder-ex-husband-two-former-in-laws-found-guilty-nearly-four-years-after-hong-kong-models-killing-over-property-dispute-this-wasnt-just-murder-it-was-butchery/articleshow/136453474.cms",
+     "publishedAt": "2026-12-04T12:21:09Z"
+    }
+   ]
+  },
+  {
+   "id": "64a1d6723076",
+   "rank": 4,
+   "score": 8.037,
+   "category": "veda",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 11,
    "regions": [
     "americas",
     "europe",
     "asia"
    ],
-   "firstSeen": "2026-12-02T14:40:14Z",
-   "lastSeen": "2026-12-02T23:41:16Z",
+   "firstSeen": "2026-12-03T10:00:00Z",
+   "lastSeen": "2026-12-04T13:39:52Z",
    "aiSummary": false,
    "articles": [
     {
      "source": "The Washington Post",
-     "title": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
-     "url": "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/",
-     "publishedAt": "2026-12-02T16:04:01Z"
+     "title": "Where in the world is Alice Huang?",
+     "url": "https://www.washingtonpost.com/world/2026/12/03/where-world-is-alice-huang/",
+     "publishedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-03T14:57:00Z"
     },
     {
      "source": "BBC News",
-     "title": "Rubio warns Ukraine war risks spreading into other countries",
-     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-02T23:41:16Z"
+     "title": "What we learned from Jensen Huang's tense Senate hearing",
+     "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T22:57:43Z"
     },
     {
-     "source": "CBS News",
-     "title": "Rubio warns Russia's war in Ukraine could \"metastasize\"",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/",
-     "publishedAt": "2026-12-02T16:45:04Z"
+     "source": "South China Morning Post",
+     "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+     "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+     "publishedAt": "2026-12-04T04:49:47Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Jensen Huang grilling, Kim state visit, China economy meeting",
+     "url": "https://www.scmp.com/plus/tech/tech-war/article/3376860/jensen-huang-grilling-kim-state-visit-china-economy-meeting",
+     "publishedAt": "2026-12-04T09:00:14Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T12:41:08Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+     "publishedAt": "2026-12-04T13:15:27Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Jensen Huang at US Senate hearing: A humbling moment for Silicon Valley’s most powerful man",
+     "url": "https://www.straitstimes.com/world/united-states/jensen-huang-at-us-senate-hearing-a-humbling-moment-for-silicon-valleys-most-powerful-man",
+     "publishedAt": "2026-12-03T23:10:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Jensen Huang’s new revelations on affairs expose security blind spot",
+     "url": "https://www.straitstimes.com/world/united-states/jensen-huangs-new-revelations-on-affairs-expose-security-blindspot",
+     "publishedAt": "2026-12-04T02:20:00Z"
     },
     {
      "source": "The Hindu",
-     "title": "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO",
-     "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
-     "publishedAt": "2026-12-02T23:03:34Z"
+     "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+     "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+     "publishedAt": "2026-12-03T17:48:16Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
+     "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
+     "publishedAt": "2026-12-03T18:26:41Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+     "url": "https://www.euronews.com/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+     "publishedAt": "2026-12-03T21:44:59Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "\"You sold out your country\": Senator confronts Nvidia's Jensen Huang",
+     "url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+     "publishedAt": "2026-12-04T06:31:36Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+     "publishedAt": "2026-12-04T07:35:59Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "'I need to be more careful': Nvidia chief under scrutiny over chip smuggling and affair",
+     "url": "https://www.latimes.com/politics/story/2026-12-03/i-need-to-be-more-careful-nvidia-chief-under-scrutiny-over-chip-smuggling-affair",
+     "publishedAt": "2026-12-03T19:08:47Z"
     },
     {
      "source": "CNBC",
-     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-     "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-     "publishedAt": "2026-12-02T14:40:14Z"
+     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+     "publishedAt": "2026-12-03T22:08:09Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "publishedAt": "2026-12-04T01:57:58Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+     "publishedAt": "2026-12-04T12:26:31Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+     "publishedAt": "2026-12-04T13:39:52Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+     "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-03T23:56:00Z"
+    }
+   ]
+  },
+  {
+   "id": "19eaf011a254",
+   "rank": 5,
+   "score": 6.951,
+   "category": "politika",
+   "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-03T08:31:44Z",
+   "lastSeen": "2026-12-04T13:30:00Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+     "publishedAt": "2026-12-04T03:49:54Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T04:22:31Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+     "publishedAt": "2026-12-04T07:45:53Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+     "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "publishedAt": "2026-12-04T12:43:24Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Edmundo González, who proved he beat Maduro in 2024 vote, returns to Venezuela",
+     "url": "https://www.washingtonpost.com/world/2026/12/04/edmundo-gonzlez-who-proved-he-beat-maduro-2024-vote-returns-venezuela/",
+     "publishedAt": "2026-12-04T13:30:00Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+     "publishedAt": "2026-12-04T06:32:22Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Venezuela's interior minister says 'let him come' as opposition leader González prepares to return from exile",
+     "url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
+     "publishedAt": "2026-12-03T08:31:44Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+     "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+     "publishedAt": "2026-12-04T02:58:02Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+     "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile",
+     "publishedAt": "2026-12-04T10:20:17Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+     "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
+     "publishedAt": "2026-12-04T10:20:23Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+     "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-03T23:52:00Z"
+    }
+   ]
+  },
+  {
+   "id": "4d9d87bcedc9",
+   "rank": 6,
+   "score": 5.925,
+   "category": "politika",
+   "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+   "summary": "Gadi Eisenkot appeared back on track on Thursday in his bid to unseat Israeli Prime Minister Benjamin Netanyahu, after a group of allied lawmakers broke with their party leader's rejection of forming a coalition that depends on Israel's main Arab factions.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-03T08:44:10Z",
+   "lastSeen": "2026-12-04T10:58:08Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government",
+     "url": "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
+     "publishedAt": "2026-12-03T15:17:46Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+     "publishedAt": "2026-12-03T15:29:46Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+     "publishedAt": "2026-12-03T21:02:45Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+     "url": "https://www.france24.com/en/video/20261204-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
+     "publishedAt": "2026-12-04T10:58:08Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Gadi Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+     "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
+     "publishedAt": "2026-12-04T00:39:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition",
+     "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+     "publishedAt": "2026-12-03T08:44:10Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+     "publishedAt": "2026-12-03T16:56:50Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "Israel opposition races to build coalition that could end Netanyahu's rule",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-03/israel-opposition-races-to-build-coalition-to-end-netanyahus-rule",
+     "publishedAt": "2026-12-03T20:18:18Z"
+    }
+   ]
+  },
+  {
+   "id": "c52c8017770f",
+   "rank": 7,
+   "score": 4.592,
+   "category": "konflikt",
+   "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+   "summary": "Four Syrian military officers, including the navy commander, were killed Thursday in a Houthi strike on a Saudi military base",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 4,
+   "regions": [
+    "americas",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2026-12-03T17:00:01Z",
+   "lastSeen": "2026-12-04T12:27:00Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+     "publishedAt": "2026-12-04T06:28:41Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
+     "publishedAt": "2026-12-04T12:27:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+     "url": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
+     "publishedAt": "2026-12-03T17:00:01Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+     "url": "https://abcnews.com/International/wireStory/4-syrian-military-personnel-killed-houthi-attack-saudi-138627769",
+     "publishedAt": "2026-12-03T17:30:18Z"
+    }
+   ]
+  },
+  {
+   "id": "adfa7552cfe6",
+   "rank": 8,
+   "score": 3.998,
+   "category": "katastrofa",
+   "title": "Thousands missing since Nepal flood disaster declared dead",
+   "summary": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000. For…",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 5,
+   "regions": [
+    "americas",
+    "europe"
+   ],
+   "firstSeen": "2026-12-03T09:28:18Z",
+   "lastSeen": "2026-12-04T12:38:51Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Nepal confirms thousands more deaths from August floods",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T09:28:18Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Thousands missing since Nepal flood disaster declared dead",
+     "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+     "publishedAt": "2026-12-03T10:29:57Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+     "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+     "publishedAt": "2026-12-04T12:38:51Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Nepal declares thousands missing in August floods dead, clearing way for closure",
+     "url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196",
+     "publishedAt": "2026-12-03T13:06:21Z"
     },
     {
      "source": "Fox News",
-     "title": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
-     "url": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning",
-     "publishedAt": "2026-12-02T21:51:57Z"
+     "title": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
+     "url": "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter",
+     "publishedAt": "2026-12-03T21:27:44Z"
+    }
+   ]
+  },
+  {
+   "id": "96d962a6ab8d",
+   "rank": 9,
+   "score": 3.92,
+   "category": "pravo",
+   "title": "Philippine VP testifies in impeachment trial on charge of having unexplained wealth",
+   "summary": "Philippine Vice President Sara Duterte has taken the witness stand in her impeachment trial",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 3,
+   "regions": [
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-04T03:19:02Z",
+   "lastSeen": "2026-12-04T09:39:19Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Sara Duterte testifies on unexplained wealth in ‘politicised’ impeachment trial",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
+     "publishedAt": "2026-12-04T03:19:02Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Philippine VP Sara Duterte testifies at impeachment trial",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
+     "publishedAt": "2026-12-04T09:23:45Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+     "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
+     "publishedAt": "2026-12-04T09:39:19Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Philippine VP testifies in impeachment trial on charge of having unexplained wealth",
+     "url": "https://abcnews.com/International/wireStory/philippine-vice-president-testifies-impeachment-trial-charge-unexplained-138657273",
+     "publishedAt": "2026-12-04T07:54:55Z"
+    }
+   ]
+  },
+  {
+   "id": "51a5f68709db",
+   "rank": 10,
+   "score": 3.78,
+   "category": "zdravi",
+   "title": "What we know about the Senegal migrant boat tragedy",
+   "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 3,
+   "regions": [
+    "europe",
+    "asia",
+    "africa"
+   ],
+   "firstSeen": "2026-12-03T09:08:40Z",
+   "lastSeen": "2026-12-04T10:39:47Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "What we know about the Senegal migrant boat tragedy",
+     "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T16:26:47Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "TikTok removes some migrant boat content in response to Senegal complaint",
+     "url": "https://www.straitstimes.com/world/europe/tiktok-removes-some-migrant-boat-content-in-response-to-senegal-complaint",
+     "publishedAt": "2026-12-04T10:39:47Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "More than 100 feared dead on migrant boat off Mauritania",
+     "url": "http://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania/",
+     "publishedAt": "2026-12-03T09:08:40Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Senegal navy rescues 1,350 migrants from nine boats",
+     "url": "http://www.africanews.com/2026/12/03/senegal-navy-rescues-1350-migrants-from-nine-boats/",
+     "publishedAt": "2026-12-03T18:48:48Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Search continues for missing following migrant boat tragedy in Mauritania",
+     "url": "http://www.africanews.com/2026/12/04/search-continues-for-missing-following-migrant-boat-tragedy-in-mauritania/",
+     "publishedAt": "2026-12-04T09:16:12Z"
     }
    ]
   }

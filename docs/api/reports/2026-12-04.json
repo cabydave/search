@@ -1,0 +1,815 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T13:47:02Z",
+ "summarizer": "extractive",
+ "overview": null,
+ "stats": {
+  "sources": 26,
+  "articles": 542,
+  "clusters": 373
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "b26369c4dfcd",
+   "rank": 1,
+   "score": 10.57,
+   "category": "konflikt",
+   "title": "5 dead after fire at Russian nuclear arms research centre",
+   "summary": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire, officials said on Friday. The incident, which ‌occurred on Thursday evening at the Russian Federal Nuclear Centre in Sarov, 400km…",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 12,
+   "regions": [
+    "europe",
+    "asia",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-04T06:23:00Z",
+   "lastSeen": "2026-12-04T13:27:38Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+     "publishedAt": "2026-12-04T08:54:56Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "5 dead after fire at Russian nuclear arms research centre",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+     "publishedAt": "2026-12-04T10:02:02Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+     "publishedAt": "2026-12-04T13:08:09Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T13:27:11Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Five killed in fire at Russian nuclear research centre",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+     "publishedAt": "2026-12-04T13:27:38Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "5 killed as blast sparks fire at Russian nuclear weapons centre",
+     "url": "https://www.straitstimes.com/world/europe/russian-nuclear-research-centre-reports-serious-incident-but-says-there-is-no-risk-to-the-public",
+     "publishedAt": "2026-12-04T07:32:54Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
+     "url": "https://www.straitstimes.com/world/europe/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed",
+     "publishedAt": "2026-12-04T10:12:59Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Five die after gunpowder spontaneously ignites at Russian nuclear arms centre",
+     "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+     "publishedAt": "2026-12-04T06:23:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Fire kills five at Russia's main nuclear weapons research centre",
+     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+     "publishedAt": "2026-12-04T09:16:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Emergency at Russia's main nuclear research centre leaves five dead",
+     "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+     "publishedAt": "2026-12-04T10:59:23Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+     "publishedAt": "2026-12-04T11:04:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Russian officials say fire at nuclear research facility kills 5",
+     "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+     "publishedAt": "2026-12-04T12:37:49Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
+     "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
+     "publishedAt": "2026-12-04T08:58:24Z"
+    }
+   ]
+  },
+  {
+   "id": "570f3265eb80",
+   "rank": 2,
+   "score": 10.034,
+   "category": "politika",
+   "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
+   "summary": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain’s ambassador in Moscow saying it was a “fake”, while France summoned a senior Russian diplomat in Paris to protest against Moscow’s complaints. Russia says it is convinced that the transcript of an alleged October 16 phone call…",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 11,
+   "regions": [
+    "europe",
+    "asia",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-03T18:48:17Z",
+   "lastSeen": "2026-12-04T13:39:23Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T18:48:17Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Live: French envoy arrives at Russian foreign ministry amid 'fake' Macron-Burnham transcript row",
+     "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+     "publishedAt": "2026-12-04T06:37:57Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+     "publishedAt": "2026-12-04T10:24:28Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
+     "publishedAt": "2026-12-04T11:30:24Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
+     "url": "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france",
+     "publishedAt": "2026-12-04T12:43:19Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+     "publishedAt": "2026-12-04T12:56:09Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Russia: Diplomatic row over alleged Macron-Burnham transcript",
+     "url": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript",
+     "publishedAt": "2026-12-04T13:39:23Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Russia trades barbs and diplomatic summons with UK and France over alleged call transcript",
+     "url": "https://www.straitstimes.com/world/europe/russia-trades-barbs-and-diplomatic-summons-with-uk-and-france-over-alleged-call-transcript",
+     "publishedAt": "2026-12-04T09:56:58Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+     "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+     "publishedAt": "2026-12-03T19:21:22Z"
+    },
+    {
+     "source": "RFI",
+     "title": "France summons Russian envoy over Macron-Burnham 'fake' transcript",
+     "url": "https://www.rfi.fr/en/france/20261204-france-summons-russian-envoy-over-macron-burnham-fake-transcript",
+     "publishedAt": "2026-12-04T10:46:14Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia summons UK, French ambassadors over Macron-Burnham transcript branded fake",
+     "url": "https://abcnews.com/International/wireStory/russia-summons-uk-french-ambassadors-alleged-macron-burnham-138658515",
+     "publishedAt": "2026-12-04T11:34:46Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+     "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
+     "publishedAt": "2026-12-03T20:22:44Z"
+    },
+    {
+     "source": "Politico Europe",
+     "title": "Macron, Burnham and the bogus phone call",
+     "url": "https://www.politico.eu/article/emmanuel-macron-andy-burnham-and-the-unlikely-phone-call/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "publishedAt": "2026-12-04T03:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "40f255c5172f",
+   "rank": 3,
+   "score": 8.941,
+   "category": "pravo",
+   "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+   "summary": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "asia",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-04T04:04:23Z",
+   "lastSeen": "2026-12-04T12:21:09Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Guilty of ‘butchery’: ex-husband, 2 former in-laws convicted of murdering Abby Choi",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+     "publishedAt": "2026-12-04T04:04:23Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T04:38:48Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+     "publishedAt": "2026-12-04T05:24:48Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Trial shows how ‘sensible arrangement’ between Abby Choi, partner, ex-husband fell apart",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376843/trial-shows-how-sensible-arrangement-between-abby-choi-partner-ex-husband-fell-apart",
+     "publishedAt": "2026-12-04T07:20:46Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+     "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+     "publishedAt": "2026-12-04T08:20:17Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Tears and cheers after marathon trial that brought Abby Choi’s killers to justice",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
+     "publishedAt": "2026-12-04T10:25:18Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Ex-husband and in-laws of Hong Kong model found guilty of murder",
+     "url": "https://news.sky.com/story/ex-husband-and-in-laws-of-hong-kong-model-abby-choi-found-guilty-of-murder-13619792",
+     "publishedAt": "2026-12-04T04:40:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+     "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
+     "publishedAt": "2026-12-04T10:38:25Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Model Abby Choi's ex-husband, in-laws found guilty of murder",
+     "url": "https://www.cbsnews.com/news/abby-choi-murder-ex-husband-in-laws-found-guilty-hong-kong/",
+     "publishedAt": "2026-12-04T11:40:30Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Abby Choi murder: Ex-husband, two former in-laws found guilty nearly four years after Hong Kong model's killing over property dispute; 'This wasn't just murder, it was butchery'",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/abby-choi-murder-ex-husband-two-former-in-laws-found-guilty-nearly-four-years-after-hong-kong-models-killing-over-property-dispute-this-wasnt-just-murder-it-was-butchery/articleshow/136453474.cms",
+     "publishedAt": "2026-12-04T12:21:09Z"
+    }
+   ]
+  },
+  {
+   "id": "64a1d6723076",
+   "rank": 4,
+   "score": 8.037,
+   "category": "veda",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 11,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-03T10:00:00Z",
+   "lastSeen": "2026-12-04T13:39:52Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Where in the world is Alice Huang?",
+     "url": "https://www.washingtonpost.com/world/2026/12/03/where-world-is-alice-huang/",
+     "publishedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-03T14:57:00Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "What we learned from Jensen Huang's tense Senate hearing",
+     "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T22:57:43Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+     "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+     "publishedAt": "2026-12-04T04:49:47Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Jensen Huang grilling, Kim state visit, China economy meeting",
+     "url": "https://www.scmp.com/plus/tech/tech-war/article/3376860/jensen-huang-grilling-kim-state-visit-china-economy-meeting",
+     "publishedAt": "2026-12-04T09:00:14Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T12:41:08Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+     "publishedAt": "2026-12-04T13:15:27Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Jensen Huang at US Senate hearing: A humbling moment for Silicon Valley’s most powerful man",
+     "url": "https://www.straitstimes.com/world/united-states/jensen-huang-at-us-senate-hearing-a-humbling-moment-for-silicon-valleys-most-powerful-man",
+     "publishedAt": "2026-12-03T23:10:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Jensen Huang’s new revelations on affairs expose security blind spot",
+     "url": "https://www.straitstimes.com/world/united-states/jensen-huangs-new-revelations-on-affairs-expose-security-blindspot",
+     "publishedAt": "2026-12-04T02:20:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+     "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+     "publishedAt": "2026-12-03T17:48:16Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
+     "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
+     "publishedAt": "2026-12-03T18:26:41Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+     "url": "https://www.euronews.com/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+     "publishedAt": "2026-12-03T21:44:59Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "\"You sold out your country\": Senator confronts Nvidia's Jensen Huang",
+     "url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+     "publishedAt": "2026-12-04T06:31:36Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+     "publishedAt": "2026-12-04T07:35:59Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "'I need to be more careful': Nvidia chief under scrutiny over chip smuggling and affair",
+     "url": "https://www.latimes.com/politics/story/2026-12-03/i-need-to-be-more-careful-nvidia-chief-under-scrutiny-over-chip-smuggling-affair",
+     "publishedAt": "2026-12-03T19:08:47Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+     "publishedAt": "2026-12-03T22:08:09Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "publishedAt": "2026-12-04T01:57:58Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+     "publishedAt": "2026-12-04T12:26:31Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+     "publishedAt": "2026-12-04T13:39:52Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+     "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-03T23:56:00Z"
+    }
+   ]
+  },
+  {
+   "id": "19eaf011a254",
+   "rank": 5,
+   "score": 6.951,
+   "category": "politika",
+   "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-03T08:31:44Z",
+   "lastSeen": "2026-12-04T13:30:00Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+     "publishedAt": "2026-12-04T03:49:54Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T04:22:31Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+     "publishedAt": "2026-12-04T07:45:53Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+     "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "publishedAt": "2026-12-04T12:43:24Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Edmundo González, who proved he beat Maduro in 2024 vote, returns to Venezuela",
+     "url": "https://www.washingtonpost.com/world/2026/12/04/edmundo-gonzlez-who-proved-he-beat-maduro-2024-vote-returns-venezuela/",
+     "publishedAt": "2026-12-04T13:30:00Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+     "publishedAt": "2026-12-04T06:32:22Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Venezuela's interior minister says 'let him come' as opposition leader González prepares to return from exile",
+     "url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
+     "publishedAt": "2026-12-03T08:31:44Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+     "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+     "publishedAt": "2026-12-04T02:58:02Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+     "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile",
+     "publishedAt": "2026-12-04T10:20:17Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+     "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
+     "publishedAt": "2026-12-04T10:20:23Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+     "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-03T23:52:00Z"
+    }
+   ]
+  },
+  {
+   "id": "4d9d87bcedc9",
+   "rank": 6,
+   "score": 5.925,
+   "category": "politika",
+   "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+   "summary": "Gadi Eisenkot appeared back on track on Thursday in his bid to unseat Israeli Prime Minister Benjamin Netanyahu, after a group of allied lawmakers broke with their party leader's rejection of forming a coalition that depends on Israel's main Arab factions.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-03T08:44:10Z",
+   "lastSeen": "2026-12-04T10:58:08Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government",
+     "url": "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
+     "publishedAt": "2026-12-03T15:17:46Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+     "publishedAt": "2026-12-03T15:29:46Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+     "publishedAt": "2026-12-03T21:02:45Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+     "url": "https://www.france24.com/en/video/20261204-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
+     "publishedAt": "2026-12-04T10:58:08Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Gadi Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+     "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
+     "publishedAt": "2026-12-04T00:39:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition",
+     "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+     "publishedAt": "2026-12-03T08:44:10Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+     "publishedAt": "2026-12-03T16:56:50Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "Israel opposition races to build coalition that could end Netanyahu's rule",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-03/israel-opposition-races-to-build-coalition-to-end-netanyahus-rule",
+     "publishedAt": "2026-12-03T20:18:18Z"
+    }
+   ]
+  },
+  {
+   "id": "c52c8017770f",
+   "rank": 7,
+   "score": 4.592,
+   "category": "konflikt",
+   "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+   "summary": "Four Syrian military officers, including the navy commander, were killed Thursday in a Houthi strike on a Saudi military base",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 4,
+   "regions": [
+    "americas",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2026-12-03T17:00:01Z",
+   "lastSeen": "2026-12-04T12:27:00Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+     "publishedAt": "2026-12-04T06:28:41Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
+     "publishedAt": "2026-12-04T12:27:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+     "url": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
+     "publishedAt": "2026-12-03T17:00:01Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+     "url": "https://abcnews.com/International/wireStory/4-syrian-military-personnel-killed-houthi-attack-saudi-138627769",
+     "publishedAt": "2026-12-03T17:30:18Z"
+    }
+   ]
+  },
+  {
+   "id": "adfa7552cfe6",
+   "rank": 8,
+   "score": 3.998,
+   "category": "katastrofa",
+   "title": "Thousands missing since Nepal flood disaster declared dead",
+   "summary": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000. For…",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 5,
+   "regions": [
+    "americas",
+    "europe"
+   ],
+   "firstSeen": "2026-12-03T09:28:18Z",
+   "lastSeen": "2026-12-04T12:38:51Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Nepal confirms thousands more deaths from August floods",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T09:28:18Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Thousands missing since Nepal flood disaster declared dead",
+     "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+     "publishedAt": "2026-12-03T10:29:57Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+     "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+     "publishedAt": "2026-12-04T12:38:51Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Nepal declares thousands missing in August floods dead, clearing way for closure",
+     "url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196",
+     "publishedAt": "2026-12-03T13:06:21Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
+     "url": "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter",
+     "publishedAt": "2026-12-03T21:27:44Z"
+    }
+   ]
+  },
+  {
+   "id": "96d962a6ab8d",
+   "rank": 9,
+   "score": 3.92,
+   "category": "pravo",
+   "title": "Philippine VP testifies in impeachment trial on charge of having unexplained wealth",
+   "summary": "Philippine Vice President Sara Duterte has taken the witness stand in her impeachment trial",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 3,
+   "regions": [
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-04T03:19:02Z",
+   "lastSeen": "2026-12-04T09:39:19Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Sara Duterte testifies on unexplained wealth in ‘politicised’ impeachment trial",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
+     "publishedAt": "2026-12-04T03:19:02Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Philippine VP Sara Duterte testifies at impeachment trial",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
+     "publishedAt": "2026-12-04T09:23:45Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+     "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
+     "publishedAt": "2026-12-04T09:39:19Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Philippine VP testifies in impeachment trial on charge of having unexplained wealth",
+     "url": "https://abcnews.com/International/wireStory/philippine-vice-president-testifies-impeachment-trial-charge-unexplained-138657273",
+     "publishedAt": "2026-12-04T07:54:55Z"
+    }
+   ]
+  },
+  {
+   "id": "51a5f68709db",
+   "rank": 10,
+   "score": 3.78,
+   "category": "zdravi",
+   "title": "What we know about the Senegal migrant boat tragedy",
+   "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 3,
+   "regions": [
+    "europe",
+    "asia",
+    "africa"
+   ],
+   "firstSeen": "2026-12-03T09:08:40Z",
+   "lastSeen": "2026-12-04T10:39:47Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "What we know about the Senegal migrant boat tragedy",
+     "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-03T16:26:47Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "TikTok removes some migrant boat content in response to Senegal complaint",
+     "url": "https://www.straitstimes.com/world/europe/tiktok-removes-some-migrant-boat-content-in-response-to-senegal-complaint",
+     "publishedAt": "2026-12-04T10:39:47Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "More than 100 feared dead on migrant boat off Mauritania",
+     "url": "http://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania/",
+     "publishedAt": "2026-12-03T09:08:40Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Senegal navy rescues 1,350 migrants from nine boats",
+     "url": "http://www.africanews.com/2026/12/03/senegal-navy-rescues-1350-migrants-from-nine-boats/",
+     "publishedAt": "2026-12-03T18:48:48Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Search continues for missing following migrant boat tragedy in Mauritania",
+     "url": "http://www.africanews.com/2026/12/04/search-continues-for-missing-following-migrant-boat-tragedy-in-mauritania/",
+     "publishedAt": "2026-12-04T09:16:12Z"
+    }
+   ]
+  }
+ ]
+}
