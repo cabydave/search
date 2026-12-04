@@ -3,59 +3,51 @@
 //
 //     swift Tools/MakeIcon.swift .
 //
-// Stejná mřížka 1024 a stejná čísla jako MarkGeometry v Views/Mark.swift.
+// Stejná mřížka 1024 a stejné přihrádky jako MarkGeometry v Views/Mark.swift.
 // Core Graphics počítá y nahoru, SwiftUI dolů – proto 1024 − y.
 //
-// Žádná záře, žádný bloom ani opar kolem tečky: plná barva na plném podkladu
-// musí obstát sama. Měkké světlo kolem tvaru je nejlevnější způsob, jak
-// ikona začne vypadat vygenerovaně, ne nakresleně.
+// Plné barvy na plném podkladu, žádný přechod ani záře: ikona musí obstát
+// sama, měkké světlo je nejlevnější cesta k „vygenerovanému“ vzhledu.
 
 import AppKit
 import CoreGraphics
 import Foundation
 
 let size = 1024.0
-let center = CGPoint(x: 512, y: 1024 - 548)
-let radius = 300.0
-let thickness = 92.0
-let dotAngle = 45.0            // v CG souřadnicích nahoru = kladný úhel
-let dotRadius = 88.0
-let gap = 30.0
+let bars: [CGRect] = [
+    CGRect(x: 205, y: 239, width: 614, height: 171),
+    CGRect(x: 205, y: 461, width: 444, height: 137),
+    CGRect(x: 205, y: 649, width: 290, height: 137),
+]
 
-// Ikona má kolem značky víc vzduchu než aplikace: značka zabírá ~64 % plochy.
-let iconScale = 0.80
-func s(_ p: CGPoint) -> CGPoint {
-    CGPoint(x: 512 + (p.x - 512) * iconScale, y: 512 + (p.y - 512) * iconScale)
-}
-
-var dotCenter: CGPoint {
-    let a = dotAngle * .pi / 180
-    return CGPoint(x: center.x + radius * cos(a), y: center.y + radius * sin(a))
+func rgb(_ hex: UInt32, _ alpha: CGFloat = 1) -> CGColor {
+    CGColor(red: CGFloat((hex >> 16) & 0xFF) / 255, green: CGFloat((hex >> 8) & 0xFF) / 255,
+            blue: CGFloat(hex & 0xFF) / 255, alpha: alpha)
 }
 
 enum Variant: CaseIterable {
     case light, dark, tinted
 
-    var background: [CGColor]? {
+    var background: CGColor? {
         switch self {
-        case .light:
-            return [CGColor(red: 0.098, green: 0.141, blue: 0.231, alpha: 1),
-                    CGColor(red: 0.031, green: 0.047, blue: 0.086, alpha: 1)]
-        case .dark:
-            return [CGColor(red: 0.055, green: 0.071, blue: 0.110, alpha: 1),
-                    CGColor(red: 0.012, green: 0.016, blue: 0.027, alpha: 1)]
-        case .tinted:
-            return nil
+        case .light: return rgb(0x1E1E1E)
+        case .dark: return rgb(0x0C0C0B)
+        case .tinted: return nil
         }
     }
 
-    var ring: CGColor { CGColor(red: 1, green: 1, blue: 1, alpha: 1) }
-
-    var dot: CGColor {
+    var top: CGColor {
         switch self {
-        case .light: return CGColor(red: 1.000, green: 0.373, blue: 0.290, alpha: 1)
-        case .dark: return CGColor(red: 1.000, green: 0.447, blue: 0.369, alpha: 1)
-        case .tinted: return CGColor(gray: 1, alpha: 0.6)
+        case .light: return rgb(0x9FCC5E)
+        case .dark: return rgb(0xA6D466)
+        case .tinted: return CGColor(gray: 1, alpha: 1)
+        }
+    }
+
+    var rest: CGColor {
+        switch self {
+        case .light, .dark: return rgb(0xF2F2F0)
+        case .tinted: return CGColor(gray: 1, alpha: 0.55)
         }
     }
 
@@ -74,28 +66,18 @@ func draw(_ variant: Variant) -> CGImage {
                         bitsPerComponent: 8, bytesPerRow: 0, space: space,
                         bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
 
-    if let colors = variant.background {
-        let gradient = CGGradient(colorsSpace: space, colors: colors as CFArray, locations: [0, 1])!
-        ctx.drawLinearGradient(gradient, start: CGPoint(x: 0, y: size), end: CGPoint(x: size, y: 0), options: [])
+    if let background = variant.background {
+        ctx.setFillColor(background)
+        ctx.fill(CGRect(x: 0, y: 0, width: size, height: size))
     }
 
-    let c = s(center)
-    let r = radius * iconScale
-    let d = s(dotCenter)
-    let dr = dotRadius * iconScale
-
-    // Kruh s výřezem kolem tečky – stejné úhly jako MarkRing v aplikaci.
-    let half = 2 * asin(min(1, (dotRadius + gap + thickness / 2) / (2 * radius))) * 180 / .pi
-    let start = (dotAngle - half) * .pi / 180
-    let end = (dotAngle - 360 + half) * .pi / 180
-    ctx.setLineCap(.round)
-    ctx.setLineWidth(thickness * iconScale)
-    ctx.setStrokeColor(variant.ring)
-    ctx.addArc(center: c, radius: r, startAngle: start, endAngle: end, clockwise: true)
-    ctx.strokePath()
-
-    ctx.setFillColor(variant.dot)
-    ctx.fillEllipse(in: CGRect(x: d.x - dr, y: d.y - dr, width: dr * 2, height: dr * 2))
+    for (index, bar) in bars.enumerated() {
+        let rect = CGRect(x: bar.minX, y: size - bar.maxY, width: bar.width, height: bar.height)
+        let radius = bar.height / 2
+        ctx.addPath(CGPath(roundedRect: rect, cornerWidth: radius, cornerHeight: radius, transform: nil))
+        ctx.setFillColor(index == 0 ? variant.top : variant.rest)
+        ctx.fillPath()
+    }
     return ctx.makeImage()!
 }
 

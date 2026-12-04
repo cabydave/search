@@ -7,9 +7,11 @@ struct TodayView: View {
     var body: some View {
         NavigationStack {
             content
-                .navigationTitle(Text(verbatim: "Svět dnes"))
-                .background(Color(.systemGroupedBackground))
-                .navigationDestination(item: $debugEvent) { EventDetailView(event: $0) }
+                .navigationTitle(Text("Today", comment: "Tab bar item"))
+                .background(Palette.canvas)
+                .navigationDestination(item: $debugEvent) { event in
+                    EventDetailView(event: event, upNext: (store.latest?.events ?? []).after(event))
+                }
                 .onChange(of: store.latest?.date, initial: true) { _, _ in
                     if LaunchOptions.openTopEvent, debugEvent == nil {
                         debugEvent = store.latest?.events.first
@@ -64,38 +66,70 @@ struct TodayView: View {
     }
 }
 
-/// Feed jednoho dne – sdílí ho Dnes i Archiv.
+extension Array where Element == WorldEvent {
+    /// Události za danou – fronta pro tlačítko „Další“ v detailu.
+    func after(_ event: WorldEvent) -> [WorldEvent] {
+        guard let index = firstIndex(where: { $0.id == event.id }) else { return [] }
+        return Array(self[index...].dropFirst())
+    }
+}
+
+/// Bento jednoho dne – sdílí ho Dnes i Archiv. Největší dlaždice = nejvýznamnější
+/// událost, čísla a metriky místo fotek.
 struct ReportFeed: View {
     let report: DailyReport
     var notices: [String] = []
+    @State private var filter: EventCategory?
     @Namespace private var zoom
+
+    private var events: [WorldEvent] {
+        guard let filter else { return report.events }
+        return report.events.filter { $0.category == filter }
+    }
+
+    /// Jen kategorie, které v tomhle vydání opravdu jsou, v pořadí prvního výskytu.
+    private var categories: [EventCategory] {
+        var seen = Set<EventCategory>()
+        return report.events.map(\.category).filter { seen.insert($0).inserted }
+    }
 
     var body: some View {
         ScrollView {
-            LazyVStack(alignment: .leading, spacing: 12) {
+            LazyVStack(alignment: .leading, spacing: Design.gap) {
                 header
                     .padding(.horizontal, 4)
                     .padding(.bottom, 4)
 
+                if categories.count > 1 {
+                    filterBar
+                }
+
                 ForEach(notices, id: \.self) { notice in
-                    Label(notice, systemImage: "info.circle")
-                        .font(.footnote)
-                        .foregroundStyle(.orange)
-                        .card(tint: .orange)
-                }
-
-                if let top = report.events.first {
-                    link(to: top) { HeroCard(event: top) }
-                }
-
-                if report.events.count > 1 {
-                    Text("More stories", comment: "Section heading above events 2-10")
-                        .font(.title3.weight(.bold))
-                        .padding(.top, 14)
-                        .padding(.horizontal, 4)
-                    ForEach(report.events.dropFirst()) { event in
-                        link(to: event) { EventCard(event: event) }
+                    Label {
+                        Text(notice)
+                    } icon: {
+                        Image(systemName: "info.circle.fill").foregroundStyle(.orange)
                     }
+                    .font(.footnote)
+                    .tile(padding: 14, radius: Design.smallRadius)
+                }
+
+                if let top = events.first {
+                    link(to: top) { HeroTile(event: top) }
+                }
+
+                if filter == nil {
+                    HStack(spacing: Design.gap) {
+                        StatTile(value: report.events.count.formatted(),
+                                 label: String(localized: "Stories", comment: "Stat tile label under the number of events in today's briefing"),
+                                 style: .lime)
+                        StatTile(value: report.stats.sources.formatted(),
+                                 label: String(localized: "Sources", comment: "Stat tile label under a count of news sources"))
+                    }
+                }
+
+                ForEach(events.dropFirst()) { event in
+                    link(to: event) { EventTile(event: event) }
                 }
 
                 footer
@@ -106,8 +140,9 @@ struct ReportFeed: View {
                     .padding(.vertical, 20)
             }
             .padding(.horizontal, Design.screenPadding)
+            .animation(.snappy, value: filter)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(Palette.canvas)
     }
 
     private var header: some View {
@@ -125,10 +160,36 @@ struct ReportFeed: View {
         }
     }
 
-    private func link<CardContent: View>(to event: WorldEvent,
-                                         @ViewBuilder label: () -> CardContent) -> some View {
+    private var filterBar: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 6) {
+                filterButton(nil, title: String(localized: "All", comment: "Filter pill showing events of every category"))
+                ForEach(categories, id: \.self) { category in
+                    filterButton(category, title: category.title)
+                }
+            }
+            .padding(.horizontal, Design.screenPadding)
+        }
+        .padding(.horizontal, -Design.screenPadding)
+    }
+
+    private func filterButton(_ category: EventCategory?, title: String) -> some View {
+        let selected = filter == category
+        return Button {
+            filter = category
+        } label: {
+            Pill(text: title, style: selected ? .ink : .plain)
+                .frame(minHeight: 44)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+
+    private func link<TileContent: View>(to event: WorldEvent,
+                                         @ViewBuilder label: () -> TileContent) -> some View {
         NavigationLink {
-            EventDetailView(event: event)
+            EventDetailView(event: event, upNext: events.after(event))
                 .zoomTransition(id: event.id, in: zoom)
         } label: {
             label()
@@ -147,68 +208,62 @@ struct ReportFeed: View {
     }
 }
 
-private struct HeroCard: View {
+private struct HeroTile: View {
     let event: WorldEvent
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack {
-                Text("TOP STORY", comment: "Label above the most significant event of the day; shown in capitals")
-                    .font(.caption.weight(.bold))
-                    .kerning(0.5)
-                    .foregroundStyle(event.category.tint)
+            HStack(alignment: .center) {
+                Pill(text: event.category.title, style: .lime)
                 Spacer()
-                Image(systemName: event.category.symbol)
-                    .font(.title2)
-                    .foregroundStyle(event.category.tint)
-                    .accessibilityHidden(true)
+                RankNumber(rank: event.rank, font: .largeTitle)
+                    .foregroundStyle(Palette.lime)
             }
+            Text("TOP STORY", comment: "Label above the most significant event of the day; shown in capitals")
+                .font(.caption.weight(.bold))
+                .kerning(0.5)
+                .foregroundStyle(.secondary)
             Text(event.title)
                 .font(.title2.weight(.bold))
-                .foregroundStyle(.primary)
                 .fixedSize(horizontal: false, vertical: true)
             Text(event.summary)
                 .font(.body)
                 .foregroundStyle(.secondary)
-                .lineLimit(5)
+                .lineLimit(4)
+                .fixedSize(horizontal: false, vertical: true)
             CoverageRow(event: event)
                 .padding(.top, 2)
         }
         .multilineTextAlignment(.leading)
-        .card(tint: event.category.tint)
+        .tile(.ink, padding: 20)
         .accessibilityElement(children: .combine)
     }
 }
 
-private struct EventCard: View {
+private struct EventTile: View {
     let event: WorldEvent
 
     var body: some View {
         HStack(alignment: .firstTextBaseline, spacing: 14) {
-            Text(event.rank, format: .number)
-                .font(.title.weight(.bold))
-                .fontDesign(.rounded)
-                .monospacedDigit()
-                .foregroundStyle(event.category.tint)
-                .frame(minWidth: 30, alignment: .leading)
-                .accessibilityHidden(true)
+            RankNumber(rank: event.rank)
+                .frame(minWidth: 34, alignment: .leading)
 
             VStack(alignment: .leading, spacing: 6) {
                 CategoryLabel(category: event.category, location: event.location)
                 Text(event.title)
                     .font(.headline)
-                    .foregroundStyle(.primary)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(event.summary)
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .lineLimit(2)
+                    .fixedSize(horizontal: false, vertical: true)
                 CoverageRow(event: event)
                     .padding(.top, 2)
             }
         }
         .multilineTextAlignment(.leading)
-        .card()
+        .tile(radius: Design.smallRadius)
         .accessibilityElement(children: .combine)
     }
 }
@@ -235,14 +290,14 @@ struct CategoryLabel: View {
     var body: some View {
         HStack(spacing: 6) {
             Text(category.title.uppercased())
-                .foregroundStyle(category.tint)
                 .kerning(0.3)
             if let location {
                 Text(verbatim: "·").foregroundStyle(.tertiary)
-                Text(location).foregroundStyle(.secondary)
+                Text(location)
             }
         }
         .font(.caption.weight(.bold))
+        .foregroundStyle(.secondary)
         .lineLimit(1)
     }
 }
@@ -260,36 +315,6 @@ extension EventCategory {
         case .pravo: String(localized: "Justice", comment: "News category: courts, crime and law")
         case .spolecnost: String(localized: "Society", comment: "News category")
         case .ostatni: String(localized: "Other", comment: "News category for everything else")
-        }
-    }
-
-    var symbol: String {
-        switch self {
-        case .konflikt: "shield.lefthalf.filled"
-        case .politika: "building.columns.fill"
-        case .ekonomika: "chart.line.uptrend.xyaxis"
-        case .katastrofa: "exclamationmark.triangle.fill"
-        case .zdravi: "cross.case.fill"
-        case .veda: "atom"
-        case .klima: "leaf.fill"
-        case .pravo: "scalemass.fill"
-        case .spolecnost: "person.3.fill"
-        case .ostatni: "circle.grid.2x2.fill"
-        }
-    }
-
-    var tint: Color {
-        switch self {
-        case .konflikt: .red
-        case .politika: .indigo
-        case .ekonomika: .green
-        case .katastrofa: .orange
-        case .zdravi: .pink
-        case .veda: .teal
-        case .klima: .mint
-        case .pravo: .brown
-        case .spolecnost: .purple
-        case .ostatni: .gray
         }
     }
 }

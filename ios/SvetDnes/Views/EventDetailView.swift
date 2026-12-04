@@ -3,17 +3,25 @@ import SwiftUI
 
 struct EventDetailView: View {
     let event: WorldEvent
+    /// Zbytek vydání za touto událostí – plovoucí tlačítko „Další“.
+    var upNext: [WorldEvent] = []
     @State private var openedURL: IdentifiableURL?
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
-                header
+            VStack(alignment: .leading, spacing: Design.gap) {
+                hero
+                Text(event.summary)
+                    .font(.body)
+                    .lineSpacing(3)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .tile(radius: Design.smallRadius)
                 if let why = event.whyItMatters {
                     callout(why)
                 }
                 stats
                 sources
+                    .padding(.top, 8)
                 Group {
                     if event.aiSummary {
                         Text("Summarised by AI from the headlines and standfirsts of the articles below. Check the originals for details.",
@@ -26,11 +34,13 @@ struct EventDetailView: View {
                 .font(.footnote)
                 .foregroundStyle(.secondary)
                 .padding(.horizontal, 4)
+                .padding(.top, 4)
             }
             .padding(.horizontal, Design.screenPadding)
-            .padding(.bottom, 32)
+            .padding(.top, 8)
+            .padding(.bottom, 24)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(Palette.canvas)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             if let link = event.articles.first?.link {
@@ -39,26 +49,36 @@ struct EventDetailView: View {
                 }
             }
         }
+        .safeAreaInset(edge: .bottom) {
+            if let next = upNext.first {
+                nextButton(next)
+            }
+        }
         .sheet(item: $openedURL) { item in
             SafariView(url: item.url)
                 .ignoresSafeArea()
         }
     }
 
-    private var header: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            CategoryLabel(category: event.category, location: event.location)
+    private var hero: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .center) {
+                Pill(text: event.category.title, style: .lime)
+                Spacer()
+                RankNumber(rank: event.rank, font: .largeTitle)
+                    .foregroundStyle(Palette.lime)
+            }
             Text(event.title)
-                .font(.largeTitle.weight(.bold))
+                .font(.title.weight(.bold))
                 .fixedSize(horizontal: false, vertical: true)
-            Text(event.summary)
-                .font(.title3)
-                .lineSpacing(3)
-                .foregroundStyle(.primary.opacity(0.9))
-                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader)
+            if let location = event.location {
+                Label(location, systemImage: "mappin.and.ellipse")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
         }
-        .padding(.horizontal, 4)
-        .padding(.top, 8)
+        .tile(.ink, padding: 20)
     }
 
     private func callout(_ text: String) -> some View {
@@ -69,17 +89,16 @@ struct EventDetailView: View {
                 Image(systemName: "lightbulb.fill")
             }
             .font(.subheadline.weight(.semibold))
-            .foregroundStyle(event.category.tint)
             Text(text)
                 .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .card(tint: event.category.tint)
+        .tile(.lime, radius: Design.smallRadius)
     }
 
     /// Popisky jsou podstatná jména bez čísla ve větě, takže žádné skloňování.
     private var stats: some View {
-        HStack(spacing: 10) {
+        HStack(spacing: Design.gap) {
             StatTile(value: event.sourceCount.formatted(),
                      label: String(localized: "Sources", comment: "Stat tile label under a count of news sources"))
             StatTile(value: event.regions.count.formatted(),
@@ -87,7 +106,6 @@ struct EventDetailView: View {
             StatTile(value: ReportDate.time(event.lastSeen),
                      label: String(localized: "Latest report", comment: "Stat tile label under the time of the newest article"))
         }
-        .accessibilityElement(children: .combine)
     }
 
     private var sources: some View {
@@ -106,7 +124,7 @@ struct EventDetailView: View {
             VStack(spacing: 0) {
                 ForEach(Array(event.articles.enumerated()), id: \.element.id) { index, article in
                     if index > 0 {
-                        Divider().padding(.leading, Design.cardPadding)
+                        Divider().padding(.leading, Design.tilePadding)
                     }
                     ArticleRow(article: article) {
                         if let url = article.link, ["http", "https"].contains(url.scheme?.lowercased() ?? "") {
@@ -115,34 +133,34 @@ struct EventDetailView: View {
                     }
                 }
             }
-            .background(Color(.secondarySystemGroupedBackground),
-                        in: RoundedRectangle(cornerRadius: Design.cardRadius, style: .continuous))
+            .background(Palette.tile, in: RoundedRectangle(cornerRadius: Design.smallRadius, style: .continuous))
         }
     }
-}
 
-private struct StatTile: View {
-    let value: String
-    let label: String
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(value)
-                .font(.title2.weight(.bold))
-                .fontDesign(.rounded)
-                .monospacedDigit()
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
-            Text(label)
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .lineLimit(1)
-                .minimumScaleFactor(0.8)
+    /// Plovoucí skleněné tlačítko na další událost – jediné sklo nad obsahem.
+    private func nextButton(_ next: WorldEvent) -> some View {
+        NavigationLink {
+            EventDetailView(event: next, upNext: Array(upNext.dropFirst()))
+        } label: {
+            HStack(spacing: 10) {
+                Text("Next", comment: "Floating button that opens the next event of the briefing")
+                    .font(.subheadline.weight(.semibold))
+                Text(verbatim: "\(String(format: "%02d", next.rank)) · \(next.category.title)")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                Image(systemName: "arrow.right")
+                    .font(.subheadline.weight(.semibold))
+                    .accessibilityHidden(true)
+            }
+            .foregroundStyle(.primary)
+            .padding(.horizontal, 22)
+            .frame(minHeight: 50)
+            .glassButton(in: Capsule())
         }
-        .padding(14)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(.secondarySystemGroupedBackground),
-                    in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .buttonStyle(PressableCardStyle())
+        .padding(.bottom, 8)
+        .accessibilityLabel(Text(verbatim: "\(String(localized: "Next", comment: "Floating button that opens the next event of the briefing")): \(next.title)"))
     }
 }
 
@@ -176,7 +194,7 @@ private struct ArticleRow: View {
                     .foregroundStyle(.tertiary)
                     .accessibilityHidden(true)
             }
-            .padding(.horizontal, Design.cardPadding)
+            .padding(.horizontal, Design.tilePadding)
             .padding(.vertical, 14)
             .contentShape(Rectangle())
         }

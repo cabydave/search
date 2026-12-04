@@ -1,21 +1,20 @@
 import SwiftUI
 
-/// První vteřina aplikace: svět se nakreslí, pak na jeho okraj dopadne dnešek.
+/// První vteřina aplikace: přihrádky se seřadí od nejdůležitější.
 /// Začíná ve stejné barvě jako systémová launch screen, takže nic neblikne.
 struct SplashView: View {
     var onFinish: () -> Void
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var ring: CGFloat = 0
-    @State private var dot: CGFloat = 0
+    @State private var progress: CGFloat = 0
     @State private var wordmark: Double = 0
 
     var body: some View {
         ZStack {
             Color("LaunchBackground").ignoresSafeArea()
             VStack(spacing: 28) {
-                Mark(progress: ring, dotProgress: dot)
-                    .frame(height: 120)
+                Mark(progress: progress)
+                    .frame(height: 104)
                 Wordmark(size: 30)
                     .opacity(wordmark)
             }
@@ -26,16 +25,14 @@ struct SplashView: View {
 
     private func run() async {
         guard !reduceMotion, !LaunchOptions.skipAnimations else {
-            ring = 1; dot = 1; wordmark = 1
+            progress = 1; wordmark = 1
             try? await Task.sleep(for: .seconds(0.4))
             onFinish()
             return
         }
-        withAnimation(.easeInOut(duration: 0.6)) { ring = 1 }
-        try? await Task.sleep(for: .seconds(0.45))
-        withAnimation(.spring(response: 0.42, dampingFraction: 0.55)) { dot = 1 }
-        withAnimation(.easeOut(duration: 0.4).delay(0.1)) { wordmark = 1 }
-        try? await Task.sleep(for: .seconds(0.95))
+        withAnimation(.spring(response: 0.7, dampingFraction: 0.85)) { progress = 1 }
+        withAnimation(.easeOut(duration: 0.4).delay(0.35)) { wordmark = 1 }
+        try? await Task.sleep(for: .seconds(1.3))
         onFinish()
     }
 }
@@ -86,9 +83,9 @@ struct WelcomeView: View {
                 } label: {
                     Text("Turn On Morning Notification", comment: "Welcome screen primary button")
                         .font(.headline)
-                        .foregroundStyle(.white)
+                        .foregroundStyle(Palette.onLime)
                         .frame(maxWidth: .infinity, minHeight: 54)
-                        .glassCallToAction(in: Capsule(), tint: .accentColor)
+                        .glassCallToAction(in: Capsule(), tint: Palette.lime)
                 }
                 .buttonStyle(PressableCardStyle())
 
@@ -101,7 +98,7 @@ struct WelcomeView: View {
             .padding(.horizontal, 24)
             .padding(.bottom, 8)
         }
-        .background(Color(.systemGroupedBackground).ignoresSafeArea())
+        .background(Palette.canvas.ignoresSafeArea())
     }
 
     private func enableReminder() async {
@@ -121,9 +118,10 @@ private struct Feature: View {
     var body: some View {
         HStack(alignment: .top, spacing: 16) {
             Image(systemName: symbol)
-                .font(.title2)
-                .foregroundStyle(Color.accentColor)
-                .frame(width: 34)
+                .font(.title3)
+                .foregroundStyle(Palette.onLime)
+                .frame(width: 44, height: 44)
+                .background(Palette.lime, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 3) {
                 Text(title).font(.headline)

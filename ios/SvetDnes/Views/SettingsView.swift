@@ -18,6 +18,7 @@ struct SettingsView: View {
                     Toggle(isOn: $reminderOn) {
                         Text("Morning Notification", comment: "Settings toggle for the daily reminder")
                     }
+                    .tint(Palette.lime)
                     if reminderOn {
                         DatePicker(selection: reminderTime, displayedComponents: .hourAndMinute) {
                             Text("Time", comment: "Settings row: time of the daily reminder")
@@ -44,6 +45,8 @@ struct SettingsView: View {
                     }
                 }
             }
+            .scrollContentBackground(.hidden)
+            .background(Palette.canvas)
             .navigationTitle(Text("Settings", comment: "Title of the settings tab"))
             .onChange(of: reminderOn) { _, isOn in
                 Task { await applyReminder(isOn) }
@@ -172,6 +175,8 @@ struct MethodologyView: View {
                 Text("Limits", comment: "Methodology section header")
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Palette.canvas)
         .navigationTitle(Text("How It Works", comment: "Title of the methodology page"))
         .navigationBarTitleDisplayMode(.inline)
     }

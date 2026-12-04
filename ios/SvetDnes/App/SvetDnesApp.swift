@@ -8,6 +8,7 @@ struct SvetDnesApp: App {
         WindowGroup {
             RootView()
                 .environment(store)
+                .fontDesign(.rounded)
         }
     }
 }
@@ -52,7 +53,7 @@ struct MainTabs: View {
     var body: some View {
         TabView(selection: $tab) {
             TodayView()
-                .tabItem { Label { Text("Today", comment: "Tab bar item") } icon: { Image(systemName: "globe.europe.africa") } }
+                .tabItem { Label { Text("Today", comment: "Tab bar item") } icon: { Image(systemName: "square.grid.2x2") } }
                 .tag(0)
             ArchiveView()
                 .tabItem { Label { Text("Archive", comment: "Tab bar item") } icon: { Image(systemName: "calendar") } }

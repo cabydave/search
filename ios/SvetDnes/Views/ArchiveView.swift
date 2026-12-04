@@ -7,6 +7,7 @@ struct ArchiveView: View {
         NavigationStack {
             content
                 .navigationTitle(Text("Archive", comment: "Title of the archive tab"))
+                .background(Palette.canvas)
                 .navigationDestination(for: ReportIndex.Entry.self) { ArchiveReportView(date: $0.date) }
                 .task { await store.refreshIndex() }
         }
@@ -15,12 +16,18 @@ struct ArchiveView: View {
     @ViewBuilder
     private var content: some View {
         if !store.index.isEmpty {
-            List(store.index) { entry in
-                NavigationLink(value: entry) {
-                    ArchiveRow(entry: entry)
+            ScrollView {
+                LazyVStack(spacing: Design.gap) {
+                    ForEach(store.index) { entry in
+                        NavigationLink(value: entry) {
+                            ArchiveTile(entry: entry)
+                        }
+                        .buttonStyle(PressableCardStyle())
+                    }
                 }
+                .padding(.horizontal, Design.screenPadding)
+                .padding(.vertical, 8)
             }
-            .listStyle(.insetGrouped)
             .refreshable { await store.refreshIndex() }
         } else {
             switch store.indexPhase {
@@ -48,12 +55,14 @@ struct ArchiveView: View {
                 }
             case .idle, .loading:
                 ProgressView()
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
     }
 }
 
-private struct ArchiveRow: View {
+/// Den v archivu: kalendářní dlaždička vlevo, hlavní událost dne vpravo.
+private struct ArchiveTile: View {
     let entry: ReportIndex.Entry
 
     var body: some View {
@@ -62,15 +71,14 @@ private struct ArchiveRow: View {
             VStack(spacing: 0) {
                 Text(parts?.month ?? "")
                     .font(.caption2.weight(.bold))
-                    .foregroundStyle(.red)
+                    .foregroundStyle(Palette.lime)
                 Text(parts?.day ?? entry.date)
                     .font(.title2.weight(.semibold))
-                    .fontDesign(.rounded)
                     .monospacedDigit()
+                    .foregroundStyle(Palette.onInk)
             }
-            .frame(width: 48, height: 52)
-            .background(Color(.tertiarySystemGroupedBackground),
-                        in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .frame(width: 54, height: 58)
+            .background(Palette.ink, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
             .accessibilityHidden(true)
 
             VStack(alignment: .leading, spacing: 3) {
@@ -81,10 +89,16 @@ private struct ArchiveRow: View {
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                         .lineLimit(2)
+                        .multilineTextAlignment(.leading)
                 }
             }
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.right")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(.tertiary)
+                .accessibilityHidden(true)
         }
-        .padding(.vertical, 4)
+        .tile(padding: 12, radius: Design.smallRadius)
         .accessibilityElement(children: .combine)
         .accessibilityLabel(Text(verbatim: "\(ReportDate.long(entry.date)). \(entry.topTitle ?? "")"))
     }
@@ -116,8 +130,10 @@ struct ArchiveReportView: View {
                 }
             } else {
                 ProgressView()
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
+        .background(Palette.canvas)
         .navigationTitle(Text(verbatim: ReportDate.short(date)))
         .navigationBarTitleDisplayMode(.inline)
         .task(id: store.language) { await load() }
