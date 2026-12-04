@@ -80,11 +80,11 @@ common_proj = (
 target_common = (
     "ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; "
     "CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = AKN6X6J6TD; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; "
-    "INFOPLIST_KEY_CFBundleDisplayName = \"Svět dnes\"; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; "
+    "INFOPLIST_KEY_CFBundleDisplayName = \"Dayten\"; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; "
     "INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; "
     "INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; "
     "LD_RUNPATH_SEARCH_PATHS = (\"$(inherited)\", \"@executable_path/Frameworks\"); MARKETING_VERSION = 1.0; "
-    "PRODUCT_BUNDLE_IDENTIFIER = cz.bedigit.svetdnes; PRODUCT_NAME = \"$(TARGET_NAME)\"; "
+    "PRODUCT_BUNDLE_IDENTIFIER = cz.bedigit.dayten; PRODUCT_NAME = \"$(TARGET_NAME)\"; "
     "SWIFT_EMIT_LOC_STRINGS = YES; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; TARGETED_DEVICE_FAMILY = 1; "
 )
 w("\n/* Begin XCBuildConfiguration section */\n")

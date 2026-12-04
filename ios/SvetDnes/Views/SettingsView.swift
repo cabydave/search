@@ -69,7 +69,7 @@ struct SettingsView: View {
                     Text("Cancel", comment: "Dismiss button")
                 }
             } message: {
-                Text("Allow notifications for Svět dnes in iOS Settings.",
+                Text("Allow notifications for Dayten in iOS Settings.",
                      comment: "Alert message when notification permission is denied")
             }
         }

@@ -45,12 +45,12 @@ struct Mark: View {
     }
 }
 
-/// Pracovní název – nahradí ho finální jméno aplikace.
+/// Název aplikace.
 struct Wordmark: View {
     var size: CGFloat = 28
 
     var body: some View {
-        Text(verbatim: "Svět dnes")
+        Text(verbatim: "Dayten")
             .font(.system(size: size, weight: .bold, design: .rounded))
             .accessibilityAddTraits(.isHeader)
     }
