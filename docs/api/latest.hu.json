@@ -1,61 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-04",
- "overview": "A nap globális eseményei közé tartozik a politikai manőverezés Izraelben, valamint az Oroszországot, az Egyesült Királyságot és Franciaországot érintő diplomáciai feszültségek. További jelentős hír, hogy az amerikai gazdaság vártnál gyengébb munkahelynövekedést mutatott, miközben lezárultak egy korábbi nemzetbiztonsági tanácsadó elleni jogi eljárások.",
+ "date": "2026-12-05",
+ "overview": "A mai globális események közé tartoznak katonai incidensek, politikai fejlemények és nemzetközi feszültségek. A jelentések részletesen ismertetik egy amerikai F-16-pilóta mentését a Hormuzi-szoros közelében, a militáns támadásokat Pakisztánban, valamint a politikai lépéseket Kubában és az Egyesült Államokban.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Öt ember halt meg tűzvészben a szarovi orosz nukleáris fegyverek kutatóközpontjában",
-   "summary": "Öt ember halt meg egy eseményben a sarovi Oroszországi Szövetségi Nukleáris Központban, amely nukleáris és hagyományos fegyvereket fejleszt. Tisztviselők szerint az esemény során egy hagyományos lőszer gyártó létesítményében porrobbanás történt, amely önként robbant fel és tűz keletkezett.",
-   "whyItMatters": "A létesítmény egy zárt város, amely központi szerepet tölt be Oroszország nukleáris fegyver-programjában.",
-   "location": "Oroszország"
+  "00fdb78f9b0e": {
+   "title": "USA-i F-16-pilótát mentettek ki egy repülőgép-hullás után a Hormuzi-szoros közelében",
+   "summary": "Egy amerikai F-16 vadászrepülőgép lezuhant a Hormuzi-szoros közelében, és Donald Trump elnök azt nyilatkozta, hogy a pilótát megmentették, és jó állapotban van. A baleset Omán partjai közelében történt. A incidens pontos oka továbbra is ismeretlen; a jelentések mechanikai problémák vagy lelövést valószínűsítenek.",
+   "whyItMatters": "Az esemény az Egyesült Államok és Irán közötti folyamatban lévő katonai tevékenység közepette történt.",
+   "location": "Hormuz-szoros"
   },
-  "0544be86a363": {
-   "title": "Az Nvidia vezérigazgatója, Jensen Huang tanúskodik a Szenátus előtt a chipellátási láncról és az állításokról",
-   "summary": "Az Nvidia vezérigazgatója, Jensen Huang tanúskodott az amerikai Szenátus bizottságai előtt a korlátozott MI-chipek ellátási láncbeli „szivárgások” útján Kínába jutásáról szóló jelentések kapcsán. A meghallgatáson a szenátorok Huangot kérdezték ezekről a biztonsági hiányosságokról, valamint egy gyanús kínai hírszerzési forrással fennálló kapcsolatáról. Donald Trump elnök is kommentálta Huang kihallgatását.",
-   "whyItMatters": "A vallomás a korlátozott technológia Kínába irányuló áramlásával kapcsolatos nemzeti biztonsági aggályokat tárgyalta.",
-   "location": "Egyesült Államok"
+  "3487375d902a": {
+   "title": "Fegyveresek foglyokat vesznek oltalomba Pakisztánban egy bányászati táborban",
+   "summary": "Militánsok támadtak egy bányászati tábort Pakisztán Balucisztán tartományában található Reko Diq réz- és aranyprojekten, és embertömböt vettek ólomban. Jelentések szerint körülbelül 30 embert vettek el, köztük legalább két ausztráliát és két dél-afrikait. Egy magas rangú pakisztáni kormánytisztviselő arról számolt be, hogy négy civil, egy biztonsági erő tagja és három militáns halt meg.",
+   "whyItMatters": "A támadás hatással lehetne Iszlámábád külföldi beruházások vonzására irányuló erőfeszítéseire.",
+   "location": "Pakisztán"
   },
-  "2e7de556b3ae": {
-   "title": "Oroszország összetűzik az Egyesült Királysággal és Franciaországgal egy állítólagos telefonbeszélgetés leiratát illetően",
-   "summary": "Oroszország reagált az Egyesült Királyság miniszterelnöke, Andy Burnham és Franciaország elnöke, Emmanuel Macron között állítólagos telefonbeszélgetés leiratára. Mind az Egyesült Királyság, mind Franciaország hamisnak minősítette a leiratot, ami diplomáciai lépésekhez vezetett, többek között ahhoz, hogy Franciaország egy magas rangú orosz diplomatát idézett be Párizsba, Oroszország pedig az Egyesült Királyság és Franciaország nagyköveteit idézte be Moszkvába.",
-   "whyItMatters": "A lejegyzés állítólag azt akarta bemutatni, hogy Franciaország és Nagy-Britannia vezetői évekig hosszabbítanák meg az ukrajnai háborút.",
-   "location": null
+  "12d84365a77c": {
+   "title": "A gambiai választók marmorszisztémát alkalmaznak a elnökválasztáson Barrow harmadik ciklusa érdekében",
+   "summary": "A gambiainok szombaton elnökválasztáson szavaztak, hogy döntsenek a hivatalban lévő Adama Barrow elnök harmadik ciklusa ügyében. A közvélemény-kutatások arra utalnak, hogy Barrownak van esélye győzni, annak ellenére, hogy a választók aggódnak a munkanélküliség, a növekvő árak és az instabil villamosenergia-ellátás miatt. A választáson az ország márvány- és dobos szavazási rendszerét alkalmazták.",
+   "whyItMatters": "A választás kipróbálja azt a vezető örökségét, aki véget vetett egy diktatúrának, és időbeli korlátokra vonatkozó vitákat foglal magában.",
+   "location": "Gambia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot arra törekszik, hogy Netanjahu nélkül alakítson izraeli kormányt",
-   "summary": "Gadi Eisenkot, a Jaszár párt vezetője arra törekszik, hogy vasárnapig kormányt alakítson Izraelben. Eisenkot megállapodásokat kötött arab és ultraortodox pártokkal, és néhány törvényhozó elszakadt Naftali Bennett Egységben pártjától, hogy támogassa azon törekvését, hogy leváltsa Benjamin Netanjahu miniszterelnököt.",
-   "whyItMatters": "Egy új kormány kialakulása Netanjahu nélkül Izrael központi politikai fejleménye.",
-   "location": "Izrael"
-  },
-  "8015c130af54": {
-   "title": "Repülőgépek hirdetőlapokat dobnak Havanna felett, szabad választásokat sürgetve",
-   "summary": "Két kis repülőgép szórólapokat dobott le Havanna felett, Kubán, szabad választásokat és olyan jogokat követelve, mint a szólásszabadság. Kuba elnöke, Miguel Díaz-Canel az eseményt fokozódó agresszióként és kormányellenes provokációnak minősítette. A hatóságok elítélték a sziget légtérének megsértését is miután egy kubai hadijármű alacsonyan repült felettük.",
-   "whyItMatters": "Egyesek úgy értékelték, hogy az esemény kihívást jelentett a kommunista uralom számára, és potenciálisan fokozhatta a feszültséget Havanna és Washington között.",
-   "location": "Kuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton hat hónapos börtönbüntetést kapott titkosított információk helytelen kezelése miatt",
-   "summary": "John Bolton, Donald Trump korábbi nemzetbiztonsági tanácsadója hat hónapos szövetségi börtönbüntetésre ítélték. Bolton júniusban beismerő vallomást tett egy titkosított információ jogellenes megtartásával vádolt cselekménnyel kapcsolatban; források szerint ez a memoár írásához kapcsolódott.",
+  "ba1c09ea2ba2": {
+   "title": "Trump Mike Waltzt, az ENSZ-nél dolgozó nagykövetet nevezi ki az új Fehér Ház sajtótitkárának",
+   "summary": "Donald Trump elnök a közösségi médiában bejelentette, hogy Mike Waltz az Egyesült Nemzetek nagykövete január 1-jétől lesz az Egyesült Államok Fehér Háza következő sajtótitkára. Waltz korábban magas rangú nemzetbiztonsági tisztséget töltött be, majd egy érzékeny Signal-csatornát érintő incidens után távozott. Várhatóan Trump második elnöki ciklusának harmadik sajtótitkáraként kezdi meg a feladatot.",
    "whyItMatters": null,
    "location": "Egyesült Államok"
   },
-  "19eaf011a254": {
-   "title": "Venezuela ellenzéki vezetője, Edmundo González visszatér a száműzetésből",
-   "summary": "Edmundo González, aki Venezuelában 2024-ben tartott elnökválasztás győzteseként ismerték el, Spanyolországban töltött száműzetésből visszatért Venezuelába. Két évvel korábban hagyta el az országot, miután a venezuelai hatóságok azt állították, Nicolás Maduro a győztes, és letartóztatási parancsot adtak ki ellene. Gonzálezt támogatói fogadták szeretettel érkezésekor.",
-   "whyItMatters": "Visszatérése szövetségese, María Corina Machado visszatérését követi.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26-an haltak meg alagút-tűzesetben Kínában, miután teherautó gyulladt ki",
+   "summary": "Egy teherautó tűzbe került Kína Fujian tartományában egy alagútban, ami tüzet okozott, amelybe járművek és emberek kerültek befogva. Az állami médiák szerint a balesetben 26 ember halt meg. Ezt követően egy teherautósofőrt letartóztattak.",
+   "whyItMatters": null,
+   "location": "Kína"
   },
-  "cf6e09606624": {
-   "title": "Az amerikai gazdaság novemberben 6000 munkahelyet veszített, nem teljesítette a várakozásokat",
-   "summary": "Az ötödik napon közzétett kormányzati adatok szerint az Egyesült Államok novemberben 6000 munkahelyet vesztett, a munkanélküliségi ráta pedig 4,0 százalékra csökkent. A közgazdászok a hónapra 86 000–90 000 munkahely-növekedést vártak.",
-   "whyItMatters": "A jelentés akkor lát napvilágot, amikor a Federal Reserve döntéshozói felkészülnek a jövő héten tartandó kulcsfontosságú kamatmeghatározó ülésre.",
+  "4906d6c93ec7": {
+   "title": "Repülőgép szór leveleket Havanna felett, ami kubai elítélést vált ki",
+   "summary": "Egy kis repülőgép pénteken Havanán felett repült, és hirdetőlapokat, valamint instant répapürécsomagokat dobtak le, amelyek a kubaiak „függetlenségét” sürgették. A műveletet egy kanadai pilóta, Steven Mylrea hajtotta végre, aki szárított marhahúst is tartalmazó ellátmányt dobott le. Kuba elnöke, Miguel Díaz-Canel az incidenset „nyilvánvaló kontrforradalmi provokációnak” és Kuba légtérének „szemérmetlen megsértésének” nevezte.",
+   "whyItMatters": "Az esemény a kubai kormányra Washingtonból érkező meglévő nyomás közepette történt.",
+   "location": "Kuba"
+  },
+  "fd8d00b725df": {
+   "title": "Nvidiá vezérigazgatója, Jensen Huang intenzív kihallgatásnak van kitéve Washingtonban",
+   "summary": "Az Nvidia vezérigazgatóját, Jensen Huangot órákon keresztül kihallgatták törvényhozók Washingtonban nyilvános és zárt kapuk mögötti meghallgatásokon. A kihallgatás olyan vádakra terjedt ki, amelyek a vállalat Kínával való kapcsolatait, a kémkedést és az fejlett MI-chipek csempészését érintették. Különösen az Nvidia elhalasztotta negyedéves jelentésének benyújtását egy folyamatban lévő igazgatósági vizsgálat közepette, amely Huangot és a lehetséges exportellenőrzési szabályszegéseket vizsgálja.",
+   "whyItMatters": "A meghallgatások és vizsgálatok az mesterséges intelligencia technológiájához és az amerikai kiviteli ellenőrzésekhez központi jelentőségű fejlett chipekre vonatkoznak.",
    "location": "Egyesült Államok"
   },
-  "d2e8759e0962": {
-   "title": "Az amerikai bíró engedélyezi, hogy a Kennedy Center két évre bezárjon felújítás miatt",
-   "summary": "Egy washingtoni szövetségi bíró engedélyezte, hogy a John F. Kennedy Színházi Művészetek Központja két éves felújítás céljából bezárja főépületét. A döntés akkor született, miután Donald Trump elnök a nemzeti főváros átalakítása érdekében tett erőfeszítések részeként sürgette a bezárást.",
-   "whyItMatters": "A felújítás része Trump elnöknek azon erőfeszítéseinek, hogy tartós építészeti nyomot hagyjon az ország fővárosában.",
+  "d3514713a866": {
+   "title": "Öt ember halt meg robbanásban Oroszország sarovi nukleáris kutatólétesítményében",
+   "summary": "Öt ember halt meg egy balesetben, amely spontán robbanást és tüzet okozott egy oroszországi Sarovban található nukleáris kutatólétesítményen. A létesítmény nukleáris és hagyományos fegyvereket, valamint stratégiai rakétákhoz szükséges fejeket fejleszt. A hatóságok szerint a helyzet ellenőrzés alatt volt, és nem jelentett fenyegetést a lakosságra.",
+   "whyItMatters": null,
+   "location": "Oroszország"
+  },
+  "a3c1bc083acb": {
+   "title": "Egyesült Királyság és Franciaország elítéli Oroszországot egy állítólag kiszivárgott hívásleirat miatt",
+   "summary": "Egyesült Királyság és Franciaország szemrehányásokat intézett Oroszországhoz egy állítólag kiszivárgott, Andy Burnham miniszterelnök és Emmanuel Macron elnök közötti beszélgetés lejegyzése kapcsán. Mindkét kormány kijelentette, hogy a lejegyzés hamis, Franciaország pedig ideiglenesen haza idézte Párizsba orosz küldöttét. Egyesült Királyság és Franciaország tisztviselői Oroszország állításait „új mélypontnak” és „vad dezinformációnak” nevezték.",
+   "whyItMatters": "A vita a Kreml vádjaiból fakad a vezetők beszélgetésével kapcsolatban, ami diplomáciai lépésekre ad okot mind az Egyesült Királyságtól, mind Franciaországtól.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "ICE-ügynök lelövi egy férfit San Antonióban, Texasban",
+   "summary": "Az Egyesült Államok Immigrációs és Vámhatóságának (ICE) egy ügynöke pénteken lelőtte és megsebesítette egy férfit San Antonióban, Texasban. A férfi a törzsébe lőtték, és kritikus állapotban van a kórházban. A hatóságok közölték, hogy a incidens során két ICE-tiszt üldözte a férfit.",
+   "whyItMatters": "Az eseményt az Egyesült Államok szerte zajló sorozatos lőszersorozatok részeként említik, miközben a hatósági tisztviselők tömeges deportálási akciót folytatnak.",
    "location": "Egyesült Államok"
   }
  }

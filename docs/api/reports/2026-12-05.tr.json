@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "tr",
+ "date": "2026-12-05",
+ "overview": "Bugünkü küresel olaylar arasında askeri hadiseler, siyasi gelişmeler ve uluslararası gerilimler yer alıyor. Raporlar, Hürmüz Boğazı yakınlarında bir ABD F-16 pilotunun kurtarılmasını, Pakistan'da militan saldırılarını ve Küba ile Amerika Birleşik Devletleri'ndeki siyasi eylemleri ayrıntılı olarak aktarıyor.",
+ "events": {
+  "00fdb78f9b0e": {
+   "title": "Hürmüz Boğazı yakınlarında jet kazasının ardından ABD'li F-16 pilotu kurtarıldı",
+   "summary": "Bir ABD F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü ve Başkan Donald Trump, pilotun kurtarıldığını ve iyi durumda olduğunu açıkladı. Kaza Umman kıyıları yakınlarında meydana geldi. Olayın kesin nedeni hâlâ belirsiz olup, raporlar mekanik arızalar veya düşürülme ihtimallerini öne sürüyor.",
+   "whyItMatters": "Olay, ABD ile İran arasında süregelen askeri faaliyetler sırasında meydana geldi.",
+   "location": "Hürmüz Boğazı"
+  },
+  "3487375d902a": {
+   "title": "Aşırılıkçılar Pakistan'daki Madencilik Kampında Rehin Alıyor",
+   "summary": "Askeri unsurlar, Pakistan'ın Belucistan eyaletindeki Reko Diq bakır ve altın projesindeki bir madencilik kampına saldırarak bir grup insanı rehin aldı. Haberlere göre en az iki Avustralyalı ve iki Güney Afrikalı da dahil olmak üzere yaklaşık 30 kişi rehin alındı. Pakistan hükümetinin üst düzey bir yetkilisi, dört sivilin, bir güvenlik gücü mensubunun ve üç militanın öldürüldüğünü bildirdi.",
+   "whyItMatters": "Saldırı, İslamabad'ın yabancı yatırım çekme çabalarını etkileyebilir.",
+   "location": "Pakistan"
+  },
+  "12d84365a77c": {
+   "title": "Gambiya Seçmenleri, Barrow'un Üçüncü Dönemi İçin Cumhurbaşkanlığı Seçiminde Mermer Sistemini Kullanıyor",
+   "summary": "Gambiyalılar, görevdeki Cumhurbaşkanı Adama Barrow için üçüncü bir dönem belirlemek üzere Cumartesi günü yapılan cumhurbaşkanlığı seçiminde oy kullandı. Anketler, işsizlik, artan fiyatlar ve istikrarsız elektrik arzına ilişkin seçmen endişelerine rağmen Barrow'un kazanma konusunda avantajlı olduğunu gösteriyor. Seçimde ülkenin mermer ve davul tabanlı oy verme sistemi kullanıldı.",
+   "whyItMatters": "Seçim, bir diktatörlüğe son veren liderin mirasını sınar ve görev süresi sınırlamalarına ilişkin tartışmaları içerir.",
+   "location": "Gambiya"
+  },
+  "ba1c09ea2ba2": {
+   "title": "Trump, BM Büyükelçisi Mike Waltz'ı Yeni Beyaz Saray Basın Sözcüsü olarak Atadı",
+   "summary": "Başkan Donald Trump, sosyal medyada Birleşmiş Milletler Büyükelçisi Mike Waltz'ın 1 Ocak'tan itibaren bir sonraki Beyaz Saray basın sekreteri olarak görev yapacağını duyurdu. Waltz daha önce hassas bir Signal sohbetini içeren bir olayın ardından ayrılmadan önce üst düzey bir ulusal güvenlik görevinde bulunmuştu. Trump'ın ikinci döneminde üçüncü basın sekreteri olarak bu göreve başlaması bekleniyor.",
+   "whyItMatters": null,
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "63357302000c": {
+   "title": "Çin'de Kamyonun Ateş Almasının Ardından Tünel Yangınında 26 Kişi Öldü",
+   "summary": "Çin'in Fujian eyaletinde bir tünelin içinde bir kamyon alev aldı; bu da araçları ve insanları mahsur bırakan bir yangına yol açtı. Devlet medyası, olayda 26 kişinin hayatını kaybettiğini bildirdi. Ardından bir kamyon şoförü tutuklandı.",
+   "whyItMatters": null,
+   "location": "Çin"
+  },
+  "4906d6c93ec7": {
+   "title": "Uçak Havana Üzerinde El Ilanları Düşürdü, Küba'dan Kınama Geldi",
+   "summary": "Cuma günü küçük bir uçak Havana üzerinden uçarak Kübalıların \"bağımsızlığını\" talep eden bildiriler ve hazır patates püresi paketleri bıraktı. Eylemi, sığır eti kurusu gibi erzaklar da bırakan Kanadalı pilot Steven Mylrea gerçekleştirdi. Küba Devlet Başkanı Miguel Diaz-Canel olayı \"açık bir karşı-devrimci provokasyon\" ve Küba hava sahasının \"açık bir ihlali\" olarak kınadı.",
+   "whyItMatters": "Olay, Washington'dan Küba hükümeti üzerinde var olan baskı ortamında meydana geldi.",
+   "location": "Küba"
+  },
+  "fd8d00b725df": {
+   "title": "Nvidia CEO'su Jensen Huang, Washington'da yoğun sorularla karşı karşıya",
+   "summary": "Nvidia CEO'su Jensen Huang, Washington'da halka açık ve kapalı oturumlarda milletvekilleri tarafından saatlerce sorgulandı. Sorgulama, şirketin Çin ile bağlantılarına, casusluğa ve gelişmiş yapay zeka çiplerinin kaçakçılığına ilişkin iddiaları kapsadı. Ayrıca Nvidia, Huang ve olası ihracat kontrolü ihlallerine ilişkin devam eden yönetim kurulu soruşturması sırasında çeyreklik bildirimini erteledi.",
+   "whyItMatters": "Dinlemeler ve soruşturmalar, yapay zeka teknolojisinin ve ABD ihracat kontrollerinin merkezinde yer alan gelişmiş çiplerle ilgilidir.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "d3514713a866": {
+   "title": "Sarov'daki Rus Nükleer Araştırma Tesisi'nde Meydana Gelen Patlamada Beş Kişi Öldü",
+   "summary": "Rusya'nın Sarov kentindeki bir nükleer araştırma tesisinde meydana gelen ve kendiliğinden patlama ile yangını içeren bir kazada beş kişi hayatını kaybetti. Tesis, stratejik füzeler için nükleer ve konvansiyonel silahlar ile savaş başlıkları geliştiriyor. Yetkililer, durumun kontrol altında olduğunu ve halk için herhangi bir tehdit oluşturmadığını belirtti.",
+   "whyItMatters": null,
+   "location": "Rusya"
+  },
+  "a3c1bc083acb": {
+   "title": "Birleşik Krallık ve Fransa, sızdırıldığı iddia edilen görüşme transkripti nedeniyle Rusya'yı kınıyor",
+   "summary": "Birleşik Krallık ve Fransa, Başbakan Andy Burnham ile Cumhurbaşkanı Emmanuel Macron arasındaki sözde sızdırılan bir görüşme tutanağı nedeniyle Rusya'ya kınama mesajları gönderdi. Her iki hükümet de tutanağın sahte olduğunu açıkladı; Fransa ise Paris'teki Rus temsilcisini çağırdı. Rusya'nın iddiaları, Birleşik Krallık ve Fransız yetkilileri tarafından 'yeni bir dip nokta' ve 'kaba dezenformasyon' olarak nitelendirildi.",
+   "whyItMatters": "Anlaşmazlık, Kremlin'in liderlerin görüşmesine ilişkin suçlamalarını içermekte olup bu durum hem Birleşik Krallık hem de Fransa tarafından diplomatik adımlara yol açmaktadır.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "ICE Ajanı Teksas'ın San Antonio kentinde bir adamı vurdu",
+   "summary": "ABD Göçmenlik ve Gümrük Denetimi (ICE) ajanı, Cuma günü Teksas'ın San Antonio kentinde bir adamı vurarak yaraladı. Adam gövdesinden vuruldu ve hastanede kritik durumda. Yetkililer, olay sırasında iki ICE görevlisinin adamı takip ettiğini belirtti.",
+   "whyItMatters": "Olay, görevlilerin toplu sınır dışı etme operasyonu yürüttüğü bir dönemde ABD genelinde yaşanan bir dizi silahlı saldırının parçası olarak gösteriliyor.",
+   "location": "Amerika Birleşik Devletleri"
+  }
+ }
+}

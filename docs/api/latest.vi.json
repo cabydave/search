@@ -1,67 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-04",
- "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm các mánh khóe chính trị tại Israel và căng thẳng ngoại giao liên quan đến Nga, Anh và Pháp. Trong những tin tức quan trọng khác, nền kinh tế Mỹ cho thấy mức tăng việc làm yếu hơn dự kiến, trong khi các thủ tục pháp lý đã kết thúc đối với một cựu cố vấn an ninh quốc gia.",
+ "date": "2026-12-05",
+ "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm các vụ việc quân sự, diễn biến chính trị và căng thẳng quốc tế. Các báo cáo mô tả chi tiết việc giải cứu một phi công F-16 của Mỹ gần eo biển Hormuz, các cuộc tấn công của nhóm vũ trang ở Pakistan, và các hành động chính trị tại Cuba và Hoa Kỳ.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Năm người thiệt mạng trong vụ cháy tại trung tâm nghiên cứu vũ khí hạt nhân Nga ở Sarov",
-   "summary": "Năm người đã thiệt mạng trong một sự cố tại Trung tâm Hạt nhân Liên bang Nga ở Sarov, nơi phát triển vũ khí hạt nhân và vũ khí thông thường. Các quan chức cho biết sự việc liên quan đến một ổ thuốc súng tại cơ sở sản xuất đạn dược thông thường, đã tự phát nổ và gây ra hỏa hoạn.",
-   "whyItMatters": "Cơ sở này là một thành phố đóng kín, nằm ở trung tâm chương trình vũ khí hạt nhân của Nga.",
-   "location": "Nga"
+  "00fdb78f9b0e": {
+   "title": "Phi công Mỹ lái F-16 được giải cứu sau vụ máy bay chiến đấu rơi gần eo biển Hormuz",
+   "summary": "Một máy bay chiến đấu F-16 của Mỹ đã rơi gần eo biển Hormuz, và Tổng thống Donald Trump cho biết phi công đã được cứu và trong tình trạng ổn định. Vụ rơi xảy ra gần bờ biển Oman. Nguyên nhân chính xác của sự việc vẫn chưa rõ, với các báo cáo cho thấy khả năng có vấn đề kỹ thuật hoặc bị bắn hạ.",
+   "whyItMatters": "Vụ việc xảy ra trong bối cảnh các hoạt động quân sự giữa Mỹ và Iran vẫn đang diễn ra.",
+   "location": "Eo biển Hormuz"
   },
-  "0544be86a363": {
-   "title": "Giám đốc điều hành Nvidia Jensen Huang làm chứng trước Thượng viện về chuỗi cung ứng chip và các cáo buộc",
-   "summary": "Giám đốc điều hành Nvidia Jensen Huang đã làm chứng trước các ủy ban Thượng viện Hoa Kỳ về các báo cáo cho rằng chip AI bị hạn chế đang đến Trung Quốc thông qua những \"rò rỉ\" trong chuỗi cung ứng. Trong phiên điều trần, các thượng nghị sĩ đã chất vấn Huang về những sơ hở an ninh này và mối quan hệ của ông với một đối tượng bị nghi là điệp viên Trung Quốc. Tổng thống Donald Trump cũng đã bình luận về việc chất vấn gay gắt Huang.",
-   "whyItMatters": "Lời khai đã đề cập đến những lo ngại về an ninh quốc gia liên quan đến dòng chảy công nghệ bị hạn chế sang Trung Quốc.",
-   "location": "Hoa Kỳ"
+  "3487375d902a": {
+   "title": "Những kẻ cực đoan bắt con tin tại trại khai thác mỏ ở Pakistan",
+   "summary": "Các phần tử vũ trang đã tấn công một trại khai thác tại dự án đồng và vàng Reko Diq ở tỉnh Balochistan, Pakistan, bắt giữ một nhóm người làm con tin. Các báo cáo cho thấy khoảng 30 người, trong đó có ít nhất hai người Úc và hai người Nam Phi, đã bị bắt. Một quan chức cấp cao của chính phủ Pakistan cho biết bốn thường dân, một thành viên lực lượng an ninh và ba phần tử vũ trang đã thiệt mạng.",
+   "whyItMatters": "Cuộc tấn công có thể ảnh hưởng đến nỗ lực của Islamabad nhằm thu hút đầu tư nước ngoài.",
+   "location": "Pakistan"
   },
-  "2e7de556b3ae": {
-   "title": "Nga đối đầu với Anh và Pháp về nội dung bản ghi cuộc gọi điện thoại bị cáo buộc",
-   "summary": "Nga đã phản ứng trước bản ghi lời thoại điện thoại được cho là giữa Thủ tướng Anh Andy Burnham và Tổng thống Pháp Emmanuel Macron. Cả Anh và Pháp đều bác bỏ bản ghi này là giả, dẫn đến các hành động ngoại giao, trong đó có việc Pháp triệu tập một nhà ngoại giao cấp cao của Nga tại Paris và Nga triệu tập các đại sứ Anh và Pháp tại Moscow.",
-   "whyItMatters": "Bản ghi lời được cho là cho thấy các nhà lãnh đạo Pháp và Anh muốn kéo dài cuộc chiến ở Ukraine trong nhiều năm.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Cử tri Gambia sử dụng hệ thống bi trong cuộc bầu cử tổng thống cho nhiệm kỳ thứ ba của Barrow",
+   "summary": "Người dân Gambia đã bỏ phiếu vào thứ Bảy trong cuộc bầu cử tổng thống nhằm quyết định nhiệm kỳ thứ ba cho Tổng thống đương nhiệm Adama Barrow. Các cuộc thăm dò cho thấy Barrow được đánh giá là có lợi thế chiến thắng, bất chấp những lo ngại của cử tri về thất nghiệp, giá cả tăng cao và nguồn cung điện không ổn định. Cuộc bầu cử đã sử dụng hệ thống bỏ phiếu bằng đá cẩm thạch và trống của đất nước này.",
+   "whyItMatters": "Cuộc bầu cử kiểm nghiệm di sản của nhà lãnh đạo đã chấm dứt chế độ độc tài và liên quan đến các cuộc thảo luận về giới hạn nhiệm kỳ.",
+   "location": "Gambia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot tìm cách thành lập chính phủ Israel mà không có Netanyahu",
-   "summary": "Gadi Eisenkot, lãnh đạo đảng Yashar, đang cố gắng thành lập chính phủ tại Israel trước hạn chót vào Chủ nhật. Eisenkot đã thỏa thuận với các đảng Ả Rập và các đảng siêu bảo thủ, và một số nghị sĩ đã rời khỏi đảng Together của Naftali Bennett để ủng hộ nỗ lực của ông nhằm lật đổ Thủ tướng Benjamin Netanyahu.",
-   "whyItMatters": "Việc thành lập một chính phủ mới không có Netanyahu là diễn biến chính trị trọng tâm ở Israel.",
-   "location": "Israel"
-  },
-  "45dac8b473ed": {
-   "title": "Pháp trả lại hài cốt của sáu người bản địa từ \"vườn thú con người\" Paris thế kỷ 19",
-   "summary": "Pháp đã trả lại hài cốt của sáu người bản địa, những người đã tử vong khi được trưng bày tại một \"vườn thú người\" ở Paris thế kỷ 19, về Guiana Pháp. Hài cốt này đã được lưu giữ trong các kho bảo tàng suốt 134 năm. Tổng thống Emmanuel Macron mô tả việc bàn giao này là một \"hành động chân lý\" hoặc một \"hành động công lý\".",
-   "whyItMatters": "Hậu duệ của những cá nhân đó đã yêu cầu nhà nước Pháp lên lời xin lỗi chính thức.",
-   "location": "Pháp"
-  },
-  "8015c130af54": {
-   "title": "Máy bay thả tờ rơi trên bầu trời Havana kêu gọi tổ chức bầu cử tự do",
-   "summary": "Hai máy bay nhỏ đã thả tờ rơi trên bầu trời Havana, Cuba, kêu gọi tổ chức bầu cử tự do và các quyền như tự do ngôn luận. Tổng thống Cuba Miguel Diaz-Canal mô tả sự việc này là hành động xâm lược ngày càng gia tăng và là hành vi khiêu khích chống chính phủ. Các nhà chức trách cũng lên án hành vi vi phạm không phận của hòn đảo sau khi một máy bay quân sự Cuba bay thấp qua trên đầu.",
-   "whyItMatters": "Sự kiện này được một số người xem là thách thức chế độ cộng sản và có khả năng làm gia tăng căng thẳng giữa Havana và Washington.",
-   "location": "Cuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton bị kết án sáu tháng tù vì xử lý sai thông tin mật",
-   "summary": "John Bolton, cựu cố vấn an ninh quốc gia của Donald Trump, đã bị tuyên án sáu tháng tù liên bang. Vào tháng Sáu, Bolton đã nhận tội về cáo buộc giữ bất hợp pháp thông tin mật, theo các nguồn tin là có liên quan đến việc chuẩn bị một cuốn hồi ký.",
+  "ba1c09ea2ba2": {
+   "title": "Trump bổ nhiệm Đại sứ Liên Hợp Quốc Mike Waltz làm Thư ký Báo chí mới của Nhà Trắng",
+   "summary": "Tổng thống Donald Trump đã thông báo trên mạng xã hội rằng Đại sứ tại Liên Hợp Quốc Mike Waltz sẽ đảm nhận chức Thư ký Báo chí Nhà Trắng tiếp theo, bắt đầu từ ngày 1 tháng 1. Trước đó, Waltz từng giữ một chức vụ cấp cao về an ninh quốc gia trước khi rời đi sau một sự việc liên quan đến cuộc trò chuyện Signal nhạy cảm. Dự kiến ông sẽ bắt đầu đảm nhiệm vai trò này với tư cách là Thư ký Báo chí thứ ba trong nhiệm kỳ thứ hai của Trump.",
    "whyItMatters": null,
    "location": "Hoa Kỳ"
   },
-  "19eaf011a254": {
-   "title": "Lãnh đạo phe đối lập Venezuela Edmundo González trở về từ nơi lưu vong",
-   "summary": "Edmundo González, người được công nhận là người chiến thắng cuộc bầu cử tổng thống Venezuela năm 2024, đã trở về Venezuela từ nơi lưu vong tại Tây Ban Nha. Ông rời đất nước này hai năm trước đó sau khi chính quyền Venezuela tuyên bố Nicolás Maduro là người chiến thắng và ban hành lệnh bắt giữ ông. González đã được những người ủng hộ chào đón khi vừa đến nơi.",
-   "whyItMatters": "Việc ông trở lại diễn ra sau khi đồng minh của ông, María Corina Machado, trở lại.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26 người thiệt mạng trong vụ cháy hầm sau khi xe tải bốc cháy tại Trung Quốc",
+   "summary": "Một chiếc xe tải bốc cháy bên trong một đường hầm ở tỉnh Phúc Kiến, Trung Quốc, khiến đám cháy khiến xe cộ và người dân bị mắc kẹt. Truyền thông nhà nước đưa tin 26 người thiệt mạng trong vụ việc. Sau đó, một tài xế xe tải đã bị bắt giữ.",
+   "whyItMatters": null,
+   "location": "Trung Quốc"
   },
-  "cf6e09606624": {
-   "title": "Nền kinh tế Mỹ mất 6.000 việc làm trong tháng 11, không đạt kỳ vọng",
-   "summary": "Dữ liệu chính phủ công bố hôm thứ Sáu cho thấy Hoa Kỳ mất 6.000 việc làm trong tháng 11, với tỷ lệ thất nghiệp giảm xuống còn 4,0%. Các nhà kinh tế đã dự báo mức tăng việc làm từ 86.000 đến 90.000 trong tháng này.",
-   "whyItMatters": "Báo cáo được đưa ra trong bối cảnh các nhà hoạch định chính sách của Cục Dự trữ Liên bang đang chuẩn bị cho cuộc họp quan trọng về việc ấn định lãi suất vào tuần tới.",
+  "4906d6c93ec7": {
+   "title": "Máy bay rải tờ rơi trên bầu trời Havana, khiến Cuba lên án",
+   "summary": "Một chiếc máy bay nhỏ đã bay qua Havana vào thứ Sáu, thả các tờ rơi kêu gọi người Cuba \"độc lập\" cùng những gói khoai tây nghiền ăn liền. Hành động này do phi công người Canada Steven Mylrea thực hiện, người cũng đã thả các vật tư như thịt bò khô. Tổng thống Cuba Miguel Diaz-Canel lên án sự việc là một \"hành động khiêu khích chống cách mạng rõ ràng\" và là một \"vi phạm trắng trợn\" không phận Cuba.",
+   "whyItMatters": "Vụ việc xảy ra trong bối cảnh chính phủ Cuba đang chịu áp lực từ Washington.",
+   "location": "Cuba"
+  },
+  "fd8d00b725df": {
+   "title": "Giám đốc điều hành Nvidia Jensen Huang đối mặt với những câu hỏi gay gắt tại Washington",
+   "summary": "Giám đốc điều hành Nvidia Jensen Huang đã bị các nhà lập pháp chất vấn trong nhiều giờ tại các phiên điều trần công khai và kín ở Washington. Việc chất vấn liên quan đến các cáo buộc về mối liên hệ của công ty với Trung Quốc, hoạt động gián điệp và việc buôn lậu chip AI tiên tiến. Riêng vấn đề khác, Nvidia đã trì hoãn việc nộp báo cáo theo quý trong bối cảnh hội đồng quản trị đang tiến hành điều tra Huang và các vi phạm tiềm ẩn về kiểm soát xuất khẩu.",
+   "whyItMatters": "Các phiên điều trần và cuộc điều tra liên quan đến các chip tiên tiến, vốn là yếu tố then chốt của công nghệ trí tuệ nhân tạo và các biện pháp kiểm soát xuất khẩu của Mỹ.",
    "location": "Hoa Kỳ"
   },
-  "d2e8759e0962": {
-   "title": "Thẩm phán Mỹ cho phép Trung tâm Kennedy đóng cửa để cải tạo trong hai năm",
-   "summary": "Một thẩm phán liên bang tại Washington đã cho phép Trung tâm Nghệ thuật Biểu diễn John F. Kennedy đóng cửa tòa nhà chính để cải tạo trong hai năm. Quyết định này được đưa ra sau khi Tổng thống Donald Trump thúc đẩy việc đóng cửa, như một phần trong nỗ lực cải tạo thủ đô của quốc gia.",
-   "whyItMatters": "Việc cải tạo là một phần trong nỗ lực của Tổng thống Trump nhằm để lại dấu ấn kiến trúc lâu bền tại thủ đô của quốc gia.",
+  "d3514713a866": {
+   "title": "Năm người thiệt mạng trong vụ nổ tại cơ sở nghiên cứu hạt nhân Nga ở Sarov",
+   "summary": "Năm người đã thiệt mạng trong một vụ tai nạn gây ra bởi vụ nổ và hỏa hoạn tự phát tại một cơ sở nghiên cứu hạt nhân ở Sarov, Nga. Cơ sở này phát triển vũ khí hạt nhân và vũ khí thông thường cùng đầu đạn cho tên lửa chiến lược. Các nhà chức trách cho biết tình hình đã được kiểm soát và không gây mối đe dọa nào đối với công chúng.",
+   "whyItMatters": null,
+   "location": "Nga"
+  },
+  "a3c1bc083acb": {
+   "title": "Anh và Pháp lên án Nga về cáo buộc rò rỉ nội dung ghi âm cuộc gọi",
+   "summary": "Vương quốc Anh và Pháp đã lên tiếng phản đối Nga liên quan đến bản ghi cuộc trò chuyện được cho là bị rò rỉ giữa Thủ tướng Andy Burnham và Tổng thống Emmanuel Macron. Cả hai chính phủ đều tuyên bố bản ghi này là giả, trong khi Pháp triệu hồi đại diện Nga tại Paris. Những tuyên bố của Nga đã bị các quan chức Anh và Pháp mô tả là \"mức thấp mới\" và \"thông tin sai lệch thô thiển\".",
+   "whyItMatters": "Cuộc tranh chấp bao gồm những cáo buộc từ Điện Kremlin liên quan đến cuộc trò chuyện của các nhà lãnh đạo, dẫn đến các hành động ngoại giao từ cả Anh và Pháp.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "Đặc vụ ICE bắn một người đàn ông ở San Antonio, Texas",
+   "summary": "Một nhân viên Cơ quan Thực thi Di trú và Hải quan Hoa Kỳ (ICE) đã bắn khiến một người đàn ông bị thương tại San Antonio, Texas vào thứ Sáu. Người đàn ông này bị bắn vào vùng thân mình và đang trong tình trạng nguy kịch tại bệnh viện. Nhà chức trách cho biết hai sĩ quan ICE đã truy đuổi người đàn ông này trong vụ việc.",
+   "whyItMatters": "Vụ việc được nêu là một phần trong chuỗi các vụ xả súng trên khắp nước Mỹ, trong bối cảnh các nhân viên thực thi pháp luật đang tiến hành chiến dịch trục xuất hàng loạt.",
    "location": "Hoa Kỳ"
   }
  }

@@ -1,61 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-04",
- "overview": "Do globalnych wydarzeń tego dnia należą manewry polityczne w Izraelu oraz napięcia dyplomatyczne z udziałem Rosji, Wielkiej Brytanii i Francji. W innych istotnych wiadomościach gospodarka USA odnotowała wolniejszy niż oczekiwano wzrost zatrudnienia, natomiast postępowania sądowe zakończyły się w sprawie byłego doradcy ds. bezpieczeństwa narodowego.",
+ "date": "2026-12-05",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują incydenty wojskowe, wydarzenia polityczne oraz napięcia międzynarodowe. Raporty szczegółowo opisują uratowanie pilota amerykańskiego F-16 w pobliżu Cieśniny Ormuz, ataki bojowników w Pakistanie oraz działania polityczne na Kubie i w Stanach Zjednoczonych.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Pięć osób zginęło w pożarze w rosyjskim centrum badań nad bronią jądrową w Sarowie",
-   "summary": "Pięć osób zginęło w incydencie w Rosyjskim Federalnym Centrum Jądrowym w Sarowie, które opracowuje broń jądrową i konwencjonalną. Urzędnicy poinformowali, że do zdarzenia doszło w wyniku eksplozji ładunku prochowego w zakładzie produkcyjnym amunicji konwencjonalnej, który samorzutnie wybuchł i spowodował pożar.",
-   "whyItMatters": "Obiekt jest zamkniętym miastem stanowiącym kluczowy element rosyjskiego programu broni jądrowej.",
-   "location": "Rosja"
+  "00fdb78f9b0e": {
+   "title": "Pilot amerykańskiego F-16 uratowany po katastrofie odrzutowca w pobliżu Cieśniny Ormuz",
+   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz, a prezydent Donald Trump oświadczył, że pilot został uratowany i jest w dobrym stanie. Do katastrofy doszło w pobliżu wybrzeża Omanu. Dokładna przyczyna zdarzenia pozostaje niejasna; doniesienia wskazują na możliwość problemów mechanicznych lub zestrzelenia.",
+   "whyItMatters": "Do incydentu doszło w trakcie trwającej aktywności wojskowej między USA a Iranem.",
+   "location": "Cieśnina Ormuzska"
   },
-  "0544be86a363": {
-   "title": "Dyrektor generalny Nvidii Jensen Huang zeznaje przed Senatem w sprawie łańcucha dostaw chipów i zarzutów",
-   "summary": "Dyrektor generalny Nvidia Jensen Huang zeznawał przed komisjami Senatu USA w sprawie doniesień o tym, że ograniczone chipy AI trafiają do Chin poprzez „wycieki” w łańcuchu dostaw. Podczas wysłuchania senatorzy pytali Huanga o te luki w bezpieczeństwie oraz o jego relacje z podejrzanym chińskim agentem wywiadowczym. Prezydent Donald Trump również skomentował przesłuchanie Huanga.",
-   "whyItMatters": "Zeznania dotyczyły kwestii bezpieczeństwa narodowego związanych z przepływem ograniczonej technologii do Chin.",
-   "location": "Stany Zjednoczone"
+  "3487375d902a": {
+   "title": "Bojownicy biorą zakładników w obozie górniczym w Pakistanie",
+   "summary": "Bojownicy zaatakowali obóz górniczy w projekcie miedziowo-złotym Reko Diq w pakistańskiej prowincji Beludżystan, biorąc grupę osób jako zakładników. Doniesienia wskazują, że wzięto około 30 osób, w tym co najmniej dwóch Australijczyków i dwóch Południowoafrykańczyków. Wysoki rangą urzędnik rządu Pakistanu poinformował, że zginęło czterech cywilów, jeden funkcjonariusz sił bezpieczeństwa i trzej bojownicy.",
+   "whyItMatters": "Atak mógłby wpłynąć na wysiłki Islamabadu zmierzające do przyciągnięcia inwestycji zagranicznych.",
+   "location": "Pakistan"
   },
-  "2e7de556b3ae": {
-   "title": "Rosja w sporze z Wielką Brytanią i Francją o rzekomy zapis rozmowy telefonicznej",
-   "summary": "Rosja zareagowała na rzekomy zapis rozmowy telefonicznej między premierem Wielkiej Brytanii Andy'm Burnhamem a prezydentem Francji Emmanuelem Macronem. Zarówno Wielka Brytania, jak i Francja odrzuciły ten zapis jako sfałszowany, co doprowadziło do działań dyplomatycznych, w tym do wezwania przez Francję wysokiego rangą rosyjskiego dyplomaty do Paryża oraz do wezwania przez Rosję ambasadorów Wielkiej Brytanii i Francji do Moskwy.",
-   "whyItMatters": "Transkrypt rzekomo miał pokazywać, że przywódcy Francji i Wielkiej Brytanii chcą przedłużyć wojnę na Ukrainie przez lata.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Wyborcy z Gambii stosują system kulek szklanych w wyborach prezydenckich na rzecz trzeciej kadencji Barrowa",
+   "summary": "Gambijczycy głosowali w sobotę w wyborach prezydenckich, aby zdecydować o trzeciej kadencji urzędującego prezydenta Adamy Barrowa. Sondaże wskazują, że Barrow ma szanse na zwycięstwo, mimo obaw wyborców dotyczących bezrobocia, rosnących cen i niestabilnego dostawu energii elektrycznej. W wyborach zastosowano krajowy system głosowania oparty na marmurze i bębnie.",
+   "whyItMatters": "Wybory poddają próbie dziedzictwo przywódcy, który położył kres dyktaturze, i wiążą się z dyskusjami na temat ograniczeń kadencyjnych.",
+   "location": "Gambia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot dąży do utworzenia rządu Izraela bez Netanjahu",
-   "summary": "Gadi Eisenkot, lider partii Jaszer, próbuje utworzyć rząd w Izraelu przed niedzielnym terminem. Eisenkot zawarł porozumienia z partiami arabskimi i ultraortodoksyjnymi, a niektórzy posłowie zerwali z partią Razem Naftalego Bennetta, aby poprzeć jego starania o obalenie premiera Benjamina Netanjahu.",
-   "whyItMatters": "Utworzenie nowego rządu bez Netanjahu jest centralnym wydarzeniem politycznym w Izraelu.",
-   "location": "Izrael"
-  },
-  "8015c130af54": {
-   "title": "Samoloty zrzucają ulotki nad Hawaną wzywające do wolnych wyborów",
-   "summary": "Dwa małe samoloty zrzuciły ulotki nad Hawaną na Kubie, wzywając do wolnych wyborów i praw takich jak wolność słowa. Prezydent Kuby Miguel Díaz-Canel określił ten incydent jako eskalującą agresję i prowokację antyrządową. Władze potępiły również naruszenie przestrzeni powietrznej wyspy po tym, jak kubański samolot wojskowy przeleciał nisko nad nią.",
-   "whyItMatters": "Niektórzy postrzegali to wydarzenie jako kwestionowanie komunistycznego ustroju i potencjalne eskalowanie napięć między Hawaną a Waszyngtonem.",
-   "location": "Kuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton skazany na sześć miesięcy za niewłaściwe postępowanie z informacjami niejawnymi",
-   "summary": "John Bolton, były doradca ds. bezpieczeństwa narodowego Donalda Trumpa, został skazany na sześć miesięcy więzienia federalnego. W czerwcu Bolton przyznał się do winy w zarzucie nielegalnego przechowywania informacji poufnych, co według źródeł wiązało się z przygotowaniem wspomnień.",
+  "ba1c09ea2ba2": {
+   "title": "Trump mianuje ambasadora ONZ Mike'a Waltza nowym sekretarzem prasowym Białego Domu",
+   "summary": "Prezydent Donald Trump ogłosił w mediach społecznościowych, że ambasador przy Organizacji Narodów Zjednoczonych Mike Waltz zostanie następnym sekretarzem prasowym Białego Domu, począwszy od 1 stycznia. Waltz wcześniej zajmował wysokie stanowisko w dziedzinie bezpieczeństwa narodowego, po czym odszedł w następstwie incydentu związanego z wrażliwą rozmową w Signal. Oczekuje się, że objmie on to stanowisko jako trzeci sekretarz prasowy w drugiej kadencji Trumpa.",
    "whyItMatters": null,
    "location": "Stany Zjednoczone"
   },
-  "19eaf011a254": {
-   "title": "Lider opozycji w Wenezueli Edmundo González wraca z wygnania",
-   "summary": "Edmundo González, uznany za zwycięzcę wyborów prezydenckich w Wenezueli w 2024 roku, powrócił do Wenezueli z wygnania w Hiszpanii. Opuścił kraj dwa lata wcześniej, po tym jak władze Wenezueli ogłosiły, że zwycięzcą jest Nicolás Maduro, i wydały na niego nakaz aresztowania. Po przybyciu González został powitany przez zwolenników.",
-   "whyItMatters": "Jego powrót następuje po powrocie jego sojuszniczki, Maríi Coriny Machado.",
-   "location": "Wenezuela"
+  "63357302000c": {
+   "title": "26 osób zginęło w pożarze w tunelu po tym, jak w Chinach stanął w ogniu ciężarówka",
+   "summary": "Ciężarówka stanęła w ogniu w tunelu w chińskiej prowincji Fujian, co doprowadziło do pożaru, który uwięził pojazdy i ludzi. Media państwowe poinformowały, że w zdarzeniu zginęło 26 osób. Następnie aresztowano kierowcę ciężarówki.",
+   "whyItMatters": null,
+   "location": "Chiny"
   },
-  "cf6e09606624": {
-   "title": "Gospodarka USA traci 6000 miejsc pracy w listopadzie, nie spełnia oczekiwań",
-   "summary": "Opublikowane w piątek dane rządowe pokazały, że Stany Zjednoczone straciły 6000 miejsc pracy w listopadzie, a stopa bezrobocia spadła do 4,0 procenta. Analitycy prognozowali wzrost zatrudnienia o 86 000–90 000 miejsc pracy w tym miesiącu.",
-   "whyItMatters": "Raport pojawia się w momencie, gdy decydenci Rezerwy Federalnej przygotowują się do kluczowego posiedzenia dotyczącego ustalania stóp procentowych w przyszłym tygodniu.",
+  "4906d6c93ec7": {
+   "title": "Samolot rozrzucza ulotki nad Hawaną, co wywołuje potępienie ze strony Kuby",
+   "summary": "W piątek mały samolot przeleciał nad Hawaną, zrzucając ulotki wzywające do „niepodległości” Kubańczyków oraz paczuszki instantowego puree ziemniaczanego. Akcję przeprowadził kanadyjski pilot Steven Mylrea, który zrzucił także zaopatrzenie, takie jak suszone mięso wołowe. Prezydent Kuby Miguel Díaz-Canel potępił incydent jako „oczywistą kontrrewolucyjną prowokację” oraz „jawnie naruszenie” przestrzeni powietrznej Kuby.",
+   "whyItMatters": "Do incydentu doszło w obliczu istniejącej presji ze strony Waszyngtonu na rząd Kuby.",
+   "location": "Kuba"
+  },
+  "fd8d00b725df": {
+   "title": "Dyrektor generalny Nvidii Jensen Huang spotyka się w Waszyngtonie z intensywnymi pytaniami",
+   "summary": "Dyrektor generalny Nvidii Jensen Huang był przesłuchiwany przez wiele godzin przez ustawodawców podczas publicznych i prywatnych wysłuchań w Waszyngtonie. Przesłuchanie obejmowało zarzuty dotyczące powiązań spółki z Chinami, szpiegostwa oraz przemytu zaawansowanych chipów AI. Oddzielnie Nvidia opóźniła publikację raportu kwartalnego w obliczu trwającego dochodzenia zarządu w sprawie Huanga i potencjalnych naruszeń kontroli eksportu.",
+   "whyItMatters": "Posiedzenia i dochodzenia dotyczą zaawansowanych chipów, które są kluczowe dla technologii sztucznej inteligencji oraz amerykańskich kontroli eksportu.",
    "location": "Stany Zjednoczone"
   },
-  "d2e8759e0962": {
-   "title": "Sędzia USA zezwala Kennedy Center na zamknięcie na dwa lata w celu remontu",
-   "summary": "Federalny sędzia w Waszyngtonie zezwolił Centrum Sztuk Performatywnych im. Johna F. Kennedy'ego na zamknięcie swojego głównego budynku na dwa lata remontu. Decyzja zapadła po tym, jak prezydent Donald Trump domagał się zamknięcia w ramach działań na rzecz przekształcenia stolicy kraju.",
-   "whyItMatters": "Renowacja jest częścią działań prezydenta Trumpa zmierzających do pozostawienia trwałego śladu architektonicznego w stolicy kraju.",
+  "d3514713a866": {
+   "title": "Pięć osób zginęło w wybuchu w rosyjskiej placówce badawczej ds. energii jądrowej w Sarowie",
+   "summary": "Pięć osób zginęło w wyniku wypadku związanych ze spontanicznym wybuchem i pożarem w obiekcie badań jądrowych w Sarowie w Rosji. Obiekt opracowuje broń jądrową i konwencjonalną oraz głowice bojowe do pocisków strategicznych. Władze poinformowały, że sytuacja jest pod kontrolą i nie stanowi zagrożenia dla społeczeństwa.",
+   "whyItMatters": null,
+   "location": "Rosja"
+  },
+  "a3c1bc083acb": {
+   "title": "Wielka Brytania i Francja potępiają Rosję w związku z domniemanym wyciekiem transkrypcji rozmowy",
+   "summary": "Zjednoczone Królestwo i Francja wystosowały wobec Rosji nagany w związku z rzekomo wyciekiem transkryptu rozmowy między premierem Andym Burnhamem a prezydentem Emmanuelem Macronem. Obie rządy oświadczyły, że transkrypt jest sfałszowany, a Francja wezwała swojego rosyjskiego wysłannika do Paryża. Twierdzenia Rosji zostały określone przez brytyjskich i francuskich urzędników jako „nowy dno” i „prostacka dezinformacja”.",
+   "whyItMatters": "Spór obejmuje oskarżenia Kremla dotyczące rozmowy przywódców, co prowadzi do działań dyplomatycznych zarówno Wielkiej Brytanii, jak i Francji.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "Agent ICE strzela do mężczyzny w San Antonio w Teksasie",
+   "summary": "W piątek funkcjonariusz amerykańskiej Agencji ds. Imigracji i Kontroli Celnej (ICE) postrzelił i ranił mężczyznę w San Antonio w Teksasie. Mężczyzna został postrzelony w tułów i przebywa w krytycznym stanie w szpitalu. Władze poinformowały, że podczas zdarzenia dwóch funkcjonariuszy ICE ścigało tego mężczyznę.",
+   "whyItMatters": "Do tego incydentu odwołuje się jako do jednego z wielu strzelanin w całych Stanach Zjednoczonych, gdy funkcjonariusze prowadzą masową akcję deportacji.",
    "location": "Stany Zjednoczone"
   }
  }

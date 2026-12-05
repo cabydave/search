@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "nb",
+ "date": "2026-12-05",
+ "overview": "Verdensomspennande hendingar i dag omfattar militære incidentar, politiske utviklingstrekk og internasjonale spenningar. Rapportar gjev detaljar om ein redning av ein amerikansk F-16-pilot nær Hormuzstraumen, militante angrep i Pakistan og politiske handlingar på Cuba og i USA.",
+ "events": {
+  "00fdb78f9b0e": {
+   "title": "USF-16-pilot redda etter jetkrasj nær Hormuzstraumen",
+   "summary": "Ein amerikansk F-16-kampfly krasja nær Hormuzstraumen, og president Donald Trump sa at piloten var redda og i god form. Krasjet skjedde nær kysten av Oman. Den nøyaktige årsaka til hendinga er framleis uklar, med rapportar som peiker på moglegheiter for mekaniske problemer eller å ha vorte skoten ned.",
+   "whyItMatters": "Hendinga skjedde midt i pågåande militær aktivitet mellom USA og Iran.",
+   "location": "Hormuzstraumen"
+  },
+  "3487375d902a": {
+   "title": "Militsanter tar gisler i ein gruveleir i Pakistan",
+   "summary": "Militsmenn angreip eit gruveleir ved Reko Diq-kopar- og gullprosjektet i den pakistanske provinsen Balochistan og tok ei gruppe menneske som gisler. Rapportar tyder på at om lag 30 personar, inkludert minst to australiarar og to sørafrikanarar, vart tekne. Ein høgtståande pakistansk regjeringsfunksjonær rapporterte at fire sivile, éin medlem av ei sikkerhetsstyrke og tre militsmenn vart drepte.",
+   "whyItMatters": "Angrepet kan påverke Islambads innsats for å tiltrekke seg utenlandsk investering.",
+   "location": "Pakistan"
+  },
+  "12d84365a77c": {
+   "title": "Gambiske veljarar nyttar marmorsystemet i presidentvalget for Barrows tredje periode",
+   "summary": "Gambianar røysta laurdag i eit presidentval for å avgjere ein tredje periode for den sittande presidenten Adama Barrow. Meningsmålingar tyder på at Barrow er favoritt til å vinne, trass i uro blant veljarane knytt til arbeidsløyse, stigande prisar og ustabil elektrisitetsforsyning. Valget nytta landets marmorblokk- og trommelrøystingssystem.",
+   "whyItMatters": "Valget prøver arven etter lederen som avslutta ein diktatur, og det inneber drøftingar om embetstidsgrenser.",
+   "location": "Gambia"
+  },
+  "ba1c09ea2ba2": {
+   "title": "Trump utpeiker FN-ambassadøren Mike Waltz som ny pressesekretær i Det hvite hus",
+   "summary": "President Donald Trump kunngjorde på sosiale medium at FN-ambassadøren Mike Waltz vil bli den neste pressesekretæren i Det hvite hus, med start 1. januar. Waltz hadde tidlegare ein toppstilling i nasjonal sikkerheit før han forlot stillinga etter ei hending knytt til ein sensitiv Signal-chat. Han ventast å ta over rolla som tredje pressesekretær i Trumps andre periode.",
+   "whyItMatters": null,
+   "location": "USA"
+  },
+  "63357302000c": {
+   "title": "26 drepte i tunnelbrann etter at lastebil fikk brann i Kina",
+   "summary": "Ein lastebil fikk brann inne i ein tunnel i den kinesiske provinsen Fujian, noko som førte til ein brann som fanget køyretøy og menneske. Statlige medier rapporterte at 26 personar omkom i hendinga. Ein lastebilsjåfør vart deretter arrestert.",
+   "whyItMatters": null,
+   "location": "Kina"
+  },
+  "4906d6c93ec7": {
+   "title": "Fly kaster flygeblad over Havana, som får Cuba til å fordømme",
+   "summary": "Ein liten flygmaskin flaug over Havana på fredag og sleppte ned flysedler som oppfordra kubanarane til «uavhengigheit», og pakker med ferdigpuréert potetmos. Aksjonen vart utført av ein kanadisk pilot, Steven Mylrea, som også sleppte ned forsyningar som nøytraliseringskjøtt. Kubas president Miguel Díaz-Canel fordømde hendinga som ei «klar kontrarevolusjonær provokasjon» og ei «åpenbart brot» på det kubanske luftrommet.",
+   "whyItMatters": "Hendinga skjedde midt i den allerede eksisterande presset frå Washington mot den kubanske regjeringa.",
+   "location": "Kuba"
+  },
+  "fd8d00b725df": {
+   "title": "Nvidias administrerende direktør Jensen Huang blir utsett for intens kritikk i Washington",
+   "summary": "Nvidias CEO Jensen Huang vart granska i mange timar av lovgjevarar i offentlege og private høyringar i Washington. Granskinga omfatta påstandar knytte til selskapets samanhengar med Kina, spionasje og smugling av avanserte AI-chipar. Separat utsette Nvidia rapporteringa for kvartal, midt i ei pågåande gransking i styret av Huang og mogelege brot på eksportkontrollreglar.",
+   "whyItMatters": "Høyringane og etterforskingane gjeld avanserte chipar som er sentrale for kunstig intelligens-teknologi og amerikanske eksportkontrollar.",
+   "location": "USA"
+  },
+  "d3514713a866": {
+   "title": "Fem drepte i eksplosjon ved russisk kjerneforskningsanlegg i Sarov",
+   "summary": "Fem personar vart drepte i ei ulykke med spontan eksplosjon og brann ved ein kjernekraftforskningsanlegg i Sarov i Russland. Anlegget utviklar kjerneverneplasser og konvensjonelle våpen samt stridshoder til strategiske missiler. Myndigheitene sa at situasjonen var under kontroll og ikkje utgjorde noka trussel mot allmennheten.",
+   "whyItMatters": null,
+   "location": "Russland"
+  },
+  "a3c1bc083acb": {
+   "title": "Storbritannia og Frankrike fordømer Russland på grunn av påstått lekket samtaletranskripsjon",
+   "summary": "Storbritannia og Frankrike har uttalt skarpe tilrådingar mot Russland knytte til ein påstått lekk transkripsjon av eit samtal mellom statsminister Andy Burnham og president Emmanuel Macron. Begge regjeringane har hevda at transkripsjonen er falsk, og Frankrike kalla inn den russiske sendemannen sin i Paris. Russlands påstandar er blitt omtalte av britiske og franske tjenestemenn som eit «nytt botnlag» og «grov desinformasjon».",
+   "whyItMatters": "Tvisten gjeld anklagar frå Kreml knytte til samtalen mellom leiarane, noko som har ført til diplomatiske tiltak frå både Storbritannia og Frankrike.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "ICE-agent skyter mann i San Antonio i Texas",
+   "summary": "Ein agent i U.S. Immigration and Customs Enforcement (ICE) skaut og såra ein mann i San Antonio i Texas på fredag. Mannen vart skoten i overkroppen og er i kritisk tilstand på sjukehuset. Myndigheitene oppgav at to ICE-offiserar jagde mannen under hendinga.",
+   "whyItMatters": "Hendinga blir sitert som del av ei rekkje skytingar over hele USA, medan agentar gjennomfører ein massedeportasjonskampanje.",
+   "location": "USA"
+  }
+ }
+}

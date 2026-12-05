@@ -1,61 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-04",
- "overview": "Evenimentele globale din această zi includ manevre politice în Israel și tensiuni diplomatice care implică Rusia, Marea Britanie și Franța. În alte știri semnificative, economia SUA a înregistrat o creștere a locurilor de muncă mai slabă decât se preconiza, în timp ce procedurile judiciare s-au încheiat pentru un fost consilier pentru securitate națională.",
+ "date": "2026-12-05",
+ "overview": "Evenimentele globale din această zi includ incidente militare, evoluții politice și tensiuni internaționale. Rapoartele detaliază salvarea unui pilot american de F-16 în apropierea Strâmtorii Hormuz, atacuri militante în Pakistan și acțiuni politice în Cuba și Statele Unite.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Cinci persoane ucise într-un incendiu la centrul rus de cercetare a armelor nucleare din Sarov",
-   "summary": "Cinci persoane au fost ucise într-un incident la Centrul Federal Nuclear Rus din Sarov, care dezvoltă arme nucleare și convenționale. Oficialii au declarat că evenimentul a implicat o încărcătură de pulbere la o unitate de producție pentru muniție convențională, care a detonat spontan și a provocat un incendiu.",
-   "whyItMatters": "Instalația este un oraș închis, central pentru programul rus de arme nucleare.",
-   "location": "Rusia"
+  "00fdb78f9b0e": {
+   "title": "Pilot american de F-16 salvat după prăbușirea unui avion cu reacție lângă Strâmtoarea Hormuz",
+   "summary": "Un avion de luptă F-16 american s-a prăbușit în apropierea Strâmtorii Hormuz, iar președintele Donald Trump a declarat că pilotul a fost salvat și se află în stare bună. Prăbușirea a avut loc în apropierea coastei Omanului. Cauza exactă a incidentului rămâne neclară, rapoartele sugerând posibilități de probleme mecanice sau de doborâre prin foc.",
+   "whyItMatters": "Incidentul a avut loc în contextul activității militare în curs dintre SUA și Iran.",
+   "location": "Strâmtoarea Hormuz"
   },
-  "0544be86a363": {
-   "title": "Directorul executiv al Nvidia, Jensen Huang, depune mărturie în fața Senatului despre lanțul de aprovizionare cu cipuri și acuzațiile",
-   "summary": "Directorul executiv al Nvidia, Jensen Huang, a depus mărturie în fața comisiilor Senatului SUA cu privire la rapoartele conform cărora cipuri AI restricționate ajung în China prin „scurgeri” din lanțul de aprovizionare. În timpul audierii, senatorii l-au întrebat pe Huang despre aceste deficiențe de securitate și despre relația sa cu un presupus agent al serviciilor de informații chineze. Președintele Donald Trump a comentat, de asemenea, interogatoriul intens la care a fost supus Huang.",
-   "whyItMatters": "Mărturia a abordat preocupările privind securitatea națională legate de fluxul de tehnologie restricționată către China.",
-   "location": "Statele Unite"
+  "3487375d902a": {
+   "title": "Militanți iau ostatici la un tabără minieră din Pakistan",
+   "summary": "Militanții au atacat un tabără minieră din cadrul proiectului Reko Diq de cupru și aur din provincia Balochistan din Pakistan, luând o grupare de persoane ostatici. Rapoartele indică faptul că aproximativ 30 de persoane, inclusiv cel puțin doi australieni și doi sud-africani, au fost luate. Un înalt oficial guvernamental pakistanez a raportat că patru civili, un membru al forțelor de securitate și trei militanți au fost uciși.",
+   "whyItMatters": "Atacul ar putea afecta eforturile Islamabadului de a atrage investiții străine.",
+   "location": "Pakistan"
   },
-  "2e7de556b3ae": {
-   "title": "Rusia intră în conflict cu Marea Britanie și Franța din cauza presupusei transcrieri a unei convorbiri telefonice",
-   "summary": "Rusia a reacționat la o presupusă transcriere a unei convorbiri telefonice dintre prim-ministrul Regatului Unit, Andy Burnham, și președintele Franței, Emmanuel Macron. Atât Regatul Unit, cât și Franța au respins transcrierea ca fiind falsă, ceea ce a dus la acțiuni diplomatice, inclusiv chemarea la Paris a unui diplomat rus de rang înalt de către Franța și chemarea la Moscova a ambasadorilor Regatului Unit și ai Franței de către Rusia.",
-   "whyItMatters": "Transcrierea ar fi pretins să arate că liderii Franței și ai Marii Britanii doreau să prelungească războiul din Ucraina timp de ani de zile.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Alegătorii gambieni folosesc sistemul cu bile în alegerile prezidențiale pentru al treilea mandat al lui Barrow",
+   "summary": "Gambienii au votat sâmbătă într-o alegere prezidențială pentru a decide asupra unei a treia mandate pentru președintele în funcție, Adama Barrow. Sondajele indică faptul că Barrow este favorit să câștige, în ciuda îngrijorărilor alegătorilor privind șomajul, creșterea prețurilor și alimentarea instabilă cu electricitate. Alegerile au utilizat sistemul de vot al țării, bazat pe marmură și tobă.",
+   "whyItMatters": "Alegerile pun la încercare moștenirea liderului care a pus capăt unei dictaturi și implică discuții despre limitele mandatelor.",
+   "location": "Gambia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot încearcă să formeze guvernul israelian fără Netanyahu",
-   "summary": "Gadi Eisenkot, liderul partidului Yashar, încearcă să formeze un guvern în Israel înainte de termenul limită de duminică. Eisenkot a încheiat acorduri cu partide arabe și ultraortodoxe, iar unii parlamentari s-au rupt de partidul Together al lui Naftali Bennett pentru a-l sprijini în încercarea sa de a-l înlătura pe prim-ministrul Benjamin Netanyahu.",
-   "whyItMatters": "Formarea unui nou guvern fără Netanyahu este dezvoltarea politică centrală din Israel.",
-   "location": "Israel"
-  },
-  "8015c130af54": {
-   "title": "Avioane aruncă fluturași deasupra Havanei, chemând la alegeri libere",
-   "summary": "Două avioane mici au aruncat fluturasi pe deasupra Havanei, Cuba, cerând alegeri libere și drepturi precum libertatea de exprimare. Președintele cubanez Miguel Diaz-Canal a descris incidentul ca fiind o agresiune în creștere și o provocare anti-guvernamentală. Autoritățile au condamnat, de asemenea, o încălcare a spațiului aerian al insulei după ce un avion militar cubanez a zburat la mică altitudine deasupra.",
-   "whyItMatters": "Unii au considerat că evenimentul reprezenta o provocare la adresa regimului comunist și ar putea escalada tensiunile dintre Havana și Washington.",
-   "location": "Cuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton condamnat la șase luni pentru gestionarea necorespunzătoare a informațiilor clasificate",
-   "summary": "John Bolton, fost consilier pentru securitate națională al lui Donald Trump, a fost condamnat la șase luni de închisoare federală. Bolton s-a declarat vinovat în iunie de o acuzație de păstrare ilegală a informațiilor clasificate, despre care sursele afirmă că era legată de pregătirea unei memoriuri.",
+  "ba1c09ea2ba2": {
+   "title": "Trump îl numește pe ambasadorul ONU Mike Waltz noul secretar de presă al Casei Albe",
+   "summary": "Președintele Donald Trump a anunțat pe rețelele sociale că ambasadorul la Națiunile Unite, Mike Waltz, va ocupa funcția de următorul secretar de presă al Casei Albe, începând cu 1 ianuarie. Waltz a deținut anterior o funcție de vârf în domeniul securității naționale, înainte de a pleca în urma unui incident legat de o conversație sensibilă pe Signal. Se așteaptă ca el să înceapă această funcție ca al treilea secretar de presă din al doilea mandat al lui Trump.",
    "whyItMatters": null,
    "location": "Statele Unite"
   },
-  "19eaf011a254": {
-   "title": "Liderul opoziției din Venezuela, Edmundo González, se întoarce din exil",
-   "summary": "Edmundo González, recunoscut ca câștigătorul alegerilor prezidențiale din Venezuela din 2024, s-a întors în Venezuela din exilul din Spania. A părăsit țara cu doi ani mai devreme, după ce autoritățile venezuelene au afirmat că Nicolás Maduro era câștigător și au emis un mandat de arestare pe numele său. González a fost întâmpinat de susținători la sosirea sa.",
-   "whyItMatters": "Întoarcerea sa urmează celei ale aliatei sale, María Corina Machado.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26 de persoane ucise într-un incendiu dintr-un tunel după ce un camion a luat foc în China",
+   "summary": "Un camion a luat foc în interiorul unui tunel din provincia Fujian, din China, ceea ce a provocat un incendiu care a blocat vehiculele și oamenii. Presa de stat a relatat că 26 de persoane au murit în incident. Un șofer de camion a fost ulterior arestat.",
+   "whyItMatters": null,
+   "location": "China"
   },
-  "cf6e09606624": {
-   "title": "Economia SUA pierde 6.000 de locuri de muncă în noiembrie, sub așteptări",
-   "summary": "Datele guvernamentale publicate vineri au arătat că Statele Unite au pierdut 6.000 de locuri de muncă în noiembrie, rata șomajului scăzând la 4,0 la sută. Economiștii anticipaseră o creștere a numărului de locuri de muncă între 86.000 și 90.000 pentru luna respectivă.",
-   "whyItMatters": "Raportul apare în contextul în care factorii de decizie ai Rezervei Federale se pregătesc pentru o ședință cheie privind stabilirea ratelor, săptămâna viitoare.",
+  "4906d6c93ec7": {
+   "title": "Avionul aruncă fluturări peste Havana, stârnind condamnarea Cubei",
+   "summary": "Vineri, un avion mic a zburat deasupra Havanei, aruncând fluturări care chemau la „independența” cubanezilor și pachete cu piure de cartofi instant. Acțiunea a fost realizată de un pilot canadian, Steven Mylrea, care a aruncat de asemenea provizii precum carne uscată. Președintele Cubei, Miguel Díaz-Canel, a denunțat incidentul ca fiind o „provocare clar contrarevoluționară” și o „încălcare flagrantă” a spațiului aerian cubanez.",
+   "whyItMatters": "Incidentul a avut loc în contextul presiunii existente exercitate de Washington asupra guvernului cubanez.",
+   "location": "Cuba"
+  },
+  "fd8d00b725df": {
+   "title": "Directorul executiv al Nvidia, Jensen Huang, se confruntă cu întrebări intense la Washington",
+   "summary": "Directorul executiv al Nvidia, Jensen Huang, a fost interogat timp de multe ore de legislatori în audieri publice și private la Washington. Interogarea a inclus acuzații privind legăturile companiei cu China, spionajul și contrabanda cu cipuri avansate AI. Într-un alt context, Nvidia și-a amânat depunerea trimestrială în contextul unei investigații în curs a consiliului de administrație asupra lui Huang și a posibilelor încălcări ale reglementărilor privind controlul exporturilor.",
+   "whyItMatters": "Audierile și investigațiile vizează cipurile avansate esențiale pentru tehnologia inteligenței artificiale și pentru controalele americane asupra exporturilor.",
    "location": "Statele Unite"
   },
-  "d2e8759e0962": {
-   "title": "Un judecător american permite Centrului Kennedy să se închidă pentru renovare timp de doi ani",
-   "summary": "Un judecător federal din Washington a permis Centrului John F. Kennedy pentru Arte Spectacolului să închidă clădirea sa principală pentru o renovare de doi ani. Decizia a venit după ce președintele Donald Trump a insistat pentru închidere, ca parte a eforturilor de a transforma capitala națiunii.",
-   "whyItMatters": "Renovarea face parte din eforturile președintelui Trump de a lăsa o amprentă arhitecturală durabilă asupra capitalei națiunii.",
+  "d3514713a866": {
+   "title": "Cinci persoane ucise într-o explozie la o instalație rusă de cercetare nucleară din Sarov",
+   "summary": "Cinci persoane au fost ucise într-un accident care a implicat o explozie spontană și un incendiu la o instalație de cercetare nucleară din Sarov, Rusia. Instalația dezvoltă arme nucleare și convenționale și ogive pentru rachete strategice. Autoritățile au declarat că situația era sub control și nu reprezenta nicio amenințare pentru public.",
+   "whyItMatters": null,
+   "location": "Rusia"
+  },
+  "a3c1bc083acb": {
+   "title": "Marea Britanie și Franța condamnă Rusia în legătură cu presupusa transcriere divulgată a unei convorbiri telefonice",
+   "summary": "Regatul Unit și Franța au emis reproșuri împotriva Rusiei cu privire la o presupusă transcriere scursă a unei conversații între prim-ministrul Andy Burnham și președintele Emmanuel Macron. Ambele guverne au declarat că transcrierea este falsă, Franța chemându-și la Parisul său trimisul rus. Afirmațiile Rusiei au fost descrise de oficiali britanici și francezi ca fiind un „nou minim” și „dezinformare grosolană”.",
+   "whyItMatters": "Disputa implică acuzații din partea Kremlinului privind conversația liderilor, ceea ce a dus la acțiuni diplomatice atât din partea Regatului Unit, cât și a Franței.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "Un agent ICE îl împușcă pe un bărbat în San Antonio, Texas",
+   "summary": "Un agent al Serviciului pentru Imigrare și Control Vamal al SUA (ICE) l-a împușcat și rănit pe un bărbat în San Antonio, Texas, vineri. Bărbatul a fost împușcat în torace și se află în stare critică la spital. Autoritățile au declarat că doi ofițeri ICE îl urmăreau pe bărbat în timpul incidentului.",
+   "whyItMatters": "Incidentul este menționat ca parte a unei serii de împușcături în întreaga SUA, în contextul în care agenții desfășoară o campanie de deportare în masă.",
    "location": "Statele Unite"
   }
  }

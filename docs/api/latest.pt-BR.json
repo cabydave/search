@@ -1,61 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-04",
- "overview": "Os eventos globais de hoje incluem manobras políticas em Israel e tensões diplomáticas envolvendo Rússia, Reino Unido e França. Em outras notícias importantes, a economia dos EUA apresentou crescimento do emprego mais fraco do que o esperado, enquanto os procedimentos legais foram encerrados para um ex-assessor de segurança nacional.",
+ "date": "2026-12-05",
+ "overview": "Os eventos globais deste dia incluem incidentes militares, desdobramentos políticos e tensões internacionais. Os relatórios detalham o resgate de um piloto de F-16 dos EUA perto do Estreito de Ormuz, ataques militantes no Paquistão e ações políticas em Cuba e nos Estados Unidos.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Cinco mortos em incêndio no centro de pesquisa de armas nucleares russo em Sarov",
-   "summary": "Cinco pessoas morreram em um incidente no Centro Nuclear Federal Russo em Sarov, que desenvolve armas nucleares e convencionais. Autoridades afirmaram que o evento envolveu uma carga de pólvora em uma instalação de fabricação de munição convencional que detonou espontaneamente e causou um incêndio.",
-   "whyItMatters": "A instalação é uma cidade fechada, central para o programa de armas nucleares da Rússia.",
-   "location": "Rússia"
+  "00fdb78f9b0e": {
+   "title": "Piloto de F-16 dos EUA é resgatado após queda de jato perto do Estreito de Ormuz",
+   "summary": "Um caça F-16 dos EUA caiu perto do Estreito de Ormuz, e o presidente Donald Trump declarou que o piloto foi resgatado e está em boas condições. O acidente ocorreu perto da costa de Omã. A causa exata do incidente ainda não está clara, com relatos sugerindo possibilidades de problemas mecânicos ou de ter sido abatido.",
+   "whyItMatters": "O incidente ocorreu em meio à atividade militar contínua entre os EUA e o Irã.",
+   "location": "Estreito de Ormuz"
   },
-  "0544be86a363": {
-   "title": "CEO da Nvidia, Jensen Huang, Deprende perante o Senado sobre Cadeia de Suprimentos de Chips e Alegações",
-   "summary": "O CEO da Nvidia, Jensen Huang, testemunhou perante comitês do Senado dos EUA a respeito de relatos de chips de IA restritos chegando à China por meio de \"vazamentos\" na cadeia de suprimentos. Durante a audiência, os senadores questionaram Huang sobre essas falhas de segurança e seu relacionamento com um suposto agente da inteligência chinesa. O presidente Donald Trump também comentou sobre o interrogatório a Huang.",
-   "whyItMatters": "O testemunho abordou preocupações com a segurança nacional relacionadas ao fluxo de tecnologia restrita para a China.",
-   "location": "Estados Unidos"
+  "3487375d902a": {
+   "title": "Militantes Têm Reféns em Acampamento de Mineração no Paquistão",
+   "summary": "Militantes atacaram um acampamento de mineração no projeto de cobre e ouro Reko Diq, na província paquistanesa de Baluchistão, tomando um grupo de pessoas como reféns. Relatos indicam que cerca de 30 pessoas, incluindo pelo menos dois australianos e dois sul-africanos, foram levadas. Um alto funcionário do governo paquistanês informou que quatro civis, um membro das forças de segurança e três militantes foram mortos.",
+   "whyItMatters": "O ataque poderia afetar os esforços de Islamabad para atrair investimentos estrangeiros.",
+   "location": "Paquistão"
   },
-  "2e7de556b3ae": {
-   "title": "Rússia entra em conflito com Reino Unido e França por suposta transcrição de ligação telefônica",
-   "summary": "A Rússia reagiu a uma suposta transcrição de uma ligação telefônica entre o primeiro-ministro do Reino Unido, Andy Burnham, e o presidente da França, Emmanuel Macron. Tanto o Reino Unido quanto a França descartaram a transcrição como falsa, o que levou a ações diplomáticas, incluindo a convocação por parte da França de um alto diplomata russo em Paris e a convocação pela Rússia dos embaixadores do Reino Unido e da França em Moscou.",
-   "whyItMatters": "A transcrição supostamente indicava que os líderes da França e do Reino Unido queriam prolongar a guerra na Ucrânia por anos.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Eleitores da Gâmbia Usam Sistema de Bolinhas na Eleição Presidencial para Terceiro Mandato de Barrow",
+   "summary": "Os gambianos votaram no sábado em uma eleição presidencial para decidir sobre um terceiro mandato do presidente em exercício, Adama Barrow. Pesquisas indicam que Barrow é o favorito para vencer, apesar das preocupações dos eleitores com o desemprego, a alta dos preços e o fornecimento instável de eletricidade. A eleição utilizou o sistema de votação do país baseado em mármore e tambor.",
+   "whyItMatters": "A eleição testa o legado do líder que pôs fim a uma ditadura e envolve discussões sobre limites de mandato.",
+   "location": "Gâmbia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot busca formar governo israelense sem Netanyahu",
-   "summary": "Gadi Eisenkot, líder do partido Yashar, está tentando formar um governo em Israel antes do prazo de domingo. Eisenkot fez acordos com partidos árabes e ultraortodoxos, e alguns parlamentares romperam com o partido Unidos, de Naftali Bennett, para apoiar sua tentativa de derrubar o primeiro-ministro Benjamin Netanyahu.",
-   "whyItMatters": "A formação de um novo governo sem Netanyahu é o principal desdobramento político em Israel.",
-   "location": "Israel"
-  },
-  "8015c130af54": {
-   "title": "Aviões lançam panfletos sobre Havana convocando eleições livres",
-   "summary": "Dois pequenos aviões lançaram panfletos sobre Havana, Cuba, pedindo eleições livres e direitos como a liberdade de expressão. O presidente cubano Miguel Diaz-Canal descreveu o incidente como uma agressão crescente e uma provocação contra o governo. As autoridades também condenaram uma violação do espaço aéreo da ilha após um jato militar cubano voar baixo sobre ela.",
-   "whyItMatters": "O evento foi visto por alguns como um desafio ao regime comunista e potencialmente capaz de intensificar as tensões entre Havana e Washington.",
-   "location": "Cuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton é condenado a seis meses por má gestão de informações confidenciais",
-   "summary": "John Bolton, ex-conselheiro de segurança nacional de Donald Trump, foi condenado a seis meses de prisão federal. Em junho, Bolton se declarou culpado por uma acusação de reter ilegalmente informações sigilosas, que, segundo fontes, estavam relacionadas à preparação de uma obra de memórias.",
+  "ba1c09ea2ba2": {
+   "title": "Trump nomeia o embaixador da ONU Mike Waltz como novo secretário de Imprensa da Casa Branca",
+   "summary": "O presidente Donald Trump anunciou nas redes sociais que o embaixador das Nações Unidas, Mike Waltz, será o próximo secretário de Imprensa da Casa Branca, a partir de 1º de janeiro. Waltz ocupou anteriormente um alto cargo de segurança nacional antes de deixar o posto após um incidente envolvendo uma conversa sensível no Signal. Espera-se que ele assuma o cargo como o terceiro secretário de Imprensa do segundo mandato de Trump.",
    "whyItMatters": null,
    "location": "Estados Unidos"
   },
-  "19eaf011a254": {
-   "title": "Líder da Oposição Venezuelana, Edmundo González, Retorna do Exílio",
-   "summary": "Edmundo González, reconhecido como vencedor da eleição presidencial venezuelana de 2024, retornou à Venezuela do exílio na Espanha. Ele deixou o país dois anos antes, após as autoridades venezuelanas declararem Nicolás Maduro como vencedor e emitirem um mandado de prisão contra ele. González foi recebido por apoiadores ao chegar.",
-   "whyItMatters": "Seu retorno ocorre após o de sua aliada, María Corina Machado.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26 mortos em incêndio em túnel após caminhão pegar fogo na China",
+   "summary": "Um caminhão pegou fogo dentro de um túnel na província chinesa de Fujian, provocando um incêndio que prendeu veículos e pessoas. A mídia estatal informou que 26 pessoas morreram no incidente. Um motorista de caminhão foi posteriormente preso.",
+   "whyItMatters": null,
+   "location": "China"
   },
-  "cf6e09606624": {
-   "title": "Economia dos EUA perde 6.000 empregos em novembro, abaixo das expectativas",
-   "summary": "Dados governamentais divulgados na sexta-feira mostraram que os Estados Unidos perderam 6.000 empregos em novembro, com a taxa de desemprego caindo para 4,0%. Economistas haviam previsto um crescimento de 86.000 a 90.000 vagas no mês.",
-   "whyItMatters": "O relatório surge enquanto os formuladores de políticas do Federal Reserve se preparam para uma reunião crucial de definição da taxa na próxima semana.",
+  "4906d6c93ec7": {
+   "title": "Avião lança panfletos sobre Havana, provocando condenação cubana",
+   "summary": "Um pequeno avião sobrevoou Havana na sexta-feira, lançando panfletos que clamavam pela \"independência\" dos cubanos e pacotes de purê de batata instantâneo. A ação foi realizada por um piloto canadense, Steven Mylrea, que também lançou suprimentos como carne seca. O presidente de Cuba, Miguel Díaz-Canel, denunciou o incidente como uma \"clara provocação contrarrevolucionária\" e uma \"violação flagrante\" do espaço aéreo cubano.",
+   "whyItMatters": "O incidente ocorreu em meio à pressão já existente sobre o governo cubano por parte de Washington.",
+   "location": "Cuba"
+  },
+  "fd8d00b725df": {
+   "title": "O CEO da Nvidia, Jensen Huang, enfrenta questionamentos intensos em Washington",
+   "summary": "O CEO da Nvidia, Jensen Huang, foi questionado por muitas horas por legisladores em audiências públicas e privadas em Washington. O questionamento envolveu alegações sobre os vínculos da empresa com a China, espionagem e o contrabando de chips avançados de IA. Separadamente, a Nvidia atrasou sua divulgação trimestral em meio a uma investigação em andamento do conselho sobre Huang e possíveis violações das regras de controle de exportação.",
+   "whyItMatters": "As audiências e investigações dizem respeito a chips avançados fundamentais para a tecnologia de inteligência artificial e aos controles de exportação dos EUA.",
    "location": "Estados Unidos"
   },
-  "d2e8759e0962": {
-   "title": "Juiz dos EUA permite que o Kennedy Center feche para reforma de dois anos",
-   "summary": "Um juiz federal em Washington autorizou o Centro John F. Kennedy de Artes Cênicas a fechar seu edifício principal para uma reforma de dois anos. A decisão veio após o presidente Donald Trump pressionar pelo fechamento como parte dos esforços para transformar a capital nacional.",
-   "whyItMatters": "A renovação faz parte dos esforços do presidente Trump para deixar uma marca arquitetônica duradoura na capital da nação.",
+  "d3514713a866": {
+   "title": "Cinco mortos em explosão em instalação de pesquisa nuclear russa em Sarov",
+   "summary": "Cinco pessoas morreram em um acidente envolvendo uma explosão espontânea e incêndio em uma instalação de pesquisa nuclear em Sarov, na Rússia. A instalação desenvolve armas nucleares e convencionais e ogivas para mísseis estratégicos. As autoridades declararam que a situação estava sob controle e não representava ameaça ao público.",
+   "whyItMatters": null,
+   "location": "Rússia"
+  },
+  "a3c1bc083acb": {
+   "title": "Reino Unido e França condenam a Rússia por suposta transcrição vazada de ligação",
+   "summary": "O Reino Unido e a França emitiram repreensões contra a Rússia em relação a uma suposta transcrição vazada de uma conversa entre o primeiro-ministro Andy Burnham e o presidente Emmanuel Macron. Ambos os governos declararam que a transcrição é falsa, com a França convocando seu enviado russo em Paris. As alegações da Rússia foram descritas por autoridades britânicas e francesas como um \"novo mínimo\" e \"desinformação grosseira\".",
+   "whyItMatters": "A disputa envolve acusações do Kremlin sobre a conversa dos líderes, levando a ações diplomáticas tanto do Reino Unido quanto da França.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "Agente do ICE atira em homem em San Antonio, no Texas",
+   "summary": "Um agente da Agência de Imigração e Alfândega dos EUA (ICE) atirou e feriu um homem em San Antonio, no Texas, na sexta-feira. O homem foi baleado no tórax e encontra-se em estado crítico no hospital. As autoridades informaram que dois agentes do ICE estavam perseguindo o homem durante o incidente.",
+   "whyItMatters": "O incidente é citado como parte de uma série de tiroteios nos EUA, enquanto agentes realizam uma campanha de deportação em massa.",
    "location": "Estados Unidos"
   }
  }

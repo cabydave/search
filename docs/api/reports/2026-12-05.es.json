@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-05",
+ "overview": "Los acontecimientos globales de hoy incluyen incidentes militares, avances políticos y tensiones internacionales. Los informes detallan el rescate de un piloto estadounidense de un F-16 cerca del estrecho de Ormuz, ataques militantes en Pakistán, y acciones políticas en Cuba y Estados Unidos.",
+ "events": {
+  "00fdb78f9b0e": {
+   "title": "Rescatan a piloto estadounidense de un F-16 tras el accidente de su avión cerca del estrecho de Ormuz",
+   "summary": "Un avión de combate estadounidense F-16 se estrelló cerca del Estrecho de Ormuz, y el presidente Donald Trump declaró que el piloto fue rescatado y se encuentra en buen estado. El accidente ocurrió cerca de la costa de Omán. La causa exacta del incidente sigue sin estar clara, con informes que sugieren posibilidades de problemas mecánicos o de haber sido derribado.",
+   "whyItMatters": "El incidente ocurrió en medio de la actividad militar en curso entre Estados Unidos e Irán.",
+   "location": "Estrecho de Ormuz"
+  },
+  "3487375d902a": {
+   "title": "Militantes toman rehenes en un campamento minero en Pakistán",
+   "summary": "Militantes atacaron un campamento minero en el proyecto de cobre y oro Reko Diq, en la provincia paquistaní de Balochistán, y tomaron como rehenes a un grupo de personas. Los informes indican que se llevaron a unas 30 personas, entre ellas al menos dos australianos y dos sudafricanos. Un alto funcionario del Gobierno paquistaní informó de que murieron cuatro civiles, un miembro de las fuerzas de seguridad y tres militantes.",
+   "whyItMatters": "El ataque podría afectar los esfuerzos de Islamabad por atraer inversiones extranjeras.",
+   "location": "Pakistán"
+  },
+  "12d84365a77c": {
+   "title": "Votantes de Gambia utilizan sistema de canicas en elección presidencial para el tercer mandato de Barrow",
+   "summary": "Los gambianos votaron el sábado en unas elecciones presidenciales para decidir sobre un tercer mandato del presidente en funciones, Adama Barrow. Las encuestas indican que Barrow es favorito para ganar, a pesar de las preocupaciones de los votantes por el desempleo, el aumento de los precios y el suministro eléctrico inestable. La elección utilizó el sistema de votación de mármol y tambor del país.",
+   "whyItMatters": "La elección pone a prueba el legado del líder que puso fin a una dictadura e implica debates sobre los límites en el mandato.",
+   "location": "Gambia"
+  },
+  "ba1c09ea2ba2": {
+   "title": "Trump nombra al embajador ante la ONU, Mike Waltz, nuevo secretario de Prensa de la Casa Blanca",
+   "summary": "El presidente Donald Trump anunció en las redes sociales que el embajador ante las Naciones Unidas, Mike Waltz, será el próximo secretario de Prensa de la Casa Blanca, a partir del 1 de enero. Anteriormente, Waltz ocupó un alto cargo en materia de seguridad nacional antes de abandonarlo tras un incidente relacionado con una conversación sensible en Signal. Se espera que asuma el cargo como tercer secretario de Prensa durante el segundo mandato de Trump.",
+   "whyItMatters": null,
+   "location": "Estados Unidos"
+  },
+  "63357302000c": {
+   "title": "26 muertos en incendio en túnel tras prenderse fuego un camión en China",
+   "summary": "Un camión se incendió en el interior de un túnel en la provincia china de Fujian, lo que provocó un incendio que atrapó vehículos y personas. Los medios estatales informaron de que 26 personas murieron en el incidente. Posteriormente, fue detenido un conductor de camión.",
+   "whyItMatters": null,
+   "location": "China"
+  },
+  "4906d6c93ec7": {
+   "title": "Avión lanza folletos sobre La Habana, lo que provoca la condena de Cuba",
+   "summary": "Un avión pequeño sobrevoló La Habana el viernes y lanzó folletos que llamaban a la \"independencia\" de los cubanos, así como paquetes de puré de patatas instantáneo. La acción fue llevada a cabo por un piloto canadiense, Steven Mylrea, quien también arrojó suministros como carne seca. El presidente de Cuba, Miguel Díaz-Canel, denunció el incidente como una \"clara provocación contrarrevolucionaria\" y una \"flagrante violación\" del espacio aéreo cubano.",
+   "whyItMatters": "El incidente ocurrió en medio de la presión existente sobre el gobierno cubano por parte de Washington.",
+   "location": "Cuba"
+  },
+  "fd8d00b725df": {
+   "title": "El director ejecutivo de Nvidia, Jensen Huang, se enfrenta a intensas preguntas en Washington",
+   "summary": "El director ejecutivo de Nvidia, Jensen Huang, fue interrogado durante muchas horas por legisladores en audiencias públicas y privadas en Washington. El interrogatorio incluyó acusaciones relacionadas con los vínculos de la compañía con China, el espionaje y el contrabando de chips de IA avanzados. Por separado, Nvidia retrasó su presentación trimestral en medio de una investigación en curso del consejo de administración sobre Huang y posibles infracciones de los controles de exportación.",
+   "whyItMatters": "Las audiencias e investigaciones se refieren a chips avanzados fundamentales para la tecnología de inteligencia artificial y los controles de exportación de EE. UU.",
+   "location": "Estados Unidos"
+  },
+  "d3514713a866": {
+   "title": "Cinco muertos en una explosión en una instalación rusa de investigación nuclear en Sarov",
+   "summary": "Cinco personas murieron en un accidente que incluyó una explosión espontánea e incendio en una instalación de investigación nuclear en Sarov, Rusia. La instalación desarrolla armas nucleares y convencionales y ojivas para misiles estratégicos. Las autoridades declararon que la situación estaba bajo control y no suponía ninguna amenaza para el público.",
+   "whyItMatters": null,
+   "location": "Rusia"
+  },
+  "a3c1bc083acb": {
+   "title": "Reino Unido y Francia condenan a Rusia por el presunto filtrado de una transcripción de llamada",
+   "summary": "Reino Unido y Francia han emitido reproches contra Rusia en relación con una supuesta transcripción filtrada de una conversación entre el primer ministro Andy Burnham y el presidente Emmanuel Macron. Ambos gobiernos han declarado que la transcripción es falsa, y Francia ha convocado a su enviado ruso en París. Las afirmaciones de Rusia han sido calificadas por responsables británicos y franceses como un \"nuevo mínimo\" y \"desinformación grosera\".",
+   "whyItMatters": "La disputa involucra acusaciones del Kremlin respecto a la conversación de los líderes, lo que da lugar a acciones diplomáticas tanto del Reino Unido como de Francia.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "Agente de ICE dispara a un hombre en San Antonio, Texas",
+   "summary": "Un agente de la Oficina de Inmigración y Control Aduanero de EE. UU. (ICE) disparó y hirió a un hombre en San Antonio, Texas, el viernes. El hombre recibió un disparo en el torso y se encuentra en estado crítico en el hospital. Las autoridades indicaron que dos agentes del ICE perseguían al hombre durante el incidente.",
+   "whyItMatters": "El incidente se menciona como parte de una serie de tiroteos en todo EE. UU. mientras los agentes llevan a cabo una campaña de deportaciones masivas.",
+   "location": "Estados Unidos"
+  }
+ }
+}

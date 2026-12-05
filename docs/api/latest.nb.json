@@ -1,61 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-04",
- "overview": "Verdenshendingar i dag omfattar politisk manøvrering i Israel og diplomatiske spenningar som involverer Russland, Storbritannia og Frankrike. I andre viktige nyhender viste den amerikanske økonomien svakare sysselsettingsvekst enn forventa, mens rettsprosessane ble avslutta for ein tidlegare rådgjevar for nasjonal sikkerheit.",
+ "date": "2026-12-05",
+ "overview": "Verdensomspennande hendingar i dag omfattar militære incidentar, politiske utviklingstrekk og internasjonale spenningar. Rapportar gjev detaljar om ein redning av ein amerikansk F-16-pilot nær Hormuzstraumen, militante angrep i Pakistan og politiske handlingar på Cuba og i USA.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Fem drepte i brann ved det russiske forskingssenteret for atomvåpen i Sarov",
-   "summary": "Fem personar vart drepte i eit hending ved det russiske føderale kjernesenteret i Sarov, som utviklar kjerneprodukt og konvensjonelle våpen. Tilsvarande myndigheiter oppgav at hendinga involverte ei pulverladning ved ein produksjonsanlegg for konvensjonell ammunisjon som spontant eksploderte og førte til brann.",
-   "whyItMatters": "Anlegget er ein lukka by som står sentralt i Russlands kjernevåpenprogram.",
-   "location": "Russland"
+  "00fdb78f9b0e": {
+   "title": "USF-16-pilot redda etter jetkrasj nær Hormuzstraumen",
+   "summary": "Ein amerikansk F-16-kampfly krasja nær Hormuzstraumen, og president Donald Trump sa at piloten var redda og i god form. Krasjet skjedde nær kysten av Oman. Den nøyaktige årsaka til hendinga er framleis uklar, med rapportar som peiker på moglegheiter for mekaniske problemer eller å ha vorte skoten ned.",
+   "whyItMatters": "Hendinga skjedde midt i pågåande militær aktivitet mellom USA og Iran.",
+   "location": "Hormuzstraumen"
   },
-  "0544be86a363": {
-   "title": "Nvidias administrerende direktør Jensen Huang vitner for Senatet om chipforsyningskjeden og påstandar",
-   "summary": "Nvidias administrerende direktør Jensen Huang vitna for komitear i den amerikanske senatet om rapportar om avgrensa AI-chipar som når Kina gjennom «lekkasjar» i forsyningskjeda. Under høyringa stilte senatorar spørsmål til Huang om desse sikkerhetsholane og hans relasjon til ein mistenkt kinesisk etterretningsressurs. President Donald Trump kommenterte også gjennomgangen av Huang.",
-   "whyItMatters": "Vitnemålet tok for seg nasjonaltrygghetsmessige bekymringar knytte til straumen av restriksjonerte teknologiar til Kina.",
-   "location": "USA"
+  "3487375d902a": {
+   "title": "Militsanter tar gisler i ein gruveleir i Pakistan",
+   "summary": "Militsmenn angreip eit gruveleir ved Reko Diq-kopar- og gullprosjektet i den pakistanske provinsen Balochistan og tok ei gruppe menneske som gisler. Rapportar tyder på at om lag 30 personar, inkludert minst to australiarar og to sørafrikanarar, vart tekne. Ein høgtståande pakistansk regjeringsfunksjonær rapporterte at fire sivile, éin medlem av ei sikkerhetsstyrke og tre militsmenn vart drepte.",
+   "whyItMatters": "Angrepet kan påverke Islambads innsats for å tiltrekke seg utenlandsk investering.",
+   "location": "Pakistan"
   },
-  "2e7de556b3ae": {
-   "title": "Russland i konflikt med Storbritannia og Frankrike om påstått transkripsjon av telefonopptak",
-   "summary": "Russland har reagert på ein påstått transkripsjon av eit telefonoppring mellom Storbritannias statsminister Andy Burnham og Frankrikes president Emmanuel Macron. Både Storbritannia og Frankrike har avvist transkripsjonen som falsk, noko som har ført til diplomatiske tiltak, blant anna at Frankrike kalla inn ein høytståande russisk diplomat i Paris og at Russland kalla inn ambassadørane frå Storbritannia og Frankrike i Moskva.",
-   "whyItMatters": "Transkripsjonen skal ifølge påstanden vise at leiarane i Frankrike og Storbritannia ønskte å forlenge krigen i Ukraina i fleire år.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Gambiske veljarar nyttar marmorsystemet i presidentvalget for Barrows tredje periode",
+   "summary": "Gambianar røysta laurdag i eit presidentval for å avgjere ein tredje periode for den sittande presidenten Adama Barrow. Meningsmålingar tyder på at Barrow er favoritt til å vinne, trass i uro blant veljarane knytt til arbeidsløyse, stigande prisar og ustabil elektrisitetsforsyning. Valget nytta landets marmorblokk- og trommelrøystingssystem.",
+   "whyItMatters": "Valget prøver arven etter lederen som avslutta ein diktatur, og det inneber drøftingar om embetstidsgrenser.",
+   "location": "Gambia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot søkjer å danne ein israelsk regjering utan Netanyahu",
-   "summary": "Gadi Eisenkot, leiar av partiet Yashar, prøver å danne ein regjering i Israel før fristen på sundag. Eisenkot har inngått avtalar med arabiske og ultraortodokse partier, og nokre parlamentsmedlemmer har brutt med Naftali Bennetts parti Together for å støtte forsøket hans på å styrte statsminister Benjamin Netanyahu.",
-   "whyItMatters": "Danninga av ein ny regjering utan Netanyahu er den sentrale politiske utviklinga i Israel.",
-   "location": "Israel"
-  },
-  "8015c130af54": {
-   "title": "Fly kaster flygeblad over Havana og oppfordrar til frie valg",
-   "summary": "To små fly kasta flyblad over Havana i Cuba og oppfordra til frie val og rettar som ytringsfriheit. Den kubanske presidenten Miguel Diaz-Canal omtala hendinga som eskalerande aggresjon og ei provokasjon mot regjeringa. Myndigheitene fordømde òg ei krenking av luftrommet på øya etter at ein kubansk militærjet flaug lågt over.",
-   "whyItMatters": "Hendinga vart av nokre sett på som ei utfordring mot det kommunistiske styret og potensielt som noko som kunne eskalere spenningane mellom Havana og Washington.",
-   "location": "Kuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton dømd til seks måneder for feil handsaming av klassifisert informasjon",
-   "summary": "John Bolton, tidlegare rådgjevar for nasjonal tryggleik til Donald Trump, vart dømd til seks månader i føderal fengsel. Bolton innrømde seg skyldig i juni i ei tiltale om ulovleg å ha behaldt klassifisert informasjon, noko kjelder oppgir var knytt til forberedelser av memoarer.",
+  "ba1c09ea2ba2": {
+   "title": "Trump utpeiker FN-ambassadøren Mike Waltz som ny pressesekretær i Det hvite hus",
+   "summary": "President Donald Trump kunngjorde på sosiale medium at FN-ambassadøren Mike Waltz vil bli den neste pressesekretæren i Det hvite hus, med start 1. januar. Waltz hadde tidlegare ein toppstilling i nasjonal sikkerheit før han forlot stillinga etter ei hending knytt til ein sensitiv Signal-chat. Han ventast å ta over rolla som tredje pressesekretær i Trumps andre periode.",
    "whyItMatters": null,
    "location": "USA"
   },
-  "19eaf011a254": {
-   "title": "Opposisjonslederen i Venezuela, Edmundo González, returnerer frå eksil",
-   "summary": "Edmundo González, anerkjent som vinnar i Venezuelas presidentvalg i 2024, returnerte til Venezuela frå eksil i Spania. Han forlot landet to år tidlegare etter at venezuelanske myndigheiter hevda at Nicolás Maduro var vinnaren og utstedde et arrestordre mot han. González vart møtt med velkomst av støttespelarar ved ankomsten.",
-   "whyItMatters": "Han kjem tilbake etter at allierta hans, María Corina Machado, har kome tilbake.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26 drepte i tunnelbrann etter at lastebil fikk brann i Kina",
+   "summary": "Ein lastebil fikk brann inne i ein tunnel i den kinesiske provinsen Fujian, noko som førte til ein brann som fanget køyretøy og menneske. Statlige medier rapporterte at 26 personar omkom i hendinga. Ein lastebilsjåfør vart deretter arrestert.",
+   "whyItMatters": null,
+   "location": "Kina"
   },
-  "cf6e09606624": {
-   "title": "US-økonomien mister 6 000 jobbar i november, under forventningane",
-   "summary": "Regjeringsdata som vart offentleggjorde på fredag, viste at USA mista 6 000 arbeidsplassar i november, og at arbeidsledighetsraten fall til 4,0 prosent. Økonomar hadde venta ein auke i antall arbeidsplassar på 86 000 til 90 000 for månaden.",
-   "whyItMatters": "Rapporten kjem samstundes som sentralbankpolitikarane i Federal Reserve førebere seg på eit viktig møte om fastsetjing av styringsrenta neste veke.",
+  "4906d6c93ec7": {
+   "title": "Fly kaster flygeblad over Havana, som får Cuba til å fordømme",
+   "summary": "Ein liten flygmaskin flaug over Havana på fredag og sleppte ned flysedler som oppfordra kubanarane til «uavhengigheit», og pakker med ferdigpuréert potetmos. Aksjonen vart utført av ein kanadisk pilot, Steven Mylrea, som også sleppte ned forsyningar som nøytraliseringskjøtt. Kubas president Miguel Díaz-Canel fordømde hendinga som ei «klar kontrarevolusjonær provokasjon» og ei «åpenbart brot» på det kubanske luftrommet.",
+   "whyItMatters": "Hendinga skjedde midt i den allerede eksisterande presset frå Washington mot den kubanske regjeringa.",
+   "location": "Kuba"
+  },
+  "fd8d00b725df": {
+   "title": "Nvidias administrerende direktør Jensen Huang blir utsett for intens kritikk i Washington",
+   "summary": "Nvidias CEO Jensen Huang vart granska i mange timar av lovgjevarar i offentlege og private høyringar i Washington. Granskinga omfatta påstandar knytte til selskapets samanhengar med Kina, spionasje og smugling av avanserte AI-chipar. Separat utsette Nvidia rapporteringa for kvartal, midt i ei pågåande gransking i styret av Huang og mogelege brot på eksportkontrollreglar.",
+   "whyItMatters": "Høyringane og etterforskingane gjeld avanserte chipar som er sentrale for kunstig intelligens-teknologi og amerikanske eksportkontrollar.",
    "location": "USA"
   },
-  "d2e8759e0962": {
-   "title": "US-dommar tillèt Kennedy Center å stengje i to år for renovasjon",
-   "summary": "Ein føderal dommar i Washington tillét at John F. Kennedy-senteret for scenekunst stengde hovudbygningen sin for ei toårig renovering. Avgjerda kom etter at president Donald Trump pressa på for stenginga som del av arbeidet med å forvandle nasjonens hovudstad.",
-   "whyItMatters": "Renoveringa er ein del av president Trumps innsats for å etterlate eit varig arkitektonisk preg på nasjonens hovudstad.",
+  "d3514713a866": {
+   "title": "Fem drepte i eksplosjon ved russisk kjerneforskningsanlegg i Sarov",
+   "summary": "Fem personar vart drepte i ei ulykke med spontan eksplosjon og brann ved ein kjernekraftforskningsanlegg i Sarov i Russland. Anlegget utviklar kjerneverneplasser og konvensjonelle våpen samt stridshoder til strategiske missiler. Myndigheitene sa at situasjonen var under kontroll og ikkje utgjorde noka trussel mot allmennheten.",
+   "whyItMatters": null,
+   "location": "Russland"
+  },
+  "a3c1bc083acb": {
+   "title": "Storbritannia og Frankrike fordømer Russland på grunn av påstått lekket samtaletranskripsjon",
+   "summary": "Storbritannia og Frankrike har uttalt skarpe tilrådingar mot Russland knytte til ein påstått lekk transkripsjon av eit samtal mellom statsminister Andy Burnham og president Emmanuel Macron. Begge regjeringane har hevda at transkripsjonen er falsk, og Frankrike kalla inn den russiske sendemannen sin i Paris. Russlands påstandar er blitt omtalte av britiske og franske tjenestemenn som eit «nytt botnlag» og «grov desinformasjon».",
+   "whyItMatters": "Tvisten gjeld anklagar frå Kreml knytte til samtalen mellom leiarane, noko som har ført til diplomatiske tiltak frå både Storbritannia og Frankrike.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "ICE-agent skyter mann i San Antonio i Texas",
+   "summary": "Ein agent i U.S. Immigration and Customs Enforcement (ICE) skaut og såra ein mann i San Antonio i Texas på fredag. Mannen vart skoten i overkroppen og er i kritisk tilstand på sjukehuset. Myndigheitene oppgav at to ICE-offiserar jagde mannen under hendinga.",
+   "whyItMatters": "Hendinga blir sitert som del av ei rekkje skytingar over hele USA, medan agentar gjennomfører ein massedeportasjonskampanje.",
    "location": "USA"
   }
  }

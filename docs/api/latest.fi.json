@@ -1,61 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-04",
- "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat poliittinen manööveröinti Israelissa sekä diplomaattiset jännitteet, joissa ovat mukana Venäjä, Yhdistynyt kuningaskunta ja Ranska. Muihin merkittäviin uutisiin kuuluu, että Yhdysvaltojen talous näytti odotettua heikompaa työpaikkavientiä, kun taas entisen kansallisen turvallisuusneuvonantajan oikeusmenettely päättyi.",
+ "date": "2026-12-05",
+ "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat sotilaalliset incidentit, poliittiset kehityskulut ja kansainväliset jännitteet. Raportit kertovat yksityiskohtaisesti Yhdysvaltain F-16-hävittäjän lentäjän pelastamisesta Hormuzin salmen lähellä, militanttien hyökkäyksistä Pakistanissa sekä poliittisista toimista Kuubassa ja Yhdysvalloissa.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Viisi kuollutta tulipalossa Venäjän ydinaseiden tutkimuskeskuksessa Sarovissa",
-   "summary": "Viisi ihmistä kuoli tapahtumassa Venäjän federaation ydinkeskuksessa Sarovissa, joka kehittää ydin- ja perinteisiä aseita. Viranomaiset ilmoittivat, että tapahtumassa oli kyse perinteisten ammusten valmistuslaitoksessa olevasta jauhelatauksesta, joka räjähti itsekseen ja aiheutti tulipalon.",
-   "whyItMatters": "Laitos on suljettu kaupunki, joka on keskeisessä asemassa Venäjän ydinaseohjelmassa.",
-   "location": "Venäjä"
+  "00fdb78f9b0e": {
+   "title": "Yhdysvaltalainen F-16-hävittäjän lentäjä pelastettiin hävittäjän onnettomuuden jälkeen Hormuzin salmen lähellä",
+   "summary": "Yhdysvaltain F-16-hävittäjä romahsi Hormuzin salmen lähellä, ja presidentti Donald Trump ilmoitti, että lentäjä pelastettiin ja oli hyvässä kunnossa. Onnettomuus sattui Omanin rannikon lähellä. Tapahtuman tarkka syy on edelleen epäselvä, ja raportit viittaavat mahdollisuuksiin mekaanisista ongelmista tai alas ammutsemisesta.",
+   "whyItMatters": "Tapahtuma sattui Yhdysvaltojen ja Iranin välisen jatkuvan sotilaallisen toiminnan aikana.",
+   "location": "Hormuzin salmi"
   },
-  "0544be86a363": {
-   "title": "Nvidian toimitusjohtaja Jensen Huang antaa lausuntonsa senaatille piirien toimitusketjusta ja syytöksistä",
-   "summary": "Nvidian toimitusjohtaja Jensen Huang antoi todistuksen Yhdysvaltain senaatin valiokunnille raporteista, joiden mukaan rajoitettuja tekoälypiirejä on päässyt Kiinaan toimitusketjun ”vuotojen” kautta. Kuulemisessa senaattorit kysyivät Huangilta näistä turvallisuushaavoittuvuuksista ja hänen suhteestaan epäillyn kiinalaisen tiedustelulähteen kanssa. Presidentti Donald Trump kommentoi myös Huangin kuulemista.",
-   "whyItMatters": "Lausuma käsiteli kansallisen turvallisuuden huolenaiheita rajoitetun teknologian virtaamisesta Kiinaan.",
-   "location": "Yhdysvallat"
+  "3487375d902a": {
+   "title": "Väkivaltaiset ryhmät ottavat panttivangiksi kaivosleirillä Pakistanissa",
+   "summary": "Militantit hyökkäsivät kaivosleiriin Pakistanin Balochistanin maakunnassa sijaitsevassa Reko Diq -kopari- ja kultahankkeessa ja ottivat joukon ihmisiä panttivangeiksi. Raporttien mukaan noin 30 ihmistä, mukaan lukien vähintään kaksi australialaista ja kaksi eteläafrikkalaista, otettiin panttivangeiksi. Pakistanin korkea hallitusvirkamies ilmoitti, että neljä siviiliä, yksi turvajoukon jäsen ja kolme militanttia tapettiin.",
+   "whyItMatters": "Hyökkäys voi vaikuttaa Islaminabadin pyrkimyksiin houkutella ulkomaisia sijoituksia.",
+   "location": "Pakistan"
   },
-  "2e7de556b3ae": {
-   "title": "Venäjä on riidassa Yhdistyneen kuningaskunnan ja Ranskan kanssa väitetyn puhelun litteroinnista",
-   "summary": "Venäjä on reagoinut väitettyyn puhelun litterointiin Yhdistyneen kuningaskunnan pääministerin Andy Burnhamin ja Ranskan presidentin Emmanuel Macronin välillä. Sekä Yhdistynyt kuningaskunta että Ranska ovat hylänneet litteroinnin väärennöksenä, mikä on johtanut diplomaattisiin toimiin, mukaan lukien se, että Ranska kutsui korkean tason venäläisen diplomaatin Pariisiin ja Venäjä kutsui Yhdistyneen kuningaskunnan ja Ranskan suurlähettiläät Moskovaan.",
-   "whyItMatters": "Transkriptin väitetään osoittaneen, että Ranskan ja Britannian johtajat halusivat pidentää sotaa Ukrainassa vuosiksi.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Gambian äänestäjät käyttävät marmoryhteyttä presidentinvaaleissa Barrow’n kolmannelle kaudelle",
+   "summary": "Gambiaan asuvat äänestivät lauantaina presidentinvaaleissa päättääkseen nykyisen presidentin Adaman Barrown kolmannelle kaudelle. Kyselyt osoittavat, että Barrow on voiton ehdokkaana, vaikka äänestäjillä on huolia työttömyydestä, nousevista hinnoista ja epävakaasta sähkönsyötöstä. Vaaleissa käytettiin maan marmori- ja rumpuäänestelmää.",
+   "whyItMatters": "Vaalit testaavat diktatuurin päättäneen johtajan perinnön ja sisältävät keskusteluja toimikausirajoista.",
+   "location": "Gambia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot pyrkii muodostamaan Israelin hallituksen ilman Netanyahua",
-   "summary": "Gadi Eisenkot, Yashar-puolueen johtaja, yrittää muodostaa hallituksen Israelissa ennen sunnuntaille asetettua määräaikaa. Eisenkot on tehnyt sopimuksia arabipuolueiden ja ultraortodoksisen puolueen kanssa, ja jotkut eduskunnan jäsenet ovat irtautuneet Naftali Bennetin Together-puolueesta tukeakseen hänen pyrkimystään syrjäyttää pääministeri Benjamin Netanyahu.",
-   "whyItMatters": "Uuden hallituksen muodostaminen ilman Netanyahua on Israelin keskeinen poliittinen kehityskulku.",
-   "location": "Israel"
-  },
-  "8015c130af54": {
-   "title": "Lentokoneet pudottavat Havanan ylle lehtisiä, joissa vaaditaan vapaita vaaleja",
-   "summary": "Kaksi pientä lentokonetta pudotti lehtisiä Havanan ylle Kuubassa ja vaati vapaita vaaleja sekä oikeuksia, kuten sananvapautta. Kuuban presidentti Miguel Diaz-Canal kuvasi tapahtuman eskaloituvaksi aggressioksi ja hallituksenvastaiseksi provokaatioksi. Viranomaiset tuomitsivat myös saaren ilmatilan loukkauksen sen jälkeen, kun kuubalainen sotilaslentokone lensi matalalla yläpuolella.",
-   "whyItMatters": "Jotkut näkivät tapahtuman haastavana kommunistista hallintoa ja mahdollisesti kiristävän jännitteitä Havanan ja Washingtonin välillä.",
-   "location": "Kuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton tuomittiin kuudeksi kuukaudeksi luottamuksellisen tiedon väärinkäsittelystä",
-   "summary": "Donald Trumpin entinen kansallisen turvallisuuden neuvonantaja John Bolton tuomittiin kuudeksi kuukaudeksi liittovaltion vankilaan. Bolton myönsi syyllisyytensä kesäkuussa syytteeseen luottamuksellisten tietojen laittomasta säilyttämisestä, joka lähteiden mukaan liittyi muistelmateoksen valmisteluun.",
+  "ba1c09ea2ba2": {
+   "title": "Trump nimittää YK-suurlähettilään Mike Waltzin Valkoisen talon uudeksi tiedottajaksi",
+   "summary": "Presidentti Donald Trump ilmoitti sosiaalisessa mediassa, että Yhdistyneiden kansakuntien suurlähettiläs Mike Waltz toimii seuraavana Valkoisen talon lehdistösihteerinä 1. tammikuuta alkaen. Waltzilla oli aiemmin korkea kansallisen turvallisuuden tehtävä ennen kuin hän lähti tapahtuman jälkeen, joka liittyi herkkään Signal-viestikeskusteluun. Odotetaan, että hän aloittaa tehtävänsä Trumpin toisen kauden kolmantena lehdistösihteerinä.",
    "whyItMatters": null,
    "location": "Yhdysvallat"
   },
-  "19eaf011a254": {
-   "title": "Venezuelan oppositiopäällikkö Edmundo González palaa pakolaisuudesta",
-   "summary": "Edmundo González, joka on tunnustettu Venezuelan vuoden 2024 presidentinvaalien voittajaksi, palasi Venezuelaan Espanjassa vietetystä pakolaisuudestaan. Hän lähti maasta kaksi vuotta aiemmin sen jälkeen, kun venezuelalaiset viranomaiset väittivät Nicolás Maduron olevan voittaja ja antoivat häntä vastaan pidätysmääräyksen. Gonzálezia tervehtivät tukijat saapuessaan.",
-   "whyItMatters": "Hänen paluunsa seuraa hänen liittolaisensa María Corina Machadon paluu.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26 kuollutta tunnelin tulipalossa, kun kuorma-auto syttyi tuleen Kiinassa",
+   "summary": "Trukki syttyi tuleen Kiinan Fujianin maakunnassa olevan tunnelin sisällä, minkä seurauksena syttyi tulipalo, joka sai ajoneuvot ja ihmiset loukkuun. Valtionmediat raportoivat, että tapahtumassa kuoli 26 ihmistä. Trukin kuljettaja vangittiin myöhemmin.",
+   "whyItMatters": null,
+   "location": "Kiina"
   },
-  "cf6e09606624": {
-   "title": "Yhdysvaltojen talous menetti marraskuussa 6 000 työpaikkaa ja jäi odotuksista\n**Yhdysvaltojen talous menetti marraskuussa 6 000 työpaikkaa ja jäi odotuksista**",
-   "summary": "Perjantaina julkistetut hallituksen tiedot osoittivat, että Yhdysvallat menetti marraskuussa 6 000 työpaikkaa, ja työttömyysaste laski 4,0 prosenttiin. Taloustieteilijät olivat odottaneet kuukauden aikana 86 000–90 000 työpaikan lisäystä.",
-   "whyItMatters": "Raportti tulee hetkellä, jolloin Federal Reserven päättäjät valmistautuvat tärkeään korkopäätösten kokoukseen ensi viikolla.",
+  "4906d6c93ec7": {
+   "title": "Lennokki pudottaa lehtisiä Havanan ylle, mikä herättää Kuuban tuomitsemuksen",
+   "summary": "Pieni lentokone lensi perjantaina Havanan yllä pudottamalla lehtisiä, joissa vaadittiin kubalaisten \"itsenäisyyttä\", sekä paketteja nopeasti valmistuvaa perunamuusia. Toimenpiteen suoritti kanadalainen lentäjä Steven Mylrea, joka pudotti myös tarvikkeita kuten naudanlihajerkyä. Kuuban presidentti Miguel Diaz-Canel tuomitsi tapahtuman \"selväksi vastarevoluutionaariseksi provokaatioksi\" ja \"selväksi loukkaukseksi\" Kuuban ilmatilaa.",
+   "whyItMatters": "Tapahtuma sattui keskellä Washingtonin kohdistamaa jo olemassa olevaa painetta Kuuban hallitukselle.",
+   "location": "Kuba"
+  },
+  "fd8d00b725df": {
+   "title": "Nvidian toimitusjohtaja Jensen Huang joutuu Washingtonissa koville kysymyksille",
+   "summary": "Nvidian toimitusjohtaja Jensen Huangia kuultiin useita tunteja lainsäätäjien toimesta julkisissa ja yksityisissä kuulemisissa Washingtonissa. Kuuleminen koski syytöksiä yrityksen yhteyksistä Kiinaan, salakuuntelusta ja edistyneiden tekoälypiirien salakuljettamisesta. Erikseen Nvidia viivästytti neljännesvuosikertomuksensa jättämistä kesken hallituksen käynnissä olevan tutkinnan Huangista ja mahdollisista vientivalvontaloukkauksista.",
+   "whyItMatters": "Kuulemiset ja tutkinnat koskevat edistyneitä piirejä, jotka ovat keskeisiä tekoälytekniikassa ja Yhdysvaltojen vientivalvonnassa.",
    "location": "Yhdysvallat"
   },
-  "d2e8759e0962": {
-   "title": "Yhdysvaltain tuomari sallii Kennedy Centerin sulkeutua kahden vuoden kestävään peruskorjaukseen",
-   "summary": "Washingtonin liittovaltion tuomari salli John F. Kennedin taiteiden esittämisen keskuksen sulkea päärakennuksensa kahden vuoden kestävään remonttiin. Päätös tuli sen jälkeen, kun presidentti Donald Trump vaati rakennuksen sulkemista osana pyrkimyksiä muuttaa maan pääkaupunkia.",
-   "whyItMatters": "Remontti on osa presidentti Trumpin pyrkimyksiä jättää kestävä arkkitehtoninen jälki maan pääkaupunkiin.",
+  "d3514713a866": {
+   "title": "Viisi kuollutta räjähdyksessä Venäjän ydinenergia-tutkimuslaitoksessa Sarovissa",
+   "summary": "Viisi ihmistä kuoli onnettomuudessa, jossa Venäjällä Sarovissa sijaitsevassa ydinvoimateknologian tutkimuslaitoksessa tapahtui itsestään syttynyt räjähdys ja tulipalo. Laitos kehittää ydin- ja konventionaalisia aseita sekä strategisten ohjusten pääaseita. Viranomaiset ilmoittivat, että tilanne oli hallinnassa eikä se muodostanut uhkaa yleisölle.",
+   "whyItMatters": null,
+   "location": "Venäjä"
+  },
+  "a3c1bc083acb": {
+   "title": "Yhdistynyt kuningaskunta ja Ranska tuomitsevat Venäjän väitetyn vuotaneen puhelun litteroinnin vuoksi",
+   "summary": "Yhdistynyt kuningaskunta ja Ranska ovat esittäneet Venäjälle moitteita väitetysti vuotaneesta pääministeri Andy Burnhamin ja presidentti Emmanuel Macronin välisen keskustelun litteroinnista. Molemmat hallitukset ovat todenneet, että litterointi on väärennetty, ja Ranska on kutsunut Venäjän lähettilään Pariisiin. Yhdistyneen kuningaskunnan ja Ranskan viranomaiset ovat kuvaaneet Venäjän väitteitä \"uudeksi pohjaksi\" ja \"karkeaksi disinformaatioksi\".",
+   "whyItMatters": "Väittely koskee Kremlin syytöksiä johtajien keskustelusta, mikä on johtanut diplomaattisiin toimiin sekä Yhdistyneessä kuningaskunnassa että Ranskassa.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "ICE-agentti ampuu miehen San Antoniossa, Texasissa",
+   "summary": "Yhdysvaltain Immigration and Customs Enforcementin (ICE) agentti ampui ja loukkasi viikonloppuna miestä San Antoniossa, Texasissa. Mies ammuttiin vartaloon, ja hän on sairaalassa kriittisessä tilassa. Viranomaiset ilmoittivat, että kaksi ICE:n virkamiestä tavoitteli miestä tapahtuman aikana.",
+   "whyItMatters": "Tapausta mainitaan osana Yhdysvalloissa tapahtuneiden ampumisten sarjaa, kun virkamiehet toteuttavat massadeportointikampanjaa.",
    "location": "Yhdysvallat"
   }
  }

@@ -1,67 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-04",
- "overview": "Mezi globální události tohoto dne patří politické manévrování v Izraeli a diplomatické napětí zahrnující Rusko, Spojené království a Francii. Mezi další významné zprávy patří, že americká ekonomika vykázala slabší než očekávaný růst zaměstnanosti, zatímco soudní řízení bylo ukončeno ve věci bývalého poradce pro národní bezpečnost.",
+ "date": "2026-12-05",
+ "overview": "Mezi globální události tohoto dne patří vojenské incidenty, politický vývoj a mezinárodní napětí. Zprávy podrobně popisují záchranu pilota amerického letounu F-16 u Hormuzského průlivu, militantní útoky v Pákistánu a politické kroky na Kubě a ve Spojených státech.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Pět mrtvých při požáru v ruském výzkumném centru jaderných zbraní v Sarovu",
-   "summary": "Při incidentu v Ruském federálním jaderném centru v Sarovu, které vyvíjí jaderné a konvenční zbraně, zahynulo pět lidí. Úředníci uvedli, že při události došlo k samovolnému výbuchu prachové nálože v závodě na výrobu konvenční munice, což způsobilo požár.",
-   "whyItMatters": "Toto zařízení je uzavřené město, které je ústředním bodem ruského programu jaderných zbraní.",
-   "location": "Rusko"
+  "00fdb78f9b0e": {
+   "title": "Americký pilot F-16 zachráněn po havárii stíhačky u Hormuzského průlivu",
+   "summary": "Americké stíhací letadlo F-16 havarovalo poblíž Hormuzského průlivu a prezident Donald Trump uvedl, že pilot byl zachráněn a je v dobrém stavu. K havárii došlo poblíž pobřeží Ománu. Přesná příčina incidentu zůstává nejasná, přičemž zprávy naznačují možnost mechanických problémů nebo sestřelení.",
+   "whyItMatters": "K incidentu došlo uprostřed pokračující vojenské aktivity mezi USA a Íránem.",
+   "location": "Hormuzský průliv"
   },
-  "0544be86a363": {
-   "title": "Generální ředitel Nvidie Jensen Huang vypovídá před Senátem o dodavatelském řetězci čipů a obviněních",
-   "summary": "Generální ředitel Nvidia Jensen Huang vypovídal před výbory amerického Senátu ohledně zpráv o tom, že omezené čipy pro umělou inteligenci se dostávají do Číny prostřednictvím „úniků“ v dodavatelském řetězci. Během slyšení se senátoři Huang zeptali na tyto bezpečnostní nedostatky a na jeho vztah s podezřelou osobou čínských zpravodajských služeb. Prezident Donald Trump se také vyjádřil k tomuto důkladnému výslechu Huang.",
-   "whyItMatters": "Svědectví se zabývalo otázkami národní bezpečnosti týkajícími se toku omezených technologií do Číny.",
-   "location": "Spojené státy"
+  "3487375d902a": {
+   "title": "Vojáci zabírají rukojmí v těžebním táboře v Pákistánu",
+   "summary": "Militanti zaútočili na těžební tábor v projektu na měď a zlato Reko Diq v pákistánské provincii Balúčistán a vzali skupinu lidí jako rukojmí. Zprávy naznačují, že bylo uneseno kolem 30 lidí, včetně nejméně dvou Australanů a dvou Jihoafričanů. Vysoký pákistánský vládní představitel uvedl, že byli zabiti čtyři civilisté, jeden příslušník bezpečnostních sil a tři militanti.",
+   "whyItMatters": "Útok by mohl ovlivnit úsilí Islámábádu přilákat zahraniční investice.",
+   "location": "Pákistán"
   },
-  "2e7de556b3ae": {
-   "title": "Rusko se střetává s Británií a Francií kvůli údajnému přepisu telefonního hovoru",
-   "summary": "Rusko zareagovalo na údajný přepis telefonního hovoru mezi britským premiérem Andym Burnhamem a francouzským prezidentem Emmanuelem Macronem. Jak Spojené království, tak Francie tento přepis označily za falešný, což vedlo k diplomatickým krokům, včetně toho, že Francie předvolala vysoce postaveného ruského diplomata do Paříže a Rusko předvolalo britského a francouzského velvyslance do Moskvy.",
-   "whyItMatters": "Transkrip údajně měl ukazovat, že vůdci Francie a Británie chtějí válku na Ukrajině protahovat po celá léta.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Voliči v Gambii používají při prezidentských volbách systém kuliček pro třetí funkční období Barrowa",
+   "summary": "Gambijci v sobotu hlasovali v prezidentských volbách o rozhodnutí o třetím funkčním období úřadujícího prezidenta Adamy Barrowa. Průzkumy naznačují, že Barrow má šanci zvítězit, přestože voliče znepokojuje nezaměstnanost, rostoucí ceny a nestabilní dodávky elektřiny. Volby využily mramorovo-bubenový volební systém země.",
+   "whyItMatters": "Volby testují odkaz vůdce, který ukončil diktaturu, a zahrnují diskuse o limitech funkčních období.",
+   "location": "Gambie"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot usiluje o sestavení izraelské vlády bez Netanjahua",
-   "summary": "Gadi Eisenkot, vůdce strany Jašar, se snaží v Izraeli sestavit vládu před nedělní lhůtou. Eisenkot uzavřel dohody s arabskými a ultraortodoxními stranami a někteří poslanci se odtrhli od Bennettovy strany Společně, aby podpořili jeho snahu sesadit premiéra Benjamina Netanjahua.",
-   "whyItMatters": "Vytvoření nové vlády bez Netanjahua je ústředním politickým vývojem v Izraeli.",
-   "location": "Izrael"
-  },
-  "45dac8b473ed": {
-   "title": "Francie vrací ostatky šesti domorodých lidí z „lidské zoo“ v Paříži z 19. století",
-   "summary": "Francie vrátila ostatky šesti domorodých lidí, kteří zemřeli, když byli vystaveni v „lidské zoo“ v Paříži v 19. století, do Francouzské Guyany. Ostatky byly po dobu 134 let uloženy ve sklepích muzea. Prezident Emmanuel Macron označil předání za „akt pravdy“ nebo „akt spravedlnosti“.",
-   "whyItMatters": "Potomci těchto jedinců požádali francouzský stát o formální omluvu.",
-   "location": "Francie"
-  },
-  "8015c130af54": {
-   "title": "Letadla shazují letáky nad Havanou s výzvou k volným volbám",
-   "summary": "Dvě malá letadla shodila letáky nad Havanou na Kubě s výzvou k volným volbám a právům, jako je svoboda projevu. Kubánský prezident Miguel Díaz-Canal označil tento incident za eskalující agresi a protivládní provokaci. Úřady také odsoudily porušení vzdušného prostoru ostrova poté, co kubánský vojenský letoun letěl nízko nad hlavami.",
-   "whyItMatters": "Někteří vnímali tuto událost jako zpochybňování komunistické vlády a potenciální eskalaci napětí mezi Havanou a Washingtonem.",
-   "location": "Kuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton odsouzen k šesti měsícům za nevhodné nakládání se tajnými informacemi",
-   "summary": "John Bolton, bývalý poradce Donalda Trumpa pro národní bezpečnost, byl odsouzen k šesti měsícům ve federálním vězení. Bolton se v červnu přiznal k obvinění z nezákonného uchovávání utajovaných informací, které podle zdrojů souviselo s přípravou pamětí.",
+  "ba1c09ea2ba2": {
+   "title": "Trump jmenuje velvyslance při OSN Mikea Walze novým tiskovým mluvčím Bílého domu",
+   "summary": "Prezident Donald Trump oznámil na sociálních sítích, že velvyslanec při Organizaci spojených národů Mike Waltz bude od 1. ledna působit jako další tiskový mluvčí Bílého domu. Waltz dříve zastával vysokou funkci v oblasti národní bezpečnosti, než po incidentu spojeném s citlivým chatem na Signalu odešel. Očekává se, že tuto funkci nastoupí jako třetí tiskový mluvčí v Trumpově druhém funkčním období.",
    "whyItMatters": null,
    "location": "Spojené státy"
   },
-  "19eaf011a254": {
-   "title": "Venezuelský vůdce opozice Edmundo González se vrací z exilu",
-   "summary": "Edmundo González, uznán jako vítěz venezuelských prezidentských voleb v roce 2024, se vrátil do Venezuely z exilu ve Španělsku. Zemi opustil o dva roky dříve poté, co venezuelské úřady prohlásily Nicolása Madura za vítěze a vydaly na něj zatykač. Po svém příjezdu ho přivítali jeho podporovatelé.",
-   "whyItMatters": "Jeho návrat přichází po návratu jeho spojenkyně Maríe Coriny Machado.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26 mrtvých při požáru v tunelu poté, co v Číně vzplál náklaďák",
+   "summary": "V tunelu v čínské provincii Fu-ťien vzplál nákladní vůz, což vedlo k požáru, který uvěznil vozidla a lidi. Státní média uvedla, že při incidentu zahynulo 26 lidí. Následně byl zatčen řidič nákladního vozu.",
+   "whyItMatters": null,
+   "location": "Čína"
   },
-  "cf6e09606624": {
-   "title": "Americká ekonomika v listopadu ztratila 6 000 pracovních míst, nedosáhla očekávání",
-   "summary": "V pátek zveřejněná vládní data ukázala, že Spojené státy v listopadu ztratily 6 000 pracovních míst a míra nezaměstnanosti klesla na 4,0 procenta. Ekonomové očekávali za tento měsíc nárůst počtu pracovních míst o 86 000 až 90 000.",
-   "whyItMatters": "Zpráva přichází v době, kdy se činitelé Federálního rezervního systému připravují na klíčové zasedání o stanovení sazeb příští týden.",
+  "4906d6c93ec7": {
+   "title": "Letadlo shazuje letáky nad Havanou, což vyvolává odsouzení Kuby",
+   "summary": "V pátek přeletělo nad Havanou malé letadlo a shodilo letáky vyzývající k „nezávislosti“ Kubánců a sáčky instantní bramborové kaše. Akci provedl kanadský pilot Steven Mylrea, který také shodil zásoby, jako je hovězí jerky. Kubánský prezident Miguel Díaz-Canel odsoudil incident jako „jasnou kontrarevoluční provokaci“ a „očividné porušení“ kubánského vzdušného prostoru.",
+   "whyItMatters": "K incidentu došlo uprostřed stávajícího tlaku ze strany Washingtonu na kubánskou vládu.",
+   "location": "Kuba"
+  },
+  "fd8d00b725df": {
+   "title": "Generální ředitel Nvidie Jensen Huang čelí v Washingtonu intenzivnímu dotazování",
+   "summary": "Generální ředitel Nvidie Jensen Huang byl po mnoho hodin vyslýchán zákonodárci na veřejných i neveřejných slyšeních ve Washingtonu. Výslech zahrnoval obvinění týkající se vazeb společnosti na Čínu, špionáže a pašování pokročilých čipů pro umělou inteligenci. Odděleně Nvidia odložila svou čtvrtletní zprávu uprostřed probíhajícího vyšetřování představenstva Huanga a možných porušení vývozních kontrol.",
+   "whyItMatters": "Slyšení a vyšetřování se týkají pokročilých čipů, které jsou klíčové pro technologii umělé inteligence a americké vývozní kontroly.",
    "location": "Spojené státy"
   },
-  "d2e8759e0962": {
-   "title": "Americký soudce povolil Kennedy Center uzavřít na dvouletou rekonstrukci",
-   "summary": "Federální soudce ve Washingtonu povolil Centru Johna F. Kennedyho pro výkonná umění uzavřít svou hlavní budovu na dvouletou rekonstrukci. Rozhodnutí přišlo poté, co prezident Donald Trump prosazoval uzavření jako součást snah o transformaci hlavního města země.",
-   "whyItMatters": "Renovace je součástí snah prezidenta Trumpa zanechat trvalou architektonickou stopu v hlavním městě národa.",
+  "d3514713a866": {
+   "title": "Pět mrtvých při výbuchu v ruském jaderném výzkumném zařízení v Sarovu",
+   "summary": "Při nehodě spojené se spontánním výbuchem a požárem v jaderném výzkumném zařízení v Sarovu v Rusku zahynulo pět lidí. Zařízení vyvíjí jaderné a konvenční zbraně a hlavice pro strategické rakety. Úřady uvedly, že situace je pod kontrolou a nepředstavuje hrozbu pro veřejnost.",
+   "whyItMatters": null,
+   "location": "Rusko"
+  },
+  "a3c1bc083acb": {
+   "title": "Spojené království a Francie odsuzují Rusko kvůli údajnému uniklému přepisu hovoru",
+   "summary": "Spojené království a Francie vydaly důrazné výtky vůči Rusku ohledně údajně uniklého přepisu rozhovoru mezi premiérem Andym Burnhamem a prezidentem Emmanuelem Macronem. Obě vlády uvedly, že přepis je falešný, přičemž Francie povolala svého ruského vyslance do Paříže. Ruská tvrzení označili britští a francouzští představitelé za „nový minimum“ a „hrubou dezinformaci“.",
+   "whyItMatters": "Sporná záležitost zahrnuje obvinění Kremlu týkající se rozhovoru vůdců, což vedlo k diplomatickým krokům jak Spojeného království, tak Francie.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "Agent ICE postřelil muže v San Antoniu v Texasu",
+   "summary": "Agent Úřadu pro imigraci a celní správu USA (ICE) v pátek postřelil a zranil muže v San Antoniu ve státě Texas. Muž byl postřelen do trupu a v nemocnici je ve kritickém stavu. Úřady uvedly, že během incidentu dva příslušníci ICE muže pronásledovali.",
+   "whyItMatters": "K incidentu se odkazuje jako k součásti série střelb po celých Spojených státech, zatímco agenti provádějí masivní deportační kampaň.",
    "location": "Spojené státy"
   }
  }

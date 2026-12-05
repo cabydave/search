@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T19:25:17Z",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T11:59:34Z",
  "summarizer": "local-llm",
- "overview": "Global events this day include political maneuvering in Israel and diplomatic tensions involving Russia, the UK, and France. In other significant news, the US economy showed weaker-than-expected job growth, while legal proceedings concluded for a former national security adviser.",
+ "overview": "Global events this day include military incidents, political developments, and international tensions. Reports detail a US F-16 pilot rescue near the Strait of Hormuz, militant attacks in Pakistan, and political actions in Cuba and the United States.",
  "stats": {
   "sources": 26,
-  "articles": 552,
-  "clusters": 367
+  "articles": 526,
+  "clusters": 332
  },
  "languages": [
   "ar",
@@ -42,31 +42,705 @@
  ],
  "events": [
   {
-   "id": "b26369c4dfcd",
+   "id": "00fdb78f9b0e",
    "rank": 1,
-   "score": 11.569,
-   "category": "katastrofa",
-   "title": "Five killed in fire at Russian nuclear weapons research center in Sarov",
-   "summary": "Five people were killed in an incident at the Russian Federal Nuclear Centre in Sarov, which develops nuclear and conventional weapons. Officials stated the event involved a powder charge at a manufacturing facility for conventional ammunition that spontaneously detonated and caused a fire.",
-   "whyItMatters": "The facility is a closed city central to Russia's nuclear weapons program.",
-   "location": "Russia",
-   "sourceCount": 15,
+   "score": 11.089,
+   "category": "konflikt",
+   "title": "US F-16 Pilot Rescued After Jet Crash Near Strait of Hormuz",
+   "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz, and President Donald Trump stated the pilot was rescued and in good condition. The crash occurred near the coast of Oman. The exact cause of the incident remains unclear, with reports suggesting possibilities of mechanical issues or being shot down.",
+   "whyItMatters": "The incident occurred amid ongoing military activity between the US and Iran.",
+   "location": "Strait of Hormuz",
+   "sourceCount": 13,
    "regions": [
     "europe",
     "asia",
     "americas",
     "mideast"
    ],
-   "firstSeen": "2026-12-04T06:23:00Z",
-   "lastSeen": "2026-12-04T18:47:22Z",
+   "firstSeen": "2026-12-05T00:10:00Z",
+   "lastSeen": "2026-12-05T11:56:04Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-05T00:33:00Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+     "publishedAt": "2026-12-05T00:46:02Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+     "publishedAt": "2026-12-05T04:16:28Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "publishedAt": "2026-12-05T07:24:13Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Live: US fighter jet downed over the Strait of Hormuz",
+     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+     "publishedAt": "2026-12-05T07:34:54Z"
+    },
+    {
+     "source": "France 24",
+     "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
+     "url": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+     "publishedAt": "2026-12-05T07:38:10Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "U.S. military jet goes down near Iran; pilot is safely rescued",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+     "publishedAt": "2026-12-05T10:53:31Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T11:20:56Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump says pilot rescued after F-16 lost near Iran",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
+     "publishedAt": "2026-12-05T00:10:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Drone boat rescues pilot after F-16 goes down near Iran",
+     "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
+     "publishedAt": "2026-12-05T06:35:29Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "F-16 downed near Strait of Hormuz, pilot rescued",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+     "publishedAt": "2026-12-05T08:07:33Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+     "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+     "publishedAt": "2026-12-05T09:19:46Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+     "publishedAt": "2026-12-05T11:56:04Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+     "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+     "publishedAt": "2026-12-05T01:18:40Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Friendly fire? Iran claims US F-16 shot down by another fighter jet",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/friendly-fire-iran-claims-us-f-16-shot-down-by-another-fighter-jet/articleshow/136474222.cms",
+     "publishedAt": "2026-12-05T07:47:19Z"
+    }
+   ]
+  },
+  {
+   "id": "3487375d902a",
+   "rank": 2,
+   "score": 10.916,
+   "category": "konflikt",
+   "title": "Militants Take Hostages at Mining Camp in Pakistan",
+   "summary": "Militants attacked a mining camp at the Reko Diq copper and gold project in Pakistan's Balochistan province, taking a group of people hostage. Reports indicate that around 30 people, including at least two Australians and two South Africans, were taken. A top Pakistani government official reported that four civilians, one security force member, and three militants were killed.",
+   "whyItMatters": "The attack could affect Islamabad's efforts to attract foreign investment.",
+   "location": "Pakistan",
+   "sourceCount": 13,
+   "regions": [
+    "europe",
+    "americas",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-05T01:07:57Z",
+   "lastSeen": "2026-12-05T11:53:24Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "South China Morning Post",
-     "title": "5 dead after fire at Russian nuclear arms research centre",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
-     "publishedAt": "2026-12-04T10:02:02Z"
+     "title": "8 dead in Pakistan, 14 injured as militants seize hostages at mining camp",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners",
+     "publishedAt": "2026-12-05T01:07:57Z"
     },
+    {
+     "source": "Deutsche Welle",
+     "title": "Pakistan: Militants storm mining project and take foreign hostages",
+     "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-05T04:04:00Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "At least two Australians among miners taken hostage in Pakistan",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+     "publishedAt": "2026-12-05T04:46:18Z"
+    },
+    {
+     "source": "France 24",
+     "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
+     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+     "publishedAt": "2026-12-05T06:12:11Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+     "publishedAt": "2026-12-05T08:27:25Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+     "publishedAt": "2026-12-05T10:16:42Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T11:46:11Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
+     "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine",
+     "publishedAt": "2026-12-05T11:53:24Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+     "publishedAt": "2026-12-05T10:43:08Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Foreigners among hostages seized in militant attack on Pakistan mine",
+     "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
+     "publishedAt": "2026-12-05T03:53:11Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Attack on Canadian-operated mining project in Pakistan kills five",
+     "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
+     "publishedAt": "2026-12-05T08:35:30Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
+     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+     "publishedAt": "2026-12-05T09:55:26Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Pakistani official says 5 killed in mine camp attack, hostages held",
+     "url": "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
+     "publishedAt": "2026-12-05T10:49:14Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Pakistan mine attack: 5 people killed, 950 rescued",
+     "url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+     "publishedAt": "2026-12-05T11:29:43Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Five killed and foreign nationals held hostage in Pakistan mine attack",
+     "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+     "publishedAt": "2026-12-05T11:32:00Z"
+    }
+   ]
+  },
+  {
+   "id": "12d84365a77c",
+   "rank": 3,
+   "score": 9.698,
+   "category": "politika",
+   "title": "Gambian Voters Use Marble System in Presidential Election for Barrow's Third Term",
+   "summary": "Gambians voted on Saturday in a presidential election to decide on a third term for incumbent President Adama Barrow. Polls indicate that Barrow is favored to win, despite voter concerns regarding unemployment, rising prices, and unstable electricity supply. The election utilized the country's marble-and-drum voting system.",
+   "whyItMatters": "The election tests the legacy of the leader who ended a dictatorship and involves discussions about term limits.",
+   "location": "The Gambia",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "mideast",
+    "asia",
+    "africa",
+    "americas"
+   ],
+   "firstSeen": "2026-12-04T06:36:42Z",
+   "lastSeen": "2026-12-05T11:46:42Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Gambians to vote with marbles for the next president as Barrow seeks third term",
+     "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+     "publishedAt": "2026-12-05T06:34:09Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
+     "publishedAt": "2026-12-05T08:01:58Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Barrow seeking third term in Gambia's presidential election",
+     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-05T10:56:00Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Gambian presidential election: Voters weigh economic hardship and migration",
+     "url": "https://www.france24.com/en/gambian-presidential-election-voters-weigh-economic-hardship-and-migration",
+     "publishedAt": "2026-12-05T11:46:42Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+     "url": "https://www.straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
+     "publishedAt": "2026-12-05T05:08:57Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Gambians vote on Saturday in polls dominated by jobs and migration",
+     "url": "http://www.africanews.com/2026/12/04/gambians-vote-on-saturday-in-polls-dominated-by-jobs-and-migration/",
+     "publishedAt": "2026-12-04T06:36:42Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Gambia’s Barrow seeks third term as voters weigh blackouts and high prices",
+     "url": "https://www.rfi.fr/en/africa/20261204-gambia-barrow-seeks-a-third-term-as-voters-weigh-blackouts-and-high-prices",
+     "publishedAt": "2026-12-04T10:29:40Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Gambia's incumbent President Adama Barrow confident of winning ahead of vote",
+     "url": "http://www.africanews.com/2026/12/04/gambias-incumbent-president-adama-barrow-confident-of-winning-ahead-of-vote/",
+     "publishedAt": "2026-12-04T12:58:54Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+     "url": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089",
+     "publishedAt": "2026-12-05T04:57:26Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Gambians vote for next president with incumbent seeking a third term",
+     "url": "http://www.africanews.com/2026/12/05/gambians-vote-for-next-president-with-incumbent-seeking-a-third-term/",
+     "publishedAt": "2026-12-05T08:06:55Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+     "url": "https://www.rfi.fr/en/africa/20261205-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
+     "publishedAt": "2026-12-05T09:07:55Z"
+    }
+   ]
+  },
+  {
+   "id": "ba1c09ea2ba2",
+   "rank": 4,
+   "score": 9.392,
+   "category": "politika",
+   "title": "Trump Names UN Ambassador Mike Waltz as New White House Press Secretary",
+   "summary": "President Donald Trump announced on social media that United Nations Ambassador Mike Waltz will serve as the next White House press secretary, starting January 1. Waltz previously held a top national security post before leaving following an incident involving a sensitive Signal chat. He is expected to begin the role as the third press secretary of Trump's second term.",
+   "whyItMatters": null,
+   "location": "United States",
+   "sourceCount": 11,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-05T04:35:00Z",
+   "lastSeen": "2026-12-05T10:04:08Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Trump picks UN envoy Mike Waltz as his new White House press secretary",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary",
+     "publishedAt": "2026-12-05T05:17:26Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+     "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
+     "publishedAt": "2026-12-05T06:00:46Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+     "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-05T06:25:00Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump picks Mike Waltz as next White House press secretary",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+     "publishedAt": "2026-12-05T06:57:50Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+     "publishedAt": "2026-12-05T06:59:57Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T10:04:08Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+     "url": "https://www.straitstimes.com/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+     "publishedAt": "2026-12-05T05:05:00Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
+     "publishedAt": "2026-12-05T04:35:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+     "url": "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece",
+     "publishedAt": "2026-12-05T05:20:51Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Trump names Mike Waltz as White House press secretary",
+     "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169",
+     "publishedAt": "2026-12-05T07:32:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump names Mike Waltz as new White House press secretary",
+     "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
+     "publishedAt": "2026-12-05T09:49:54Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump names Michael Waltz as White House press secretary",
+     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+     "publishedAt": "2026-12-05T06:23:33Z"
+    }
+   ]
+  },
+  {
+   "id": "63357302000c",
+   "rank": 5,
+   "score": 8.545,
+   "category": "katastrofa",
+   "title": "26 Killed in Tunnel Fire After Truck Catches Fire in China",
+   "summary": "A truck caught fire inside a tunnel in China's Fujian province, leading to a blaze that trapped vehicles and people. State media reported that 26 people were killed in the incident. A truck driver was subsequently arrested.",
+   "whyItMatters": null,
+   "location": "China",
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "americas",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-05T01:44:43Z",
+   "lastSeen": "2026-12-05T11:33:51Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+     "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+     "publishedAt": "2026-12-05T01:44:43Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+     "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+     "publishedAt": "2026-12-05T04:42:38Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Highway tunnel fire in China kills 26, state media reports",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T06:05:38Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+     "publishedAt": "2026-12-05T11:24:02Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+     "url": "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
+     "publishedAt": "2026-12-05T02:41:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+     "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+     "publishedAt": "2026-12-05T04:20:38Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Highway tunnel fire in China kills 26",
+     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
+     "publishedAt": "2026-12-05T08:34:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "26 people killed in tunnel road fire in China, state media reports",
+     "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+     "publishedAt": "2026-12-05T10:33:54Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+     "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+     "publishedAt": "2026-12-05T11:33:51Z"
+    }
+   ]
+  },
+  {
+   "id": "4906d6c93ec7",
+   "rank": 6,
+   "score": 8.07,
+   "category": "politika",
+   "title": "Plane Drops Leaflets Over Havana, Prompting Cuban Condemnation",
+   "summary": "A small plane flew over Havana on Friday, dropping leaflets calling for the \"independence\" of Cubans and packets of instant mashed potatoes. The action was carried out by a Canadian pilot, Steven Mylrea, who also dropped supplies like beef jerky. Cuba's President Miguel Diaz-Canel denounced the incident as a \"clear counterrevolutionary provocation\" and a \"flagrant violation\" of Cuban airspace.",
+   "whyItMatters": "The incident occurred amid existing pressure on the Cuban government from Washington.",
+   "location": "Cuba",
+   "sourceCount": 11,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-04T15:40:36Z",
+   "lastSeen": "2026-12-05T06:33:58Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Plane drops ‘independence’ leaflets – and mashed potato – over Cuba",
+     "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
+     "publishedAt": "2026-12-04T17:46:23Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-04T20:54:46Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+     "publishedAt": "2026-12-04T21:16:54Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+     "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+     "publishedAt": "2026-12-05T00:49:20Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+     "publishedAt": "2026-12-05T06:33:58Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Cuba slams airspace violation after plane flies over Havana, pamphlets scattered",
+     "url": "https://www.straitstimes.com/world/low-flying-jet-seen-speeding-over-cuban-capital",
+     "publishedAt": "2026-12-04T15:40:36Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+     "publishedAt": "2026-12-04T17:45:22Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Planes drops leaflets over Havana calling for free elections",
+     "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
+     "publishedAt": "2026-12-04T18:19:16Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Leaflets demanding free elections dropped over Cuba, angering Havana",
+     "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
+     "publishedAt": "2026-12-04T18:39:10Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
+     "url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153",
+     "publishedAt": "2026-12-05T04:35:00Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+     "url": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government",
+     "publishedAt": "2026-12-04T18:47:43Z"
+    }
+   ]
+  },
+  {
+   "id": "fd8d00b725df",
+   "rank": 7,
+   "score": 6.798,
+   "category": "politika",
+   "title": "Nvidia CEO Jensen Huang faces intense questioning in Washington",
+   "summary": "Nvidia CEO Jensen Huang was questioned for many hours by lawmakers in public and private hearings in Washington. The questioning involved allegations concerning the company's links to China, espionage, and the smuggling of advanced AI chips. Separately, Nvidia delayed its quarterly filing amid an ongoing board investigation into Huang and potential export-control violations.",
+   "whyItMatters": "The hearings and investigations concern advanced chips central to artificial intelligence technology and US export controls.",
+   "location": "United States",
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-04T06:31:36Z",
+   "lastSeen": "2026-12-05T09:55:43Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "The biggest revelations of Jensen Huang's week in Washington",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T02:08:26Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T02:34:15Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T03:44:06Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+     "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+     "publishedAt": "2026-12-05T09:55:43Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Jensen Huang’s affairs stir debate over gender double standards",
+     "url": "https://www.straitstimes.com/world/united-states/jensen-huangs-affairs-stir-debate-over-gender-double-standards",
+     "publishedAt": "2026-12-05T00:35:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Jensen Huang said ‘I do not recall’ 138 times and ‘I don’t know’ 122 times during testimony",
+     "url": "https://www.straitstimes.com/world/united-states/jensen-huang-said-i-do-not-recall-138-times-and-i-dont-know-122-times-during-testimony",
+     "publishedAt": "2026-12-05T01:15:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Sympathy and indignation in China after Jensen Huang’s grilling in US Congress",
+     "url": "https://www.straitstimes.com/world/united-states/sympathy-and-indignation-in-china-after-huangs-grilling-in-congress",
+     "publishedAt": "2026-12-05T06:20:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "\"You sold out your country\": Senator confronts Nvidia's Jensen Huang",
+     "url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+     "publishedAt": "2026-12-04T06:31:36Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+     "publishedAt": "2026-12-04T07:35:59Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
+     "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
+     "publishedAt": "2026-12-04T14:52:25Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices",
+     "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
+     "publishedAt": "2026-12-04T23:13:00Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
+     "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+     "publishedAt": "2026-12-05T07:21:00Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+     "publishedAt": "2026-12-04T13:39:52Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+     "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+     "publishedAt": "2026-12-04T16:50:00Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+     "publishedAt": "2026-12-04T22:49:55Z"
+    }
+   ]
+  },
+  {
+   "id": "d3514713a866",
+   "rank": 8,
+   "score": 6.12,
+   "category": "katastrofa",
+   "title": "Five Killed in Blast at Russian Nuclear Research Facility in Sarov",
+   "summary": "Five people were killed in an accident involving a spontaneous blast and fire at a nuclear research facility in Sarov, Russia. The facility develops nuclear and conventional weapons and warheads for strategic missiles. Authorities stated the situation was under control and posed no threat to the public.",
+   "whyItMatters": null,
+   "location": "Russia",
+   "sourceCount": 12,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-04T06:23:00Z",
+   "lastSeen": "2026-12-04T23:59:00Z",
+   "aiSummary": true,
+   "articles": [
     {
      "source": "BBC News",
      "title": "What we know about deadly accident at Russian nuclear centre",
@@ -80,16 +754,10 @@
      "publishedAt": "2026-12-04T14:55:08Z"
     },
     {
-     "source": "The Guardian",
-     "title": "Five killed in fire at Russian nuclear research centre",
-     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-     "publishedAt": "2026-12-04T16:07:39Z"
-    },
-    {
      "source": "The New York Times",
      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-     "publishedAt": "2026-12-04T18:14:41Z"
+     "publishedAt": "2026-12-04T18:14:42Z"
     },
     {
      "source": "BBC News",
@@ -98,16 +766,10 @@
      "publishedAt": "2026-12-04T18:19:52Z"
     },
     {
-     "source": "Al Jazeera",
-     "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-     "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-     "publishedAt": "2026-12-04T18:47:22Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
-     "url": "https://www.straitstimes.com/world/europe/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed",
-     "publishedAt": "2026-12-04T10:12:59Z"
+     "source": "Deutsche Welle",
+     "title": "Russia: What really happened at the nuclear research center blast?",
+     "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-04T23:59:00Z"
     },
     {
      "source": "Sky News",
@@ -160,215 +822,24 @@
    ]
   },
   {
-   "id": "0544be86a363",
-   "rank": 2,
-   "score": 10.259,
+   "id": "a3c1bc083acb",
+   "rank": 9,
+   "score": 5.898,
    "category": "politika",
-   "title": "Nvidia CEO Jensen Huang Testifies Before Senate on Chip Supply Chain and Allegations",
-   "summary": "Nvidia CEO Jensen Huang testified before US Senate committees regarding reports of restricted AI chips reaching China through supply chain 'leakages.' During the hearing, senators questioned Huang about these security lapses and his relationship with a suspected Chinese intelligence asset. President Donald Trump also commented on the grilling of Huang.",
-   "whyItMatters": "The testimony addressed national security concerns regarding the flow of restricted technology to China.",
-   "location": "United States",
-   "sourceCount": 12,
-   "regions": [
-    "europe",
-    "asia",
-    "americas",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-03T14:57:00Z",
-   "lastSeen": "2026-12-04T18:58:12Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-03T14:57:00Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "What we learned from Jensen Huang's tense Senate hearing",
-     "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-03T22:57:43Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Jensen Huang grilling, Kim state visit, China economy meeting",
-     "url": "https://www.scmp.com/plus/tech/tech-war/article/3376860/jensen-huang-grilling-kim-state-visit-china-economy-meeting",
-     "publishedAt": "2026-12-04T09:00:14Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Trump defends Jensen Huang after Senate grilling",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-     "publishedAt": "2026-12-04T15:44:36Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
-     "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
-     "publishedAt": "2026-12-04T16:57:13Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-04T18:24:10Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Trump says told Republicans to do what they want to do on Nvidia's Huang",
-     "url": "https://www.straitstimes.com/world/united-states/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang",
-     "publishedAt": "2026-12-04T14:01:55Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Trump says he ‘saw nothing criminal’ in Nvidia boss Jensen Huang’s actions",
-     "url": "https://www.straitstimes.com/world/united-states/trump-says-saw-nothing-criminal-in-nvidia-boss-jensen-huangs-actions",
-     "publishedAt": "2026-12-04T14:55:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-     "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-     "publishedAt": "2026-12-03T17:48:16Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
-     "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
-     "publishedAt": "2026-12-03T18:26:41Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
-     "url": "https://www.euronews.com/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
-     "publishedAt": "2026-12-03T21:44:59Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "\"You sold out your country\": Senator confronts Nvidia's Jensen Huang",
-     "url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
-     "publishedAt": "2026-12-04T06:31:36Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
-     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
-     "publishedAt": "2026-12-04T07:35:59Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
-     "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
-     "publishedAt": "2026-12-04T14:52:25Z"
-    },
-    {
-     "source": "Los Angeles Times",
-     "title": "'I need to be more careful': Nvidia chief under scrutiny over chip smuggling and affair",
-     "url": "https://www.latimes.com/politics/story/2026-12-03/i-need-to-be-more-careful-nvidia-chief-under-scrutiny-over-chip-smuggling-affair",
-     "publishedAt": "2026-12-03T19:08:47Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-     "publishedAt": "2026-12-03T22:08:09Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-     "publishedAt": "2026-12-04T01:57:58Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-     "publishedAt": "2026-12-04T12:26:31Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-     "publishedAt": "2026-12-04T13:39:52Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "Jensen Huang's nuclear clearance sets off chain reaction in US",
-     "url": "https://timesofindia.indiatimes.com/world/us/jensen-huangs-nuclear-clearance-sets-off-chain-reaction-in-us/articleshow/136459870.cms",
-     "publishedAt": "2026-12-04T16:15:54Z"
-    }
-   ]
-  },
-  {
-   "id": "2e7de556b3ae",
-   "rank": 3,
-   "score": 9.889,
-   "category": "politika",
-   "title": "Russia Clashes with UK and France Over Alleged Phone Call Transcript",
-   "summary": "Russia has reacted to a purported phone call transcript between UK Prime Minister Andy Burnham and French President Emmanuel Macron. Both the UK and France have dismissed the transcript as fake, leading to diplomatic actions, including France summoning a senior Russian diplomat in Paris and Russia summoning the UK and French ambassadors in Moscow.",
-   "whyItMatters": "The transcript allegedly purported to show the leaders of France and Britain wanting to prolong the war in Ukraine for years.",
+   "title": "UK and France condemn Russia over alleged leaked call transcript",
+   "summary": "The United Kingdom and France have issued rebukes against Russia regarding a purported leaked transcript of a conversation between Prime Minister Andy Burnham and President Emmanuel Macron. Both governments have stated the transcript is fake, with France summoning its Russian envoy in Paris. Russia's claims have been described by UK and French officials as a 'new low' and 'crude disinformation'.",
+   "whyItMatters": "The dispute involves accusations from the Kremlin regarding the leaders' conversation, leading to diplomatic actions from both the UK and France.",
    "location": null,
-   "sourceCount": 10,
+   "sourceCount": 7,
    "regions": [
     "europe",
-    "asia",
     "americas",
-    "mideast"
+    "asia"
    ],
-   "firstSeen": "2026-12-03T18:48:17Z",
-   "lastSeen": "2026-12-04T18:49:14Z",
+   "firstSeen": "2026-12-04T10:46:14Z",
+   "lastSeen": "2026-12-05T10:14:11Z",
    "aiSummary": true,
    "articles": [
-    {
-     "source": "BBC News",
-     "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-03T18:48:17Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
-     "publishedAt": "2026-12-04T11:30:24Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Russia: Diplomatic row over alleged Macron-Burnham transcript",
-     "url": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript",
-     "publishedAt": "2026-12-04T13:39:23Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
-     "publishedAt": "2026-12-04T13:40:23Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
-     "url": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
-     "publishedAt": "2026-12-04T15:10:59Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Russia threatens Britain, France with ‘retaliatory actions’ over false transcript of Burnham and Macron call – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-     "publishedAt": "2026-12-04T15:53:09Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
-     "url": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
-     "publishedAt": "2026-12-04T16:25:01Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-     "publishedAt": "2026-12-04T16:30:03Z"
-    },
     {
      "source": "BBC News",
      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -377,21 +848,15 @@
     },
     {
      "source": "The Guardian",
-     "title": "Burnham and Macron rebuke Russia for ‘crude disinformation’ over supposed Kaliningrad plot",
+     "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
      "publishedAt": "2026-12-04T18:49:14Z"
     },
     {
-     "source": "The Straits Times",
-     "title": "France, Britain accuse Russia of stooping to ‘new low’ over ‘fake’ phone call transcript",
-     "url": "https://www.straitstimes.com/world/europe/russia-trades-barbs-and-diplomatic-summons-with-uk-and-france-over-alleged-call-transcript",
-     "publishedAt": "2026-12-04T09:56:58Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-     "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-     "publishedAt": "2026-12-03T19:21:22Z"
+     "source": "France 24",
+     "title": "UK and France accuse Russia of stooping to 'new low' over fake transcript",
+     "url": "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript",
+     "publishedAt": "2026-12-05T10:14:11Z"
     },
     {
      "source": "RFI",
@@ -412,425 +877,67 @@
      "publishedAt": "2026-12-04T17:37:29Z"
     },
     {
-     "source": "Fox News",
-     "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
-     "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
-     "publishedAt": "2026-12-03T20:22:44Z"
+     "source": "CBS News",
+     "title": "France, U.K. dismiss Russia's claim of call about annexation",
+     "url": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/",
+     "publishedAt": "2026-12-04T20:31:41Z"
     }
    ]
   },
   {
-   "id": "1ab0e0decc27",
-   "rank": 4,
-   "score": 7.808,
-   "category": "politika",
-   "title": "Gadi Eisenkot seeks to form Israeli government without Netanyahu",
-   "summary": "Gadi Eisenkot, leader of the Yashar party, is attempting to form a government in Israel before a Sunday deadline. Eisenkot has made deals with Arab and ultra-Orthodox parties, and some lawmakers have broken with Naftali Bennett's Together party to support his bid to oust Prime Minister Benjamin Netanyahu.",
-   "whyItMatters": "The formation of a new government without Netanyahu is the central political development in Israel.",
-   "location": "Israel",
+   "id": "647b43eb8c8d",
+   "rank": 10,
+   "score": 5.601,
+   "category": "spolecnost",
+   "title": "ICE Agent Shoots Man in San Antonio, Texas",
+   "summary": "A U.S. Immigration and Customs Enforcement (ICE) agent shot and wounded a man in San Antonio, Texas, on Friday. The man was shot in the torso and is in critical condition in the hospital. Authorities stated that two ICE officers were pursuing the man during the incident.",
+   "whyItMatters": "The incident is cited as part of a string of shootings across the U.S. as agents carry out a mass deportation drive.",
+   "location": "United States",
    "sourceCount": 6,
    "regions": [
-    "americas",
-    "europe",
+    "asia",
     "mideast",
-    "asia"
+    "europe"
    ],
-   "firstSeen": "2026-12-03T15:17:46Z",
-   "lastSeen": "2026-12-04T17:47:34Z",
+   "firstSeen": "2026-12-04T23:51:13Z",
+   "lastSeen": "2026-12-05T11:52:31Z",
    "aiSummary": true,
    "articles": [
-    {
-     "source": "The Washington Post",
-     "title": "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government",
-     "url": "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
-     "publishedAt": "2026-12-03T15:17:46Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
-     "publishedAt": "2026-12-03T15:29:46Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-     "publishedAt": "2026-12-03T21:02:45Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Israel’s Eisenkot races to form government before Sunday deadline",
-     "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
-     "publishedAt": "2026-12-04T15:04:53Z"
-    },
     {
      "source": "Al Jazeera",
-     "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-     "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-     "publishedAt": "2026-12-04T15:55:12Z"
+     "title": "Man in hospital after being shot by ICE officer in Texas",
+     "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+     "publishedAt": "2026-12-05T04:33:57Z"
     },
     {
-     "source": "The New York Times",
-     "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-     "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-     "publishedAt": "2026-12-04T17:47:34Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
-     "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
-     "publishedAt": "2026-12-03T16:56:50Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Eisenkot promises new Israel government next week without Netanyahu",
-     "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-     "publishedAt": "2026-12-04T16:47:59Z"
-    }
-   ]
-  },
-  {
-   "id": "45dac8b473ed",
-   "rank": 5,
-   "score": 7.181,
-   "category": "spolecnost",
-   "title": "France Returns Remains of Six Indigenous People from 19th-Century Paris 'Human Zoo'",
-   "summary": "France has returned the remains of six Indigenous people who died while on display at a \"human zoo\" in 19th-century Paris to French Guiana. The remains were held in museum vaults for 134 years. President Emmanuel Macron described the handover as an \"act of truth\" or an \"act of justice.\"",
-   "whyItMatters": "The descendants of the individuals have requested a formal apology from the French state.",
-   "location": "France",
-   "sourceCount": 6,
-   "regions": [
-    "europe",
-    "mideast",
-    "africa",
-    "americas"
-   ],
-   "firstSeen": "2026-12-03T20:59:14Z",
-   "lastSeen": "2026-12-04T15:30:58Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Guardian",
-     "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-     "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-     "publishedAt": "2026-12-04T13:55:17Z"
+     "source": "South China Morning Post",
+     "title": "US immigration agent shoots man in Texas, leaving him in critical surgery",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376965/us-immigration-agent-shoots-man-texas-leaving-him-critical-surgery",
+     "publishedAt": "2026-12-05T06:08:20Z"
     },
     {
      "source": "France 24",
-     "title": "France returns remains of indigenous South Americans who died in 'human zoo'",
-     "url": "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo",
-     "publishedAt": "2026-12-04T15:30:36Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "‘Human zoos’: How France took 134 years to return Indigenous people",
-     "url": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
-     "publishedAt": "2026-12-04T15:30:58Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "French Guiana descendant urges France to return Indigenous remains held in Paris",
-     "url": "http://www.africanews.com/2026/12/03/french-guiana-descendant-urges-france-to-return-indigenous-remains-held-in-paris/",
-     "publishedAt": "2026-12-03T20:59:14Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
-     "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664",
-     "publishedAt": "2026-12-04T07:23:28Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Remains of six indigenous Guianans who died in Paris 'human zoo' head home",
-     "url": "https://www.rfi.fr/en/france/20261204-remains-of-6-indigenous-guianans-who-died-in-paris-human-zoo-head-home",
-     "publishedAt": "2026-12-04T14:52:18Z"
-    }
-   ]
-  },
-  {
-   "id": "8015c130af54",
-   "rank": 6,
-   "score": 6.637,
-   "category": "politika",
-   "title": "Planes Drop Leaflets Over Havana Calling for Free Elections",
-   "summary": "Two small planes dropped leaflets over Havana, Cuba, calling for free elections and rights such as free speech. Cuban President Miguel Diaz-Canal described the incident as escalating aggression and an anti-government provocation. Authorities also condemned a violation of the island's airspace after a Cuban military jet flew low overhead.",
-   "whyItMatters": "The event was seen by some as challenging communist rule and potentially escalating tensions between Havana and Washington.",
-   "location": "Cuba",
-   "sourceCount": 8,
-   "regions": [
-    "americas",
-    "asia",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-04T15:40:36Z",
-   "lastSeen": "2026-12-04T19:17:46Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-     "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-     "publishedAt": "2026-12-04T17:14:47Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Planes drop leaflets over Cuba’s Havana calling for free elections",
-     "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
-     "publishedAt": "2026-12-04T17:46:23Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Plane flies over Cuba, dropping leaflets that challenge communist rule",
-     "url": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/",
-     "publishedAt": "2026-12-04T18:17:50Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
-     "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-     "publishedAt": "2026-12-04T19:17:46Z"
+     "title": "ICE officer shoots man in Texas in latest crackdown on immigration",
+     "url": "https://www.france24.com/en/ice-officer-shoots-man-in-texas-in-latest-crackdown-on-immigration",
+     "publishedAt": "2026-12-05T11:52:31Z"
     },
     {
      "source": "The Straits Times",
-     "title": "Cuba slams airspace violation after plane flies over Havana, pamphlets scattered",
-     "url": "https://www.straitstimes.com/world/low-flying-jet-seen-speeding-over-cuban-capital",
-     "publishedAt": "2026-12-04T15:40:36Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-     "publishedAt": "2026-12-04T17:45:22Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Planes drops leaflets over Havana calling for free elections",
-     "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
-     "publishedAt": "2026-12-04T18:19:16Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Leaflets demanding free elections dropped over Cuba, angering Havana",
-     "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
-     "publishedAt": "2026-12-04T18:39:10Z"
-    }
-   ]
-  },
-  {
-   "id": "9635033daf49",
-   "rank": 7,
-   "score": 6.149,
-   "category": "pravo",
-   "title": "John Bolton Sentenced to Six Months for Mishandling Classified Information",
-   "summary": "John Bolton, a former national security adviser to Donald Trump, was sentenced to six months in federal prison. Bolton pleaded guilty in June to a charge of illegally retaining classified information, which sources state was related to preparing a memoir.",
-   "whyItMatters": null,
-   "location": "United States",
-   "sourceCount": 6,
-   "regions": [
-    "asia",
-    "europe",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-04T11:08:22Z",
-   "lastSeen": "2026-12-04T19:07:37Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-     "publishedAt": "2026-12-04T18:31:20Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "John Bolton sentenced to six months in prison for mishandling classified information",
-     "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
-     "publishedAt": "2026-12-04T18:51:00Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
-     "publishedAt": "2026-12-04T19:05:44Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-04T19:07:37Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case",
-     "url": "https://www.straitstimes.com/world/trump-adviser-turned-critic-john-bolton-faces-possible-prison-sentence-in-classified-documents-case",
-     "publishedAt": "2026-12-04T11:08:22Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "‘Total sleazebag’: Trump reacts after ex-adviser John Bolton gets six-month prison term",
-     "url": "https://timesofindia.indiatimes.com/world/us/ex-us-nsa-john-bolton-sentenced-to-six-months-in-prison-for-illegally-retaining-classified-information-donald-trump-reacts/articleshow/136464184.cms",
-     "publishedAt": "2026-12-04T19:07:02Z"
-    }
-   ]
-  },
-  {
-   "id": "19eaf011a254",
-   "rank": 8,
-   "score": 6.037,
-   "category": "politika",
-   "title": "Venezuela Opposition Leader Edmundo González Returns From Exile",
-   "summary": "Edmundo González, recognized as the winner of Venezuela's 2024 presidential election, returned to Venezuela from exile in Spain. He left the country two years prior after Venezuelan authorities claimed Nicolás Maduro was the winner and issued an arrest warrant for him. González was welcomed by supporters upon his arrival.",
-   "whyItMatters": "His return follows that of his ally, María Corina Machado.",
-   "location": "Venezuela",
-   "sourceCount": 7,
-   "regions": [
-    "americas",
-    "europe",
-    "asia"
-   ],
-   "firstSeen": "2026-12-03T23:52:00Z",
-   "lastSeen": "2026-12-04T14:14:50Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The New York Times",
-     "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-     "publishedAt": "2026-12-04T07:45:53Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Edmundo González, who proved he beat Maduro in 2024 vote, returns to Venezuela",
-     "url": "https://www.washingtonpost.com/world/2026/12/04/edmundo-gonzlez-who-proved-he-beat-maduro-2024-vote-returns-venezuela/",
-     "publishedAt": "2026-12-04T13:30:00Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-     "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-     "publishedAt": "2026-12-04T14:14:50Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-     "publishedAt": "2026-12-04T06:32:22Z"
+     "title": "ICE agent shoots man in Texas, leaving him hospitalised",
+     "url": "https://www.straitstimes.com/world/united-states/ice-agent-shoots-man-in-texas-leaving-him-hospitalised",
+     "publishedAt": "2026-12-05T05:05:00Z"
     },
     {
      "source": "The Hindu",
-     "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
-     "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
-     "publishedAt": "2026-12-04T02:58:02Z"
+     "title": "ICE officer shoots man in San Antonio; victim in critical condition, say police",
+     "url": "https://www.thehindu.com/news/international/ice-officer-shoots-man-in-san-antonio/article71778969.ece",
+     "publishedAt": "2026-12-04T23:51:13Z"
     },
     {
-     "source": "Euronews",
-     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
-     "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile",
-     "publishedAt": "2026-12-04T10:20:17Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
-     "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
-     "publishedAt": "2026-12-04T10:20:23Z"
-    },
-    {
-     "source": "MercoPress",
-     "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
-     "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "publishedAt": "2026-12-03T23:52:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cf6e09606624",
-   "rank": 9,
-   "score": 5.92,
-   "category": "ekonomika",
-   "title": "US Economy Loses 6,000 Jobs in November, Missing Expectations",
-   "summary": "Government data released on Friday showed the United States lost 6,000 jobs in November, with the unemployment rate falling to 4.0 percent. Economists had anticipated job growth of 86,000 to 90,000 for the month.",
-   "whyItMatters": "The report comes as Federal Reserve policymakers prepare for a key rate-setting meeting next week.",
-   "location": "United States",
-   "sourceCount": 4,
-   "regions": [
-    "asia",
-    "europe",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-04T14:20:47Z",
-   "lastSeen": "2026-12-04T15:52:20Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "US economy sheds 6,000 jobs in November, missing expectations",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
-     "publishedAt": "2026-12-04T14:20:47Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-04T14:59:42Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-     "publishedAt": "2026-12-04T15:30:01Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-     "publishedAt": "2026-12-04T15:52:20Z"
-    }
-   ]
-  },
-  {
-   "id": "d2e8759e0962",
-   "rank": 10,
-   "score": 5.92,
-   "category": "pravo",
-   "title": "US Judge Allows Kennedy Center to Close for Two-Year Renovation",
-   "summary": "A federal judge in Washington allowed the John F. Kennedy Centre for the Performing Arts to close its main building for a two-year renovation. The decision came after President Donald Trump pushed for the closure as part of efforts to transform the nation's capital.",
-   "whyItMatters": "The renovation is part of efforts by President Trump to leave a lasting architectural mark on the nation's capital.",
-   "location": "United States",
-   "sourceCount": 4,
-   "regions": [
-    "asia",
-    "mideast",
-    "europe",
-    "americas"
-   ],
-   "firstSeen": "2026-12-04T18:16:23Z",
-   "lastSeen": "2026-12-04T19:14:22Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "US judge allows Kennedy Centre to close for Trump’s renovations",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
-     "publishedAt": "2026-12-04T18:16:23Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "US judge says Kennedy Center can close in bump for Trump",
-     "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
-     "publishedAt": "2026-12-04T18:53:21Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Federal judge issues order allowing Kennedy Center to close for two-year renovation project – US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-     "publishedAt": "2026-12-04T19:14:22Z"
-    },
-    {
-     "source": "Los Angeles Times",
-     "title": "Judge allows Kennedy Center to close for renovations, calls Trump 'splenetic uncle at Thanksgiving dinner'",
-     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-04/kennedy-center-closure-renovations-judge-approval",
-     "publishedAt": "2026-12-04T18:44:43Z"
+     "source": "The Japan Times",
+     "title": "ICE agent shoots man in Texas, leaving him hospitalized",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/crime-legal/ice-agent-shoots-man-texas/",
+     "publishedAt": "2026-12-05T04:22:00Z"
     }
    ]
   }

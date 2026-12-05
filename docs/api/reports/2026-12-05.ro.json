@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "ro",
+ "date": "2026-12-05",
+ "overview": "Evenimentele globale din această zi includ incidente militare, evoluții politice și tensiuni internaționale. Rapoartele detaliază salvarea unui pilot american de F-16 în apropierea Strâmtorii Hormuz, atacuri militante în Pakistan și acțiuni politice în Cuba și Statele Unite.",
+ "events": {
+  "00fdb78f9b0e": {
+   "title": "Pilot american de F-16 salvat după prăbușirea unui avion cu reacție lângă Strâmtoarea Hormuz",
+   "summary": "Un avion de luptă F-16 american s-a prăbușit în apropierea Strâmtorii Hormuz, iar președintele Donald Trump a declarat că pilotul a fost salvat și se află în stare bună. Prăbușirea a avut loc în apropierea coastei Omanului. Cauza exactă a incidentului rămâne neclară, rapoartele sugerând posibilități de probleme mecanice sau de doborâre prin foc.",
+   "whyItMatters": "Incidentul a avut loc în contextul activității militare în curs dintre SUA și Iran.",
+   "location": "Strâmtoarea Hormuz"
+  },
+  "3487375d902a": {
+   "title": "Militanți iau ostatici la un tabără minieră din Pakistan",
+   "summary": "Militanții au atacat un tabără minieră din cadrul proiectului Reko Diq de cupru și aur din provincia Balochistan din Pakistan, luând o grupare de persoane ostatici. Rapoartele indică faptul că aproximativ 30 de persoane, inclusiv cel puțin doi australieni și doi sud-africani, au fost luate. Un înalt oficial guvernamental pakistanez a raportat că patru civili, un membru al forțelor de securitate și trei militanți au fost uciși.",
+   "whyItMatters": "Atacul ar putea afecta eforturile Islamabadului de a atrage investiții străine.",
+   "location": "Pakistan"
+  },
+  "12d84365a77c": {
+   "title": "Alegătorii gambieni folosesc sistemul cu bile în alegerile prezidențiale pentru al treilea mandat al lui Barrow",
+   "summary": "Gambienii au votat sâmbătă într-o alegere prezidențială pentru a decide asupra unei a treia mandate pentru președintele în funcție, Adama Barrow. Sondajele indică faptul că Barrow este favorit să câștige, în ciuda îngrijorărilor alegătorilor privind șomajul, creșterea prețurilor și alimentarea instabilă cu electricitate. Alegerile au utilizat sistemul de vot al țării, bazat pe marmură și tobă.",
+   "whyItMatters": "Alegerile pun la încercare moștenirea liderului care a pus capăt unei dictaturi și implică discuții despre limitele mandatelor.",
+   "location": "Gambia"
+  },
+  "ba1c09ea2ba2": {
+   "title": "Trump îl numește pe ambasadorul ONU Mike Waltz noul secretar de presă al Casei Albe",
+   "summary": "Președintele Donald Trump a anunțat pe rețelele sociale că ambasadorul la Națiunile Unite, Mike Waltz, va ocupa funcția de următorul secretar de presă al Casei Albe, începând cu 1 ianuarie. Waltz a deținut anterior o funcție de vârf în domeniul securității naționale, înainte de a pleca în urma unui incident legat de o conversație sensibilă pe Signal. Se așteaptă ca el să înceapă această funcție ca al treilea secretar de presă din al doilea mandat al lui Trump.",
+   "whyItMatters": null,
+   "location": "Statele Unite"
+  },
+  "63357302000c": {
+   "title": "26 de persoane ucise într-un incendiu dintr-un tunel după ce un camion a luat foc în China",
+   "summary": "Un camion a luat foc în interiorul unui tunel din provincia Fujian, din China, ceea ce a provocat un incendiu care a blocat vehiculele și oamenii. Presa de stat a relatat că 26 de persoane au murit în incident. Un șofer de camion a fost ulterior arestat.",
+   "whyItMatters": null,
+   "location": "China"
+  },
+  "4906d6c93ec7": {
+   "title": "Avionul aruncă fluturări peste Havana, stârnind condamnarea Cubei",
+   "summary": "Vineri, un avion mic a zburat deasupra Havanei, aruncând fluturări care chemau la „independența” cubanezilor și pachete cu piure de cartofi instant. Acțiunea a fost realizată de un pilot canadian, Steven Mylrea, care a aruncat de asemenea provizii precum carne uscată. Președintele Cubei, Miguel Díaz-Canel, a denunțat incidentul ca fiind o „provocare clar contrarevoluționară” și o „încălcare flagrantă” a spațiului aerian cubanez.",
+   "whyItMatters": "Incidentul a avut loc în contextul presiunii existente exercitate de Washington asupra guvernului cubanez.",
+   "location": "Cuba"
+  },
+  "fd8d00b725df": {
+   "title": "Directorul executiv al Nvidia, Jensen Huang, se confruntă cu întrebări intense la Washington",
+   "summary": "Directorul executiv al Nvidia, Jensen Huang, a fost interogat timp de multe ore de legislatori în audieri publice și private la Washington. Interogarea a inclus acuzații privind legăturile companiei cu China, spionajul și contrabanda cu cipuri avansate AI. Într-un alt context, Nvidia și-a amânat depunerea trimestrială în contextul unei investigații în curs a consiliului de administrație asupra lui Huang și a posibilelor încălcări ale reglementărilor privind controlul exporturilor.",
+   "whyItMatters": "Audierile și investigațiile vizează cipurile avansate esențiale pentru tehnologia inteligenței artificiale și pentru controalele americane asupra exporturilor.",
+   "location": "Statele Unite"
+  },
+  "d3514713a866": {
+   "title": "Cinci persoane ucise într-o explozie la o instalație rusă de cercetare nucleară din Sarov",
+   "summary": "Cinci persoane au fost ucise într-un accident care a implicat o explozie spontană și un incendiu la o instalație de cercetare nucleară din Sarov, Rusia. Instalația dezvoltă arme nucleare și convenționale și ogive pentru rachete strategice. Autoritățile au declarat că situația era sub control și nu reprezenta nicio amenințare pentru public.",
+   "whyItMatters": null,
+   "location": "Rusia"
+  },
+  "a3c1bc083acb": {
+   "title": "Marea Britanie și Franța condamnă Rusia în legătură cu presupusa transcriere divulgată a unei convorbiri telefonice",
+   "summary": "Regatul Unit și Franța au emis reproșuri împotriva Rusiei cu privire la o presupusă transcriere scursă a unei conversații între prim-ministrul Andy Burnham și președintele Emmanuel Macron. Ambele guverne au declarat că transcrierea este falsă, Franța chemându-și la Parisul său trimisul rus. Afirmațiile Rusiei au fost descrise de oficiali britanici și francezi ca fiind un „nou minim” și „dezinformare grosolană”.",
+   "whyItMatters": "Disputa implică acuzații din partea Kremlinului privind conversația liderilor, ceea ce a dus la acțiuni diplomatice atât din partea Regatului Unit, cât și a Franței.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "Un agent ICE îl împușcă pe un bărbat în San Antonio, Texas",
+   "summary": "Un agent al Serviciului pentru Imigrare și Control Vamal al SUA (ICE) l-a împușcat și rănit pe un bărbat în San Antonio, Texas, vineri. Bărbatul a fost împușcat în torace și se află în stare critică la spital. Autoritățile au declarat că doi ofițeri ICE îl urmăreau pe bărbat în timpul incidentului.",
+   "whyItMatters": "Incidentul este menționat ca parte a unei serii de împușcături în întreaga SUA, în contextul în care agenții desfășoară o campanie de deportare în masă.",
+   "location": "Statele Unite"
+  }
+ }
+}

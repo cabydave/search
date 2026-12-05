@@ -1,61 +1,67 @@
 {
  "schemaVersion": 1,
  "language": "sv",
- "date": "2026-12-04",
- "overview": "Världshändelser den här dagen inkluderar politisk manövrering i Israel och diplomatiska spänningar som involverar Ryssland, Storbritannien och Frankrike. I andra betydelsefulla nyheter visade den amerikanska ekonomin svagare än väntat sysselsättningsökning, medan rättsprocesser avslutades för en tidigare nationell säkerhetsrådgivare.",
+ "date": "2026-12-05",
+ "overview": "Globala händelser idag omfattar militära incidenter, politiska utvecklingar och internationella spänningar. Rapporter redogör för en räddning av en amerikansk F-16-pilot nära Hormuzsundet, militanta attacker i Pakistan samt politiska åtgärder på Kuba och i USA.",
  "events": {
-  "b26369c4dfcd": {
-   "title": "Fem döda i brand vid ryskt forskningscenter för kärnvapen i Sarov",
-   "summary": "Fem personer omkom i en händelse vid det ryska federala kärnkraftscentret i Sarov, som utvecklar kärnvapen och konventionella vapen. Tjänstemän uppger att händelsen innebar ett pulverladdning vid en tillverkningsanläggning för konventionell ammunition som spontant exploderade och orsakade brand.",
-   "whyItMatters": "Anläggningen är en avskild stad som ligger i centrum för Rysslands kärnvapenprogram.",
-   "location": "Ryssland"
+  "00fdb78f9b0e": {
+   "title": "USF-16-pilot räddad efter jetkrasch nära Hormuzsundet",
+   "summary": "Ett amerikanskt F-16-jaktplan kraschade nära Hormuzsundet, och president Donald Trump uppger att piloten räddades och befann sig i gott skick. Kraschen inträffade nära Omans kust. Den exakta orsaken till händelsen är fortfarande oklar, med rapporter som tyder på möjligheter till mekaniska problem eller att planet skjutits ner.",
+   "whyItMatters": "Händelsen inträffade mitt under pågående militär verksamhet mellan USA och Iran.",
+   "location": "Hormuzsundet"
   },
-  "0544be86a363": {
-   "title": "Nvidias VD Jensen Huang vittnar inför senaten om chipförsörjningskedjan och anklagelser",
-   "summary": "Nvidias VD Jensen Huang vittnade inför USA:s senatsutskott om rapporter om begränsade AI-chip som når Kina genom \"läckor\" i leveranskedjan. Under utfrågningen ifrågasatte senatorer Huang angående dessa säkerhetsbrister och hans relation till en misstänkt kinesisk underrättelsekälla. President Donald Trump kommenterade också utfrågningen av Huang.",
-   "whyItMatters": "Vittnesmålet tog upp säkerhetspolitiska farhågor gällande flödet av restriktiv teknik till Kina.",
-   "location": "Förenta staterna"
+  "3487375d902a": {
+   "title": "Miliser tar gisslan vid gruvläger i Pakistan",
+   "summary": "Miliser attackerade ett gruvläger vid Reko Diq-koppar- och guldprojektet i Pakistans provins Balochistan och tog en grupp människor som gisslan. Rapporter tyder på att cirka 30 personer, däribland minst två australiensare och två sydafrikaner, togs. En högt uppsatt pakistansk regeringsrepresentant rapporterade att fyra civila, en medlem av säkerhetsstyrkorna och tre miliser dödades.",
+   "whyItMatters": "Attacken kan påverka Islambads ansträngningar att locka utländska investeringar.",
+   "location": "Pakistan"
   },
-  "2e7de556b3ae": {
-   "title": "Ryssland står i konflikt med Storbritannien och Frankrike om en påstådd transkription av ett telefonsamtal",
-   "summary": "Ryssland har reagerat på en påstådd transkription av ett telefonsamtal mellan Storbritanniens premiärminister Andy Burnham och Frankrikes president Emmanuel Macron. Både Storbritannien och Frankrike har avfärdat transkriptionen som falsk, vilket har lett till diplomatiska åtgärder, bland annat att Frankrike kallade till sig en högt uppsatt rysk diplomat i Paris och att Ryssland kallade till sig Storbritanniens och Frankrikes ambassadörer i Moskva.",
-   "whyItMatters": "Transkriptet påstås ha syftat till att visa att Frankrikes och Storbritanniens ledare ville förlänga kriget i Ukraina i flera år.",
-   "location": null
+  "12d84365a77c": {
+   "title": "Gambiska väljare använder marmorsystem vid presidentvalet för Barrows tredje mandatperiod",
+   "summary": "Gambier röstade på lördagen i ett presidentval för att avgöra en tredje mandatperiod för den sittande presidenten Adama Barrow. Opinionsundersökningar tyder på att Barrow har störst chans att vinna, trots väljarnas oro över arbetslöshet, stigande priser och instabil elförsörjning. Valet använde landets valsystem med marmor- och trumma.",
+   "whyItMatters": "Valet prövar arvet efter ledaren som satte stopp för en diktatur och innebär diskussioner om mandatperiodsgränser.",
+   "location": "Gambia"
   },
-  "1ab0e0decc27": {
-   "title": "Gadi Eisenkot strävar efter att bilda en israelisk regering utan Netanyahu",
-   "summary": "Gadi Eisenkot, ledare för partiet Yashar, försöker bilda en regering i Israel innan en tidsfrist på söndag. Eisenkot har ingått överenskommelser med arabiska och ultraortodoxa partier, och vissa parlamentsledamöter har brutit med Naftali Bennetts parti Tillsammans för att stödja hans försök att störta premiärminister Benjamin Netanyahu.",
-   "whyItMatters": "Bildandet av en ny regering utan Netanyahu är den centrala politiska utvecklingen i Israel.",
-   "location": "Israel"
-  },
-  "8015c130af54": {
-   "title": "Flygplan släpper flygblad över Havanna och uppmanar till fria val",
-   "summary": "Två små flygplan släppte flygblad över Havana, Kuba, och uppmanade till fria val samt rättigheter som yttrandefrihet. Kubas president Miguel Diaz-Canal beskrev händelsen som eskalerande aggression och en provokation mot regeringen. Myndigheterna fördömde också ett intrång i öns luftrum efter att ett kubanskt militärflygplan flugit lågt ovanför.",
-   "whyItMatters": "Händelsen uppfattades av vissa som en utmaning mot det kommunistiska styret och som potentiellt ett sätt att eskalera spänningarna mellan Havanna och Washington.",
-   "location": "Kuba"
-  },
-  "9635033daf49": {
-   "title": "John Bolton dömd till sex månader för felaktig hantering av klassificerad information",
-   "summary": "John Bolton, en tidigare rådgivare för nationell säkerhet till Donald Trump, dömdes till sex månaders fängelse i federala fängelset. Bolton erkände sig skyldig i juni till åtalet om olagligt att ha behållit klassificerad information, vilket källor uppger var kopplat till förberedelserna av ett memoarverk.",
+  "ba1c09ea2ba2": {
+   "title": "Trump utser FN-ambassadören Mike Waltz till ny presssekreterare i Vita huset",
+   "summary": "President Donald Trump meddelade på sociala medier att FN-ambassadören Mike Waltz kommer att tjäna som nästa presssekreterare i Vita huset, från och med den 1 januari. Waltz innehade tidigare en topppost inom nationell säkerhet innan han lämnade sin post efter en händelse som involverade ett känsligt Signal-chatt. Han förväntas påbörja uppdraget som den tredje presssekreteraren under Trumps andra mandatperiod.",
    "whyItMatters": null,
    "location": "Förenta staterna"
   },
-  "19eaf011a254": {
-   "title": "Venezuelas oppositionsledare Edmundo González återvänder från exil",
-   "summary": "Edmundo González, erkänd som vinnare i Venezuelas presidentval 2024, återvände till Venezuela från exil i Spanien. Han lämnade landet två år tidigare efter att venezuelanska myndigheter hävdat att Nicolás Maduro var vinnaren och utfärdat ett arresteringsorder mot honom. González välkomnades av anhängare vid sin ankomst.",
-   "whyItMatters": "Hans återkomst sker efter hans allierades, María Corina Machados, återkomst.",
-   "location": "Venezuela"
+  "63357302000c": {
+   "title": "26 dödade i tunnelbrand efter att lastbil fått fyr i Kina",
+   "summary": "En lastbil fick eld inuti en tunnel i Kinas provins Fujian, vilket ledde till en brand som fångade fordon och människor. Statliga medier rapporterade att 26 personer omkom i händelsen. En lastbilsförare greps därefter.",
+   "whyItMatters": null,
+   "location": "Kina"
   },
-  "cf6e09606624": {
-   "title": "USA:s ekonomi förlorar 6 000 jobb i november, underskrider förväntningarna",
-   "summary": "Regeringsdata som offentliggjordes på fredagen visade att USA förlorade 6 000 jobb i november, medan arbetslösheten sjönk till 4,0 procent. Ekonomer hade förutspått en ökning av antalet jobb med 86 000 till 90 000 för månaden.",
-   "whyItMatters": "Rapporten kommer samtidigt som beslutsfattare vid Federal Reserve förbereder sig för ett viktigt möte om räntesättning nästa vecka.",
+  "4906d6c93ec7": {
+   "title": "Flygplan släpper flygblad över Havanna, vilket väcker kubansk fördömelse",
+   "summary": "Ett litet flygplan flög över Havanna på fredagen och släppte flygblad som uppmanade kubanerna till \"självständighet\" samt paket med färdigpotatispuré. Åtgärden utfördes av en kanadensisk pilot, Steven Mylrea, som också släppte förnödenheter som nötköttstorkat kött. Kubas president Miguel Díaz-Canel fördömde händelsen som en \"tydlig kontrarevolutionär provokation\" och ett \"uppenbart intrång\" i Kubas luftrum.",
+   "whyItMatters": "Händelsen inträffade mitt i den pågående pressen från Washington mot den kubanska regeringen.",
+   "location": "Kuba"
+  },
+  "fd8d00b725df": {
+   "title": "Nvidias VD Jensen Huang står inför intensiva frågor i Washington",
+   "summary": "Nvidias VD Jensen Huang förhördes i många timmar av lagstiftare vid offentliga och privata utfrågningar i Washington. Förhöret omfattade anklagelser rörande företagets kopplingar till Kina, spionage och smuggling av avancerade AI-chip. Separat sköt Nvidia upp sin kvartalsrapportering mitt under en pågående utredning av styrelsen om Huang och eventuella överträdelser av exportkontrollregler.",
+   "whyItMatters": "Utfrågningarna och utredningarna gäller avancerade chip som är centrala för artificiell intelligensteknik och USA:s exportkontroller.",
    "location": "Förenta staterna"
   },
-  "d2e8759e0962": {
-   "title": "US-domare tillåter Kennedy Center att stänga för tvåårig renovering",
-   "summary": "En federal domare i Washington tillät John F. Kennedy Centre for the Performing Arts att stänga sitt huvudbyggnad för en tvåårig renovering. Beslutet kom efter att president Donald Trump hade drivit på för stängningen som en del av insatserna för att omvandla nationens huvudstad.",
-   "whyItMatters": "Renoveringen är en del av president Trumps ansträngningar att lämna ett varaktigt arkitektoniskt avtryck i nationens huvudstad.",
+  "d3514713a866": {
+   "title": "Fem döda i explosion vid rysk kärnforskningsanläggning i Sarov",
+   "summary": "Fem personer omkom i en olycka med spontan explosion och brand vid en kärnforskningsanläggning i Sarov, Ryssland. Anläggningen utvecklar kärnvapen och konventionella vapen samt stridshuvuden för strategiska missiler. Myndigheterna uppger att situationen var under kontroll och inte utgjorde något hot mot allmänheten.",
+   "whyItMatters": null,
+   "location": "Ryssland"
+  },
+  "a3c1bc083acb": {
+   "title": "Storbritannien och Frankrike fördömer Ryssland på grund av påstådd läckt samtalstranskription",
+   "summary": "Storbritannien och Frankrike har utfärdat klander mot Ryssland angående en påstådd läckt transkription av ett samtal mellan premiärminister Andy Burnham och president Emmanuel Macron. Båda regeringarna har uppgett att transkriptionen är falsk, varvid Frankrike kallade tillbaka sin ryske sändebud i Paris. Rysslands påståenden har av brittiska och franska tjänstemän beskrivits som ett \"nytt bottenläge\" och \"grov desinformation\".",
+   "whyItMatters": "Tvisten innebär anklagelser från Kreml angående ledarnas samtal, vilket har lett till diplomatiska åtgärder från både Storbritannien och Frankrike.",
+   "location": null
+  },
+  "647b43eb8c8d": {
+   "title": "ICE-agent skjuter man i San Antonio, Texas",
+   "summary": "En agent från U.S. Immigration and Customs Enforcement (ICE) sköt och sårade en man i San Antonio, Texas, i fredags. Mannen sköts i bålpartiet och befinner sig i kritiskt tillstånd på sjukhuset. Myndigheterna uppger att två ICE-befattningspersoner jagade mannen under händelsen.",
+   "whyItMatters": "Händelsen anförs som en del av en rad skjutningar över hela USA medan agenter genomför en massdeportationskampanj.",
    "location": "Förenta staterna"
   }
  }
