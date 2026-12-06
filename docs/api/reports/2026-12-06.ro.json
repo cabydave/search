@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "ro",
+ "date": "2026-12-06",
+ "overview": "Evenimentele globale de astăzi includ acțiuni militare și evoluții politice în mai multe regiuni, inclusiv un incident cu un avion american în apropierea Iranului și manevre politice în curs în Israel. În plus, diverse națiuni înregistrează evenimente interne, precum alegerile din Gambia și operațiunile de securitate din Pakistan și Gaza.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "Avionul cu reacție american F-16 se prăbușește lângă Iran; pilotul este salvat",
+   "summary": "Un avion de luptă F-16 american s-a prăbușit în apropierea Strâmtorii Hormuz. Pilotul a fost salvat, iar președintele SUA, Donald Trump, a declarat că pilotul se afla în stare bună. Ulterior, armata Iranului a susținut că avionul a fost doborât din greșeală de un alt F-16 american.",
+   "whyItMatters": "Incidentul a avut loc în contextul unui conflict de intensitate scăzută între Statele Unite și Iran.",
+   "location": "Strâmtoarea Hormuz"
+  },
+  "e9be868ca21e": {
+   "title": "Hezbollah promite proteste pe termen nelimitat împotriva guvernului libanez",
+   "summary": "Liderul Hezbollahului, Naim Qassem, a anunțat o campanie politică de proteste și acțiune civică împotriva guvernului libanez. Acțiunile vin după zile întregi de confruntări la Beirut, în care au fost implicate demonstrații pro-Hezbollah și forțele de securitate. Peste 80 de soldați libanezi și personal de securitate au fost răniți în confruntările din această săptămână.",
+   "whyItMatters": "Protestele izvorăsc dintr-o dispută privind eforturile guvernului de a dezarma milicia susținută de Iran.",
+   "location": "Liban"
+  },
+  "291ee43594c2": {
+   "title": "Militanți ucid opt ostatici într-un atac asupra unui proiect minier din Pakistan",
+   "summary": "Militanții au atacat un tabără de exploatare a cuprului și aurului din provincia Balochistan din Pakistan, luând o duzină și ceva de persoane ostatici. Opt persoane au fost ucise, inclusiv trei cetățeni străini: un australian și doi sud-africani. Forțele de securitate au ucis șapte bărbați înarmați în timpul operațiunii de salvare.",
+   "whyItMatters": null,
+   "location": "Pakistan"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkot se confruntă cu termenul limită pentru a forma guvernul în Israel",
+   "summary": "Gadi Eisenkot, un rival al prim-ministrului Benjamin Netanyahu, încearcă să formeze un nou guvern în Israel. Liderii ultraortodocși s-au întâlnit cu Eisenkot în legătură cu o propunere de coaliție, întrucât acesta se confruntă cu un termen limită pentru a-și anunța progresul.",
+   "whyItMatters": "Rezultatul acestor negocieri ar putea duce la sfârșitul erei Netanyahu.",
+   "location": "Israel"
+  },
+  "ca24629555dc": {
+   "title": "Trump îl numește pe Mike Waltz noul secretar de presă al Casei Albe",
+   "summary": "Președintele Donald Trump l-a numit pe Mike Waltz, actualul ambasador al SUA la ONU, în funcția de noul secretar de presă al Casei Albe. Waltz, care anterior a ocupat funcția de consilier pentru securitate națională, urmează să preia această funcție în ianuarie. El a declarat că va fi un „luptător” pentru președintele Trump.",
+   "whyItMatters": "Programarea survine în contextul în care Trump se confruntă cu un Congres care urmează să fie controlat de democrați și care se pregătește să lanseze investigații asupra administrației sale.",
+   "location": "Statele Unite"
+  },
+  "653c26d17221": {
+   "title": "Forțele Armate ale SUA îl execută pe atacatorul de la Fort Hood, Nidal Hasan, prin pluton de execuție",
+   "summary": "Nidal Hasan, un fost maior al Armatei SUA care a ucis 13 persoane într-un atac din 2009 la Fort Hood, a fost executat prin pluton de execuție sâmbătă la Fort Hood, în Texas. Această execuție a fost prima efectuată de armata SUA din 1961 și prima prin pluton de execuție din 1945.",
+   "whyItMatters": "Secretarul Apărării SUA, Pete Hegseth, a numit execuția prin pluton de execuție a atacatorului din Fort Hood „dreptate”.",
+   "location": "Statele Unite"
+  },
+  "3f6af1533e79": {
+   "title": "Israel susține că a ucis șeful aripii militare a Hamasului într-un atac din Gaza",
+   "summary": "Forțele armate israeliene au declarat că l-au ucis pe Nafez Sabih, comandantul aripii militare a Hamas, în timpul unei lovituri nocturne în Gaza. Un rudă al lui Sabih a confirmat pentru Al Jazeera că acesta a fost ucis și că va avea loc o procesiune funerară.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Incendiu la un camion într-un tunel chinezesc, 26 de persoane decedate",
+   "summary": "Un camion semiridică de mare tonaj a luat foc în interiorul unui tunel rutier dintr-o provincie din sudul Chinei. Presa de stat a relatat că incendiul a blocat vehiculele și persoanele, ceea ce a dus la 26 de decese.",
+   "whyItMatters": "Incidentul a fost raportat ca fiind cel mai mortal incendiu înregistrat într-un tunel rutier din 1999 încoace.",
+   "location": "China"
+  },
+  "79f9342522bd": {
+   "title": "Gambienii votează la alegerile prezidențiale, iar actualul președinte Barrow își caută al treilea mandat",
+   "summary": "Gambienii au început să voteze sâmbătă într-o alegere prezidențială, actualul președinte Adama Barrow fiind favorit să câștige un al treilea mandat. Alegerile au avut loc în Gambia, care are 1,1 milioane de alegători înregistrați.",
+   "whyItMatters": "Alegătorii și-au exprimat îngrijorările cu privire la costul ridicat al vieții, întreruperile de curent electric, corupția guvernamentală, lipsa locurilor de muncă și blocajul reformelor democratice.",
+   "location": "Gambia"
+  },
+  "ef806db65cc2": {
+   "title": "Șeful agenției de spionaj din Marea Britanie estimează că peste 600.000 de soldați ruși au fost uciși în Ucraina",
+   "summary": "Șeful agenției britanice de informații externe a declarat că peste 600.000 de soldați ruși au fost uciși în Ucraina de când a început invazia la scară completă, acum aproape cinci ani. Această cifră face parte din peste 1,6 milioane de pierderi suferite de Rusia în Ucraina, potrivit șefului agenției. Noua estimare este cu aproximativ 100.000 mai mare decât estimarea anterioară a Regatului Unit.",
+   "whyItMatters": "Sursa a declarat de asemenea că costurile se resimt în întreaga Rusie, inclusiv prin penurii naționale de combustibil și un deficit bugetar care crește vertiginos.",
+   "location": "Ucraina"
+  }
+ }
+}

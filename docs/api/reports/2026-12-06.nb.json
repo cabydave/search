@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "nb",
+ "date": "2026-12-06",
+ "overview": "Verdenshendingar i dag omfattar militære handlingar og politiske utviklingstrekk i fleire regionar, inkludert ein hendelse med ein amerikansk jet nær Iran og pågåande politisk manøvrering i Israel. I tillegg opplever ulike land nasjonale hendingar som val i Gambia og sikkerhetsoperasjonar i Pakistan og Gaza.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "USF-16-jet krasjar nær Iran; pilot redda",
+   "summary": "Ein amerikansk F-16-kampfly stupte ned nær Hormuzstraumen. Piloten vart redda, og den amerikanske presidenten Donald Trump sa at piloten var i god form. Irans militær hevda seinare at flyet feilaktig vart skutt ned av eit anna amerikansk F-16.",
+   "whyItMatters": "Hendinga skjedde i ein lavintens konflikt mellom USA og Iran.",
+   "location": "Hormuzstraumen"
+  },
+  "e9be868ca21e": {
+   "title": "Hezbollah lover uavbrutte protester mot den libanesiske regjeringa",
+   "summary": "Hezbollah-leiaren Naim Qassem kunngjorde ein politisk kampanje med protester og sivil handling mot den libanesiske regjeringa. Handlingane kjem etter fleire dagar med sammenstøyt i Beirut der demonstrasjonar som støttar Hezbollah, og sikkerhetsstyrkar, var involvert. Meir enn 80 libanesiske soldatar og sikkerhetspersonell har vorte skadde i sammenstøytene denne veka.",
+   "whyItMatters": "Protestane spring ut av ein tvist om regjeringa si innsats for å avvæpne militsen som Iran støttar.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "Militsmedlemmer dreper åtte gisler i åtak på et gruveprosjekt i Pakistan",
+   "summary": "Militsmenn angrepa eit kobber- og gullutvinningsleir i den pakistanske provinsen Baluchistan og tok om lag to dusin personar som gisler. Åtte personar vart drepte, inkludert tre utanlandske statsborgarar: ein australier og to sørafrikanarar. Sikkerhetsstyrkane drepte sju væpna menn under redningsoperasjonen.",
+   "whyItMatters": null,
+   "location": "Pakistan"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkot står overfor frist for å danne regjering i Israel",
+   "summary": "Gadi Eisenkot, ein rival til statsminister Benjamin Netanyahu, prøver å danne ei ny regjering i Israel. Ultraortodokse leiarar har møtt Eisenkot i samband med eit koalisjonsforslag, ettersom han står overfor ei frist for å kunngjere framdrifta si.",
+   "whyItMatters": "Resultatet av desse forhandlingane kan føre til at Netanyahus æra sluttar.",
+   "location": "Israel"
+  },
+  "ca24629555dc": {
+   "title": "Trump utpeikar Mike Waltz som ny pressesekretær i Det hvite hus",
+   "summary": "President Donald Trump har utnemnt Mike Waltz, den noverande amerikanske ambassadøren til FN, til ny pressesekretær i Det hvite hus. Waltz, som tidlegare har vært rådgjevar for nasjonal sikkerheit, skal ta over rolla i januar. Han sa at han vil vere ein «kjemper» for president Trump.",
+   "whyItMatters": "Utnevnelsen kjem i ein tid då Trump står overfor ein kommande kongress under demokratisk kontroll, som er i ferd med å setje i gang undersøkingar av administrasjonen hans.",
+   "location": "USA"
+  },
+  "653c26d17221": {
+   "title": "Den amerikanske militæret henrettar skytaren ved Fort Hood, Nidal Hasan, med skarpskytterekvipage",
+   "summary": "Nidal Hasan, ein tidlegare major i den amerikanske hæren som drepte 13 personar i eit angrep ved Fort Hood i 2009, vart henrettet av skytteskvadron på laurdag ved Fort Hood i Texas. Denne henrettelsen var den første som vart utført av den amerikanske militæret sidan 1961, og den første av ein skytteskvadron sidan 1945.",
+   "whyItMatters": "USAs forsvarsminister Pete Hegseth kalla henrettelsen av skytteren ved Fort Hood med eksekusjonskommando «rettferd».",
+   "location": "USA"
+  },
+  "3f6af1533e79": {
+   "title": "Israel hevdar å ha drept leiar for Hamas sin militære vinge i ein angrep i Gaza",
+   "summary": "Den israelske militærmakta oppgav at den drepte Nafez Sabih, kommandøren for Hamas sin militære vinge, under ein nattangrep i Gaza. Ein slektning til Sabih bekrefta for Al Jazeera at han var drepen og at det ville bli avhalden ei begravelsesprosesjon.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Lastebilbrann i kinesisk tunnel dreper 26 personar",
+   "summary": "Ein tung semitrailerlastebil fikk brann inne i ein motorveitunnel i ein sørleg provins i Kina. Statlige medier rapporterte at brannen fanget køyretøy og menneske, noko som førte til 26 dødsfall.",
+   "whyItMatters": "Hendinga vart rapportert som den dødelegaste registrerte brannen i ein vegtunnel sidan 1999.",
+   "location": "Kina"
+  },
+  "79f9342522bd": {
+   "title": "Gambianar røystar i presidentvalget medan sittande president Barrow søkjer tredje periode",
+   "summary": "Gambianarar byrja å røyste på laurdag i ei presidentval, der den sittjande presidenten Adama Barrow blir sett på som favoritt til å vinne ein tredje periode. Valget fant stad i Gambia, som har 1,1 millioner registrerte veljarar.",
+   "whyItMatters": "Veljarar har uttrykt uro over høge levekostnader, straumkutt, korrupsjon i regjeringa, mangel på arbeidsplassar og stoppa demokratiske reformar.",
+   "location": "Gambia"
+  },
+  "ef806db65cc2": {
+   "title": "Leiar for den britiske etterretningsorganisasjonen anslår at over 600 000 russiske soldatar er drepte i Ukraina",
+   "summary": "Leiaren for Storbritannias utenriksspionasjetjeneste sa at meir enn 600 000 russiske soldatar er drepte i Ukraina sidan den fullskala invasjonen starta for nesten fem år sidan. Ifølgje tjenesteleiaren er dette talet ein del av meir enn 1,6 millionar tap som Russland har lidd i Ukraina. Den nye anslaget er om lag 100 000 høgare enn Storbritannias tidlegare anslag.",
+   "whyItMatters": "Kjelda oppgav òg at kostnadane kjem til syne over heile Russland, inkludert drivstoffmangel på landsbasis og eit stadig større budsjettunderskot.",
+   "location": "Ukraina"
+  }
+ }
+}

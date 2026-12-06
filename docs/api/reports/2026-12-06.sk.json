@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-06",
+ "overview": "Svetové udalosti dnes zahŕňajú vojenské akcie a politický vývoj v niekoľkých regiónoch, vrátane incidentu s americkým lietadlom v blízkosti Iránu a pokračujúceho politického manévrovania v Izraeli. Okrem toho rôzne krajiny zažívajú domáce udalosti, ako sú voľby v Gamebi a bezpečnostné operácie v Pakistane a Gaze.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "Americký stíhač F-16 sa zrútil blízko Iránu; pilot bol zachránený",
+   "summary": "Americký stíhač F-16 sa zrútil blízko Hormuzského prielivu. Pilot bol zachránený a americký prezident Donald Trump uviedol, že pilot je v dobrom stave. Iránske ozbrojené sily neskôr tvrdili, že lietadlo bolo omylem sestrelené iným americkým F-16.",
+   "whyItMatters": "K incidentu došlo uprostred nízkointenzívneho konfliktu medzi USA a Iránom.",
+   "location": "Hormuzský prieliv"
+  },
+  "e9be868ca21e": {
+   "title": "Hezbolláh sľubuje neobmedzené protesty proti libanonskej vláde",
+   "summary": "Vodca Hizballáhu Naim Kássem oznámil politickú kampaň protestov a občianskeho konania proti libanonskej vláde. Tieto akcie nasledujú po dňoch stretov v Bejrúte, do ktorých boli zapojené demonstrácie podporujúce Hizballáh a bezpečnostné sily. Pri stretoch tento týždeň bolo zranených viac ako 80 libanonských vojakov a príslušníkov bezpečnostných síl.",
+   "whyItMatters": "Protesty vyplývajú z sporu o snahy vlády odzbrojiť milíciu podporovanú Íránom.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "Bojovníci zavraždia osem rukojemníkov pri útoku na pákistánsky banský projekt",
+   "summary": "Bojovníci zaútočili na tábor na ťažbu medi a zlata v pakistanskej provincii Balučistan a vzali do zajatia približne dve desiatky ľudí. Osem ľudí bolo zabitých, vrátane troch cudzincov: Australana a dvoch Juhoafrických občanov. Bezpečnostné sily počas záchrannej operácie zabili sedem ozbrojencov.",
+   "whyItMatters": null,
+   "location": "Pakistán"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkot čelí lehote na vytvorenie vlády v Izraeli",
+   "summary": "Gadi Eisenkot, súper premiéra Benjamina Netanjahua, sa snaží v Izraeli vytvoriť novú vládu. Ultraortodoxní lídri sa stretli s Eisenkotom ohľadne návrhu koalície, keďže čelí lehote na oznámenie svojho pokroku.",
+   "whyItMatters": "Výsledok týchto rokovaní by mohol viesť k koncu Netanjahuovej éry.",
+   "location": "Izrael"
+  },
+  "ca24629555dc": {
+   "title": "Trump menoval Mikea Waltza za nového tlačového tajomníka Bieleho domu",
+   "summary": "Prezident Donald Trump menoval Mikea Waltza, súčasného amerického veľvyslanca pri OSN, za nového tlačového tajomníka Bieleho domu. Waltz, ktorý predtým pôsobil ako poradca pre národnú bezpečnosť, má túto funkciu prevziať v januári. Vyhlásil, že bude „bojovníkom“ prezidenta Trumpa.",
+   "whyItMatters": "Tento výber nastáva v čase, keď sa Trump stretáva s nadchádzajúcim Kongresom pod kontrolou demokratov, ktorý sa pripravuje začať vyšetrovania jeho administratívy.",
+   "location": "Spojené štáty"
+  },
+  "653c26d17221": {
+   "title": "Americké ozbrojené sily popravili strelca z Fort Hooda Nidala Hasana rozstrelom",
+   "summary": "Nidal Hasan, bývalý major americkej armády, ktorý zabil 13 ľudí pri útoku v roku 2009 na Fort Hood, bol v sobotu na Fort Hood v Texase popravený rozstrelom. Táto poprava bola prvou, ktorú uskutočnila americká armáda od roku 1961, a prvou rozstrelom od roku 1945.",
+   "whyItMatters": "Minister obrany USA Pete Hegseth označil popravu streleckou rotou ozbrojencu z Fort Hood za „spravodlivosť“.",
+   "location": "Spojené štáty"
+  },
+  "3f6af1533e79": {
+   "title": "Izrael tvrdí, že pri útoku v Gaze zabil vedúceho vojenského krídla Hamásu",
+   "summary": "Izraelské ozbrojené sily uviedli, že počas nočného útoku v Gaze zabili Nafeza Sabiha, veliteľa vojenského krídla Hamásu. Príbuzný Sabiha potvrdil Al Džazíre, že bol zabitý a že sa uskutoční pohrebná procesia.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Požiar nákladného auta v čínskom tunele si vyžiadal 26 obetí",
+   "summary": "Ťažký návesový nákladný automobil vzplál v tuneli na diaľnici v južnej provincii Číny. Štátne médiá informovali, že požiar uvrel vozidlá a ľudí v pasti, čo malo za následok 26 úmrtí.",
+   "whyItMatters": "Incident bol oznamený ako najsmrteľnejší zaznamenaný požiar v cestnom tuneli od roku 1999.",
+   "location": "Čína"
+  },
+  "79f9342522bd": {
+   "title": "Gambijčania hlasujú vo prezidentských voľbách, keď sa súčasný prezident Barrow usiluje o tretie funkčné obdobie",
+   "summary": "Gambijčania v sobotu začali hlasovať vo prezidentských voľbách, pričom súčasný prezident Adama Barrow je favoritom na získanie tretej funkčnej lehoty. Voľby sa konali v Gamebi, ktorá má 1,1 milióna zapísaných voličov.",
+   "whyItMatters": "Voliči vyjadrili obavy týkajúce sa vysokých životných nákladov, výpadkov elektriny, korupcie vo vláde, nedostatku pracovných miest a zastavených demokratických reforiem.",
+   "location": "Gambija"
+  },
+  "ef806db65cc2": {
+   "title": "Šéf britskej špionážnej agentúry odhaduje, že na Ukrajine zahynulo viac ako 600 000 ruských vojakov",
+   "summary": "Vedúci britskej agentúry pre zahraničnú spravodajskú činnosť uviedol, že od začiatku rozsiahlej invázie pred takmer piatimi rokmi bolo na Ukrajine zabitých viac ako 600 000 ruských vojakov. Podľa šéfa agentúry je tento počet súčasťou viac ako 1,6 milióna obetí, ktoré Rusko na Ukrajine utrpelo. Nová odhadovaná čísla sú približne o 100 000 vyššia než predchádzajúci odhad Spojeného kráľovstva.",
+   "whyItMatters": "Zdroj tiež uviedol, že náklady sa prejavujú po celej Rusku, vrátane celonárodnej nedostatkovosti palív a rastúceho rozpočtového deficitu.",
+   "location": "Ukrajina"
+  }
+ }
+}

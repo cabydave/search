@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-05",
- "overview": "A mai globális események közé tartoznak katonai incidensek, politikai fejlemények és nemzetközi feszültségek. A jelentések részletesen ismertetik egy amerikai F-16-pilóta mentését a Hormuzi-szoros közelében, a militáns támadásokat Pakisztánban, valamint a politikai lépéseket Kubában és az Egyesült Államokban.",
+ "date": "2026-12-06",
+ "overview": "A mai globális események között katonai műveletek és politikai fejlemények szerepelnek több régióban, beleértve az Irán közelében történt amerikai repülőgép-esetet és a folyamatban lévő politikai manőverezést Izraelben. Emellett különböző országokban hazai események zajlanak, például választások Gambiaiban, valamint biztonsági műveletek Pakisztánban és Gázában.",
  "events": {
-  "00fdb78f9b0e": {
-   "title": "USA-i F-16-pilótát mentettek ki egy repülőgép-hullás után a Hormuzi-szoros közelében",
-   "summary": "Egy amerikai F-16 vadászrepülőgép lezuhant a Hormuzi-szoros közelében, és Donald Trump elnök azt nyilatkozta, hogy a pilótát megmentették, és jó állapotban van. A baleset Omán partjai közelében történt. A incidens pontos oka továbbra is ismeretlen; a jelentések mechanikai problémák vagy lelövést valószínűsítenek.",
-   "whyItMatters": "Az esemény az Egyesült Államok és Irán közötti folyamatban lévő katonai tevékenység közepette történt.",
+  "0ae8fdc96574": {
+   "title": "USA-i F-16 repülőgép lezuhant Irán közelében; a pilótát megmentették",
+   "summary": "Egy amerikai F-16 harci repülőgép lezuhant a Hormuzi-szoros közelében. A pilótát megmentették, és az Egyesült Államok elnöke, Donald Trump azt nyilatkozta, hogy a pilóta jó állapotban van. Irán hadserege később azt állította, hogy a repülőgépet tévedésből egy másik amerikai F-16 lőtte le.",
+   "whyItMatters": "A incidens az Egyesült Államok és Irán közötti alacsony intenzitású konfliktus közepette történt.",
    "location": "Hormuz-szoros"
   },
-  "3487375d902a": {
-   "title": "Fegyveresek foglyokat vesznek oltalomba Pakisztánban egy bányászati táborban",
-   "summary": "Militánsok támadtak egy bányászati tábort Pakisztán Balucisztán tartományában található Reko Diq réz- és aranyprojekten, és embertömböt vettek ólomban. Jelentések szerint körülbelül 30 embert vettek el, köztük legalább két ausztráliát és két dél-afrikait. Egy magas rangú pakisztáni kormánytisztviselő arról számolt be, hogy négy civil, egy biztonsági erő tagja és három militáns halt meg.",
-   "whyItMatters": "A támadás hatással lehetne Iszlámábád külföldi beruházások vonzására irányuló erőfeszítéseire.",
+  "e9be868ca21e": {
+   "title": "A Hezbollah határozatlan ideig tartó tiltakozásokra fogadkozik a libanoni kormány ellen",
+   "summary": "A Hezbollah vezetője, Naim Qassem politikai tiltakozási és polgári akciós kampányt jelentett be a libanoni kormány ellen. Az intézkedések a bejrúti, napokig tartó összecsapások után jönnek, amelyekben Hezbollah-támogató tüntetések és biztonsági erők vettek részt. Ezen a héten az összecsapásokban több mint 80 libanoni katonát és biztonsági személyzet tagot sérültek meg.",
+   "whyItMatters": "A tiltakozások az iráni támogatású milíciát fegyvermentesíteni kívánó kormányzati erőfeszítésekkel kapcsolatos vita miatt merültek fel.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "Fegyveresek nyolc oltalmazottat ölnek meg Pakisztán bányaprojektja elleni támadásban",
+   "summary": "Fegyveresek támadtak egy réz- és aranybányászati táborra Pakisztán Balucsistán tartományában, és mintegy két tucat embert vettek órizetbe. Nyolcan haltak meg, köztük három külföldi állampolgár: egy ausztrál és két dél-afrikai. A biztonsági erők hét fegyverest öltek meg a mentési művelet során.",
+   "whyItMatters": null,
    "location": "Pakisztán"
   },
-  "12d84365a77c": {
-   "title": "A gambiai választók marmorszisztémát alkalmaznak a elnökválasztáson Barrow harmadik ciklusa érdekében",
-   "summary": "A gambiainok szombaton elnökválasztáson szavaztak, hogy döntsenek a hivatalban lévő Adama Barrow elnök harmadik ciklusa ügyében. A közvélemény-kutatások arra utalnak, hogy Barrownak van esélye győzni, annak ellenére, hogy a választók aggódnak a munkanélküliség, a növekvő árak és az instabil villamosenergia-ellátás miatt. A választáson az ország márvány- és dobos szavazási rendszerét alkalmazták.",
-   "whyItMatters": "A választás kipróbálja azt a vezető örökségét, aki véget vetett egy diktatúrának, és időbeli korlátokra vonatkozó vitákat foglal magában.",
-   "location": "Gambia"
+  "f112e544766e": {
+   "title": "Gadi Eisenkotnak határidő áll előtte Izrael kormányának felállítására",
+   "summary": "Gadi Eisenkot, Benjamin Netanjahu miniszterelnök riválisa új kormányt próbál létrehozni Izraelben. Az ultraortodox vezetők találkoztak Eisenkottal egy koalíciós javaslat ügyében, mivel az elért előrehaladásáról való bejelentésére határidő áll előtte.",
+   "whyItMatters": "Ezek a tárgyalások eredménye a Netanjahu-korszak végét idézheti elő.",
+   "location": "Izrael"
   },
-  "ba1c09ea2ba2": {
-   "title": "Trump Mike Waltzt, az ENSZ-nél dolgozó nagykövetet nevezi ki az új Fehér Ház sajtótitkárának",
-   "summary": "Donald Trump elnök a közösségi médiában bejelentette, hogy Mike Waltz az Egyesült Nemzetek nagykövete január 1-jétől lesz az Egyesült Államok Fehér Háza következő sajtótitkára. Waltz korábban magas rangú nemzetbiztonsági tisztséget töltött be, majd egy érzékeny Signal-csatornát érintő incidens után távozott. Várhatóan Trump második elnöki ciklusának harmadik sajtótitkáraként kezdi meg a feladatot.",
-   "whyItMatters": null,
+  "ca24629555dc": {
+   "title": "Trump Mike Waltzt nevezi ki az új Fehér Ház sajtótitkárának",
+   "summary": "Donald Trump elnök Mike Waltzt, az Egyesült Államok jelenlegi ENSZ-nagykövetét nevezte ki a Fehér Ház új sajtótitkárának. Waltz, aki korábban nemzetbiztonsági tanácsadóként tevékenykedett, januárban veszi át a tisztséget. Kijelentette, hogy „harcos” lesz Trump elnök mellett.",
+   "whyItMatters": "A kinevezés arra az időpontra esik, amikor Trump egy demokrata ellenőrzése alá kerülő, közelgő Kongresszussal néz szembe, amely felkészül arra, hogy vizsgálatokat indítson kormányzata ellen.",
    "location": "Egyesült Államok"
   },
-  "63357302000c": {
-   "title": "26-an haltak meg alagút-tűzesetben Kínában, miután teherautó gyulladt ki",
-   "summary": "Egy teherautó tűzbe került Kína Fujian tartományában egy alagútban, ami tüzet okozott, amelybe járművek és emberek kerültek befogva. Az állami médiák szerint a balesetben 26 ember halt meg. Ezt követően egy teherautósofőrt letartóztattak.",
+  "653c26d17221": {
+   "title": "Az amerikai hadsereg lőcsapat által hajtja végre a Fort Hood-i lövöldöző, Nidal Hasan halálbüntetését",
+   "summary": "Nidal Hasan, az amerikai hadsereg egykori majora, aki 2009-ben Fort Hoodon elkövetett támadásában 13 embert ölt meg, szombaton lőcsapat által végezték ki Fort Hoodon, Texasban. Ez a kivégzés az első volt, amelyet az amerikai hadsereg 1961 óta hajtott végre, és az első lőcsapat általi kivégzés 1945 óta.",
+   "whyItMatters": "Az Egyesült Államok védelmi minisztere, Pete Hegseth a Fort Hood-i fegyveres támadóra kivégzést végrehajtó lőosztagos kivégzést „igazságszolgáltatásnak” nevezte.",
+   "location": "Egyesült Államok"
+  },
+  "3f6af1533e79": {
+   "title": "Izrael azt állítja, hogy megölte a Hamász katonai szárnyának vezetőjét egy Gázában elvégzett támadásban",
+   "summary": "Az izraeli hadsereg közölte, hogy éjszakai támadás során Gázában megölte Nafez Sabihot, a Hamász katonai szárnyának parancsnokát. Sabih egy rokona megerősítette az Al Jazeera-nak, hogy megölték, és temetési menetet tartanak.",
    "whyItMatters": null,
+   "location": "Gázai övezet"
+  },
+  "9481b7275509": {
+   "title": "Kínai alagútban történt teherautó-tűz 26 embert ölt meg",
+   "summary": "Egy nehéz teherautó pótkocsi tűzbe került Kína egy déli tartományában egy autópálya-alagútban. Az állami médiák szerint a tűz elzárt járműveket és embereket, ami 26 halálesethez vezetett.",
+   "whyItMatters": "Az eseményt 1999 óta feljegyzett leghalálosabb úttunél-tűzként jelentették.",
    "location": "Kína"
   },
-  "4906d6c93ec7": {
-   "title": "Repülőgép szór leveleket Havanna felett, ami kubai elítélést vált ki",
-   "summary": "Egy kis repülőgép pénteken Havanán felett repült, és hirdetőlapokat, valamint instant répapürécsomagokat dobtak le, amelyek a kubaiak „függetlenségét” sürgették. A műveletet egy kanadai pilóta, Steven Mylrea hajtotta végre, aki szárított marhahúst is tartalmazó ellátmányt dobott le. Kuba elnöke, Miguel Díaz-Canel az incidenset „nyilvánvaló kontrforradalmi provokációnak” és Kuba légtérének „szemérmetlen megsértésének” nevezte.",
-   "whyItMatters": "Az esemény a kubai kormányra Washingtonból érkező meglévő nyomás közepette történt.",
-   "location": "Kuba"
-  },
-  "fd8d00b725df": {
-   "title": "Nvidiá vezérigazgatója, Jensen Huang intenzív kihallgatásnak van kitéve Washingtonban",
-   "summary": "Az Nvidia vezérigazgatóját, Jensen Huangot órákon keresztül kihallgatták törvényhozók Washingtonban nyilvános és zárt kapuk mögötti meghallgatásokon. A kihallgatás olyan vádakra terjedt ki, amelyek a vállalat Kínával való kapcsolatait, a kémkedést és az fejlett MI-chipek csempészését érintették. Különösen az Nvidia elhalasztotta negyedéves jelentésének benyújtását egy folyamatban lévő igazgatósági vizsgálat közepette, amely Huangot és a lehetséges exportellenőrzési szabályszegéseket vizsgálja.",
-   "whyItMatters": "A meghallgatások és vizsgálatok az mesterséges intelligencia technológiájához és az amerikai kiviteli ellenőrzésekhez központi jelentőségű fejlett chipekre vonatkoznak.",
-   "location": "Egyesült Államok"
-  },
-  "d3514713a866": {
-   "title": "Öt ember halt meg robbanásban Oroszország sarovi nukleáris kutatólétesítményében",
-   "summary": "Öt ember halt meg egy balesetben, amely spontán robbanást és tüzet okozott egy oroszországi Sarovban található nukleáris kutatólétesítményen. A létesítmény nukleáris és hagyományos fegyvereket, valamint stratégiai rakétákhoz szükséges fejeket fejleszt. A hatóságok szerint a helyzet ellenőrzés alatt volt, és nem jelentett fenyegetést a lakosságra.",
-   "whyItMatters": null,
-   "location": "Oroszország"
-  },
-  "a3c1bc083acb": {
-   "title": "Egyesült Királyság és Franciaország elítéli Oroszországot egy állítólag kiszivárgott hívásleirat miatt",
-   "summary": "Egyesült Királyság és Franciaország szemrehányásokat intézett Oroszországhoz egy állítólag kiszivárgott, Andy Burnham miniszterelnök és Emmanuel Macron elnök közötti beszélgetés lejegyzése kapcsán. Mindkét kormány kijelentette, hogy a lejegyzés hamis, Franciaország pedig ideiglenesen haza idézte Párizsba orosz küldöttét. Egyesült Királyság és Franciaország tisztviselői Oroszország állításait „új mélypontnak” és „vad dezinformációnak” nevezték.",
-   "whyItMatters": "A vita a Kreml vádjaiból fakad a vezetők beszélgetésével kapcsolatban, ami diplomáciai lépésekre ad okot mind az Egyesült Királyságtól, mind Franciaországtól.",
-   "location": null
-  },
-  "647b43eb8c8d": {
-   "title": "ICE-ügynök lelövi egy férfit San Antonióban, Texasban",
-   "summary": "Az Egyesült Államok Immigrációs és Vámhatóságának (ICE) egy ügynöke pénteken lelőtte és megsebesítette egy férfit San Antonióban, Texasban. A férfi a törzsébe lőtték, és kritikus állapotban van a kórházban. A hatóságok közölték, hogy a incidens során két ICE-tiszt üldözte a férfit.",
-   "whyItMatters": "Az eseményt az Egyesült Államok szerte zajló sorozatos lőszersorozatok részeként említik, miközben a hatósági tisztviselők tömeges deportálási akciót folytatnak.",
-   "location": "Egyesült Államok"
+  "79f9342522bd": {
+   "title": "A gambiainok elnökválasztáson szavaznak, miközben a hivatalban lévő Barrow harmadik ciklusra törekszik",
+   "summary": "A gambiák szombaton elkezdtek szavazni egy elnökválasztáson; az aktuális elnök, Adama Barrow esélyes arra, hogy harmadik ciklusát nyerje meg. A választás a Gambia területén zajlott, amelynek 1,1 millió bejelentett szavazója van.",
+   "whyItMatters": "A választók aggodalmukat fejezték ki a magas életköltségek, az áramkimaradások, a kormányzati korrupció, a munkahelyhiány és a leállt demokratikus reformok miatt.",
+   "location": "Gambia"
   }
  }
 }

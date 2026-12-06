@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fi",
+ "date": "2026-12-06",
+ "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät sotilaallisia toimia ja poliittisia kehityskulkuja useilla alueilla, mukaan lukien Yhdysvaltojen lentokonetapaus Iranin lähellä ja jatkuvat poliittiset manööverit Israelissa. Lisäksi eri maissa tapahtuu kotimaisia tapahtumia, kuten vaalit Gambiassa sekä turvatoimet Pakistanissa ja Gazassa.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "Yhdysvaltain F-16-hävittäjä romahsi Iranin lähellä; lentäjä pelastettiin",
+   "summary": "Yhdysvaltain F-16-hävittäjä putosi Hormuzin salmen lähellä. Lentäjä pelastettiin, ja Yhdysvaltain presidentti Donald Trump ilmoitti, että lentäjän tila oli hyvä. Iranin puolustusvoimat väitti myöhemmin, että hävittäjä ammuttiin virheellisesti alas toisella Yhdysvaltain F-16:lla.",
+   "whyItMatters": "Tapahtuma sattui Yhdysvaltojen ja Iranin välisen matalan intensiteetin konfliktin aikana.",
+   "location": "Hormuzin salmi"
+  },
+  "e9be868ca21e": {
+   "title": "Hezbollah lupaa rajattomia mielenosoituksia Libanonin hallitusta vastaan",
+   "summary": "Hezbollahin johtaja Naim Qassem ilmoitti poliittisesta protesti- ja kansalaiskäyttäytymiskampanjasta Libanonin hallitusta vastaan. Toimet tulevat päivien kestäneiden yhteenottojen jälkeen Beirutissa, joissa olivat mukana Hezbollahia tukeneet mielenosoitukset ja turvajoukot. Tällä viikolla yhteenotoissa on loukkaantunut yli 80 libanonia sotilasta ja turvahenkilöä.",
+   "whyItMatters": "Mielenosoitukset johtuvat riidasta hallituksen pyrkimyksistä irrottaa aseista Iranin tukema militsia.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "militantit tappavat kahdeksan panttivankia hyökkäyksessä Pakistanin kaivosprojektiin",
+   "summary": "militantit hyökkäsivät kuparin- ja kultakaivosleiriin Pakistanin Balochistanin maakunnassa ja ottivat noin kaksikymmentäkaksi ihmistä panttivangiksi. Kahdeksan ihmistä kuoli, mukaan lukien kolme ulkomaalaista: yksi australialainen ja kaksi eteläafrikkalaista. Turvavoimat tappoivat seitsemän aseellista miehistä pelastusoperaation aikana.",
+   "whyItMatters": null,
+   "location": "Pakistan"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkotilla on määräaika hallituksen muodostamiseen Israellissa",
+   "summary": "Gadi Eisenkot, pääministeri Benjamin Netanyahun kilpailija, yrittää muodostaa uutta hallitusta Israeliin. Ultraortodoksiset johtajat ovat tapaaneet Eisenkotin koalitioproposition osalta, sillä hänellä on määräaika ilmoittaa edistymisestään.",
+   "whyItMatters": "Näiden neuvottelujen lopputulos voisi johtaa Netanyahun ajan päättymiseen.",
+   "location": "Israel"
+  },
+  "ca24629555dc": {
+   "title": "Trump nimittää Mike Waltzin uudeksi Valkoisen talon lehdistösihteeriksi",
+   "summary": "Presidentti Donald Trump on nimittänyt Yhdysvaltojen nykyisen YK-suurlähettilään Mike Waltzin Valkoisen talon uudeksi lehdistösihteeriksi. Waltz, joka on aiemmin toiminut kansallisen turvallisuuden neuvonantajana, tulee ottamaan tehtävän haltuunsa tammikuussa. Hän ilmoitti olevansa presidentti Trumpin \"taistelija\".",
+   "whyItMatters": "Nimitys tulee ajankohtana, jolloin Trump kohtaa tulossa olevan demokraattien hallitseman kongressin, joka valmistautuu aloittamaan tutkinnat hänen hallintoaan vastaan.",
+   "location": "Yhdysvallat"
+  },
+  "653c26d17221": {
+   "title": "Yhdysvaltain armeija teloittaa Fort Hoodin ampujan Nidal Hasanin kuolemantuomion täytäntöönpanoryhmällä",
+   "summary": "Nidal Hasan, entinen Yhdysvaltain armeijan majuri, joka tappoi 13 ihmistä vuoden 2009 iskussa Fort Hoodissa, teloitettiin lauantaina ammuskeluryhmällä Fort Hoodissa Teksasissa. Tämä teloitus oli ensimmäinen Yhdysvaltain armeijan suorittama teloitus vuodesta 1961 lähtien ja ensimmäinen ammuskeluryhmän suorittama teloitus vuodesta 1945 lähtien.",
+   "whyItMatters": "Yhdysvaltain puolustusministeri Pete Hegseth kutsui Fort Hoodin aseellisen miehen kuolemantuomion teloituksen kuolemanrangaistuskomppanialla \"oikeudenmukaisuudeksi\".",
+   "location": "Yhdysvallat"
+  },
+  "3f6af1533e79": {
+   "title": "Israel väittää tappaneensa Hamasin sotilasosaston johtajan Gazassa tapahtuneessa iskussa",
+   "summary": "Israelin sotilasvoimat ilmoitti tappaneensa Hamasin sotilaallisen siiven komentajan Nafez Sabihin yön yli kestäneessä iskussa Gazassa. Sabihin sukulainen vahvisti Al Jazeeralle, että tämä oli tapettu ja että hautajaisjoukko kulkisi.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Trukin tulipalo kiinalaisessa tunnelissa tappoi 26 ihmistä",
+   "summary": "Raskaan käytön puolipuskuritrukki syttyi tuleen moottoritietunnelissa Kiinan eteläisessä maakunnassa. Valtionmediat raportoivat, että tulipalo sai ajoneuvot ja ihmiset loukkuun, minkä seurauksena 26 ihmistä kuoli.",
+   "whyItMatters": "Tapaus ilmoitettiin vuodesta 1999 lähtien tallennetuksi kuolemansaannokkaimmaksi tie tunnelin tulipaloksi.",
+   "location": "Kiina"
+  },
+  "79f9342522bd": {
+   "title": "Gambiaan asuvat äänestävät presidentinvaaleissa, kun nykyinen presidentti Barrow hakee kolmatta kauttaan",
+   "summary": "Gambialaiset aloittivat lauantaina äänestämisen presidentinvaaleissa, ja nykyinen presidentti Adama Barrow on suosikki kolmatta kauttaan voittaakseen. Vaalit pidettiin Gambiassa, jossa on 1,1 miljoonaa rekisteröityä äänestäjää.",
+   "whyItMatters": "Äänestäjät ovat ilmaisseet huolta korkeasta elinkustannustasosta, sähkökatkoista, hallinnon korruptiosta, työpaikkojen puutteesta ja pysähtyneistä demokraattisista uudistuksista.",
+   "location": "Gambia"
+  },
+  "ef806db65cc2": {
+   "title": "Yhdistyneen kuningaskunnan salaispalvelun johtaja arvioi yli 600 000 venäläissotilasta kuolleiksi Ukrainassa",
+   "summary": "Yhdistyneen kuningaskunnan ulkomaista tiedustelua hoitavan viraston johtaja ilmoitti, että lähes viisi vuotta sitten alkaneesta laajamittaisesta hyökkäyksestä lähtien yli 600 000 venäläistä sotilasta on kuollut Ukrainassa. Viraston johtajan mukaan tämä luku on osa yli 1,6 miljoonaa Ukrainassa Venäjän kärsimää tappiota. Uusi arvio on noin 100 000 yli Yhdistyneen kuningaskunnan aiemman arvion.",
+   "whyItMatters": "Lähde ilmoitti myös, että kustannuksia koetaan koko Venäjällä, mukaan lukien maanlaajuiset polttoainepulat ja paisuva budjettialijäämä.",
+   "location": "Ukraina"
+  }
+ }
+}

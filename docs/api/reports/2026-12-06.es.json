@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-06",
+ "overview": "Los acontecimientos globales de hoy incluyen acciones militares y avances políticos en varias regiones, como un incidente con un avión estadounidense cerca de Irán y las continuas maniobras políticas en Israel. Además, diversas naciones están viviendo acontecimientos internos, como elecciones en Gambia y operaciones de seguridad en Pakistán y Gaza.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "Avión de combate estadounidense F-16 se estrella cerca de Irán; piloto rescatado",
+   "summary": "Un avión de combate estadounidense F-16 se estrelló cerca del Estrecho de Ormuz. El piloto fue rescatado, y el presidente de Estados Unidos, Donald Trump, declaró que el piloto se encontraba en buen estado. Posteriormente, los militares iraníes afirmaron que el avión había sido derribado por error por otro F-16 estadounidense.",
+   "whyItMatters": "El incidente ocurrió en medio de un conflicto de baja intensidad entre Estados Unidos e Irán.",
+   "location": "Estrecho de Ormuz"
+  },
+  "e9be868ca21e": {
+   "title": "Hezbolá promete protestas indefinidas contra el Gobierno libanés",
+   "summary": "El líder de Hezbolá, Naim Qassem, anunció una campaña política de protestas y acción civil contra el Gobierno libanés. Las acciones se producen tras días de enfrentamientos en Beirut entre manifestaciones pro-Hezbolá y fuerzas de seguridad. Más de 80 soldados y agentes de seguridad libaneses han resultado heridos en los enfrentamientos de esta semana.",
+   "whyItMatters": "Las protestas surgen de una disputa por los esfuerzos del gobierno para desarmar a la milicia respaldada por Irán.",
+   "location": "Líbano"
+  },
+  "291ee43594c2": {
+   "title": "Militantes matan a ocho rehenes en ataque contra proyecto minero en Pakistán",
+   "summary": "Militantes atacaron un campamento minero de cobre y oro en la provincia paquistaní de Baluchistán, tomando como rehenes a unas dos docenas de personas. Ocho personas murieron, entre ellas tres nacionales extranjeros: un australiano y dos sudafricanos. Las fuerzas de seguridad mataron a siete hombres armados durante la operación de rescate.",
+   "whyItMatters": null,
+   "location": "Pakistán"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkot se enfrenta al plazo para formar gobierno en Israel",
+   "summary": "Gadi Eisenkot, rival del primer ministro Benjamin Netanyahu, intenta formar un nuevo gobierno en Israel. Los líderes ultraortodoxos se han reunido con Eisenkot para tratar una propuesta de coalición, ya que se enfrenta a un plazo para anunciar sus avances.",
+   "whyItMatters": "El resultado de estas negociaciones podría conducir al fin de la era Netanyahu.",
+   "location": "Israel"
+  },
+  "ca24629555dc": {
+   "title": "Trump nombra a Mike Waltz nuevo secretario de Prensa de la Casa Blanca",
+   "summary": "El presidente Donald Trump ha nombrado a Mike Waltz, actual embajador de Estados Unidos ante la ONU, nuevo secretario de Prensa de la Casa Blanca. Waltz, que anteriormente ocupó el cargo de asesor de seguridad nacional, asumirá el puesto en enero. Ha declarado que será un \"luchador\" del presidente Trump.",
+   "whyItMatters": "La cita se produce mientras Trump se enfrenta a un Congreso que entrará en funciones bajo control demócrata y que se prepara para iniciar investigaciones sobre su administración.",
+   "location": "Estados Unidos"
+  },
+  "653c26d17221": {
+   "title": "Ejército de EE. UU. ejecuta por pelotón de fusilamiento a Nidal Hasan, autor del tiroteo de Fort Hood",
+   "summary": "Nidal Hasan, un antiguo mayor del Ejército de EE. UU. que mató a 13 personas en un ataque de 2009 en Fort Hood, fue ejecutado por un pelotón de fusilamiento el sábado en Fort Hood, Texas. Esta ejecución fue la primera llevada a cabo por las fuerzas armadas estadounidenses desde 1961 y la primera mediante un pelotón de fusilamiento desde 1945.",
+   "whyItMatters": "El secretario de Defensa de EE. UU., Pete Hegseth, calificó como \"justicia\" la ejecución por pelotón de fusilamiento del atacante de Fort Hood.",
+   "location": "Estados Unidos"
+  },
+  "3f6af1533e79": {
+   "title": "Israel afirma haber matado al jefe del ala militar de Hamás en un ataque en Gaza",
+   "summary": "El ejército israelí afirmó que mató a Nafez Sabih, el comandante del ala militar de Hamás, durante un ataque nocturno en Gaza. Un pariente de Sabih confirmó a Al Jazeera que había sido asesinado y que se celebraría una procesión fúnebre.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Incendio en camión en túnel chino mata a 26 personas",
+   "summary": "Un semirremolque pesado se incendió en el interior de un túnel de autopista en una provincia del sur de China. Los medios estatales informaron de que el incendio atrapó vehículos y personas, lo que provocó 26 muertes.",
+   "whyItMatters": "El incidente fue registrado como el incendio en túnel vial más mortífero documentado desde 1999.",
+   "location": "China"
+  },
+  "79f9342522bd": {
+   "title": "Gambianos votan en elecciones presidenciales mientras el mandatario en funciones, Barrow, busca un tercer mandato",
+   "summary": "Los gambianos comenzaron a votar el sábado en unas elecciones presidenciales, con el actual presidente, Adama Barrow, como favorito para ganar un tercer mandato. La elección se celebró en Gambia, que cuenta con 1,1 millones de votantes inscritos.",
+   "whyItMatters": "Los votantes han expresado preocupación por el alto costo de la vida, los cortes de electricidad, la corrupción gubernamental, la falta de empleo y las reformas democráticas estancadas.",
+   "location": "Gambia"
+  },
+  "ef806db65cc2": {
+   "title": "Jefe de la agencia de espionaje del Reino Unido estima que más de 600.000 tropas rusas han muerto en Ucrania",
+   "summary": "El jefe de la agencia de inteligencia exterior del Reino Unido declaró que más de 600.000 tropas rusas han muerto en Ucrania desde que comenzó la invasión a gran escala hace casi cinco años. Esta cifra forma parte de las más de 1,6 millones de bajas que Rusia ha sufrido en Ucrania, según el jefe de la agencia. La nueva estimación es aproximadamente 100.000 superior a la estimación anterior del Reino Unido.",
+   "whyItMatters": "La fuente también señaló que los costos se están sintiendo en toda Rusia, incluidas las escaseces de combustible a nivel nacional y un déficit presupuestario en aumento.",
+   "location": "Ucrania"
+  }
+ }
+}

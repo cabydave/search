@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2026-12-06",
+ "overview": "A mai globális események között katonai műveletek és politikai fejlemények szerepelnek több régióban, beleértve az Irán közelében történt amerikai repülőgép-esetet és a folyamatban lévő politikai manőverezést Izraelben. Emellett különböző országokban hazai események zajlanak, például választások Gambiaiban, valamint biztonsági műveletek Pakisztánban és Gázában.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "USA-i F-16 repülőgép lezuhant Irán közelében; a pilótát megmentették",
+   "summary": "Egy amerikai F-16 harci repülőgép lezuhant a Hormuzi-szoros közelében. A pilótát megmentették, és az Egyesült Államok elnöke, Donald Trump azt nyilatkozta, hogy a pilóta jó állapotban van. Irán hadserege később azt állította, hogy a repülőgépet tévedésből egy másik amerikai F-16 lőtte le.",
+   "whyItMatters": "A incidens az Egyesült Államok és Irán közötti alacsony intenzitású konfliktus közepette történt.",
+   "location": "Hormuz-szoros"
+  },
+  "e9be868ca21e": {
+   "title": "A Hezbollah határozatlan ideig tartó tiltakozásokra fogadkozik a libanoni kormány ellen",
+   "summary": "A Hezbollah vezetője, Naim Qassem politikai tiltakozási és polgári akciós kampányt jelentett be a libanoni kormány ellen. Az intézkedések a bejrúti, napokig tartó összecsapások után jönnek, amelyekben Hezbollah-támogató tüntetések és biztonsági erők vettek részt. Ezen a héten az összecsapásokban több mint 80 libanoni katonát és biztonsági személyzet tagot sérültek meg.",
+   "whyItMatters": "A tiltakozások az iráni támogatású milíciát fegyvermentesíteni kívánó kormányzati erőfeszítésekkel kapcsolatos vita miatt merültek fel.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "Fegyveresek nyolc oltalmazottat ölnek meg Pakisztán bányaprojektja elleni támadásban",
+   "summary": "Fegyveresek támadtak egy réz- és aranybányászati táborra Pakisztán Balucsistán tartományában, és mintegy két tucat embert vettek órizetbe. Nyolcan haltak meg, köztük három külföldi állampolgár: egy ausztrál és két dél-afrikai. A biztonsági erők hét fegyverest öltek meg a mentési művelet során.",
+   "whyItMatters": null,
+   "location": "Pakisztán"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkotnak határidő áll előtte Izrael kormányának felállítására",
+   "summary": "Gadi Eisenkot, Benjamin Netanjahu miniszterelnök riválisa új kormányt próbál létrehozni Izraelben. Az ultraortodox vezetők találkoztak Eisenkottal egy koalíciós javaslat ügyében, mivel az elért előrehaladásáról való bejelentésére határidő áll előtte.",
+   "whyItMatters": "Ezek a tárgyalások eredménye a Netanjahu-korszak végét idézheti elő.",
+   "location": "Izrael"
+  },
+  "ca24629555dc": {
+   "title": "Trump Mike Waltzt nevezi ki az új Fehér Ház sajtótitkárának",
+   "summary": "Donald Trump elnök Mike Waltzt, az Egyesült Államok jelenlegi ENSZ-nagykövetét nevezte ki a Fehér Ház új sajtótitkárának. Waltz, aki korábban nemzetbiztonsági tanácsadóként tevékenykedett, januárban veszi át a tisztséget. Kijelentette, hogy „harcos” lesz Trump elnök mellett.",
+   "whyItMatters": "A kinevezés arra az időpontra esik, amikor Trump egy demokrata ellenőrzése alá kerülő, közelgő Kongresszussal néz szembe, amely felkészül arra, hogy vizsgálatokat indítson kormányzata ellen.",
+   "location": "Egyesült Államok"
+  },
+  "653c26d17221": {
+   "title": "Az amerikai hadsereg lőcsapat által hajtja végre a Fort Hood-i lövöldöző, Nidal Hasan halálbüntetését",
+   "summary": "Nidal Hasan, az amerikai hadsereg egykori majora, aki 2009-ben Fort Hoodon elkövetett támadásában 13 embert ölt meg, szombaton lőcsapat által végezték ki Fort Hoodon, Texasban. Ez a kivégzés az első volt, amelyet az amerikai hadsereg 1961 óta hajtott végre, és az első lőcsapat általi kivégzés 1945 óta.",
+   "whyItMatters": "Az Egyesült Államok védelmi minisztere, Pete Hegseth a Fort Hood-i fegyveres támadóra kivégzést végrehajtó lőosztagos kivégzést „igazságszolgáltatásnak” nevezte.",
+   "location": "Egyesült Államok"
+  },
+  "3f6af1533e79": {
+   "title": "Izrael azt állítja, hogy megölte a Hamász katonai szárnyának vezetőjét egy Gázában elvégzett támadásban",
+   "summary": "Az izraeli hadsereg közölte, hogy éjszakai támadás során Gázában megölte Nafez Sabihot, a Hamász katonai szárnyának parancsnokát. Sabih egy rokona megerősítette az Al Jazeera-nak, hogy megölték, és temetési menetet tartanak.",
+   "whyItMatters": null,
+   "location": "Gázai övezet"
+  },
+  "9481b7275509": {
+   "title": "Kínai alagútban történt teherautó-tűz 26 embert ölt meg",
+   "summary": "Egy nehéz teherautó pótkocsi tűzbe került Kína egy déli tartományában egy autópálya-alagútban. Az állami médiák szerint a tűz elzárt járműveket és embereket, ami 26 halálesethez vezetett.",
+   "whyItMatters": "Az eseményt 1999 óta feljegyzett leghalálosabb úttunél-tűzként jelentették.",
+   "location": "Kína"
+  },
+  "79f9342522bd": {
+   "title": "A gambiainok elnökválasztáson szavaznak, miközben a hivatalban lévő Barrow harmadik ciklusra törekszik",
+   "summary": "A gambiák szombaton elkezdtek szavazni egy elnökválasztáson; az aktuális elnök, Adama Barrow esélyes arra, hogy harmadik ciklusát nyerje meg. A választás a Gambia területén zajlott, amelynek 1,1 millió bejelentett szavazója van.",
+   "whyItMatters": "A választók aggodalmukat fejezték ki a magas életköltségek, az áramkimaradások, a kormányzati korrupció, a munkahelyhiány és a leállt demokratikus reformok miatt.",
+   "location": "Gambia"
+  }
+ }
+}

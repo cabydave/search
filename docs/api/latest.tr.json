@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-05",
- "overview": "Bugünkü küresel olaylar arasında askeri hadiseler, siyasi gelişmeler ve uluslararası gerilimler yer alıyor. Raporlar, Hürmüz Boğazı yakınlarında bir ABD F-16 pilotunun kurtarılmasını, Pakistan'da militan saldırılarını ve Küba ile Amerika Birleşik Devletleri'ndeki siyasi eylemleri ayrıntılı olarak aktarıyor.",
+ "date": "2026-12-06",
+ "overview": "Bugünkü küresel olaylar, İran yakınlarında meydana gelen bir ABD jeti olayı ve İsrail'de süregelen siyasi manevralar da dahil olmak üzere birkaç bölgedeki askeri harekâtları ve siyasi gelişmeleri kapsıyor. Ayrıca çeşitli ülkelerde Gambiya'daki seçimler ile Pakistan ve Gazze'deki güvenlik operasyonları gibi iç olaylar yaşanıyor.",
  "events": {
-  "00fdb78f9b0e": {
-   "title": "Hürmüz Boğazı yakınlarında jet kazasının ardından ABD'li F-16 pilotu kurtarıldı",
-   "summary": "Bir ABD F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü ve Başkan Donald Trump, pilotun kurtarıldığını ve iyi durumda olduğunu açıkladı. Kaza Umman kıyıları yakınlarında meydana geldi. Olayın kesin nedeni hâlâ belirsiz olup, raporlar mekanik arızalar veya düşürülme ihtimallerini öne sürüyor.",
-   "whyItMatters": "Olay, ABD ile İran arasında süregelen askeri faaliyetler sırasında meydana geldi.",
+  "0ae8fdc96574": {
+   "title": "ABD'ye Ait F-16 Jeti İran Yakınlarında Düştü; Pilot Kurtarıldı",
+   "summary": "Bir ABD F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü. Pilot kurtarıldı ve ABD Başkanı Donald Trump, pilotun iyi durumda olduğunu açıkladı. İran ordusu daha sonra uçağın yanlışlıkla başka bir ABD F-16'sı tarafından vurularak düşürüldüğünü iddia etti.",
+   "whyItMatters": "Olay, ABD ile İran arasındaki düşük yoğunluklu bir çatışma sırasında meydana geldi.",
    "location": "Hürmüz Boğazı"
   },
-  "3487375d902a": {
-   "title": "Aşırılıkçılar Pakistan'daki Madencilik Kampında Rehin Alıyor",
-   "summary": "Askeri unsurlar, Pakistan'ın Belucistan eyaletindeki Reko Diq bakır ve altın projesindeki bir madencilik kampına saldırarak bir grup insanı rehin aldı. Haberlere göre en az iki Avustralyalı ve iki Güney Afrikalı da dahil olmak üzere yaklaşık 30 kişi rehin alındı. Pakistan hükümetinin üst düzey bir yetkilisi, dört sivilin, bir güvenlik gücü mensubunun ve üç militanın öldürüldüğünü bildirdi.",
-   "whyItMatters": "Saldırı, İslamabad'ın yabancı yatırım çekme çabalarını etkileyebilir.",
+  "e9be868ca21e": {
+   "title": "Hizbullah, Lübnan Hükümetine Karşı Sınırsız Sürecek Protestolar Yapacağına Söz Verdi",
+   "summary": "Hizbullah lideri Naim Kasım, Lübnan hükümetine karşı protesto ve sivil eylemlerden oluşan bir siyasi kampanya başlattığını duyurdu. Bu eylemler, Beyrut'ta Hizbullah yanlısı gösteriler ile güvenlik güçlerinin yer aldığı günlerce süren çatışmaların ardından geliyor. Bu haftaki çatışmalarda 80'den fazla Lübnan askeri ve güvenlik görevlisi yaralandı.",
+   "whyItMatters": "Protestolar, hükümetin İran destekli milis güçlerini silahsızlandırma çabaları üzerine yaşanan anlaşmazlıktan kaynaklanıyor.",
+   "location": "Lübnan"
+  },
+  "291ee43594c2": {
+   "title": "Aşırılıkçılar, Pakistan Madencilik Projesine Yönelik Saldırıda Sekiz Rehineyi Öldürdü",
+   "summary": "Militanlar, Pakistan'ın Belucistan eyaletindeki bir bakır ve altın madenciliği kampına saldırarak yaklaşık yirmi dört kişiyi rehin aldı. Üç yabancı uyruklu da dahil olmak üzere sekiz kişi öldürüldü: bir Avustralyalı ve iki Güney Afrikalı. Güvenlik güçleri, kurtarma operasyonu sırasında yedi silahlı saldırganı öldürdü.",
+   "whyItMatters": null,
    "location": "Pakistan"
   },
-  "12d84365a77c": {
-   "title": "Gambiya Seçmenleri, Barrow'un Üçüncü Dönemi İçin Cumhurbaşkanlığı Seçiminde Mermer Sistemini Kullanıyor",
-   "summary": "Gambiyalılar, görevdeki Cumhurbaşkanı Adama Barrow için üçüncü bir dönem belirlemek üzere Cumartesi günü yapılan cumhurbaşkanlığı seçiminde oy kullandı. Anketler, işsizlik, artan fiyatlar ve istikrarsız elektrik arzına ilişkin seçmen endişelerine rağmen Barrow'un kazanma konusunda avantajlı olduğunu gösteriyor. Seçimde ülkenin mermer ve davul tabanlı oy verme sistemi kullanıldı.",
-   "whyItMatters": "Seçim, bir diktatörlüğe son veren liderin mirasını sınar ve görev süresi sınırlamalarına ilişkin tartışmaları içerir.",
-   "location": "Gambiya"
+  "f112e544766e": {
+   "title": "Gadi Eisenkot, İsrail'de Hükümet Kurmak İçin Son Tarihle Karşı Karşıya",
+   "summary": "Başbakan Binyamin Netanyahu'nun rakibi Gadi Eisenkot, İsrail'de yeni bir hükümet kurmaya çalışıyor. Aşırı Ortodoks liderler, Eisenkot'un ilerlemesini açıklaması için verilen süreyle karşı karşıya olması nedeniyle onunla koalisyon teklifi konusunda bir araya geldi.",
+   "whyItMatters": "Bu müzakerelerin sonucu, Netanyahu döneminin sona ermesine yol açabilir.",
+   "location": "İsrail"
   },
-  "ba1c09ea2ba2": {
-   "title": "Trump, BM Büyükelçisi Mike Waltz'ı Yeni Beyaz Saray Basın Sözcüsü olarak Atadı",
-   "summary": "Başkan Donald Trump, sosyal medyada Birleşmiş Milletler Büyükelçisi Mike Waltz'ın 1 Ocak'tan itibaren bir sonraki Beyaz Saray basın sekreteri olarak görev yapacağını duyurdu. Waltz daha önce hassas bir Signal sohbetini içeren bir olayın ardından ayrılmadan önce üst düzey bir ulusal güvenlik görevinde bulunmuştu. Trump'ın ikinci döneminde üçüncü basın sekreteri olarak bu göreve başlaması bekleniyor.",
-   "whyItMatters": null,
+  "ca24629555dc": {
+   "title": "Trump, Mike Waltz'ı Yeni Beyaz Saray Basın Sözcüsü olarak Atadı",
+   "summary": "Başkan Donald Trump, Birleşmiş Milletler'deki mevcut ABD Büyükelçisi Mike Waltz'ı yeni Beyaz Saray basın sekreteri olarak atadı. Daha önce ulusal güvenlik danışmanı olarak görev yapan Waltz, Ocak ayında bu göreve geçecek. Başkan Trump için bir 'savaşçı' olacağını belirtti.",
+   "whyItMatters": "Bu atama, Trump'ın yönetimine ilişkin soruşturmalar başlatmaya hazırlanan, Demokratların kontrolündeki yeni Kongre ile karşı karşıya kalması sırasında geliyor.",
    "location": "Amerika Birleşik Devletleri"
   },
-  "63357302000c": {
-   "title": "Çin'de Kamyonun Ateş Almasının Ardından Tünel Yangınında 26 Kişi Öldü",
-   "summary": "Çin'in Fujian eyaletinde bir tünelin içinde bir kamyon alev aldı; bu da araçları ve insanları mahsur bırakan bir yangına yol açtı. Devlet medyası, olayda 26 kişinin hayatını kaybettiğini bildirdi. Ardından bir kamyon şoförü tutuklandı.",
+  "653c26d17221": {
+   "title": "ABD Ordusu, Fort Hood saldırganı Nidal Hasan'ı idam mangasıyla infaz etti",
+   "summary": "2009'da Fort Hood'da düzenlenen saldırıda 13 kişiyi öldüren eski ABD Ordusu binbaşı Nidal Hasan, Cumartesi günü Teksas'taki Fort Hood'da idam mangası tarafından infaz edildi. Bu infaz, 1961'den bu yana ABD ordusunun gerçekleştirdiği ilk infaz ve 1945'ten bu yana bir idam mangası tarafından yapılan ilk infazdı.",
+   "whyItMatters": "ABD Savunma Bakanı Pete Hegseth, Fort Hood saldırganının idam mangasıyla infaz edilmesini \"adalet\" olarak nitelendirdi.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "3f6af1533e79": {
+   "title": "İsrail, Gazze'deki saldırıda Hamas'ın askeri kanadının başının öldürüldüğünü iddia ediyor",
+   "summary": "İsrail ordusu, Gazze'de gece gerçekleştirilen bir saldırıda Hamas'ın askeri kanadının komutanı Nafez Sabih'i öldürdüğünü açıkladı. Sabih'in bir akrabası Al Jazeera'ya onun öldürüldüğünü ve cenaze töreni düzenleneceğini doğruladı.",
    "whyItMatters": null,
+   "location": "Gazze"
+  },
+  "9481b7275509": {
+   "title": "Çin Tünelinde Kamyon Yangını 26 Kişinin Ölümüne Neden Oldu",
+   "summary": "Çin'in güneyindeki bir eyalette otoyol tünelinin içinde ağır hizmet tipi yarı römorklu kamyon alev aldı. Devlet medyası, yangının araçları ve insanları mahsur bıraktığını ve 26 kişinin hayatını kaybettiğini bildirdi.",
+   "whyItMatters": "Olay, 1999'dan bu yana kaydedilen en ölümcül yol tüneli yangını olarak bildirildi.",
    "location": "Çin"
   },
-  "4906d6c93ec7": {
-   "title": "Uçak Havana Üzerinde El Ilanları Düşürdü, Küba'dan Kınama Geldi",
-   "summary": "Cuma günü küçük bir uçak Havana üzerinden uçarak Kübalıların \"bağımsızlığını\" talep eden bildiriler ve hazır patates püresi paketleri bıraktı. Eylemi, sığır eti kurusu gibi erzaklar da bırakan Kanadalı pilot Steven Mylrea gerçekleştirdi. Küba Devlet Başkanı Miguel Diaz-Canel olayı \"açık bir karşı-devrimci provokasyon\" ve Küba hava sahasının \"açık bir ihlali\" olarak kınadı.",
-   "whyItMatters": "Olay, Washington'dan Küba hükümeti üzerinde var olan baskı ortamında meydana geldi.",
-   "location": "Küba"
+  "79f9342522bd": {
+   "title": "Gambiyalılar, Görevdeki Cumhurbaşkanı Barrow Üçüncü Dönem İçin Çalışırken Cumhurbaşkanlığı Seçiminde Oy Kullanıyor",
+   "summary": "Gambiyalılar Cumartesi günü bir cumhurbaşkanlığı seçiminde oy vermeye başladı; görevdeki Adama Barrow'un üçüncü dönemi kazanması bekleniyor. Seçim, 1,1 milyon kayıtlı seçmeni bulunan Gambiya'da gerçekleşti.",
+   "whyItMatters": "Seçmenler, yüksek yaşam maliyeti, elektrik kesintileri, hükümet yolsuzluğu, işsizlik ve tıkanmış demokratik reformlar konusunda endişelerini dile getirdi.",
+   "location": "Gambiya"
   },
-  "fd8d00b725df": {
-   "title": "Nvidia CEO'su Jensen Huang, Washington'da yoğun sorularla karşı karşıya",
-   "summary": "Nvidia CEO'su Jensen Huang, Washington'da halka açık ve kapalı oturumlarda milletvekilleri tarafından saatlerce sorgulandı. Sorgulama, şirketin Çin ile bağlantılarına, casusluğa ve gelişmiş yapay zeka çiplerinin kaçakçılığına ilişkin iddiaları kapsadı. Ayrıca Nvidia, Huang ve olası ihracat kontrolü ihlallerine ilişkin devam eden yönetim kurulu soruşturması sırasında çeyreklik bildirimini erteledi.",
-   "whyItMatters": "Dinlemeler ve soruşturmalar, yapay zeka teknolojisinin ve ABD ihracat kontrollerinin merkezinde yer alan gelişmiş çiplerle ilgilidir.",
-   "location": "Amerika Birleşik Devletleri"
-  },
-  "d3514713a866": {
-   "title": "Sarov'daki Rus Nükleer Araştırma Tesisi'nde Meydana Gelen Patlamada Beş Kişi Öldü",
-   "summary": "Rusya'nın Sarov kentindeki bir nükleer araştırma tesisinde meydana gelen ve kendiliğinden patlama ile yangını içeren bir kazada beş kişi hayatını kaybetti. Tesis, stratejik füzeler için nükleer ve konvansiyonel silahlar ile savaş başlıkları geliştiriyor. Yetkililer, durumun kontrol altında olduğunu ve halk için herhangi bir tehdit oluşturmadığını belirtti.",
-   "whyItMatters": null,
-   "location": "Rusya"
-  },
-  "a3c1bc083acb": {
-   "title": "Birleşik Krallık ve Fransa, sızdırıldığı iddia edilen görüşme transkripti nedeniyle Rusya'yı kınıyor",
-   "summary": "Birleşik Krallık ve Fransa, Başbakan Andy Burnham ile Cumhurbaşkanı Emmanuel Macron arasındaki sözde sızdırılan bir görüşme tutanağı nedeniyle Rusya'ya kınama mesajları gönderdi. Her iki hükümet de tutanağın sahte olduğunu açıkladı; Fransa ise Paris'teki Rus temsilcisini çağırdı. Rusya'nın iddiaları, Birleşik Krallık ve Fransız yetkilileri tarafından 'yeni bir dip nokta' ve 'kaba dezenformasyon' olarak nitelendirildi.",
-   "whyItMatters": "Anlaşmazlık, Kremlin'in liderlerin görüşmesine ilişkin suçlamalarını içermekte olup bu durum hem Birleşik Krallık hem de Fransa tarafından diplomatik adımlara yol açmaktadır.",
-   "location": null
-  },
-  "647b43eb8c8d": {
-   "title": "ICE Ajanı Teksas'ın San Antonio kentinde bir adamı vurdu",
-   "summary": "ABD Göçmenlik ve Gümrük Denetimi (ICE) ajanı, Cuma günü Teksas'ın San Antonio kentinde bir adamı vurarak yaraladı. Adam gövdesinden vuruldu ve hastanede kritik durumda. Yetkililer, olay sırasında iki ICE görevlisinin adamı takip ettiğini belirtti.",
-   "whyItMatters": "Olay, görevlilerin toplu sınır dışı etme operasyonu yürüttüğü bir dönemde ABD genelinde yaşanan bir dizi silahlı saldırının parçası olarak gösteriliyor.",
-   "location": "Amerika Birleşik Devletleri"
+  "ef806db65cc2": {
+   "title": "İngiltere İstihbarat Ajansı Başkanı, Ukrayna'da 600.000'den Fazla Rus Askerinin Öldürüldüğünü Tahmin Ediyor",
+   "summary": "Birleşik Krallık'ın dış istihbarat teşkilatının başkanı, neredeyse beş yıl önce başlayan tam kapsamlı işgalden bu yana Ukrayna'da 600.000'den fazla Rus askerinin öldürüldüğünü açıkladı. Teşkilat başkanına göre bu rakam, Rusya'nın Ukrayna'da uğradığı 1,6 milyondan fazla kaybın bir parçası. Yeni tahmin, Birleşik Krallık'ın önceki tahmininden yaklaşık 100.000 daha yüksek.",
+   "whyItMatters": "Kaynak ayrıca maliyetlerin Rusya genelinde hissedildiğini, bunlara ülke çapında yakıt kıtlığı ve şişen bütçe açığının da dahil olduğunu belirtti.",
+   "location": "Ukrayna"
   }
  }
 }

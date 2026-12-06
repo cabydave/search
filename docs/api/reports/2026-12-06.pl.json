@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "pl",
+ "date": "2026-12-06",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują działania wojskowe i rozwój sytuacji politycznej w kilku regionach, w tym incydent z amerykańskim odrzutowcem w pobliżu Iranu oraz trwające manewry polityczne w Izraelu. Ponadto różne państwa doświadczają wydarzeń krajowych, takich jak wybory w Gambii oraz operacje bezpieczeństwa w Pakistanie i Gazie.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "Amerykański odrzutowiec F-16 rozbił się w pobliżu Iranu; pilot uratowany",
+   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz. Pilot został uratowany, a prezydent USA Donald Trump oświadczył, że pilot jest w dobrym stanie. Później irańskie wojsko twierdziło, że samolot został błędnie zestrzelony przez inny amerykański F-16.",
+   "whyItMatters": "Do incydentu doszło w trakcie niskiego poziomu konfliktu między USA a Iranem.",
+   "location": "Cieśnina Ormuzska"
+  },
+  "e9be868ca21e": {
+   "title": "Hezbollah zapowiada nieokreślone protesty przeciwko rządowi Libanu",
+   "summary": "Lider Hezbollahu Naim Kassem ogłosił kampanię polityczną protestów i działań obywatelskich przeciwko rządowi Libanu. Działania te następują po dniach starć w Bejrucie, w których brały udział demonstracje popierające Hezbollah oraz siły bezpieczeństwa. W starciach w tym tygodniu rannych zostało ponad 80 libańskich żołnierzy i funkcjonariuszy służb bezpieczeństwa.",
+   "whyItMatters": "Protesty wynikają z sporu wokół działań rządu zmierzających do rozbrojenia milicji wspieranej przez Iran.",
+   "location": "Liban"
+  },
+  "291ee43594c2": {
+   "title": "Bojownicy zabijają ośmiu zakładników w ataku na pakistański projekt górniczy",
+   "summary": "Bojownicy zaatakowali obóz wydobywczy miedzi i złota w pakistańskiej prowincji Beludżystan, biorąc około dwóch tuzinów osób jako zakładników. Zginęło osiem osób, w tym trzech obcokrajowców: Australijczyk i dwóch Południowoafrykańczyków. Siły bezpieczeństwa zabiły siedmiu uzbrojonych mężczyzn podczas operacji ratunkowej.",
+   "whyItMatters": null,
+   "location": "Pakistan"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkot ma termin na utworzenie rządu w Izraelu",
+   "summary": "Gadi Eisenkot, rywal premiera Benjamina Netanjahu, próbuje utworzyć nowy rząd w Izraelu. Przywódcy ultraortodoksyjni spotkali się z Eisenkotem w sprawie propozycji koalicji, ponieważ ma on termin na ogłoszenie postępów.",
+   "whyItMatters": "Wynik tych negocjacji mógłby doprowadzić do końca ery Netanjahu.",
+   "location": "Izrael"
+  },
+  "ca24629555dc": {
+   "title": "Trump mianuje Mike'a Waltza nowym sekretarzem prasowym Białego Domu",
+   "summary": "Prezydent Donald Trump mianował Mike'a Waltza, obecnego ambasadora USA przy ONZ, nowym sekretarzem prasowym Białego Domu. Waltz, który wcześniej pełnił funkcję doradcy ds. bezpieczeństwa narodowego, ma objąć to stanowisko w styczniu. Oświadczył, że będzie „walczył” u boku prezydenta Trumpa.",
+   "whyItMatters": "Umówienie to następuje w momencie, gdy Trump staje w obliczu nadchodzącego Kongresu kontrolowanego przez Demokratów, który przygotowuje się do wszczęcia dochodzeń w sprawie jego administracji.",
+   "location": "Stany Zjednoczone"
+  },
+  "653c26d17221": {
+   "title": "Armia USA straciła przez pluton egzekucyjny Nidala Hasana, strzelca z Fort Hood",
+   "summary": "Nidal Hasan, były major armii USA, który zabił 13 osób w ataku w Fort Hood w 2009 roku, został stracony przez pluton egzekucyjny w sobotę w Fort Hood w Teksasie. Ta egzekucja była pierwszą przeprowadzoną przez wojsko USA od 1961 roku oraz pierwszą przez pluton egzekucyjny od 1945 roku.",
+   "whyItMatters": "Sekretarz Obrony USA Pete Hegseth nazwał egzekucję strzelca z Fort Hood przez pluton egzekucyjny „sprawiedliwością”.",
+   "location": "Stany Zjednoczone"
+  },
+  "3f6af1533e79": {
+   "title": "Izrael twierdzi, że w ataku w Gazie zabił szefa skrzydła wojskowego Hamasu",
+   "summary": "Wojsko izraelskie poinformowało, że zabiło Nafeza Sabiha, dowódcę skrzydła wojskowego Hamasu, podczas nocnego uderzenia w Gazie. Krewny Sabiha potwierdził Al Jazeera, że został zabity i że odbędzie się procesja pogrzebowa.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Pożar ciężarówki w chińskim tunelu kosztował życie 26 osób",
+   "summary": "Ciężki naczepowy samochód ciężarowy stanął w ogniu w tunelu autostradowym w południowej prowincji Chin. Media państwowe poinformowały, że pożar uwięził pojazdy i ludzi, w wyniku czego zginęło 26 osób.",
+   "whyItMatters": "Do zdarzenia odniesiono się jako do najśmiertelniejszego odnotowanego pożaru w tunelu drogowym od 1999 roku.",
+   "location": "Chiny"
+  },
+  "79f9342522bd": {
+   "title": "Gambijczycy głosują w wyborach prezydenckich, a urzędujący Barrow dąży do trzeciej kadencji",
+   "summary": "Gambijczycy rozpoczęli w sobotę głosowanie w wyborach prezydenckich, przy czym urzędujący Adama Barrow jest faworytem do zdobycia trzeciej kadencji. Wybory odbyły się w Gambii, która ma 1,1 miliona zarejestrowanych wyborców.",
+   "whyItMatters": "Wyborcy wyrazili zaniepokojenie wysokim kosztem życia, przerwami w dostawach prądu, korupcją w rządzie, brakiem miejsc pracy oraz zablokowanymi reformami demokratycznymi.",
+   "location": "Gambia"
+  }
+ }
+}

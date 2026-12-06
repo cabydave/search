@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-05",
- "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm các vụ việc quân sự, diễn biến chính trị và căng thẳng quốc tế. Các báo cáo mô tả chi tiết việc giải cứu một phi công F-16 của Mỹ gần eo biển Hormuz, các cuộc tấn công của nhóm vũ trang ở Pakistan, và các hành động chính trị tại Cuba và Hoa Kỳ.",
+ "date": "2026-12-06",
+ "overview": "Các sự kiện toàn cầu hôm nay bao gồm các hành động quân sự và diễn biến chính trị tại nhiều khu vực, trong đó có vụ việc máy bay phản lực Mỹ gần Iran và những mánh khóe chính trị đang diễn ra tại Israel. Ngoài ra, nhiều quốc gia đang chứng kiến các sự kiện trong nước như bầu cử tại Gambia và các chiến dịch an ninh tại Pakistan và Gaza.",
  "events": {
-  "00fdb78f9b0e": {
-   "title": "Phi công Mỹ lái F-16 được giải cứu sau vụ máy bay chiến đấu rơi gần eo biển Hormuz",
-   "summary": "Một máy bay chiến đấu F-16 của Mỹ đã rơi gần eo biển Hormuz, và Tổng thống Donald Trump cho biết phi công đã được cứu và trong tình trạng ổn định. Vụ rơi xảy ra gần bờ biển Oman. Nguyên nhân chính xác của sự việc vẫn chưa rõ, với các báo cáo cho thấy khả năng có vấn đề kỹ thuật hoặc bị bắn hạ.",
-   "whyItMatters": "Vụ việc xảy ra trong bối cảnh các hoạt động quân sự giữa Mỹ và Iran vẫn đang diễn ra.",
+  "0ae8fdc96574": {
+   "title": "Máy bay phản lực F-16 của Mỹ rơi gần Iran; phi công được cứu",
+   "summary": "Một máy bay chiến đấu F-16 của Mỹ đã rơi gần eo biển Hormuz. Phi công đã được cứu, và Tổng thống Mỹ Donald Trump tuyên bố phi công đang trong tình trạng ổn định. Sau đó, quân đội Iran tuyên bố máy bay này đã bị một chiếc F-16 khác của Mỹ bắn hạ nhầm.",
+   "whyItMatters": "Vụ việc xảy ra trong bối cảnh một cuộc xung đột ở mức độ thấp giữa Mỹ và Iran.",
    "location": "Eo biển Hormuz"
   },
-  "3487375d902a": {
-   "title": "Những kẻ cực đoan bắt con tin tại trại khai thác mỏ ở Pakistan",
-   "summary": "Các phần tử vũ trang đã tấn công một trại khai thác tại dự án đồng và vàng Reko Diq ở tỉnh Balochistan, Pakistan, bắt giữ một nhóm người làm con tin. Các báo cáo cho thấy khoảng 30 người, trong đó có ít nhất hai người Úc và hai người Nam Phi, đã bị bắt. Một quan chức cấp cao của chính phủ Pakistan cho biết bốn thường dân, một thành viên lực lượng an ninh và ba phần tử vũ trang đã thiệt mạng.",
-   "whyItMatters": "Cuộc tấn công có thể ảnh hưởng đến nỗ lực của Islamabad nhằm thu hút đầu tư nước ngoài.",
+  "e9be868ca21e": {
+   "title": "Hezbollah tuyên bố biểu tình vô thời hạn chống Chính phủ Lebanon",
+   "summary": "Lãnh đạo Hezbollah Naim Qassem đã công bố một chiến dịch chính trị gồm các cuộc biểu tình và hành động dân sự nhằm chống lại chính phủ Lebanon. Các hành động này diễn ra sau nhiều ngày đụng độ ở Beirut giữa các cuộc biểu tình ủng hộ Hezbollah và lực lượng an ninh. Hơn 80 binh sĩ và nhân viên an ninh Lebanon đã bị thương trong các vụ đụng độ tuần này.",
+   "whyItMatters": "Các cuộc biểu tình bắt nguồn từ một tranh chấp liên quan đến nỗ lực của chính phủ nhằm giải trừ vũ khí của lực lượng dân quân được Iran hậu thuẫn.",
+   "location": "Liban"
+  },
+  "291ee43594c2": {
+   "title": "Những kẻ cực đoan giết tám con tin trong vụ tấn công vào dự án khai khoáng ở Pakistan",
+   "summary": "Các phần tử vũ trang đã tấn công một trại khai thác đồng và vàng ở tỉnh Balochistan, Pakistan, bắt khoảng hai chục người làm con tin. Tám người thiệt mạng, trong đó có ba công dân nước ngoài: một người Úc và hai người Nam Phi. Lực lượng an ninh đã giết bảy tay súng trong chiến dịch giải cứu.",
+   "whyItMatters": null,
    "location": "Pakistan"
   },
-  "12d84365a77c": {
-   "title": "Cử tri Gambia sử dụng hệ thống bi trong cuộc bầu cử tổng thống cho nhiệm kỳ thứ ba của Barrow",
-   "summary": "Người dân Gambia đã bỏ phiếu vào thứ Bảy trong cuộc bầu cử tổng thống nhằm quyết định nhiệm kỳ thứ ba cho Tổng thống đương nhiệm Adama Barrow. Các cuộc thăm dò cho thấy Barrow được đánh giá là có lợi thế chiến thắng, bất chấp những lo ngại của cử tri về thất nghiệp, giá cả tăng cao và nguồn cung điện không ổn định. Cuộc bầu cử đã sử dụng hệ thống bỏ phiếu bằng đá cẩm thạch và trống của đất nước này.",
-   "whyItMatters": "Cuộc bầu cử kiểm nghiệm di sản của nhà lãnh đạo đã chấm dứt chế độ độc tài và liên quan đến các cuộc thảo luận về giới hạn nhiệm kỳ.",
-   "location": "Gambia"
+  "f112e544766e": {
+   "title": "Gadi Eisenkot đối mặt hạn chót thành lập chính phủ tại Israel",
+   "summary": "Gadi Eisenkot, đối thủ của Thủ tướng Benjamin Netanyahu, đang cố gắng thành lập một chính phủ mới tại Israel. Các nhà lãnh đạo Chính thống giáo cực đoan đã gặp Eisenkot về đề xuất liên minh, trong bối cảnh ông đang đối mặt với hạn chót để công bố tiến độ của mình.",
+   "whyItMatters": "Kết quả của các cuộc đàm phán này có thể dẫn đến sự chấm dứt kỷ nguyên Netanyahu.",
+   "location": "Israel"
   },
-  "ba1c09ea2ba2": {
-   "title": "Trump bổ nhiệm Đại sứ Liên Hợp Quốc Mike Waltz làm Thư ký Báo chí mới của Nhà Trắng",
-   "summary": "Tổng thống Donald Trump đã thông báo trên mạng xã hội rằng Đại sứ tại Liên Hợp Quốc Mike Waltz sẽ đảm nhận chức Thư ký Báo chí Nhà Trắng tiếp theo, bắt đầu từ ngày 1 tháng 1. Trước đó, Waltz từng giữ một chức vụ cấp cao về an ninh quốc gia trước khi rời đi sau một sự việc liên quan đến cuộc trò chuyện Signal nhạy cảm. Dự kiến ông sẽ bắt đầu đảm nhiệm vai trò này với tư cách là Thư ký Báo chí thứ ba trong nhiệm kỳ thứ hai của Trump.",
-   "whyItMatters": null,
+  "ca24629555dc": {
+   "title": "Trump bổ nhiệm Mike Waltz làm Thư ký Báo chí mới của Nhà Trắng",
+   "summary": "Tổng thống Donald Trump đã bổ nhiệm Mike Waltz, Đại sứ Hoa Kỳ tại Liên Hợp Quốc hiện tại, làm Thư ký Báo chí mới của Nhà Trắng. Waltz, người trước đây từng giữ chức cố vấn an ninh quốc gia, dự kiến sẽ nhậm chức vào tháng 1. Ông tuyên bố rằng mình sẽ là một \"chiến binh\" cho Tổng thống Trump.",
+   "whyItMatters": "Cuộc bổ nhiệm diễn ra trong bối cảnh Trump đang đối mặt với Quốc hội sắp tới do Đảng Dân chủ kiểm soát, đơn vị đang chuẩn bị khởi xướng các cuộc điều tra nhằm vào chính quyền của ông.",
    "location": "Hoa Kỳ"
   },
-  "63357302000c": {
-   "title": "26 người thiệt mạng trong vụ cháy hầm sau khi xe tải bốc cháy tại Trung Quốc",
-   "summary": "Một chiếc xe tải bốc cháy bên trong một đường hầm ở tỉnh Phúc Kiến, Trung Quốc, khiến đám cháy khiến xe cộ và người dân bị mắc kẹt. Truyền thông nhà nước đưa tin 26 người thiệt mạng trong vụ việc. Sau đó, một tài xế xe tải đã bị bắt giữ.",
+  "653c26d17221": {
+   "title": "Quân đội Mỹ xử tử Nidal Hasan, kẻ nổ súng tại Fort Hood, bằng đội hành quyết",
+   "summary": "Nidal Hasan, cựu thiếu tá Quân đội Mỹ đã giết 13 người trong vụ tấn công tại Fort Hood năm 2009, đã bị xử tử bằng đội hành quyết vào thứ Bảy tại Fort Hood, Texas. Vụ xử tử này là vụ đầu tiên do quân đội Mỹ thực hiện kể từ năm 1961 và là vụ đầu tiên bằng đội hành quyết kể từ năm 1945.",
+   "whyItMatters": "Bộ trưởng Quốc phòng Mỹ Pete Hegseth gọi việc xử bắn kẻ nổ súng tại Fort Hood bằng đội hành quyết là \"công lý\".",
+   "location": "Hoa Kỳ"
+  },
+  "3f6af1533e79": {
+   "title": "Israel tuyên bố đã giết chết người đứng đầu cánh quân sự Hamas trong cuộc không kích ở Gaza",
+   "summary": "Quân đội Israel tuyên bố đã giết chết Nafez Sabih, chỉ huy cánh quân sự của Hamas, trong một cuộc không kích qua đêm ở Gaza. Một người thân của Sabih đã xác nhận với Al Jazeera rằng ông ta đã thiệt mạng và sẽ tổ chức lễ tang.",
    "whyItMatters": null,
+   "location": "Dải Gaza"
+  },
+  "9481b7275509": {
+   "title": "Hỏa hoạn xe tải trong đường hầm Trung Quốc khiến 26 người thiệt mạng",
+   "summary": "Một xe rơ-moóc chở hàng hạng nặng bốc cháy bên trong một đường hầm trên đường cao tốc ở một tỉnh phía nam Trung Quốc. Truyền thông nhà nước đưa tin vụ cháy đã khiến xe cộ và người dân bị mắc kẹt, khiến 26 người thiệt mạng.",
+   "whyItMatters": "Vụ việc được báo cáo là vụ cháy đường hầm giao thông chết người nhất từng được ghi nhận kể từ năm 1999.",
    "location": "Trung Quốc"
   },
-  "4906d6c93ec7": {
-   "title": "Máy bay rải tờ rơi trên bầu trời Havana, khiến Cuba lên án",
-   "summary": "Một chiếc máy bay nhỏ đã bay qua Havana vào thứ Sáu, thả các tờ rơi kêu gọi người Cuba \"độc lập\" cùng những gói khoai tây nghiền ăn liền. Hành động này do phi công người Canada Steven Mylrea thực hiện, người cũng đã thả các vật tư như thịt bò khô. Tổng thống Cuba Miguel Diaz-Canel lên án sự việc là một \"hành động khiêu khích chống cách mạng rõ ràng\" và là một \"vi phạm trắng trợn\" không phận Cuba.",
-   "whyItMatters": "Vụ việc xảy ra trong bối cảnh chính phủ Cuba đang chịu áp lực từ Washington.",
-   "location": "Cuba"
+  "79f9342522bd": {
+   "title": "Người dân Gambia bỏ phiếu trong cuộc bầu cử tổng thống khi Tổng thống đương nhiệm Barrow tìm kiếm nhiệm kỳ thứ ba",
+   "summary": "Người dân Gambia bắt đầu bỏ phiếu vào thứ Bảy trong cuộc bầu cử tổng thống, với Tổng thống đương nhiệm Adama Barrow được đánh giá là có khả năng giành nhiệm kỳ thứ ba. Cuộc bầu cử diễn ra tại Gambia, quốc gia có 1,1 triệu cử tri đã đăng ký.",
+   "whyItMatters": "Cử tri đã bày tỏ lo ngại về chi phí sinh hoạt cao, việc cắt điện, tham nhũng trong chính phủ, thiếu việc làm và tình trạng các cải cách dân chủ bị đình trệ.",
+   "location": "Gambia"
   },
-  "fd8d00b725df": {
-   "title": "Giám đốc điều hành Nvidia Jensen Huang đối mặt với những câu hỏi gay gắt tại Washington",
-   "summary": "Giám đốc điều hành Nvidia Jensen Huang đã bị các nhà lập pháp chất vấn trong nhiều giờ tại các phiên điều trần công khai và kín ở Washington. Việc chất vấn liên quan đến các cáo buộc về mối liên hệ của công ty với Trung Quốc, hoạt động gián điệp và việc buôn lậu chip AI tiên tiến. Riêng vấn đề khác, Nvidia đã trì hoãn việc nộp báo cáo theo quý trong bối cảnh hội đồng quản trị đang tiến hành điều tra Huang và các vi phạm tiềm ẩn về kiểm soát xuất khẩu.",
-   "whyItMatters": "Các phiên điều trần và cuộc điều tra liên quan đến các chip tiên tiến, vốn là yếu tố then chốt của công nghệ trí tuệ nhân tạo và các biện pháp kiểm soát xuất khẩu của Mỹ.",
-   "location": "Hoa Kỳ"
-  },
-  "d3514713a866": {
-   "title": "Năm người thiệt mạng trong vụ nổ tại cơ sở nghiên cứu hạt nhân Nga ở Sarov",
-   "summary": "Năm người đã thiệt mạng trong một vụ tai nạn gây ra bởi vụ nổ và hỏa hoạn tự phát tại một cơ sở nghiên cứu hạt nhân ở Sarov, Nga. Cơ sở này phát triển vũ khí hạt nhân và vũ khí thông thường cùng đầu đạn cho tên lửa chiến lược. Các nhà chức trách cho biết tình hình đã được kiểm soát và không gây mối đe dọa nào đối với công chúng.",
-   "whyItMatters": null,
-   "location": "Nga"
-  },
-  "a3c1bc083acb": {
-   "title": "Anh và Pháp lên án Nga về cáo buộc rò rỉ nội dung ghi âm cuộc gọi",
-   "summary": "Vương quốc Anh và Pháp đã lên tiếng phản đối Nga liên quan đến bản ghi cuộc trò chuyện được cho là bị rò rỉ giữa Thủ tướng Andy Burnham và Tổng thống Emmanuel Macron. Cả hai chính phủ đều tuyên bố bản ghi này là giả, trong khi Pháp triệu hồi đại diện Nga tại Paris. Những tuyên bố của Nga đã bị các quan chức Anh và Pháp mô tả là \"mức thấp mới\" và \"thông tin sai lệch thô thiển\".",
-   "whyItMatters": "Cuộc tranh chấp bao gồm những cáo buộc từ Điện Kremlin liên quan đến cuộc trò chuyện của các nhà lãnh đạo, dẫn đến các hành động ngoại giao từ cả Anh và Pháp.",
-   "location": null
-  },
-  "647b43eb8c8d": {
-   "title": "Đặc vụ ICE bắn một người đàn ông ở San Antonio, Texas",
-   "summary": "Một nhân viên Cơ quan Thực thi Di trú và Hải quan Hoa Kỳ (ICE) đã bắn khiến một người đàn ông bị thương tại San Antonio, Texas vào thứ Sáu. Người đàn ông này bị bắn vào vùng thân mình và đang trong tình trạng nguy kịch tại bệnh viện. Nhà chức trách cho biết hai sĩ quan ICE đã truy đuổi người đàn ông này trong vụ việc.",
-   "whyItMatters": "Vụ việc được nêu là một phần trong chuỗi các vụ xả súng trên khắp nước Mỹ, trong bối cảnh các nhân viên thực thi pháp luật đang tiến hành chiến dịch trục xuất hàng loạt.",
-   "location": "Hoa Kỳ"
+  "ef806db65cc2": {
+   "title": "Người đứng đầu cơ quan tình báo Anh ước tính hơn 600.000 binh sĩ Nga đã thiệt mạng tại Ukraine",
+   "summary": "Người đứng đầu cơ quan tình báo đối ngoại Anh cho biết hơn 600.000 binh sĩ Nga đã thiệt mạng tại Ukraine kể từ khi cuộc xâm lược toàn diện bắt đầu cách đây gần năm năm. Theo người đứng đầu cơ quan này, con số này là một phần trong hơn 1,6 triệu thương vong mà Nga đã chịu tại Ukraine. Ước tính mới cao hơn khoảng 100.000 so với ước tính trước đó của Anh.",
+   "whyItMatters": "Nguồn tin cũng cho biết chi phí đang được cảm nhận trên khắp Nga, bao gồm tình trạng khan hiếm nhiên liệu trên toàn quốc và thâm hụt ngân sách ngày càng gia tăng.",
+   "location": "Ukraine"
   }
  }
 }

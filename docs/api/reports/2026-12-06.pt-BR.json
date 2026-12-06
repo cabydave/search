@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-06",
+ "overview": "Os eventos globais de hoje incluem ações militares e desenvolvimentos políticos em várias regiões, como um incidente com um avião dos EUA perto do Irã e manobras políticas em andamento em Israel. Além disso, diversas nações estão vivenciando eventos internos, como eleições na Gâmbia e operações de segurança no Paquistão e em Gaza.",
+ "events": {
+  "0ae8fdc96574": {
+   "title": "Jato F-16 dos EUA cai perto do Irã; piloto é resgatado",
+   "summary": "Um caça F-16 dos EUA caiu perto do Estreito de Ormuz. O piloto foi resgatado, e o presidente dos EUA, Donald Trump, declarou que o piloto estava em boas condições. Mais tarde, os militares do Irã alegaram que o caça foi abatido por engano por outro F-16 dos EUA.",
+   "whyItMatters": "O incidente ocorreu em meio a um conflito de baixo grau entre os EUA e o Irã.",
+   "location": "Estreito de Ormuz"
+  },
+  "e9be868ca21e": {
+   "title": "Hezbollah promete protestos indefinidos contra o governo libanês",
+   "summary": "O líder do Hezbollah, Naim Qassem, anunciou uma campanha política de protestos e ações civis contra o governo libanês. As ações ocorrem após dias de confrontos em Beirute envolvendo manifestações pró-Hezbollah e forças de segurança. Mais de 80 soldados libaneses e agentes de segurança ficaram feridos nos confrontos desta semana.",
+   "whyItMatters": "Os protestos decorrem de uma disputa sobre os esforços do governo para desarmar a milícia apoiada pelo Irã.",
+   "location": "Líbano"
+  },
+  "291ee43594c2": {
+   "title": "Militantes matam oito reféns em ataque a projeto minerário no Paquistão",
+   "summary": "Militantes atacaram um acampamento de mineração de cobre e ouro na província paquistanesa de Baluchistão, tomando cerca de duas dúzias de pessoas como reféns. Oito pessoas foram mortas, incluindo três estrangeiros: um australiano e dois sul-africanos. As forças de segurança mataram sete homens armados durante a operação de resgate.",
+   "whyItMatters": null,
+   "location": "Paquistão"
+  },
+  "f112e544766e": {
+   "title": "Gadi Eisenkot enfrenta prazo para formar governo em Israel",
+   "summary": "Gadi Eisenkot, rival do primeiro-ministro Benjamin Netanyahu, está tentando formar um novo governo em Israel. Líderes ultraortodoxos se reuniram com Eisenkot a respeito de uma proposta de coalizão, enquanto ele enfrenta um prazo para anunciar seu progresso.",
+   "whyItMatters": "O resultado dessas negociações poderá levar ao fim da era Netanyahu.",
+   "location": "Israel"
+  },
+  "ca24629555dc": {
+   "title": "Trump nomeia Mike Waltz como novo secretário de Imprensa da Casa Branca",
+   "summary": "O presidente Donald Trump nomeou Mike Waltz, atual embaixador dos EUA na ONU, como o novo secretário de Imprensa da Casa Branca. Waltz, que anteriormente atuou como assessor de segurança nacional, deve assumir o cargo em janeiro. Ele declarou que será um \"lutador\" pelo presidente Trump.",
+   "whyItMatters": "O compromisso ocorre em um momento em que Trump enfrenta um Congresso prestes a ser controlado pelos democratas, que se prepara para iniciar investigações sobre sua administração.",
+   "location": "Estados Unidos"
+  },
+  "653c26d17221": {
+   "title": "Exército dos EUA executa Nidal Hasan, atirador de Fort Hood, por fuzilamento",
+   "summary": "Nidal Hasan, um ex-major do Exército dos EUA que matou 13 pessoas em um ataque em Fort Hood em 2009, foi executado por pelotão de fuzilamento no sábado em Fort Hood, no Texas. Essa execução foi a primeira realizada pelo exército dos EUA desde 1961 e a primeira por pelotão de fuzilamento desde 1945.",
+   "whyItMatters": "O Secretário de Defesa dos EUA, Pete Hegseth, chamou a execução do atirador de Fort Hood por pelotão de fuzilamento de \"justiça\".",
+   "location": "Estados Unidos"
+  },
+  "3f6af1533e79": {
+   "title": "Israel afirma ter matado o chefe do braço militar do Hamas em ataque em Gaza",
+   "summary": "Os militares israelenses declararam ter matado Nafez Sabih, comandante do braço militar do Hamas, durante um ataque noturno em Gaza. Um parente de Sabih confirmou à Al Jazeera que ele foi morto e que seria realizada uma procissão fúnebre.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Incêndio em caminhão em túnel na China mata 26 pessoas",
+   "summary": "Um caminhão semirreboque pesado pegou fogo dentro de um túnel de rodovia em uma província do sul da China. A mídia estatal informou que o incêndio prendeu veículos e pessoas, resultando em 26 mortes.",
+   "whyItMatters": "O incidente foi registrado como o incêndio mais mortal já registrado em um túnel rodoviário desde 1999.",
+   "location": "China"
+  },
+  "79f9342522bd": {
+   "title": "Gambianos votam em eleição presidencial enquanto o atual presidente Barrow busca terceiro mandato",
+   "summary": "Os gambianos começaram a votar no sábado em uma eleição presidencial, com o atual presidente, Adama Barrow, como favorito para conquistar um terceiro mandato. A eleição ocorreu na Gâmbia, que tem 1,1 milhão de eleitores registrados.",
+   "whyItMatters": "Os eleitores manifestaram preocupações quanto ao alto custo de vida, cortes de energia elétrica, corrupção governamental, falta de empregos e reformas democráticas paralisadas.",
+   "location": "Gâmbia"
+  }
+ }
+}

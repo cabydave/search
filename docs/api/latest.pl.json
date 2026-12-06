@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-05",
- "overview": "Dzisiejsze wydarzenia globalne obejmują incydenty wojskowe, wydarzenia polityczne oraz napięcia międzynarodowe. Raporty szczegółowo opisują uratowanie pilota amerykańskiego F-16 w pobliżu Cieśniny Ormuz, ataki bojowników w Pakistanie oraz działania polityczne na Kubie i w Stanach Zjednoczonych.",
+ "date": "2026-12-06",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują działania wojskowe i rozwój sytuacji politycznej w kilku regionach, w tym incydent z amerykańskim odrzutowcem w pobliżu Iranu oraz trwające manewry polityczne w Izraelu. Ponadto różne państwa doświadczają wydarzeń krajowych, takich jak wybory w Gambii oraz operacje bezpieczeństwa w Pakistanie i Gazie.",
  "events": {
-  "00fdb78f9b0e": {
-   "title": "Pilot amerykańskiego F-16 uratowany po katastrofie odrzutowca w pobliżu Cieśniny Ormuz",
-   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz, a prezydent Donald Trump oświadczył, że pilot został uratowany i jest w dobrym stanie. Do katastrofy doszło w pobliżu wybrzeża Omanu. Dokładna przyczyna zdarzenia pozostaje niejasna; doniesienia wskazują na możliwość problemów mechanicznych lub zestrzelenia.",
-   "whyItMatters": "Do incydentu doszło w trakcie trwającej aktywności wojskowej między USA a Iranem.",
+  "0ae8fdc96574": {
+   "title": "Amerykański odrzutowiec F-16 rozbił się w pobliżu Iranu; pilot uratowany",
+   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz. Pilot został uratowany, a prezydent USA Donald Trump oświadczył, że pilot jest w dobrym stanie. Później irańskie wojsko twierdziło, że samolot został błędnie zestrzelony przez inny amerykański F-16.",
+   "whyItMatters": "Do incydentu doszło w trakcie niskiego poziomu konfliktu między USA a Iranem.",
    "location": "Cieśnina Ormuzska"
   },
-  "3487375d902a": {
-   "title": "Bojownicy biorą zakładników w obozie górniczym w Pakistanie",
-   "summary": "Bojownicy zaatakowali obóz górniczy w projekcie miedziowo-złotym Reko Diq w pakistańskiej prowincji Beludżystan, biorąc grupę osób jako zakładników. Doniesienia wskazują, że wzięto około 30 osób, w tym co najmniej dwóch Australijczyków i dwóch Południowoafrykańczyków. Wysoki rangą urzędnik rządu Pakistanu poinformował, że zginęło czterech cywilów, jeden funkcjonariusz sił bezpieczeństwa i trzej bojownicy.",
-   "whyItMatters": "Atak mógłby wpłynąć na wysiłki Islamabadu zmierzające do przyciągnięcia inwestycji zagranicznych.",
+  "e9be868ca21e": {
+   "title": "Hezbollah zapowiada nieokreślone protesty przeciwko rządowi Libanu",
+   "summary": "Lider Hezbollahu Naim Kassem ogłosił kampanię polityczną protestów i działań obywatelskich przeciwko rządowi Libanu. Działania te następują po dniach starć w Bejrucie, w których brały udział demonstracje popierające Hezbollah oraz siły bezpieczeństwa. W starciach w tym tygodniu rannych zostało ponad 80 libańskich żołnierzy i funkcjonariuszy służb bezpieczeństwa.",
+   "whyItMatters": "Protesty wynikają z sporu wokół działań rządu zmierzających do rozbrojenia milicji wspieranej przez Iran.",
+   "location": "Liban"
+  },
+  "291ee43594c2": {
+   "title": "Bojownicy zabijają ośmiu zakładników w ataku na pakistański projekt górniczy",
+   "summary": "Bojownicy zaatakowali obóz wydobywczy miedzi i złota w pakistańskiej prowincji Beludżystan, biorąc około dwóch tuzinów osób jako zakładników. Zginęło osiem osób, w tym trzech obcokrajowców: Australijczyk i dwóch Południowoafrykańczyków. Siły bezpieczeństwa zabiły siedmiu uzbrojonych mężczyzn podczas operacji ratunkowej.",
+   "whyItMatters": null,
    "location": "Pakistan"
   },
-  "12d84365a77c": {
-   "title": "Wyborcy z Gambii stosują system kulek szklanych w wyborach prezydenckich na rzecz trzeciej kadencji Barrowa",
-   "summary": "Gambijczycy głosowali w sobotę w wyborach prezydenckich, aby zdecydować o trzeciej kadencji urzędującego prezydenta Adamy Barrowa. Sondaże wskazują, że Barrow ma szanse na zwycięstwo, mimo obaw wyborców dotyczących bezrobocia, rosnących cen i niestabilnego dostawu energii elektrycznej. W wyborach zastosowano krajowy system głosowania oparty na marmurze i bębnie.",
-   "whyItMatters": "Wybory poddają próbie dziedzictwo przywódcy, który położył kres dyktaturze, i wiążą się z dyskusjami na temat ograniczeń kadencyjnych.",
-   "location": "Gambia"
+  "f112e544766e": {
+   "title": "Gadi Eisenkot ma termin na utworzenie rządu w Izraelu",
+   "summary": "Gadi Eisenkot, rywal premiera Benjamina Netanjahu, próbuje utworzyć nowy rząd w Izraelu. Przywódcy ultraortodoksyjni spotkali się z Eisenkotem w sprawie propozycji koalicji, ponieważ ma on termin na ogłoszenie postępów.",
+   "whyItMatters": "Wynik tych negocjacji mógłby doprowadzić do końca ery Netanjahu.",
+   "location": "Izrael"
   },
-  "ba1c09ea2ba2": {
-   "title": "Trump mianuje ambasadora ONZ Mike'a Waltza nowym sekretarzem prasowym Białego Domu",
-   "summary": "Prezydent Donald Trump ogłosił w mediach społecznościowych, że ambasador przy Organizacji Narodów Zjednoczonych Mike Waltz zostanie następnym sekretarzem prasowym Białego Domu, począwszy od 1 stycznia. Waltz wcześniej zajmował wysokie stanowisko w dziedzinie bezpieczeństwa narodowego, po czym odszedł w następstwie incydentu związanego z wrażliwą rozmową w Signal. Oczekuje się, że objmie on to stanowisko jako trzeci sekretarz prasowy w drugiej kadencji Trumpa.",
-   "whyItMatters": null,
+  "ca24629555dc": {
+   "title": "Trump mianuje Mike'a Waltza nowym sekretarzem prasowym Białego Domu",
+   "summary": "Prezydent Donald Trump mianował Mike'a Waltza, obecnego ambasadora USA przy ONZ, nowym sekretarzem prasowym Białego Domu. Waltz, który wcześniej pełnił funkcję doradcy ds. bezpieczeństwa narodowego, ma objąć to stanowisko w styczniu. Oświadczył, że będzie „walczył” u boku prezydenta Trumpa.",
+   "whyItMatters": "Umówienie to następuje w momencie, gdy Trump staje w obliczu nadchodzącego Kongresu kontrolowanego przez Demokratów, który przygotowuje się do wszczęcia dochodzeń w sprawie jego administracji.",
    "location": "Stany Zjednoczone"
   },
-  "63357302000c": {
-   "title": "26 osób zginęło w pożarze w tunelu po tym, jak w Chinach stanął w ogniu ciężarówka",
-   "summary": "Ciężarówka stanęła w ogniu w tunelu w chińskiej prowincji Fujian, co doprowadziło do pożaru, który uwięził pojazdy i ludzi. Media państwowe poinformowały, że w zdarzeniu zginęło 26 osób. Następnie aresztowano kierowcę ciężarówki.",
+  "653c26d17221": {
+   "title": "Armia USA straciła przez pluton egzekucyjny Nidala Hasana, strzelca z Fort Hood",
+   "summary": "Nidal Hasan, były major armii USA, który zabił 13 osób w ataku w Fort Hood w 2009 roku, został stracony przez pluton egzekucyjny w sobotę w Fort Hood w Teksasie. Ta egzekucja była pierwszą przeprowadzoną przez wojsko USA od 1961 roku oraz pierwszą przez pluton egzekucyjny od 1945 roku.",
+   "whyItMatters": "Sekretarz Obrony USA Pete Hegseth nazwał egzekucję strzelca z Fort Hood przez pluton egzekucyjny „sprawiedliwością”.",
+   "location": "Stany Zjednoczone"
+  },
+  "3f6af1533e79": {
+   "title": "Izrael twierdzi, że w ataku w Gazie zabił szefa skrzydła wojskowego Hamasu",
+   "summary": "Wojsko izraelskie poinformowało, że zabiło Nafeza Sabiha, dowódcę skrzydła wojskowego Hamasu, podczas nocnego uderzenia w Gazie. Krewny Sabiha potwierdził Al Jazeera, że został zabity i że odbędzie się procesja pogrzebowa.",
    "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Pożar ciężarówki w chińskim tunelu kosztował życie 26 osób",
+   "summary": "Ciężki naczepowy samochód ciężarowy stanął w ogniu w tunelu autostradowym w południowej prowincji Chin. Media państwowe poinformowały, że pożar uwięził pojazdy i ludzi, w wyniku czego zginęło 26 osób.",
+   "whyItMatters": "Do zdarzenia odniesiono się jako do najśmiertelniejszego odnotowanego pożaru w tunelu drogowym od 1999 roku.",
    "location": "Chiny"
   },
-  "4906d6c93ec7": {
-   "title": "Samolot rozrzucza ulotki nad Hawaną, co wywołuje potępienie ze strony Kuby",
-   "summary": "W piątek mały samolot przeleciał nad Hawaną, zrzucając ulotki wzywające do „niepodległości” Kubańczyków oraz paczuszki instantowego puree ziemniaczanego. Akcję przeprowadził kanadyjski pilot Steven Mylrea, który zrzucił także zaopatrzenie, takie jak suszone mięso wołowe. Prezydent Kuby Miguel Díaz-Canel potępił incydent jako „oczywistą kontrrewolucyjną prowokację” oraz „jawnie naruszenie” przestrzeni powietrznej Kuby.",
-   "whyItMatters": "Do incydentu doszło w obliczu istniejącej presji ze strony Waszyngtonu na rząd Kuby.",
-   "location": "Kuba"
-  },
-  "fd8d00b725df": {
-   "title": "Dyrektor generalny Nvidii Jensen Huang spotyka się w Waszyngtonie z intensywnymi pytaniami",
-   "summary": "Dyrektor generalny Nvidii Jensen Huang był przesłuchiwany przez wiele godzin przez ustawodawców podczas publicznych i prywatnych wysłuchań w Waszyngtonie. Przesłuchanie obejmowało zarzuty dotyczące powiązań spółki z Chinami, szpiegostwa oraz przemytu zaawansowanych chipów AI. Oddzielnie Nvidia opóźniła publikację raportu kwartalnego w obliczu trwającego dochodzenia zarządu w sprawie Huanga i potencjalnych naruszeń kontroli eksportu.",
-   "whyItMatters": "Posiedzenia i dochodzenia dotyczą zaawansowanych chipów, które są kluczowe dla technologii sztucznej inteligencji oraz amerykańskich kontroli eksportu.",
-   "location": "Stany Zjednoczone"
-  },
-  "d3514713a866": {
-   "title": "Pięć osób zginęło w wybuchu w rosyjskiej placówce badawczej ds. energii jądrowej w Sarowie",
-   "summary": "Pięć osób zginęło w wyniku wypadku związanych ze spontanicznym wybuchem i pożarem w obiekcie badań jądrowych w Sarowie w Rosji. Obiekt opracowuje broń jądrową i konwencjonalną oraz głowice bojowe do pocisków strategicznych. Władze poinformowały, że sytuacja jest pod kontrolą i nie stanowi zagrożenia dla społeczeństwa.",
-   "whyItMatters": null,
-   "location": "Rosja"
-  },
-  "a3c1bc083acb": {
-   "title": "Wielka Brytania i Francja potępiają Rosję w związku z domniemanym wyciekiem transkrypcji rozmowy",
-   "summary": "Zjednoczone Królestwo i Francja wystosowały wobec Rosji nagany w związku z rzekomo wyciekiem transkryptu rozmowy między premierem Andym Burnhamem a prezydentem Emmanuelem Macronem. Obie rządy oświadczyły, że transkrypt jest sfałszowany, a Francja wezwała swojego rosyjskiego wysłannika do Paryża. Twierdzenia Rosji zostały określone przez brytyjskich i francuskich urzędników jako „nowy dno” i „prostacka dezinformacja”.",
-   "whyItMatters": "Spór obejmuje oskarżenia Kremla dotyczące rozmowy przywódców, co prowadzi do działań dyplomatycznych zarówno Wielkiej Brytanii, jak i Francji.",
-   "location": null
-  },
-  "647b43eb8c8d": {
-   "title": "Agent ICE strzela do mężczyzny w San Antonio w Teksasie",
-   "summary": "W piątek funkcjonariusz amerykańskiej Agencji ds. Imigracji i Kontroli Celnej (ICE) postrzelił i ranił mężczyznę w San Antonio w Teksasie. Mężczyzna został postrzelony w tułów i przebywa w krytycznym stanie w szpitalu. Władze poinformowały, że podczas zdarzenia dwóch funkcjonariuszy ICE ścigało tego mężczyznę.",
-   "whyItMatters": "Do tego incydentu odwołuje się jako do jednego z wielu strzelanin w całych Stanach Zjednoczonych, gdy funkcjonariusze prowadzą masową akcję deportacji.",
-   "location": "Stany Zjednoczone"
+  "79f9342522bd": {
+   "title": "Gambijczycy głosują w wyborach prezydenckich, a urzędujący Barrow dąży do trzeciej kadencji",
+   "summary": "Gambijczycy rozpoczęli w sobotę głosowanie w wyborach prezydenckich, przy czym urzędujący Adama Barrow jest faworytem do zdobycia trzeciej kadencji. Wybory odbyły się w Gambii, która ma 1,1 miliona zarejestrowanych wyborców.",
+   "whyItMatters": "Wyborcy wyrazili zaniepokojenie wysokim kosztem życia, przerwami w dostawach prądu, korupcją w rządzie, brakiem miejsc pracy oraz zablokowanymi reformami demokratycznymi.",
+   "location": "Gambia"
   }
  }
 }

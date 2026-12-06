@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-05",
- "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat sotilaalliset incidentit, poliittiset kehityskulut ja kansainväliset jännitteet. Raportit kertovat yksityiskohtaisesti Yhdysvaltain F-16-hävittäjän lentäjän pelastamisesta Hormuzin salmen lähellä, militanttien hyökkäyksistä Pakistanissa sekä poliittisista toimista Kuubassa ja Yhdysvalloissa.",
+ "date": "2026-12-06",
+ "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät sotilaallisia toimia ja poliittisia kehityskulkuja useilla alueilla, mukaan lukien Yhdysvaltojen lentokonetapaus Iranin lähellä ja jatkuvat poliittiset manööverit Israelissa. Lisäksi eri maissa tapahtuu kotimaisia tapahtumia, kuten vaalit Gambiassa sekä turvatoimet Pakistanissa ja Gazassa.",
  "events": {
-  "00fdb78f9b0e": {
-   "title": "Yhdysvaltalainen F-16-hävittäjän lentäjä pelastettiin hävittäjän onnettomuuden jälkeen Hormuzin salmen lähellä",
-   "summary": "Yhdysvaltain F-16-hävittäjä romahsi Hormuzin salmen lähellä, ja presidentti Donald Trump ilmoitti, että lentäjä pelastettiin ja oli hyvässä kunnossa. Onnettomuus sattui Omanin rannikon lähellä. Tapahtuman tarkka syy on edelleen epäselvä, ja raportit viittaavat mahdollisuuksiin mekaanisista ongelmista tai alas ammutsemisesta.",
-   "whyItMatters": "Tapahtuma sattui Yhdysvaltojen ja Iranin välisen jatkuvan sotilaallisen toiminnan aikana.",
+  "0ae8fdc96574": {
+   "title": "Yhdysvaltain F-16-hävittäjä romahsi Iranin lähellä; lentäjä pelastettiin",
+   "summary": "Yhdysvaltain F-16-hävittäjä putosi Hormuzin salmen lähellä. Lentäjä pelastettiin, ja Yhdysvaltain presidentti Donald Trump ilmoitti, että lentäjän tila oli hyvä. Iranin puolustusvoimat väitti myöhemmin, että hävittäjä ammuttiin virheellisesti alas toisella Yhdysvaltain F-16:lla.",
+   "whyItMatters": "Tapahtuma sattui Yhdysvaltojen ja Iranin välisen matalan intensiteetin konfliktin aikana.",
    "location": "Hormuzin salmi"
   },
-  "3487375d902a": {
-   "title": "Väkivaltaiset ryhmät ottavat panttivangiksi kaivosleirillä Pakistanissa",
-   "summary": "Militantit hyökkäsivät kaivosleiriin Pakistanin Balochistanin maakunnassa sijaitsevassa Reko Diq -kopari- ja kultahankkeessa ja ottivat joukon ihmisiä panttivangeiksi. Raporttien mukaan noin 30 ihmistä, mukaan lukien vähintään kaksi australialaista ja kaksi eteläafrikkalaista, otettiin panttivangeiksi. Pakistanin korkea hallitusvirkamies ilmoitti, että neljä siviiliä, yksi turvajoukon jäsen ja kolme militanttia tapettiin.",
-   "whyItMatters": "Hyökkäys voi vaikuttaa Islaminabadin pyrkimyksiin houkutella ulkomaisia sijoituksia.",
+  "e9be868ca21e": {
+   "title": "Hezbollah lupaa rajattomia mielenosoituksia Libanonin hallitusta vastaan",
+   "summary": "Hezbollahin johtaja Naim Qassem ilmoitti poliittisesta protesti- ja kansalaiskäyttäytymiskampanjasta Libanonin hallitusta vastaan. Toimet tulevat päivien kestäneiden yhteenottojen jälkeen Beirutissa, joissa olivat mukana Hezbollahia tukeneet mielenosoitukset ja turvajoukot. Tällä viikolla yhteenotoissa on loukkaantunut yli 80 libanonia sotilasta ja turvahenkilöä.",
+   "whyItMatters": "Mielenosoitukset johtuvat riidasta hallituksen pyrkimyksistä irrottaa aseista Iranin tukema militsia.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "militantit tappavat kahdeksan panttivankia hyökkäyksessä Pakistanin kaivosprojektiin",
+   "summary": "militantit hyökkäsivät kuparin- ja kultakaivosleiriin Pakistanin Balochistanin maakunnassa ja ottivat noin kaksikymmentäkaksi ihmistä panttivangiksi. Kahdeksan ihmistä kuoli, mukaan lukien kolme ulkomaalaista: yksi australialainen ja kaksi eteläafrikkalaista. Turvavoimat tappoivat seitsemän aseellista miehistä pelastusoperaation aikana.",
+   "whyItMatters": null,
    "location": "Pakistan"
   },
-  "12d84365a77c": {
-   "title": "Gambian äänestäjät käyttävät marmoryhteyttä presidentinvaaleissa Barrow’n kolmannelle kaudelle",
-   "summary": "Gambiaan asuvat äänestivät lauantaina presidentinvaaleissa päättääkseen nykyisen presidentin Adaman Barrown kolmannelle kaudelle. Kyselyt osoittavat, että Barrow on voiton ehdokkaana, vaikka äänestäjillä on huolia työttömyydestä, nousevista hinnoista ja epävakaasta sähkönsyötöstä. Vaaleissa käytettiin maan marmori- ja rumpuäänestelmää.",
-   "whyItMatters": "Vaalit testaavat diktatuurin päättäneen johtajan perinnön ja sisältävät keskusteluja toimikausirajoista.",
-   "location": "Gambia"
+  "f112e544766e": {
+   "title": "Gadi Eisenkotilla on määräaika hallituksen muodostamiseen Israellissa",
+   "summary": "Gadi Eisenkot, pääministeri Benjamin Netanyahun kilpailija, yrittää muodostaa uutta hallitusta Israeliin. Ultraortodoksiset johtajat ovat tapaaneet Eisenkotin koalitioproposition osalta, sillä hänellä on määräaika ilmoittaa edistymisestään.",
+   "whyItMatters": "Näiden neuvottelujen lopputulos voisi johtaa Netanyahun ajan päättymiseen.",
+   "location": "Israel"
   },
-  "ba1c09ea2ba2": {
-   "title": "Trump nimittää YK-suurlähettilään Mike Waltzin Valkoisen talon uudeksi tiedottajaksi",
-   "summary": "Presidentti Donald Trump ilmoitti sosiaalisessa mediassa, että Yhdistyneiden kansakuntien suurlähettiläs Mike Waltz toimii seuraavana Valkoisen talon lehdistösihteerinä 1. tammikuuta alkaen. Waltzilla oli aiemmin korkea kansallisen turvallisuuden tehtävä ennen kuin hän lähti tapahtuman jälkeen, joka liittyi herkkään Signal-viestikeskusteluun. Odotetaan, että hän aloittaa tehtävänsä Trumpin toisen kauden kolmantena lehdistösihteerinä.",
-   "whyItMatters": null,
+  "ca24629555dc": {
+   "title": "Trump nimittää Mike Waltzin uudeksi Valkoisen talon lehdistösihteeriksi",
+   "summary": "Presidentti Donald Trump on nimittänyt Yhdysvaltojen nykyisen YK-suurlähettilään Mike Waltzin Valkoisen talon uudeksi lehdistösihteeriksi. Waltz, joka on aiemmin toiminut kansallisen turvallisuuden neuvonantajana, tulee ottamaan tehtävän haltuunsa tammikuussa. Hän ilmoitti olevansa presidentti Trumpin \"taistelija\".",
+   "whyItMatters": "Nimitys tulee ajankohtana, jolloin Trump kohtaa tulossa olevan demokraattien hallitseman kongressin, joka valmistautuu aloittamaan tutkinnat hänen hallintoaan vastaan.",
    "location": "Yhdysvallat"
   },
-  "63357302000c": {
-   "title": "26 kuollutta tunnelin tulipalossa, kun kuorma-auto syttyi tuleen Kiinassa",
-   "summary": "Trukki syttyi tuleen Kiinan Fujianin maakunnassa olevan tunnelin sisällä, minkä seurauksena syttyi tulipalo, joka sai ajoneuvot ja ihmiset loukkuun. Valtionmediat raportoivat, että tapahtumassa kuoli 26 ihmistä. Trukin kuljettaja vangittiin myöhemmin.",
+  "653c26d17221": {
+   "title": "Yhdysvaltain armeija teloittaa Fort Hoodin ampujan Nidal Hasanin kuolemantuomion täytäntöönpanoryhmällä",
+   "summary": "Nidal Hasan, entinen Yhdysvaltain armeijan majuri, joka tappoi 13 ihmistä vuoden 2009 iskussa Fort Hoodissa, teloitettiin lauantaina ammuskeluryhmällä Fort Hoodissa Teksasissa. Tämä teloitus oli ensimmäinen Yhdysvaltain armeijan suorittama teloitus vuodesta 1961 lähtien ja ensimmäinen ammuskeluryhmän suorittama teloitus vuodesta 1945 lähtien.",
+   "whyItMatters": "Yhdysvaltain puolustusministeri Pete Hegseth kutsui Fort Hoodin aseellisen miehen kuolemantuomion teloituksen kuolemanrangaistuskomppanialla \"oikeudenmukaisuudeksi\".",
+   "location": "Yhdysvallat"
+  },
+  "3f6af1533e79": {
+   "title": "Israel väittää tappaneensa Hamasin sotilasosaston johtajan Gazassa tapahtuneessa iskussa",
+   "summary": "Israelin sotilasvoimat ilmoitti tappaneensa Hamasin sotilaallisen siiven komentajan Nafez Sabihin yön yli kestäneessä iskussa Gazassa. Sabihin sukulainen vahvisti Al Jazeeralle, että tämä oli tapettu ja että hautajaisjoukko kulkisi.",
    "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Trukin tulipalo kiinalaisessa tunnelissa tappoi 26 ihmistä",
+   "summary": "Raskaan käytön puolipuskuritrukki syttyi tuleen moottoritietunnelissa Kiinan eteläisessä maakunnassa. Valtionmediat raportoivat, että tulipalo sai ajoneuvot ja ihmiset loukkuun, minkä seurauksena 26 ihmistä kuoli.",
+   "whyItMatters": "Tapaus ilmoitettiin vuodesta 1999 lähtien tallennetuksi kuolemansaannokkaimmaksi tie tunnelin tulipaloksi.",
    "location": "Kiina"
   },
-  "4906d6c93ec7": {
-   "title": "Lennokki pudottaa lehtisiä Havanan ylle, mikä herättää Kuuban tuomitsemuksen",
-   "summary": "Pieni lentokone lensi perjantaina Havanan yllä pudottamalla lehtisiä, joissa vaadittiin kubalaisten \"itsenäisyyttä\", sekä paketteja nopeasti valmistuvaa perunamuusia. Toimenpiteen suoritti kanadalainen lentäjä Steven Mylrea, joka pudotti myös tarvikkeita kuten naudanlihajerkyä. Kuuban presidentti Miguel Diaz-Canel tuomitsi tapahtuman \"selväksi vastarevoluutionaariseksi provokaatioksi\" ja \"selväksi loukkaukseksi\" Kuuban ilmatilaa.",
-   "whyItMatters": "Tapahtuma sattui keskellä Washingtonin kohdistamaa jo olemassa olevaa painetta Kuuban hallitukselle.",
-   "location": "Kuba"
+  "79f9342522bd": {
+   "title": "Gambiaan asuvat äänestävät presidentinvaaleissa, kun nykyinen presidentti Barrow hakee kolmatta kauttaan",
+   "summary": "Gambialaiset aloittivat lauantaina äänestämisen presidentinvaaleissa, ja nykyinen presidentti Adama Barrow on suosikki kolmatta kauttaan voittaakseen. Vaalit pidettiin Gambiassa, jossa on 1,1 miljoonaa rekisteröityä äänestäjää.",
+   "whyItMatters": "Äänestäjät ovat ilmaisseet huolta korkeasta elinkustannustasosta, sähkökatkoista, hallinnon korruptiosta, työpaikkojen puutteesta ja pysähtyneistä demokraattisista uudistuksista.",
+   "location": "Gambia"
   },
-  "fd8d00b725df": {
-   "title": "Nvidian toimitusjohtaja Jensen Huang joutuu Washingtonissa koville kysymyksille",
-   "summary": "Nvidian toimitusjohtaja Jensen Huangia kuultiin useita tunteja lainsäätäjien toimesta julkisissa ja yksityisissä kuulemisissa Washingtonissa. Kuuleminen koski syytöksiä yrityksen yhteyksistä Kiinaan, salakuuntelusta ja edistyneiden tekoälypiirien salakuljettamisesta. Erikseen Nvidia viivästytti neljännesvuosikertomuksensa jättämistä kesken hallituksen käynnissä olevan tutkinnan Huangista ja mahdollisista vientivalvontaloukkauksista.",
-   "whyItMatters": "Kuulemiset ja tutkinnat koskevat edistyneitä piirejä, jotka ovat keskeisiä tekoälytekniikassa ja Yhdysvaltojen vientivalvonnassa.",
-   "location": "Yhdysvallat"
-  },
-  "d3514713a866": {
-   "title": "Viisi kuollutta räjähdyksessä Venäjän ydinenergia-tutkimuslaitoksessa Sarovissa",
-   "summary": "Viisi ihmistä kuoli onnettomuudessa, jossa Venäjällä Sarovissa sijaitsevassa ydinvoimateknologian tutkimuslaitoksessa tapahtui itsestään syttynyt räjähdys ja tulipalo. Laitos kehittää ydin- ja konventionaalisia aseita sekä strategisten ohjusten pääaseita. Viranomaiset ilmoittivat, että tilanne oli hallinnassa eikä se muodostanut uhkaa yleisölle.",
-   "whyItMatters": null,
-   "location": "Venäjä"
-  },
-  "a3c1bc083acb": {
-   "title": "Yhdistynyt kuningaskunta ja Ranska tuomitsevat Venäjän väitetyn vuotaneen puhelun litteroinnin vuoksi",
-   "summary": "Yhdistynyt kuningaskunta ja Ranska ovat esittäneet Venäjälle moitteita väitetysti vuotaneesta pääministeri Andy Burnhamin ja presidentti Emmanuel Macronin välisen keskustelun litteroinnista. Molemmat hallitukset ovat todenneet, että litterointi on väärennetty, ja Ranska on kutsunut Venäjän lähettilään Pariisiin. Yhdistyneen kuningaskunnan ja Ranskan viranomaiset ovat kuvaaneet Venäjän väitteitä \"uudeksi pohjaksi\" ja \"karkeaksi disinformaatioksi\".",
-   "whyItMatters": "Väittely koskee Kremlin syytöksiä johtajien keskustelusta, mikä on johtanut diplomaattisiin toimiin sekä Yhdistyneessä kuningaskunnassa että Ranskassa.",
-   "location": null
-  },
-  "647b43eb8c8d": {
-   "title": "ICE-agentti ampuu miehen San Antoniossa, Texasissa",
-   "summary": "Yhdysvaltain Immigration and Customs Enforcementin (ICE) agentti ampui ja loukkasi viikonloppuna miestä San Antoniossa, Texasissa. Mies ammuttiin vartaloon, ja hän on sairaalassa kriittisessä tilassa. Viranomaiset ilmoittivat, että kaksi ICE:n virkamiestä tavoitteli miestä tapahtuman aikana.",
-   "whyItMatters": "Tapausta mainitaan osana Yhdysvalloissa tapahtuneiden ampumisten sarjaa, kun virkamiehet toteuttavat massadeportointikampanjaa.",
-   "location": "Yhdysvallat"
+  "ef806db65cc2": {
+   "title": "Yhdistyneen kuningaskunnan salaispalvelun johtaja arvioi yli 600 000 venäläissotilasta kuolleiksi Ukrainassa",
+   "summary": "Yhdistyneen kuningaskunnan ulkomaista tiedustelua hoitavan viraston johtaja ilmoitti, että lähes viisi vuotta sitten alkaneesta laajamittaisesta hyökkäyksestä lähtien yli 600 000 venäläistä sotilasta on kuollut Ukrainassa. Viraston johtajan mukaan tämä luku on osa yli 1,6 miljoonaa Ukrainassa Venäjän kärsimää tappiota. Uusi arvio on noin 100 000 yli Yhdistyneen kuningaskunnan aiemman arvion.",
+   "whyItMatters": "Lähde ilmoitti myös, että kustannuksia koetaan koko Venäjällä, mukaan lukien maanlaajuiset polttoainepulat ja paisuva budjettialijäämä.",
+   "location": "Ukraina"
   }
  }
 }

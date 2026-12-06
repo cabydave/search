@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sv",
- "date": "2026-12-05",
- "overview": "Globala händelser idag omfattar militära incidenter, politiska utvecklingar och internationella spänningar. Rapporter redogör för en räddning av en amerikansk F-16-pilot nära Hormuzsundet, militanta attacker i Pakistan samt politiska åtgärder på Kuba och i USA.",
+ "date": "2026-12-06",
+ "overview": "Dagens globala händelser omfattar militära insatser och politiska utvecklingar i flera regioner, inklusive en incident med ett amerikanskt jetplan nära Iran och pågående politisk manöverande i Israel. Dessutom upplever olika länder inhemskt händelser som val i Gambia samt säkerhetsoperationer i Pakistan och Gaza.",
  "events": {
-  "00fdb78f9b0e": {
-   "title": "USF-16-pilot räddad efter jetkrasch nära Hormuzsundet",
-   "summary": "Ett amerikanskt F-16-jaktplan kraschade nära Hormuzsundet, och president Donald Trump uppger att piloten räddades och befann sig i gott skick. Kraschen inträffade nära Omans kust. Den exakta orsaken till händelsen är fortfarande oklar, med rapporter som tyder på möjligheter till mekaniska problem eller att planet skjutits ner.",
-   "whyItMatters": "Händelsen inträffade mitt under pågående militär verksamhet mellan USA och Iran.",
+  "0ae8fdc96574": {
+   "title": "USF-16-jaktplan kraschar nära Iran; pilot räddad",
+   "summary": "Ett amerikanskt F-16-jaktplan störtade nära Hormuzsundet. Piloten räddades, och USA:s president Donald Trump uppger att piloten befann sig i gott skick. Irans militär hävdade senare att planet felaktigt sköts ner av ett annat amerikanskt F-16.",
+   "whyItMatters": "Händelsen inträffade mitt i en lågnivåkonflikt mellan USA och Iran.",
    "location": "Hormuzsundet"
   },
-  "3487375d902a": {
-   "title": "Miliser tar gisslan vid gruvläger i Pakistan",
-   "summary": "Miliser attackerade ett gruvläger vid Reko Diq-koppar- och guldprojektet i Pakistans provins Balochistan och tog en grupp människor som gisslan. Rapporter tyder på att cirka 30 personer, däribland minst två australiensare och två sydafrikaner, togs. En högt uppsatt pakistansk regeringsrepresentant rapporterade att fyra civila, en medlem av säkerhetsstyrkorna och tre miliser dödades.",
-   "whyItMatters": "Attacken kan påverka Islambads ansträngningar att locka utländska investeringar.",
+  "e9be868ca21e": {
+   "title": "Hezbollah lovar obestämda protester mot den libanesiska regeringen",
+   "summary": "Hezbollah-ledaren Naim Qassem tillkännagav en politisk kampanj med protester och civila insatser mot den libanesiska regeringen. Åtgärderna kommer efter dagar av sammandrabbningar i Beirut mellan pro-Hezbollah-demonstrationer och säkerhetsstyrkor. Mer än 80 libanesiska soldater och säkerhetspersonal har skadats i sammandrabbningarna denna vecka.",
+   "whyItMatters": "Protesterna härrör från en tvist om regeringens ansträngningar att avväpna den av Iran stödda milisen.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "Miliser dödar åtta gisslan i attack mot ett gruvprojekt i Pakistan",
+   "summary": "Miliser attackerade ett blygs- och guldgruvläger i Pakistans provins Balochistan och tog omkring två dussin personer som gisslan. Åtta personer dödades, bland dem tre utländska medborgare: en australier och två sydafrikaner. Säkerhetsstyrkor dödade sju beväpnade män under räddningsinsatsen.",
+   "whyItMatters": null,
    "location": "Pakistan"
   },
-  "12d84365a77c": {
-   "title": "Gambiska väljare använder marmorsystem vid presidentvalet för Barrows tredje mandatperiod",
-   "summary": "Gambier röstade på lördagen i ett presidentval för att avgöra en tredje mandatperiod för den sittande presidenten Adama Barrow. Opinionsundersökningar tyder på att Barrow har störst chans att vinna, trots väljarnas oro över arbetslöshet, stigande priser och instabil elförsörjning. Valet använde landets valsystem med marmor- och trumma.",
-   "whyItMatters": "Valet prövar arvet efter ledaren som satte stopp för en diktatur och innebär diskussioner om mandatperiodsgränser.",
-   "location": "Gambia"
+  "f112e544766e": {
+   "title": "Gadi Eisenkot står inför tidsfrist att bilda regering i Israel",
+   "summary": "Gadi Eisenkot, en rival till premiärminister Benjamin Netanyahu, försöker bilda en ny regering i Israel. Ultraortodoxa ledare har träffat Eisenkot angående ett koalitionsförslag, eftersom han står inför en tidsfrist för att meddela hur det går med hans arbete.",
+   "whyItMatters": "Resultatet av dessa förhandlingar kan leda till slutet på Netanyahus era.",
+   "location": "Israel"
   },
-  "ba1c09ea2ba2": {
-   "title": "Trump utser FN-ambassadören Mike Waltz till ny presssekreterare i Vita huset",
-   "summary": "President Donald Trump meddelade på sociala medier att FN-ambassadören Mike Waltz kommer att tjäna som nästa presssekreterare i Vita huset, från och med den 1 januari. Waltz innehade tidigare en topppost inom nationell säkerhet innan han lämnade sin post efter en händelse som involverade ett känsligt Signal-chatt. Han förväntas påbörja uppdraget som den tredje presssekreteraren under Trumps andra mandatperiod.",
-   "whyItMatters": null,
+  "ca24629555dc": {
+   "title": "Trump utser Mike Waltz till ny presssekreterare i Vita huset",
+   "summary": "President Donald Trump har utsett Mike Waltz, den nuvarande amerikanska ambassadören vid FN, till ny presssekreterare i Vita huset. Waltz, som tidigare tjänstgjort som rådgivare för nationell säkerhet, ska ta över rollen i januari. Han sade att han kommer att vara en \"kämpe\" för president Trump.",
+   "whyItMatters": "Tillträdet kommer samtidigt som Trump står inför en kommande kongress under demokratisk kontroll som förbereder sig för att inleda utredningar av hans administration.",
    "location": "Förenta staterna"
   },
-  "63357302000c": {
-   "title": "26 dödade i tunnelbrand efter att lastbil fått fyr i Kina",
-   "summary": "En lastbil fick eld inuti en tunnel i Kinas provins Fujian, vilket ledde till en brand som fångade fordon och människor. Statliga medier rapporterade att 26 personer omkom i händelsen. En lastbilsförare greps därefter.",
+  "653c26d17221": {
+   "title": "USA:s militär avrättar Fort Hood-skytten Nidal Hasan med skarpskyttekompani",
+   "summary": "Nidal Hasan, en tidigare major i den amerikanska armén som dödade 13 personer i ett angrepp 2009 vid Fort Hood, avrättades av ett skarpskyttekommando på lördagen vid Fort Hood i Texas. Denna avrättning var den första som genomfördes av den amerikanska militären sedan 1961 och den första av ett skarpskyttekommando sedan 1945.",
+   "whyItMatters": "USA:s försvarsminister Pete Hegseth kallade avrättningen med dödsstraff genom skarpskytte av beväpnade mannen vid Fort Hood för \"rättvisa\".",
+   "location": "Förenta staterna"
+  },
+  "3f6af1533e79": {
+   "title": "Israel hävdar att ledaren för Hamas militärvinge har dödats i ett angrepp i Gaza",
+   "summary": "Den israeliska militären uppger att den dödade Nafez Sabih, befälhavaren för Hamas militärvinge, under ett nattligt angrepp i Gaza. En släkting till Sabih bekräftade för Al Jazeera att han dödades och att en begravningsprocession skulle hållas.",
    "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Lastbilbrand i kinesisk tunnel dödar 26 personer",
+   "summary": "En tung lastbil med släpbräda fick eld inuti en motorvägstunnel i en sydlig provins i Kina. Statliga medier rapporterade att branden instängde fordon och människor, vilket ledde till 26 dödsfall.",
+   "whyItMatters": "Händelsen rapporterades som den dödligaste registrerade branden i en väggtunnel sedan 1999.",
    "location": "Kina"
   },
-  "4906d6c93ec7": {
-   "title": "Flygplan släpper flygblad över Havanna, vilket väcker kubansk fördömelse",
-   "summary": "Ett litet flygplan flög över Havanna på fredagen och släppte flygblad som uppmanade kubanerna till \"självständighet\" samt paket med färdigpotatispuré. Åtgärden utfördes av en kanadensisk pilot, Steven Mylrea, som också släppte förnödenheter som nötköttstorkat kött. Kubas president Miguel Díaz-Canel fördömde händelsen som en \"tydlig kontrarevolutionär provokation\" och ett \"uppenbart intrång\" i Kubas luftrum.",
-   "whyItMatters": "Händelsen inträffade mitt i den pågående pressen från Washington mot den kubanska regeringen.",
-   "location": "Kuba"
+  "79f9342522bd": {
+   "title": "Gambier röstar i presidentvalet medan den sittande Barrow söker en tredje mandatperiod",
+   "summary": "Gambianer började rösta på lördagen i ett presidentval, där den sittande presidenten Adama Barrow anses ha goda chanser att vinna en tredje mandatperiod. Valet ägde rum i Gambia, som har 1,1 miljon registrerade väljare.",
+   "whyItMatters": "Valare har uttryckt oro över den höga levnadskostnaden, strömavbrott, korruption inom regeringen, brist på jobb och stagnerande demokratiska reformer.",
+   "location": "Gambia"
   },
-  "fd8d00b725df": {
-   "title": "Nvidias VD Jensen Huang står inför intensiva frågor i Washington",
-   "summary": "Nvidias VD Jensen Huang förhördes i många timmar av lagstiftare vid offentliga och privata utfrågningar i Washington. Förhöret omfattade anklagelser rörande företagets kopplingar till Kina, spionage och smuggling av avancerade AI-chip. Separat sköt Nvidia upp sin kvartalsrapportering mitt under en pågående utredning av styrelsen om Huang och eventuella överträdelser av exportkontrollregler.",
-   "whyItMatters": "Utfrågningarna och utredningarna gäller avancerade chip som är centrala för artificiell intelligensteknik och USA:s exportkontroller.",
-   "location": "Förenta staterna"
-  },
-  "d3514713a866": {
-   "title": "Fem döda i explosion vid rysk kärnforskningsanläggning i Sarov",
-   "summary": "Fem personer omkom i en olycka med spontan explosion och brand vid en kärnforskningsanläggning i Sarov, Ryssland. Anläggningen utvecklar kärnvapen och konventionella vapen samt stridshuvuden för strategiska missiler. Myndigheterna uppger att situationen var under kontroll och inte utgjorde något hot mot allmänheten.",
-   "whyItMatters": null,
-   "location": "Ryssland"
-  },
-  "a3c1bc083acb": {
-   "title": "Storbritannien och Frankrike fördömer Ryssland på grund av påstådd läckt samtalstranskription",
-   "summary": "Storbritannien och Frankrike har utfärdat klander mot Ryssland angående en påstådd läckt transkription av ett samtal mellan premiärminister Andy Burnham och president Emmanuel Macron. Båda regeringarna har uppgett att transkriptionen är falsk, varvid Frankrike kallade tillbaka sin ryske sändebud i Paris. Rysslands påståenden har av brittiska och franska tjänstemän beskrivits som ett \"nytt bottenläge\" och \"grov desinformation\".",
-   "whyItMatters": "Tvisten innebär anklagelser från Kreml angående ledarnas samtal, vilket har lett till diplomatiska åtgärder från både Storbritannien och Frankrike.",
-   "location": null
-  },
-  "647b43eb8c8d": {
-   "title": "ICE-agent skjuter man i San Antonio, Texas",
-   "summary": "En agent från U.S. Immigration and Customs Enforcement (ICE) sköt och sårade en man i San Antonio, Texas, i fredags. Mannen sköts i bålpartiet och befinner sig i kritiskt tillstånd på sjukhuset. Myndigheterna uppger att två ICE-befattningspersoner jagade mannen under händelsen.",
-   "whyItMatters": "Händelsen anförs som en del av en rad skjutningar över hela USA medan agenter genomför en massdeportationskampanj.",
-   "location": "Förenta staterna"
+  "ef806db65cc2": {
+   "title": "Chefen för den brittiska underrättelsetjänsten uppskattar att över 600 000 ryska soldater har dödats i Ukraina",
+   "summary": "Chefen för Storbritanniens utrikesunderrättelsetjänst uppger att över 600 000 ryska soldater har dödats i Ukraina sedan den fullskaliga invasionen började för nästan fem år sedan. Enligt tjänstchefen ingår detta tal i de över 1,6 miljoner förluster som Ryssland har lidit i Ukraina. Den nya uppskattningen är cirka 100 000 högre än Storbritanniens tidigare uppskattning.",
+   "whyItMatters": "Källan uppgav också att kostnaderna känns över hela Ryssland, inklusive bränslebrist i hela landet och ett växande budgetunderskott.",
+   "location": "Ukraina"
   }
  }
 }

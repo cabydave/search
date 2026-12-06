@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-05",
- "generatedAt": "2026-12-05T11:59:34Z",
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T11:57:07Z",
  "summarizer": "local-llm",
- "overview": "Global events this day include military incidents, political developments, and international tensions. Reports detail a US F-16 pilot rescue near the Strait of Hormuz, militant attacks in Pakistan, and political actions in Cuba and the United States.",
+ "overview": "Global events today feature military actions and political developments across several regions, including a U.S. jet incident near Iran and ongoing political maneuvering in Israel. Additionally, various nations are seeing domestic events such as elections in The Gambia and security operations in Pakistan and Gaza.",
  "stats": {
   "sources": 26,
-  "articles": 526,
-  "clusters": 332
+  "articles": 423,
+  "clusters": 268
  },
  "languages": [
   "ar",
@@ -42,61 +42,26 @@
  ],
  "events": [
   {
-   "id": "00fdb78f9b0e",
+   "id": "0ae8fdc96574",
    "rank": 1,
-   "score": 11.089,
+   "score": 11.786,
    "category": "konflikt",
-   "title": "US F-16 Pilot Rescued After Jet Crash Near Strait of Hormuz",
-   "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz, and President Donald Trump stated the pilot was rescued and in good condition. The crash occurred near the coast of Oman. The exact cause of the incident remains unclear, with reports suggesting possibilities of mechanical issues or being shot down.",
-   "whyItMatters": "The incident occurred amid ongoing military activity between the US and Iran.",
+   "title": "US F-16 Jet Crashes Near Iran; Pilot Rescued",
+   "summary": "A U.S. F-16 fighter jet went down near the Strait of Hormuz. The pilot was rescued, and U.S. President Donald Trump stated the pilot was in good condition. Iran's military later claimed the jet was mistakenly shot down by another U.S. F-16.",
+   "whyItMatters": "The incident occurred amid a low-grade conflict between the U.S. and Iran.",
    "location": "Strait of Hormuz",
-   "sourceCount": 13,
+   "sourceCount": 9,
    "regions": [
     "europe",
-    "asia",
     "americas",
-    "mideast"
+    "asia",
+    "mideast",
+    "africa"
    ],
-   "firstSeen": "2026-12-05T00:10:00Z",
-   "lastSeen": "2026-12-05T11:56:04Z",
+   "firstSeen": "2026-12-05T06:35:29Z",
+   "lastSeen": "2026-12-06T10:23:58Z",
    "aiSummary": true,
    "articles": [
-    {
-     "source": "Deutsche Welle",
-     "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-05T00:33:00Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
-     "publishedAt": "2026-12-05T00:46:02Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-     "publishedAt": "2026-12-05T04:16:28Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-     "publishedAt": "2026-12-05T07:24:13Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Live: US fighter jet downed over the Strait of Hormuz",
-     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
-     "publishedAt": "2026-12-05T07:34:54Z"
-    },
-    {
-     "source": "France 24",
-     "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
-     "url": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
-     "publishedAt": "2026-12-05T07:38:10Z"
-    },
     {
      "source": "The Washington Post",
      "title": "U.S. military jet goes down near Iran; pilot is safely rescued",
@@ -104,16 +69,28 @@
      "publishedAt": "2026-12-05T10:53:31Z"
     },
     {
+     "source": "France 24",
+     "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+     "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+     "publishedAt": "2026-12-05T16:25:48Z"
+    },
+    {
      "source": "BBC News",
      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T11:20:56Z"
+     "publishedAt": "2026-12-05T19:04:15Z"
     },
     {
-     "source": "The Japan Times",
-     "title": "Trump says pilot rescued after F-16 lost near Iran",
-     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
-     "publishedAt": "2026-12-05T00:10:00Z"
+     "source": "Al Jazeera",
+     "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+     "publishedAt": "2026-12-06T10:23:58Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+     "url": "https://www.straitstimes.com/world/middle-east/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet",
+     "publishedAt": "2026-12-05T09:13:03Z"
     },
     {
      "source": "Euronews",
@@ -122,104 +99,179 @@
      "publishedAt": "2026-12-05T06:35:29Z"
     },
     {
-     "source": "CBS News",
-     "title": "F-16 downed near Strait of Hormuz, pilot rescued",
-     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-     "publishedAt": "2026-12-05T08:07:33Z"
-    },
-    {
      "source": "The Hindu",
      "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
      "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
      "publishedAt": "2026-12-05T09:19:46Z"
     },
     {
+     "source": "Africanews",
+     "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+     "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+     "publishedAt": "2026-12-05T17:02:04Z"
+    },
+    {
      "source": "CBS News",
-     "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-     "publishedAt": "2026-12-05T11:56:04Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
-     "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
-     "publishedAt": "2026-12-05T01:18:40Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "Friendly fire? Iran claims US F-16 shot down by another fighter jet",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/friendly-fire-iran-claims-us-f-16-shot-down-by-another-fighter-jet/articleshow/136474222.cms",
-     "publishedAt": "2026-12-05T07:47:19Z"
+     "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+     "publishedAt": "2026-12-05T22:49:00Z"
     }
    ]
   },
   {
-   "id": "3487375d902a",
+   "id": "e9be868ca21e",
    "rank": 2,
-   "score": 10.916,
-   "category": "konflikt",
-   "title": "Militants Take Hostages at Mining Camp in Pakistan",
-   "summary": "Militants attacked a mining camp at the Reko Diq copper and gold project in Pakistan's Balochistan province, taking a group of people hostage. Reports indicate that around 30 people, including at least two Australians and two South Africans, were taken. A top Pakistani government official reported that four civilians, one security force member, and three militants were killed.",
-   "whyItMatters": "The attack could affect Islamabad's efforts to attract foreign investment.",
-   "location": "Pakistan",
-   "sourceCount": 13,
+   "score": 9.389,
+   "category": "politika",
+   "title": "Hezbollah Vows Indefinite Protests Against Lebanese Government",
+   "summary": "Hezbollah leader Naim Qassem announced a political campaign of protests and civil action against the Lebanese government. The actions come after days of clashes in Beirut involving pro-Hezbollah demonstrations and security forces. More than 80 Lebanese soldiers and security personnel have been injured in the clashes this week.",
+   "whyItMatters": "The protests stem from a dispute over the government's efforts to disarm the Iran-backed militia.",
+   "location": "Lebanon",
+   "sourceCount": 8,
    "regions": [
     "europe",
     "americas",
     "asia",
     "mideast"
    ],
-   "firstSeen": "2026-12-05T01:07:57Z",
-   "lastSeen": "2026-12-05T11:53:24Z",
+   "firstSeen": "2026-12-05T14:55:32Z",
+   "lastSeen": "2026-12-06T10:25:33Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "South China Morning Post",
-     "title": "8 dead in Pakistan, 14 injured as militants seize hostages at mining camp",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners",
-     "publishedAt": "2026-12-05T01:07:57Z"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Pakistan: Militants storm mining project and take foreign hostages",
-     "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-05T04:04:00Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "At least two Australians among miners taken hostage in Pakistan",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-     "publishedAt": "2026-12-05T04:46:18Z"
-    },
-    {
-     "source": "France 24",
-     "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
-     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-     "publishedAt": "2026-12-05T06:12:11Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-     "publishedAt": "2026-12-05T08:27:25Z"
-    },
-    {
      "source": "The New York Times",
-     "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-     "publishedAt": "2026-12-05T10:16:42Z"
+     "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+     "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+     "publishedAt": "2026-12-05T15:13:11Z"
     },
     {
      "source": "BBC News",
-     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T11:46:11Z"
+     "title": "Hezbollah says it is launching political campaign to defend its existence",
+     "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T18:55:01Z"
     },
     {
      "source": "France 24",
-     "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
-     "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine",
-     "publishedAt": "2026-12-05T11:53:24Z"
+     "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+     "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+     "publishedAt": "2026-12-05T19:27:20Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Hezbollah leader vows more protests after Beirut clashes erupt over group’s arms",
+     "url": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
+     "publishedAt": "2026-12-05T21:30:00Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+     "publishedAt": "2026-12-06T02:19:56Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+     "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+     "publishedAt": "2026-12-06T09:55:01Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+     "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+     "publishedAt": "2026-12-06T10:25:33Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Hezbollah chief vows more protests against Lebanese government",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government",
+     "publishedAt": "2026-12-05T14:55:32Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Lebanon’s Aoun urges de-escalation after days of protests by Hezbollah supporters",
+     "url": "https://www.straitstimes.com/world/middle-east/lebanons-aoun-urges-de-escalation-after-days-of-protests-by-hezbollah-supporters",
+     "publishedAt": "2026-12-06T09:16:01Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Hezbollah leader vows more protests against Lebanese government",
+     "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
+     "publishedAt": "2026-12-05T17:04:58Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+     "publishedAt": "2026-12-05T20:24:09Z"
+    }
+   ]
+  },
+  {
+   "id": "291ee43594c2",
+   "rank": 3,
+   "score": 8.595,
+   "category": "konflikt",
+   "title": "Militants Kill Eight Hostages in Attack on Pakistan Mining Project",
+   "summary": "Militants attacked a copper and gold mining camp in Pakistan's Balochistan province, taking around two dozen people hostage. Eight people were killed, including three foreign nationals: an Australian and two South Africans. Security forces killed seven gunmen during the rescue operation.",
+   "whyItMatters": null,
+   "location": "Pakistan",
+   "sourceCount": 13,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-05T10:43:08Z",
+   "lastSeen": "2026-12-06T09:52:02Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+     "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+     "publishedAt": "2026-12-05T16:24:29Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+     "publishedAt": "2026-12-05T17:42:49Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+     "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-05T20:01:00Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
+     "url": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
+     "publishedAt": "2026-12-05T22:02:53Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+     "publishedAt": "2026-12-05T22:08:11Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-06T03:21:21Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+     "publishedAt": "2026-12-06T09:43:22Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Pakistan says all attackers are dead following a mining camp attack",
+     "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+     "publishedAt": "2026-12-06T09:52:02Z"
     },
     {
      "source": "NPR",
@@ -228,22 +280,10 @@
      "publishedAt": "2026-12-05T10:43:08Z"
     },
     {
-     "source": "The Hindu",
-     "title": "Foreigners among hostages seized in militant attack on Pakistan mine",
-     "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
-     "publishedAt": "2026-12-05T03:53:11Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Attack on Canadian-operated mining project in Pakistan kills five",
-     "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
-     "publishedAt": "2026-12-05T08:35:30Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
-     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
-     "publishedAt": "2026-12-05T09:55:26Z"
+     "source": "NPR",
+     "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+     "publishedAt": "2026-12-06T08:53:14Z"
     },
     {
      "source": "ABC News",
@@ -259,86 +299,467 @@
     },
     {
      "source": "Sky News",
-     "title": "Five killed and foreign nationals held hostage in Pakistan mine attack",
+     "title": "Eight hostages among 16 killed after gold mine attack",
      "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
      "publishedAt": "2026-12-05T11:32:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
+     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+     "publishedAt": "2026-12-05T18:11:25Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Australian, South African nationals among dead in Pakistan gold mine attack",
+     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/pakistan-gold-mine-attack/",
+     "publishedAt": "2026-12-05T22:58:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
+     "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
+     "publishedAt": "2026-12-06T01:49:17Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+     "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
+     "publishedAt": "2026-12-06T08:59:43Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
+     "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
+     "publishedAt": "2026-12-05T16:18:46Z"
     }
    ]
   },
   {
-   "id": "12d84365a77c",
-   "rank": 3,
-   "score": 9.698,
+   "id": "f112e544766e",
+   "rank": 4,
+   "score": 8.333,
    "category": "politika",
-   "title": "Gambian Voters Use Marble System in Presidential Election for Barrow's Third Term",
-   "summary": "Gambians voted on Saturday in a presidential election to decide on a third term for incumbent President Adama Barrow. Polls indicate that Barrow is favored to win, despite voter concerns regarding unemployment, rising prices, and unstable electricity supply. The election utilized the country's marble-and-drum voting system.",
-   "whyItMatters": "The election tests the legacy of the leader who ended a dictatorship and involves discussions about term limits.",
-   "location": "The Gambia",
+   "title": "Gadi Eisenkot Faces Deadline to Form Government in Israel",
+   "summary": "Gadi Eisenkot, a rival to Prime Minister Benjamin Netanyahu, is attempting to form a new government in Israel. Ultra-Orthodox leaders have met with Eisenkot regarding a coalition proposal as he faces a deadline to announce his progress.",
+   "whyItMatters": "The outcome of these negotiations could lead to the end of the Netanyahu era.",
+   "location": "Israel",
    "sourceCount": 7,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-06T02:28:16Z",
+   "lastSeen": "2026-12-06T11:02:48Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+     "publishedAt": "2026-12-06T02:28:16Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+     "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+     "publishedAt": "2026-12-06T07:16:55Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+     "publishedAt": "2026-12-06T08:32:22Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+     "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+     "publishedAt": "2026-12-06T10:53:08Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+     "publishedAt": "2026-12-06T11:02:48Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Israel’s Gadi Eisenkot faces deadline in bid to end Netanyahu era",
+     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+     "publishedAt": "2026-12-06T05:07:06Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+     "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+     "publishedAt": "2026-12-06T08:28:00Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+     "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+     "publishedAt": "2026-12-06T08:59:00Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Race to replace Netanyahu: Eisenkot faces Sunday night deadline to form Israel government",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/race-to-replace-netanyahu-eisenkot-faces-sunday-night-deadline-to-form-israel-government/articleshow/136496916.cms",
+     "publishedAt": "2026-12-06T09:35:19Z"
+    }
+   ]
+  },
+  {
+   "id": "ca24629555dc",
+   "rank": 5,
+   "score": 7.181,
+   "category": "politika",
+   "title": "Trump Names Mike Waltz as New White House Press Secretary",
+   "summary": "President Donald Trump has appointed Mike Waltz, the current U.S. Ambassador to the UN, as the new White House press secretary. Waltz, who previously served as a national security adviser, is set to take over the role in January. He stated he will be a 'fighter' for President Trump.",
+   "whyItMatters": "The appointment comes as Trump faces an incoming Democratic-controlled Congress preparing to launch investigations into his administration.",
+   "location": "United States",
+   "sourceCount": 6,
    "regions": [
     "europe",
     "mideast",
     "asia",
-    "africa",
     "americas"
    ],
-   "firstSeen": "2026-12-04T06:36:42Z",
-   "lastSeen": "2026-12-05T11:46:42Z",
+   "firstSeen": "2026-12-05T06:25:00Z",
+   "lastSeen": "2026-12-06T08:08:14Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+     "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-05T06:25:00Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T10:04:08Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
+     "publishedAt": "2026-12-06T08:08:14Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+     "url": "https://www.straitstimes.com/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+     "publishedAt": "2026-12-06T04:05:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump names Mike Waltz as new White House press secretary",
+     "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
+     "publishedAt": "2026-12-05T09:49:54Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump names Michael Waltz as White House press secretary",
+     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+     "publishedAt": "2026-12-05T15:01:02Z"
+    }
+   ]
+  },
+  {
+   "id": "653c26d17221",
+   "rank": 6,
+   "score": 6.844,
+   "category": "pravo",
+   "title": "US Military Executes Fort Hood Shooter Nidal Hasan by Firing Squad",
+   "summary": "Nidal Hasan, a former US Army major who killed 13 people in a 2009 attack at Fort Hood, was executed by firing squad on Saturday at Fort Hood in Texas. This execution was the first conducted by the US military since 1961 and the first by a firing squad since 1945.",
+   "whyItMatters": "US Defense Secretary Pete Hegseth called the firing squad execution of the Fort Hood gunman 'justice'.",
+   "location": "United States",
+   "sourceCount": 8,
+   "regions": [
+    "asia",
+    "europe",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-05T08:54:40Z",
+   "lastSeen": "2026-12-06T09:03:59Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+     "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T08:54:40Z"
+    },
+    {
+     "source": "France 24",
+     "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
+     "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+     "publishedAt": "2026-12-05T19:40:17Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
+     "publishedAt": "2026-12-05T19:53:05Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "US military executes Fort Hood attacker by firing squad",
+     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T21:48:29Z"
+    },
+    {
+     "source": "France 24",
+     "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+     "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
+     "publishedAt": "2026-12-05T21:56:42Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-06T02:39:16Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+     "publishedAt": "2026-12-06T02:51:02Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+     "publishedAt": "2026-12-06T09:03:59Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+     "url": "https://www.straitstimes.com/world/united-states/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "publishedAt": "2026-12-05T19:40:31Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "The execution of Nidal Hasan: a Reuters eyewitness account",
+     "url": "https://www.straitstimes.com/world/united-states/the-execution-of-nidal-hasan-a-reuters-eyewitness-account",
+     "publishedAt": "2026-12-06T04:41:21Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+     "url": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "publishedAt": "2026-12-05T20:40:07Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "U.S. Army executes Fort Hood shooter Nidal Hasan by firing squad",
+     "url": "https://www.japantimes.co.jp/news/2026/12/06/world/crime-legal/us-executes-fort-hood-shooter-firing-squad/",
+     "publishedAt": "2026-12-05T22:58:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+     "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+     "publishedAt": "2026-12-06T02:49:30Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief",
+     "url": "https://www.thehindu.com/news/international/fort-hood-families-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/article71783002.ece",
+     "publishedAt": "2026-12-06T03:34:56Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "US military carries out execution of Fort Hood attacker by firing squad",
+     "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
+     "publishedAt": "2026-12-06T06:51:13Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "What are the debates surrounding Nidal Hasan’s execution? | Explained",
+     "url": "https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece",
+     "publishedAt": "2026-12-06T07:15:35Z"
+    }
+   ]
+  },
+  {
+   "id": "3f6af1533e79",
+   "rank": 7,
+   "score": 6.697,
+   "category": "konflikt",
+   "title": "Israel claims killing of Hamas military wing head in Gaza strike",
+   "summary": "The Israeli military stated it killed Nafez Sabih, the commander of Hamas's military wing, during an overnight strike in Gaza. A relative of Sabih confirmed to Al Jazeera that he was killed and that a funeral procession would be held.",
+   "whyItMatters": null,
+   "location": "Gaza",
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-06T06:15:29Z",
+   "lastSeen": "2026-12-06T10:01:36Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "France 24",
-     "title": "Gambians to vote with marbles for the next president as Barrow seeks third term",
-     "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
-     "publishedAt": "2026-12-05T06:34:09Z"
+     "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "publishedAt": "2026-12-06T06:15:29Z"
     },
     {
      "source": "Al Jazeera",
-     "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-     "publishedAt": "2026-12-05T08:01:58Z"
+     "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+     "publishedAt": "2026-12-06T06:17:58Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-06T09:08:08Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Israeli military says chief of Hamas’ armed wing killed in Gaza strike",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike",
+     "publishedAt": "2026-12-06T08:35:15Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israel says it targeted top Hamas militant in Gaza strike",
+     "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
+     "publishedAt": "2026-12-06T07:33:42Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
+     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+     "publishedAt": "2026-12-06T07:39:22Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Israel says killed Hamas military commander in Gaza",
+     "url": "https://www.rfi.fr/en/international/20261206-israel-says-killed-hamas-military-commander-in-gaza",
+     "publishedAt": "2026-12-06T08:47:13Z"
+    },
+    {
+     "source": "Politico Europe",
+     "title": "Israel says it killed Hamas military chief in Gaza strike",
+     "url": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "publishedAt": "2026-12-06T09:51:42Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Nafez Sbeih Killing: Israel says it killed Hamas chief; ceasefire violations and deaths rise",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-says-hamas-military-wing-chief-nafez-sbeih-killed-in-gaza-strike/articleshow/136497367.cms",
+     "publishedAt": "2026-12-06T10:01:36Z"
+    }
+   ]
+  },
+  {
+   "id": "9481b7275509",
+   "rank": 8,
+   "score": 5.937,
+   "category": "katastrofa",
+   "title": "Truck Fire in Chinese Tunnel Kills 26 People",
+   "summary": "A heavy-duty semi-trailer truck caught fire inside a highway tunnel in a southern province of China. State media reported that the fire trapped vehicles and people, resulting in 26 deaths.",
+   "whyItMatters": "The incident was reported as the deadliest recorded road tunnel fire since 1999.",
+   "location": "China",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-05T06:05:38Z",
+   "lastSeen": "2026-12-06T09:20:25Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Highway tunnel fire in China kills 26, state media reports",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-05T06:05:38Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+     "publishedAt": "2026-12-05T13:01:34Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+     "publishedAt": "2026-12-06T09:20:25Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Highway tunnel fire in China kills 26",
+     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
+     "publishedAt": "2026-12-05T08:34:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+     "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+     "publishedAt": "2026-12-05T11:33:51Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "26 people killed in tunnel road fire in China, state media reports",
+     "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+     "publishedAt": "2026-12-05T13:22:35Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "China tunnel fire kills 26, world’s deadliest in years",
+     "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+     "publishedAt": "2026-12-05T16:15:48Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "China tunnel fire kills 26, world’s deadliest in years",
+     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
+     "publishedAt": "2026-12-05T23:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": "79f9342522bd",
+   "rank": 9,
+   "score": 5.264,
+   "category": "politika",
+   "title": "Gambians Vote in Presidential Election as Incumbent Barrow Seeks Third Term",
+   "summary": "Gambians began voting on Saturday in a presidential election, with incumbent Adama Barrow favored to win a third term. The election took place in The Gambia, which has 1.1 million registered voters.",
+   "whyItMatters": "Voters have expressed concerns regarding the high cost of living, electricity cuts, government corruption, lack of jobs, and stalled democratic reforms.",
+   "location": "The Gambia",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "africa"
+   ],
+   "firstSeen": "2026-12-05T08:06:55Z",
+   "lastSeen": "2026-12-06T08:25:52Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Gambians vote for president, incumbent Barrow seeks 3rd term",
+     "url": "https://www.scmp.com/news/world/africa/article/3376986/gambians-vote-president-incumbent-barrow-seeks-3rd-term",
+     "publishedAt": "2026-12-05T14:11:36Z"
     },
     {
      "source": "Deutsche Welle",
      "title": "Barrow seeking third term in Gambia's presidential election",
      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-05T10:56:00Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Gambian presidential election: Voters weigh economic hardship and migration",
-     "url": "https://www.france24.com/en/gambian-presidential-election-voters-weigh-economic-hardship-and-migration",
-     "publishedAt": "2026-12-05T11:46:42Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-     "url": "https://www.straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
-     "publishedAt": "2026-12-05T05:08:57Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Gambians vote on Saturday in polls dominated by jobs and migration",
-     "url": "http://www.africanews.com/2026/12/04/gambians-vote-on-saturday-in-polls-dominated-by-jobs-and-migration/",
-     "publishedAt": "2026-12-04T06:36:42Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Gambia’s Barrow seeks third term as voters weigh blackouts and high prices",
-     "url": "https://www.rfi.fr/en/africa/20261204-gambia-barrow-seeks-a-third-term-as-voters-weigh-blackouts-and-high-prices",
-     "publishedAt": "2026-12-04T10:29:40Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Gambia's incumbent President Adama Barrow confident of winning ahead of vote",
-     "url": "http://www.africanews.com/2026/12/04/gambias-incumbent-president-adama-barrow-confident-of-winning-ahead-of-vote/",
-     "publishedAt": "2026-12-04T12:58:54Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term",
-     "url": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089",
-     "publishedAt": "2026-12-05T04:57:26Z"
+     "publishedAt": "2026-12-06T05:56:00Z"
     },
     {
      "source": "Africanews",
@@ -351,593 +772,81 @@
      "title": "Incumbent Barrow seeks third term as Gambia votes for president",
      "url": "https://www.rfi.fr/en/africa/20261205-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
      "publishedAt": "2026-12-05T09:07:55Z"
-    }
-   ]
-  },
-  {
-   "id": "ba1c09ea2ba2",
-   "rank": 4,
-   "score": 9.392,
-   "category": "politika",
-   "title": "Trump Names UN Ambassador Mike Waltz as New White House Press Secretary",
-   "summary": "President Donald Trump announced on social media that United Nations Ambassador Mike Waltz will serve as the next White House press secretary, starting January 1. Waltz previously held a top national security post before leaving following an incident involving a sensitive Signal chat. He is expected to begin the role as the third press secretary of Trump's second term.",
-   "whyItMatters": null,
-   "location": "United States",
-   "sourceCount": 11,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-05T04:35:00Z",
-   "lastSeen": "2026-12-05T10:04:08Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "Trump picks UN envoy Mike Waltz as his new White House press secretary",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary",
-     "publishedAt": "2026-12-05T05:17:26Z"
     },
     {
-     "source": "France 24",
-     "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
-     "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
-     "publishedAt": "2026-12-05T06:00:46Z"
+     "source": "Africanews",
+     "title": "Voting underway in Gambia's tightly contested presidential election",
+     "url": "http://www.africanews.com/2026/12/05/voting-underway-in-gambias-tightly-contested-presidential-election/",
+     "publishedAt": "2026-12-05T14:31:24Z"
     },
     {
-     "source": "Deutsche Welle",
-     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-     "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-05T06:25:00Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Trump picks Mike Waltz as next White House press secretary",
-     "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-     "publishedAt": "2026-12-05T06:57:50Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-     "publishedAt": "2026-12-05T06:59:57Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T10:04:08Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-     "url": "https://www.straitstimes.com/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-     "publishedAt": "2026-12-05T05:05:00Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
-     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
-     "publishedAt": "2026-12-05T04:35:00Z"
+     "source": "Africanews",
+     "title": "President Adama Barrow casts ballot in Gambian election",
+     "url": "http://www.africanews.com/2026/12/05/president-adama-barrow-casts-ballot-in-gambian-election/",
+     "publishedAt": "2026-12-05T15:33:25Z"
     },
     {
      "source": "The Hindu",
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-     "url": "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece",
-     "publishedAt": "2026-12-05T05:20:51Z"
+     "title": "Gambians vote in presidential poll as incumbent Barrow seeks third term",
+     "url": "https://www.thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece",
+     "publishedAt": "2026-12-05T17:14:55Z"
     },
     {
-     "source": "Sky News",
-     "title": "Trump names Mike Waltz as White House press secretary",
-     "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169",
-     "publishedAt": "2026-12-05T07:32:00Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Trump names Mike Waltz as new White House press secretary",
-     "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
-     "publishedAt": "2026-12-05T09:49:54Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Trump names Michael Waltz as White House press secretary",
-     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-     "publishedAt": "2026-12-05T06:23:33Z"
+     "source": "Africanews",
+     "title": "Gambians await vote results as incumbent Barrow seeks third term",
+     "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
+     "publishedAt": "2026-12-06T08:25:52Z"
     }
    ]
   },
   {
-   "id": "63357302000c",
-   "rank": 5,
-   "score": 8.545,
-   "category": "katastrofa",
-   "title": "26 Killed in Tunnel Fire After Truck Catches Fire in China",
-   "summary": "A truck caught fire inside a tunnel in China's Fujian province, leading to a blaze that trapped vehicles and people. State media reported that 26 people were killed in the incident. A truck driver was subsequently arrested.",
-   "whyItMatters": null,
-   "location": "China",
-   "sourceCount": 8,
+   "id": "ef806db65cc2",
+   "rank": 10,
+   "score": 4.379,
+   "category": "konflikt",
+   "title": "UK Spy Agency Chief Estimates Over 600,000 Russian Troops Killed in Ukraine",
+   "summary": "The head of the UK's foreign intelligence agency stated that over 600,000 Russian troops have been killed in Ukraine since the full-scale invasion began nearly five years ago. This figure is part of over 1.6 million casualties Russia has suffered in Ukraine, according to the agency chief. The new estimate is approximately 100,000 higher than the UK's previous estimate.",
+   "whyItMatters": "The source also stated that costs are being felt across Russia, including nationwide fuel shortages and a ballooning budget deficit.",
+   "location": "Ukraine",
+   "sourceCount": 5,
    "regions": [
-    "europe",
-    "americas",
     "asia",
-    "mideast"
+    "americas",
+    "europe"
    ],
-   "firstSeen": "2026-12-05T01:44:43Z",
-   "lastSeen": "2026-12-05T11:33:51Z",
+   "firstSeen": "2026-12-05T12:11:43Z",
+   "lastSeen": "2026-12-06T07:37:55Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "South China Morning Post",
-     "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
-     "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
-     "publishedAt": "2026-12-05T01:44:43Z"
+     "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+     "publishedAt": "2026-12-05T12:11:43Z"
     },
     {
-     "source": "Al Jazeera",
-     "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
-     "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-     "publishedAt": "2026-12-05T04:42:38Z"
+     "source": "The Straits Times",
+     "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, says British spy agency chief",
+     "url": "https://www.straitstimes.com/world/europe/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-says-british-spy-agency-chief",
+     "publishedAt": "2026-12-05T12:55:00Z"
     },
     {
-     "source": "BBC News",
-     "title": "Highway tunnel fire in China kills 26, state media reports",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T06:05:38Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-     "publishedAt": "2026-12-05T11:24:02Z"
+     "source": "The Hindu",
+     "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+     "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+     "publishedAt": "2026-12-05T12:20:46Z"
     },
     {
      "source": "ABC News",
-     "title": "Fire breaks out in Chinese traffic tunnel, killing 22",
-     "url": "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
-     "publishedAt": "2026-12-05T02:41:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-     "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
-     "publishedAt": "2026-12-05T04:20:38Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Highway tunnel fire in China kills 26",
-     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
-     "publishedAt": "2026-12-05T08:34:00Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "26 people killed in tunnel road fire in China, state media reports",
-     "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
-     "publishedAt": "2026-12-05T10:33:54Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-     "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-     "publishedAt": "2026-12-05T11:33:51Z"
-    }
-   ]
-  },
-  {
-   "id": "4906d6c93ec7",
-   "rank": 6,
-   "score": 8.07,
-   "category": "politika",
-   "title": "Plane Drops Leaflets Over Havana, Prompting Cuban Condemnation",
-   "summary": "A small plane flew over Havana on Friday, dropping leaflets calling for the \"independence\" of Cubans and packets of instant mashed potatoes. The action was carried out by a Canadian pilot, Steven Mylrea, who also dropped supplies like beef jerky. Cuba's President Miguel Diaz-Canel denounced the incident as a \"clear counterrevolutionary provocation\" and a \"flagrant violation\" of Cuban airspace.",
-   "whyItMatters": "The incident occurred amid existing pressure on the Cuban government from Washington.",
-   "location": "Cuba",
-   "sourceCount": 11,
-   "regions": [
-    "americas",
-    "europe",
-    "asia"
-   ],
-   "firstSeen": "2026-12-04T15:40:36Z",
-   "lastSeen": "2026-12-05T06:33:58Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "Plane drops ‘independence’ leaflets – and mashed potato – over Cuba",
-     "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
-     "publishedAt": "2026-12-04T17:46:23Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-04T20:54:46Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
-     "publishedAt": "2026-12-04T21:16:54Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-     "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-     "publishedAt": "2026-12-05T00:49:20Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-     "publishedAt": "2026-12-05T06:33:58Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Cuba slams airspace violation after plane flies over Havana, pamphlets scattered",
-     "url": "https://www.straitstimes.com/world/low-flying-jet-seen-speeding-over-cuban-capital",
-     "publishedAt": "2026-12-04T15:40:36Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-     "publishedAt": "2026-12-04T17:45:22Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Planes drops leaflets over Havana calling for free elections",
-     "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
-     "publishedAt": "2026-12-04T18:19:16Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Leaflets demanding free elections dropped over Cuba, angering Havana",
-     "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
-     "publishedAt": "2026-12-04T18:39:10Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
-     "url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153",
-     "publishedAt": "2026-12-05T04:35:00Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
-     "url": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government",
-     "publishedAt": "2026-12-04T18:47:43Z"
-    }
-   ]
-  },
-  {
-   "id": "fd8d00b725df",
-   "rank": 7,
-   "score": 6.798,
-   "category": "politika",
-   "title": "Nvidia CEO Jensen Huang faces intense questioning in Washington",
-   "summary": "Nvidia CEO Jensen Huang was questioned for many hours by lawmakers in public and private hearings in Washington. The questioning involved allegations concerning the company's links to China, espionage, and the smuggling of advanced AI chips. Separately, Nvidia delayed its quarterly filing amid an ongoing board investigation into Huang and potential export-control violations.",
-   "whyItMatters": "The hearings and investigations concern advanced chips central to artificial intelligence technology and US export controls.",
-   "location": "United States",
-   "sourceCount": 8,
-   "regions": [
-    "europe",
-    "asia",
-    "americas"
-   ],
-   "firstSeen": "2026-12-04T06:31:36Z",
-   "lastSeen": "2026-12-05T09:55:43Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "The biggest revelations of Jensen Huang's week in Washington",
-     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T02:08:26Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T02:34:15Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T03:44:06Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-     "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-     "publishedAt": "2026-12-05T09:55:43Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Jensen Huang’s affairs stir debate over gender double standards",
-     "url": "https://www.straitstimes.com/world/united-states/jensen-huangs-affairs-stir-debate-over-gender-double-standards",
-     "publishedAt": "2026-12-05T00:35:00Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Jensen Huang said ‘I do not recall’ 138 times and ‘I don’t know’ 122 times during testimony",
-     "url": "https://www.straitstimes.com/world/united-states/jensen-huang-said-i-do-not-recall-138-times-and-i-dont-know-122-times-during-testimony",
-     "publishedAt": "2026-12-05T01:15:00Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Sympathy and indignation in China after Jensen Huang’s grilling in US Congress",
-     "url": "https://www.straitstimes.com/world/united-states/sympathy-and-indignation-in-china-after-huangs-grilling-in-congress",
-     "publishedAt": "2026-12-05T06:20:00Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "\"You sold out your country\": Senator confronts Nvidia's Jensen Huang",
-     "url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
-     "publishedAt": "2026-12-04T06:31:36Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
-     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
-     "publishedAt": "2026-12-04T07:35:59Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
-     "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
-     "publishedAt": "2026-12-04T14:52:25Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices",
-     "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
-     "publishedAt": "2026-12-04T23:13:00Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
-     "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
-     "publishedAt": "2026-12-05T07:21:00Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-     "publishedAt": "2026-12-04T13:39:52Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-     "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-     "publishedAt": "2026-12-04T16:50:00Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-     "publishedAt": "2026-12-04T22:49:55Z"
-    }
-   ]
-  },
-  {
-   "id": "d3514713a866",
-   "rank": 8,
-   "score": 6.12,
-   "category": "katastrofa",
-   "title": "Five Killed in Blast at Russian Nuclear Research Facility in Sarov",
-   "summary": "Five people were killed in an accident involving a spontaneous blast and fire at a nuclear research facility in Sarov, Russia. The facility develops nuclear and conventional weapons and warheads for strategic missiles. Authorities stated the situation was under control and posed no threat to the public.",
-   "whyItMatters": null,
-   "location": "Russia",
-   "sourceCount": 12,
-   "regions": [
-    "europe",
-    "americas",
-    "asia"
-   ],
-   "firstSeen": "2026-12-04T06:23:00Z",
-   "lastSeen": "2026-12-04T23:59:00Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "What we know about deadly accident at Russian nuclear centre",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-04T14:19:25Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
-     "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
-     "publishedAt": "2026-12-04T14:55:08Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-     "publishedAt": "2026-12-04T18:14:42Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Five killed in explosion at Russian nuclear centre, officials say",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-04T18:19:52Z"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Russia: What really happened at the nuclear research center blast?",
-     "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-04T23:59:00Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Five die at Russian nuclear arms centre",
-     "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
-     "publishedAt": "2026-12-04T06:23:00Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Munitions blast kills five at Russian nuclear research centre",
-     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
-     "publishedAt": "2026-12-04T09:16:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Emergency at Russia's main nuclear research centre leaves five dead",
-     "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
-     "publishedAt": "2026-12-04T10:59:23Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
-     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
-     "publishedAt": "2026-12-04T11:04:00Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Russian officials say fire at nuclear research facility kills 5",
-     "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
-     "publishedAt": "2026-12-04T15:03:17Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "Five people killed during fire at Russia's main nuclear weapons research center",
-     "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
-     "publishedAt": "2026-12-04T17:53:29Z"
-    },
-    {
-     "source": "Politico Europe",
-     "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-     "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "publishedAt": "2026-12-04T18:13:57Z"
+     "title": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
+     "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
+     "publishedAt": "2026-12-05T19:20:20Z"
     },
     {
      "source": "Kyiv Independent",
-     "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
-     "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
-     "publishedAt": "2026-12-04T08:58:24Z"
-    }
-   ]
-  },
-  {
-   "id": "a3c1bc083acb",
-   "rank": 9,
-   "score": 5.898,
-   "category": "politika",
-   "title": "UK and France condemn Russia over alleged leaked call transcript",
-   "summary": "The United Kingdom and France have issued rebukes against Russia regarding a purported leaked transcript of a conversation between Prime Minister Andy Burnham and President Emmanuel Macron. Both governments have stated the transcript is fake, with France summoning its Russian envoy in Paris. Russia's claims have been described by UK and French officials as a 'new low' and 'crude disinformation'.",
-   "whyItMatters": "The dispute involves accusations from the Kremlin regarding the leaders' conversation, leading to diplomatic actions from both the UK and France.",
-   "location": null,
-   "sourceCount": 7,
-   "regions": [
-    "europe",
-    "americas",
-    "asia"
-   ],
-   "firstSeen": "2026-12-04T10:46:14Z",
-   "lastSeen": "2026-12-05T10:14:11Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-04T18:34:47Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-     "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-     "publishedAt": "2026-12-04T18:49:14Z"
-    },
-    {
-     "source": "France 24",
-     "title": "UK and France accuse Russia of stooping to 'new low' over fake transcript",
-     "url": "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript",
-     "publishedAt": "2026-12-05T10:14:11Z"
-    },
-    {
-     "source": "RFI",
-     "title": "France summons Russian envoy over Macron-Burnham 'fake' transcript",
-     "url": "https://www.rfi.fr/en/france/20261204-france-summons-russian-envoy-over-macron-burnham-fake-transcript",
-     "publishedAt": "2026-12-04T10:46:14Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Russia summons UK, French ambassadors over Macron-Burnham transcript branded fake",
-     "url": "https://abcnews.com/International/wireStory/russia-summons-uk-french-ambassadors-alleged-macron-burnham-138658515",
-     "publishedAt": "2026-12-04T11:34:46Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Kremlin says it is hard to imagine negotiating with Europeans as 'transcript' dispute escalates with U.K. and France",
-     "url": "https://www.thehindu.com/news/international/kremlin-says-it-is-hard-to-imagine-negotiating-with-europeans-as-transcript-dispute-escalates-with-uk-and-france/article71778462.ece",
-     "publishedAt": "2026-12-04T17:37:29Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "France, U.K. dismiss Russia's claim of call about annexation",
-     "url": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/",
-     "publishedAt": "2026-12-04T20:31:41Z"
-    }
-   ]
-  },
-  {
-   "id": "647b43eb8c8d",
-   "rank": 10,
-   "score": 5.601,
-   "category": "spolecnost",
-   "title": "ICE Agent Shoots Man in San Antonio, Texas",
-   "summary": "A U.S. Immigration and Customs Enforcement (ICE) agent shot and wounded a man in San Antonio, Texas, on Friday. The man was shot in the torso and is in critical condition in the hospital. Authorities stated that two ICE officers were pursuing the man during the incident.",
-   "whyItMatters": "The incident is cited as part of a string of shootings across the U.S. as agents carry out a mass deportation drive.",
-   "location": "United States",
-   "sourceCount": 6,
-   "regions": [
-    "asia",
-    "mideast",
-    "europe"
-   ],
-   "firstSeen": "2026-12-04T23:51:13Z",
-   "lastSeen": "2026-12-05T11:52:31Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Man in hospital after being shot by ICE officer in Texas",
-     "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
-     "publishedAt": "2026-12-05T04:33:57Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "US immigration agent shoots man in Texas, leaving him in critical surgery",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376965/us-immigration-agent-shoots-man-texas-leaving-him-critical-surgery",
-     "publishedAt": "2026-12-05T06:08:20Z"
-    },
-    {
-     "source": "France 24",
-     "title": "ICE officer shoots man in Texas in latest crackdown on immigration",
-     "url": "https://www.france24.com/en/ice-officer-shoots-man-in-texas-in-latest-crackdown-on-immigration",
-     "publishedAt": "2026-12-05T11:52:31Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "ICE agent shoots man in Texas, leaving him hospitalised",
-     "url": "https://www.straitstimes.com/world/united-states/ice-agent-shoots-man-in-texas-leaving-him-hospitalised",
-     "publishedAt": "2026-12-05T05:05:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "ICE officer shoots man in San Antonio; victim in critical condition, say police",
-     "url": "https://www.thehindu.com/news/international/ice-officer-shoots-man-in-san-antonio/article71778969.ece",
-     "publishedAt": "2026-12-04T23:51:13Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "ICE agent shoots man in Texas, leaving him hospitalized",
-     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/crime-legal/ice-agent-shoots-man-texas/",
-     "publishedAt": "2026-12-05T04:22:00Z"
+     "title": "General Staff: Russia has lost 1,670,117 troops in Ukraine since Feb. 24, 2022",
+     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-670-117-troops-in-ukraine-since-feb-24-2022/",
+     "publishedAt": "2026-12-06T07:37:55Z"
     }
    ]
   }

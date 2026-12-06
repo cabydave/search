@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-05",
- "overview": "Mezi globální události tohoto dne patří vojenské incidenty, politický vývoj a mezinárodní napětí. Zprávy podrobně popisují záchranu pilota amerického letounu F-16 u Hormuzského průlivu, militantní útoky v Pákistánu a politické kroky na Kubě a ve Spojených státech.",
+ "date": "2026-12-06",
+ "overview": "Dnešní globální události zahrnují vojenské akce a politický vývoj v několika regionech, včetně incidentu s americkým letounem poblíž Íránu a pokračujících politických manévrů v Izraeli. Kromě toho se v různých zemích odehrávají domácí události, jako jsou volby v Gambii a bezpečnostní operace v Pákistánu a Gaze.",
  "events": {
-  "00fdb78f9b0e": {
-   "title": "Americký pilot F-16 zachráněn po havárii stíhačky u Hormuzského průlivu",
-   "summary": "Americké stíhací letadlo F-16 havarovalo poblíž Hormuzského průlivu a prezident Donald Trump uvedl, že pilot byl zachráněn a je v dobrém stavu. K havárii došlo poblíž pobřeží Ománu. Přesná příčina incidentu zůstává nejasná, přičemž zprávy naznačují možnost mechanických problémů nebo sestřelení.",
-   "whyItMatters": "K incidentu došlo uprostřed pokračující vojenské aktivity mezi USA a Íránem.",
+  "0ae8fdc96574": {
+   "title": "Americké stíhačky F-16 havarovaly poblíž Íránu; pilot byl zachráněn",
+   "summary": "Americký stíhací letoun F-16 se zřítil poblíž Hormuzského průlivu. Pilot byl zachráněn a americký prezident Donald Trump uvedl, že pilot je v dobrém stavu. Íránská armáda později tvrdila, že letoun byl omylem sestřelen jiným americkým F-16.",
+   "whyItMatters": "K incidentu došlo uprostřed mírného konfliktu mezi USA a Íránem.",
    "location": "Hormuzský průliv"
   },
-  "3487375d902a": {
-   "title": "Vojáci zabírají rukojmí v těžebním táboře v Pákistánu",
-   "summary": "Militanti zaútočili na těžební tábor v projektu na měď a zlato Reko Diq v pákistánské provincii Balúčistán a vzali skupinu lidí jako rukojmí. Zprávy naznačují, že bylo uneseno kolem 30 lidí, včetně nejméně dvou Australanů a dvou Jihoafričanů. Vysoký pákistánský vládní představitel uvedl, že byli zabiti čtyři civilisté, jeden příslušník bezpečnostních sil a tři militanti.",
-   "whyItMatters": "Útok by mohl ovlivnit úsilí Islámábádu přilákat zahraniční investice.",
+  "e9be868ca21e": {
+   "title": "Hizballáh slibuje neomezené protesty proti libanonské vládě",
+   "summary": "Vůdce Hizballáhu Naim Kássem oznámil politickou kampaň protestů a občanských akcí proti libanonské vládě. Tyto akce přicházejí po několika dnech střetů v Bejrútu, do nichž byly zapojeny demonstrace podporující Hizballáh a bezpečnostní síly. Při střetech tento týden bylo zraněno více než 80 libanonských vojáků a příslušníků bezpečnostních složek.",
+   "whyItMatters": "Protesty pramení ze sporu ohledně snah vlády odzbrojit milici podporovanou Íránem.",
+   "location": "Libanon"
+  },
+  "291ee43594c2": {
+   "title": "Bojovníci zabili osm rukojmích při útoku na pákistánský těžební projekt",
+   "summary": "Vojáci-teroristé zaútočili na těžební tábor na měď a zlato v pákistánské provincii Balúčistán a vzali kolem dvou desítek lidí jako rukojmí. Zabito bylo osm lidí, včetně tří cizinců: Australana a dvou Jihoafričanů. Bezpečnostní síly během záchranné operace zabily sedm ozbrojenců.",
+   "whyItMatters": null,
    "location": "Pákistán"
   },
-  "12d84365a77c": {
-   "title": "Voliči v Gambii používají při prezidentských volbách systém kuliček pro třetí funkční období Barrowa",
-   "summary": "Gambijci v sobotu hlasovali v prezidentských volbách o rozhodnutí o třetím funkčním období úřadujícího prezidenta Adamy Barrowa. Průzkumy naznačují, že Barrow má šanci zvítězit, přestože voliče znepokojuje nezaměstnanost, rostoucí ceny a nestabilní dodávky elektřiny. Volby využily mramorovo-bubenový volební systém země.",
-   "whyItMatters": "Volby testují odkaz vůdce, který ukončil diktaturu, a zahrnují diskuse o limitech funkčních období.",
-   "location": "Gambie"
+  "f112e544766e": {
+   "title": "Gadi Eisenkot čelí termínu pro sestavení vlády v Izraeli",
+   "summary": "Gadi Eisenkot, rival premiéra Benjamina Netanjahua, se snaží v Izraeli sestavit novou vládu. Ultraortodoxní představitelé se setkali s Eisenkotem ohledně návrhu koalice, protože čelí lhůtě k oznámení svého pokroku.",
+   "whyItMatters": "Výsledek těchto jednání by mohl vést ke konci Netanjahuovy éry.",
+   "location": "Izrael"
   },
-  "ba1c09ea2ba2": {
-   "title": "Trump jmenuje velvyslance při OSN Mikea Walze novým tiskovým mluvčím Bílého domu",
-   "summary": "Prezident Donald Trump oznámil na sociálních sítích, že velvyslanec při Organizaci spojených národů Mike Waltz bude od 1. ledna působit jako další tiskový mluvčí Bílého domu. Waltz dříve zastával vysokou funkci v oblasti národní bezpečnosti, než po incidentu spojeném s citlivým chatem na Signalu odešel. Očekává se, že tuto funkci nastoupí jako třetí tiskový mluvčí v Trumpově druhém funkčním období.",
-   "whyItMatters": null,
+  "ca24629555dc": {
+   "title": "Trump jmenuje Mikea Walze novým tiskovým mluvčím Bílého domu",
+   "summary": "Prezident Donald Trump jmenoval Mikea Walze, současného amerického velvyslance při OSN, novým tiskovým mluvčím Bílého domu. Waltz, který dříve působil jako poradce pro národní bezpečnost, má funkci převzít v lednu. Prohlásil, že bude „bojovníkem“ prezidenta Trumpa.",
+   "whyItMatters": "Toto jmenování přichází v době, kdy se Trump potýká s nadcházejícím Kongresem ovládaným demokraty, který se chystá zahájit vyšetřování jeho administrativy.",
    "location": "Spojené státy"
   },
-  "63357302000c": {
-   "title": "26 mrtvých při požáru v tunelu poté, co v Číně vzplál náklaďák",
-   "summary": "V tunelu v čínské provincii Fu-ťien vzplál nákladní vůz, což vedlo k požáru, který uvěznil vozidla a lidi. Státní média uvedla, že při incidentu zahynulo 26 lidí. Následně byl zatčen řidič nákladního vozu.",
+  "653c26d17221": {
+   "title": "Americká armáda popravila střelce z Fort Hoodu Nidala Hasana rozstřelem",
+   "summary": "Nidal Hasan, bývalý major americké armády, který v roce 2009 při útoku na Fort Hood zabil 13 lidí, byl v sobotu na Fort Hoodu v Texasu popraven rozstřelem. Tato poprava byla první provedenou americkými ozbrojenými silami od roku 1961 a první rozstřelem od roku 1945.",
+   "whyItMatters": "Americký ministr obrany Pete Hegseth označil popravu střelce z Fort Hoodu rozstřelem za „spravedlnost“.",
+   "location": "Spojené státy"
+  },
+  "3f6af1533e79": {
+   "title": "Izrael tvrdí, že při útoku v Gaze zabil šéfa vojenského křídla Hamásu",
+   "summary": "Izraelská armáda uvedla, že během nočního útoku v Gaze zabila Nafeze Sabiha, velitele vojenského křídla Hamásu. Příbuzný Sabiha potvrdil Al Džazíře, že byl zabit a že se uskuteční pohřební průvod.",
    "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "9481b7275509": {
+   "title": "Požár nákladního auta v čínském tunelu si vyžádal 26 obětí",
+   "summary": "Těžký návěsový kamion vzplál uvnitř dálničního tunelu v jižní provincii Číny. Státní média uvedla, že požár uvěznil vozidla a lidi, což mělo za následek 26 úmrtí.",
+   "whyItMatters": "K incidentu bylo oznámeno, že jde o nejsmrtelnější zaznamenaný požár v silničním tunelu od roku 1999.",
    "location": "Čína"
   },
-  "4906d6c93ec7": {
-   "title": "Letadlo shazuje letáky nad Havanou, což vyvolává odsouzení Kuby",
-   "summary": "V pátek přeletělo nad Havanou malé letadlo a shodilo letáky vyzývající k „nezávislosti“ Kubánců a sáčky instantní bramborové kaše. Akci provedl kanadský pilot Steven Mylrea, který také shodil zásoby, jako je hovězí jerky. Kubánský prezident Miguel Díaz-Canel odsoudil incident jako „jasnou kontrarevoluční provokaci“ a „očividné porušení“ kubánského vzdušného prostoru.",
-   "whyItMatters": "K incidentu došlo uprostřed stávajícího tlaku ze strany Washingtonu na kubánskou vládu.",
-   "location": "Kuba"
+  "79f9342522bd": {
+   "title": "Gambijci hlasují v prezidentských volbách, zatímco úřadující prezident Barrow usiluje o třetí funkční období",
+   "summary": "Obyvatelé Gambie v sobotu začali hlasovat v prezidentských volbách, přičemž současný prezident Adama Barrow je favoritem na získání třetího funkčního období. Volby se konaly v Gambii, která má 1,1 milionu registrovaných voličů.",
+   "whyItMatters": "Voliči vyjádřili obavy ohledně vysokých životních nákladů, výpadků elektřiny, korupce ve vládě, nedostatku pracovních míst a stagnujících demokratických reforem.",
+   "location": "Gambie"
   },
-  "fd8d00b725df": {
-   "title": "Generální ředitel Nvidie Jensen Huang čelí v Washingtonu intenzivnímu dotazování",
-   "summary": "Generální ředitel Nvidie Jensen Huang byl po mnoho hodin vyslýchán zákonodárci na veřejných i neveřejných slyšeních ve Washingtonu. Výslech zahrnoval obvinění týkající se vazeb společnosti na Čínu, špionáže a pašování pokročilých čipů pro umělou inteligenci. Odděleně Nvidia odložila svou čtvrtletní zprávu uprostřed probíhajícího vyšetřování představenstva Huanga a možných porušení vývozních kontrol.",
-   "whyItMatters": "Slyšení a vyšetřování se týkají pokročilých čipů, které jsou klíčové pro technologii umělé inteligence a americké vývozní kontroly.",
-   "location": "Spojené státy"
-  },
-  "d3514713a866": {
-   "title": "Pět mrtvých při výbuchu v ruském jaderném výzkumném zařízení v Sarovu",
-   "summary": "Při nehodě spojené se spontánním výbuchem a požárem v jaderném výzkumném zařízení v Sarovu v Rusku zahynulo pět lidí. Zařízení vyvíjí jaderné a konvenční zbraně a hlavice pro strategické rakety. Úřady uvedly, že situace je pod kontrolou a nepředstavuje hrozbu pro veřejnost.",
-   "whyItMatters": null,
-   "location": "Rusko"
-  },
-  "a3c1bc083acb": {
-   "title": "Spojené království a Francie odsuzují Rusko kvůli údajnému uniklému přepisu hovoru",
-   "summary": "Spojené království a Francie vydaly důrazné výtky vůči Rusku ohledně údajně uniklého přepisu rozhovoru mezi premiérem Andym Burnhamem a prezidentem Emmanuelem Macronem. Obě vlády uvedly, že přepis je falešný, přičemž Francie povolala svého ruského vyslance do Paříže. Ruská tvrzení označili britští a francouzští představitelé za „nový minimum“ a „hrubou dezinformaci“.",
-   "whyItMatters": "Sporná záležitost zahrnuje obvinění Kremlu týkající se rozhovoru vůdců, což vedlo k diplomatickým krokům jak Spojeného království, tak Francie.",
-   "location": null
-  },
-  "647b43eb8c8d": {
-   "title": "Agent ICE postřelil muže v San Antoniu v Texasu",
-   "summary": "Agent Úřadu pro imigraci a celní správu USA (ICE) v pátek postřelil a zranil muže v San Antoniu ve státě Texas. Muž byl postřelen do trupu a v nemocnici je ve kritickém stavu. Úřady uvedly, že během incidentu dva příslušníci ICE muže pronásledovali.",
-   "whyItMatters": "K incidentu se odkazuje jako k součásti série střelb po celých Spojených státech, zatímco agenti provádějí masivní deportační kampaň.",
-   "location": "Spojené státy"
+  "ef806db65cc2": {
+   "title": "Šéf britské zpravodajské agentury odhaduje, že na Ukrajině bylo zabito více než 600 000 ruských vojáků",
+   "summary": "Šéf britské zpravodajské služby pro zahraničí uvedl, že od začátku rozsáhlé invaze před téměř pěti lety bylo na Ukrajině zabito více než 600 000 ruských vojáků. Podle šéfa agentury je tento počet součástí více než 1,6 milionu ztrát, které Rusko na Ukrajině utrpělo. Nová odhadovaná čísla jsou přibližně o 100 000 vyšší než předchozí odhad Spojeného království.",
+   "whyItMatters": "Zdroj také uvedl, že náklady jsou pociťovány po celém Rusku, včetně celostátního nedostatku paliva a prudce rostoucího rozpočtového schodku.",
+   "location": "Ukrajina"
   }
  }
 }
