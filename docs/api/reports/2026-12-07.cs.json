@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-07",
+ "overview": "Dnešní globální události zahrnují významné politické vývoje v Izraeli a Francii spolu s vojenskými incidenty na Blízkém východě. Mezi další pozoruhodné zprávy patří výsledek prezidentských voleb v Gambii a soudní řízení v Německu a Francii.",
+ "events": {
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot se chystá sestavit novou izraelskou vládu, aby sesadil Netanjahua",
+   "summary": "Gadi Eisenkot, rival Benjamina Netanjahua, oznámil kroky směřující k vytvoření nové izraelské vládnoucí koalice. Řekl prezidentovi Isaacu Herzogovi, že je připraven sestavit vládu, kterou musí schválit izraelský parlament. Eisenkotova koalice v současnosti postrádá 61 křesel potřebných k většině.",
+   "whyItMatters": "Vytvoření nové vlády by mohlo vést ke konci funkčního období Benjamina Netanjahua ve funkci premiéra.",
+   "location": "Izrael"
+  },
+  "bdeb02c5a5d2": {
+   "title": "Americká armáda potvrzuje sestřelení F-16 poblíž Hormuzského průlivu kvůli „nesprávnému zaměření",
+   "summary": "Americký stíhací letoun F-16 se zřítil poblíž Hormuzského průlivu poté, co byl terčem jiného amerického letadla. Centrální velitelství USA uvedlo, že ke sražení došlo v pátek a pilot byl zachráněn poté, co se katapultoval. Podle zpráv americká armáda incident vyšetřuje.",
+   "whyItMatters": null,
+   "location": "Hormuzský průliv"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow získal třetí funkční období v gambijských prezidentských volbách",
+   "summary": "Gambijský prezident Adama Barrow zvítězil ve třetím funkčním období v prezidentských volbách v zemi. Těsně porazil svého hlavního soupeře Ousainu Darboea. Barrow se dříve zavázal, že bude působit jako přechodný vůdce.",
+   "whyItMatters": "Volby se konaly uprostřed obav z rostoucích cen a nedostatku pracovních míst, které podnítily nelegální migraci do Evropy.",
+   "location": "Gambie"
+  },
+  "d05b101e34e5": {
+   "title": "Izrael tvrdí, že úder zabil vysokého vojenského vůdce Hamásu v Gaze",
+   "summary": "Izrael uvedl, že noční úder v Gaze zabil velitele vojenského křídla Hamásu, identifikovaného jako Nafez Sbaih nebo Nafez Sabih. Izraelští představitelé oznámili, že šlo o pátého velitele vojenského křídla Hamásu zabitého od začátku války. Al-Džazíra uvedla, že úder zabil nejméně dva Palestince a že Gaza Civil Defence vyzvedla dvě těla.",
+   "whyItMatters": "K útoku došlo v době, kdy se Rada pro mír administrativy Trumpa snažila prosadit plán na odzbrojení Hamásu a stažení izraelských sil z území.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Francouzský mediální magnát Vincent Bolloré čelí soudu v souvislosti s obviněními z korupce v Togu",
+   "summary": "Francouzský mediální magnát Vincent Bolloré má v pondělí stanout před soudem v Paříži. Čelí obviněním souvisejícím s údajným ovlivňováním togojského prezidenta v letech 2009 až 2011 výměnou za lukrativní přístavní kontrakty. Neidentifikovaný muž fackoval Bollorého, když vstupoval do soudní síně.",
+   "whyItMatters": null,
+   "location": "Francie"
+  },
+  "79104a554907": {
+   "title": "Le Penová se v Římě setkává s Meloniovou uprostřed evropského politického manévrování",
+   "summary": "Francouzská kandidátka na prezidentku Marine Le Penová se v Římě setkala s italskou premiérkou Giorgiou Meloniovou. Le Penová, která v předvolebních průzkumech vede před francouzskými prezidentskými volbami v dubnu, vyzvala k alianci Francie, Itálie a Španělska za účelem reformy Evropské unie.",
+   "whyItMatters": "Setkání se koná v době, kdy se odvážnější konzervativní a krajně pravicové strany snaží budovat vliv a zkoumat možné aliance před volbami, které by mohly přetvořit politickou rovnováhu Evropy.",
+   "location": "Itálie"
+  },
+  "5a4b8ba70791": {
+   "title": "Vůdce amerického Senátu Chuck Schumer oznámil, že se v roce 2028 nebude ucházet o znovuzvolení",
+   "summary": "Lídr demokratické většiny v Senátu Chuck Schumer v neděli oznámil, že se v roce 2028 nebude ucházet o znovuzvolení. Schumer, který poprvé získal svůj post v roce 1974, uvedl, že zbývající čas využije k prosazování hospodářských iniciativ strany. Svou kariéru v Kongresu zakončí příštími dvěma lety jako lídr senátní většiny.",
+   "whyItMatters": null,
+   "location": "Spojené státy"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla a SpaceX ukončily jednání o fúzi",
+   "summary": "Tesla a SpaceX Elona Muska opustily jednání o možné megafúzi. Společnosti uvedly, že nedokázaly dosáhnout dohody, přičemž jako překážka bylo uváděno ocenění.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Útok Húsíů zasáhl mrakodrap a elektrárnu v Saúdské Arábii",
+   "summary": "Jemenskí húsíovští povstalci v neděli zasáhli mrakodrap v Rijádu a elektrárnu na saúdskoarabském ostrově Farasan. Útoky, které jsou součástí série nedávných úderů, vyostřily napětí v regionu.",
+   "whyItMatters": "Útoky jsou popisovány jako součást nejnovější fronty ve válce v Íránu.",
+   "location": "Saúdská Arábie"
+  }
+ }
+}

@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-06",
- "overview": "Dnešní globální události zahrnují vojenské akce a politický vývoj v několika regionech, včetně incidentu s americkým letounem poblíž Íránu a pokračujících politických manévrů v Izraeli. Kromě toho se v různých zemích odehrávají domácí události, jako jsou volby v Gambii a bezpečnostní operace v Pákistánu a Gaze.",
+ "date": "2026-12-07",
+ "overview": "Dnešní globální události zahrnují významné politické vývoje v Izraeli a Francii spolu s vojenskými incidenty na Blízkém východě. Mezi další pozoruhodné zprávy patří výsledek prezidentských voleb v Gambii a soudní řízení v Německu a Francii.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Americké stíhačky F-16 havarovaly poblíž Íránu; pilot byl zachráněn",
-   "summary": "Americký stíhací letoun F-16 se zřítil poblíž Hormuzského průlivu. Pilot byl zachráněn a americký prezident Donald Trump uvedl, že pilot je v dobrém stavu. Íránská armáda později tvrdila, že letoun byl omylem sestřelen jiným americkým F-16.",
-   "whyItMatters": "K incidentu došlo uprostřed mírného konfliktu mezi USA a Íránem.",
-   "location": "Hormuzský průliv"
-  },
-  "e9be868ca21e": {
-   "title": "Hizballáh slibuje neomezené protesty proti libanonské vládě",
-   "summary": "Vůdce Hizballáhu Naim Kássem oznámil politickou kampaň protestů a občanských akcí proti libanonské vládě. Tyto akce přicházejí po několika dnech střetů v Bejrútu, do nichž byly zapojeny demonstrace podporující Hizballáh a bezpečnostní síly. Při střetech tento týden bylo zraněno více než 80 libanonských vojáků a příslušníků bezpečnostních složek.",
-   "whyItMatters": "Protesty pramení ze sporu ohledně snah vlády odzbrojit milici podporovanou Íránem.",
-   "location": "Libanon"
-  },
-  "291ee43594c2": {
-   "title": "Bojovníci zabili osm rukojmích při útoku na pákistánský těžební projekt",
-   "summary": "Vojáci-teroristé zaútočili na těžební tábor na měď a zlato v pákistánské provincii Balúčistán a vzali kolem dvou desítek lidí jako rukojmí. Zabito bylo osm lidí, včetně tří cizinců: Australana a dvou Jihoafričanů. Bezpečnostní síly během záchranné operace zabily sedm ozbrojenců.",
-   "whyItMatters": null,
-   "location": "Pákistán"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot čelí termínu pro sestavení vlády v Izraeli",
-   "summary": "Gadi Eisenkot, rival premiéra Benjamina Netanjahua, se snaží v Izraeli sestavit novou vládu. Ultraortodoxní představitelé se setkali s Eisenkotem ohledně návrhu koalice, protože čelí lhůtě k oznámení svého pokroku.",
-   "whyItMatters": "Výsledek těchto jednání by mohl vést ke konci Netanjahuovy éry.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot se chystá sestavit novou izraelskou vládu, aby sesadil Netanjahua",
+   "summary": "Gadi Eisenkot, rival Benjamina Netanjahua, oznámil kroky směřující k vytvoření nové izraelské vládnoucí koalice. Řekl prezidentovi Isaacu Herzogovi, že je připraven sestavit vládu, kterou musí schválit izraelský parlament. Eisenkotova koalice v současnosti postrádá 61 křesel potřebných k většině.",
+   "whyItMatters": "Vytvoření nové vlády by mohlo vést ke konci funkčního období Benjamina Netanjahua ve funkci premiéra.",
    "location": "Izrael"
   },
-  "ca24629555dc": {
-   "title": "Trump jmenuje Mikea Walze novým tiskovým mluvčím Bílého domu",
-   "summary": "Prezident Donald Trump jmenoval Mikea Walze, současného amerického velvyslance při OSN, novým tiskovým mluvčím Bílého domu. Waltz, který dříve působil jako poradce pro národní bezpečnost, má funkci převzít v lednu. Prohlásil, že bude „bojovníkem“ prezidenta Trumpa.",
-   "whyItMatters": "Toto jmenování přichází v době, kdy se Trump potýká s nadcházejícím Kongresem ovládaným demokraty, který se chystá zahájit vyšetřování jeho administrativy.",
-   "location": "Spojené státy"
-  },
-  "653c26d17221": {
-   "title": "Americká armáda popravila střelce z Fort Hoodu Nidala Hasana rozstřelem",
-   "summary": "Nidal Hasan, bývalý major americké armády, který v roce 2009 při útoku na Fort Hood zabil 13 lidí, byl v sobotu na Fort Hoodu v Texasu popraven rozstřelem. Tato poprava byla první provedenou americkými ozbrojenými silami od roku 1961 a první rozstřelem od roku 1945.",
-   "whyItMatters": "Americký ministr obrany Pete Hegseth označil popravu střelce z Fort Hoodu rozstřelem za „spravedlnost“.",
-   "location": "Spojené státy"
-  },
-  "3f6af1533e79": {
-   "title": "Izrael tvrdí, že při útoku v Gaze zabil šéfa vojenského křídla Hamásu",
-   "summary": "Izraelská armáda uvedla, že během nočního útoku v Gaze zabila Nafeze Sabiha, velitele vojenského křídla Hamásu. Příbuzný Sabiha potvrdil Al Džazíře, že byl zabit a že se uskuteční pohřební průvod.",
+  "bdeb02c5a5d2": {
+   "title": "Americká armáda potvrzuje sestřelení F-16 poblíž Hormuzského průlivu kvůli „nesprávnému zaměření",
+   "summary": "Americký stíhací letoun F-16 se zřítil poblíž Hormuzského průlivu poté, co byl terčem jiného amerického letadla. Centrální velitelství USA uvedlo, že ke sražení došlo v pátek a pilot byl zachráněn poté, co se katapultoval. Podle zpráv americká armáda incident vyšetřuje.",
    "whyItMatters": null,
-   "location": "Gaza"
+   "location": "Hormuzský průliv"
   },
-  "9481b7275509": {
-   "title": "Požár nákladního auta v čínském tunelu si vyžádal 26 obětí",
-   "summary": "Těžký návěsový kamion vzplál uvnitř dálničního tunelu v jižní provincii Číny. Státní média uvedla, že požár uvěznil vozidla a lidi, což mělo za následek 26 úmrtí.",
-   "whyItMatters": "K incidentu bylo oznámeno, že jde o nejsmrtelnější zaznamenaný požár v silničním tunelu od roku 1999.",
-   "location": "Čína"
-  },
-  "79f9342522bd": {
-   "title": "Gambijci hlasují v prezidentských volbách, zatímco úřadující prezident Barrow usiluje o třetí funkční období",
-   "summary": "Obyvatelé Gambie v sobotu začali hlasovat v prezidentských volbách, přičemž současný prezident Adama Barrow je favoritem na získání třetího funkčního období. Volby se konaly v Gambii, která má 1,1 milionu registrovaných voličů.",
-   "whyItMatters": "Voliči vyjádřili obavy ohledně vysokých životních nákladů, výpadků elektřiny, korupce ve vládě, nedostatku pracovních míst a stagnujících demokratických reforem.",
+  "43e43d40d4e5": {
+   "title": "Adama Barrow získal třetí funkční období v gambijských prezidentských volbách",
+   "summary": "Gambijský prezident Adama Barrow zvítězil ve třetím funkčním období v prezidentských volbách v zemi. Těsně porazil svého hlavního soupeře Ousainu Darboea. Barrow se dříve zavázal, že bude působit jako přechodný vůdce.",
+   "whyItMatters": "Volby se konaly uprostřed obav z rostoucích cen a nedostatku pracovních míst, které podnítily nelegální migraci do Evropy.",
    "location": "Gambie"
   },
-  "ef806db65cc2": {
-   "title": "Šéf britské zpravodajské agentury odhaduje, že na Ukrajině bylo zabito více než 600 000 ruských vojáků",
-   "summary": "Šéf britské zpravodajské služby pro zahraničí uvedl, že od začátku rozsáhlé invaze před téměř pěti lety bylo na Ukrajině zabito více než 600 000 ruských vojáků. Podle šéfa agentury je tento počet součástí více než 1,6 milionu ztrát, které Rusko na Ukrajině utrpělo. Nová odhadovaná čísla jsou přibližně o 100 000 vyšší než předchozí odhad Spojeného království.",
-   "whyItMatters": "Zdroj také uvedl, že náklady jsou pociťovány po celém Rusku, včetně celostátního nedostatku paliva a prudce rostoucího rozpočtového schodku.",
-   "location": "Ukrajina"
+  "d05b101e34e5": {
+   "title": "Izrael tvrdí, že úder zabil vysokého vojenského vůdce Hamásu v Gaze",
+   "summary": "Izrael uvedl, že noční úder v Gaze zabil velitele vojenského křídla Hamásu, identifikovaného jako Nafez Sbaih nebo Nafez Sabih. Izraelští představitelé oznámili, že šlo o pátého velitele vojenského křídla Hamásu zabitého od začátku války. Al-Džazíra uvedla, že úder zabil nejméně dva Palestince a že Gaza Civil Defence vyzvedla dvě těla.",
+   "whyItMatters": "K útoku došlo v době, kdy se Rada pro mír administrativy Trumpa snažila prosadit plán na odzbrojení Hamásu a stažení izraelských sil z území.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Francouzský mediální magnát Vincent Bolloré čelí soudu v souvislosti s obviněními z korupce v Togu",
+   "summary": "Francouzský mediální magnát Vincent Bolloré má v pondělí stanout před soudem v Paříži. Čelí obviněním souvisejícím s údajným ovlivňováním togojského prezidenta v letech 2009 až 2011 výměnou za lukrativní přístavní kontrakty. Neidentifikovaný muž fackoval Bollorého, když vstupoval do soudní síně.",
+   "whyItMatters": null,
+   "location": "Francie"
+  },
+  "79104a554907": {
+   "title": "Le Penová se v Římě setkává s Meloniovou uprostřed evropského politického manévrování",
+   "summary": "Francouzská kandidátka na prezidentku Marine Le Penová se v Římě setkala s italskou premiérkou Giorgiou Meloniovou. Le Penová, která v předvolebních průzkumech vede před francouzskými prezidentskými volbami v dubnu, vyzvala k alianci Francie, Itálie a Španělska za účelem reformy Evropské unie.",
+   "whyItMatters": "Setkání se koná v době, kdy se odvážnější konzervativní a krajně pravicové strany snaží budovat vliv a zkoumat možné aliance před volbami, které by mohly přetvořit politickou rovnováhu Evropy.",
+   "location": "Itálie"
+  },
+  "5a4b8ba70791": {
+   "title": "Vůdce amerického Senátu Chuck Schumer oznámil, že se v roce 2028 nebude ucházet o znovuzvolení",
+   "summary": "Lídr demokratické většiny v Senátu Chuck Schumer v neděli oznámil, že se v roce 2028 nebude ucházet o znovuzvolení. Schumer, který poprvé získal svůj post v roce 1974, uvedl, že zbývající čas využije k prosazování hospodářských iniciativ strany. Svou kariéru v Kongresu zakončí příštími dvěma lety jako lídr senátní většiny.",
+   "whyItMatters": null,
+   "location": "Spojené státy"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla a SpaceX ukončily jednání o fúzi",
+   "summary": "Tesla a SpaceX Elona Muska opustily jednání o možné megafúzi. Společnosti uvedly, že nedokázaly dosáhnout dohody, přičemž jako překážka bylo uváděno ocenění.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Útok Húsíů zasáhl mrakodrap a elektrárnu v Saúdské Arábii",
+   "summary": "Jemenskí húsíovští povstalci v neděli zasáhli mrakodrap v Rijádu a elektrárnu na saúdskoarabském ostrově Farasan. Útoky, které jsou součástí série nedávných úderů, vyostřily napětí v regionu.",
+   "whyItMatters": "Útoky jsou popisovány jako součást nejnovější fronty ve válce v Íránu.",
+   "location": "Saúdská Arábie"
   }
  }
 }

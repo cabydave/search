@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-06",
- "overview": "Evenimentele globale de astăzi includ acțiuni militare și evoluții politice în mai multe regiuni, inclusiv un incident cu un avion american în apropierea Iranului și manevre politice în curs în Israel. În plus, diverse națiuni înregistrează evenimente interne, precum alegerile din Gambia și operațiunile de securitate din Pakistan și Gaza.",
+ "date": "2026-12-07",
+ "overview": "Evenimentele globale de astăzi includ evoluții politice semnificative în Israel și Franța, alături de incidente militare în Orientul Mijlociu. Alte știri remarcabile includ un rezultat al alegerilor prezidențiale din Gambia și proceduri judiciare în Germania și Franța.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Avionul cu reacție american F-16 se prăbușește lângă Iran; pilotul este salvat",
-   "summary": "Un avion de luptă F-16 american s-a prăbușit în apropierea Strâmtorii Hormuz. Pilotul a fost salvat, iar președintele SUA, Donald Trump, a declarat că pilotul se afla în stare bună. Ulterior, armata Iranului a susținut că avionul a fost doborât din greșeală de un alt F-16 american.",
-   "whyItMatters": "Incidentul a avut loc în contextul unui conflict de intensitate scăzută între Statele Unite și Iran.",
-   "location": "Strâmtoarea Hormuz"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah promite proteste pe termen nelimitat împotriva guvernului libanez",
-   "summary": "Liderul Hezbollahului, Naim Qassem, a anunțat o campanie politică de proteste și acțiune civică împotriva guvernului libanez. Acțiunile vin după zile întregi de confruntări la Beirut, în care au fost implicate demonstrații pro-Hezbollah și forțele de securitate. Peste 80 de soldați libanezi și personal de securitate au fost răniți în confruntările din această săptămână.",
-   "whyItMatters": "Protestele izvorăsc dintr-o dispută privind eforturile guvernului de a dezarma milicia susținută de Iran.",
-   "location": "Liban"
-  },
-  "291ee43594c2": {
-   "title": "Militanți ucid opt ostatici într-un atac asupra unui proiect minier din Pakistan",
-   "summary": "Militanții au atacat un tabără de exploatare a cuprului și aurului din provincia Balochistan din Pakistan, luând o duzină și ceva de persoane ostatici. Opt persoane au fost ucise, inclusiv trei cetățeni străini: un australian și doi sud-africani. Forțele de securitate au ucis șapte bărbați înarmați în timpul operațiunii de salvare.",
-   "whyItMatters": null,
-   "location": "Pakistan"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot se confruntă cu termenul limită pentru a forma guvernul în Israel",
-   "summary": "Gadi Eisenkot, un rival al prim-ministrului Benjamin Netanyahu, încearcă să formeze un nou guvern în Israel. Liderii ultraortodocși s-au întâlnit cu Eisenkot în legătură cu o propunere de coaliție, întrucât acesta se confruntă cu un termen limită pentru a-și anunța progresul.",
-   "whyItMatters": "Rezultatul acestor negocieri ar putea duce la sfârșitul erei Netanyahu.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot se pregătește să formeze un nou guvern israelian pentru a-l înlătura pe Netanyahu",
+   "summary": "Gadi Eisenkot, un rival al lui Benjamin Netanyahu, a anunțat măsuri pentru formarea unei noi coaliții de guvernare israeliene. I-a spus președintelui Isaac Herzog că este pregătit să formeze un guvern, care trebuie aprobat de parlamentul israelian. Coaliția lui Eisenkot are în prezent deficit de 61 de locuri necesare pentru o majoritate.",
+   "whyItMatters": "Formarea unui nou guvern ar putea duce la sfârșitul mandatului lui Benjamin Netanyahu ca prim-ministru.",
    "location": "Israel"
   },
-  "ca24629555dc": {
-   "title": "Trump îl numește pe Mike Waltz noul secretar de presă al Casei Albe",
-   "summary": "Președintele Donald Trump l-a numit pe Mike Waltz, actualul ambasador al SUA la ONU, în funcția de noul secretar de presă al Casei Albe. Waltz, care anterior a ocupat funcția de consilier pentru securitate națională, urmează să preia această funcție în ianuarie. El a declarat că va fi un „luptător” pentru președintele Trump.",
-   "whyItMatters": "Programarea survine în contextul în care Trump se confruntă cu un Congres care urmează să fie controlat de democrați și care se pregătește să lanseze investigații asupra administrației sale.",
-   "location": "Statele Unite"
-  },
-  "653c26d17221": {
-   "title": "Forțele Armate ale SUA îl execută pe atacatorul de la Fort Hood, Nidal Hasan, prin pluton de execuție",
-   "summary": "Nidal Hasan, un fost maior al Armatei SUA care a ucis 13 persoane într-un atac din 2009 la Fort Hood, a fost executat prin pluton de execuție sâmbătă la Fort Hood, în Texas. Această execuție a fost prima efectuată de armata SUA din 1961 și prima prin pluton de execuție din 1945.",
-   "whyItMatters": "Secretarul Apărării SUA, Pete Hegseth, a numit execuția prin pluton de execuție a atacatorului din Fort Hood „dreptate”.",
-   "location": "Statele Unite"
-  },
-  "3f6af1533e79": {
-   "title": "Israel susține că a ucis șeful aripii militare a Hamasului într-un atac din Gaza",
-   "summary": "Forțele armate israeliene au declarat că l-au ucis pe Nafez Sabih, comandantul aripii militare a Hamas, în timpul unei lovituri nocturne în Gaza. Un rudă al lui Sabih a confirmat pentru Al Jazeera că acesta a fost ucis și că va avea loc o procesiune funerară.",
+  "bdeb02c5a5d2": {
+   "title": "Forțele Armate ale SUA confirmă doborârea unui F-16 lângă Strâmtoarea Hormuz din cauza „direcționării incorecte",
+   "summary": "Un avion de luptă american F-16 s-a prăbușit lângă Strâmtoarea Hormuz după ce a fost țintit de o altă aeronavă americană. Comandamentul Central al SUA a declarat că prăbușirea a avut loc vineri, iar pilotul a fost salvat după ce a ejectat. Se relatează că forțele armate americane investighează incidentul.",
    "whyItMatters": null,
-   "location": "Gaza"
+   "location": "Strâmtoarea Hormuz"
   },
-  "9481b7275509": {
-   "title": "Incendiu la un camion într-un tunel chinezesc, 26 de persoane decedate",
-   "summary": "Un camion semiridică de mare tonaj a luat foc în interiorul unui tunel rutier dintr-o provincie din sudul Chinei. Presa de stat a relatat că incendiul a blocat vehiculele și persoanele, ceea ce a dus la 26 de decese.",
-   "whyItMatters": "Incidentul a fost raportat ca fiind cel mai mortal incendiu înregistrat într-un tunel rutier din 1999 încoace.",
-   "location": "China"
-  },
-  "79f9342522bd": {
-   "title": "Gambienii votează la alegerile prezidențiale, iar actualul președinte Barrow își caută al treilea mandat",
-   "summary": "Gambienii au început să voteze sâmbătă într-o alegere prezidențială, actualul președinte Adama Barrow fiind favorit să câștige un al treilea mandat. Alegerile au avut loc în Gambia, care are 1,1 milioane de alegători înregistrați.",
-   "whyItMatters": "Alegătorii și-au exprimat îngrijorările cu privire la costul ridicat al vieții, întreruperile de curent electric, corupția guvernamentală, lipsa locurilor de muncă și blocajul reformelor democratice.",
+  "43e43d40d4e5": {
+   "title": "Adama Barrow câștigă al treilea mandat în alegerile prezidențiale din Gambia",
+   "summary": "Președintele Gambiei, Adama Barrow, a câștigat un al treilea mandat în alegerile prezidențiale din țară. L-a învins cu puțin avans pe principalul său rival, Ousainu Darboe. Barrow promisese anterior că va exercita funcția de lider de tranziție.",
+   "whyItMatters": "Alegerile au avut loc în contextul îngrijorărilor legate de creșterea prețurilor și de lipsa locurilor de muncă, care au alimentat migrația ilegală către Europa.",
    "location": "Gambia"
   },
-  "ef806db65cc2": {
-   "title": "Șeful agenției de spionaj din Marea Britanie estimează că peste 600.000 de soldați ruși au fost uciși în Ucraina",
-   "summary": "Șeful agenției britanice de informații externe a declarat că peste 600.000 de soldați ruși au fost uciși în Ucraina de când a început invazia la scară completă, acum aproape cinci ani. Această cifră face parte din peste 1,6 milioane de pierderi suferite de Rusia în Ucraina, potrivit șefului agenției. Noua estimare este cu aproximativ 100.000 mai mare decât estimarea anterioară a Regatului Unit.",
-   "whyItMatters": "Sursa a declarat de asemenea că costurile se resimt în întreaga Rusie, inclusiv prin penurii naționale de combustibil și un deficit bugetar care crește vertiginos.",
-   "location": "Ucraina"
+  "d05b101e34e5": {
+   "title": "Israel susține că un atac a ucis un înalt lider militar al Hamas din Gaza",
+   "summary": "Israelul a declarat că un atac din noapte în Gaza a ucis un comandant al aripii militare a Hamasului, identificat ca fiind Nafez Sbaih sau Nafez Sabih. Liderii israelieni au raportat că acesta a fost al cincilea șef al aripii militare a Hamasului ucis de la începutul războiului. Al Jazeera a raportat că atacul a ucis cel puțin doi palestinieni, iar Apărarea Civilă din Gaza a recuperat două cadavre.",
+   "whyItMatters": "Greva a avut loc în timp ce Consiliul pentru Pace al administrației Trump încerca să promoveze un plan pentru dezarmarea Hamasului și retragerea forțelor israeliene din teritoriu.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Magnatul francez al mass-mediei Vincent Bolloré se confruntă cu un proces pentru acuzații de corupție în Togo",
+   "summary": "Mogul francez al mass-mediei Vincent Bolloré urmează să fie judecat luni la Paris. Se confruntă cu acuzații legate de presupusa corupere a președintelui Togo-ului între 2009 și 2011, în schimbul unor contracte portuare profitabile. Un bărbat neidentificat l-a dat cu palma pe Bolloré când acesta intra în sala de judecată.",
+   "whyItMatters": null,
+   "location": "Franța"
+  },
+  "79104a554907": {
+   "title": "Le Pen se întâlnește cu Meloni la Roma în contextul manevrelor politice europene",
+   "summary": "Marine Le Pen, candidată la președinția Franței, s-a întâlnit cu prim-ministrul Italiei, Giorgia Meloni, la Roma. Le Pen, care conduce sondajele de opinie înaintea votului prezidențial francez din aprilie, a cerut o alianță între Franța, Italia și Spania pentru reformarea Uniunii Europene.",
+   "whyItMatters": "Întâlnirea are loc într-un moment în care partidele conservatoare și de extremă dreapta, îndrăznite, încearcă să-și consolideze influența și să exploreze alianțe posibile înaintea alegerilor care ar putea reseta echilibrul politic al Europei.",
+   "location": "Italia"
+  },
+  "5a4b8ba70791": {
+   "title": "Liderul Senatului SUA, Chuck Schumer, anunță că nu va candida la realegere în 2028",
+   "summary": "Liderul democraților din Senat, Chuck Schumer, a anunțat duminică că nu va candida la realegere în 2028. Schumer, care și-a câștigat pentru prima dată funcția în 1974, a declarat că va folosi timpul rămas pentru a promova inițiativele economice ale partidului. Își va încheia cariera în Congres cu următorii doi ani în calitate de lider al majorității din Senat.",
+   "whyItMatters": null,
+   "location": "Statele Unite"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla și SpaceX încheie discuțiile privind fuziunea",
+   "summary": "Tesla și SpaceX ale lui Elon Musk au abandonat discuțiile privind o posibilă mega-fuziune. Companiile au declarat că nu au reușit să ajungă la un acord, evaluarea fiind menționată ca punct de blocaj.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Atacul houthi lovește un zgârie-nori și o centrală electrică în Arabia Saudită",
+   "summary": "Rebelii houthi din Yemen au lovit duminică un zgârie-nori din Riad și o centrală electrică de pe insula Farasan din Arabia Saudită. Atacurile, care fac parte dintr-o serie de lovituri recente, au intensificat tensiunile din regiune.",
+   "whyItMatters": "Atacurile sunt descrise ca făcând parte din cel mai recent front al războiului din Iran.",
+   "location": "Arabia Saudită"
   }
  }
 }

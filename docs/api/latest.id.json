@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-06",
- "overview": "Peristiwa global hari ini mencakup tindakan militer dan perkembangan politik di beberapa wilayah, termasuk insiden jet AS di dekat Iran dan manuver politik yang terus berlangsung di Israel. Selain itu, berbagai negara mengalami peristiwa domestik seperti pemilu di Gambia serta operasi keamanan di Pakistan dan Gaza.",
+ "date": "2026-12-07",
+ "overview": "Peristiwa global hari ini menampilkan perkembangan politik penting di Israel dan Prancis, disertai insiden militer di Timur Tengah. Berita penting lainnya meliputi hasil pemilihan presiden di Gambia serta proses hukum di Jerman dan Prancis.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Jet US F-16 Jatuh Dekat Iran; Pilot Diselamatkan",
-   "summary": "Sebuah jet tempur F-16 AS jatuh di dekat Selat Hormuz. Pilotnya berhasil diselamatkan, dan Presiden AS Donald Trump menyatakan bahwa kondisi pilot tersebut baik. Militer Iran kemudian mengklaim bahwa jet tersebut ditembak jatuh secara keliru oleh F-16 AS lainnya.",
-   "whyItMatters": "Insiden tersebut terjadi di tengah konflik berskala rendah antara AS dan Iran.",
-   "location": "Selat Hormuz"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah Berjanji Akan Melakukan Protes Tanpa Batas Waktu Terhadap Pemerintah Lebanon",
-   "summary": "Pemimpin Hezbollah Naim Qassem mengumumkan kampanye politik berupa protes dan aksi sipil terhadap pemerintah Lebanon. Aksi tersebut muncul setelah beberapa hari bentrokan di Beirut yang melibatkan demonstrasi pendukung Hezbollah dan pasukan keamanan. Lebih dari 80 tentara dan personel keamanan Lebanon telah terluka dalam bentrokan pekan ini.",
-   "whyItMatters": "Protes-protes ini berasal dari sengketa terkait upaya pemerintah untuk melucuti senjata milisi yang didukung Iran.",
-   "location": "Libanon"
-  },
-  "291ee43594c2": {
-   "title": "Milisi Membunuh Delapan Sandera dalam Serangan terhadap Proyek Pertambangan Pakistan",
-   "summary": "Para militan menyerang kamp penambangan tembaga dan emas di provinsi Balochistan, Pakistan, lalu menyandera sekitar dua lusin orang. Delapan orang tewas, termasuk tiga warga negara asing: seorang warga Australia dan dua warga Afrika Selatan. Pasukan keamanan menembak mati tujuh orang bersenjata selama operasi penyelamatan.",
-   "whyItMatters": null,
-   "location": "Pakistan"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot Menghadapi Batas Waktu untuk membentuk Pemerintahan di Israel",
-   "summary": "Gadi Eisenkot, saingan Perdana Menteri Benjamin Netanyahu, sedang berupaya membentuk pemerintahan baru di Israel. Para pemimpin ultra-ortodoks telah bertemu dengan Eisenkot terkait usulan koalisi, karena ia menghadapi tenggat waktu untuk mengumumkan kemajuannya.",
-   "whyItMatters": "Hasil dari negosiasi ini bisa mengakhiri era Netanyahu.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot Bergerak untuk Membentuk Pemerintah Israel Baru guna Menggulingkan Netanyahu",
+   "summary": "Gadi Eisenkot, pesaing Benjamin Netanyahu, mengumumkan langkah-langkah menuju pembentukan koalisi pemerintahan Israel yang baru. Ia mengatakan kepada Presiden Isaac Herzog bahwa ia siap membentuk pemerintahan, yang harus disetujui oleh parlemen Israel. Koalisi Eisenkot saat ini masih kekurangan 61 kursi yang diperlukan untuk meraih mayoritas.",
+   "whyItMatters": "Pembentukan pemerintahan baru dapat mengakhiri masa jabatan Benjamin Netanyahu sebagai perdana menteri.",
    "location": "Israel"
   },
-  "ca24629555dc": {
-   "title": "Trump Menunjuk Mike Waltz sebagai Sekretaris Pers Baru Gedung Putih",
-   "summary": "Presiden Donald Trump telah menunjuk Mike Waltz, Duta Besar AS untuk PBB saat ini, sebagai sekretaris pers Gedung Putih yang baru. Waltz, yang sebelumnya menjabat sebagai penasihat keamanan nasional, dijadwalkan mengambil alih peran tersebut pada Januari. Ia menyatakan bahwa ia akan menjadi seorang 'pejuang' bagi Presiden Trump.",
-   "whyItMatters": "Pertemuan tersebut terjadi saat Trump menghadapi Kongres yang akan segera dikuasai Partai Demokrat dan bersiap meluncurkan penyelidikan terhadap pemerintahannya.",
-   "location": "Amerika Serikat"
-  },
-  "653c26d17221": {
-   "title": "Militer AS Mengeksekusi Penembak Fort Hood, Nidal Hasan, dengan Regu Tembak",
-   "summary": "Nidal Hasan, mantan Mayor Angkatan Darat AS yang menewaskan 13 orang dalam serangan di Fort Hood pada 2009, dieksekusi dengan regu tembak pada Sabtu di Fort Hood, Texas. Eksekusi ini merupakan yang pertama dilakukan oleh militer AS sejak 1961 dan yang pertama melalui regu tembak sejak 1945.",
-   "whyItMatters": "Menteri Pertahanan AS Pete Hegseth menyebut eksekusi regu tembak terhadap pelaku penembakan di Fort Hood sebagai \"keadilan\".",
-   "location": "Amerika Serikat"
-  },
-  "3f6af1533e79": {
-   "title": "Israel mengklaim telah membunuh kepala sayap militer Hamas dalam serangan di Gaza",
-   "summary": "Militer Israel menyatakan telah membunuh Nafez Sabih, komandan sayap militer Hamas, dalam serangan semalaman di Gaza. Seorang kerabat Sabih mengonfirmasi kepada Al Jazeera bahwa ia tewas dan bahwa prosesi pemakaman akan digelar.",
+  "bdeb02c5a5d2": {
+   "title": "Militer AS Konfirmasi F-16 Jatuh Dekat Selat Hormuz Akibat 'Penargetan yang Salah'",
+   "summary": "Sebuah jet tempur F-16 AS jatuh di dekat Selat Hormuz setelah menjadi sasaran pesawat Amerika lainnya. Komando Pusat AS menyatakan bahwa kejadian jatuhnya pesawat tersebut terjadi pada hari Jumat, dan pilot berhasil diselamatkan setelah melakukan ejection. Dilaporkan militer AS sedang menyelidiki insiden tersebut.",
    "whyItMatters": null,
-   "location": "Gaza"
+   "location": "Selat Hormuz"
   },
-  "9481b7275509": {
-   "title": "Kebakaran Truk di Terowongan Tiongkok Menewaskan 26 Orang",
-   "summary": "Truk semi-trailer berkapasitas berat terbakar di dalam terowongan jalan raya di sebuah provinsi di Tiongkok selatan. Media pemerintah melaporkan bahwa kebakaran itu menyebabkan kendaraan dan orang-orang terjebak, sehingga menimbulkan 26 kematian.",
-   "whyItMatters": "Insiden tersebut dilaporkan sebagai kebakaran terowongan jalan paling mematikan yang pernah tercatat sejak tahun 1999.",
-   "location": "Tiongkok"
-  },
-  "79f9342522bd": {
-   "title": "Warga Gambia Memilih dalam Pemilihan Presiden saat Petahana Barrow Mencari Masa Jabatan Ketiga",
-   "summary": "Warga Gambia mulai memberikan suara pada hari Sabtu dalam pemilihan presiden, dengan petahana Adama Barrow diunggulkan untuk meraih masa jabatan ketiga. Pemilihan ini berlangsung di Gambia, yang memiliki 1,1 juta pemilih terdaftar.",
-   "whyItMatters": "Para pemilih telah menyampaikan kekhawatiran terkait biaya hidup yang tinggi, pemadaman listrik, korupsi pemerintah, kurangnya lapangan kerja, dan reformasi demokrasi yang mandek.",
+  "43e43d40d4e5": {
+   "title": "Adama Barrow Menang untuk Masa Jabatan Ketiga dalam Pemilihan Presiden Gambia",
+   "summary": "Presiden Gambia Adama Barrow telah memenangkan masa jabatan ketiganya dalam pemilihan presiden negara tersebut. Ia mengalahkan rival utamanya, Ousainu Darboe, dengan selisih tipis. Sebelumnya, Barrow telah berjanji akan menjabat sebagai pemimpin transisi.",
+   "whyItMatters": "Pemilihan diadakan di tengah kekhawatiran atas kenaikan harga dan kurangnya lapangan kerja yang telah memicu migrasi tidak teratur ke Eropa.",
    "location": "Gambia"
   },
-  "ef806db65cc2": {
-   "title": "Kepala Badan Mata-mata Inggris Memperkirakan Lebih dari 600.000 Pasukan Rusia Tewas di Ukraina",
-   "summary": "Kepala badan intelijen luar negeri Inggris menyatakan bahwa lebih dari 600.000 tentara Rusia telah tewas di Ukraina sejak invasi skala penuh dimulai hampir lima tahun lalu. Angka ini merupakan bagian dari lebih dari 1,6 juta korban yang dialami Rusia di Ukraina, menurut kepala badan tersebut. Perkiraan baru ini kira-kira 100.000 lebih tinggi daripada perkiraan sebelumnya dari Inggris.",
-   "whyItMatters": "Sumber tersebut juga menyatakan bahwa dampaknya dirasakan di seluruh Rusia, termasuk kelangkaan bahan bakar di tingkat nasional dan defisit anggaran yang terus membengkak.",
-   "location": "Ukraina"
+  "d05b101e34e5": {
+   "title": "Israel mengklaim serangan menewaskan pemimpin militer senior Hamas di Gaza",
+   "summary": "Israel menyatakan bahwa serangan semalam di Gaza menewaskan seorang komandan sayap militer Hamas yang diidentifikasi sebagai Nafez Sbaih atau Nafez Sabih. Para pemimpin Israel melaporkan bahwa ini adalah kepala sayap militer Hamas kelima yang tewas sejak perang dimulai. Al Jazeera melaporkan bahwa serangan tersebut menewaskan setidaknya dua warga Palestina, dengan Pertahanan Sipil Gaza menemukan dua jenazah.",
+   "whyItMatters": "Serangan tersebut terjadi ketika Dewan Perdamaian pemerintahan Trump berupaya memajukan rencana agar Hamas melepaskan senjatanya dan pasukan Israel menarik diri dari wilayah tersebut.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Miliarder Media Prancis Vincent Bolloré Menghadapi Persidangan atas Tuduhan Korupsi di Togo",
+   "summary": "Taipan media Prancis Vincent Bolloré dijadwalkan menghadapi persidangan di Paris pada hari Senin. Ia menghadapi tuduhan terkait dugaan upaya merusak integritas presiden Togo antara tahun 2009 dan 2011 sebagai imbalan atas kontrak pelabuhan yang menguntungkan. Seorang pria tak dikenal menampar Bolloré saat ia memasuki pengadilan.",
+   "whyItMatters": null,
+   "location": "Prancis"
+  },
+  "79104a554907": {
+   "title": "Le Pen bertemu Meloni di Roma di tengah manuver politik Eropa",
+   "summary": "Calon presiden Prancis Marine Le Pen bertemu dengan Perdana Menteri Italia Giorgia Meloni di Roma. Le Pen, yang memimpin jajak pendapat menjelang pemilihan presiden Prancis pada April, menyerukan aliansi antara Prancis, Italia, dan Spanyol untuk mereformasi Uni Eropa.",
+   "whyItMatters": "Pertemuan tersebut berlangsung ketika partai-partai konservatif dan sayap kanan ekstrem yang semakin berani berupaya membangun pengaruh serta menjajaki kemungkinan aliansi menjelang pemilu yang dapat mengubah keseimbangan politik Eropa.",
+   "location": "Italia"
+  },
+  "5a4b8ba70791": {
+   "title": "Pemimpin Senat AS Chuck Schumer Mengumumkan Akan Tidak Maju Pemilihan Ulang pada 2028",
+   "summary": "Pemimpin Senat Partai Demokrat Chuck Schumer mengumumkan pada hari Minggu bahwa ia tidak akan mencalonkan diri kembali pada 2028. Schumer, yang pertama kali menjabat pada 1974, menyatakan bahwa ia akan menggunakan sisa waktunya untuk mendorong inisiatif ekonomi partai. Ia akan mengakhiri karier di Kongres dengan dua tahun ke depan sebagai pemimpin mayoritas Senat.",
+   "whyItMatters": null,
+   "location": "Amerika Serikat"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla dan SpaceX Menghentikan Pembicaraan Penggabungan",
+   "summary": "Tesla dan SpaceX milik Elon Musk telah menghentikan pembahasan mengenai potensi penggabungan raksasa. Perusahaan-perusahaan tersebut menyatakan bahwa mereka tidak dapat mencapai kesepakatan, dengan valuasi disebut sebagai titik perselisihan utama.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Serangan Houthi Menyerang Gedung Tinggi dan Pembangkit Listrik di Arab Saudi",
+   "summary": "Pemberontak Houthi Yaman menyerang sebuah gedung pencakar langit di Riyadh dan sebuah pembangkit listrik di Pulau Farasan, Arab Saudi, pada hari Minggu. Serangan-serangan tersebut, yang merupakan bagian dari serangkaian serangan belakangan ini, telah memperburuk ketegangan di kawasan tersebut.",
+   "whyItMatters": "Serangan-serangan tersebut digambarkan sebagai bagian dari garis depan terbaru dalam perang Iran.",
+   "location": "Arab Saudi"
   }
  }
 }

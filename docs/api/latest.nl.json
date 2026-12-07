@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "nl",
- "date": "2026-12-06",
- "overview": "De wereldwijde gebeurtenissen van vandaag omvatten militaire acties en politieke ontwikkelingen in verschillende regio's, waaronder een incident met een Amerikaans straalvliegtuig nabij Iran en aanhoudende politieke manoeuvres in Israël. Daarnaast zien verschillende landen binnenlandse gebeurtenissen, zoals verkiezingen in Gambia en veiligheidsoperaties in Pakistan en Gaza.",
+ "date": "2026-12-07",
+ "overview": "De wereldwijde gebeurtenissen van vandaag omvatten belangrijke politieke ontwikkelingen in Israël en Frankrijk, naast militaire incidenten in het Midden-Oosten. Andere opvallende verhalen zijn onder meer een uitslag van de presidentsverkiezingen in Gambia en gerechtelijke procedures in Duitsland en Frankrijk.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Amerikaanse F-16-jet stort neer nabij Iran; piloot gered",
-   "summary": "Een Amerikaanse F-16-jachtvliegtuig stortte neer nabij de Straat van Hormuz. De piloot werd gered, en de Amerikaanse president Donald Trump verklaarde dat de piloot in goede conditie was. Het Iraanse leger beweerde later dat het vliegtuig ten onrechte door een ander Amerikaans F-16 was neergeschoten.",
-   "whyItMatters": "Het incident vond plaats te midden van een laagintensieve conflictsituatie tussen de VS en Iran.",
-   "location": "Straat van Hormuz"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah zwerft onbepaalde protesten tegen de Libanese regering",
-   "summary": "Hezbollah-leider Naim Qassem heeft een politieke campagne van protesten en burgerlijke acties tegen de Libanese regering aangekondigd. De acties volgen op dagenlange confrontaties in Beiroet tussen pro-Hezbollah-demonstraties en veiligheidstroepen. Meer dan 80 Libanese soldaten en veiligheidsmedewerkers zijn deze week bij de confrontaties gewond geraakt.",
-   "whyItMatters": "De protesten vloeien voort uit een geschil over de inspanningen van de regering om de door Iran gesteunde milities te ontwapenen.",
-   "location": "Libanon"
-  },
-  "291ee43594c2": {
-   "title": "Militanten doden acht gijzelaars bij aanval op mijnbouwproject in Pakistan",
-   "summary": "Militanten hebben een koper- en goudmijnkamp in de Pakistaanse provincie Balochistan aangevallen en ongeveer twee dozijn mensen gegijzeld. Acht mensen zijn gedood, onder wie drie buitenlandse staatsburgers: een Australiër en twee Zuid-Afrikanen. De veiligheidstroepen hebben tijdens de reddingsoperatie zeven gewapende mannen gedood.",
-   "whyItMatters": null,
-   "location": "Pakistan"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot staat voor een deadline om een regering te vormen in Israël",
-   "summary": "Gadi Eisenkot, een rivaal van premier Benjamin Netanyahu, probeert in Israël een nieuwe regering te vormen. Ultraorthodoxe leiders hebben met Eisenkot gesproken over een coalitievoorstel, terwijl hij te maken heeft met een deadline om zijn voortgang bekend te maken.",
-   "whyItMatters": "Het resultaat van deze onderhandelingen zou kunnen leiden tot het einde van het Netanyahu-tijdperk.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot vormt nieuwe Israëlische regering om Netanyahu af te zetten",
+   "summary": "Gadi Eisenkot, een rivaal van Benjamin Netanyahu, heeft stappen aangekondigd richting de vorming van een nieuwe Israëlische regeringscoalitie. Hij zei tegen president Isaac Herzog dat hij klaar is om een regering te vormen, die door het Israëlische parlement moet worden goedgekeurd. Eisenkots coalitie heeft momenteel nog niet de 61 zetels nodig voor een meerderheid.",
+   "whyItMatters": "De vorming van een nieuwe regering zou kunnen leiden tot het einde van het premierschap van Benjamin Netanyahu.",
    "location": "Israël"
   },
-  "ca24629555dc": {
-   "title": "Trump benoemt Mike Waltz tot nieuwe perssecretaris van het Witte Huis",
-   "summary": "President Donald Trump heeft Mike Waltz, de huidige Amerikaanse ambassadeur bij de VN, benoemd tot de nieuwe perssecretaris van het Witte Huis. Waltz, die eerder nationaal veiligheidsadviseur was, zal in januari de functie overnemen. Hij verklaarde dat hij een 'strijder' voor president Trump zal zijn.",
-   "whyItMatters": "De benoeming komt op een moment dat Trump wordt geconfronteerd met een aanstaand Congres onder Democratische controle, dat zich voorbereidt om onderzoeken naar zijn regering te starten.",
-   "location": "Verenigde Staten"
-  },
-  "653c26d17221": {
-   "title": "Amerikaanse strijdkrachten executeren schutter van Fort Hood, Nidal Hasan, door vuurpeloton",
-   "summary": "Nidal Hasan, een voormalig majoor van het Amerikaanse leger die in 2009 bij een aanval op Fort Hood 13 mensen doodde, is zaterdag bij Fort Hood in Texas door een vuurpeloton geëxecuteerd. Deze executie was de eerste die door het Amerikaanse leger sinds 1961 werd uitgevoerd en de eerste door een vuurpeloton sinds 1945.",
-   "whyItMatters": "De Amerikaanse minister van Defensie Pete Hegseth noemde de executie door een vuurpeloton van de schutter van Fort Hood 'gerechtigheid'.",
-   "location": "Verenigde Staten"
-  },
-  "3f6af1533e79": {
-   "title": "Israël beweert dat het hoofd van de militaire vleugel van Hamas is gedood bij een aanval in Gaza",
-   "summary": "Het Israëlische leger verklaarde dat het Nafez Sabih, de commandant van de militaire vleugel van Hamas, heeft gedood tijdens een nachtelijke aanval in Gaza. Een familielid van Sabih bevestigde tegenover Al Jazeera dat hij is gedood en dat er een begrafenisstoet zou worden gehouden.",
+  "bdeb02c5a5d2": {
+   "title": "Amerikaanse strijdkrachten bevestigen neerhalen van F-16 nabij Straat Hormuz door 'onjuiste doelbepaling'",
+   "summary": "Een Amerikaanse F-16-gevechtsvliegtuig stortte neer nabij de Straat van Hormuz nadat het door een ander Amerikaans vliegtuig was getroffen. Het Amerikaanse Centrale Commando verklaarde dat het neerhalen op vrijdag plaatsvond en dat de piloot werd gered nadat hij uit het vliegtuig was gesprongen. Naar verluidt onderzoekt het Amerikaanse leger het incident.",
    "whyItMatters": null,
-   "location": "Gaza"
+   "location": "Straat van Hormuz"
   },
-  "9481b7275509": {
-   "title": "Brand in vrachtwagen in Chinese tunnel kost 26 levens",
-   "summary": "Een zware semi-vrachtwagen is in brand gevlogen in een snelwegtunnel in een provincie in het zuiden van China. Staatsmedia meldden dat de brand voertuigen en mensen omsloot, met als gevolg 26 doden.",
-   "whyItMatters": "Het incident werd gemeld als de dodelijkste geregistreerde brand in een wegboortunnel sinds 1999.",
-   "location": "China"
-  },
-  "79f9342522bd": {
-   "title": "Inwoners van Gambia stemmen bij presidentsverkiezingen terwijl zittend president Barrow streeft naar een derde termijn",
-   "summary": "Inwoners van Gambia begonnen zaterdag te stemmen bij een presidentsverkiezing, waarbij de zittende president Adama Barrow als favoriet wordt gezien om een derde ambtstermijn te winnen. De verkiezing vond plaats in Gambia, dat 1,1 miljoen geregistreerde kiezers heeft.",
-   "whyItMatters": "Kiezers hebben hun zorgen geuit over de hoge levenskosten, stroomonderbrekingen, overheidscorruptie, het gebrek aan banen en de vastgelopen democratische hervormingen.",
+  "43e43d40d4e5": {
+   "title": "Adama Barrow wint derde termijn bij presidentsverkiezingen in Gambia",
+   "summary": "De Gambische president Adama Barrow heeft een derde termijn gewonnen bij de presidentsverkiezingen in het land. Hij versloeg zijn belangrijkste rivaal Ousainu Darboe met een kleine marge. Barrow had eerder toegezegd als overgangsleider te dienen.",
+   "whyItMatters": "De verkiezingen vonden plaats te midden van zorgen over stijgende prijzen en een gebrek aan banen, die onregelmatige migratie naar Europa hebben aangewakkerd.",
    "location": "Gambia"
   },
-  "ef806db65cc2": {
-   "title": "Hoofd van Britse inlichtingendienst schat dat meer dan 600.000 Russische soldaten in Oekraïne zijn gedood",
-   "summary": "Het hoofd van de Britse inlichtingendienst voor buitenlandse zaken verklaarde dat sinds het begin van de grootschalige invasie bijna vijf jaar geleden meer dan 600.000 Russische soldaten in Oekraïne zijn gedood. Volgens het hoofd van de dienst maakt dit cijfer deel uit van meer dan 1,6 miljoen slachtoffers die Rusland in Oekraïne heeft geleden. De nieuwe schatting ligt ongeveer 100.000 hoger dan de eerdere schatting van het Verenigd Koninkrijk.",
-   "whyItMatters": "De bron verklaarde ook dat de kosten in heel Rusland voelbaar zijn, waaronder een landelijke brandstoftekort en een snel oplopend begrotingstekort.",
-   "location": "Oekraïne"
+  "d05b101e34e5": {
+   "title": "Israël beweert dat een aanval een hoge militaire leider van Hamas in Gaza heeft gedood",
+   "summary": "Israël verklaarde dat een nachtelijke aanval in Gaza een commandant van de militaire vleugel van Hamas heeft gedood, geïdentificeerd als Nafez Sbaih of Nafez Sabih. Israëlische leiders meldden dat dit het vijfde hoofd van de militaire vleugel van Hamas is dat sinds het begin van de oorlog is gedood. Al Jazeera meldde dat de aanval ten minste twee Palestijnen heeft gedood, waarbij de Civiele Bescherming van Gaza twee lichamen heeft geborgen.",
+   "whyItMatters": "De aanval vond plaats terwijl de Raad voor Vrede van de regering-Trump probeerde een plan te bevorderen waarbij Hamas zich zou ontwapenen en Israëlische strijdkrachten zich uit het gebied zouden terugtrekken.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Franse mediamagnaat Vincent Bolloré terechtstaat wegens corruptiebeschuldigingen in Togo",
+   "summary": "De Franse mediamagnaat Vincent Bolloré zal maandag in Parijs terechtstaan. Hij wordt beschuldigd van het vermoedelijk omkopen van de president van Togo tussen 2009 en 2011 in ruil voor lucratieve havencontracten. Een onbekende man gaf Bolloré een klap toen hij de rechtbank binnenkwam.",
+   "whyItMatters": null,
+   "location": "Frankrijk"
+  },
+  "79104a554907": {
+   "title": "Le Pen ontmoet Meloni in Rome te midden van Europese politieke manoeuvres",
+   "summary": "De Franse presidentskandidaat Marine Le Pen heeft in Rome een ontmoeting gehad met de Italiaanse premier Giorgia Meloni. Le Pen, die voorafgaand aan de Franse presidentsverkiezingen in april vooroploopt in de peilingen, riep op tot een alliantie tussen Frankrijk, Italië en Spanje om de Europese Unie te hervormen.",
+   "whyItMatters": "De bijeenkomst vindt plaats terwijl gedurfde conservatieve en extreemrechtse partijen ernaar streven invloed op te bouwen en mogelijke allianties te verkennen, voorafgaand aan verkiezingen die de politieke balans in Europa kunnen hervormen.",
+   "location": "Italië"
+  },
+  "5a4b8ba70791": {
+   "title": "Leider van de Amerikaanse Senaat Chuck Schumer kondigt aan dat hij zich in 2028 niet herkiesbaar zal stellen",
+   "summary": "Democratische leider in de Senaat Chuck Schumer heeft zondag aangekondigd dat hij zich in 2028 niet herkiesbaar zal stellen. Schumer, die voor het eerst in 1974 tot zijn functie werd gekozen, zei dat hij de resterende tijd zal gebruiken om de economische initiatieven van de partij vooruit te stuwen. Hij zal zijn carrière in het Congres afsluiten met de komende twee jaar als leider van de meerderheid in de Senaat.",
+   "whyItMatters": null,
+   "location": "Verenigde Staten"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla en SpaceX beëindigen fusiegesprekken",
+   "summary": "Tesla en SpaceX van Elon Musk hebben de gesprekken over een mogelijke megafusie opgegeven. De bedrijven verklaarden dat ze geen overeenstemming konden bereiken, waarbij de waardering als knelpunt werd genoemd.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Houthi-aanval treft wolkenkrabber en elektriciteitscentrale in Saoedi-Arabië",
+   "summary": "De Houthi-rebellen uit Jemen hebben zondag een wolkenkrabber in Riyad en een elektriciteitscentrale op het eiland Farasan in Saoedi-Arabië aangevallen. De aanvallen, die deel uitmaken van een reeks recente aanvallen, hebben de spanningen in de regio doen toenemen.",
+   "whyItMatters": "De aanvallen worden beschreven als onderdeel van het nieuwste front in de oorlog in Iran.",
+   "location": "Saudi-Arabië"
   }
  }
 }

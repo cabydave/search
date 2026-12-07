@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2026-12-07",
+ "overview": "A mai globális események között szerepelnek jelentős politikai fejlemények Izraelben és Franciaországban, valamint katonai incidensek a Közel-Keleten. További figyelemre méltó hírek közé tartozik egy elnökválasztás eredménye Gambia-ban, valamint jogi eljárások Németországban és Franciaországban.",
+ "events": {
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot új izraeli kormány létrehozására törekszik, hogy kiszorítsa Netanjahut",
+   "summary": "Gadi Eisenkot, Benjamin Netanjahu riválisa bejelentette az új izraeli kormányzó koalíció létrehozása felé tett lépéseket. Isaac Herzog elnöknek azt mondta, kész kormányt alakítani, amelyet az izraeli parlamentnek jóvá kell hagynia. Eisenkot koalíciója jelenleg hiányzik a többséghez szükséges 61 hely.",
+   "whyItMatters": "Egy új kormány kialakulása Benjamin Netanjahu miniszterelnöki tisztségének véget eredményezheti.",
+   "location": "Izrael"
+  },
+  "bdeb02c5a5d2": {
+   "title": "Az amerikai hadsereg megerősíti, hogy egy F-16 lezuhanott a Hormuzi-szoros közelében „helytelen célozás” miatt",
+   "summary": "Egy amerikai F-16 harci repülőgép lezuhanott a Hormuzi-szoros közelében miután egy másik amerikai repülőgép célponttá tette. Az Egyesült Államok Központi Parancsnoksága azt közölte, hogy a lezuhanás pénteken történt, és a pilótát kiszakadása után megmentették. Hírek szerint az amerikai hadsereg vizsgálja az esetet.",
+   "whyItMatters": null,
+   "location": "Hormuzi-szoros"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow harmadik ciklusát nyeri a gambiai elnökválasztáson",
+   "summary": "A gambiai elnök, Adama Barrow harmadik ciklust nyert az ország elnökválasztásán. Alig győzte le fő riválisát, Ousainu Darboét. Barrow korábban azt ígérte, hogy átmeneti vezetőként szolgál.",
+   "whyItMatters": "A választást növekvő árak és munkahelyhiány miatti aggodalmak közepette tartották, amelyek fokozták az Európába irányuló szabálytalan migrációt.",
+   "location": "Gambia"
+  },
+  "d05b101e34e5": {
+   "title": "Izrael azt állítja, hogy a támadás megölte a Gázában tartózkodó Hamás vezető katonai vezetőjét",
+   "summary": "Izrael közölte, hogy egy éjszakai támadás Gázában megölt egy a Hamász katonai szárnyának parancsnokát, akit Nafez Sbaihnek vagy Nafez Sabihnak azonosítottak. Izraeli vezetők szerint ez volt a háború kezdete óta megölt ötödik Hamász-katonai-szárny-vezető. Az Al Jazeera arról számolt be, hogy a támadás legalább két palesztin életét követelte, és a gázai Polgári Védelmi Szolgálat két holttestet talált.",
+   "whyItMatters": "A támadás akkor történt, amikor a Trump-adminisztráció Béketi Bizottsága megpróbálta előmozdítani azt a tervet, hogy a Hamász fegyvertelenüljen, és az izraeli erők vonuljanak ki a területről.",
+   "location": "Gázá"
+  },
+  "ea94483305d0": {
+   "title": "A francia médiatycoon, Vincent Bolloré bíróság elé áll Togóban a korrupcióval kapcsolatos vádak miatt",
+   "summary": "A francia médiatycoon, Vincent Bolloré hétfőn Párizsban áll bíróság elé. Ellene olyan vádak merültek fel, amelyek azzal kapcsolatosak, hogy 2009 és 2011 között állítólag megvesztegette Togo elnökét jövedelmező kikötői szerződések fejében. Egy nem azonosított férfi megcsapta Bollorét, amikor a bíróságra lépett.",
+   "whyItMatters": null,
+   "location": "Franciaország"
+  },
+  "79104a554907": {
+   "title": "Le Pen Rómában találkozik Melonival az európai politikai manőverezés közepette",
+   "summary": "A francia elnökválasztás esélyese, Marine Le Pen találkozott Giorgia Meloni olasz miniszterelnökkel Rómában. Le Pen, aki áprilisi francia elnökválasztás előtt vezeti a közvélemény-kutatásokat, szövetséget sürgetett Franciaország, Olaszország és Spanyolország között az Európai Unió átalakítása érdekében.",
+   "whyItMatters": "A találkozó akkor zajlik, amikor a bátrabb konzervatív és szélsőjobboldali pártok arra törekszenek, hogy növeljék befolyásukat és vizsgálják az esetleges szövetségeket az előttük álló választások előtt, amelyek átalakíthatják Európa politikai egyensúlyát.",
+   "location": "Olaszország"
+  },
+  "5a4b8ba70791": {
+   "title": "Az Egyesült Államok Szenátusának vezetője, Chuck Schumer bejelenti, hogy nem indul újraválasztásra 2028-ban",
+   "summary": "Chuck Schumer, a demokrata szenátus vezetője vasárnap bejelentette, hogy nem pályázik újraválasztásra 2028-ban. Schumer, aki először 1974-ben szerzett tisztséget, kijelentette, hogy a hátralévő időt a párt gazdasági kezdeményezéseinek előmozdítására fordítja. Pályafutását a Kongresszusban a következő két évvel zárja le, mint a Szenátus többségének vezetője.",
+   "whyItMatters": null,
+   "location": "Egyesült Államok"
+  },
+  "0bc84c2f2fe9": {
+   "title": "A Tesla és a SpaceX befejezi az egyesülési tárgyalásokat",
+   "summary": "Elon Musk Tesla és SpaceX vállalatai felhagytak egy lehetséges mégaösszeolvadással kapcsolatos tárgyalásokkal. A vállalatok közölték, hogy nem tudtak megállapodásra jutni, azzal indokolva, hogy az értékelés volt a csomópont.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Hútita támadás éri egy magas épületet és egy erőművet Szaúd-Arábiában",
+   "summary": "Jemen hútita lázadói vasárnap egy szárazföldi tornyot és egy erőművet támadtak Rijádban, valamint Szaúd-Arábia Farasan-szigetén. A támadások, amelyek a közelmúltbeli sorozatos csapások részét képezik, fokozták a feszültséget a régióban.",
+   "whyItMatters": "A támadásokat az iráni háború legújabb frontjának részeként írják le.",
+   "location": "Szaúd-Arábia"
+  }
+ }
+}

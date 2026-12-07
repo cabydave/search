@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "pl",
+ "date": "2026-12-07",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują istotne wydarzenia polityczne w Izraelu i Francji, a także incydenty wojskowe na Bliskim Wschodzie. Inne godne uwagi doniesienia to wynik wyborów prezydenckich w Gambii oraz postępowania sądowe w Niemczech i Francji.",
+ "events": {
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot przystępuje do tworzenia nowego rządu Izraela, aby usunąć Netanjahu",
+   "summary": "Gadi Eisenkot, rywal Benjamina Netanjahu, ogłosił kroki zmierzające do utworzenia nowej izraelskiej koalicji rządzącej. Powiedział prezydentowi Isaacowi Herzogowi, że jest gotów utworzyć rząd, który musi zostać zatwierdzony przez izraelski parlament. Koalicja Eisenkota obecnie nie ma 61 mandatów potrzebnych do uzyskania większości.",
+   "whyItMatters": "Utworzenie nowego rządu mogłoby doprowadzić do zakończenia urzędowania Benjamina Netanjahu na stanowisku premiera.",
+   "location": "Izrael"
+  },
+  "bdeb02c5a5d2": {
+   "title": "Wojsko USA potwierdza zestrzelenie F-16 w pobliżu Cieśniny Ormuz z powodu „błędnego wyznaczenia celu",
+   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz po tym, jak został zaatakowany przez inny amerykański samolot. Dowództwo Centralne USA poinformowało, że zestrzelenie nastąpiło w piątek, a pilot został uratowany po katapultowaniu się. Jak podaje się, wojsko USA bada ten incydent.",
+   "whyItMatters": null,
+   "location": "Cieśnina Ormuzska"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow wygrywa trzecią kadencję w wyborach prezydenckich w Gambii",
+   "summary": "Prezydent Gambii Adama Barrow wygrał trzecią kadencję w wyborach prezydenckich w tym kraju. Z niewielką przewagą pokonał swojego głównego rywala, Ousainu Darboe. Barrow obiecał wcześniej pełnić funkcję przywódcy przejściowego.",
+   "whyItMatters": "Wybory odbyły się w obliczu obaw związanych ze wzrostem cen i brakiem miejsc pracy, które napędziły nielegalną migrację do Europy.",
+   "location": "Gambia"
+  },
+  "d05b101e34e5": {
+   "title": "Izrael twierdzi, że atak zabił wysokiego rangą dowódcę wojskowego Hamasu w Gazie",
+   "summary": "Izrael poinformował, że nocny atak w Gazie zabił dowódcę skrzydła wojskowego Hamasu, zidentyfikowanego jako Nafez Sbaih lub Nafez Sabih. Przywódcy izraelscy podali, że był to piąty szef skrzydła wojskowego Hamasu zabity od początku wojny. Al Jazeera poinformowała, że w wyniku ataku zginęło co najmniej dwóch Palestyńczyków, a Obrona Cywilna Gazy odzyskała dwa ciała.",
+   "whyItMatters": "Atak miał miejsce, gdy Rada Pokoju administracji Trumpa próbowała przeprowadzić plan rozbrojenia Hamasu i wycofania sił izraelskich z terytorium.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Francuski magnat mediów Vincent Bolloré staje przed sądem w związku z zarzutami korupcyjnymi w Togo",
+   "summary": "Francuski magnat mediów Vincent Bolloré ma w poniedziałek stanąć przed sądem w Paryżu. Stawiane mu są zarzuty związane z rzekomym przekupstwem prezydenta Togo w latach 2009–2011 w zamian za dochodowe kontrakty portowe. Niezidentyfikowany mężczyzna spoliczkował Bolloré, gdy ten wchodził do sądu.",
+   "whyItMatters": null,
+   "location": "Francja"
+  },
+  "79104a554907": {
+   "title": "Le Pen spotyka się z Melonim w Rzymie w obliczu europejskich manewrów politycznych",
+   "summary": "Marine Le Pen, kandydatka na prezydenta Francji, spotkała się w Rzymie z premier Włoch Giorgią Meloni. Le Pen, która prowadzi w sondażach opinii publicznej przed wyborami prezydenckimi we Francji w kwietniu, wezwała do sojuszu Francji, Włoch i Hiszpanii w celu reformy Unii Europejskiej.",
+   "whyItMatters": "Spotkanie odbywa się w momencie, gdy zuchwalejsze partie konserwatywne i skrajnie prawicowe dążą do zwiększenia wpływów i poszukiwania możliwych sojuszy przed wyborami, które mogłyby przekształcić europejską równowagę polityczną.",
+   "location": "Włochy"
+  },
+  "5a4b8ba70791": {
+   "title": "Lider Senatu USA Chuck Schumer ogłasza, że nie będzie ubiegał się o reelekcję w 2028 roku",
+   "summary": "Lider demokratów w Senacie Chuck Schumer ogłosił w niedzielę, że nie będzie ubiegał się o reelekcję w 2028 r. Schumer, który po raz pierwszy objął ten urząd w 1974 r., oświadczył, że wykorzysta pozostały czas na forsowanie inicjatyw gospodarczych partii. Swoją karierę w Kongresie zakończy następnymi dwoma latami jako lider większości w Senacie.",
+   "whyItMatters": null,
+   "location": "Stany Zjednoczone"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla i SpaceX kończą rozmowy o fuzji",
+   "summary": "Tesla i SpaceX Elona Muska porzuciły rozmowy dotyczące potencjalnego megazłotego małżeństwa. Firmy poinformowały, że nie zdołały dojść do porozumienia, przy czym jako punkt sporny wskazano wycenę.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Atak Huti uderza w drapacz chmur i elektrownię w Arabii Saudyjskiej",
+   "summary": "W niedzielę rebelianci Huti z Jemenu zaatakowali drapacz chmur w Rijadzie oraz elektrownię na wyspie Farasan w Arabii Saudyjskiej. Ataki, które są częścią serii niedawnych uderzeń, zaostrzyły napięcia w regionie.",
+   "whyItMatters": "Ataki opisywane są jako część najnowszego frontu w wojnie z Iranem.",
+   "location": "Arabia Saudyjska"
+  }
+ }
+}

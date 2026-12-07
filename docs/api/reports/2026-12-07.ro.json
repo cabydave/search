@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "ro",
+ "date": "2026-12-07",
+ "overview": "Evenimentele globale de astăzi includ evoluții politice semnificative în Israel și Franța, alături de incidente militare în Orientul Mijlociu. Alte știri remarcabile includ un rezultat al alegerilor prezidențiale din Gambia și proceduri judiciare în Germania și Franța.",
+ "events": {
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot se pregătește să formeze un nou guvern israelian pentru a-l înlătura pe Netanyahu",
+   "summary": "Gadi Eisenkot, un rival al lui Benjamin Netanyahu, a anunțat măsuri pentru formarea unei noi coaliții de guvernare israeliene. I-a spus președintelui Isaac Herzog că este pregătit să formeze un guvern, care trebuie aprobat de parlamentul israelian. Coaliția lui Eisenkot are în prezent deficit de 61 de locuri necesare pentru o majoritate.",
+   "whyItMatters": "Formarea unui nou guvern ar putea duce la sfârșitul mandatului lui Benjamin Netanyahu ca prim-ministru.",
+   "location": "Israel"
+  },
+  "bdeb02c5a5d2": {
+   "title": "Forțele Armate ale SUA confirmă doborârea unui F-16 lângă Strâmtoarea Hormuz din cauza „direcționării incorecte",
+   "summary": "Un avion de luptă american F-16 s-a prăbușit lângă Strâmtoarea Hormuz după ce a fost țintit de o altă aeronavă americană. Comandamentul Central al SUA a declarat că prăbușirea a avut loc vineri, iar pilotul a fost salvat după ce a ejectat. Se relatează că forțele armate americane investighează incidentul.",
+   "whyItMatters": null,
+   "location": "Strâmtoarea Hormuz"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow câștigă al treilea mandat în alegerile prezidențiale din Gambia",
+   "summary": "Președintele Gambiei, Adama Barrow, a câștigat un al treilea mandat în alegerile prezidențiale din țară. L-a învins cu puțin avans pe principalul său rival, Ousainu Darboe. Barrow promisese anterior că va exercita funcția de lider de tranziție.",
+   "whyItMatters": "Alegerile au avut loc în contextul îngrijorărilor legate de creșterea prețurilor și de lipsa locurilor de muncă, care au alimentat migrația ilegală către Europa.",
+   "location": "Gambia"
+  },
+  "d05b101e34e5": {
+   "title": "Israel susține că un atac a ucis un înalt lider militar al Hamas din Gaza",
+   "summary": "Israelul a declarat că un atac din noapte în Gaza a ucis un comandant al aripii militare a Hamasului, identificat ca fiind Nafez Sbaih sau Nafez Sabih. Liderii israelieni au raportat că acesta a fost al cincilea șef al aripii militare a Hamasului ucis de la începutul războiului. Al Jazeera a raportat că atacul a ucis cel puțin doi palestinieni, iar Apărarea Civilă din Gaza a recuperat două cadavre.",
+   "whyItMatters": "Greva a avut loc în timp ce Consiliul pentru Pace al administrației Trump încerca să promoveze un plan pentru dezarmarea Hamasului și retragerea forțelor israeliene din teritoriu.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Magnatul francez al mass-mediei Vincent Bolloré se confruntă cu un proces pentru acuzații de corupție în Togo",
+   "summary": "Mogul francez al mass-mediei Vincent Bolloré urmează să fie judecat luni la Paris. Se confruntă cu acuzații legate de presupusa corupere a președintelui Togo-ului între 2009 și 2011, în schimbul unor contracte portuare profitabile. Un bărbat neidentificat l-a dat cu palma pe Bolloré când acesta intra în sala de judecată.",
+   "whyItMatters": null,
+   "location": "Franța"
+  },
+  "79104a554907": {
+   "title": "Le Pen se întâlnește cu Meloni la Roma în contextul manevrelor politice europene",
+   "summary": "Marine Le Pen, candidată la președinția Franței, s-a întâlnit cu prim-ministrul Italiei, Giorgia Meloni, la Roma. Le Pen, care conduce sondajele de opinie înaintea votului prezidențial francez din aprilie, a cerut o alianță între Franța, Italia și Spania pentru reformarea Uniunii Europene.",
+   "whyItMatters": "Întâlnirea are loc într-un moment în care partidele conservatoare și de extremă dreapta, îndrăznite, încearcă să-și consolideze influența și să exploreze alianțe posibile înaintea alegerilor care ar putea reseta echilibrul politic al Europei.",
+   "location": "Italia"
+  },
+  "5a4b8ba70791": {
+   "title": "Liderul Senatului SUA, Chuck Schumer, anunță că nu va candida la realegere în 2028",
+   "summary": "Liderul democraților din Senat, Chuck Schumer, a anunțat duminică că nu va candida la realegere în 2028. Schumer, care și-a câștigat pentru prima dată funcția în 1974, a declarat că va folosi timpul rămas pentru a promova inițiativele economice ale partidului. Își va încheia cariera în Congres cu următorii doi ani în calitate de lider al majorității din Senat.",
+   "whyItMatters": null,
+   "location": "Statele Unite"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla și SpaceX încheie discuțiile privind fuziunea",
+   "summary": "Tesla și SpaceX ale lui Elon Musk au abandonat discuțiile privind o posibilă mega-fuziune. Companiile au declarat că nu au reușit să ajungă la un acord, evaluarea fiind menționată ca punct de blocaj.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Atacul houthi lovește un zgârie-nori și o centrală electrică în Arabia Saudită",
+   "summary": "Rebelii houthi din Yemen au lovit duminică un zgârie-nori din Riad și o centrală electrică de pe insula Farasan din Arabia Saudită. Atacurile, care fac parte dintr-o serie de lovituri recente, au intensificat tensiunile din regiune.",
+   "whyItMatters": "Atacurile sunt descrise ca făcând parte din cel mai recent front al războiului din Iran.",
+   "location": "Arabia Saudită"
+  }
+ }
+}

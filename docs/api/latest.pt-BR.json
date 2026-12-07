@@ -1,62 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-06",
- "overview": "Os eventos globais de hoje incluem ações militares e desenvolvimentos políticos em várias regiões, como um incidente com um avião dos EUA perto do Irã e manobras políticas em andamento em Israel. Além disso, diversas nações estão vivenciando eventos internos, como eleições na Gâmbia e operações de segurança no Paquistão e em Gaza.",
+ "date": "2026-12-07",
+ "overview": "Os eventos globais de hoje incluem avanços políticos significativos em Israel e na França, além de incidentes militares no Oriente Médio. Outras notícias importantes abrangem o resultado de uma eleição presidencial na Gâmbia e processos judiciais na Alemanha e na França.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Jato F-16 dos EUA cai perto do Irã; piloto é resgatado",
-   "summary": "Um caça F-16 dos EUA caiu perto do Estreito de Ormuz. O piloto foi resgatado, e o presidente dos EUA, Donald Trump, declarou que o piloto estava em boas condições. Mais tarde, os militares do Irã alegaram que o caça foi abatido por engano por outro F-16 dos EUA.",
-   "whyItMatters": "O incidente ocorreu em meio a um conflito de baixo grau entre os EUA e o Irã.",
-   "location": "Estreito de Ormuz"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah promete protestos indefinidos contra o governo libanês",
-   "summary": "O líder do Hezbollah, Naim Qassem, anunciou uma campanha política de protestos e ações civis contra o governo libanês. As ações ocorrem após dias de confrontos em Beirute envolvendo manifestações pró-Hezbollah e forças de segurança. Mais de 80 soldados libaneses e agentes de segurança ficaram feridos nos confrontos desta semana.",
-   "whyItMatters": "Os protestos decorrem de uma disputa sobre os esforços do governo para desarmar a milícia apoiada pelo Irã.",
-   "location": "Líbano"
-  },
-  "291ee43594c2": {
-   "title": "Militantes matam oito reféns em ataque a projeto minerário no Paquistão",
-   "summary": "Militantes atacaram um acampamento de mineração de cobre e ouro na província paquistanesa de Baluchistão, tomando cerca de duas dúzias de pessoas como reféns. Oito pessoas foram mortas, incluindo três estrangeiros: um australiano e dois sul-africanos. As forças de segurança mataram sete homens armados durante a operação de resgate.",
-   "whyItMatters": null,
-   "location": "Paquistão"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot enfrenta prazo para formar governo em Israel",
-   "summary": "Gadi Eisenkot, rival do primeiro-ministro Benjamin Netanyahu, está tentando formar um novo governo em Israel. Líderes ultraortodoxos se reuniram com Eisenkot a respeito de uma proposta de coalizão, enquanto ele enfrenta um prazo para anunciar seu progresso.",
-   "whyItMatters": "O resultado dessas negociações poderá levar ao fim da era Netanyahu.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot se move para formar novo governo israelense com o objetivo de afastar Netanyahu",
+   "summary": "Gadi Eisenkot, rival de Benjamin Netanyahu, anunciou medidas para formar uma nova coalizão governista israelense. Ele disse ao presidente Isaac Herzog que está pronto para formar um governo, o qual precisa ser aprovado pelo parlamento israelense. A coalizão de Eisenkot atualmente não tem os 61 assentos necessários para uma maioria.",
+   "whyItMatters": "A formação de um novo governo poderia levar ao fim do mandato de Benjamin Netanyahu como primeiro-ministro.",
    "location": "Israel"
   },
-  "ca24629555dc": {
-   "title": "Trump nomeia Mike Waltz como novo secretário de Imprensa da Casa Branca",
-   "summary": "O presidente Donald Trump nomeou Mike Waltz, atual embaixador dos EUA na ONU, como o novo secretário de Imprensa da Casa Branca. Waltz, que anteriormente atuou como assessor de segurança nacional, deve assumir o cargo em janeiro. Ele declarou que será um \"lutador\" pelo presidente Trump.",
-   "whyItMatters": "O compromisso ocorre em um momento em que Trump enfrenta um Congresso prestes a ser controlado pelos democratas, que se prepara para iniciar investigações sobre sua administração.",
-   "location": "Estados Unidos"
-  },
-  "653c26d17221": {
-   "title": "Exército dos EUA executa Nidal Hasan, atirador de Fort Hood, por fuzilamento",
-   "summary": "Nidal Hasan, um ex-major do Exército dos EUA que matou 13 pessoas em um ataque em Fort Hood em 2009, foi executado por pelotão de fuzilamento no sábado em Fort Hood, no Texas. Essa execução foi a primeira realizada pelo exército dos EUA desde 1961 e a primeira por pelotão de fuzilamento desde 1945.",
-   "whyItMatters": "O Secretário de Defesa dos EUA, Pete Hegseth, chamou a execução do atirador de Fort Hood por pelotão de fuzilamento de \"justiça\".",
-   "location": "Estados Unidos"
-  },
-  "3f6af1533e79": {
-   "title": "Israel afirma ter matado o chefe do braço militar do Hamas em ataque em Gaza",
-   "summary": "Os militares israelenses declararam ter matado Nafez Sabih, comandante do braço militar do Hamas, durante um ataque noturno em Gaza. Um parente de Sabih confirmou à Al Jazeera que ele foi morto e que seria realizada uma procissão fúnebre.",
+  "bdeb02c5a5d2": {
+   "title": "Exército dos EUA confirma derrubada de F-16 perto do Estreito de Ormuz devido a \"alvo incorreto",
+   "summary": "Um caça F-16 dos EUA caiu perto do Estreito de Ormuz após ser alvejado por outra aeronave americana. O Comando Central dos EUA informou que a queda ocorreu na sexta-feira, e o piloto foi resgatado após ejetar. Segundo relatos, os militares dos EUA estão investigando o incidente.",
    "whyItMatters": null,
+   "location": "Estreito de Ormuz"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow Vence Terceiro Mandato na Eleição Presidencial da Gâmbia",
+   "summary": "O presidente da Gâmbia, Adama Barrow, venceu um terceiro mandato nas eleições presidenciais do país. Ele derrotou por pouco seu principal rival, Ousainu Darboe. Anteriormente, Barrow havia se comprometido a atuar como líder de transição.",
+   "whyItMatters": "A eleição foi realizada em meio a preocupações com o aumento dos preços e à falta de empregos, que têm impulsionado a migração irregular para a Europa.",
+   "location": "Gâmbia"
+  },
+  "d05b101e34e5": {
+   "title": "Israel afirma que ataque matou alto líder militar do Hamas em Gaza",
+   "summary": "Israel afirmou que um ataque noturno em Gaza matou um comandante da ala militar do Hamas, identificado como Nafez Sbaih ou Nafez Sabih. Líderes israelenses informaram que este foi o quinto chefe da ala militar do Hamas morto desde o início da guerra. A Al Jazeera noticiou que o ataque matou pelo menos dois palestinos, e a Defesa Civil de Gaza recuperou dois corpos.",
+   "whyItMatters": "O ataque ocorreu enquanto o Conselho de Paz da administração Trump tentava avançar com um plano para que o Hamas se desarmasse e as forças israelenses se retirassem do território.",
    "location": "Gaza"
   },
-  "9481b7275509": {
-   "title": "Incêndio em caminhão em túnel na China mata 26 pessoas",
-   "summary": "Um caminhão semirreboque pesado pegou fogo dentro de um túnel de rodovia em uma província do sul da China. A mídia estatal informou que o incêndio prendeu veículos e pessoas, resultando em 26 mortes.",
-   "whyItMatters": "O incidente foi registrado como o incêndio mais mortal já registrado em um túnel rodoviário desde 1999.",
-   "location": "China"
+  "ea94483305d0": {
+   "title": "Magnata da Mídia Francês Vincent Bolloré Enfrenta Julgamento por Acusações de Corrupção no Togo",
+   "summary": "O magnata da mídia francês Vincent Bolloré tem audiência marcada em Paris na segunda-feira. Ele enfrenta acusações relacionadas à suposta corrupção do presidente do Togo entre 2009 e 2011, em troca de lucrativos contratos portuários. Um homem não identificado deu um tapa em Bolloré quando ele entrou no tribunal.",
+   "whyItMatters": null,
+   "location": "França"
   },
-  "79f9342522bd": {
-   "title": "Gambianos votam em eleição presidencial enquanto o atual presidente Barrow busca terceiro mandato",
-   "summary": "Os gambianos começaram a votar no sábado em uma eleição presidencial, com o atual presidente, Adama Barrow, como favorito para conquistar um terceiro mandato. A eleição ocorreu na Gâmbia, que tem 1,1 milhão de eleitores registrados.",
-   "whyItMatters": "Os eleitores manifestaram preocupações quanto ao alto custo de vida, cortes de energia elétrica, corrupção governamental, falta de empregos e reformas democráticas paralisadas.",
-   "location": "Gâmbia"
+  "79104a554907": {
+   "title": "Le Pen se encontra com Meloni em Roma em meio a manobras políticas europeias",
+   "summary": "A candidata presidencial francesa Marine Le Pen se reuniu com a primeira-ministra italiana, Giorgia Meloni, em Roma. Le Pen, que lidera as pesquisas de opinião antes da votação presidencial francesa em abril, pediu uma aliança entre França, Itália e Espanha para reformar a União Europeia.",
+   "whyItMatters": "A reunião ocorre enquanto partidos conservadores e de extrema direita, mais ousados, buscam construir influência e explorar possíveis alianças antes de eleições que poderiam reconfigurar o equilíbrio político da Europa.",
+   "location": "Itália"
+  },
+  "5a4b8ba70791": {
+   "title": "Líder do Senado dos EUA, Chuck Schumer, anuncia que não buscará reeleição em 2028",
+   "summary": "O líder democrata no Senado, Chuck Schumer, anunciou no domingo que não buscará a reeleição em 2028. Schumer, que conquistou o cargo pela primeira vez em 1974, declarou que usará o tempo restante para impulsionar as iniciativas econômicas do partido. Ele encerrará sua carreira no Congresso nos próximos dois anos como líder da maioria no Senado.",
+   "whyItMatters": null,
+   "location": "Estados Unidos"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla e SpaceX encerram conversas sobre fusão",
+   "summary": "A Tesla e a SpaceX, de Elon Musk, abandonaram as discussões sobre uma possível megafusão. As empresas declararam que não conseguiram chegar a um acordo, com a avaliação sendo apontada como ponto de impasse.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Ataque dos Houthis atinge arranha-céu e usina de energia na Arábia Saudita",
+   "summary": "Os rebeldes houthis do Iêmen atingiram um arranha-céu em Riade e uma usina elétrica na Ilha Farasan, na Arábia Saudita, no domingo. Os ataques, que fazem parte de uma série de golpes recentes, intensificaram as tensões na região.",
+   "whyItMatters": "Os ataques são descritos como parte da mais recente frente na guerra do Irã.",
+   "location": "Arábia Saudita"
   }
  }
 }

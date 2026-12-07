@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "tr",
+ "date": "2026-12-07",
+ "overview": "Bugünkü küresel gelişmelerde Orta Doğu'daki askeri olayların yanı sıra İsrail ve Fransa'da önemli siyasi gelişmeler yer alıyor. Diğer dikkat çekici haberler arasında Gambia'daki cumhurbaşkanlığı seçimi sonucu ile Almanya ve Fransa'daki yargı süreçleri bulunuyor.",
+ "events": {
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot, Netanyahu'yu Görevden Almak İçin Yeni İsrail Hükümeti Kurmak Üzere Harekete Geçti",
+   "summary": "Benjamin Netanyahu'nun rakibi Gadi Eisenkot, yeni bir İsrail iktidar koalisyonu kurmaya yönelik adımlar açıkladı. Başkan Isaac Herzog'a hükümet kurmaya hazır olduğunu söyledi; bu hükümetin İsrail parlamentosu tarafından onaylanması gerekiyor. Eisenkot'un koalisyonu şu anda çoğunluk için gerekli 61 sandalyeden yoksun.",
+   "whyItMatters": "Yeni bir hükümetin kurulması, Benjamin Netanyahu'nun başbakanlık görevinin sona ermesine yol açabilir.",
+   "location": "İsrail"
+  },
+  "bdeb02c5a5d2": {
+   "title": "ABD Ordusu, 'Yanlış Hedefleme' Nedeniyle Hürmüz Boğazı Yakınında Bir F-16'nın Düştüğünü Doğruladı",
+   "summary": "Bir ABD F-16 savaş uçağı, başka bir Amerikan uçağı tarafından hedef alındıktan sonra Hürmüz Boğazı yakınlarında düştü. ABD Merkez Komutanlığı, düşüşün Cuma günü meydana geldiğini ve pilotun paraşütle atladıktan sonra kurtarıldığını açıkladı. Haberlere göre ABD ordusu olayı araştırıyor.",
+   "whyItMatters": null,
+   "location": "Hürmüz Boğazı"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow, Gambiya Cumhurbaşkanlığı Seçiminde Üçüncü Dönemini Kazandı",
+   "summary": "Gambiya Cumhurbaşkanı Adama Barrow, ülkenin cumhurbaşkanlığı seçiminde üçüncü dönemini kazandı. Başlıca rakibi Ousainu Darboe'yu az farkla yendi. Barrow daha önce geçiş dönemi lideri olarak görev yapacağına söz vermişti.",
+   "whyItMatters": "Seçim, fiyat artışları ve Avrupa'ya düzensiz göçü körükleyen işsizlik endişeleri arasında yapıldı.",
+   "location": "Gambiya"
+  },
+  "d05b101e34e5": {
+   "title": "İsrail, Gazze'de düzenlenen saldırıda Hamas'ın üst düzey askeri liderinin öldürüldüğünü iddia ediyor",
+   "summary": "İsrail, Gazze'de gece yarısı düzenlenen bir saldırının, Nafez Sbaih veya Nafez Sabih olarak tanımlanan Hamas'ın askeri kanadı komutanını öldürdüğünü açıkladı. İsrailli yetkililer, bunun savaşın başlamasından bu yana öldürülen beşinci Hamas askeri kanadı başkanı olduğunu bildirdi. El Cezire, saldırının en az iki Filistinliyi öldürdüğünü, Gazze Sivil Savunması'nın ise iki cesedi bulduğunu bildirdi.",
+   "whyItMatters": "Saldırı, Trump yönetiminin Barış Konseyi'nin Hamas'ın silahsızlanması ve İsrail güçlerinin bölgeden çekilmesine ilişkin bir planı ilerletmeye çalıştığı sırada meydana geldi.",
+   "location": "Gazze"
+  },
+  "ea94483305d0": {
+   "title": "Fransız Medya Patronu Vincent Bolloré, Togo'daki Yolsuzluk Suçlamalarıyla Yargılanıyor",
+   "summary": "Fransız medya milyarderi Vincent Bolloré'nin Pazartesi günü Paris'te yargılanması planlanıyor. 2009 ile 2011 yılları arasında kârlı liman sözleşmeleri karşılığında Togo Cumhurbaşkanı'nı yozlaştırdığı iddiasıyla ilgili suçlamalarla karşı karşıya. Kimliği belirsiz bir adam, Bolloré mahkemeye girerken ona tokat attı.",
+   "whyItMatters": null,
+   "location": "Fransa"
+  },
+  "79104a554907": {
+   "title": "Le Pen, Avrupa'daki siyasi manevraların ortasında Roma'da Meloni ile bir araya geldi",
+   "summary": "Fransa cumhurbaşkanlığı adayı Marine Le Pen, Roma'da İtalya Başbakanı Giorgia Meloni ile bir araya geldi. Nisan ayındaki Fransa cumhurbaşkanlığı oylaması öncesinde kamuoyu yoklamalarında önde gelen Le Pen, Avrupa Birliği'ni reforme etmek için Fransa, İtalya ve İspanya arasında bir ittifak çağrısında bulundu.",
+   "whyItMatters": "Bu buluşma, cesaretlenen muhafazakâr ve aşırı sağ partilerin Avrupa'nın siyasi dengesini yeniden şekillendirebilecek seçimler öncesinde nüfuz kazanmayı ve olası ittifakları değerlendirmeyi hedeflemesiyle gerçekleşiyor.",
+   "location": "İtalya"
+  },
+  "5a4b8ba70791": {
+   "title": "ABD Senatosu Lideri Chuck Schumer, 2028'de yeniden seçilmeye çalışmayacağını açıkladı",
+   "summary": "Demokrat Senato lideri Chuck Schumer Pazar günü 2028'de yeniden seçilmeye çalışmayacağını açıkladı. İlk kez 1974'te göreve gelen Schumer, kalan süreyi partinin ekonomik girişimlerini ilerletmek için kullanacağını belirtti. Kongre'deki kariyerine önümüzdeki iki yıl boyunca Senato çoğunluk lideri olarak son verecek.",
+   "whyItMatters": null,
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla ve SpaceX Birleşme Görüşmelerini Sonlandırdı",
+   "summary": "Elon Musk'ın Tesla ve SpaceX'i, olası dev birleşmeyle ilgili görüşmelerden vazgeçti. Şirketler, değerleme konusunun tıkanıklık noktası olduğunu belirterek anlaşmaya varamadıklarını açıkladı.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Husilerin Saldırısı Suudi Arabistan'da Gökdeleni ve Elektrik Santralini Vurdu",
+   "summary": "Yemen'deki Husi isyancıları Pazar günü Riyad'da bir gökdeleni ve Suudi Arabistan'ın Farasan Adası'nda bir elektrik santralini vurdu. Son dönemdeki bir dizi saldırının parçası olan bu saldırılar, bölgedeki gerilimi tırmandırdı.",
+   "whyItMatters": "Saldırılar, İran savaşındaki en son cephenin bir parçası olarak tanımlanıyor.",
+   "location": "Suudi Arabistan"
+  }
+ }
+}

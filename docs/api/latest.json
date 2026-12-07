@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-06",
- "generatedAt": "2026-12-06T11:57:07Z",
- "summarizer": "local-llm",
- "overview": "Global events today feature military actions and political developments across several regions, including a U.S. jet incident near Iran and ongoing political maneuvering in Israel. Additionally, various nations are seeing domestic events such as elections in The Gambia and security operations in Pakistan and Gaza.",
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T13:30:21Z",
+ "summarizer": "mixed:9/10",
+ "overview": "Global events today feature significant political developments in Israel and France, alongside military incidents in the Middle East. Other notable stories include a presidential election result in Gambia and legal proceedings in Germany and France.",
  "stats": {
   "sources": 26,
-  "articles": 423,
-  "clusters": 268
+  "articles": 497,
+  "clusters": 337
  },
  "languages": [
   "ar",
@@ -42,15 +42,15 @@
  ],
  "events": [
   {
-   "id": "0ae8fdc96574",
+   "id": "7c7fc5668599",
    "rank": 1,
-   "score": 11.786,
-   "category": "konflikt",
-   "title": "US F-16 Jet Crashes Near Iran; Pilot Rescued",
-   "summary": "A U.S. F-16 fighter jet went down near the Strait of Hormuz. The pilot was rescued, and U.S. President Donald Trump stated the pilot was in good condition. Iran's military later claimed the jet was mistakenly shot down by another U.S. F-16.",
-   "whyItMatters": "The incident occurred amid a low-grade conflict between the U.S. and Iran.",
-   "location": "Strait of Hormuz",
-   "sourceCount": 9,
+   "score": 13.524,
+   "category": "politika",
+   "title": "Gadi Eisenkot Moves to Form New Israeli Government to Oust Netanyahu",
+   "summary": "Gadi Eisenkot, a rival to Benjamin Netanyahu, announced steps toward forming a new Israeli governing coalition. He told President Isaac Herzog he is ready to form a government, which must be approved by the Israeli parliament. Eisenkot's coalition is currently short of the 61 seats needed for a majority.",
+   "whyItMatters": "The formation of a new government could lead to the end of Benjamin Netanyahu's tenure as prime minister.",
+   "location": "Israel",
+   "sourceCount": 13,
    "regions": [
     "europe",
     "americas",
@@ -58,582 +58,333 @@
     "mideast",
     "africa"
    ],
-   "firstSeen": "2026-12-05T06:35:29Z",
-   "lastSeen": "2026-12-06T10:23:58Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Washington Post",
-     "title": "U.S. military jet goes down near Iran; pilot is safely rescued",
-     "url": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
-     "publishedAt": "2026-12-05T10:53:31Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-     "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-     "publishedAt": "2026-12-05T16:25:48Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T19:04:15Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-     "publishedAt": "2026-12-06T10:23:58Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
-     "url": "https://www.straitstimes.com/world/middle-east/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet",
-     "publishedAt": "2026-12-05T09:13:03Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Drone boat rescues pilot after F-16 goes down near Iran",
-     "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
-     "publishedAt": "2026-12-05T06:35:29Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
-     "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-     "publishedAt": "2026-12-05T09:19:46Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
-     "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
-     "publishedAt": "2026-12-05T17:02:04Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-     "publishedAt": "2026-12-05T22:49:00Z"
-    }
-   ]
-  },
-  {
-   "id": "e9be868ca21e",
-   "rank": 2,
-   "score": 9.389,
-   "category": "politika",
-   "title": "Hezbollah Vows Indefinite Protests Against Lebanese Government",
-   "summary": "Hezbollah leader Naim Qassem announced a political campaign of protests and civil action against the Lebanese government. The actions come after days of clashes in Beirut involving pro-Hezbollah demonstrations and security forces. More than 80 Lebanese soldiers and security personnel have been injured in the clashes this week.",
-   "whyItMatters": "The protests stem from a dispute over the government's efforts to disarm the Iran-backed militia.",
-   "location": "Lebanon",
-   "sourceCount": 8,
-   "regions": [
-    "europe",
-    "americas",
-    "asia",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-05T14:55:32Z",
-   "lastSeen": "2026-12-06T10:25:33Z",
+   "firstSeen": "2026-12-06T15:05:08Z",
+   "lastSeen": "2026-12-07T12:48:42Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "The New York Times",
-     "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-     "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-     "publishedAt": "2026-12-05T15:13:11Z"
+     "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+     "publishedAt": "2026-12-06T15:05:08Z"
     },
     {
      "source": "BBC News",
-     "title": "Hezbollah says it is launching political campaign to defend its existence",
-     "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T18:55:01Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
-     "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
-     "publishedAt": "2026-12-05T19:27:20Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Hezbollah leader vows more protests after Beirut clashes erupt over group’s arms",
-     "url": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
-     "publishedAt": "2026-12-05T21:30:00Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-     "publishedAt": "2026-12-06T02:19:56Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-     "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
-     "publishedAt": "2026-12-06T09:55:01Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-     "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
-     "publishedAt": "2026-12-06T10:25:33Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Hezbollah chief vows more protests against Lebanese government",
-     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government",
-     "publishedAt": "2026-12-05T14:55:32Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Lebanon’s Aoun urges de-escalation after days of protests by Hezbollah supporters",
-     "url": "https://www.straitstimes.com/world/middle-east/lebanons-aoun-urges-de-escalation-after-days-of-protests-by-hezbollah-supporters",
-     "publishedAt": "2026-12-06T09:16:01Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Hezbollah leader vows more protests against Lebanese government",
-     "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
-     "publishedAt": "2026-12-05T17:04:58Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
-     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
-     "publishedAt": "2026-12-05T20:24:09Z"
-    }
-   ]
-  },
-  {
-   "id": "291ee43594c2",
-   "rank": 3,
-   "score": 8.595,
-   "category": "konflikt",
-   "title": "Militants Kill Eight Hostages in Attack on Pakistan Mining Project",
-   "summary": "Militants attacked a copper and gold mining camp in Pakistan's Balochistan province, taking around two dozen people hostage. Eight people were killed, including three foreign nationals: an Australian and two South Africans. Security forces killed seven gunmen during the rescue operation.",
-   "whyItMatters": null,
-   "location": "Pakistan",
-   "sourceCount": 13,
-   "regions": [
-    "europe",
-    "americas",
-    "asia"
-   ],
-   "firstSeen": "2026-12-05T10:43:08Z",
-   "lastSeen": "2026-12-06T09:52:02Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
-     "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-     "publishedAt": "2026-12-05T16:24:29Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-     "publishedAt": "2026-12-05T17:42:49Z"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-     "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-05T20:01:00Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
-     "url": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
-     "publishedAt": "2026-12-05T22:02:53Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-     "publishedAt": "2026-12-05T22:08:11Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-06T03:21:21Z"
+     "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-06T22:51:59Z"
     },
     {
      "source": "The Guardian",
-     "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-     "publishedAt": "2026-12-06T09:43:22Z"
+     "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+     "publishedAt": "2026-12-06T23:04:10Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Israel’s Eisenkot says he has votes to oust Netanyahu and form government",
+     "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+     "publishedAt": "2026-12-06T23:32:14Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+     "publishedAt": "2026-12-06T23:34:57Z"
     },
     {
      "source": "France 24",
-     "title": "Pakistan says all attackers are dead following a mining camp attack",
-     "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-     "publishedAt": "2026-12-06T09:52:02Z"
+     "title": "Mideast live: Israel’s Eisenkot seeks to consolidate coalition after announcing minority govt",
+     "url": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt",
+     "publishedAt": "2026-12-07T09:34:43Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
+     "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
+     "publishedAt": "2026-12-07T10:19:08Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Eisenkot 'facing severe headwinds' as he forms new government",
+     "url": "https://www.france24.com/en/video/20261207-eisenkot-facing-severe-headwinds-as-he-forms-new-government",
+     "publishedAt": "2026-12-07T10:20:01Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Eisenkot, the ex-military chief seeking to unite Israel and oust Netanyahu",
+     "url": "https://www.france24.com/en/video/20261207-eisenkot-the-ex-military-chief-seeking-to-unite-israel-and-oust-netanyahu",
+     "publishedAt": "2026-12-07T10:24:29Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "5 Things to Know About Gadi Eisenkot",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+     "publishedAt": "2026-12-07T11:28:14Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
+     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu",
+     "publishedAt": "2026-12-07T11:28:42Z"
+    },
+    {
+     "source": "France 24",
+     "title": "What would an Eisenkot government mean for Israeli relations with US?",
+     "url": "https://www.france24.com/en/video/20261207-what-would-an-eisenkot-government-mean-for-israeli-relations-with-us",
+     "publishedAt": "2026-12-07T11:37:11Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "First Thing: Gadi Eisenkot set to be Israel’s PM after claiming he has formed coalition",
+     "url": "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim",
+     "publishedAt": "2026-12-07T11:52:13Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+     "publishedAt": "2026-12-07T11:57:37Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+     "publishedAt": "2026-12-07T12:31:20Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T12:48:42Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-says-he-can-unseat-netanyahu-after-down-to-wire-talks",
+     "publishedAt": "2026-12-06T20:25:57Z"
     },
     {
      "source": "NPR",
-     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-     "publishedAt": "2026-12-05T10:43:08Z"
+     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "publishedAt": "2026-12-06T20:46:57Z"
     },
     {
      "source": "NPR",
-     "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-     "publishedAt": "2026-12-06T08:53:14Z"
+     "title": "Israel's Gadi Eisenkot announces formation of government",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "publishedAt": "2026-12-06T22:49:07Z"
     },
     {
-     "source": "ABC News",
-     "title": "Pakistani official says 5 killed in mine camp attack, hostages held",
-     "url": "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
-     "publishedAt": "2026-12-05T10:49:14Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Pakistan mine attack: 5 people killed, 950 rescued",
-     "url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
-     "publishedAt": "2026-12-05T11:29:43Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Eight hostages among 16 killed after gold mine attack",
-     "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
-     "publishedAt": "2026-12-05T11:32:00Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
-     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
-     "publishedAt": "2026-12-05T18:11:25Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Australian, South African nationals among dead in Pakistan gold mine attack",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/pakistan-gold-mine-attack/",
-     "publishedAt": "2026-12-05T22:58:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
-     "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
-     "publishedAt": "2026-12-06T01:49:17Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-     "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
-     "publishedAt": "2026-12-06T08:59:43Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-     "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
-     "publishedAt": "2026-12-05T16:18:46Z"
+     "source": "The Straits Times",
+     "title": "Israel's Eisenkot seeks to expand support after announcing new government",
+     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government",
+     "publishedAt": "2026-12-07T12:06:51Z"
     }
    ]
   },
   {
-   "id": "f112e544766e",
-   "rank": 4,
-   "score": 8.333,
+   "id": "bdeb02c5a5d2",
+   "rank": 2,
+   "score": 8.385,
+   "category": "konflikt",
+   "title": "US Military Confirms F-16 Down Near Strait of Hormuz Due to 'Incorrect Targeting'",
+   "summary": "A US F-16 fighter jet went down near the Strait of Hormuz after being targeted by another American aircraft. US Central Command stated the downing occurred on Friday, and the pilot was rescued after ejectng. The US military is reportedly probing the incident.",
+   "whyItMatters": null,
+   "location": "Strait of Hormuz",
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-06T17:32:36Z",
+   "lastSeen": "2026-12-07T13:19:27Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+     "publishedAt": "2026-12-06T23:12:36Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "US admits F-16 shot down by ‘friendly fire’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+     "publishedAt": "2026-12-07T06:14:58Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T10:49:32Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+     "publishedAt": "2026-12-07T13:19:27Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "F-16 crashed in the Mid-East after ‘incorrect targeting’ by another US aircraft, military says",
+     "url": "https://www.straitstimes.com/world/united-states/us-military-says-f-16-went-down-in-the-mid-east-after-incorrect-targeting-by-another-us-aircraft",
+     "publishedAt": "2026-12-06T21:37:50Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+     "url": "https://www.straitstimes.com/world/middle-east/another-american-aircraft-brought-down-us-f-16-jet-near-strait-of-hormuz-us-military-says",
+     "publishedAt": "2026-12-06T21:41:32Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. military probes friendly fire in jet downed near Iran, media reports say",
+     "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
+     "publishedAt": "2026-12-06T17:32:36Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "F-16 went down after 'incorrect targeting' by another US aircraft",
+     "url": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
+     "publishedAt": "2026-12-06T20:47:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+     "publishedAt": "2026-12-07T02:52:25Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
+     "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
+     "publishedAt": "2026-12-07T03:24:52Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+     "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+     "publishedAt": "2026-12-07T04:38:25Z"
+    }
+   ]
+  },
+  {
+   "id": "43e43d40d4e5",
+   "rank": 3,
+   "score": 8.077,
    "category": "politika",
-   "title": "Gadi Eisenkot Faces Deadline to Form Government in Israel",
-   "summary": "Gadi Eisenkot, a rival to Prime Minister Benjamin Netanyahu, is attempting to form a new government in Israel. Ultra-Orthodox leaders have met with Eisenkot regarding a coalition proposal as he faces a deadline to announce his progress.",
-   "whyItMatters": "The outcome of these negotiations could lead to the end of the Netanyahu era.",
-   "location": "Israel",
+   "title": "Adama Barrow Wins Third Term in Gambian Presidential Election",
+   "summary": "Gambian President Adama Barrow has won a third term in the country's presidential election. He narrowly defeated his main rival, Ousainu Darboe. Barrow had previously pledged to serve as a transitional leader.",
+   "whyItMatters": "The election was held amid concerns over rising prices and a lack of jobs that have fueled irregular migration to Europe.",
+   "location": "Gambia",
    "sourceCount": 7,
    "regions": [
     "europe",
-    "asia",
+    "americas",
     "mideast",
-    "americas"
+    "africa"
    ],
-   "firstSeen": "2026-12-06T02:28:16Z",
-   "lastSeen": "2026-12-06T11:02:48Z",
+   "firstSeen": "2026-12-06T18:53:33Z",
+   "lastSeen": "2026-12-07T09:50:49Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "Al Jazeera",
-     "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-     "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-     "publishedAt": "2026-12-06T02:28:16Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-     "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
-     "publishedAt": "2026-12-06T07:16:55Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
-     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
-     "publishedAt": "2026-12-06T08:32:22Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
-     "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-     "publishedAt": "2026-12-06T10:53:08Z"
+     "source": "BBC News",
+     "title": "Gambian president wins third term in tight election",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-06T18:53:33Z"
     },
     {
      "source": "The New York Times",
-     "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
-     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-     "publishedAt": "2026-12-06T11:02:48Z"
+     "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+     "publishedAt": "2026-12-06T21:15:58Z"
     },
     {
-     "source": "The Straits Times",
-     "title": "Israel’s Gadi Eisenkot faces deadline in bid to end Netanyahu era",
-     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
-     "publishedAt": "2026-12-06T05:07:06Z"
+     "source": "Al Jazeera",
+     "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+     "publishedAt": "2026-12-07T07:09:40Z"
     },
     {
-     "source": "Sky News",
-     "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
-     "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
-     "publishedAt": "2026-12-06T08:28:00Z"
+     "source": "ABC News",
+     "title": "President Adama Barrow secures controversial third term in Gambia’s election",
+     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623",
+     "publishedAt": "2026-12-07T04:58:13Z"
     },
     {
-     "source": "The Japan Times",
-     "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
-     "publishedAt": "2026-12-06T08:59:00Z"
+     "source": "RFI",
+     "title": "Gambia's Adama Barrow wins third term as president",
+     "url": "https://www.rfi.fr/en/africa/20261207-gambia-s-adama-barrow-wins-third-term-as-president",
+     "publishedAt": "2026-12-07T06:35:24Z"
     },
     {
-     "source": "The Times of India",
-     "title": "Race to replace Netanyahu: Eisenkot faces Sunday night deadline to form Israel government",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/race-to-replace-netanyahu-eisenkot-faces-sunday-night-deadline-to-form-israel-government/articleshow/136496916.cms",
-     "publishedAt": "2026-12-06T09:35:19Z"
+     "source": "Africanews",
+     "title": "Gambia's Adama Barrow clinches third presidential term",
+     "url": "http://www.africanews.com/2026/12/07/gambias-adama-barrow-clinches-third-presidential-term/",
+     "publishedAt": "2026-12-07T08:38:52Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
+     "url": "https://www.euronews.com/video/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul",
+     "publishedAt": "2026-12-07T08:59:33Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
+     "url": "http://www.africanews.com/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul/",
+     "publishedAt": "2026-12-07T08:59:42Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Gambians await vote results as incumbent Barrow seeks third term",
+     "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
+     "publishedAt": "2026-12-07T09:50:49Z"
     }
    ]
   },
   {
-   "id": "ca24629555dc",
-   "rank": 5,
-   "score": 7.181,
-   "category": "politika",
-   "title": "Trump Names Mike Waltz as New White House Press Secretary",
-   "summary": "President Donald Trump has appointed Mike Waltz, the current U.S. Ambassador to the UN, as the new White House press secretary. Waltz, who previously served as a national security adviser, is set to take over the role in January. He stated he will be a 'fighter' for President Trump.",
-   "whyItMatters": "The appointment comes as Trump faces an incoming Democratic-controlled Congress preparing to launch investigations into his administration.",
-   "location": "United States",
+   "id": "d05b101e34e5",
+   "rank": 4,
+   "score": 7.392,
+   "category": "konflikt",
+   "title": "Israel claims strike killed senior Hamas military leader in Gaza",
+   "summary": "Israel stated that an overnight strike in Gaza killed a commander of Hamas's military wing, identified as Nafez Sbaih or Nafez Sabih. Israeli leaders reported this was the fifth head of Hamas's military wing killed since the war began. Al Jazeera reported that the strike killed at least two Palestinians, with Gaza Civil Defence recovering two bodies.",
+   "whyItMatters": "The strike occurred as the Trump administration's Board of Peace attempted to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+   "location": "Gaza",
    "sourceCount": 6,
    "regions": [
+    "americas",
     "europe",
     "mideast",
-    "asia",
-    "americas"
+    "asia"
    ],
-   "firstSeen": "2026-12-05T06:25:00Z",
-   "lastSeen": "2026-12-06T08:08:14Z",
+   "firstSeen": "2026-12-06T07:39:22Z",
+   "lastSeen": "2026-12-07T10:02:39Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "Deutsche Welle",
-     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-     "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-05T06:25:00Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T10:04:08Z"
+     "source": "The Washington Post",
+     "title": "Israel says it killed senior Hamas leader in Gaza strike",
+     "url": "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
+     "publishedAt": "2026-12-06T17:59:24Z"
     },
     {
      "source": "Al Jazeera",
-     "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
-     "publishedAt": "2026-12-06T08:08:14Z"
+     "title": "Israeli air strike in Gaza kills at least two Palestinians",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+     "publishedAt": "2026-12-07T10:02:39Z"
     },
     {
-     "source": "The Straits Times",
-     "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-     "url": "https://www.straitstimes.com/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
-     "publishedAt": "2026-12-06T04:05:00Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Trump names Mike Waltz as new White House press secretary",
-     "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
-     "publishedAt": "2026-12-05T09:49:54Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Trump names Michael Waltz as White House press secretary",
-     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-     "publishedAt": "2026-12-05T15:01:02Z"
-    }
-   ]
-  },
-  {
-   "id": "653c26d17221",
-   "rank": 6,
-   "score": 6.844,
-   "category": "pravo",
-   "title": "US Military Executes Fort Hood Shooter Nidal Hasan by Firing Squad",
-   "summary": "Nidal Hasan, a former US Army major who killed 13 people in a 2009 attack at Fort Hood, was executed by firing squad on Saturday at Fort Hood in Texas. This execution was the first conducted by the US military since 1961 and the first by a firing squad since 1945.",
-   "whyItMatters": "US Defense Secretary Pete Hegseth called the firing squad execution of the Fort Hood gunman 'justice'.",
-   "location": "United States",
-   "sourceCount": 8,
-   "regions": [
-    "asia",
-    "europe",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-05T08:54:40Z",
-   "lastSeen": "2026-12-06T09:03:59Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-     "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T08:54:40Z"
-    },
-    {
-     "source": "France 24",
-     "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-     "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "publishedAt": "2026-12-05T19:40:17Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
-     "publishedAt": "2026-12-05T19:53:05Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "US military executes Fort Hood attacker by firing squad",
-     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T21:48:29Z"
-    },
-    {
-     "source": "France 24",
-     "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
-     "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
-     "publishedAt": "2026-12-05T21:56:42Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-     "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-06T02:39:16Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-     "publishedAt": "2026-12-06T02:51:02Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
-     "publishedAt": "2026-12-06T09:03:59Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-     "url": "https://www.straitstimes.com/world/united-states/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-     "publishedAt": "2026-12-05T19:40:31Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "The execution of Nidal Hasan: a Reuters eyewitness account",
-     "url": "https://www.straitstimes.com/world/united-states/the-execution-of-nidal-hasan-a-reuters-eyewitness-account",
-     "publishedAt": "2026-12-06T04:41:21Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
-     "url": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-     "publishedAt": "2026-12-05T20:40:07Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "U.S. Army executes Fort Hood shooter Nidal Hasan by firing squad",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/world/crime-legal/us-executes-fort-hood-shooter-firing-squad/",
-     "publishedAt": "2026-12-05T22:58:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
-     "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
-     "publishedAt": "2026-12-06T02:49:30Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief",
-     "url": "https://www.thehindu.com/news/international/fort-hood-families-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/article71783002.ece",
-     "publishedAt": "2026-12-06T03:34:56Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "US military carries out execution of Fort Hood attacker by firing squad",
-     "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-     "publishedAt": "2026-12-06T06:51:13Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "What are the debates surrounding Nidal Hasan’s execution? | Explained",
-     "url": "https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece",
-     "publishedAt": "2026-12-06T07:15:35Z"
-    }
-   ]
-  },
-  {
-   "id": "3f6af1533e79",
-   "rank": 7,
-   "score": 6.697,
-   "category": "konflikt",
-   "title": "Israel claims killing of Hamas military wing head in Gaza strike",
-   "summary": "The Israeli military stated it killed Nafez Sabih, the commander of Hamas's military wing, during an overnight strike in Gaza. A relative of Sabih confirmed to Al Jazeera that he was killed and that a funeral procession would be held.",
-   "whyItMatters": null,
-   "location": "Gaza",
-   "sourceCount": 9,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-06T06:15:29Z",
-   "lastSeen": "2026-12-06T10:01:36Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
-     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-     "publishedAt": "2026-12-06T06:15:29Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-     "publishedAt": "2026-12-06T06:17:58Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-06T09:08:08Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Israeli military says chief of Hamas’ armed wing killed in Gaza strike",
-     "url": "https://www.straitstimes.com/world/middle-east/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike",
-     "publishedAt": "2026-12-06T08:35:15Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Israel says it targeted top Hamas militant in Gaza strike",
-     "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
-     "publishedAt": "2026-12-06T07:33:42Z"
+     "source": "NPR",
+     "title": "Israeli strike kills Hamas military chief in Gaza",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "publishedAt": "2026-12-06T14:55:35Z"
     },
     {
      "source": "Euronews",
@@ -648,205 +399,334 @@
      "publishedAt": "2026-12-06T08:47:13Z"
     },
     {
-     "source": "Politico Europe",
-     "title": "Israel says it killed Hamas military chief in Gaza strike",
-     "url": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "publishedAt": "2026-12-06T09:51:42Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "Nafez Sbeih Killing: Israel says it killed Hamas chief; ceasefire violations and deaths rise",
-     "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-says-hamas-military-wing-chief-nafez-sbeih-killed-in-gaza-strike/articleshow/136497367.cms",
-     "publishedAt": "2026-12-06T10:01:36Z"
+     "source": "The Hindu",
+     "title": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
+     "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
+     "publishedAt": "2026-12-06T13:06:05Z"
     }
    ]
   },
   {
-   "id": "9481b7275509",
+   "id": "ea94483305d0",
+   "rank": 5,
+   "score": 5.348,
+   "category": "pravo",
+   "title": "French Media Tycoon Vincent Bolloré Faces Trial on Togo Corruption Charges",
+   "summary": "French media tycoon Vincent Bolloré is scheduled to stand trial in Paris on Monday. He faces charges related to allegedly corrupting Togo's president between 2009 and 2011 in exchange for lucrative port contracts. An unidentified man slapped Bolloré as he entered the court.",
+   "whyItMatters": null,
+   "location": "France",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "africa"
+   ],
+   "firstSeen": "2026-12-07T05:39:47Z",
+   "lastSeen": "2026-12-07T12:53:24Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "French media tycoon Bolloré slapped as he enters court for Togo bribery trial",
+     "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
+     "publishedAt": "2026-12-07T07:55:37Z"
+    },
+    {
+     "source": "France 24",
+     "title": "French billionaire media tycoon Bolloré stands trial on corruption charges",
+     "url": "https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges",
+     "publishedAt": "2026-12-07T11:46:23Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Man slaps French billionaire Vincent Bollore as he enters court for trial",
+     "url": "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial",
+     "publishedAt": "2026-12-07T12:53:24Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "French billionaire Vincent Bollore stands trial on corruption charges",
+     "url": "https://www.straitstimes.com/world/europe/french-billionaire-vincent-bollore-stands-trial-on-corruption-charges",
+     "publishedAt": "2026-12-07T06:05:31Z"
+    },
+    {
+     "source": "RFI",
+     "title": "French businessman Bolloré on trial over alleged bribery of Togo president",
+     "url": "https://www.rfi.fr/en/france/20261207-french-businessman-bollor%C3%A9-on-trial-over-alleged-bribery-of-togo-president",
+     "publishedAt": "2026-12-07T05:39:47Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "French tycoon Bolloré to stand trial over alleged Togo port deal corruption",
+     "url": "http://www.africanews.com/2026/12/07/french-tycoon-bollore-to-stand-trial-over-alleged-togo-port-deal-corruption/",
+     "publishedAt": "2026-12-07T09:01:03Z"
+    }
+   ]
+  },
+  {
+   "id": "f57ec8deec84",
+   "rank": 6,
+   "score": 5.348,
+   "category": "pravo",
+   "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case",
+   "summary": "HAMBURG, Germany, Dec 7 - A German-Iranian man known as \\\"White Tiger\\\" was sentenced to 9-1/2 years in jail on Monday, a first-of-its-kind verdict testing whether German law can hold someone acting online responsible for the death of a teenager thousands of miles away.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-07T08:52:57Z",
+   "lastSeen": "2026-12-07T11:56:00Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T11:52:38Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Germany jails man for murder in ‘white tiger’ online sadism case",
+     "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case",
+     "publishedAt": "2026-12-07T11:53:19Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case",
+     "url": "https://www.straitstimes.com/world/europe/german-court-to-rule-in-white-tiger-online-murder-case",
+     "publishedAt": "2026-12-07T08:52:57Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case",
+     "url": "https://www.thehindu.com/news/international/german-court-gives-9-12-year-sentence-in-white-tiger-online-murder-case/article71786709.ece",
+     "publishedAt": "2026-12-07T11:38:01Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Court sentences a German-Iranian man to 9-1/2 years in cybergrooming case",
+     "url": "https://abcnews.com/International/wireStory/court-sentences-german-iranian-man-9-12-years-138717540",
+     "publishedAt": "2026-12-07T11:52:07Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Key member of sadistic online network sentenced for murder and other charges in cyber grooming case",
+     "url": "https://news.sky.com/story/key-member-of-sadistic-online-network-sentenced-for-murder-and-other-charges-in-cyber-grooming-case-13621047",
+     "publishedAt": "2026-12-07T11:56:00Z"
+    }
+   ]
+  },
+  {
+   "id": "79104a554907",
+   "rank": 7,
+   "score": 5.023,
+   "category": "politika",
+   "title": "Le Pen meets Meloni in Rome amid European political maneuvering",
+   "summary": "French presidential hopeful Marine Le Pen met with Italian Prime Minister Giorgia Meloni in Rome. Le Pen, who leads opinion polls ahead of the French presidential vote in April, called for an alliance between France, Italy, and Spain to reform the European Union.",
+   "whyItMatters": "The meeting occurs as emboldened conservative and far-right parties look to build influence and explore possible alliances ahead of elections that could reshape Europe's political balance.",
+   "location": "Italy",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-06T17:09:55Z",
+   "lastSeen": "2026-12-07T11:55:20Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-06T17:18:09Z"
+    },
+    {
+     "source": "France 24",
+     "title": "French presidential elections: Is Le Pen's lead slipping?",
+     "url": "https://www.france24.com/en/video/20261207-french-presidential-elections-is-le-pen-s-lead-slipping",
+     "publishedAt": "2026-12-07T10:30:55Z"
+    },
+    {
+     "source": "France 24",
+     "title": "'The Republic is us': French presidential hopeful Glucksmann looks to build momentum",
+     "url": "https://www.france24.com/en/video/20261207-the-republic-is-us-french-presidential-hopeful-glucksmann-looks-to-build-momentum",
+     "publishedAt": "2026-12-07T10:40:31Z"
+    },
+    {
+     "source": "France 24",
+     "title": "France's Mélenchon urges young voters to 'emotionally blackmail' grandparents for votes",
+     "url": "https://www.france24.com/en/tv-shows/press-review/20261207-france-s-m%C3%A9lenchon-urges-young-voters-to-emotionally-blackmail-grandparents-for-votes",
+     "publishedAt": "2026-12-07T11:16:40Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "France's Le Pen says a 'bad' 2027 budget is better than no budget",
+     "url": "https://www.straitstimes.com/world/europe/frances-le-pen-says-a-bad-2027-budget-is-better-than-no-budget",
+     "publishedAt": "2026-12-07T11:55:20Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
+     "url": "https://abcnews.com/International/wireStory/le-pen-meets-meloni-rome-europes-conservatives-weigh-138703927",
+     "publishedAt": "2026-12-06T17:09:55Z"
+    },
+    {
+     "source": "RFI",
+     "title": "France's Le Pen calls for alliance with Italy, Spain to reform EU",
+     "url": "https://www.rfi.fr/en/france/20261207-france-s-le-pen-calls-for-alliance-with-italy-spain-to-reform-eu",
+     "publishedAt": "2026-12-07T10:29:56Z"
+    }
+   ]
+  },
+  {
+   "id": "5a4b8ba70791",
    "rank": 8,
-   "score": 5.937,
-   "category": "katastrofa",
-   "title": "Truck Fire in Chinese Tunnel Kills 26 People",
-   "summary": "A heavy-duty semi-trailer truck caught fire inside a highway tunnel in a southern province of China. State media reported that the fire trapped vehicles and people, resulting in 26 deaths.",
-   "whyItMatters": "The incident was reported as the deadliest recorded road tunnel fire since 1999.",
-   "location": "China",
-   "sourceCount": 7,
+   "score": 4.62,
+   "category": "politika",
+   "title": "US Senate Leader Chuck Schumer Announces He Will Not Seek Re-election in 2028",
+   "summary": "Democratic Senate leader Chuck Schumer announced on Sunday that he will not seek re-election in 2028. Schumer, who first won office in 1974, stated that he will use the remaining time to push the party's economic initiatives. He will cap his career in Congress with the next two years as Senate majority leader.",
+   "whyItMatters": null,
+   "location": "United States",
+   "sourceCount": 4,
    "regions": [
     "europe",
     "americas",
     "asia"
    ],
-   "firstSeen": "2026-12-05T06:05:38Z",
-   "lastSeen": "2026-12-06T09:20:25Z",
+   "firstSeen": "2026-12-06T18:02:44Z",
+   "lastSeen": "2026-12-07T12:09:08Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "BBC News",
-     "title": "Highway tunnel fire in China kills 26, state media reports",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-05T06:05:38Z"
+     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-06T18:02:44Z"
     },
     {
-     "source": "The Guardian",
-     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-     "publishedAt": "2026-12-05T13:01:34Z"
+     "source": "France 24",
+     "title": "US Senate Democratic leader Chuck Schumer to step down in 2028",
+     "url": "https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028",
+     "publishedAt": "2026-12-07T10:47:05Z"
     },
     {
      "source": "NPR",
-     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-     "publishedAt": "2026-12-06T09:20:25Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Highway tunnel fire in China kills 26",
-     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
-     "publishedAt": "2026-12-05T08:34:00Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-     "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-     "publishedAt": "2026-12-05T11:33:51Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "26 people killed in tunnel road fire in China, state media reports",
-     "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
-     "publishedAt": "2026-12-05T13:22:35Z"
+     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "publishedAt": "2026-12-07T12:09:08Z"
     },
     {
      "source": "The Hindu",
-     "title": "China tunnel fire kills 26, world’s deadliest in years",
-     "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
-     "publishedAt": "2026-12-05T16:15:48Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "China tunnel fire kills 26, world’s deadliest in years",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
-     "publishedAt": "2026-12-05T23:01:00Z"
+     "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
+     "url": "https://www.thehindu.com/news/international/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article71785687.ece",
+     "publishedAt": "2026-12-07T05:01:05Z"
     }
    ]
   },
   {
-   "id": "79f9342522bd",
+   "id": "0bc84c2f2fe9",
    "rank": 9,
-   "score": 5.264,
-   "category": "politika",
-   "title": "Gambians Vote in Presidential Election as Incumbent Barrow Seeks Third Term",
-   "summary": "Gambians began voting on Saturday in a presidential election, with incumbent Adama Barrow favored to win a third term. The election took place in The Gambia, which has 1.1 million registered voters.",
-   "whyItMatters": "Voters have expressed concerns regarding the high cost of living, electricity cuts, government corruption, lack of jobs, and stalled democratic reforms.",
-   "location": "The Gambia",
-   "sourceCount": 5,
+   "score": 4.34,
+   "category": "spolecnost",
+   "title": "Tesla and SpaceX End Merger Talks",
+   "summary": "Elon Musk's Tesla and SpaceX have abandoned discussions regarding a potential mega-merger. The companies stated that they were unable to reach an agreement, with valuation cited as a sticking point.",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 4,
    "regions": [
-    "asia",
     "europe",
-    "africa"
+    "asia",
+    "americas"
    ],
-   "firstSeen": "2026-12-05T08:06:55Z",
-   "lastSeen": "2026-12-06T08:25:52Z",
+   "firstSeen": "2026-12-07T02:20:00Z",
+   "lastSeen": "2026-12-07T13:04:24Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "South China Morning Post",
-     "title": "Gambians vote for president, incumbent Barrow seeks 3rd term",
-     "url": "https://www.scmp.com/news/world/africa/article/3376986/gambians-vote-president-incumbent-barrow-seeks-3rd-term",
-     "publishedAt": "2026-12-05T14:11:36Z"
+     "source": "The Guardian",
+     "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "publishedAt": "2026-12-07T12:43:41Z"
     },
     {
-     "source": "Deutsche Welle",
-     "title": "Barrow seeking third term in Gambia's presidential election",
-     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-06T05:56:00Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Gambians vote for next president with incumbent seeking a third term",
-     "url": "http://www.africanews.com/2026/12/05/gambians-vote-for-next-president-with-incumbent-seeking-a-third-term/",
-     "publishedAt": "2026-12-05T08:06:55Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-     "url": "https://www.rfi.fr/en/africa/20261205-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
-     "publishedAt": "2026-12-05T09:07:55Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Voting underway in Gambia's tightly contested presidential election",
-     "url": "http://www.africanews.com/2026/12/05/voting-underway-in-gambias-tightly-contested-presidential-election/",
-     "publishedAt": "2026-12-05T14:31:24Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "President Adama Barrow casts ballot in Gambian election",
-     "url": "http://www.africanews.com/2026/12/05/president-adama-barrow-casts-ballot-in-gambian-election/",
-     "publishedAt": "2026-12-05T15:33:25Z"
+     "source": "BBC News",
+     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T13:04:24Z"
     },
     {
      "source": "The Hindu",
-     "title": "Gambians vote in presidential poll as incumbent Barrow seeks third term",
-     "url": "https://www.thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece",
-     "publishedAt": "2026-12-05T17:14:55Z"
+     "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
+     "url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+     "publishedAt": "2026-12-07T12:49:30Z"
     },
     {
-     "source": "Africanews",
-     "title": "Gambians await vote results as incumbent Barrow seeks third term",
-     "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
-     "publishedAt": "2026-12-06T08:25:52Z"
+     "source": "CNBC",
+     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+     "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+     "publishedAt": "2026-12-07T02:20:00Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+     "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+     "publishedAt": "2026-12-07T12:58:50Z"
     }
    ]
   },
   {
-   "id": "ef806db65cc2",
+   "id": "649f9eab3193",
    "rank": 10,
-   "score": 4.379,
+   "score": 4.321,
    "category": "konflikt",
-   "title": "UK Spy Agency Chief Estimates Over 600,000 Russian Troops Killed in Ukraine",
-   "summary": "The head of the UK's foreign intelligence agency stated that over 600,000 Russian troops have been killed in Ukraine since the full-scale invasion began nearly five years ago. This figure is part of over 1.6 million casualties Russia has suffered in Ukraine, according to the agency chief. The new estimate is approximately 100,000 higher than the UK's previous estimate.",
-   "whyItMatters": "The source also stated that costs are being felt across Russia, including nationwide fuel shortages and a ballooning budget deficit.",
-   "location": "Ukraine",
+   "title": "Houthi Attack Hits Skyscraper and Power Plant in Saudi Arabia",
+   "summary": "Yemen's Houthi rebels struck a skyscraper in Riyadh and a power plant on Saudi Arabia's Farasan Island on Sunday. The attacks, which are part of a series of recent strikes, have escalated tensions in the region.",
+   "whyItMatters": "The attacks are described as part of the latest front in the Iran war.",
+   "location": "Saudi Arabia",
    "sourceCount": 5,
    "regions": [
-    "asia",
     "americas",
-    "europe"
+    "europe",
+    "asia"
    ],
-   "firstSeen": "2026-12-05T12:11:43Z",
-   "lastSeen": "2026-12-06T07:37:55Z",
+   "firstSeen": "2026-12-06T17:13:38Z",
+   "lastSeen": "2026-12-07T03:18:34Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "South China Morning Post",
-     "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
-     "publishedAt": "2026-12-05T12:11:43Z"
+     "source": "The New York Times",
+     "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+     "publishedAt": "2026-12-06T23:01:32Z"
     },
     {
-     "source": "The Straits Times",
-     "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, says British spy agency chief",
-     "url": "https://www.straitstimes.com/world/europe/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-says-british-spy-agency-chief",
-     "publishedAt": "2026-12-05T12:55:00Z"
+     "source": "The Guardian",
+     "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+     "publishedAt": "2026-12-07T01:05:11Z"
     },
     {
-     "source": "The Hindu",
-     "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
-     "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
-     "publishedAt": "2026-12-05T12:20:46Z"
+     "source": "NPR",
+     "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "publishedAt": "2026-12-06T17:13:38Z"
     },
     {
      "source": "ABC News",
-     "title": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
-     "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
-     "publishedAt": "2026-12-05T19:20:20Z"
+     "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
+     "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931",
+     "publishedAt": "2026-12-06T19:38:43Z"
     },
     {
-     "source": "Kyiv Independent",
-     "title": "General Staff: Russia has lost 1,670,117 troops in Ukraine since Feb. 24, 2022",
-     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-670-117-troops-in-ukraine-since-feb-24-2022/",
-     "publishedAt": "2026-12-06T07:37:55Z"
+     "source": "The Hindu",
+     "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+     "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+     "publishedAt": "2026-12-07T03:18:34Z"
     }
    ]
   }

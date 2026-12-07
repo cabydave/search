@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-07",
+ "overview": "Dagens globale begivenheder omfatter betydelige politiske udviklinger i Israel og Frankrig sammen med militære hændelser i Mellemøsten. Andre bemærkelsesværdige historier omfatter et resultat af præsidentvalget i Gambia samt retslige procedurer i Tyskland og Frankrig.",
+ "events": {
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot går i gang med at danne en ny israelsk regering for at fjerne Netanyahu",
+   "summary": "Gadi Eisenkot, en rival til Benjamin Netanyahu, meddelte skridt mod at danne en ny israelsk regeringskoalition. Han sagde til præsident Isaac Herzog, at han er klar til at danne en regering, som skal godkendes af det israelske parlament. Eisenkots koalition mangler for øjeblikket de 61 pladser, der er nødvendige for flertal.",
+   "whyItMatters": "Dannelsen af en ny regering kan føre til, at Benjamin Netanyahus periode som premierminister slutter.",
+   "location": "Israel"
+  },
+  "bdeb02c5a5d2": {
+   "title": "USAs militær bekræfter, at en F-16 er styrtet nær Hormuzstrædet på grund af \"forkert målretning",
+   "summary": "Et amerikansk F-16-kampfly styrtede ned nær Hormuzstrædet efter at være blevet målt ud af et andet amerikansk fly. US Central Command oplyste, at styrtningen fandt sted på fredag, og at piloten blev reddet efter at have katapulteret sig ud. Ifølge rapporter undersøger den amerikanske militær hændelsen.",
+   "whyItMatters": null,
+   "location": "Hormuzstrædet"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow vinder tredje mandatperiode i Gambia's præsidentvalg",
+   "summary": "Den gambiske præsident Adama Barrow har vundet en tredje periode i landets præsidentvalg. Han beseglede knapt sin hovedmodstander, Ousainu Darboe. Barrow havde tidligere lovet at fungere som overgangsleder.",
+   "whyItMatters": "Valget blev afholdt midt i bekymringer over stigende priser og mangel på job, som har drevet uregelmæssig migration til Europa.",
+   "location": "Gambia"
+  },
+  "d05b101e34e5": {
+   "title": "Israel påstår, at et angreb dræbte en højtstående militærleder i Hamas i Gaza",
+   "summary": "Israel erklærede, at et nattestrik i Gaza dræbte en kommandør i Hamas' militære vinge, identificeret som Nafez Sbaih eller Nafez Sabih. Israelske ledere rapporterede, at dette var den femte leder af Hamas' militære vinge, der var blevet dræbt siden krigen begyndte. Al Jazeera rapporterede, at angrebet dræbte mindst to palæstinensere, og at Gazas civile beredskab genfundt to lig.",
+   "whyItMatters": "Strejken fandt sted, mens Trump-administrationens Fredsråd forsøgte at fremme en plan om, at Hamas skulle afvæbnes, og at israelske styrker skulle trække sig tilbage fra territoriet.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Fransk mediemagnat Vincent Bolloré står over for retssag vedrørende korruptionsanklager mod Togo",
+   "summary": "Den franske medietycoon Vincent Bolloré skal ifølge planen stå til rette i Paris på mandag. Han står over for anklager relateret til, at han angiveligt har korrumperet Togos præsident mellem 2009 og 2011 i bytte for lukrative havnekontrakter. En ukendt mand gav Bolloré et slap, da han trådte ind i retssalen.",
+   "whyItMatters": null,
+   "location": "Frankrig"
+  },
+  "79104a554907": {
+   "title": "Le Pen møder Meloni i Rom midt i europæisk politisk manøvrering",
+   "summary": "Den franske præsidentkandidat Marine Le Pen mødtes i Rom med den italienske premierminister Giorgia Meloni. Le Pen, som leder meningsmålingerne før det franske præsidentvalg i april, opfordrede til en alliance mellem Frankrig, Italien og Spanien for at reformere Den Europæiske Union.",
+   "whyItMatters": "Mødet finder sted, mens modigere konservative og yderhøjrepartier søger at opbygge indflydelse og undersøge mulige alliancer på vej til valg, som kan forandre Europas politiske balance.",
+   "location": "Italien"
+  },
+  "5a4b8ba70791": {
+   "title": "USAs senatsformand Chuck Schumer meddeler, at han ikke vil søge genvalg i 2028",
+   "summary": "Den demokratiske senatsleder Chuck Schumer meddelte på søndag, at han ikke vil søge genvalg i 2028. Schumer, som første gang blev valgt til embedet i 1974, udtalte, at han vil bruge den resterende tid på at fremme partiets økonomiske initiativer. Han vil afslutte sin karriere i Kongressen med de næste to år som senatsflertalsleder.",
+   "whyItMatters": null,
+   "location": "Forenede Stater"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla og SpaceX afslutter sammenslutningsforhandlinger",
+   "summary": "Elon Musks Tesla og SpaceX har opgivet drøftelserne om en potentiel megasammenslutning. Virksomhederne oplyste, at de ikke kunne nå til enighed, idet værdiansættelsen blev nævnt som et stridspunkt.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Houthi-angreb rammer skyskraber og kraftværk i Saudi-Arabien",
+   "summary": "Jemens Houthi-oprørere ramte på søndag en skyskraber i Riyad og et kraftværk på Saudi-Arabiens Farasan-ø. Angrebene, som er en del af en række nylige angreb, har eskaleret spændingerne i regionen.",
+   "whyItMatters": "Angrebene beskrives som en del af den nyeste front i Irankrigen.",
+   "location": "Saudi-Arabien"
+  }
+ }
+}

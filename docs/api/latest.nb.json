@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-06",
- "overview": "Verdenshendingar i dag omfattar militære handlingar og politiske utviklingstrekk i fleire regionar, inkludert ein hendelse med ein amerikansk jet nær Iran og pågåande politisk manøvrering i Israel. I tillegg opplever ulike land nasjonale hendingar som val i Gambia og sikkerhetsoperasjonar i Pakistan og Gaza.",
+ "date": "2026-12-07",
+ "overview": "Verdensnyhetene i dag omfattar viktige politiske utviklingstrekk i Israel og Frankrike, saman med militære hendingar i Midtausten. Andre merkverdige saker inkluderer eit resultat frå presidentvalget i Gambia og rettsprosessar i Tyskland og Frankrike.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "USF-16-jet krasjar nær Iran; pilot redda",
-   "summary": "Ein amerikansk F-16-kampfly stupte ned nær Hormuzstraumen. Piloten vart redda, og den amerikanske presidenten Donald Trump sa at piloten var i god form. Irans militær hevda seinare at flyet feilaktig vart skutt ned av eit anna amerikansk F-16.",
-   "whyItMatters": "Hendinga skjedde i ein lavintens konflikt mellom USA og Iran.",
-   "location": "Hormuzstraumen"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah lover uavbrutte protester mot den libanesiske regjeringa",
-   "summary": "Hezbollah-leiaren Naim Qassem kunngjorde ein politisk kampanje med protester og sivil handling mot den libanesiske regjeringa. Handlingane kjem etter fleire dagar med sammenstøyt i Beirut der demonstrasjonar som støttar Hezbollah, og sikkerhetsstyrkar, var involvert. Meir enn 80 libanesiske soldatar og sikkerhetspersonell har vorte skadde i sammenstøytene denne veka.",
-   "whyItMatters": "Protestane spring ut av ein tvist om regjeringa si innsats for å avvæpne militsen som Iran støttar.",
-   "location": "Libanon"
-  },
-  "291ee43594c2": {
-   "title": "Militsmedlemmer dreper åtte gisler i åtak på et gruveprosjekt i Pakistan",
-   "summary": "Militsmenn angrepa eit kobber- og gullutvinningsleir i den pakistanske provinsen Baluchistan og tok om lag to dusin personar som gisler. Åtte personar vart drepte, inkludert tre utanlandske statsborgarar: ein australier og to sørafrikanarar. Sikkerhetsstyrkane drepte sju væpna menn under redningsoperasjonen.",
-   "whyItMatters": null,
-   "location": "Pakistan"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot står overfor frist for å danne regjering i Israel",
-   "summary": "Gadi Eisenkot, ein rival til statsminister Benjamin Netanyahu, prøver å danne ei ny regjering i Israel. Ultraortodokse leiarar har møtt Eisenkot i samband med eit koalisjonsforslag, ettersom han står overfor ei frist for å kunngjere framdrifta si.",
-   "whyItMatters": "Resultatet av desse forhandlingane kan føre til at Netanyahus æra sluttar.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot går til å danne ein ny israelsk regjering for å styrte Netanyahu",
+   "summary": "Gadi Eisenkot, ein rival til Benjamin Netanyahu, kunngjorde steg mot å danne ei ny israelsk regjeringskoalisjon. Han sa til president Isaac Herzog at han er klar til å danne ei regjering, som må godkjennast av det israelske parlamentet. Eisenkots koalisjon manglar for tida dei 61 plassane som trengst for fleirtal.",
+   "whyItMatters": "Danninga av ein ny regjering kan føre til at Benjamin Netanyahus periode som statsminister sluttar.",
    "location": "Israel"
   },
-  "ca24629555dc": {
-   "title": "Trump utpeikar Mike Waltz som ny pressesekretær i Det hvite hus",
-   "summary": "President Donald Trump har utnemnt Mike Waltz, den noverande amerikanske ambassadøren til FN, til ny pressesekretær i Det hvite hus. Waltz, som tidlegare har vært rådgjevar for nasjonal sikkerheit, skal ta over rolla i januar. Han sa at han vil vere ein «kjemper» for president Trump.",
-   "whyItMatters": "Utnevnelsen kjem i ein tid då Trump står overfor ein kommande kongress under demokratisk kontroll, som er i ferd med å setje i gang undersøkingar av administrasjonen hans.",
-   "location": "USA"
-  },
-  "653c26d17221": {
-   "title": "Den amerikanske militæret henrettar skytaren ved Fort Hood, Nidal Hasan, med skarpskytterekvipage",
-   "summary": "Nidal Hasan, ein tidlegare major i den amerikanske hæren som drepte 13 personar i eit angrep ved Fort Hood i 2009, vart henrettet av skytteskvadron på laurdag ved Fort Hood i Texas. Denne henrettelsen var den første som vart utført av den amerikanske militæret sidan 1961, og den første av ein skytteskvadron sidan 1945.",
-   "whyItMatters": "USAs forsvarsminister Pete Hegseth kalla henrettelsen av skytteren ved Fort Hood med eksekusjonskommando «rettferd».",
-   "location": "USA"
-  },
-  "3f6af1533e79": {
-   "title": "Israel hevdar å ha drept leiar for Hamas sin militære vinge i ein angrep i Gaza",
-   "summary": "Den israelske militærmakta oppgav at den drepte Nafez Sabih, kommandøren for Hamas sin militære vinge, under ein nattangrep i Gaza. Ein slektning til Sabih bekrefta for Al Jazeera at han var drepen og at det ville bli avhalden ei begravelsesprosesjon.",
+  "bdeb02c5a5d2": {
+   "title": "Den amerikanske militæret stadfester at ein F-16 er skoten ned nær Hormuzstraumen på grunn av «feil målretting",
+   "summary": "Ein amerikansk F-16-kampfly stupte ned nær Hormuzstraumen etter å ha vore måltreft av eit anna amerikansk luftfartøy. US Central Command oppgav at nedstupningen skjedde på fredag, og at piloten vart redda etter å ha katapultert seg ut. Den amerikanske militæret undersøkjer ifølgje rapportar hendinga.",
    "whyItMatters": null,
-   "location": "Gaza"
+   "location": "Hormuzstraumen"
   },
-  "9481b7275509": {
-   "title": "Lastebilbrann i kinesisk tunnel dreper 26 personar",
-   "summary": "Ein tung semitrailerlastebil fikk brann inne i ein motorveitunnel i ein sørleg provins i Kina. Statlige medier rapporterte at brannen fanget køyretøy og menneske, noko som førte til 26 dødsfall.",
-   "whyItMatters": "Hendinga vart rapportert som den dødelegaste registrerte brannen i ein vegtunnel sidan 1999.",
-   "location": "Kina"
-  },
-  "79f9342522bd": {
-   "title": "Gambianar røystar i presidentvalget medan sittande president Barrow søkjer tredje periode",
-   "summary": "Gambianarar byrja å røyste på laurdag i ei presidentval, der den sittjande presidenten Adama Barrow blir sett på som favoritt til å vinne ein tredje periode. Valget fant stad i Gambia, som har 1,1 millioner registrerte veljarar.",
-   "whyItMatters": "Veljarar har uttrykt uro over høge levekostnader, straumkutt, korrupsjon i regjeringa, mangel på arbeidsplassar og stoppa demokratiske reformar.",
+  "43e43d40d4e5": {
+   "title": "Adama Barrow vinn tredje periode i gambisk presidentvalg",
+   "summary": "Den gambiske presidenten Adama Barrow har vunnet ein tredje periode i landets presidentvalg. Han slo knapt sin hovudkonkurrent, Ousainu Darboe. Barrow hadde tidlegare lova å fungere som overgangsleiar.",
+   "whyItMatters": "Valget vart haldt midt i uro for aukande prisar og mangel på arbeidsplassar, noko som har drivet uregelmessig migrasjon til Europa.",
    "location": "Gambia"
   },
-  "ef806db65cc2": {
-   "title": "Leiar for den britiske etterretningsorganisasjonen anslår at over 600 000 russiske soldatar er drepte i Ukraina",
-   "summary": "Leiaren for Storbritannias utenriksspionasjetjeneste sa at meir enn 600 000 russiske soldatar er drepte i Ukraina sidan den fullskala invasjonen starta for nesten fem år sidan. Ifølgje tjenesteleiaren er dette talet ein del av meir enn 1,6 millionar tap som Russland har lidd i Ukraina. Den nye anslaget er om lag 100 000 høgare enn Storbritannias tidlegare anslag.",
-   "whyItMatters": "Kjelda oppgav òg at kostnadane kjem til syne over heile Russland, inkludert drivstoffmangel på landsbasis og eit stadig større budsjettunderskot.",
-   "location": "Ukraina"
+  "d05b101e34e5": {
+   "title": "Israel hevdar at et angrep drepte ein høytståande militærleiar i Hamas i Gaza",
+   "summary": "Israel oppgav at ein nattangrep i Gaza dreiv ein kommandør i Hamas sin militære vinge, identifisert som Nafez Sbaih eller Nafez Sabih. Israelske leiarar meldte at dette var den femte sjefen for Hamas sin militære vinge som var blitt drept sidan krigen starta. Al Jazeera meldte at angrepet dreiv minst to palestinarar, og at Gazas sivilforsvar har funnet to lik.",
+   "whyItMatters": "Streiken skjedde medan Fredsstyret i Trump-administrasjonen prøvde å fremme ein plan om at Hamas skulle avvæpnes og israelske styrker skulle trekke seg ut av territoriet.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Den franske medie-magnaten Vincent Bolloré står overfor rettssak for korrupsjonsanklagningar i Togo",
+   "summary": "Den franske medie-magnaten Vincent Bolloré skal stå til rett i Paris på måndag. Han står overfor anklager knytte til påstått korrupsjon av Togos president mellom 2009 og 2011 i bytte mot lønnsame havnekontraktar. Ein ukjend mann ga Bolloré ei klaps da han gjekk inn i rettsbygningen.",
+   "whyItMatters": null,
+   "location": "Frankrike"
+  },
+  "79104a554907": {
+   "title": "Le Pen møter Meloni i Roma midt i europeisk politisk manøvrering",
+   "summary": "Den franske presidentkandidaten Marine Le Pen møtte den italienske statsministeren Giorgia Meloni i Roma. Le Pen, som leier meningsmålingane før det franske presidentvalget i april, kalla på ein allianse mellom Frankrike, Italia og Spania for å reformere Den europeiske unionen.",
+   "whyItMatters": "Møtet finner stad medan motiverte konservative og høgreextreme partier ser på å bygge innflytelse og utforske mogelege alliansar før val som kan endre det politiske balansen i Europa.",
+   "location": "Italia"
+  },
+  "5a4b8ba70791": {
+   "title": "Leiaren i den amerikanske senatet, Chuck Schumer, kunngjer at han ikkje vil søke gjenvalg i 2028",
+   "summary": "Demokratiske senatleder Chuck Schumer kunngjorde på sundag at han ikkje vil søkje gjenval i 2028. Schumer, som først vart vald til embetet i 1974, sa at han vil bruke tida som er att, til å fremje partiet sitt økonomiske arbeid. Han vil avslutte karrieren sin i Kongressen med dei neste to åra som leiar for senatmajoriteten.",
+   "whyItMatters": null,
+   "location": "USA"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla og SpaceX avsluttar sammanslåingsforhandlingane",
+   "summary": "Tesla og SpaceX tilhøyrande Elon Musk har gjeve opp drøftingane om ein mogleg megasamanslåing. Selskapa sa at dei ikkje klarte å kome til semje, og verdsetjinga vart nemnd som eit stridspunkt.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Houthi-angrep treffer skyskrapar og kraftverk i Saudi-Arabia",
+   "summary": "Houthi-oppreisnarane i Jemen slo søndag til mot ein skyskrapar i Riyadh og ein kraftverk på Farasan-øya i Saudi-Arabia. Angrepa, som er ein del av ei rekkje nylege angrep, har eskalert spenningane i regionen.",
+   "whyItMatters": "Angrepene blir skildra som ein del av den nyaste fronten i Iran-krigen.",
+   "location": "Saudi-Arabia"
   }
  }
 }

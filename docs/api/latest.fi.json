@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-06",
- "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät sotilaallisia toimia ja poliittisia kehityskulkuja useilla alueilla, mukaan lukien Yhdysvaltojen lentokonetapaus Iranin lähellä ja jatkuvat poliittiset manööverit Israelissa. Lisäksi eri maissa tapahtuu kotimaisia tapahtumia, kuten vaalit Gambiassa sekä turvatoimet Pakistanissa ja Gazassa.",
+ "date": "2026-12-07",
+ "overview": "Tänään globaaleissa uutisissa korostuvat merkittävät poliittiset kehityskulut Israelissa ja Ranskassa sekä sotilaalliset tapahtumat Lähi-idässä. Muihin huomionarvoisiin uutisiin kuuluvat presidentinvaalien tulos Gambiassa sekä oikeusmenettelyt Saksassa ja Ranskassa.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Yhdysvaltain F-16-hävittäjä romahsi Iranin lähellä; lentäjä pelastettiin",
-   "summary": "Yhdysvaltain F-16-hävittäjä putosi Hormuzin salmen lähellä. Lentäjä pelastettiin, ja Yhdysvaltain presidentti Donald Trump ilmoitti, että lentäjän tila oli hyvä. Iranin puolustusvoimat väitti myöhemmin, että hävittäjä ammuttiin virheellisesti alas toisella Yhdysvaltain F-16:lla.",
-   "whyItMatters": "Tapahtuma sattui Yhdysvaltojen ja Iranin välisen matalan intensiteetin konfliktin aikana.",
-   "location": "Hormuzin salmi"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah lupaa rajattomia mielenosoituksia Libanonin hallitusta vastaan",
-   "summary": "Hezbollahin johtaja Naim Qassem ilmoitti poliittisesta protesti- ja kansalaiskäyttäytymiskampanjasta Libanonin hallitusta vastaan. Toimet tulevat päivien kestäneiden yhteenottojen jälkeen Beirutissa, joissa olivat mukana Hezbollahia tukeneet mielenosoitukset ja turvajoukot. Tällä viikolla yhteenotoissa on loukkaantunut yli 80 libanonia sotilasta ja turvahenkilöä.",
-   "whyItMatters": "Mielenosoitukset johtuvat riidasta hallituksen pyrkimyksistä irrottaa aseista Iranin tukema militsia.",
-   "location": "Libanon"
-  },
-  "291ee43594c2": {
-   "title": "militantit tappavat kahdeksan panttivankia hyökkäyksessä Pakistanin kaivosprojektiin",
-   "summary": "militantit hyökkäsivät kuparin- ja kultakaivosleiriin Pakistanin Balochistanin maakunnassa ja ottivat noin kaksikymmentäkaksi ihmistä panttivangiksi. Kahdeksan ihmistä kuoli, mukaan lukien kolme ulkomaalaista: yksi australialainen ja kaksi eteläafrikkalaista. Turvavoimat tappoivat seitsemän aseellista miehistä pelastusoperaation aikana.",
-   "whyItMatters": null,
-   "location": "Pakistan"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkotilla on määräaika hallituksen muodostamiseen Israellissa",
-   "summary": "Gadi Eisenkot, pääministeri Benjamin Netanyahun kilpailija, yrittää muodostaa uutta hallitusta Israeliin. Ultraortodoksiset johtajat ovat tapaaneet Eisenkotin koalitioproposition osalta, sillä hänellä on määräaika ilmoittaa edistymisestään.",
-   "whyItMatters": "Näiden neuvottelujen lopputulos voisi johtaa Netanyahun ajan päättymiseen.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot ryhtyy muodostamaan uuden Israelin hallituksen, jotta Netanyahu saadaan syrjäytettyä",
+   "summary": "Gadi Eisenkot, Benjamin Netanyahun kilpailija, ilmoitti askeleista uuden Israelin hallituskoalition muodostamiseksi. Hän sanoi presidentti Isaac Herzogille, että hän on valmis muodostamaan hallituksen, jonka Israelin parlamentin on hyväksyttävä. Eisenkotin koalitiossa on tällä hetkellä puutetta enemmistöön tarvittavista 61 paikasta.",
+   "whyItMatters": "Uuden hallituksen muodostuminen voisi johtaa Benjamin Netanyahun pääministerikauden päättymiseen.",
    "location": "Israel"
   },
-  "ca24629555dc": {
-   "title": "Trump nimittää Mike Waltzin uudeksi Valkoisen talon lehdistösihteeriksi",
-   "summary": "Presidentti Donald Trump on nimittänyt Yhdysvaltojen nykyisen YK-suurlähettilään Mike Waltzin Valkoisen talon uudeksi lehdistösihteeriksi. Waltz, joka on aiemmin toiminut kansallisen turvallisuuden neuvonantajana, tulee ottamaan tehtävän haltuunsa tammikuussa. Hän ilmoitti olevansa presidentti Trumpin \"taistelija\".",
-   "whyItMatters": "Nimitys tulee ajankohtana, jolloin Trump kohtaa tulossa olevan demokraattien hallitseman kongressin, joka valmistautuu aloittamaan tutkinnat hänen hallintoaan vastaan.",
-   "location": "Yhdysvallat"
-  },
-  "653c26d17221": {
-   "title": "Yhdysvaltain armeija teloittaa Fort Hoodin ampujan Nidal Hasanin kuolemantuomion täytäntöönpanoryhmällä",
-   "summary": "Nidal Hasan, entinen Yhdysvaltain armeijan majuri, joka tappoi 13 ihmistä vuoden 2009 iskussa Fort Hoodissa, teloitettiin lauantaina ammuskeluryhmällä Fort Hoodissa Teksasissa. Tämä teloitus oli ensimmäinen Yhdysvaltain armeijan suorittama teloitus vuodesta 1961 lähtien ja ensimmäinen ammuskeluryhmän suorittama teloitus vuodesta 1945 lähtien.",
-   "whyItMatters": "Yhdysvaltain puolustusministeri Pete Hegseth kutsui Fort Hoodin aseellisen miehen kuolemantuomion teloituksen kuolemanrangaistuskomppanialla \"oikeudenmukaisuudeksi\".",
-   "location": "Yhdysvallat"
-  },
-  "3f6af1533e79": {
-   "title": "Israel väittää tappaneensa Hamasin sotilasosaston johtajan Gazassa tapahtuneessa iskussa",
-   "summary": "Israelin sotilasvoimat ilmoitti tappaneensa Hamasin sotilaallisen siiven komentajan Nafez Sabihin yön yli kestäneessä iskussa Gazassa. Sabihin sukulainen vahvisti Al Jazeeralle, että tämä oli tapettu ja että hautajaisjoukko kulkisi.",
+  "bdeb02c5a5d2": {
+   "title": "Yhdysvaltain armeija vahvistaa F-16:n pudonneen Hormuzin salmen lähellä \"väärän kohdistuksen\" vuoksi",
+   "summary": "Yhdysvaltain F-16-hävittäjälentokone putosi Hormuzin salmen lähellä sen jälkeen, kun toinen amerikkalainen lentokone oli kohdistanut siihen iskun. Yhdysvaltain Keskuskomento ilmoitti, että putous tapahtui perjantaina, ja lentäjä pelastettiin hänen irrotettuaan itsensä lentokoneesta. Yhdysvaltain puolustusvoimat selvittäisi tapausta, kertovat tiedot.",
    "whyItMatters": null,
-   "location": "Gaza"
+   "location": "Hormuzin salmi"
   },
-  "9481b7275509": {
-   "title": "Trukin tulipalo kiinalaisessa tunnelissa tappoi 26 ihmistä",
-   "summary": "Raskaan käytön puolipuskuritrukki syttyi tuleen moottoritietunnelissa Kiinan eteläisessä maakunnassa. Valtionmediat raportoivat, että tulipalo sai ajoneuvot ja ihmiset loukkuun, minkä seurauksena 26 ihmistä kuoli.",
-   "whyItMatters": "Tapaus ilmoitettiin vuodesta 1999 lähtien tallennetuksi kuolemansaannokkaimmaksi tie tunnelin tulipaloksi.",
-   "location": "Kiina"
-  },
-  "79f9342522bd": {
-   "title": "Gambiaan asuvat äänestävät presidentinvaaleissa, kun nykyinen presidentti Barrow hakee kolmatta kauttaan",
-   "summary": "Gambialaiset aloittivat lauantaina äänestämisen presidentinvaaleissa, ja nykyinen presidentti Adama Barrow on suosikki kolmatta kauttaan voittaakseen. Vaalit pidettiin Gambiassa, jossa on 1,1 miljoonaa rekisteröityä äänestäjää.",
-   "whyItMatters": "Äänestäjät ovat ilmaisseet huolta korkeasta elinkustannustasosta, sähkökatkoista, hallinnon korruptiosta, työpaikkojen puutteesta ja pysähtyneistä demokraattisista uudistuksista.",
+  "43e43d40d4e5": {
+   "title": "Adama Barrow voitti kolmannen kauden Gambian presidentinvaaleissa",
+   "summary": "Gambian presidentti Adama Barrow on voittanut kolmannen kauden maan presidentinvaaleissa. Hän voitti vähällä eroalla päävastustajansa Ousainu Darboen. Barrow oli aiemmin sitoutunut toimimaan siirtymäjohtajana.",
+   "whyItMatters": "Vaalit järjestettiin huolten keskellä kohoavista hinnoista ja työpaikkojen puutteesta, jotka ovat lisänneet epäsäännönmukaista maahanmuuttoa Eurooppaan.",
    "location": "Gambia"
   },
-  "ef806db65cc2": {
-   "title": "Yhdistyneen kuningaskunnan salaispalvelun johtaja arvioi yli 600 000 venäläissotilasta kuolleiksi Ukrainassa",
-   "summary": "Yhdistyneen kuningaskunnan ulkomaista tiedustelua hoitavan viraston johtaja ilmoitti, että lähes viisi vuotta sitten alkaneesta laajamittaisesta hyökkäyksestä lähtien yli 600 000 venäläistä sotilasta on kuollut Ukrainassa. Viraston johtajan mukaan tämä luku on osa yli 1,6 miljoonaa Ukrainassa Venäjän kärsimää tappiota. Uusi arvio on noin 100 000 yli Yhdistyneen kuningaskunnan aiemman arvion.",
-   "whyItMatters": "Lähde ilmoitti myös, että kustannuksia koetaan koko Venäjällä, mukaan lukien maanlaajuiset polttoainepulat ja paisuva budjettialijäämä.",
-   "location": "Ukraina"
+  "d05b101e34e5": {
+   "title": "Israel väittää, että isku tappoi Gazassa Hamasin korkean sotilasjohtajan",
+   "summary": "Israel ilmoitti, että yön aikana Gazassa toteutettu isku tappoi Hamasin sotilasosaston komentajan, jonka henkilöllisyys on vahvistettu Nafez Sbaihiksi tai Nafez Sabihiksi. Israelin johtajat ilmoittivat, että tämä oli viides Hamasin sotilasosaston päällikkö, joka on tapettu sodan alusta lähtien. Al Jazeera raportoi, että isku tappoi vähintään kaksi palestiinalaista, ja Gazan kansalliskaarti löysi kaksi ruumista.",
+   "whyItMatters": "Lakko tapahtui silloin, kun Trumpin hallinnon Rauhaneuvosto yritti edistää suunnitelmaa, jonka mukaan Hamas olisi aseistautunut ja Israelin joukot vetäytyisivät alueelta.",
+   "location": "Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Ranskalainen mediamoguli Vincent Bolloré on oikeuden edessä Togon korruptiosyytösten vuoksi",
+   "summary": "Ranskan mediatycoon Vincent Bollorén on määrä astua tuomioistuimen eteen Pariisissa maanantaina. Häntä vastaan esitetään syytteitä, jotka liittyvät väitettyyn Togon presidentin lahjontaan vuosina 2009–2011 kannattavien satamasopimusten vastineeksi. Tuntematon mies antoi Bollorélle pannun, kun tämä astui oikeuteen.",
+   "whyItMatters": null,
+   "location": "Ranska"
+  },
+  "79104a554907": {
+   "title": "Le Pen tapaa Melonin Roomassa Euroopan poliittisen manööveröinnin keskellä",
+   "summary": "Ranskan presidenttiehdokas Marine Le Pen tapasi Italian pääministerin Giorgian Melonin Roomassa. Le Pen, joka johtaa mielipidetutkimuksia ennen huhtikuun Ranskan presidentinvaaleja, vaati liittoa Ranskan, Italian ja Espanjan välille Euroopan unionin uudistamiseksi.",
+   "whyItMatters": "Kokous pidetään silloin, kun rohkaistut konservatiiviset ja äärioikeistolaiset puolueet pyrkivät rakentamaan vaikutusvaltaa ja tarkastelemaan mahdollisia liittoumia ennen vaaleja, jotka voivat muuttaa Euroopan poliittista tasapainoa.",
+   "location": "Italia"
+  },
+  "5a4b8ba70791": {
+   "title": "Yhdysvaltain senaatin johtaja Chuck Schumer ilmoittaa, ettei hän haasta uudelleenvaalitusta vuonna 2028",
+   "summary": "Demokraattisen senaatin johtaja Chuck Schumer ilmoitti sunnuntaina, ettei hän haasta uudelleenvalintaa vuonna 2028. Schumer, joka voitti ensimmäisen kerran paikkansa vuonna 1974, totesi käyttävänsä jäljellä olevan ajan puolueen taloudellisten aloitteiden edistämiseen. Hän päättelee uransa Kongressissa seuraavilla kahdella vuodella senaatin enemmistön johtajana.",
+   "whyItMatters": null,
+   "location": "Yhdysvallat"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla ja SpaceX päättävät fuusiokeskustelut",
+   "summary": "Elon Muskin Tesla ja SpaceX ovat luopuneet keskusteluista mahdollisesta megaliitosta. Yritykset ilmoittivat, etteivät ne päässeet sopimukseen, ja arvostus mainittiin kiistakohdaksi.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Houthien hyökkäys osuu pilvenpiirtäjään ja voimalaan Saudi-Arabiassa",
+   "summary": "Jemenin houthi-kapinalliset iskivät sunnuntaina Riyadin pilvenpiirtäjään ja Saudi-Arabian Farasan-saarella sijaitsevaan voimalaan. Iskut, jotka ovat osa viime aikojen iskujen sarjaa, ovat kiristäneet jännitteitä alueella.",
+   "whyItMatters": "Hyökkäyksiä kuvataan osana Iran-sodan uusinta rintamaa.",
+   "location": "Saudi-Arabia"
   }
  }
 }

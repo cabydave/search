@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-06",
- "overview": "Các sự kiện toàn cầu hôm nay bao gồm các hành động quân sự và diễn biến chính trị tại nhiều khu vực, trong đó có vụ việc máy bay phản lực Mỹ gần Iran và những mánh khóe chính trị đang diễn ra tại Israel. Ngoài ra, nhiều quốc gia đang chứng kiến các sự kiện trong nước như bầu cử tại Gambia và các chiến dịch an ninh tại Pakistan và Gaza.",
+ "date": "2026-12-07",
+ "overview": "Các sự kiện toàn cầu hôm nay ghi nhận những diễn biến chính trị quan trọng tại Israel và Pháp, cùng với các vụ việc quân sự ở Trung Đông. Những tin tức đáng chú ý khác bao gồm kết quả bầu cử tổng thống tại Gambia và các thủ tục pháp lý tại Đức và Pháp.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Máy bay phản lực F-16 của Mỹ rơi gần Iran; phi công được cứu",
-   "summary": "Một máy bay chiến đấu F-16 của Mỹ đã rơi gần eo biển Hormuz. Phi công đã được cứu, và Tổng thống Mỹ Donald Trump tuyên bố phi công đang trong tình trạng ổn định. Sau đó, quân đội Iran tuyên bố máy bay này đã bị một chiếc F-16 khác của Mỹ bắn hạ nhầm.",
-   "whyItMatters": "Vụ việc xảy ra trong bối cảnh một cuộc xung đột ở mức độ thấp giữa Mỹ và Iran.",
-   "location": "Eo biển Hormuz"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah tuyên bố biểu tình vô thời hạn chống Chính phủ Lebanon",
-   "summary": "Lãnh đạo Hezbollah Naim Qassem đã công bố một chiến dịch chính trị gồm các cuộc biểu tình và hành động dân sự nhằm chống lại chính phủ Lebanon. Các hành động này diễn ra sau nhiều ngày đụng độ ở Beirut giữa các cuộc biểu tình ủng hộ Hezbollah và lực lượng an ninh. Hơn 80 binh sĩ và nhân viên an ninh Lebanon đã bị thương trong các vụ đụng độ tuần này.",
-   "whyItMatters": "Các cuộc biểu tình bắt nguồn từ một tranh chấp liên quan đến nỗ lực của chính phủ nhằm giải trừ vũ khí của lực lượng dân quân được Iran hậu thuẫn.",
-   "location": "Liban"
-  },
-  "291ee43594c2": {
-   "title": "Những kẻ cực đoan giết tám con tin trong vụ tấn công vào dự án khai khoáng ở Pakistan",
-   "summary": "Các phần tử vũ trang đã tấn công một trại khai thác đồng và vàng ở tỉnh Balochistan, Pakistan, bắt khoảng hai chục người làm con tin. Tám người thiệt mạng, trong đó có ba công dân nước ngoài: một người Úc và hai người Nam Phi. Lực lượng an ninh đã giết bảy tay súng trong chiến dịch giải cứu.",
-   "whyItMatters": null,
-   "location": "Pakistan"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot đối mặt hạn chót thành lập chính phủ tại Israel",
-   "summary": "Gadi Eisenkot, đối thủ của Thủ tướng Benjamin Netanyahu, đang cố gắng thành lập một chính phủ mới tại Israel. Các nhà lãnh đạo Chính thống giáo cực đoan đã gặp Eisenkot về đề xuất liên minh, trong bối cảnh ông đang đối mặt với hạn chót để công bố tiến độ của mình.",
-   "whyItMatters": "Kết quả của các cuộc đàm phán này có thể dẫn đến sự chấm dứt kỷ nguyên Netanyahu.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot bắt tay thành lập chính phủ Israel mới nhằm lật đổ Netanyahu",
+   "summary": "Gadi Eisenkot, đối thủ của Benjamin Netanyahu, đã công bố các bước nhằm thành lập một liên minh cầm quyền Israel mới. Ông nói với Tổng thống Isaac Herzog rằng ông sẵn sàng thành lập chính phủ, mà chính phủ này phải được Quốc hội Israel phê chuẩn. Liên minh của Eisenkot hiện đang thiếu 61 ghế cần thiết để có đa số.",
+   "whyItMatters": "Việc thành lập một chính phủ mới có thể dẫn đến việc kết thúc nhiệm kỳ Thủ tướng của Benjamin Netanyahu.",
    "location": "Israel"
   },
-  "ca24629555dc": {
-   "title": "Trump bổ nhiệm Mike Waltz làm Thư ký Báo chí mới của Nhà Trắng",
-   "summary": "Tổng thống Donald Trump đã bổ nhiệm Mike Waltz, Đại sứ Hoa Kỳ tại Liên Hợp Quốc hiện tại, làm Thư ký Báo chí mới của Nhà Trắng. Waltz, người trước đây từng giữ chức cố vấn an ninh quốc gia, dự kiến sẽ nhậm chức vào tháng 1. Ông tuyên bố rằng mình sẽ là một \"chiến binh\" cho Tổng thống Trump.",
-   "whyItMatters": "Cuộc bổ nhiệm diễn ra trong bối cảnh Trump đang đối mặt với Quốc hội sắp tới do Đảng Dân chủ kiểm soát, đơn vị đang chuẩn bị khởi xướng các cuộc điều tra nhằm vào chính quyền của ông.",
-   "location": "Hoa Kỳ"
-  },
-  "653c26d17221": {
-   "title": "Quân đội Mỹ xử tử Nidal Hasan, kẻ nổ súng tại Fort Hood, bằng đội hành quyết",
-   "summary": "Nidal Hasan, cựu thiếu tá Quân đội Mỹ đã giết 13 người trong vụ tấn công tại Fort Hood năm 2009, đã bị xử tử bằng đội hành quyết vào thứ Bảy tại Fort Hood, Texas. Vụ xử tử này là vụ đầu tiên do quân đội Mỹ thực hiện kể từ năm 1961 và là vụ đầu tiên bằng đội hành quyết kể từ năm 1945.",
-   "whyItMatters": "Bộ trưởng Quốc phòng Mỹ Pete Hegseth gọi việc xử bắn kẻ nổ súng tại Fort Hood bằng đội hành quyết là \"công lý\".",
-   "location": "Hoa Kỳ"
-  },
-  "3f6af1533e79": {
-   "title": "Israel tuyên bố đã giết chết người đứng đầu cánh quân sự Hamas trong cuộc không kích ở Gaza",
-   "summary": "Quân đội Israel tuyên bố đã giết chết Nafez Sabih, chỉ huy cánh quân sự của Hamas, trong một cuộc không kích qua đêm ở Gaza. Một người thân của Sabih đã xác nhận với Al Jazeera rằng ông ta đã thiệt mạng và sẽ tổ chức lễ tang.",
+  "bdeb02c5a5d2": {
+   "title": "Quân đội Mỹ xác nhận F-16 bị bắn hạ gần eo biển Hormuz do \"nhắm mục tiêu sai",
+   "summary": "Một máy bay chiến đấu F-16 của Mỹ đã bị bắn hạ gần eo biển Hormuz sau khi bị một máy bay Mỹ khác nhắm tấn công. Bộ Tư lệnh Trung tâm Hoa Kỳ cho biết vụ bắn hạ xảy ra vào thứ Sáu, và phi công đã được giải cứu sau khi nhảy dù. Theo thông tin, quân đội Mỹ đang điều tra vụ việc.",
    "whyItMatters": null,
-   "location": "Dải Gaza"
+   "location": "Eo biển Hormuz"
   },
-  "9481b7275509": {
-   "title": "Hỏa hoạn xe tải trong đường hầm Trung Quốc khiến 26 người thiệt mạng",
-   "summary": "Một xe rơ-moóc chở hàng hạng nặng bốc cháy bên trong một đường hầm trên đường cao tốc ở một tỉnh phía nam Trung Quốc. Truyền thông nhà nước đưa tin vụ cháy đã khiến xe cộ và người dân bị mắc kẹt, khiến 26 người thiệt mạng.",
-   "whyItMatters": "Vụ việc được báo cáo là vụ cháy đường hầm giao thông chết người nhất từng được ghi nhận kể từ năm 1999.",
-   "location": "Trung Quốc"
-  },
-  "79f9342522bd": {
-   "title": "Người dân Gambia bỏ phiếu trong cuộc bầu cử tổng thống khi Tổng thống đương nhiệm Barrow tìm kiếm nhiệm kỳ thứ ba",
-   "summary": "Người dân Gambia bắt đầu bỏ phiếu vào thứ Bảy trong cuộc bầu cử tổng thống, với Tổng thống đương nhiệm Adama Barrow được đánh giá là có khả năng giành nhiệm kỳ thứ ba. Cuộc bầu cử diễn ra tại Gambia, quốc gia có 1,1 triệu cử tri đã đăng ký.",
-   "whyItMatters": "Cử tri đã bày tỏ lo ngại về chi phí sinh hoạt cao, việc cắt điện, tham nhũng trong chính phủ, thiếu việc làm và tình trạng các cải cách dân chủ bị đình trệ.",
+  "43e43d40d4e5": {
+   "title": "Adama Barrow giành nhiệm kỳ thứ ba trong cuộc bầu cử tổng thống Gambia",
+   "summary": "Tổng thống Gambia Adama Barrow đã giành được nhiệm kỳ thứ ba trong cuộc bầu cử tổng thống của nước này. Ông đã đánh bại sát nút đối thủ chính là Ousainu Darboe. Trước đó, Barrow đã cam kết sẽ đảm nhận vai trò lãnh đạo chuyển tiếp.",
+   "whyItMatters": "Cuộc bầu cử được tổ chức trong bối cảnh lo ngại về giá cả tăng cao và tình trạng thiếu việc làm, những yếu tố đã thúc đẩy làn sóng di cư bất hợp pháp sang châu Âu.",
    "location": "Gambia"
   },
-  "ef806db65cc2": {
-   "title": "Người đứng đầu cơ quan tình báo Anh ước tính hơn 600.000 binh sĩ Nga đã thiệt mạng tại Ukraine",
-   "summary": "Người đứng đầu cơ quan tình báo đối ngoại Anh cho biết hơn 600.000 binh sĩ Nga đã thiệt mạng tại Ukraine kể từ khi cuộc xâm lược toàn diện bắt đầu cách đây gần năm năm. Theo người đứng đầu cơ quan này, con số này là một phần trong hơn 1,6 triệu thương vong mà Nga đã chịu tại Ukraine. Ước tính mới cao hơn khoảng 100.000 so với ước tính trước đó của Anh.",
-   "whyItMatters": "Nguồn tin cũng cho biết chi phí đang được cảm nhận trên khắp Nga, bao gồm tình trạng khan hiếm nhiên liệu trên toàn quốc và thâm hụt ngân sách ngày càng gia tăng.",
-   "location": "Ukraine"
+  "d05b101e34e5": {
+   "title": "Israel tuyên bố cuộc không kích đã giết chết một lãnh đạo quân sự cấp cao của Hamas ở Gaza",
+   "summary": "Israel cho biết một cuộc không kích qua đêm ở Gaza đã giết chết một chỉ huy cánh quân sự của Hamas, được xác định là Nafez Sbaih hoặc Nafez Sabih. Các nhà lãnh đạo Israel cho biết đây là người đứng đầu cánh quân sự của Hamas thứ năm bị giết kể từ khi chiến tranh bắt đầu. Al Jazeera đưa tin cuộc không kích đã giết ít nhất hai người Palestine, trong khi Lực lượng Phòng vệ Dân sự Gaza đã thu hồi hai thi thể.",
+   "whyItMatters": "Cuộc tấn công diễn ra trong lúc Hội đồng Hòa bình của chính quyền Trump đang cố gắng thúc đẩy một kế hoạch nhằm khiến Hamas giải trừ vũ khí và lực lượng Israel rút khỏi lãnh thổ.",
+   "location": "Dải Gaza"
+  },
+  "ea94483305d0": {
+   "title": "Tỷ phú truyền thông Pháp Vincent Bolloré đối mặt phiên tòa với các cáo buộc tham nhũng ở Togo",
+   "summary": "Tỷ phú truyền thông Pháp Vincent Bolloré dự kiến sẽ ra hầu tòa tại Paris vào thứ Hai. Ông đối mặt với các cáo buộc liên quan đến việc bị cho là đã thao túng tổng thống Togo trong giai đoạn 2009-2011 để đổi lấy các hợp đồng cảng sinh lời. Một người đàn ông chưa rõ danh tính đã tát Bolloré khi ông bước vào tòa.",
+   "whyItMatters": null,
+   "location": "Pháp"
+  },
+  "79104a554907": {
+   "title": "Le Pen gặp Meloni tại Rome giữa những màn manh động chính trị ở châu Âu",
+   "summary": "Ứng viên tổng thống Pháp Marine Le Pen đã gặp Thủ tướng Ý Giorgia Meloni tại Rome. Bà Le Pen, người dẫn đầu các cuộc thăm dò dư luận trước cuộc bỏ phiếu bầu tổng thống Pháp vào tháng 4, đã kêu gọi thành lập liên minh giữa Pháp, Ý và Tây Ban Nha nhằm cải cách Liên minh châu Âu.",
+   "whyItMatters": "Cuộc họp diễn ra trong bối cảnh các đảng bảo thủ và cực hữu ngày càng mạnh dạn, tìm cách mở rộng ảnh hưởng và xem xét các liên minh có thể thành lập trước các cuộc bầu cử có thể làm thay đổi cán cân chính trị của châu Âu.",
+   "location": "Ý"
+  },
+  "5a4b8ba70791": {
+   "title": "Lãnh đạo Thượng viện Mỹ Chuck Schumer thông báo sẽ không tranh cử lại vào năm 2028",
+   "summary": "Lãnh đạo phe Dân chủ tại Thượng viện Chuck Schumer hôm Chủ nhật thông báo rằng ông sẽ không tranh cử lại vào năm 2028. Schumer, người lần đầu giành được ghế này vào năm 1974, cho biết ông sẽ dùng thời gian còn lại để thúc đẩy các sáng kiến kinh tế của đảng. Ông sẽ khép lại sự nghiệp tại Quốc hội bằng hai năm tới với vai trò lãnh đạo phe đa số tại Thượng viện.",
+   "whyItMatters": null,
+   "location": "Hoa Kỳ"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla và SpaceX chấm dứt các cuộc đàm phán sáp nhập",
+   "summary": "Tesla và SpaceX của Elon Musk đã từ bỏ các cuộc thảo luận về một thương vụ sáp nhập quy mô lớn tiềm năng. Các công ty cho biết họ không thể đạt được thỏa thuận, trong đó việc định giá được nêu là điểm bế tắc.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Cuộc tấn công của Houthi đánh trúng tòa nhà chọc trời và nhà máy điện ở Ả Rập Xê Út",
+   "summary": "Những phiến quân Houthi của Yemen đã tấn công một tòa nhà chọc trời ở Riyadh và một nhà máy điện trên đảo Farasan của Ả Rập Xê Út vào Chủ nhật. Các cuộc tấn công này, là một phần trong loạt vụ tấn công gần đây, đã làm gia tăng căng thẳng trong khu vực.",
+   "whyItMatters": "Các cuộc tấn công được mô tả là một phần của mặt trận mới nhất trong chiến tranh Iran.",
+   "location": "Ả Rập Xê Út"
   }
  }
 }

@@ -1,62 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-06",
- "overview": "Dzisiejsze wydarzenia globalne obejmują działania wojskowe i rozwój sytuacji politycznej w kilku regionach, w tym incydent z amerykańskim odrzutowcem w pobliżu Iranu oraz trwające manewry polityczne w Izraelu. Ponadto różne państwa doświadczają wydarzeń krajowych, takich jak wybory w Gambii oraz operacje bezpieczeństwa w Pakistanie i Gazie.",
+ "date": "2026-12-07",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują istotne wydarzenia polityczne w Izraelu i Francji, a także incydenty wojskowe na Bliskim Wschodzie. Inne godne uwagi doniesienia to wynik wyborów prezydenckich w Gambii oraz postępowania sądowe w Niemczech i Francji.",
  "events": {
-  "0ae8fdc96574": {
-   "title": "Amerykański odrzutowiec F-16 rozbił się w pobliżu Iranu; pilot uratowany",
-   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz. Pilot został uratowany, a prezydent USA Donald Trump oświadczył, że pilot jest w dobrym stanie. Później irańskie wojsko twierdziło, że samolot został błędnie zestrzelony przez inny amerykański F-16.",
-   "whyItMatters": "Do incydentu doszło w trakcie niskiego poziomu konfliktu między USA a Iranem.",
-   "location": "Cieśnina Ormuzska"
-  },
-  "e9be868ca21e": {
-   "title": "Hezbollah zapowiada nieokreślone protesty przeciwko rządowi Libanu",
-   "summary": "Lider Hezbollahu Naim Kassem ogłosił kampanię polityczną protestów i działań obywatelskich przeciwko rządowi Libanu. Działania te następują po dniach starć w Bejrucie, w których brały udział demonstracje popierające Hezbollah oraz siły bezpieczeństwa. W starciach w tym tygodniu rannych zostało ponad 80 libańskich żołnierzy i funkcjonariuszy służb bezpieczeństwa.",
-   "whyItMatters": "Protesty wynikają z sporu wokół działań rządu zmierzających do rozbrojenia milicji wspieranej przez Iran.",
-   "location": "Liban"
-  },
-  "291ee43594c2": {
-   "title": "Bojownicy zabijają ośmiu zakładników w ataku na pakistański projekt górniczy",
-   "summary": "Bojownicy zaatakowali obóz wydobywczy miedzi i złota w pakistańskiej prowincji Beludżystan, biorąc około dwóch tuzinów osób jako zakładników. Zginęło osiem osób, w tym trzech obcokrajowców: Australijczyk i dwóch Południowoafrykańczyków. Siły bezpieczeństwa zabiły siedmiu uzbrojonych mężczyzn podczas operacji ratunkowej.",
-   "whyItMatters": null,
-   "location": "Pakistan"
-  },
-  "f112e544766e": {
-   "title": "Gadi Eisenkot ma termin na utworzenie rządu w Izraelu",
-   "summary": "Gadi Eisenkot, rywal premiera Benjamina Netanjahu, próbuje utworzyć nowy rząd w Izraelu. Przywódcy ultraortodoksyjni spotkali się z Eisenkotem w sprawie propozycji koalicji, ponieważ ma on termin na ogłoszenie postępów.",
-   "whyItMatters": "Wynik tych negocjacji mógłby doprowadzić do końca ery Netanjahu.",
+  "7c7fc5668599": {
+   "title": "Gadi Eisenkot przystępuje do tworzenia nowego rządu Izraela, aby usunąć Netanjahu",
+   "summary": "Gadi Eisenkot, rywal Benjamina Netanjahu, ogłosił kroki zmierzające do utworzenia nowej izraelskiej koalicji rządzącej. Powiedział prezydentowi Isaacowi Herzogowi, że jest gotów utworzyć rząd, który musi zostać zatwierdzony przez izraelski parlament. Koalicja Eisenkota obecnie nie ma 61 mandatów potrzebnych do uzyskania większości.",
+   "whyItMatters": "Utworzenie nowego rządu mogłoby doprowadzić do zakończenia urzędowania Benjamina Netanjahu na stanowisku premiera.",
    "location": "Izrael"
   },
-  "ca24629555dc": {
-   "title": "Trump mianuje Mike'a Waltza nowym sekretarzem prasowym Białego Domu",
-   "summary": "Prezydent Donald Trump mianował Mike'a Waltza, obecnego ambasadora USA przy ONZ, nowym sekretarzem prasowym Białego Domu. Waltz, który wcześniej pełnił funkcję doradcy ds. bezpieczeństwa narodowego, ma objąć to stanowisko w styczniu. Oświadczył, że będzie „walczył” u boku prezydenta Trumpa.",
-   "whyItMatters": "Umówienie to następuje w momencie, gdy Trump staje w obliczu nadchodzącego Kongresu kontrolowanego przez Demokratów, który przygotowuje się do wszczęcia dochodzeń w sprawie jego administracji.",
-   "location": "Stany Zjednoczone"
-  },
-  "653c26d17221": {
-   "title": "Armia USA straciła przez pluton egzekucyjny Nidala Hasana, strzelca z Fort Hood",
-   "summary": "Nidal Hasan, były major armii USA, który zabił 13 osób w ataku w Fort Hood w 2009 roku, został stracony przez pluton egzekucyjny w sobotę w Fort Hood w Teksasie. Ta egzekucja była pierwszą przeprowadzoną przez wojsko USA od 1961 roku oraz pierwszą przez pluton egzekucyjny od 1945 roku.",
-   "whyItMatters": "Sekretarz Obrony USA Pete Hegseth nazwał egzekucję strzelca z Fort Hood przez pluton egzekucyjny „sprawiedliwością”.",
-   "location": "Stany Zjednoczone"
-  },
-  "3f6af1533e79": {
-   "title": "Izrael twierdzi, że w ataku w Gazie zabił szefa skrzydła wojskowego Hamasu",
-   "summary": "Wojsko izraelskie poinformowało, że zabiło Nafeza Sabiha, dowódcę skrzydła wojskowego Hamasu, podczas nocnego uderzenia w Gazie. Krewny Sabiha potwierdził Al Jazeera, że został zabity i że odbędzie się procesja pogrzebowa.",
+  "bdeb02c5a5d2": {
+   "title": "Wojsko USA potwierdza zestrzelenie F-16 w pobliżu Cieśniny Ormuz z powodu „błędnego wyznaczenia celu",
+   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz po tym, jak został zaatakowany przez inny amerykański samolot. Dowództwo Centralne USA poinformowało, że zestrzelenie nastąpiło w piątek, a pilot został uratowany po katapultowaniu się. Jak podaje się, wojsko USA bada ten incydent.",
    "whyItMatters": null,
+   "location": "Cieśnina Ormuzska"
+  },
+  "43e43d40d4e5": {
+   "title": "Adama Barrow wygrywa trzecią kadencję w wyborach prezydenckich w Gambii",
+   "summary": "Prezydent Gambii Adama Barrow wygrał trzecią kadencję w wyborach prezydenckich w tym kraju. Z niewielką przewagą pokonał swojego głównego rywala, Ousainu Darboe. Barrow obiecał wcześniej pełnić funkcję przywódcy przejściowego.",
+   "whyItMatters": "Wybory odbyły się w obliczu obaw związanych ze wzrostem cen i brakiem miejsc pracy, które napędziły nielegalną migrację do Europy.",
+   "location": "Gambia"
+  },
+  "d05b101e34e5": {
+   "title": "Izrael twierdzi, że atak zabił wysokiego rangą dowódcę wojskowego Hamasu w Gazie",
+   "summary": "Izrael poinformował, że nocny atak w Gazie zabił dowódcę skrzydła wojskowego Hamasu, zidentyfikowanego jako Nafez Sbaih lub Nafez Sabih. Przywódcy izraelscy podali, że był to piąty szef skrzydła wojskowego Hamasu zabity od początku wojny. Al Jazeera poinformowała, że w wyniku ataku zginęło co najmniej dwóch Palestyńczyków, a Obrona Cywilna Gazy odzyskała dwa ciała.",
+   "whyItMatters": "Atak miał miejsce, gdy Rada Pokoju administracji Trumpa próbowała przeprowadzić plan rozbrojenia Hamasu i wycofania sił izraelskich z terytorium.",
    "location": "Gaza"
   },
-  "9481b7275509": {
-   "title": "Pożar ciężarówki w chińskim tunelu kosztował życie 26 osób",
-   "summary": "Ciężki naczepowy samochód ciężarowy stanął w ogniu w tunelu autostradowym w południowej prowincji Chin. Media państwowe poinformowały, że pożar uwięził pojazdy i ludzi, w wyniku czego zginęło 26 osób.",
-   "whyItMatters": "Do zdarzenia odniesiono się jako do najśmiertelniejszego odnotowanego pożaru w tunelu drogowym od 1999 roku.",
-   "location": "Chiny"
+  "ea94483305d0": {
+   "title": "Francuski magnat mediów Vincent Bolloré staje przed sądem w związku z zarzutami korupcyjnymi w Togo",
+   "summary": "Francuski magnat mediów Vincent Bolloré ma w poniedziałek stanąć przed sądem w Paryżu. Stawiane mu są zarzuty związane z rzekomym przekupstwem prezydenta Togo w latach 2009–2011 w zamian za dochodowe kontrakty portowe. Niezidentyfikowany mężczyzna spoliczkował Bolloré, gdy ten wchodził do sądu.",
+   "whyItMatters": null,
+   "location": "Francja"
   },
-  "79f9342522bd": {
-   "title": "Gambijczycy głosują w wyborach prezydenckich, a urzędujący Barrow dąży do trzeciej kadencji",
-   "summary": "Gambijczycy rozpoczęli w sobotę głosowanie w wyborach prezydenckich, przy czym urzędujący Adama Barrow jest faworytem do zdobycia trzeciej kadencji. Wybory odbyły się w Gambii, która ma 1,1 miliona zarejestrowanych wyborców.",
-   "whyItMatters": "Wyborcy wyrazili zaniepokojenie wysokim kosztem życia, przerwami w dostawach prądu, korupcją w rządzie, brakiem miejsc pracy oraz zablokowanymi reformami demokratycznymi.",
-   "location": "Gambia"
+  "79104a554907": {
+   "title": "Le Pen spotyka się z Melonim w Rzymie w obliczu europejskich manewrów politycznych",
+   "summary": "Marine Le Pen, kandydatka na prezydenta Francji, spotkała się w Rzymie z premier Włoch Giorgią Meloni. Le Pen, która prowadzi w sondażach opinii publicznej przed wyborami prezydenckimi we Francji w kwietniu, wezwała do sojuszu Francji, Włoch i Hiszpanii w celu reformy Unii Europejskiej.",
+   "whyItMatters": "Spotkanie odbywa się w momencie, gdy zuchwalejsze partie konserwatywne i skrajnie prawicowe dążą do zwiększenia wpływów i poszukiwania możliwych sojuszy przed wyborami, które mogłyby przekształcić europejską równowagę polityczną.",
+   "location": "Włochy"
+  },
+  "5a4b8ba70791": {
+   "title": "Lider Senatu USA Chuck Schumer ogłasza, że nie będzie ubiegał się o reelekcję w 2028 roku",
+   "summary": "Lider demokratów w Senacie Chuck Schumer ogłosił w niedzielę, że nie będzie ubiegał się o reelekcję w 2028 r. Schumer, który po raz pierwszy objął ten urząd w 1974 r., oświadczył, że wykorzysta pozostały czas na forsowanie inicjatyw gospodarczych partii. Swoją karierę w Kongresie zakończy następnymi dwoma latami jako lider większości w Senacie.",
+   "whyItMatters": null,
+   "location": "Stany Zjednoczone"
+  },
+  "0bc84c2f2fe9": {
+   "title": "Tesla i SpaceX kończą rozmowy o fuzji",
+   "summary": "Tesla i SpaceX Elona Muska porzuciły rozmowy dotyczące potencjalnego megazłotego małżeństwa. Firmy poinformowały, że nie zdołały dojść do porozumienia, przy czym jako punkt sporny wskazano wycenę.",
+   "whyItMatters": null,
+   "location": null
+  },
+  "649f9eab3193": {
+   "title": "Atak Huti uderza w drapacz chmur i elektrownię w Arabii Saudyjskiej",
+   "summary": "W niedzielę rebelianci Huti z Jemenu zaatakowali drapacz chmur w Rijadzie oraz elektrownię na wyspie Farasan w Arabii Saudyjskiej. Ataki, które są częścią serii niedawnych uderzeń, zaostrzyły napięcia w regionie.",
+   "whyItMatters": "Ataki opisywane są jako część najnowszego frontu w wojnie z Iranem.",
+   "location": "Arabia Saudyjska"
   }
  }
 }
