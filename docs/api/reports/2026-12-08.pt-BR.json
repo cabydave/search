@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-08",
+ "overview": "Os eventos globais de hoje incluem mudanças políticas na Alemanha e em Israel, além de tensões internacionais envolvendo ameaças à política dos EUA. Outras notícias importantes abrangem um ataque fatal no metrô de Nova York, imagens espaciais significativas da NASA e planos de desenvolvimento em larga escala no Vietnã.",
+ "events": {
+  "b57b2eecf0c0": {
+   "title": "Político de extrema direita é eleito primeiro-ministro de estado alemão pela primeira vez desde a Segunda Guerra Mundial",
+   "summary": "Ulrich Siegmund, candidato de 36 anos da extrema-direita Alternativa para a Alemanha (AfD), foi eleito primeiro-ministro da Saxônia-Anhalt, um pequeno estado do leste da Alemanha. A AfD obteve quase 44% dos votos nas eleições estaduais de setembro, e Siegmund venceu a votação no parlamento na terça-feira.",
+   "whyItMatters": "Esta vitória marca a primeira vez que um partido de extrema direita assume o poder na Alemanha desde a Segunda Guerra Mundial.",
+   "location": "Alemanha"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot se esforça para formar novo governo israelense que substitua Netanyahu",
+   "summary": "Gadi Eisenkot, ex-chefe do Estado-Maior das Forças Armadas, está tentando formar um novo governo em Israel para substituir o primeiro-ministro Benjamin Netanyahu. Eisenkot afirmou ter garantido apoio suficiente para formar uma coalizão governamental, embora tenha admitido não saber exatamente quem faria parte dela. As negociações continuam, incluindo com o partido ultraortodoxo União Judaísmo da Torá, sobre questões como a isenção militar.",
+   "whyItMatters": "A tentativa de Eisenkot de formar um novo governo representa uma aposta histórica, já que a coalizão atual enfrenta uma votação de confiança no Knesset.",
+   "location": "Israel"
+  },
+  "ccbc6ba2631c": {
+   "title": "Trump ameaça retirar tropas e cortar ajuda à Ucrânia devido ao shutdown nos EUA",
+   "summary": "Donald Trump ameaçou retirar as tropas dos EUA da Ásia, da Europa e da África, e suspender a ajuda à Ucrânia se o governo dos EUA for fechado. As ameaças foram feitas antes do prazo para que os legisladores aprovem uma medida de gastos.",
+   "whyItMatters": "A medida tem como objetivo pressionar Democratas e Republicanos a chegarem a um acordo sobre o orçamento.",
+   "location": "Estados Unidos"
+  },
+  "7e468dc99686": {
+   "title": "Assassino Belga Condenado Foge da Prisão Disfarçado de Filha",
+   "summary": "Jessica Lancini, que cumpria 30 anos de prisão em uma penitenciária perto de Bruxelas pelo assassinato do ex-marido em 2019, fugiu trocando de roupa com a filha adolescente durante uma visita privada. As autoridades informaram que ela escapou da unidade situada nos arredores de Bruxelas.",
+   "whyItMatters": "Um advogado do fugitivo pediu que ela se entregasse.",
+   "location": "Bélgica"
+  },
+  "b3445f07d4d3": {
+   "title": "Três adolescentes são acusados após cozinheiro chinês morrer em ataque no metrô de Nova York",
+   "summary": "O chef chinês Liang Jie Cai, também conhecido como Jacky, morreu após ser severamente espancado em uma plataforma do metrô de Nova York. Três adolescentes foram acusados em conexão com o ataque fatal, sendo que um dos suspeitos tinha 12 anos no momento do ataque. O incidente provocou protestos em todo os EUA e apelos da China por punição severa aos agressores.",
+   "whyItMatters": "A morte provocou protestos e levou a China a exigir ações contra a violência.",
+   "location": "Estados Unidos"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado dos EUA em 2028",
+   "summary": "A congressista democrata Alexandria Ocasio-Cortez anunciou sua intenção de concorrer ao Senado dos Estados Unidos em 2028. Ela declarou que planeja se candidatar para suceder o líder da minoria no Senado, Chuck Schumer, após a aposentadoria dele.",
+   "whyItMatters": "O anúncio aborda as especulações sobre uma possível candidatura presidencial de Ocasio-Cortez.",
+   "location": "Estados Unidos"
+  },
+  "f180a5e39a49": {
+   "title": "NASA divulga primeiras imagens do Telescópio Espacial Nancy Grace Roman",
+   "summary": "A NASA publicou as primeiras imagens capturadas por seu Telescópio Espacial Nancy Grace Roman. O telescópio divulgou sete imagens que mostram a vastidão e a beleza do universo. Essas imagens incluem vistas das falésias cósmicas e das estrelas da Nebulosa de Carina.",
+   "whyItMatters": "Os cientistas esperam que o telescópio inaugure uma nova era da astronomia.",
+   "location": null
+  },
+  "dfafdc80874b": {
+   "title": "Paquistão realizou ataque aéreo noturno na província de Nimroz, no Afeganistão",
+   "summary": "O Paquistão confirmou um ataque aéreo durante a noite na província de Nimroz, no Afeganistão, que resultou na morte de mais de três dúzias de pessoas. O ataque teve como alvo um local ligado pelo Paquistão a um assalto mortal ao projeto de mineração Reko Diq, no sudoeste do Paquistão. Autoridades afegãs informaram que os ataques aéreos paquistaneses atingiram um posto de segurança, matando três soldados.",
+   "whyItMatters": "O ataque ocorreu após Islamabad culpar militantes baseados no Afeganistão por um assalto a uma mina em Baluchistão.",
+   "location": "Afeganistão"
+  },
+  "da2839f52261": {
+   "title": "Trump planeja usar fundos do acordo do TikTok para o Arco de Washington",
+   "summary": "A Casa Branca declarou que US$ 300 milhões provenientes de um acordo com o TikTok financiariam um arco triunfal proposto com 76 metros em Washington. O vice-presidente JD Vance afirmou que os recursos beneficiariam o povo americano, enquanto um memorando do DOJ justificou o uso dos recursos do acordo para a valorização de Washington.",
+   "whyItMatters": "O uso de recursos do assentamento para um projeto de construção presidencial gerou questionamentos de especialistas e legisladores.",
+   "location": "Estados Unidos"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnã revela planos para Torre Trump em Hanói, com custo de US$ 919 milhões",
+   "summary": "O Vietnã anunciou planos para uma Torre Trump de 86 andares em Hanói, um projeto de uso misto que inclui 30 vilas de baixa altura. O empreendimento, que custa mais de US$ 900 milhões, tem previsão de iniciar a construção no terceiro trimestre de 2027 e ser concluído em 2033.",
+   "whyItMatters": "O anúncio surge enquanto o Vietnã busca um acordo comercial com os EUA em meio a discussões sobre possíveis tarifas norte-americanas sobre importações vietnamitas.",
+   "location": "Vietnã"
+  }
+ }
+}

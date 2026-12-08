@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2026-12-08",
+ "overview": "Dagens globala händelser inkluderar politiska förskjutningar i Tyskland och Israel, tillsammans med internationella spänningar som innefattar hot mot USA:s politik. Annan betydande nyhetsrapportering omfattar en dödlig tunnelbanattack i New York, viktiga rymdbilder från NASA samt storskaliga utvecklingsplaner i Vietnam.",
+ "events": {
+  "b57b2eecf0c0": {
+   "title": "Högerextrem politiker vald till statsminister i tysk delstat för första gången sedan andra världskriget",
+   "summary": "Ulrich Siegmund, en 36-årig kandidat från den högerextrema Alternativ för Tyskland (AfD), valdes till statsminister i Sachsen-Anhalt, en liten östtysk delstat. AfD fick nästan 44 procent av rösterna i delstatsvalet i september, och Siegmund vann omröstningen i parlamentet på tisdagen.",
+   "whyItMatters": "Denna seger markerar första gången som en högerextrem parti har tagit makten i Tyskland sedan andra världskriget.",
+   "location": "Tyskland"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot strävar efter att bilda en ny israelisk regering som ska ersätta Netanyahu",
+   "summary": "Gadi Eisenkot, en tidigare militär chef för generalstaben, försöker bilda en ny regering i Israel för att ersätta premiärminister Benjamin Netanyahu. Eisenkot har uppgett att han har säkrat tillräckligt stöd för att bilda en regeringskoalition, även om han erkände att han inte visste exakt vilka som skulle ingå i den. Samtal pågår, bland annat med den ultraortodoxa partin United Torah Judaism, om frågor som undantag från militärtjänst.",
+   "whyItMatters": "Eisenkots försök att bilda en ny regering utgör ett historiskt risktagande, eftersom den nuvarande koalitionen står inför ett förtroendevotum i Knesset.",
+   "location": "Israel"
+  },
+  "ccbc6ba2631c": {
+   "title": "Trump hotar med trupptillbakadraganden och nedskärningar av bistånd till Ukraina på grund av USA:s nedstängning",
+   "summary": "Donald Trump har hotat att dra tillbaka amerikanska trupper från Asien, Europa och Afrika samt att stoppa biståndet till Ukraina om den amerikanska regeringen läggs ner. Hoten kom före en tidsfrist för lagstiftare att godkänna ett utgiftsåtgärd.",
+   "whyItMatters": "Åtgärden syftar till att sätta press på demokrater och republikaner att nå en överenskommelse om en budget.",
+   "location": "Förenta staterna"
+  },
+  "7e468dc99686": {
+   "title": "Belgisk dömd mordare flyr från fängelset förklädd till dotter",
+   "summary": "Jessica Lancini, som avtjänade 30 års fängelse i ett fängelse nära Bryssel för mordet på sin exmake 2019, flydde genom att byta kläder med sin tonårst dotter under ett privat besök. Myndigheterna uppger att hon flydde från anläggningen strax utanför Bryssel.",
+   "whyItMatters": "En advokat för den flyende har uppmanat henne att överlämna sig.",
+   "location": "Belgien"
+  },
+  "b3445f07d4d3": {
+   "title": "Tre tonåringar åtalade efter att kinesisk kock omkommit i attack i New Yorks tunnelbana",
+   "summary": "Den kinesiske kocken Liang Jie Cai, även känd som Jacky, avled efter att ha blivit grovt misshandlad på en tunnelbanoplattform i New York City. Tre tonåringar har åtalats i samband med den dödliga överfallet, varvid en av de misstänkta var 12 år vid tidpunkten för attacken. Händelsen har lett till protester över hela USA och uppmaningar från Kina om sträng bestraffning av angriparna.",
+   "whyItMatters": "Dödsfallet har utlöst protester och lett till krav från Kina på åtgärder mot våldet.",
+   "location": "Förenta staterna"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez tillkännager kandidatur till USA:s senat 2028",
+   "summary": "Den demokratiska kongressledamoten Alexandria Ocasio-Cortez har tillkännagivit sin avsikt att ställa upp till USA:s senat 2028. Hon sade att hon planerar att ställa upp för att efterträda senatens minoritetsledare Chuck Schumer när han går i pension.",
+   "whyItMatters": "Meddelandet tar upp spekulationer kring en eventuell presidentkampanj för Ocasio-Cortez.",
+   "location": "Förenta staterna"
+  },
+  "f180a5e39a49": {
+   "title": "NASA publicerar första bilderna från Nancy Grace Roman-rymdteleskopet",
+   "summary": "NASA har publicerat de första bilderna som tagits av dess Nancy Grace Roman-rymdteleskop. Teleskopet publicerade sju bilder som visar universums vidsträckthet och skönhet. Dessa bilder inkluderar vyer över Carina-nebulosans kosmiska klippor och stjärnor.",
+   "whyItMatters": "Forskare hoppas att teleskopet kommer att inleda en ny era för astronomi.",
+   "location": null
+  },
+  "dfafdc80874b": {
+   "title": "Pakistan genomförde en nattlig luftattack i Afghanistans provins Nimroz",
+   "summary": "Pakistan bekräftade en nattlig luftattack i Afghanistans provins Nimroz, vilket ledde till att mer än tre dussin personer omkom. Attacken riktade sig mot en plats som Pakistan kopplar till ett dödligt angrepp på gruvprojektet Reko Diq i sydvästra Pakistan. Afghanska myndigheter rapporterade att de pakistanska luftattackerna träffade en säkerhetspost och dödade tre soldater.",
+   "whyItMatters": "Strejken inträffade efter att Islamabad skyllt en attack mot en gruvplats i Baluchistan på militanta grupper baserade i Afghanistan.",
+   "location": "Afganistan"
+  },
+  "da2839f52261": {
+   "title": "Trump planerar att använda TikToks uppgörelsemedel till Washington-arken",
+   "summary": "Vita huset meddelade att 300 miljoner dollar från en uppgörelse om TikTok skulle finansiera en föreslagen 76 meter hög triumfbåge i Washington. Vicepresident JD Vance sade att medlen skulle gynna det amerikanska folket, medan ett memo från justitiedepartementet rättfärdigade användningen av uppgörelsemedlen för förbättringar av Washington.",
+   "whyItMatters": "Användningen av bosättningssmedel för ett presidentligt byggnadsprojekt har lett till frågor från experter och lagstiftare.",
+   "location": "Förenta staterna"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnam presenterar planer för Trump Tower i Hanoi värd 919 miljoner dollar",
+   "summary": "Vietnam har tillkännagivit planer för en 86 våningar hög Trump Tower i Hanoi, ett blandat projekt som inkluderar 30 lågvåningsvillor. Utvecklingen, som kostar över 900 miljoner dollar, är planerad att påbörja byggandet under tredje kvartalet 2027 och slutföras 2033.",
+   "whyItMatters": "Meddelandet kommer samtidigt som Vietnam söker ett handelsavtal med USA i samband med diskussioner om eventuella amerikanska tullar på vietnamesiska importvaror.",
+   "location": "Vietnam"
+  }
+ }
+}

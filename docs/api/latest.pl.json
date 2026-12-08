@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-07",
- "overview": "Dzisiejsze wydarzenia globalne obejmują istotne wydarzenia polityczne w Izraelu i Francji, a także incydenty wojskowe na Bliskim Wschodzie. Inne godne uwagi doniesienia to wynik wyborów prezydenckich w Gambii oraz postępowania sądowe w Niemczech i Francji.",
+ "date": "2026-12-08",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują zmiany polityczne w Niemczech i Izraelu, a także napięcia międzynarodowe związane z zagrożeniami wynikającymi z polityki USA. Inne istotne wiadomości dotyczą śmiertelnego ataku w metrze w Nowym Jorku, ważnych zdjęć kosmicznych z NASA oraz planów rozwoju na dużą skalę w Wietnamie.",
  "events": {
-  "7c7fc5668599": {
-   "title": "Gadi Eisenkot przystępuje do tworzenia nowego rządu Izraela, aby usunąć Netanjahu",
-   "summary": "Gadi Eisenkot, rywal Benjamina Netanjahu, ogłosił kroki zmierzające do utworzenia nowej izraelskiej koalicji rządzącej. Powiedział prezydentowi Isaacowi Herzogowi, że jest gotów utworzyć rząd, który musi zostać zatwierdzony przez izraelski parlament. Koalicja Eisenkota obecnie nie ma 61 mandatów potrzebnych do uzyskania większości.",
-   "whyItMatters": "Utworzenie nowego rządu mogłoby doprowadzić do zakończenia urzędowania Benjamina Netanjahu na stanowisku premiera.",
+  "b57b2eecf0c0": {
+   "title": "Polityk skrajnie prawicowy po raz pierwszy od II wojny światowej został wybrany premierem niemieckiej landu",
+   "summary": "Ulrich Siegmund, 36-letni kandydat z skrajnie prawicowej Alternatywy dla Niemiec (AfD), został wybrany premierem Saksonii-Anhalt, małego wschodnio-niemieckiego kraju związkowego. AfD uzyskała prawie 44% głosów w wrześniowych wyborach krajowych, a Siegmund wygrał głosowanie w parlamencie we wtorek.",
+   "whyItMatters": "To zwycięstwo oznacza pierwszy raz, kiedy partia skrajnie prawicowa doszła do władzy w Niemczech od czasu II wojny światowej.",
+   "location": "Niemcy"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot dąży do utworzenia nowego rządu Izraela, który zastąpi Netanjahu",
+   "summary": "Gadi Eisenkot, były szef sztabu wojskowego, próbuje utworzyć nowy rząd w Izraelu, który zastąpi premiera Benjamina Netanjahu. Eisenkot oświadczył, że zabezpieczył wystarczające poparcie do sformowania koalicji rządzącej, choć przyznał, że nie wie dokładnie, kto w niej będzie. Rozmowy trwają, m.in. z ultraortodoksyjną partią United Torah Judaism, dotyczącymi takich kwestii jak zwolnienie ze służby wojskowej.",
+   "whyItMatters": "Próba Eisenkota utworzenia nowego rządu stanowi historyczną grę na szali, ponieważ istniejąca koalicja staje w obliczu głosowania wotum zaufania w Knesecie.",
    "location": "Izrael"
   },
-  "bdeb02c5a5d2": {
-   "title": "Wojsko USA potwierdza zestrzelenie F-16 w pobliżu Cieśniny Ormuz z powodu „błędnego wyznaczenia celu",
-   "summary": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz po tym, jak został zaatakowany przez inny amerykański samolot. Dowództwo Centralne USA poinformowało, że zestrzelenie nastąpiło w piątek, a pilot został uratowany po katapultowaniu się. Jak podaje się, wojsko USA bada ten incydent.",
-   "whyItMatters": null,
-   "location": "Cieśnina Ormuzska"
-  },
-  "43e43d40d4e5": {
-   "title": "Adama Barrow wygrywa trzecią kadencję w wyborach prezydenckich w Gambii",
-   "summary": "Prezydent Gambii Adama Barrow wygrał trzecią kadencję w wyborach prezydenckich w tym kraju. Z niewielką przewagą pokonał swojego głównego rywala, Ousainu Darboe. Barrow obiecał wcześniej pełnić funkcję przywódcy przejściowego.",
-   "whyItMatters": "Wybory odbyły się w obliczu obaw związanych ze wzrostem cen i brakiem miejsc pracy, które napędziły nielegalną migrację do Europy.",
-   "location": "Gambia"
-  },
-  "d05b101e34e5": {
-   "title": "Izrael twierdzi, że atak zabił wysokiego rangą dowódcę wojskowego Hamasu w Gazie",
-   "summary": "Izrael poinformował, że nocny atak w Gazie zabił dowódcę skrzydła wojskowego Hamasu, zidentyfikowanego jako Nafez Sbaih lub Nafez Sabih. Przywódcy izraelscy podali, że był to piąty szef skrzydła wojskowego Hamasu zabity od początku wojny. Al Jazeera poinformowała, że w wyniku ataku zginęło co najmniej dwóch Palestyńczyków, a Obrona Cywilna Gazy odzyskała dwa ciała.",
-   "whyItMatters": "Atak miał miejsce, gdy Rada Pokoju administracji Trumpa próbowała przeprowadzić plan rozbrojenia Hamasu i wycofania sił izraelskich z terytorium.",
-   "location": "Gaza"
-  },
-  "ea94483305d0": {
-   "title": "Francuski magnat mediów Vincent Bolloré staje przed sądem w związku z zarzutami korupcyjnymi w Togo",
-   "summary": "Francuski magnat mediów Vincent Bolloré ma w poniedziałek stanąć przed sądem w Paryżu. Stawiane mu są zarzuty związane z rzekomym przekupstwem prezydenta Togo w latach 2009–2011 w zamian za dochodowe kontrakty portowe. Niezidentyfikowany mężczyzna spoliczkował Bolloré, gdy ten wchodził do sądu.",
-   "whyItMatters": null,
-   "location": "Francja"
-  },
-  "79104a554907": {
-   "title": "Le Pen spotyka się z Melonim w Rzymie w obliczu europejskich manewrów politycznych",
-   "summary": "Marine Le Pen, kandydatka na prezydenta Francji, spotkała się w Rzymie z premier Włoch Giorgią Meloni. Le Pen, która prowadzi w sondażach opinii publicznej przed wyborami prezydenckimi we Francji w kwietniu, wezwała do sojuszu Francji, Włoch i Hiszpanii w celu reformy Unii Europejskiej.",
-   "whyItMatters": "Spotkanie odbywa się w momencie, gdy zuchwalejsze partie konserwatywne i skrajnie prawicowe dążą do zwiększenia wpływów i poszukiwania możliwych sojuszy przed wyborami, które mogłyby przekształcić europejską równowagę polityczną.",
-   "location": "Włochy"
-  },
-  "5a4b8ba70791": {
-   "title": "Lider Senatu USA Chuck Schumer ogłasza, że nie będzie ubiegał się o reelekcję w 2028 roku",
-   "summary": "Lider demokratów w Senacie Chuck Schumer ogłosił w niedzielę, że nie będzie ubiegał się o reelekcję w 2028 r. Schumer, który po raz pierwszy objął ten urząd w 1974 r., oświadczył, że wykorzysta pozostały czas na forsowanie inicjatyw gospodarczych partii. Swoją karierę w Kongresie zakończy następnymi dwoma latami jako lider większości w Senacie.",
-   "whyItMatters": null,
+  "ccbc6ba2631c": {
+   "title": "Trump grozi wycofaniem wojsk i cięciem pomocy dla Ukrainy z powodu zamknięcia rządu USA",
+   "summary": "Donald Trump zagroził wycofaniem wojsk USA z Azji, Europy i Afryki oraz wstrzymaniem pomocy dla Ukrainy, jeśli rząd USA zostanie zamknięty. Groźby te padły przed terminem, w którym ustawodawcy mają zatwierdzić środek wydatkowy.",
+   "whyItMatters": "Ten ruch ma na celu wywarcie presji na Demokratów i Republikanów, aby doszli do porozumienia w sprawie budżetu.",
    "location": "Stany Zjednoczone"
   },
-  "0bc84c2f2fe9": {
-   "title": "Tesla i SpaceX kończą rozmowy o fuzji",
-   "summary": "Tesla i SpaceX Elona Muska porzuciły rozmowy dotyczące potencjalnego megazłotego małżeństwa. Firmy poinformowały, że nie zdołały dojść do porozumienia, przy czym jako punkt sporny wskazano wycenę.",
-   "whyItMatters": null,
+  "7e468dc99686": {
+   "title": "Belgijski skazany morderca ucieka z więzienia przebrany za córkę",
+   "summary": "Jessica Lancini, która odbywała karę 30 lat więzienia w więzieniu niedaleko Brukseli za morderstwo swojego byłego męża w 2019 roku, uciekła, zamieniając się ubraniami ze swoją nastoletnią córką podczas prywatnej wizyty. Władze poinformowały, że uciekła z zakładu znajdującego się tuż za Brukselą.",
+   "whyItMatters": "Prawnik zbiega zaapelował do niej, by się poddała.",
+   "location": "Belgia"
+  },
+  "b3445f07d4d3": {
+   "title": "Trzem nastolatkom postawiono zarzuty po śmierci chińskiego szefa kuchni w ataku w nowojorskim metrze",
+   "summary": "Chiński szef kuchni Liang Jie Cai, znany również jako Jacky, zmarł po tym, jak został brutalnie pobity na peronie metra w Nowym Jorku. Trzem nastolatkom postawiono zarzuty w związku ze śmiertelnym atakiem; jeden z podejrzanych miał 12 lat w chwili ataku. Incydent wywołał protesty w całych Stanach Zjednoczonych oraz apele z Chin o surowe ukaranie napastników.",
+   "whyItMatters": "Śmierć wywołała protesty i doprowadziła do żądań ze strony Chin podjęcia działań przeciwko przemocy.",
+   "location": "Stany Zjednoczone"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez ogłasza start w wyborach do Senatu USA w 2028 roku",
+   "summary": "Kongresmenka Partii Demokratycznej Alexandria Ocasio-Cortez ogłosiła zamiar kandydowania do Senatu Stanów Zjednoczonych w 2028 roku. Stwierdziła, że planuje kandydować, aby zastąpić lidera mniejszości w Senacie Chucka Schumera po jego przejściu na emeryturę.",
+   "whyItMatters": "Ogłoszenie odnosi się do spekulacji dotyczących ewentualnej kandydatury Ocasio-Cortez na prezydenta.",
+   "location": "Stany Zjednoczone"
+  },
+  "f180a5e39a49": {
+   "title": "NASA publikuje pierwsze obrazy z Teleskopu Kosmicznego Nancy Grace Roman",
+   "summary": "NASA opublikowała pierwsze obrazy uchwycone przez swój Kosmiczny Teleskop Nancy Grace Roman. Teleskop udostępnił siedem obrazów ukazujących ogrom i piękno wszechświata. Obrazy te zawierają widoki kosmicznych urwisk i gwiazd Mgławicy Kariny.",
+   "whyItMatters": "Naukowcy mają nadzieję, że teleskop zapoczątkuje nową erę astronomii.",
    "location": null
   },
-  "649f9eab3193": {
-   "title": "Atak Huti uderza w drapacz chmur i elektrownię w Arabii Saudyjskiej",
-   "summary": "W niedzielę rebelianci Huti z Jemenu zaatakowali drapacz chmur w Rijadzie oraz elektrownię na wyspie Farasan w Arabii Saudyjskiej. Ataki, które są częścią serii niedawnych uderzeń, zaostrzyły napięcia w regionie.",
-   "whyItMatters": "Ataki opisywane są jako część najnowszego frontu w wojnie z Iranem.",
-   "location": "Arabia Saudyjska"
+  "dfafdc80874b": {
+   "title": "Pakistan przeprowadził nocny atak lotniczy w afgańskiej prowincji Nimruz",
+   "summary": "Pakistan potwierdził nocny atak lotniczy w afgańskiej prowincji Nimruz, w wyniku którego zginęło ponad trzy tuziny osób. Atak wymierzono w obiekt, który Pakistan powiązuje ze śmiertelnym zamachem na projekt górniczy Reko Diq w południowo-zachodnim Pakistanie. Władze Afganistanu poinformowały, że pakistańskie ataki lotnicze trafiły w posterunek bezpieczeństwa, zabijając trzech żołnierzy.",
+   "whyItMatters": "Atak miał miejsce po tym, jak Islamabad obwinił działających z Afganistanu bojowników o atak na kopalnię w Beludżystanie.",
+   "location": "Afganistan"
+  },
+  "da2839f52261": {
+   "title": "Trump planuje wykorzystać środki z ugody w sprawie TikToka na łuk Waszyngtona",
+   "summary": "Biały Dom oświadczył, że 300 milionów dolarów z ugody dotyczącej TikToka sfinansuje proponowany 76-metrowy łuk triumfalny w Waszyngtonie. Wiceprezydent JD Vance powiedział, że środki przyniosą korzyści narodowi amerykańskiemu, natomiast notatka Departamentu Sprawiedliwości uzasadniała wykorzystanie środków z ugody na poprawę Waszyngtonu.",
+   "whyItMatters": "Wykorzystanie środków osadniczych na prezydencki projekt budowlany wywołało pytania ze strony ekspertów i ustawodawców.",
+   "location": "Stany Zjednoczone"
+  },
+  "3ae8f537b701": {
+   "title": "Wietnam ujawnia plany budowy Trump Tower w Hanoi za 919 milionów dolarów",
+   "summary": "Wietnam ogłosił plany budowy 86-piętrowej Trump Tower w Hanoi – projektu o mieszanej funkcji, który obejmuje 30 niskich willi. Budowa, której koszt przekracza 900 milionów dolarów, ma rozpocząć się w trzecim kwartale 2027 roku, a zakończyć w 2033 roku.",
+   "whyItMatters": "Ogłoszenie pojawiło się w momencie, gdy Wietnam dąży do zawarcia umowy handlowej z USA w obliczu rozmów dotyczących potencjalnych ceł USA na import z Wietnamu.",
+   "location": "Wietnam"
   }
  }
 }

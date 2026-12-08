@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-08",
+ "overview": "Gli eventi globali di oggi includono cambiamenti politici in Germania e Israele, insieme a tensioni internazionali che coinvolgono minacce alla politica statunitense. Altre notizie significative riguardano un attacco mortale nella metropolitana di New York, importanti immagini spaziali della NASA e piani di sviluppo su larga scala in Vietnam.",
+ "events": {
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot si adopera per formare un nuovo governo israeliano che sostituisca Netanyahu",
+   "summary": "Gadi Eisenkot, ex capo di stato maggiore militare, sta tentando di formare un nuovo governo in Israele per sostituire il primo ministro Benjamin Netanyahu. Eisenkot ha dichiarato di aver ottenuto un sostegno sufficiente per costituire una coalizione di governo, sebbene abbia ammesso di non sapere esattamente chi ne farà parte. I colloqui sono in corso, anche con il partito ultraortodosso United Torah Judaism, su questioni come l'esenzione militare.",
+   "whyItMatters": "Il tentativo di Eisenkot di formare un nuovo governo rappresenta una scommessa storica, poiché la coalizione esistente si trova ad affrontare una votazione di fiducia al Knesset.",
+   "location": "Israele"
+  },
+  "ccbc6ba2631c": {
+   "title": "Trump minaccia ritiri di truppe e tagli agli aiuti all'Ucraina a causa della chiusura del governo USA",
+   "summary": "Donald Trump ha minacciato di ritirare le truppe statunitensi dall'Asia, dall'Europa e dall'Africa, e di sospendere gli aiuti all'Ucraina se il governo degli Stati Uniti dovesse essere paralizzato. Le minacce sono state avanzate in vista della scadenza per i legislatori di approvare una misura di spesa.",
+   "whyItMatters": "La mossa mira a mettere pressione a Democratici e Repubblicani affinché raggiungano un accordo sul bilancio.",
+   "location": "Stati Uniti"
+  },
+  "7e468dc99686": {
+   "title": "Assassino belga condannato evade dal carcere travestito da figlia",
+   "summary": "Jessica Lancini, che scontava 30 anni in un carcere vicino a Bruxelles per l'omicidio del suo ex marito nel 2019, è fuggita scambiandosi i vestiti con la figlia adolescente durante una visita privata. Le autorità hanno dichiarato che è fuggita dal carcere situato appena fuori Bruxelles.",
+   "whyItMatters": "Un avvocato del fuggitivo l'ha esortata a consegnarsi.",
+   "location": "Belgio"
+  },
+  "b3445f07d4d3": {
+   "title": "Tre adolescenti accusati dopo la morte di un cuoco cinese in un attacco nella metropolitana di New York",
+   "summary": "Lo chef cinese Liang Jie Cai, noto anche come Jacky, è morto dopo essere stato brutalmente picchiato su una banchina della metropolitana di New York. Tre adolescenti sono stati accusati in relazione all'aggressione fatale, uno dei sospetti aveva 12 anni al momento dell'attacco. L'incidente ha scatenato proteste in tutto il Paese e appelli dalla Cina per una severa punizione degli aggressori.",
+   "whyItMatters": "La morte ha scatenato proteste e ha portato alla richiesta da parte della Cina di azioni contro la violenza.",
+   "location": "Stati Uniti"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez annuncia la candidatura al Senato degli Stati Uniti nel 2028",
+   "summary": "La congressista democratica Alexandria Ocasio-Cortez ha annunciato la sua intenzione di candidarsi al Senato degli Stati Uniti nel 2028. Ha dichiarato che intende candidarsi per succedere al leader della minoranza al Senato Chuck Schumer al momento del suo ritiro.",
+   "whyItMatters": "L'annuncio affronta le speculazioni riguardo a una possibile candidatura presidenziale di Ocasio-Cortez.",
+   "location": "Stati Uniti"
+  },
+  "f180a5e39a49": {
+   "title": "La NASA pubblica le prime immagini del Telescopio Spaziale Nancy Grace Roman",
+   "summary": "La NASA ha pubblicato le prime immagini catturate dal suo Telescopio Spaziale Nancy Grace Roman. Il telescopio ha diffuso sette immagini che mostrano l'immensità e la bellezza dell'universo. Queste immagini includono vedute delle scogliere cosmiche e delle stelle della Nebulosa di Carina.",
+   "whyItMatters": "Gli scienziati sperano che il telescopio apra una nuova era dell'astronomia.",
+   "location": null
+  },
+  "dfafdc80874b": {
+   "title": "Il Pakistan ha effettuato un attacco aereo notturno nella provincia di Nimroz, in Afghanistan",
+   "summary": "Il Pakistan ha confermato un attacco aereo notturno nella provincia afghana di Nimroz, che ha causato la morte di più di tre dozzine di persone. L'attacco ha preso di mira una struttura collegata dal Pakistan a un violento assalto al progetto minerario di Reko Diq, nel sud-ovest del Pakistan. Le autorità afghane hanno riferito che gli attacchi aerei pakistani hanno colpito un posto di sicurezza, uccidendo tre soldati.",
+   "whyItMatters": "L'attacco è avvenuto dopo che Islamabad ha attribuito un assalto a un sito minerario nel Balochistan a militanti con base in Afghanistan.",
+   "location": "Afghanistan"
+  },
+  "da2839f52261": {
+   "title": "Trump intende utilizzare i fondi dell'accordo su TikTok per l'Arco di Washington",
+   "summary": "La Casa Bianca ha dichiarato che 300 milioni di dollari provenienti da un accordo TikTok finanzieranno un proposto arco trionfale alto 76 metri a Washington. Il vicepresidente JD Vance ha affermato che i fondi andranno a beneficio del popolo americano, mentre una nota del Dipartimento di Giustizia ha giustificato l'uso dei fondi dell'accordo per il miglioramento di Washington.",
+   "whyItMatters": "L'utilizzo dei fondi degli insediamenti per un progetto edilizio presidenziale ha suscitato interrogativi da parte di esperti e legislatori.",
+   "location": "Stati Uniti"
+  },
+  "3ae8f537b701": {
+   "title": "Il Vietnam svela i piani per la Trump Tower da 919 milioni di dollari ad Hanoi",
+   "summary": "Il Vietnam ha annunciato i piani per una Trump Tower di 86 piani ad Hanoi, un progetto a uso misto che comprende 30 ville a bassa altezza. Lo sviluppo, che costa oltre 900 milioni di dollari, dovrebbe iniziare la costruzione nel terzo trimestre del 2027 e concludersi nel 2033.",
+   "whyItMatters": "L'annuncio arriva mentre il Vietnam cerca un accordo commerciale con gli Stati Uniti, nel contesto di discussioni riguardanti possibili dazi statunitensi sulle importazioni vietnamite.",
+   "location": "Vietnam"
+  }
+ }
+}

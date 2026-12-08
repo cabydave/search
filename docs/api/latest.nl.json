@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nl",
- "date": "2026-12-07",
- "overview": "De wereldwijde gebeurtenissen van vandaag omvatten belangrijke politieke ontwikkelingen in Israël en Frankrijk, naast militaire incidenten in het Midden-Oosten. Andere opvallende verhalen zijn onder meer een uitslag van de presidentsverkiezingen in Gambia en gerechtelijke procedures in Duitsland en Frankrijk.",
+ "date": "2026-12-08",
+ "overview": "Wereldwijde gebeurtenissen van vandaag omvatten politieke verschuivingen in Duitsland en Israël, naast internationale spanningen met betrekking tot dreigingen in het Amerikaanse beleid. Andere belangrijke nieuwsberichten gaan over een dodelijke aanslag in de metro in New York, belangrijke ruimtebeelden van NASA en grootschalige ontwikkelingsplannen in Vietnam.",
  "events": {
-  "7c7fc5668599": {
-   "title": "Gadi Eisenkot vormt nieuwe Israëlische regering om Netanyahu af te zetten",
-   "summary": "Gadi Eisenkot, een rivaal van Benjamin Netanyahu, heeft stappen aangekondigd richting de vorming van een nieuwe Israëlische regeringscoalitie. Hij zei tegen president Isaac Herzog dat hij klaar is om een regering te vormen, die door het Israëlische parlement moet worden goedgekeurd. Eisenkots coalitie heeft momenteel nog niet de 61 zetels nodig voor een meerderheid.",
-   "whyItMatters": "De vorming van een nieuwe regering zou kunnen leiden tot het einde van het premierschap van Benjamin Netanyahu.",
+  "b57b2eecf0c0": {
+   "title": "Extreemrechtse politicus voor het eerst sinds WOII verkozen tot premier van Duitse deelstaat",
+   "summary": "Ulrich Siegmund, een 36-jarige kandidaat van de extreemrechtse Alternative für Deutschland (AfD), is verkozen tot premier van Saksen-Anhalt, een kleine Duitse deelstaat in het oosten. De AfD behaalde bijna 44% van de stemmen bij de deelstaatverkiezingen van september, en Siegmund won dinsdag de stemming in het parlement.",
+   "whyItMatters": "Deze overwinning betekent dat een extreemrechtse partij voor het eerst sinds de Tweede Wereldoorlog aan de macht is gekomen in Duitsland.",
+   "location": "Duitsland"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot streeft ernaar een nieuwe Israëlische regering te vormen om Netanyahu te vervangen",
+   "summary": "Gadi Eisenkot, een voormalig stafchef van het leger, probeert in Israël een nieuwe regering te vormen om premier Benjamin Netanyahu te vervangen. Eisenkot heeft verklaard dat hij voldoende steun heeft veiliggesteld om een regeringscoalitie te vormen, hoewel hij toegegaf dat hij niet precies wist wie erin zou zitten. De gesprekken zijn gaande, onder meer met de ultra-orthodoxe partij United Torah Judaism over kwesties zoals vrijstelling van militaire dienst.",
+   "whyItMatters": "De poging van Eisenkot om een nieuwe regering te vormen is een historische gok, aangezien de bestaande coalitie in de Knesset wordt geconfronteerd met een vertrouwensstemming.",
    "location": "Israël"
   },
-  "bdeb02c5a5d2": {
-   "title": "Amerikaanse strijdkrachten bevestigen neerhalen van F-16 nabij Straat Hormuz door 'onjuiste doelbepaling'",
-   "summary": "Een Amerikaanse F-16-gevechtsvliegtuig stortte neer nabij de Straat van Hormuz nadat het door een ander Amerikaans vliegtuig was getroffen. Het Amerikaanse Centrale Commando verklaarde dat het neerhalen op vrijdag plaatsvond en dat de piloot werd gered nadat hij uit het vliegtuig was gesprongen. Naar verluidt onderzoekt het Amerikaanse leger het incident.",
-   "whyItMatters": null,
-   "location": "Straat van Hormuz"
-  },
-  "43e43d40d4e5": {
-   "title": "Adama Barrow wint derde termijn bij presidentsverkiezingen in Gambia",
-   "summary": "De Gambische president Adama Barrow heeft een derde termijn gewonnen bij de presidentsverkiezingen in het land. Hij versloeg zijn belangrijkste rivaal Ousainu Darboe met een kleine marge. Barrow had eerder toegezegd als overgangsleider te dienen.",
-   "whyItMatters": "De verkiezingen vonden plaats te midden van zorgen over stijgende prijzen en een gebrek aan banen, die onregelmatige migratie naar Europa hebben aangewakkerd.",
-   "location": "Gambia"
-  },
-  "d05b101e34e5": {
-   "title": "Israël beweert dat een aanval een hoge militaire leider van Hamas in Gaza heeft gedood",
-   "summary": "Israël verklaarde dat een nachtelijke aanval in Gaza een commandant van de militaire vleugel van Hamas heeft gedood, geïdentificeerd als Nafez Sbaih of Nafez Sabih. Israëlische leiders meldden dat dit het vijfde hoofd van de militaire vleugel van Hamas is dat sinds het begin van de oorlog is gedood. Al Jazeera meldde dat de aanval ten minste twee Palestijnen heeft gedood, waarbij de Civiele Bescherming van Gaza twee lichamen heeft geborgen.",
-   "whyItMatters": "De aanval vond plaats terwijl de Raad voor Vrede van de regering-Trump probeerde een plan te bevorderen waarbij Hamas zich zou ontwapenen en Israëlische strijdkrachten zich uit het gebied zouden terugtrekken.",
-   "location": "Gaza"
-  },
-  "ea94483305d0": {
-   "title": "Franse mediamagnaat Vincent Bolloré terechtstaat wegens corruptiebeschuldigingen in Togo",
-   "summary": "De Franse mediamagnaat Vincent Bolloré zal maandag in Parijs terechtstaan. Hij wordt beschuldigd van het vermoedelijk omkopen van de president van Togo tussen 2009 en 2011 in ruil voor lucratieve havencontracten. Een onbekende man gaf Bolloré een klap toen hij de rechtbank binnenkwam.",
-   "whyItMatters": null,
-   "location": "Frankrijk"
-  },
-  "79104a554907": {
-   "title": "Le Pen ontmoet Meloni in Rome te midden van Europese politieke manoeuvres",
-   "summary": "De Franse presidentskandidaat Marine Le Pen heeft in Rome een ontmoeting gehad met de Italiaanse premier Giorgia Meloni. Le Pen, die voorafgaand aan de Franse presidentsverkiezingen in april vooroploopt in de peilingen, riep op tot een alliantie tussen Frankrijk, Italië en Spanje om de Europese Unie te hervormen.",
-   "whyItMatters": "De bijeenkomst vindt plaats terwijl gedurfde conservatieve en extreemrechtse partijen ernaar streven invloed op te bouwen en mogelijke allianties te verkennen, voorafgaand aan verkiezingen die de politieke balans in Europa kunnen hervormen.",
-   "location": "Italië"
-  },
-  "5a4b8ba70791": {
-   "title": "Leider van de Amerikaanse Senaat Chuck Schumer kondigt aan dat hij zich in 2028 niet herkiesbaar zal stellen",
-   "summary": "Democratische leider in de Senaat Chuck Schumer heeft zondag aangekondigd dat hij zich in 2028 niet herkiesbaar zal stellen. Schumer, die voor het eerst in 1974 tot zijn functie werd gekozen, zei dat hij de resterende tijd zal gebruiken om de economische initiatieven van de partij vooruit te stuwen. Hij zal zijn carrière in het Congres afsluiten met de komende twee jaar als leider van de meerderheid in de Senaat.",
-   "whyItMatters": null,
+  "ccbc6ba2631c": {
+   "title": "Trump dreigt met troepenintrekkingen en verlagingen van hulp aan Oekraïne door shutdown in VS",
+   "summary": "Donald Trump heeft gedreigd Amerikaanse troepen uit Azië, Europa en Afrika terug te trekken en de hulp aan Oekraïne stop te zetten als de Amerikaanse regering wordt opgeheven. De dreigementen werden geuit vóór een deadline waarbinnen wetgevers een uitgavenmaatregel moesten goedkeuren.",
+   "whyItMatters": "De stap is bedoeld om druk uit te oefenen op Democraten en Republikeinen om tot een akkoord over een begroting te komen.",
    "location": "Verenigde Staten"
   },
-  "0bc84c2f2fe9": {
-   "title": "Tesla en SpaceX beëindigen fusiegesprekken",
-   "summary": "Tesla en SpaceX van Elon Musk hebben de gesprekken over een mogelijke megafusie opgegeven. De bedrijven verklaarden dat ze geen overeenstemming konden bereiken, waarbij de waardering als knelpunt werd genoemd.",
-   "whyItMatters": null,
+  "7e468dc99686": {
+   "title": "Belgische veroordeelde moordenaar ontsnapt uit gevangenis vermomd als dochter",
+   "summary": "Jessica Lancini, die in 2019 30 jaar uitzat in een gevangenis bij Brussel voor de moord op haar ex-man, ontsnapte door tijdens een privébezoek kleren te ruilen met haar tienerdochter. De autoriteiten verklaarden dat ze uit de inrichting net buiten Brussel was ontsnapt.",
+   "whyItMatters": "Een advocaat van de voortvluchtige heeft haar opgeroepen zich over te geven.",
+   "location": "België"
+  },
+  "b3445f07d4d3": {
+   "title": "Drie tieners aangeklaagd na dood van Chinese chef in aanval in metro van New York",
+   "summary": "De Chinese chef Liang Jie Cai, ook bekend als Jacky, is overleden nadat hij zwaar was mishandeld op een perron van de metro in New York City. Drie tieners zijn aangeklaagd in verband met de dodelijke aanval, waarbij één verdachte op het moment van de aanval 12 jaar oud was. Het incident heeft tot protesten in de hele VS geleid en tot oproepen uit China voor zware straffen voor de aanvallers.",
+   "whyItMatters": "De dood heeft protesten opgeroepen en heeft ertoe geleid dat China actie eist tegen het geweld.",
+   "location": "Verenigde Staten"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez kondigt kandidatuur aan voor de Amerikaanse Senaat in 2028",
+   "summary": "Democratische congresvrouw Alexandria Ocasio-Cortez heeft aangekondigd dat ze zich in 2028 kandidaat wil stellen voor de Senaat van de Verenigde Staten. Ze verklaarde dat ze van plan is zich kandidaat te stellen om de opvolger te worden van Chuck Schumer, leider van de minderheid in de Senaat, wanneer hij met pensioen gaat.",
+   "whyItMatters": "De aankondiging gaat in op speculaties over een mogelijke presidentskandidatuur van Ocasio-Cortez.",
+   "location": "Verenigde Staten"
+  },
+  "f180a5e39a49": {
+   "title": "NASA publiceert eerste beelden van de Nancy Grace Roman-ruimtetelescoop",
+   "summary": "NASA heeft de eerste beelden gepubliceerd die zijn gemaakt met zijn Nancy Grace Roman-ruimtetelescoop. De telescoop heeft zeven beelden vrijgegeven die de uitgestrektheid en schoonheid van het universum laten zien. Deze beelden omvatten uitzichten op de kosmische kliffen en sterren van de Carinanevel.",
+   "whyItMatters": "Wetenschappers hopen dat het telescoop een nieuw tijdperk voor de astronomie zal inluiden.",
    "location": null
   },
-  "649f9eab3193": {
-   "title": "Houthi-aanval treft wolkenkrabber en elektriciteitscentrale in Saoedi-Arabië",
-   "summary": "De Houthi-rebellen uit Jemen hebben zondag een wolkenkrabber in Riyad en een elektriciteitscentrale op het eiland Farasan in Saoedi-Arabië aangevallen. De aanvallen, die deel uitmaken van een reeks recente aanvallen, hebben de spanningen in de regio doen toenemen.",
-   "whyItMatters": "De aanvallen worden beschreven als onderdeel van het nieuwste front in de oorlog in Iran.",
-   "location": "Saudi-Arabië"
+  "dfafdc80874b": {
+   "title": "Pakistan voerde een nachtelijke luchtaanval uit in de provincie Nimroz in Afghanistan",
+   "summary": "Pakistan heeft een nachtelijke luchtaanval in de Afghaanse provincie Nimroz bevestigd, waarbij meer dan drie dozijn mensen om het leven kwamen. De aanval was gericht op een locatie die Pakistan in verband brengt met een dodelijke aanslag op het Reko Diq-mijnbouwproject in het zuidwesten van Pakistan. Afghaanse autoriteiten meldden dat de Pakistaanse luchtaanvallen een veiligheidspost troffen, waarbij drie soldaten om het leven kwamen.",
+   "whyItMatters": "De aanval vond plaats nadat Islamabad militanten met basis in Afghanistan de schuld gaf van een aanval op een mijnlocatie in Balochistan.",
+   "location": "Afganistan"
+  },
+  "da2839f52261": {
+   "title": "Trump is van plan de middelen uit de TikTok-regeling te gebruiken voor de Washington-arch",
+   "summary": "Het Witte Huis verklaarde dat 300 miljoen dollar uit een schikking met TikTok zou worden gebruikt om een voorgestelde triomfboog van 76 meter in Washington te financieren. Vicepresident JD Vance zei dat de middelen ten goede zouden komen aan het Amerikaanse volk, terwijl een memo van het ministerie van Justitie het gebruik van de schikkingsmiddelen voor de verfraaiing van Washington rechtvaardigde.",
+   "whyItMatters": "Het gebruik van vestigingsfondsen voor een presidentieel bouwproject heeft vragen opgeroepen bij deskundigen en wetgevers.",
+   "location": "Verenigde Staten"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnam onthult plannen voor Trump Tower van 919 miljoen dollar in Hanoi",
+   "summary": "Vietnam heeft plannen aangekondigd voor een Trump Tower met 86 verdiepingen in Hanoi, een gemengd gebruik-project dat 30 laagbouwvilla's omvat. De ontwikkeling, die meer dan 900 miljoen dollar kost, zal naar verwachting in het derde kwartaal van 2027 van start gaan met de bouw en in 2033 worden afgerond.",
+   "whyItMatters": "De aankondiging komt op een moment dat Vietnam een handelsakkoord met de VS zoekt, te midden van gesprekken over mogelijke Amerikaanse tarieven op Vietnamese invoer.",
+   "location": "Vietnam"
   }
  }
 }

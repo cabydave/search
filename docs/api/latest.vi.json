@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-07",
- "overview": "Các sự kiện toàn cầu hôm nay ghi nhận những diễn biến chính trị quan trọng tại Israel và Pháp, cùng với các vụ việc quân sự ở Trung Đông. Những tin tức đáng chú ý khác bao gồm kết quả bầu cử tổng thống tại Gambia và các thủ tục pháp lý tại Đức và Pháp.",
+ "date": "2026-12-08",
+ "overview": "Các sự kiện toàn cầu hôm nay bao gồm những chuyển biến chính trị tại Đức và Israel, cùng với căng thẳng quốc tế liên quan đến các mối đe dọa chính sách từ Mỹ. Các tin tức quan trọng khác bao gồm vụ tấn công chết người trong tàu điện ngầm ở New York, những hình ảnh không gian quan trọng từ NASA, và các kế hoạch phát triển quy mô lớn tại Việt Nam.",
  "events": {
-  "7c7fc5668599": {
-   "title": "Gadi Eisenkot bắt tay thành lập chính phủ Israel mới nhằm lật đổ Netanyahu",
-   "summary": "Gadi Eisenkot, đối thủ của Benjamin Netanyahu, đã công bố các bước nhằm thành lập một liên minh cầm quyền Israel mới. Ông nói với Tổng thống Isaac Herzog rằng ông sẵn sàng thành lập chính phủ, mà chính phủ này phải được Quốc hội Israel phê chuẩn. Liên minh của Eisenkot hiện đang thiếu 61 ghế cần thiết để có đa số.",
-   "whyItMatters": "Việc thành lập một chính phủ mới có thể dẫn đến việc kết thúc nhiệm kỳ Thủ tướng của Benjamin Netanyahu.",
+  "b57b2eecf0c0": {
+   "title": "Chính trị gia cực hữu lần đầu tiên kể từ Thế chiến II được bầu làm thủ hiến một bang của Đức",
+   "summary": "Ulrich Siegmund, ứng cử viên 36 tuổi đến từ Đảng Thay thế cho nước Đức cực hữu (AfD), đã được bầu làm thủ hiến bang Sachsen-Anhalt, một bang nhỏ ở miền đông nước Đức. AfD giành được gần 44% số phiếu trong cuộc bầu cử cấp bang hồi tháng Chín, và Siegmund đã thắng phiếu tại nghị viện vào thứ Ba.",
+   "whyItMatters": "Chiến thắng này đánh dấu lần đầu tiên một đảng cực hữu nắm quyền ở Đức kể từ Thế chiến thứ hai.",
+   "location": "Đức"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot nỗ lực thành lập chính phủ Israel mới để thay thế Netanyahu",
+   "summary": "Gadi Eisenkot, cựu Tham mưu trưởng quân đội, đang cố gắng thành lập một chính phủ mới tại Israel để thay thế Thủ tướng Benjamin Netanyahu. Eisenkot cho biết ông đã có được đủ sự ủng hộ để thành lập một liên minh cầm quyền, dù ông thừa nhận không biết chính xác ai sẽ nằm trong liên minh đó. Các cuộc đàm phán vẫn đang diễn ra, bao gồm với đảng Chủ nghĩa Do Thái Torah Thống nhất cực hữu về các vấn đề như miễn trừ quân sự.",
+   "whyItMatters": "Nỗ lực của Eisenkot nhằm thành lập một chính phủ mới là một canh bạc mang tính lịch sử, khi liên minh hiện tại đang đối mặt với cuộc bỏ phiếu tín nhiệm tại Knesset.",
    "location": "Israel"
   },
-  "bdeb02c5a5d2": {
-   "title": "Quân đội Mỹ xác nhận F-16 bị bắn hạ gần eo biển Hormuz do \"nhắm mục tiêu sai",
-   "summary": "Một máy bay chiến đấu F-16 của Mỹ đã bị bắn hạ gần eo biển Hormuz sau khi bị một máy bay Mỹ khác nhắm tấn công. Bộ Tư lệnh Trung tâm Hoa Kỳ cho biết vụ bắn hạ xảy ra vào thứ Sáu, và phi công đã được giải cứu sau khi nhảy dù. Theo thông tin, quân đội Mỹ đang điều tra vụ việc.",
-   "whyItMatters": null,
-   "location": "Eo biển Hormuz"
-  },
-  "43e43d40d4e5": {
-   "title": "Adama Barrow giành nhiệm kỳ thứ ba trong cuộc bầu cử tổng thống Gambia",
-   "summary": "Tổng thống Gambia Adama Barrow đã giành được nhiệm kỳ thứ ba trong cuộc bầu cử tổng thống của nước này. Ông đã đánh bại sát nút đối thủ chính là Ousainu Darboe. Trước đó, Barrow đã cam kết sẽ đảm nhận vai trò lãnh đạo chuyển tiếp.",
-   "whyItMatters": "Cuộc bầu cử được tổ chức trong bối cảnh lo ngại về giá cả tăng cao và tình trạng thiếu việc làm, những yếu tố đã thúc đẩy làn sóng di cư bất hợp pháp sang châu Âu.",
-   "location": "Gambia"
-  },
-  "d05b101e34e5": {
-   "title": "Israel tuyên bố cuộc không kích đã giết chết một lãnh đạo quân sự cấp cao của Hamas ở Gaza",
-   "summary": "Israel cho biết một cuộc không kích qua đêm ở Gaza đã giết chết một chỉ huy cánh quân sự của Hamas, được xác định là Nafez Sbaih hoặc Nafez Sabih. Các nhà lãnh đạo Israel cho biết đây là người đứng đầu cánh quân sự của Hamas thứ năm bị giết kể từ khi chiến tranh bắt đầu. Al Jazeera đưa tin cuộc không kích đã giết ít nhất hai người Palestine, trong khi Lực lượng Phòng vệ Dân sự Gaza đã thu hồi hai thi thể.",
-   "whyItMatters": "Cuộc tấn công diễn ra trong lúc Hội đồng Hòa bình của chính quyền Trump đang cố gắng thúc đẩy một kế hoạch nhằm khiến Hamas giải trừ vũ khí và lực lượng Israel rút khỏi lãnh thổ.",
-   "location": "Dải Gaza"
-  },
-  "ea94483305d0": {
-   "title": "Tỷ phú truyền thông Pháp Vincent Bolloré đối mặt phiên tòa với các cáo buộc tham nhũng ở Togo",
-   "summary": "Tỷ phú truyền thông Pháp Vincent Bolloré dự kiến sẽ ra hầu tòa tại Paris vào thứ Hai. Ông đối mặt với các cáo buộc liên quan đến việc bị cho là đã thao túng tổng thống Togo trong giai đoạn 2009-2011 để đổi lấy các hợp đồng cảng sinh lời. Một người đàn ông chưa rõ danh tính đã tát Bolloré khi ông bước vào tòa.",
-   "whyItMatters": null,
-   "location": "Pháp"
-  },
-  "79104a554907": {
-   "title": "Le Pen gặp Meloni tại Rome giữa những màn manh động chính trị ở châu Âu",
-   "summary": "Ứng viên tổng thống Pháp Marine Le Pen đã gặp Thủ tướng Ý Giorgia Meloni tại Rome. Bà Le Pen, người dẫn đầu các cuộc thăm dò dư luận trước cuộc bỏ phiếu bầu tổng thống Pháp vào tháng 4, đã kêu gọi thành lập liên minh giữa Pháp, Ý và Tây Ban Nha nhằm cải cách Liên minh châu Âu.",
-   "whyItMatters": "Cuộc họp diễn ra trong bối cảnh các đảng bảo thủ và cực hữu ngày càng mạnh dạn, tìm cách mở rộng ảnh hưởng và xem xét các liên minh có thể thành lập trước các cuộc bầu cử có thể làm thay đổi cán cân chính trị của châu Âu.",
-   "location": "Ý"
-  },
-  "5a4b8ba70791": {
-   "title": "Lãnh đạo Thượng viện Mỹ Chuck Schumer thông báo sẽ không tranh cử lại vào năm 2028",
-   "summary": "Lãnh đạo phe Dân chủ tại Thượng viện Chuck Schumer hôm Chủ nhật thông báo rằng ông sẽ không tranh cử lại vào năm 2028. Schumer, người lần đầu giành được ghế này vào năm 1974, cho biết ông sẽ dùng thời gian còn lại để thúc đẩy các sáng kiến kinh tế của đảng. Ông sẽ khép lại sự nghiệp tại Quốc hội bằng hai năm tới với vai trò lãnh đạo phe đa số tại Thượng viện.",
-   "whyItMatters": null,
+  "ccbc6ba2631c": {
+   "title": "Trump đe dọa rút quân và cắt viện trợ cho Ukraine trong bối cảnh chính phủ Mỹ đóng cửa",
+   "summary": "Donald Trump đã đe dọa rút quân Mỹ khỏi châu Á, châu Âu và châu Phi, đồng thời ngừng viện trợ cho Ukraine nếu chính phủ Mỹ đóng cửa. Những lời đe dọa này được đưa ra trước hạn chót mà các nhà lập pháp phải phê duyệt một biện pháp chi tiêu.",
+   "whyItMatters": "Động thái này nhằm gây áp lực lên Đảng Dân chủ và Đảng Cộng hòa để họ đạt được thỏa thuận về ngân sách.",
    "location": "Hoa Kỳ"
   },
-  "0bc84c2f2fe9": {
-   "title": "Tesla và SpaceX chấm dứt các cuộc đàm phán sáp nhập",
-   "summary": "Tesla và SpaceX của Elon Musk đã từ bỏ các cuộc thảo luận về một thương vụ sáp nhập quy mô lớn tiềm năng. Các công ty cho biết họ không thể đạt được thỏa thuận, trong đó việc định giá được nêu là điểm bế tắc.",
-   "whyItMatters": null,
+  "7e468dc99686": {
+   "title": "Kẻ sát nhân bị kết án người Bỉ trốn khỏi nhà tù bằng cách giả dạng thành con gái",
+   "summary": "Jessica Lancini, người đang thụ án 30 năm tại một nhà tù gần Brussels vì tội sát hại chồng cũ vào năm 2019, đã trốn thoát bằng cách đổi quần áo với con gái tuổi teen của mình trong một lần thăm riêng. Các nhà chức trách cho biết cô đã trốn khỏi cơ sở này nằm ngay bên ngoài Brussels.",
+   "whyItMatters": "Một luật sư của kẻ bỏ trốn đã kêu gọi cô ấy đầu hàng.",
+   "location": "Bỉ"
+  },
+  "b3445f07d4d3": {
+   "title": "Ba thiếu niên bị buộc tội sau cái chết của đầu bếp Trung Quốc trong vụ tấn công trên tàu điện ngầm New York",
+   "summary": "Đầu bếp người Trung Quốc Liang Jie Cai, còn được gọi là Jacky, đã tử vong sau khi bị đánh đập dã man trên sân ga tàu điện ngầm ở thành phố New York. Ba thiếu niên đã bị buộc tội liên quan đến vụ tấn công gây tử vong, trong đó một nghi phạm mới 12 tuổi vào thời điểm xảy ra vụ tấn công. Sự việc đã làm bùng lên các cuộc biểu tình trên khắp nước Mỹ và những lời kêu gọi từ Trung Quốc yêu cầu trừng phạt nghiêm khắc những kẻ tấn công.",
+   "whyItMatters": "Cái chết đã làm bùng phát các cuộc biểu tình và dẫn đến yêu cầu từ Trung Quốc về việc hành động nhằm chống lại bạo lực.",
+   "location": "Hoa Kỳ"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez công bố tranh cử Thượng viện Hoa Kỳ năm 2028",
+   "summary": "Nữ nghị sĩ Đảng Dân chủ Alexandria Ocasio-Cortez đã công bố ý định tranh cử vào Thượng viện Hoa Kỳ năm 2028. Bà cho biết dự định tranh cử để kế nhiệm Lãnh đạo phe thiểu số tại Thượng viện Chuck Schumer sau khi ông nghỉ hưu.",
+   "whyItMatters": "Thông báo này giải đáp những đồn đoán về khả năng Ocasio-Cortez tranh cử tổng thống.",
+   "location": "Hoa Kỳ"
+  },
+  "f180a5e39a49": {
+   "title": "NASA công bố những hình ảnh đầu tiên từ Kính viễn vọng Không gian Nancy Grace Roman",
+   "summary": "NASA đã công bố những hình ảnh đầu tiên do Kính viễn vọng Không gian Nancy Grace Roman của cơ quan này chụp được. Kính viễn vọng đã phát hành bảy hình ảnh thể hiện sự bao la và vẻ đẹp của vũ trụ. Những hình ảnh này bao gồm các cảnh nhìn về những vách đá vũ trụ và các ngôi sao của Tinh vân Carina.",
+   "whyItMatters": "Các nhà khoa học hy vọng kính viễn vọng sẽ mở ra một kỷ nguyên mới của thiên văn học.",
    "location": null
   },
-  "649f9eab3193": {
-   "title": "Cuộc tấn công của Houthi đánh trúng tòa nhà chọc trời và nhà máy điện ở Ả Rập Xê Út",
-   "summary": "Những phiến quân Houthi của Yemen đã tấn công một tòa nhà chọc trời ở Riyadh và một nhà máy điện trên đảo Farasan của Ả Rập Xê Út vào Chủ nhật. Các cuộc tấn công này, là một phần trong loạt vụ tấn công gần đây, đã làm gia tăng căng thẳng trong khu vực.",
-   "whyItMatters": "Các cuộc tấn công được mô tả là một phần của mặt trận mới nhất trong chiến tranh Iran.",
-   "location": "Ả Rập Xê Út"
+  "dfafdc80874b": {
+   "title": "Pakistan thực hiện cuộc không kích qua đêm tại tỉnh Nimroz của Afghanistan",
+   "summary": "Pakistan xác nhận một cuộc không kích qua đêm tại tỉnh Nimroz của Afghanistan, khiến hơn ba chục người thiệt mạng. Cuộc tấn công nhắm vào một địa điểm mà Pakistan cho là có liên quan đến vụ tấn công chết người nhằm vào dự án khai thác mỏ Reko Diq ở tây nam Pakistan. Chính quyền Afghanistan đưa tin rằng các cuộc không kích của Pakistan đã đánh trúng một chốt an ninh, khiến ba binh sĩ thiệt mạng.",
+   "whyItMatters": "Vụ tấn công xảy ra sau khi Islamabad quy trách nhiệm về vụ tấn công một khu mỏ ở Balochistan cho các phần tử vũ trang có căn cứ tại Afghanistan.",
+   "location": "Afghanistan"
+  },
+  "da2839f52261": {
+   "title": "Trump dự định dùng tiền thỏa thuận TikTok để xây Cổng Vòm Washington",
+   "summary": "Nhà Trắng cho biết 300 triệu USD từ thỏa thuận của TikTok sẽ được dùng để tài trợ cho công trình cổng chiến thắng cao 76 mét đang được đề xuất tại Washington. Phó Tổng thống JD Vance nói rằng số tiền này sẽ mang lại lợi ích cho người dân Mỹ, trong khi một bản ghi nhớ của Bộ Tư pháp biện minh cho việc sử dụng số tiền từ thỏa thuận để nâng cấp Washington.",
+   "whyItMatters": "Việc sử dụng quỹ định cư cho một dự án xây dựng của tổng thống đã làm dấy lên những câu hỏi từ các chuyên gia và nhà lập pháp.",
+   "location": "Hoa Kỳ"
+  },
+  "3ae8f537b701": {
+   "title": "Việt Nam công bố kế hoạch xây Trump Tower tại Hà Nội với giá trị 919 triệu USD",
+   "summary": "Việt Nam đã công bố kế hoạch xây dựng Trump Tower cao 86 tầng tại Hà Nội, một dự án đa chức năng bao gồm 30 biệt thự tầng thấp. Dự án có chi phí hơn 900 triệu USD, dự kiến khởi công vào quý ba năm 2027 và hoàn thành vào năm 2033.",
+   "whyItMatters": "Thông báo được đưa ra trong bối cảnh Việt Nam đang tìm kiếm một thỏa thuận thương mại với Mỹ, giữa lúc các cuộc thảo luận đang diễn ra về khả năng Mỹ áp thuế quan đối với hàng nhập khẩu từ Việt Nam.",
+   "location": "Việt Nam"
   }
  }
 }

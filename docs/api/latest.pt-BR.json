@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-07",
- "overview": "Os eventos globais de hoje incluem avanços políticos significativos em Israel e na França, além de incidentes militares no Oriente Médio. Outras notícias importantes abrangem o resultado de uma eleição presidencial na Gâmbia e processos judiciais na Alemanha e na França.",
+ "date": "2026-12-08",
+ "overview": "Os eventos globais de hoje incluem mudanças políticas na Alemanha e em Israel, além de tensões internacionais envolvendo ameaças à política dos EUA. Outras notícias importantes abrangem um ataque fatal no metrô de Nova York, imagens espaciais significativas da NASA e planos de desenvolvimento em larga escala no Vietnã.",
  "events": {
-  "7c7fc5668599": {
-   "title": "Gadi Eisenkot se move para formar novo governo israelense com o objetivo de afastar Netanyahu",
-   "summary": "Gadi Eisenkot, rival de Benjamin Netanyahu, anunciou medidas para formar uma nova coalizão governista israelense. Ele disse ao presidente Isaac Herzog que está pronto para formar um governo, o qual precisa ser aprovado pelo parlamento israelense. A coalizão de Eisenkot atualmente não tem os 61 assentos necessários para uma maioria.",
-   "whyItMatters": "A formação de um novo governo poderia levar ao fim do mandato de Benjamin Netanyahu como primeiro-ministro.",
+  "b57b2eecf0c0": {
+   "title": "Político de extrema direita é eleito primeiro-ministro de estado alemão pela primeira vez desde a Segunda Guerra Mundial",
+   "summary": "Ulrich Siegmund, candidato de 36 anos da extrema-direita Alternativa para a Alemanha (AfD), foi eleito primeiro-ministro da Saxônia-Anhalt, um pequeno estado do leste da Alemanha. A AfD obteve quase 44% dos votos nas eleições estaduais de setembro, e Siegmund venceu a votação no parlamento na terça-feira.",
+   "whyItMatters": "Esta vitória marca a primeira vez que um partido de extrema direita assume o poder na Alemanha desde a Segunda Guerra Mundial.",
+   "location": "Alemanha"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot se esforça para formar novo governo israelense que substitua Netanyahu",
+   "summary": "Gadi Eisenkot, ex-chefe do Estado-Maior das Forças Armadas, está tentando formar um novo governo em Israel para substituir o primeiro-ministro Benjamin Netanyahu. Eisenkot afirmou ter garantido apoio suficiente para formar uma coalizão governamental, embora tenha admitido não saber exatamente quem faria parte dela. As negociações continuam, incluindo com o partido ultraortodoxo União Judaísmo da Torá, sobre questões como a isenção militar.",
+   "whyItMatters": "A tentativa de Eisenkot de formar um novo governo representa uma aposta histórica, já que a coalizão atual enfrenta uma votação de confiança no Knesset.",
    "location": "Israel"
   },
-  "bdeb02c5a5d2": {
-   "title": "Exército dos EUA confirma derrubada de F-16 perto do Estreito de Ormuz devido a \"alvo incorreto",
-   "summary": "Um caça F-16 dos EUA caiu perto do Estreito de Ormuz após ser alvejado por outra aeronave americana. O Comando Central dos EUA informou que a queda ocorreu na sexta-feira, e o piloto foi resgatado após ejetar. Segundo relatos, os militares dos EUA estão investigando o incidente.",
-   "whyItMatters": null,
-   "location": "Estreito de Ormuz"
-  },
-  "43e43d40d4e5": {
-   "title": "Adama Barrow Vence Terceiro Mandato na Eleição Presidencial da Gâmbia",
-   "summary": "O presidente da Gâmbia, Adama Barrow, venceu um terceiro mandato nas eleições presidenciais do país. Ele derrotou por pouco seu principal rival, Ousainu Darboe. Anteriormente, Barrow havia se comprometido a atuar como líder de transição.",
-   "whyItMatters": "A eleição foi realizada em meio a preocupações com o aumento dos preços e à falta de empregos, que têm impulsionado a migração irregular para a Europa.",
-   "location": "Gâmbia"
-  },
-  "d05b101e34e5": {
-   "title": "Israel afirma que ataque matou alto líder militar do Hamas em Gaza",
-   "summary": "Israel afirmou que um ataque noturno em Gaza matou um comandante da ala militar do Hamas, identificado como Nafez Sbaih ou Nafez Sabih. Líderes israelenses informaram que este foi o quinto chefe da ala militar do Hamas morto desde o início da guerra. A Al Jazeera noticiou que o ataque matou pelo menos dois palestinos, e a Defesa Civil de Gaza recuperou dois corpos.",
-   "whyItMatters": "O ataque ocorreu enquanto o Conselho de Paz da administração Trump tentava avançar com um plano para que o Hamas se desarmasse e as forças israelenses se retirassem do território.",
-   "location": "Gaza"
-  },
-  "ea94483305d0": {
-   "title": "Magnata da Mídia Francês Vincent Bolloré Enfrenta Julgamento por Acusações de Corrupção no Togo",
-   "summary": "O magnata da mídia francês Vincent Bolloré tem audiência marcada em Paris na segunda-feira. Ele enfrenta acusações relacionadas à suposta corrupção do presidente do Togo entre 2009 e 2011, em troca de lucrativos contratos portuários. Um homem não identificado deu um tapa em Bolloré quando ele entrou no tribunal.",
-   "whyItMatters": null,
-   "location": "França"
-  },
-  "79104a554907": {
-   "title": "Le Pen se encontra com Meloni em Roma em meio a manobras políticas europeias",
-   "summary": "A candidata presidencial francesa Marine Le Pen se reuniu com a primeira-ministra italiana, Giorgia Meloni, em Roma. Le Pen, que lidera as pesquisas de opinião antes da votação presidencial francesa em abril, pediu uma aliança entre França, Itália e Espanha para reformar a União Europeia.",
-   "whyItMatters": "A reunião ocorre enquanto partidos conservadores e de extrema direita, mais ousados, buscam construir influência e explorar possíveis alianças antes de eleições que poderiam reconfigurar o equilíbrio político da Europa.",
-   "location": "Itália"
-  },
-  "5a4b8ba70791": {
-   "title": "Líder do Senado dos EUA, Chuck Schumer, anuncia que não buscará reeleição em 2028",
-   "summary": "O líder democrata no Senado, Chuck Schumer, anunciou no domingo que não buscará a reeleição em 2028. Schumer, que conquistou o cargo pela primeira vez em 1974, declarou que usará o tempo restante para impulsionar as iniciativas econômicas do partido. Ele encerrará sua carreira no Congresso nos próximos dois anos como líder da maioria no Senado.",
-   "whyItMatters": null,
+  "ccbc6ba2631c": {
+   "title": "Trump ameaça retirar tropas e cortar ajuda à Ucrânia devido ao shutdown nos EUA",
+   "summary": "Donald Trump ameaçou retirar as tropas dos EUA da Ásia, da Europa e da África, e suspender a ajuda à Ucrânia se o governo dos EUA for fechado. As ameaças foram feitas antes do prazo para que os legisladores aprovem uma medida de gastos.",
+   "whyItMatters": "A medida tem como objetivo pressionar Democratas e Republicanos a chegarem a um acordo sobre o orçamento.",
    "location": "Estados Unidos"
   },
-  "0bc84c2f2fe9": {
-   "title": "Tesla e SpaceX encerram conversas sobre fusão",
-   "summary": "A Tesla e a SpaceX, de Elon Musk, abandonaram as discussões sobre uma possível megafusão. As empresas declararam que não conseguiram chegar a um acordo, com a avaliação sendo apontada como ponto de impasse.",
-   "whyItMatters": null,
+  "7e468dc99686": {
+   "title": "Assassino Belga Condenado Foge da Prisão Disfarçado de Filha",
+   "summary": "Jessica Lancini, que cumpria 30 anos de prisão em uma penitenciária perto de Bruxelas pelo assassinato do ex-marido em 2019, fugiu trocando de roupa com a filha adolescente durante uma visita privada. As autoridades informaram que ela escapou da unidade situada nos arredores de Bruxelas.",
+   "whyItMatters": "Um advogado do fugitivo pediu que ela se entregasse.",
+   "location": "Bélgica"
+  },
+  "b3445f07d4d3": {
+   "title": "Três adolescentes são acusados após cozinheiro chinês morrer em ataque no metrô de Nova York",
+   "summary": "O chef chinês Liang Jie Cai, também conhecido como Jacky, morreu após ser severamente espancado em uma plataforma do metrô de Nova York. Três adolescentes foram acusados em conexão com o ataque fatal, sendo que um dos suspeitos tinha 12 anos no momento do ataque. O incidente provocou protestos em todo os EUA e apelos da China por punição severa aos agressores.",
+   "whyItMatters": "A morte provocou protestos e levou a China a exigir ações contra a violência.",
+   "location": "Estados Unidos"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado dos EUA em 2028",
+   "summary": "A congressista democrata Alexandria Ocasio-Cortez anunciou sua intenção de concorrer ao Senado dos Estados Unidos em 2028. Ela declarou que planeja se candidatar para suceder o líder da minoria no Senado, Chuck Schumer, após a aposentadoria dele.",
+   "whyItMatters": "O anúncio aborda as especulações sobre uma possível candidatura presidencial de Ocasio-Cortez.",
+   "location": "Estados Unidos"
+  },
+  "f180a5e39a49": {
+   "title": "NASA divulga primeiras imagens do Telescópio Espacial Nancy Grace Roman",
+   "summary": "A NASA publicou as primeiras imagens capturadas por seu Telescópio Espacial Nancy Grace Roman. O telescópio divulgou sete imagens que mostram a vastidão e a beleza do universo. Essas imagens incluem vistas das falésias cósmicas e das estrelas da Nebulosa de Carina.",
+   "whyItMatters": "Os cientistas esperam que o telescópio inaugure uma nova era da astronomia.",
    "location": null
   },
-  "649f9eab3193": {
-   "title": "Ataque dos Houthis atinge arranha-céu e usina de energia na Arábia Saudita",
-   "summary": "Os rebeldes houthis do Iêmen atingiram um arranha-céu em Riade e uma usina elétrica na Ilha Farasan, na Arábia Saudita, no domingo. Os ataques, que fazem parte de uma série de golpes recentes, intensificaram as tensões na região.",
-   "whyItMatters": "Os ataques são descritos como parte da mais recente frente na guerra do Irã.",
-   "location": "Arábia Saudita"
+  "dfafdc80874b": {
+   "title": "Paquistão realizou ataque aéreo noturno na província de Nimroz, no Afeganistão",
+   "summary": "O Paquistão confirmou um ataque aéreo durante a noite na província de Nimroz, no Afeganistão, que resultou na morte de mais de três dúzias de pessoas. O ataque teve como alvo um local ligado pelo Paquistão a um assalto mortal ao projeto de mineração Reko Diq, no sudoeste do Paquistão. Autoridades afegãs informaram que os ataques aéreos paquistaneses atingiram um posto de segurança, matando três soldados.",
+   "whyItMatters": "O ataque ocorreu após Islamabad culpar militantes baseados no Afeganistão por um assalto a uma mina em Baluchistão.",
+   "location": "Afeganistão"
+  },
+  "da2839f52261": {
+   "title": "Trump planeja usar fundos do acordo do TikTok para o Arco de Washington",
+   "summary": "A Casa Branca declarou que US$ 300 milhões provenientes de um acordo com o TikTok financiariam um arco triunfal proposto com 76 metros em Washington. O vice-presidente JD Vance afirmou que os recursos beneficiariam o povo americano, enquanto um memorando do DOJ justificou o uso dos recursos do acordo para a valorização de Washington.",
+   "whyItMatters": "O uso de recursos do assentamento para um projeto de construção presidencial gerou questionamentos de especialistas e legisladores.",
+   "location": "Estados Unidos"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnã revela planos para Torre Trump em Hanói, com custo de US$ 919 milhões",
+   "summary": "O Vietnã anunciou planos para uma Torre Trump de 86 andares em Hanói, um projeto de uso misto que inclui 30 vilas de baixa altura. O empreendimento, que custa mais de US$ 900 milhões, tem previsão de iniciar a construção no terceiro trimestre de 2027 e ser concluído em 2033.",
+   "whyItMatters": "O anúncio surge enquanto o Vietnã busca um acordo comercial com os EUA em meio a discussões sobre possíveis tarifas norte-americanas sobre importações vietnamitas.",
+   "location": "Vietnã"
   }
  }
 }

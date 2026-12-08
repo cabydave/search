@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-08",
+ "overview": "Dagens globale begivenheder omfatter politiske skift i Tyskland og Israel, sammen med internationale spændinger, der involverer trusler fra USAs politik. Andre væsentlige nyheder dækker et dødeligt angreb i metroen i New York, vigtige rumbilleder fra NASA og store udviklingsplaner i Vietnam.",
+ "events": {
+  "b57b2eecf0c0": {
+   "title": "Yderhøjreekstrem politiker valgt til statsminister i tysk delstat for første gang siden Anden Verdenskrig",
+   "summary": "Ulrich Siegmund, en 36-årig kandidat fra den yderhøjre Alternative for Tyskland (AfD), blev valgt til statsminister i Sachsen-Anhalt, en lille østtysk delstat. AfD fik næsten 44 % af stemmerne ved delstatsvalget i september, og Siegmund vandt afstemningen i parlamentet tirsdag.",
+   "whyItMatters": "Denne sejr markerer første gang, en højreekstrem partij har taget magten i Tyskland siden Anden Verdenskrig.",
+   "location": "Tyskland"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot stræber efter at danne en ny israelsk regering til at erstatte Netanyahu",
+   "summary": "Gadi Eisenkot, en tidligere militær generalstabschef, forsøger at danne en ny regering i Israel for at erstatte premierminister Benjamin Netanyahu. Eisenkot har udtalt, at han har sikret tilstrækkelig støtte til at danne en regeringskoalition, selvom han indrømmede, at han ikke præcist vidste, hvem der ville være med i den. Forhandlinger er i gang, herunder med det ultraortodokse parti United Torah Judaism om emner som undtagelse fra militærtjeneste.",
+   "whyItMatters": "Eisenkots forsøg på at danne en ny regering udgør et historisk væddemål, da den eksisterende koalition står over for et tillidsvotum i Knesset.",
+   "location": "Israel"
+  },
+  "ccbc6ba2631c": {
+   "title": "Trump truer med troppetrækninger og nedskæringer i bistanden til Ukraine på grund af den amerikanske regeringsnedlukning",
+   "summary": "Donald Trump har truet med at trække amerikanske tropper ud af Asien, Europa og Afrika og standse bistanden til Ukraine, hvis den amerikanske regering lukkes ned. Truslerne blev udtalt før en frist for lovgivere til at godkende et udgiftstiltag.",
+   "whyItMatters": "Tricket er ment til at presse demokrater og republikanere til at nå enighed om et budget.",
+   "location": "Forenede Stater"
+  },
+  "7e468dc99686": {
+   "title": "Belgisk dømt morder flygter fra fængsel klædt ud som datter",
+   "summary": "Jessica Lancini, som sad i 30 års fængsel i et fængsel tæt på Bruxelles for mordet på sin eksmand i 2019, slap ved at skifte tøj med sin teenagedatter under et privat besøg. Myndighederne oplyste, at hun slap fra anstalten lige uden for Bruxelles.",
+   "whyItMatters": "En advokat for den flygtige har opfordret hende til at overgive sig.",
+   "location": "Belgien"
+  },
+  "b3445f07d4d3": {
+   "title": "Tre teenagere tiltalt efter kinesisk kok dør i angreb i New Yorks metro",
+   "summary": "Den kinesiske kok Liang Jie Cai, også kendt som Jacky, døde efter at være blevet hårdt slået på en undergrundsstation i New York City. Tre teenagere er blevet tiltalt i forbindelse med den dødelige overfald, idet én mistænkt var 12 år ved angrebet. Hændelsen har udløst protester i hele USA og opfordringer fra Kina om streng straf for angriberne.",
+   "whyItMatters": "Dødsfaldet har udløst protester og ført til krav fra Kina om handling mod volden.",
+   "location": "Forenede Stater"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez annoncerer kandidatur til det amerikanske senat i 2028",
+   "summary": "Den demokratiske kongresmedlem Alexandria Ocasio-Cortez har meddelt, at hun har til hensigt at stille op til Senatet i USA i 2028. Hun udtalte, at hun planlægger at stille op for at efterfølge Senatets mindretalsleder Chuck Schumer, når han går på pension.",
+   "whyItMatters": "Meddelelsen adresserer spekulationer om en mulig præsidentkampagne for Ocasio-Cortez.",
+   "location": "Forenede Stater"
+  },
+  "f180a5e39a49": {
+   "title": "NASA offentliggør de første billeder fra Nancy Grace Roman-rumteleskopet",
+   "summary": "NASA har offentliggjort de første billeder taget af sin Nancy Grace Roman-rumteleskop. Teleskopet har udgivet syv billeder, der viser universets vidstrakthed og skønhed. Disse billeder omfatter udsigter over Carina-nebulosas kosmiske klipper og stjerner.",
+   "whyItMatters": "Forskere håber, at teleskopet vil indlede en ny æra for astronomien.",
+   "location": null
+  },
+  "dfafdc80874b": {
+   "title": "Pakistan udførte en nattelang luftangreb i Afghanistans Nimroz-provins",
+   "summary": "Pakistan bekræftede en luftangreb over natten i Afghanistan's Nimroz-provins, hvilket resulterede i døden for mere end tre dusin mennesker. Angrebet var rettet mod et sted, som Pakistan har knyttet til et dødeligt angreb på Reko Diq-miniprojektet i sydvestligt Pakistan. Afghaniske myndigheder rapporterede, at de pakistanske luftangreb ramte en sikkerhedsstation og dræbte tre soldater.",
+   "whyItMatters": "Strejken fandt sted, efter Islamabad havde beskyldt militante grupper baseret i Afghanistan for et angreb på en minedrift i Balochistan.",
+   "location": "Afganistan"
+  },
+  "da2839f52261": {
+   "title": "Trump planlægger at bruge TikTok-aftalemidler til Washington Arch",
+   "summary": "Hvidehuset udtalte, at 300 millioner dollars fra en TikTok-aftale ville finansiere et foreslået 76 meter højt triumfbue i Washington. Vicepræsident JD Vance sagde, at midlerne ville gavne det amerikanske folk, mens et DOJ-memo retfærdiggjorde brugen af aftalemidlerne til forbedring af Washington.",
+   "whyItMatters": "Brugen af udligningsmidler til et præsidentielt byggeprojekt har ført til spørgsmål fra eksperter og lovgivere.",
+   "location": "Forenede Stater"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnam afslører planer for Trump Tower for 919 millioner dollars i Hanoi",
+   "summary": "Vietnam har annonceret planer om en 86-etagers Trump Tower i Hanoi, et projekt med blandet anvendelse, som omfatter 30 lavbyggede villaer. Udviklingen, som koster over 900 millioner dollars, forventes at begynde byggeriet i tredje kvartal 2027 og blive færdig i 2033.",
+   "whyItMatters": "Meddelelsen kommer, mens Vietnam søger en handelsaftale med USA midt i drøftelser om mulige amerikanske toldsatser på vietnamesiske importvarer.",
+   "location": "Vietnam"
+  }
+ }
+}

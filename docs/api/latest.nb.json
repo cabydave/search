@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-07",
- "overview": "Verdensnyhetene i dag omfattar viktige politiske utviklingstrekk i Israel og Frankrike, saman med militære hendingar i Midtausten. Andre merkverdige saker inkluderer eit resultat frå presidentvalget i Gambia og rettsprosessar i Tyskland og Frankrike.",
+ "date": "2026-12-08",
+ "overview": "Dagens globale hendingar omfattar politiske endringar i Tyskland og Israel, saman med internasjonale spenningar knytte til truslar om amerikansk politikk. Andre viktige nyhende omfattar ein dødeleg tunnelbaneangrep i New York, viktige rombilete frå NASA og omfattande utviklingsplanar i Vietnam.",
  "events": {
-  "7c7fc5668599": {
-   "title": "Gadi Eisenkot går til å danne ein ny israelsk regjering for å styrte Netanyahu",
-   "summary": "Gadi Eisenkot, ein rival til Benjamin Netanyahu, kunngjorde steg mot å danne ei ny israelsk regjeringskoalisjon. Han sa til president Isaac Herzog at han er klar til å danne ei regjering, som må godkjennast av det israelske parlamentet. Eisenkots koalisjon manglar for tida dei 61 plassane som trengst for fleirtal.",
-   "whyItMatters": "Danninga av ein ny regjering kan føre til at Benjamin Netanyahus periode som statsminister sluttar.",
+  "b57b2eecf0c0": {
+   "title": "Høyreradikal politiker vald til statsminister i tysk delstat for første gong sidan andre verdskrigen",
+   "summary": "Ulrich Siegmund, ein 36 år gammal kandidat frå den ytterhøgre Alternativ for Tyskland (AfD), vart vald til statsminister i Sachsen-Anhalt, eit lite østtysk delstat. AfD fekk nesten 44 % av røystene i delstatsvalet i september, og Siegmund vann røysta i parlamentet på tirsdag.",
+   "whyItMatters": "Denne seieren markerer første gong ein høgreextrem part har fått makta i Tyskland sidan andre verdskrigen.",
+   "location": "Tyskland"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot strevar etter å danne ein ny israelsk regjering som skal erstatte Netanyahu",
+   "summary": "Gadi Eisenkot, ein tidlegare militær generalstabsjef, prøver å danne ei ny regjering i Israel for å erstatte statsminister Benjamin Netanyahu. Eisenkot har sagt at han har sikra seg tilstrekkeleg støtte til å danne ei styrende koalisjon, sjølv om han innrømde at han ikkje visste nøyaktig kven som ville vere med i ho. Forhandlingane held fram, mellom anna med den ultraortodokse partiet United Torah Judaism om spørsmål som unntak frå militærtjeneste.",
+   "whyItMatters": "Eisenkots forsøk på å danne ein ny regjering representerer eit historisk spill, sidan den eksisterande koalisjonen står overfor eit tillitsvotum i Knesset.",
    "location": "Israel"
   },
-  "bdeb02c5a5d2": {
-   "title": "Den amerikanske militæret stadfester at ein F-16 er skoten ned nær Hormuzstraumen på grunn av «feil målretting",
-   "summary": "Ein amerikansk F-16-kampfly stupte ned nær Hormuzstraumen etter å ha vore måltreft av eit anna amerikansk luftfartøy. US Central Command oppgav at nedstupningen skjedde på fredag, og at piloten vart redda etter å ha katapultert seg ut. Den amerikanske militæret undersøkjer ifølgje rapportar hendinga.",
-   "whyItMatters": null,
-   "location": "Hormuzstraumen"
-  },
-  "43e43d40d4e5": {
-   "title": "Adama Barrow vinn tredje periode i gambisk presidentvalg",
-   "summary": "Den gambiske presidenten Adama Barrow har vunnet ein tredje periode i landets presidentvalg. Han slo knapt sin hovudkonkurrent, Ousainu Darboe. Barrow hadde tidlegare lova å fungere som overgangsleiar.",
-   "whyItMatters": "Valget vart haldt midt i uro for aukande prisar og mangel på arbeidsplassar, noko som har drivet uregelmessig migrasjon til Europa.",
-   "location": "Gambia"
-  },
-  "d05b101e34e5": {
-   "title": "Israel hevdar at et angrep drepte ein høytståande militærleiar i Hamas i Gaza",
-   "summary": "Israel oppgav at ein nattangrep i Gaza dreiv ein kommandør i Hamas sin militære vinge, identifisert som Nafez Sbaih eller Nafez Sabih. Israelske leiarar meldte at dette var den femte sjefen for Hamas sin militære vinge som var blitt drept sidan krigen starta. Al Jazeera meldte at angrepet dreiv minst to palestinarar, og at Gazas sivilforsvar har funnet to lik.",
-   "whyItMatters": "Streiken skjedde medan Fredsstyret i Trump-administrasjonen prøvde å fremme ein plan om at Hamas skulle avvæpnes og israelske styrker skulle trekke seg ut av territoriet.",
-   "location": "Gaza"
-  },
-  "ea94483305d0": {
-   "title": "Den franske medie-magnaten Vincent Bolloré står overfor rettssak for korrupsjonsanklagningar i Togo",
-   "summary": "Den franske medie-magnaten Vincent Bolloré skal stå til rett i Paris på måndag. Han står overfor anklager knytte til påstått korrupsjon av Togos president mellom 2009 og 2011 i bytte mot lønnsame havnekontraktar. Ein ukjend mann ga Bolloré ei klaps da han gjekk inn i rettsbygningen.",
-   "whyItMatters": null,
-   "location": "Frankrike"
-  },
-  "79104a554907": {
-   "title": "Le Pen møter Meloni i Roma midt i europeisk politisk manøvrering",
-   "summary": "Den franske presidentkandidaten Marine Le Pen møtte den italienske statsministeren Giorgia Meloni i Roma. Le Pen, som leier meningsmålingane før det franske presidentvalget i april, kalla på ein allianse mellom Frankrike, Italia og Spania for å reformere Den europeiske unionen.",
-   "whyItMatters": "Møtet finner stad medan motiverte konservative og høgreextreme partier ser på å bygge innflytelse og utforske mogelege alliansar før val som kan endre det politiske balansen i Europa.",
-   "location": "Italia"
-  },
-  "5a4b8ba70791": {
-   "title": "Leiaren i den amerikanske senatet, Chuck Schumer, kunngjer at han ikkje vil søke gjenvalg i 2028",
-   "summary": "Demokratiske senatleder Chuck Schumer kunngjorde på sundag at han ikkje vil søkje gjenval i 2028. Schumer, som først vart vald til embetet i 1974, sa at han vil bruke tida som er att, til å fremje partiet sitt økonomiske arbeid. Han vil avslutte karrieren sin i Kongressen med dei neste to åra som leiar for senatmajoriteten.",
-   "whyItMatters": null,
+  "ccbc6ba2631c": {
+   "title": "Trump truar med troppetrakkeringar og kutt i hjelpa til Ukraina på grunn av stenginga av den amerikanske regjeringa",
+   "summary": "Donald Trump har truga med å trekke tilbake amerikanske troppar frå Asia, Europa og Afrika, og stanse hjelpa til Ukraina dersom den amerikanske regjeringa blir stengd ned. Trugslaga kom før fristen for lovgjevarane om å godkjenne ei utgiftsordning.",
+   "whyItMatters": "Bevegelsen er meint å setje press på demokratane og republikanarane for at dei skal nå ein avtale om budsjettet.",
    "location": "USA"
   },
-  "0bc84c2f2fe9": {
-   "title": "Tesla og SpaceX avsluttar sammanslåingsforhandlingane",
-   "summary": "Tesla og SpaceX tilhøyrande Elon Musk har gjeve opp drøftingane om ein mogleg megasamanslåing. Selskapa sa at dei ikkje klarte å kome til semje, og verdsetjinga vart nemnd som eit stridspunkt.",
-   "whyItMatters": null,
+  "7e468dc99686": {
+   "title": "Belgisk dømd morder rømmer frå fengsel kledd ut som dotter",
+   "summary": "Jessica Lancini, som satt i 30 år i ein fengsel nær Brussel for drapet på eksmannen sin i 2019, rømde ved å bytte klede med tenåringstjenta si under eit privat besøk. Myndigheitene oppgav at ho rømde frå anlegget like utenfor Brussel.",
+   "whyItMatters": "Ein advokat for den fluktførte har oppmoda henne til å overgi seg.",
+   "location": "Belgia"
+  },
+  "b3445f07d4d3": {
+   "title": "Tre tenåringer tiltalt etter at kinesisk kok døydde i åtak i New Yorks undergrunn",
+   "summary": "Den kinesiske kokken Liang Jie Cai, også kjend som Jacky, døydde etter å ha vorte hardt slått på eit perrong i New York Citys tunnelbane. Tre tenåringar er blitt tiltalte i samband med den dødelege overfallet, og ein av mistenkte var 12 år ved tidspunktet for angrepet. Hendinga har ført til protestar over heile USA og oppmodingar frå Kina om streng straff for angriparane.",
+   "whyItMatters": "Dødsfallet har utløyst protester og ført til krav frå Kina om handling mot volda.",
+   "location": "USA"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez kunngjer kandidatur til USAs senat i 2028",
+   "summary": "Den demokratiske kongressrepresentanten Alexandria Ocasio-Cortez har kunngjort intensjonen sin om å stille til Senatet i USA i 2028. Ho sa at ho planlegger å stille for å etterfølge lederen for mindretallet i Senatet, Chuck Schumer, når han går av med pensjon.",
+   "whyItMatters": "Meldinga tek opp spekulasjonar om ein mogleg presidentkamp for Ocasio-Cortez.",
+   "location": "USA"
+  },
+  "f180a5e39a49": {
+   "title": "NASA publiserer første bilete frå Nancy Grace Roman-romteleskopet",
+   "summary": "NASA har publisert dei første bileta som er teikna av romteleskopet sitt, Nancy Grace Roman Space Telescope. Teleskopet la ut sju bilete som viser universets vidde og skjønnhet. Desse bileta omfattar utsyn over dei kosmiske klippene og stjernene i Carina-tåken.",
+   "whyItMatters": "Forskarar håpar at teleskopet vil innleiye ein ny epoke for astronomi.",
    "location": null
   },
-  "649f9eab3193": {
-   "title": "Houthi-angrep treffer skyskrapar og kraftverk i Saudi-Arabia",
-   "summary": "Houthi-oppreisnarane i Jemen slo søndag til mot ein skyskrapar i Riyadh og ein kraftverk på Farasan-øya i Saudi-Arabia. Angrepa, som er ein del av ei rekkje nylege angrep, har eskalert spenningane i regionen.",
-   "whyItMatters": "Angrepene blir skildra som ein del av den nyaste fronten i Iran-krigen.",
-   "location": "Saudi-Arabia"
+  "dfafdc80874b": {
+   "title": "Pakistan utførte ein overnattingsluftangrep i den afghanske provinsen Nimroz",
+   "summary": "Pakistan stadfesta ein luftangrep over natta i Nimroz-provinsen i Afghanistan, som førte til at meir enn tre dusin personar omkom. Angrepet var retta mot ei lokalitet som Pakistan knytte til eit dødeleg angrep på Reko Diq-gruveprosjektet i sørvest-Pakistan. Afghanske myndigheiter rapporterte at dei pakistanske luftangrepene traff ein sikkerhetspost og drepte tre soldatar.",
+   "whyItMatters": "Streiken skjedde etter at Islamabad la skylda for eit angrep på ei gruveplass i Baluchistan på militante med base i Afghanistan.",
+   "location": "Afganistan"
+  },
+  "da2839f52261": {
+   "title": "Trump planlegg å bruke TikTok-avtalemidlar til Washington Arch",
+   "summary": "Det hvite huset sa at 300 millionar dollar frå ein avtale i TikTok-saka ville finansiere ein foreslått triumfbue på 76 meter i Washington. Visepresident JD Vance sa at midla ville gjere det amerikanske folket en glede, medan eit memo frå Justisdepartementet rettferdiggjorde bruk av avtalemidla til forbedringar i Washington.",
+   "whyItMatters": "Bruken av avsetjingsmidlar til eit presidentbyggjeprosjekt har ført til spørsmål frå ekspertar og lovgjevarar.",
+   "location": "USA"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnam legg fram planar for Trump Tower for 919 millionar dollar i Hanoi",
+   "summary": "Vietnam har kunngjort planar for ein 86-etasjes Trump Tower i Hanoi, eit prosjekt med blanda bruksformål som omfattar 30 låge villaer. Utbygginga, som koster over 900 millionar dollar, er planlagd å starte bygginga i tredje kvartal 2027 og bli ferdigstilt i 2033.",
+   "whyItMatters": "Meldinga kjem samstundes som Vietnam søkjer ein handelsavtale med USA midt i drøftingar om mogelege amerikanske tollar på vietnamesiske importvarer.",
+   "location": "Vietnam"
   }
  }
 }

@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-07",
- "overview": "Peristiwa global hari ini menampilkan perkembangan politik penting di Israel dan Prancis, disertai insiden militer di Timur Tengah. Berita penting lainnya meliputi hasil pemilihan presiden di Gambia serta proses hukum di Jerman dan Prancis.",
+ "date": "2026-12-08",
+ "overview": "Peristiwa global hari ini mencakup perubahan politik di Jerman dan Israel, serta ketegangan internasional yang melibatkan ancaman kebijakan AS. Berita penting lainnya mencakup serangan fatal di kereta bawah tanah di New York, citra luar angkasa utama dari NASA, dan rencana pembangunan berskala besar di Vietnam.",
  "events": {
-  "7c7fc5668599": {
-   "title": "Gadi Eisenkot Bergerak untuk Membentuk Pemerintah Israel Baru guna Menggulingkan Netanyahu",
-   "summary": "Gadi Eisenkot, pesaing Benjamin Netanyahu, mengumumkan langkah-langkah menuju pembentukan koalisi pemerintahan Israel yang baru. Ia mengatakan kepada Presiden Isaac Herzog bahwa ia siap membentuk pemerintahan, yang harus disetujui oleh parlemen Israel. Koalisi Eisenkot saat ini masih kekurangan 61 kursi yang diperlukan untuk meraih mayoritas.",
-   "whyItMatters": "Pembentukan pemerintahan baru dapat mengakhiri masa jabatan Benjamin Netanyahu sebagai perdana menteri.",
+  "b57b2eecf0c0": {
+   "title": "Politisi sayap kanan ekstrem terpilih sebagai perdana menteri negara bagian Jerman untuk pertama kalinya sejak Perang Dunia II",
+   "summary": "Ulrich Siegmund, kandidat berusia 36 tahun dari partai sayap kanan ekstrem Alternatif untuk Jerman (AfD), terpilih sebagai perdana menteri Sachsen-Anhalt, sebuah negara bagian kecil di Jerman timur. AfD meraih hampir 44% suara dalam pemilihan negara bagian pada September, dan Siegmund memenangkan pemungutan suara di parlemen pada hari Selasa.",
+   "whyItMatters": "Kemenangan ini menandai pertama kalinya sebuah partai sayap kanan ekstrem berkuasa di Jerman sejak Perang Dunia II.",
+   "location": "Jerman"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot Berupaya Membentuk Pemerintah Israel Baru untuk Menggantikan Netanyahu",
+   "summary": "Gadi Eisenkot, mantan Kepala Staf Militer, sedang berupaya membentuk pemerintahan baru di Israel untuk menggantikan Perdana Menteri Benjamin Netanyahu. Eisenkot menyatakan bahwa ia telah memperoleh dukungan yang cukup untuk membentuk koalisi pemerintahan, meskipun ia mengakui tidak tahu secara pasti siapa saja yang akan berada di dalamnya. Pembicaraan masih berlangsung, termasuk dengan partai ultra-Ortodoks United Torah Judaism mengenai isu-isu seperti pengecualian militer.",
+   "whyItMatters": "Upaya Eisenkot untuk membentuk pemerintahan baru merupakan taruhan bersejarah karena koalisi yang ada menghadapi pemungutan suara kepercayaan di Knesset.",
    "location": "Israel"
   },
-  "bdeb02c5a5d2": {
-   "title": "Militer AS Konfirmasi F-16 Jatuh Dekat Selat Hormuz Akibat 'Penargetan yang Salah'",
-   "summary": "Sebuah jet tempur F-16 AS jatuh di dekat Selat Hormuz setelah menjadi sasaran pesawat Amerika lainnya. Komando Pusat AS menyatakan bahwa kejadian jatuhnya pesawat tersebut terjadi pada hari Jumat, dan pilot berhasil diselamatkan setelah melakukan ejection. Dilaporkan militer AS sedang menyelidiki insiden tersebut.",
-   "whyItMatters": null,
-   "location": "Selat Hormuz"
-  },
-  "43e43d40d4e5": {
-   "title": "Adama Barrow Menang untuk Masa Jabatan Ketiga dalam Pemilihan Presiden Gambia",
-   "summary": "Presiden Gambia Adama Barrow telah memenangkan masa jabatan ketiganya dalam pemilihan presiden negara tersebut. Ia mengalahkan rival utamanya, Ousainu Darboe, dengan selisih tipis. Sebelumnya, Barrow telah berjanji akan menjabat sebagai pemimpin transisi.",
-   "whyItMatters": "Pemilihan diadakan di tengah kekhawatiran atas kenaikan harga dan kurangnya lapangan kerja yang telah memicu migrasi tidak teratur ke Eropa.",
-   "location": "Gambia"
-  },
-  "d05b101e34e5": {
-   "title": "Israel mengklaim serangan menewaskan pemimpin militer senior Hamas di Gaza",
-   "summary": "Israel menyatakan bahwa serangan semalam di Gaza menewaskan seorang komandan sayap militer Hamas yang diidentifikasi sebagai Nafez Sbaih atau Nafez Sabih. Para pemimpin Israel melaporkan bahwa ini adalah kepala sayap militer Hamas kelima yang tewas sejak perang dimulai. Al Jazeera melaporkan bahwa serangan tersebut menewaskan setidaknya dua warga Palestina, dengan Pertahanan Sipil Gaza menemukan dua jenazah.",
-   "whyItMatters": "Serangan tersebut terjadi ketika Dewan Perdamaian pemerintahan Trump berupaya memajukan rencana agar Hamas melepaskan senjatanya dan pasukan Israel menarik diri dari wilayah tersebut.",
-   "location": "Gaza"
-  },
-  "ea94483305d0": {
-   "title": "Miliarder Media Prancis Vincent Bolloré Menghadapi Persidangan atas Tuduhan Korupsi di Togo",
-   "summary": "Taipan media Prancis Vincent Bolloré dijadwalkan menghadapi persidangan di Paris pada hari Senin. Ia menghadapi tuduhan terkait dugaan upaya merusak integritas presiden Togo antara tahun 2009 dan 2011 sebagai imbalan atas kontrak pelabuhan yang menguntungkan. Seorang pria tak dikenal menampar Bolloré saat ia memasuki pengadilan.",
-   "whyItMatters": null,
-   "location": "Prancis"
-  },
-  "79104a554907": {
-   "title": "Le Pen bertemu Meloni di Roma di tengah manuver politik Eropa",
-   "summary": "Calon presiden Prancis Marine Le Pen bertemu dengan Perdana Menteri Italia Giorgia Meloni di Roma. Le Pen, yang memimpin jajak pendapat menjelang pemilihan presiden Prancis pada April, menyerukan aliansi antara Prancis, Italia, dan Spanyol untuk mereformasi Uni Eropa.",
-   "whyItMatters": "Pertemuan tersebut berlangsung ketika partai-partai konservatif dan sayap kanan ekstrem yang semakin berani berupaya membangun pengaruh serta menjajaki kemungkinan aliansi menjelang pemilu yang dapat mengubah keseimbangan politik Eropa.",
-   "location": "Italia"
-  },
-  "5a4b8ba70791": {
-   "title": "Pemimpin Senat AS Chuck Schumer Mengumumkan Akan Tidak Maju Pemilihan Ulang pada 2028",
-   "summary": "Pemimpin Senat Partai Demokrat Chuck Schumer mengumumkan pada hari Minggu bahwa ia tidak akan mencalonkan diri kembali pada 2028. Schumer, yang pertama kali menjabat pada 1974, menyatakan bahwa ia akan menggunakan sisa waktunya untuk mendorong inisiatif ekonomi partai. Ia akan mengakhiri karier di Kongres dengan dua tahun ke depan sebagai pemimpin mayoritas Senat.",
-   "whyItMatters": null,
+  "ccbc6ba2631c": {
+   "title": "Trump Ancam Penarikan Pasukan dan Pemotongan Bantuan ke Ukraina Akibat Pemadaman Pemerintah AS",
+   "summary": "Donald Trump mengancam akan menarik pasukan AS dari Asia, Eropa, dan Afrika, serta menghentikan bantuan kepada Ukraina jika pemerintah AS dibubarkan. Ancaman tersebut dilontarkan menjelang tenggat waktu bagi para anggota legislatif untuk menyetujui langkah pengeluaran.",
+   "whyItMatters": "Langkah ini dimaksudkan untuk menekan Partai Demokrat dan Partai Republik agar mencapai kesepakatan mengenai anggaran.",
    "location": "Amerika Serikat"
   },
-  "0bc84c2f2fe9": {
-   "title": "Tesla dan SpaceX Menghentikan Pembicaraan Penggabungan",
-   "summary": "Tesla dan SpaceX milik Elon Musk telah menghentikan pembahasan mengenai potensi penggabungan raksasa. Perusahaan-perusahaan tersebut menyatakan bahwa mereka tidak dapat mencapai kesepakatan, dengan valuasi disebut sebagai titik perselisihan utama.",
-   "whyItMatters": null,
+  "7e468dc99686": {
+   "title": "Pembunuh yang Divonis Bersalah dari Belgia Melarikan Diri dari Penjara dengan Berpura-pura Jadi Putrinya",
+   "summary": "Jessica Lancini, yang menjalani hukuman 30 tahun di sebuah penjara dekat Brussel atas pembunuhan mantan suaminya pada 2019, melarikan diri dengan menukar pakaian dengan putrinya yang masih remaja saat kunjungan pribadi. Pihak berwenang menyatakan bahwa ia melarikan diri dari fasilitas tersebut yang berada tepat di luar Brussel.",
+   "whyItMatters": "Seorang pengacara bagi buronan telah memintanya untuk menyerah.",
+   "location": "Belgia"
+  },
+  "b3445f07d4d3": {
+   "title": "Tiga Remaja Didakwa Setelah Koki Tionghoa Meninggal dalam Serangan di Kereta Bawah Tanah New York",
+   "summary": "Koki Tionghoa Liang Jie Cai, yang juga dikenal sebagai Jacky, meninggal setelah dipukuli habis-habisan di peron kereta bawah tanah New York City. Tiga remaja telah didakwa terkait serangan mematikan tersebut, dengan satu tersangka berusia 12 tahun saat serangan terjadi. Insiden ini memicu protes di seluruh AS serta seruan dari Tiongkok agar para penyerang dihukum berat.",
+   "whyItMatters": "Kematian tersebut telah memicu protes dan menimbulkan tuntutan dari Tiongkok agar ada tindakan terhadap kekerasan tersebut.",
+   "location": "Amerika Serikat"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez mengumumkan pencalonan untuk Senat AS pada 2028",
+   "summary": "Anggota Kongres dari Partai Demokrat, Alexandria Ocasio-Cortez, telah mengumumkan niatnya untuk mencalonkan diri di Senat Amerika Serikat pada tahun 2028. Ia menyatakan bahwa ia berencana mencalonkan diri untuk menggantikan Pemimpin Minoritas Senat Chuck Schumer setelah ia pensiun.",
+   "whyItMatters": "Pengumuman tersebut menanggapi spekulasi mengenai kemungkinan Ocasio-Cortez mencalonkan diri sebagai presiden.",
+   "location": "Amerika Serikat"
+  },
+  "f180a5e39a49": {
+   "title": "NASA merilis gambar pertama dari Teleskop Luar Angkasa Nancy Grace Roman",
+   "summary": "NASA telah merilis gambar-gambar pertama yang ditangkap oleh Teleskop Luar Angkasa Nancy Grace Roman miliknya. Teleskop tersebut merilis tujuh gambar yang menunjukkan luasnya dan keindahan alam semesta. Gambar-gambar ini mencakup pemandangan tebing kosmik dan bintang-bintang di Nebula Carina.",
+   "whyItMatters": "Para ilmuwan berharap teleskop ini akan membuka era baru dalam astronomi.",
    "location": null
   },
-  "649f9eab3193": {
-   "title": "Serangan Houthi Menyerang Gedung Tinggi dan Pembangkit Listrik di Arab Saudi",
-   "summary": "Pemberontak Houthi Yaman menyerang sebuah gedung pencakar langit di Riyadh dan sebuah pembangkit listrik di Pulau Farasan, Arab Saudi, pada hari Minggu. Serangan-serangan tersebut, yang merupakan bagian dari serangkaian serangan belakangan ini, telah memperburuk ketegangan di kawasan tersebut.",
-   "whyItMatters": "Serangan-serangan tersebut digambarkan sebagai bagian dari garis depan terbaru dalam perang Iran.",
-   "location": "Arab Saudi"
+  "dfafdc80874b": {
+   "title": "Pakistan Melancarkan Serangan Udara Sepanjang Malam di Provinsi Nimroz, Afghanistan",
+   "summary": "Pakistan mengonfirmasi serangan udara semalam di provinsi Nimroz, Afghanistan, yang menyebabkan lebih dari tiga lusin orang tewas. Serangan itu menargetkan sebuah lokasi yang dikaitkan Pakistan dengan serangan mematikan terhadap proyek pertambangan Reko Diq di barat daya Pakistan. Otoritas Afghanistan melaporkan bahwa serangan udara Pakistan menghantam pos keamanan, menewaskan tiga tentara.",
+   "whyItMatters": "Serangan itu terjadi setelah Islamabad menyalahkan militan yang berbasis di Afghanistan atas serangan terhadap lokasi pertambangan di Balochistan.",
+   "location": "Afganistan"
+  },
+  "da2839f52261": {
+   "title": "Trump Berencana Menggunakan Dana Penyelesaian TikTok untuk Gerbang Washington",
+   "summary": "Gedung Putih menyatakan bahwa $300 juta dari penyelesaian sengketa TikTok akan membiayai rencana pembangunan gerbang kemenangan setinggi 76 meter di Washington. Wakil Presiden JD Vance mengatakan dana tersebut akan bermanfaat bagi rakyat Amerika, sementara memo Departemen Kehakiman membenarkan penggunaan dana penyelesaian untuk peningkatan kawasan Washington.",
+   "whyItMatters": "Penggunaan dana penyelesaian untuk proyek konstruksi presiden telah memicu pertanyaan dari para ahli dan anggota legislatif.",
+   "location": "Amerika Serikat"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnam Mengumumkan Rencana Trump Tower Senilai $919 Juta di Hanoi",
+   "summary": "Vietnam telah mengumumkan rencana pembangunan Trump Tower setinggi 86 lantai di Hanoi, sebuah proyek campuran yang mencakup 30 vila bertingkat rendah. Proyek ini, dengan biaya lebih dari 900 juta dolar AS, dijadwalkan memulai konstruksi pada kuartal ketiga tahun 2027 dan selesai pada tahun 2033.",
+   "whyItMatters": "Pengumuman tersebut muncul saat Vietnam berupaya mencapai kesepakatan perdagangan dengan AS di tengah pembahasan mengenai potensi tarif AS terhadap impor dari Vietnam.",
+   "location": "Vietnam"
   }
  }
 }

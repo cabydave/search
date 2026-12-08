@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-07",
- "overview": "Medzi globálne udalosti dneška patria významné politické vývoje v Izraeli a Francúzsku spolu s vojenskými incidentmi na Blízkom východe. Ďalšie pozoruhodné správy zahŕňajú výsledok prezidentských volieb v Gamebi a súdne konania v Nemecku a Francúzsku.",
+ "date": "2026-12-08",
+ "overview": "Medzi globálne udalosti dnes patria politické zmeny v Nemecku a Izraeli spolu s medzinárodnými napätiami zahŕňajúcimi hrozby v oblasti americkej politiky. Iné významné správy sa týkajú smrteľného útoku v metróe v New Yorku, významných vesmírnych snímok od NASA a rozsiahlych plánov na rozvoj vo Vietname.",
  "events": {
-  "7c7fc5668599": {
-   "title": "Gadi Eisenkot sa uchádza o vytvorenie novej izraelskej vlády s cieľom odstrániť Netanjahua",
-   "summary": "Gadi Eisenkot, súper Benjamina Netanjahua, oznámil kroky smerom k vytvoreniu novej izraelskej vládnej koalície. Povedal prezidentovi Isaacovi Herzogovi, že je pripravený vytvoriť vládu, ktorú musí schváliť izraelský parlament. Eisenkotova koalícia momentálne nemá 61 kresiel potrebných na väčšinu.",
-   "whyItMatters": "Vznik novej vlády by mohol viesť k koncu funkčného obdobia Benjamina Netanjahua na poste premiéra.",
+  "b57b2eecf0c0": {
+   "title": "Krajne pravicový politik sa po prvýkrát od druhej svetovej vojny stal premiérom nemeckého spolkového štátu",
+   "summary": "Ulrich Siegmund, 36-ročný kandidát z krajne pravicovej Alternatívy pre Nemecko (AfD), bol zvolený premiérom Saska-Anhaltska, malého východonemeckého spolkového štátu. AfD získala v septembrových voľbách do spolkového štátu takmer 44 % hlasov a Siegmund v utorok vyhral hlasovanie v parlamente.",
+   "whyItMatters": "Toto víťazstvo predstavuje prvý prípad, keď sa v Nemecku od druhej svetovej vojny dostala k moci krajne pravicová strana.",
+   "location": "Nemecko"
+  },
+  "fd4c8a23af46": {
+   "title": "Gadi Eisenkot sa snaží vytvoriť novú izraelskú vládu, ktorá nahradí Netanjahua",
+   "summary": "Gadi Eisenkot, bývalý náčelník generálneho štábu ozbrojených síl, sa snaží v Izraeli vytvoriť novú vládu, ktorá by nahradila premiéra Benjamina Netanjahua. Eisenkot uviedol, že získal dostatočnú podporu na vytvorenie vládnej koalície, hoci priznal, že presne nevie, kto by do nej patril. Rozhovory prebiehajú, vrátane rokovaní s ultraortodoxnou stranou United Torah Judaism o otázkach, ako je vojenské oslobodenie.",
+   "whyItMatters": "Snaha Eisenkota vytvoriť novú vládu predstavuje historický hazard, keďže existujúca koalícia čelí hlasovaniu o dôvere v Knesete.",
    "location": "Izrael"
   },
-  "bdeb02c5a5d2": {
-   "title": "Americké ozbrojené sily potvrdzujú, že F-16 bol srazený v blízkosti Hormuzského prielivu v dôsledku „nesprávneho navádzania",
-   "summary": "Americký stíhač F-16 sa zrútil blízko Hormuzského prielivu potom, čo sa stal cieľom inej americkej lietadlovej jednotky. Centrálny veliteľstvo USA uviedlo, že k sestreleniu došlo v piatok a pilot bol zachránený po vyskoku z lietadla. Podľa správ americké ozbrojené sily incident prešetrujú.",
-   "whyItMatters": null,
-   "location": "Hormuzský prieliv"
-  },
-  "43e43d40d4e5": {
-   "title": "Adama Barrow získal tretie funkčné obdobie vo prezidentských voľbách v Game",
-   "summary": "Gambijský prezident Adama Barrow získal v prezidentských voľbách v krajine tretie funkčné obdobie. Tesne prekonal svojho hlavného súpera Ousainu Darboe. Barrow sa predtým zaviazal, že bude pôsobiť ako prechodný líder.",
-   "whyItMatters": "Voľby sa konali uprostred obáv z rastúcich cien a nedostatku pracovných miest, ktoré podnietili nelegálnu migráciu do Európy.",
-   "location": "Gambía"
-  },
-  "d05b101e34e5": {
-   "title": "Izrael tvrdí, že úder zabil vysokého vojenského vodcu Hamásu v Gaze",
-   "summary": "Izrael uviedol, že nočný úder v Gaze zabil veliteľa vojenského krídla Hamásu, identifikovaného ako Nafez Sbaih alebo Nafez Sabih. Izraelští predstavitelia oznámili, že išlo o piateho veliteľa vojenského krídla Hamásu zabitého od začiatku vojny. Al Jazeera informovala, že úder zabil aspoň dvoch Palestínčanov, pričom Civilná obrana Gazy nálezla dve telá.",
-   "whyItMatters": "Stávka sa odohrala v čase, keď sa Rada pre mier administratívy Trumpa snažila presadiť plán, podľa ktorého by sa Hamas odzbrojil a izraelské sily stiahli z územia.",
-   "location": "Gaza"
-  },
-  "ea94483305d0": {
-   "title": "Francúzsky mediálny magnát Vincent Bolloré čelí súdu v súvislosti s obvineniami z korupcie v Togu",
-   "summary": "Francúzsky mediálny magnát Vincent Bolloré má v pondelok pred súdom v Paríži stanovený proces. Čelí obvineniam súvisiacim s údajným podplácaním prezidenta Toga v rokoch 2009 až 2011 výmenou za ziskové prístavné zmluvy. Neidentifikovaný muž dal Bollorému facku, keď vchádzal do súdu.",
-   "whyItMatters": null,
-   "location": "Francúzsko"
-  },
-  "79104a554907": {
-   "title": "Le Pen sa v Ríme stretáva s Meloniovou uprostred európskych politických manévrov",
-   "summary": "Francúzska kandidátka na prezidentku Marine Le Penová sa v Ríme stretla s talianskou premiérkou Giorgiou Meloniovou. Le Penová, ktorá pred francúzskymi prezidentskými voľbami v apríli vedie prieskumy verejnej mienky, vyzvala na alianciu medzi Francúzskom, Talianskom a Španielskom s cieľom reformovať Európsku úniu.",
-   "whyItMatters": "Toto stretnutie sa koná v čase, keď sa odvážnejšie konzervatívne a krajne pravicové strany snažia budovať vplyv a skúmať možné aliancie pred voľbami, ktoré by mohli premeniť politickú rovnováhu Európy.",
-   "location": "Taliansko"
-  },
-  "5a4b8ba70791": {
-   "title": "Vodca amerického Senátu Chuck Schumer oznamuje, že sa v roku 2028 nebude uchádzať o opätovné zvolenie",
-   "summary": "Vodca demokratickej väčšiny v Senáte Chuck Schumer v nedeľu oznámil, že sa v roku 2028 nebude uchádzať o znovuzvolenie. Schumer, ktorý prvýkrát získal funkciu v roku 1974, uviedol, že zostávajúci čas využije na presadzovanie hospodárskych iniciatív strany. Svoju kariéru v Kongrese ukončí nasledujúcimi dvoma rokmi ako vodca senátnej väčšiny.",
-   "whyItMatters": null,
+  "ccbc6ba2631c": {
+   "title": "Trump hrozí stiahnutím vojsk a znížením pomoci Ukrajine v súvislosti so zatvorením vlády USA",
+   "summary": "Donald Trump vyhrozil, že stiahne americké jednotky z Ázie, Európy a Afriky a zastaví pomoc Ukrajine, ak sa americká vláda zatvorí. Tieto výhrazy boli urobené pred lehotou, ktorú majú zákonodarci na schválenie opatrenia o výdavkoch.",
+   "whyItMatters": "Tento krok má za cieľ vyviesť tlak na demokratov a republikánov, aby dosiahli dohodu o rozpočte.",
    "location": "Spojené štáty"
   },
-  "0bc84c2f2fe9": {
-   "title": "Tesla a SpaceX ukončili rokovania o fúzii",
-   "summary": "Tesla a SpaceX Elona Muska opustili rokovania o možnom megazlúčení. Spoločnosti uviedli, že nedokázali dosiahnuť dohodu, pričom ako prekážka bola uvedená hodnota spoločností.",
-   "whyItMatters": null,
+  "7e468dc99686": {
+   "title": "Belgický odsúdený vrah unikne z väzenia preoblečený za dcéru",
+   "summary": "Jessica Lancini, ktorá v roku 2019 odpykávala 30 rokov väzenia vo väznici blízko Bruselu za vraždu svojho bývalého manžela, unikla tým, že si počas súkromnej návštevy vymenila oblečenie so svojou dospievajúcou dcérou. Úrady uviedli, že z ústavu tesne za Bruselom unikla.",
+   "whyItMatters": "Advokát uprchlice vyzval ju, aby sa vzdala.",
+   "location": "Belgicko"
+  },
+  "b3445f07d4d3": {
+   "title": "Trojica teenagerov obvinená po smrti čínskeho kuchára pri útoku v newyorskom metrole",
+   "summary": "Čínsky šéfkuchár Liang Jie Cai, známy aj ako Jacky, zomrel po tom, čo bol ťažko zbitý na peróne newyorskej metra. V súvislosti so smrteľným útokom boli obvinení traja teenageri, pričom jeden podozrivý mal v čase útoku 12 rokov. Incident vyvolal protesty po celých USA a výzvy z Číny na prísne potrestanie útočníkov.",
+   "whyItMatters": "Smrť vyvolala protesty a viedla k požiadavkám Číny na konanie proti násiliu.",
+   "location": "Spojené štáty"
+  },
+  "2de9f5b454aa": {
+   "title": "Alexandria Ocasio-Cortez oznamuje kandidatúru do amerického Senátu v roku 2028",
+   "summary": "Demokratická kongresmanka Alexandria Ocasio-Cortez oznámila svoj zámer kandidovať do Senátu Spojených štátov v roku 2028. Uvedla, že plánuje kandidovať s cieľom nastať po Chuckovi Schumerovi ako vodcovi menšiny v Senáte po jeho odchode do dôchodku.",
+   "whyItMatters": "Oznámenie sa zaoberá špekuláciami týkajúcimi sa možnej prezidentskej kandidatúry Ocasio-Cortez.",
+   "location": "Spojené štáty"
+  },
+  "f180a5e39a49": {
+   "title": "NASA zverejňuje prvé snímky z vesmírneho teleskopu Nancy Grace Roman",
+   "summary": "NASA zverejnila prvé snímky, ktoré zachytil jej vesmírny teleskop Nancy Grace Roman. Teleskop zverejnil sedem snímok, ktoré ukazujú rozsiahlosť a krásu vesmíru. Tieto snímky zahŕňajú výhľady na kosmické útesy a hviezdy v mlhovine Carina.",
+   "whyItMatters": "Vedci dúfajú, že teleskop zaviedie novú éru astronómie.",
    "location": null
   },
-  "649f9eab3193": {
-   "title": "Útok Húsíov zasiahne mrakodrap a elektráreň v Saudskej Arábii",
-   "summary": "Jemenskí povstalci Húsí v nedeľu zaútočili na mrakodrap v Rijáde a na elektráreň na saudskoarabskom ostrove Farasan. Útoky, ktoré sú súčasťou série nedávnych úderov, zvýšili napätie v regióne.",
-   "whyItMatters": "Útoky sú opísané ako súčasť najnovšej fronty vo vojne v Iráne.",
-   "location": "Saudská Arábia"
+  "dfafdc80874b": {
+   "title": "Pakistán uskutočnil ceznocný letecký úder v afganskej provincii Nimroz",
+   "summary": "Pákistán potvrdil nočný letecký úder v afganskej provincii Nimroz, v dôsledku ktorého zahynulo viac ako tri desiatky ľudí. Útok bol namierený na lokalitu, ktorú Pákistán spája so smrteľným útokom na banský projekt Reko Diq v juhozápadnom Pákistane. Afganske úrady uviedli, že pákistánske letecké údery zasiahli bezpečnostnú základňu a zabilili troch vojakov.",
+   "whyItMatters": "Stávka nastala potom, čo Islámábád pripísal útok na banskú lokalitu v Balúčistane militantom so sídlom v Afganistane.",
+   "location": "Afganistan"
+  },
+  "da2839f52261": {
+   "title": "Trump plánuje použiť prostriedky z dohody o TikToku na Washingtonský oblúk",
+   "summary": "Bielý dom uviedol, že 300 miliónov dolárov z dohody s TikTokom bude financovať navrhovaný triumfálny oblúk vysoký 76 metrov vo Washingtone. Viceprezident JD Vance povedal, že prostriedky prinesú prospech americkému ľudu, zatiaľ čo memorandum Ministerstva spravodlivosti ospravedlnilo použitie prostriedkov z dohody na vylepšenie Washingtonu.",
+   "whyItMatters": "Využitie prostriedkov z rozpočtového určenia na prezidentský stavebný projekt vyvolalo otázky odborníkov a poslancov.",
+   "location": "Spojené štáty"
+  },
+  "3ae8f537b701": {
+   "title": "Vietnam predstavuje plány na Trump Tower v Hanoji za 919 miliónov dolárov",
+   "summary": "Vietnam oznámil plány na 86-poschodovú Trump Tower v Hanoji, projekt s viacúčelovým využitím, ktorý zahŕňa 30 nízkopodlažných vil. Stavba, ktorá stojí viac ako 900 miliónov dolárov, má začať v treťom štvrťroku 2027 a skončiť v roku 2033.",
+   "whyItMatters": "Toto oznámenie prichádza v čase, keď Vietnam usiluje o obchodnú dohodu s USA uprostred diskusií o možných amerických clách na vietnamský dovoz.",
+   "location": "Vietnam"
   }
  }
 }

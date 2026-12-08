@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T13:30:21Z",
- "summarizer": "mixed:9/10",
- "overview": "Global events today feature significant political developments in Israel and France, alongside military incidents in the Middle East. Other notable stories include a presidential election result in Gambia and legal proceedings in Germany and France.",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T14:28:59Z",
+ "summarizer": "local-llm",
+ "overview": "Global events today include political shifts in Germany and Israel, alongside international tensions involving US policy threats. Other significant news covers a fatal subway attack in New York, major space imagery from NASA, and large-scale development plans in Vietnam.",
  "stats": {
   "sources": 26,
-  "articles": 497,
-  "clusters": 337
+  "articles": 544,
+  "clusters": 362
  },
  "languages": [
   "ar",
@@ -42,80 +42,168 @@
  ],
  "events": [
   {
-   "id": "7c7fc5668599",
+   "id": "b57b2eecf0c0",
    "rank": 1,
-   "score": 13.524,
+   "score": 12.112,
    "category": "politika",
-   "title": "Gadi Eisenkot Moves to Form New Israeli Government to Oust Netanyahu",
-   "summary": "Gadi Eisenkot, a rival to Benjamin Netanyahu, announced steps toward forming a new Israeli governing coalition. He told President Isaac Herzog he is ready to form a government, which must be approved by the Israeli parliament. Eisenkot's coalition is currently short of the 61 seats needed for a majority.",
-   "whyItMatters": "The formation of a new government could lead to the end of Benjamin Netanyahu's tenure as prime minister.",
-   "location": "Israel",
-   "sourceCount": 13,
+   "title": "Far-right politician elected premier of German state for first time since WWII",
+   "summary": "Ulrich Siegmund, a 36-year-old candidate from the far-right Alternative for Germany (AfD), was elected premier of Saxony-Anhalt, a small eastern German state. The AfD secured nearly 44% of the vote in the September state election, and Siegmund won the vote in the parliament on Tuesday.",
+   "whyItMatters": "This victory marks the first time a far-right party has taken power in Germany since World War II.",
+   "location": "Germany",
+   "sourceCount": 17,
    "regions": [
     "europe",
-    "americas",
     "asia",
-    "mideast",
-    "africa"
+    "americas",
+    "mideast"
    ],
-   "firstSeen": "2026-12-06T15:05:08Z",
-   "lastSeen": "2026-12-07T12:48:42Z",
+   "firstSeen": "2026-12-07T15:38:13Z",
+   "lastSeen": "2026-12-08T14:13:10Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "The New York Times",
-     "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-     "publishedAt": "2026-12-06T15:05:08Z"
+     "title": "Who is Ulrich Siegmund?",
+     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+     "publishedAt": "2026-12-08T08:29:38Z"
     },
     {
-     "source": "BBC News",
-     "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-06T22:51:59Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-     "publishedAt": "2026-12-06T23:04:10Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Israel’s Eisenkot says he has votes to oust Netanyahu and form government",
-     "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
-     "publishedAt": "2026-12-06T23:32:14Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-     "publishedAt": "2026-12-06T23:34:57Z"
+     "source": "South China Morning Post",
+     "title": "Germany elects first far-right state premier since World War II in AfD coup",
+     "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
+     "publishedAt": "2026-12-08T10:50:15Z"
     },
     {
      "source": "France 24",
-     "title": "Mideast live: Israel’s Eisenkot seeks to consolidate coalition after announcing minority govt",
-     "url": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt",
-     "publishedAt": "2026-12-07T09:34:43Z"
+     "title": "Who is Ulrich Siegmund, the man at the forefront of Germany's far-right surge",
+     "url": "https://www.france24.com/en/video/20261208-who-is-ulrich-siegmund-the-man-at-the-forefront-of-germany-s-far-right-surge",
+     "publishedAt": "2026-12-08T10:54:55Z"
     },
     {
      "source": "Al Jazeera",
-     "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
-     "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-     "publishedAt": "2026-12-07T10:19:08Z"
+     "title": "AfD loses first vote to put far-right party in control of German state",
+     "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
+     "publishedAt": "2026-12-08T11:00:24Z"
     },
     {
      "source": "France 24",
-     "title": "Eisenkot 'facing severe headwinds' as he forms new government",
-     "url": "https://www.france24.com/en/video/20261207-eisenkot-facing-severe-headwinds-as-he-forms-new-government",
-     "publishedAt": "2026-12-07T10:20:01Z"
+     "title": "🔴 Germany’s Siegmund elected first far-right premier in eastern state since WWII",
+     "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+     "publishedAt": "2026-12-08T11:41:38Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Far-right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
+     "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+     "publishedAt": "2026-12-08T11:43:48Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Far-right politician elected as German state premier for first time since 1945",
+     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+     "publishedAt": "2026-12-08T11:58:56Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "In far-right breakthrough, Germany’s AfD wins control of a regional government",
+     "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/",
+     "publishedAt": "2026-12-08T12:48:04Z"
     },
     {
      "source": "France 24",
-     "title": "Eisenkot, the ex-military chief seeking to unite Israel and oust Netanyahu",
-     "url": "https://www.france24.com/en/video/20261207-eisenkot-the-ex-military-chief-seeking-to-unite-israel-and-oust-netanyahu",
-     "publishedAt": "2026-12-07T10:24:29Z"
+     "title": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
+     "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+     "publishedAt": "2026-12-08T13:09:57Z"
     },
+    {
+     "source": "The New York Times",
+     "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+     "publishedAt": "2026-12-08T13:30:01Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Far right takes power in German state for first time since World War Two",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-08T13:44:12Z"
+    },
+    {
+     "source": "France 24",
+     "title": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+     "url": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+     "publishedAt": "2026-12-08T13:45:30Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+     "publishedAt": "2026-12-08T14:00:12Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+     "publishedAt": "2026-12-08T14:11:42Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Far-right victory in German state for first time since second world war marks ‘profound turning point’, says Merz – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+     "publishedAt": "2026-12-08T14:13:10Z"
+    },
+    {
+     "source": "NPR",
+     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+     "publishedAt": "2026-12-07T15:38:13Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "AfD to lead Germany’s first far-right state government since World War II",
+     "url": "https://www.straitstimes.com/world/europe/germanys-far-right-afd-party-bids-to-win-power-in-saxony-anhalt",
+     "publishedAt": "2026-12-08T06:10:29Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
+     "url": "https://www.straitstimes.com/world/europe/what-to-know-about-the-alternative-for-germany-and-how-it-broke-the-firewall-against-the-far-right",
+     "publishedAt": "2026-12-08T12:27:00Z"
+    },
+    {
+     "source": "NPR",
+     "title": "A far-right party will lead a German state for the first time since the Nazi era",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+     "publishedAt": "2026-12-08T12:29:28Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "What plans does Germany's far-right AfD have for Saxony-Anhalt?",
+     "url": "https://www.straitstimes.com/world/europe/what-plans-does-germanys-far-right-afd-have-for-saxony-anhalt1",
+     "publishedAt": "2026-12-08T13:25:44Z"
+    }
+   ]
+  },
+  {
+   "id": "fd4c8a23af46",
+   "rank": 2,
+   "score": 12.082,
+   "category": "politika",
+   "title": "Gadi Eisenkot Strives to Form New Israeli Government to Replace Netanyahu",
+   "summary": "Gadi Eisenkot, a former military chief of staff, is attempting to form a new government in Israel to replace Prime Minister Benjamin Netanyahu. Eisenkot has stated he has secured enough support to form a governing coalition, though he admitted he did not know exactly who would be in it. Talks are ongoing, including with the ultra-Orthodox United Torah Judaism party regarding issues like military exemption.",
+   "whyItMatters": "Eisenkot's attempt to form a new government represents a historic gamble as the existing coalition faces a confidence vote in the Knesset.",
+   "location": "Israel",
+   "sourceCount": 11,
+   "regions": [
+    "americas",
+    "europe",
+    "mideast",
+    "africa",
+    "asia"
+   ],
+   "firstSeen": "2026-12-07T10:27:23Z",
+   "lastSeen": "2026-12-08T14:12:05Z",
+   "aiSummary": true,
+   "articles": [
     {
      "source": "The New York Times",
      "title": "5 Things to Know About Gadi Eisenkot",
@@ -123,496 +211,64 @@
      "publishedAt": "2026-12-07T11:28:14Z"
     },
     {
-     "source": "France 24",
-     "title": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
-     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu",
-     "publishedAt": "2026-12-07T11:28:42Z"
-    },
-    {
-     "source": "France 24",
-     "title": "What would an Eisenkot government mean for Israeli relations with US?",
-     "url": "https://www.france24.com/en/video/20261207-what-would-an-eisenkot-government-mean-for-israeli-relations-with-us",
-     "publishedAt": "2026-12-07T11:37:11Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "First Thing: Gadi Eisenkot set to be Israel’s PM after claiming he has formed coalition",
-     "url": "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim",
-     "publishedAt": "2026-12-07T11:52:13Z"
-    },
-    {
      "source": "The New York Times",
-     "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
-     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-     "publishedAt": "2026-12-07T11:57:37Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+     "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
      "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-     "publishedAt": "2026-12-07T12:31:20Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-07T12:48:42Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
-     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-says-he-can-unseat-netanyahu-after-down-to-wire-talks",
-     "publishedAt": "2026-12-06T20:25:57Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-     "publishedAt": "2026-12-06T20:46:57Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Israel's Gadi Eisenkot announces formation of government",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-     "publishedAt": "2026-12-06T22:49:07Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Israel's Eisenkot seeks to expand support after announcing new government",
-     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government",
-     "publishedAt": "2026-12-07T12:06:51Z"
-    }
-   ]
-  },
-  {
-   "id": "bdeb02c5a5d2",
-   "rank": 2,
-   "score": 8.385,
-   "category": "konflikt",
-   "title": "US Military Confirms F-16 Down Near Strait of Hormuz Due to 'Incorrect Targeting'",
-   "summary": "A US F-16 fighter jet went down near the Strait of Hormuz after being targeted by another American aircraft. US Central Command stated the downing occurred on Friday, and the pilot was rescued after ejectng. The US military is reportedly probing the incident.",
-   "whyItMatters": null,
-   "location": "Strait of Hormuz",
-   "sourceCount": 8,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-06T17:32:36Z",
-   "lastSeen": "2026-12-07T13:19:27Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Guardian",
-     "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-     "publishedAt": "2026-12-06T23:12:36Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "US admits F-16 shot down by ‘friendly fire’",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
-     "publishedAt": "2026-12-07T06:14:58Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-07T10:49:32Z"
+     "publishedAt": "2026-12-07T16:01:51Z"
     },
     {
      "source": "The Guardian",
-     "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-     "publishedAt": "2026-12-07T13:19:27Z"
+     "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+     "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+     "publishedAt": "2026-12-07T16:17:37Z"
     },
     {
-     "source": "The Straits Times",
-     "title": "F-16 crashed in the Mid-East after ‘incorrect targeting’ by another US aircraft, military says",
-     "url": "https://www.straitstimes.com/world/united-states/us-military-says-f-16-went-down-in-the-mid-east-after-incorrect-targeting-by-another-us-aircraft",
-     "publishedAt": "2026-12-06T21:37:50Z"
+     "source": "The Guardian",
+     "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+     "publishedAt": "2026-12-07T17:50:13Z"
     },
-    {
-     "source": "The Straits Times",
-     "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-     "url": "https://www.straitstimes.com/world/middle-east/another-american-aircraft-brought-down-us-f-16-jet-near-strait-of-hormuz-us-military-says",
-     "publishedAt": "2026-12-06T21:41:32Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "U.S. military probes friendly fire in jet downed near Iran, media reports say",
-     "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
-     "publishedAt": "2026-12-06T17:32:36Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "F-16 went down after 'incorrect targeting' by another US aircraft",
-     "url": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
-     "publishedAt": "2026-12-06T20:47:00Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
-     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
-     "publishedAt": "2026-12-07T02:52:25Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
-     "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
-     "publishedAt": "2026-12-07T03:24:52Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
-     "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
-     "publishedAt": "2026-12-07T04:38:25Z"
-    }
-   ]
-  },
-  {
-   "id": "43e43d40d4e5",
-   "rank": 3,
-   "score": 8.077,
-   "category": "politika",
-   "title": "Adama Barrow Wins Third Term in Gambian Presidential Election",
-   "summary": "Gambian President Adama Barrow has won a third term in the country's presidential election. He narrowly defeated his main rival, Ousainu Darboe. Barrow had previously pledged to serve as a transitional leader.",
-   "whyItMatters": "The election was held amid concerns over rising prices and a lack of jobs that have fueled irregular migration to Europe.",
-   "location": "Gambia",
-   "sourceCount": 7,
-   "regions": [
-    "europe",
-    "americas",
-    "mideast",
-    "africa"
-   ],
-   "firstSeen": "2026-12-06T18:53:33Z",
-   "lastSeen": "2026-12-07T09:50:49Z",
-   "aiSummary": true,
-   "articles": [
     {
      "source": "BBC News",
-     "title": "Gambian president wins third term in tight election",
-     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-06T18:53:33Z"
+     "title": "Israel is on the verge of a new government. What next?",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T19:41:02Z"
     },
     {
      "source": "The New York Times",
-     "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-     "publishedAt": "2026-12-06T21:15:58Z"
+     "title": "A New Israeli Government?",
+     "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+     "publishedAt": "2026-12-08T05:43:52Z"
     },
     {
      "source": "Al Jazeera",
-     "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
-     "publishedAt": "2026-12-07T07:09:40Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "President Adama Barrow secures controversial third term in Gambia’s election",
-     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623",
-     "publishedAt": "2026-12-07T04:58:13Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Gambia's Adama Barrow wins third term as president",
-     "url": "https://www.rfi.fr/en/africa/20261207-gambia-s-adama-barrow-wins-third-term-as-president",
-     "publishedAt": "2026-12-07T06:35:24Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Gambia's Adama Barrow clinches third presidential term",
-     "url": "http://www.africanews.com/2026/12/07/gambias-adama-barrow-clinches-third-presidential-term/",
-     "publishedAt": "2026-12-07T08:38:52Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
-     "url": "https://www.euronews.com/video/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul",
-     "publishedAt": "2026-12-07T08:59:33Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
-     "url": "http://www.africanews.com/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul/",
-     "publishedAt": "2026-12-07T08:59:42Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Gambians await vote results as incumbent Barrow seeks third term",
-     "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
-     "publishedAt": "2026-12-07T09:50:49Z"
-    }
-   ]
-  },
-  {
-   "id": "d05b101e34e5",
-   "rank": 4,
-   "score": 7.392,
-   "category": "konflikt",
-   "title": "Israel claims strike killed senior Hamas military leader in Gaza",
-   "summary": "Israel stated that an overnight strike in Gaza killed a commander of Hamas's military wing, identified as Nafez Sbaih or Nafez Sabih. Israeli leaders reported this was the fifth head of Hamas's military wing killed since the war began. Al Jazeera reported that the strike killed at least two Palestinians, with Gaza Civil Defence recovering two bodies.",
-   "whyItMatters": "The strike occurred as the Trump administration's Board of Peace attempted to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-   "location": "Gaza",
-   "sourceCount": 6,
-   "regions": [
-    "americas",
-    "europe",
-    "mideast",
-    "asia"
-   ],
-   "firstSeen": "2026-12-06T07:39:22Z",
-   "lastSeen": "2026-12-07T10:02:39Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Washington Post",
-     "title": "Israel says it killed senior Hamas leader in Gaza strike",
-     "url": "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
-     "publishedAt": "2026-12-06T17:59:24Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Israeli air strike in Gaza kills at least two Palestinians",
-     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-     "publishedAt": "2026-12-07T10:02:39Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Israeli strike kills Hamas military chief in Gaza",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-     "publishedAt": "2026-12-06T14:55:35Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
-     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
-     "publishedAt": "2026-12-06T07:39:22Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Israel says killed Hamas military commander in Gaza",
-     "url": "https://www.rfi.fr/en/international/20261206-israel-says-killed-hamas-military-commander-in-gaza",
-     "publishedAt": "2026-12-06T08:47:13Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
-     "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
-     "publishedAt": "2026-12-06T13:06:05Z"
-    }
-   ]
-  },
-  {
-   "id": "ea94483305d0",
-   "rank": 5,
-   "score": 5.348,
-   "category": "pravo",
-   "title": "French Media Tycoon Vincent Bolloré Faces Trial on Togo Corruption Charges",
-   "summary": "French media tycoon Vincent Bolloré is scheduled to stand trial in Paris on Monday. He faces charges related to allegedly corrupting Togo's president between 2009 and 2011 in exchange for lucrative port contracts. An unidentified man slapped Bolloré as he entered the court.",
-   "whyItMatters": null,
-   "location": "France",
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "asia",
-    "africa"
-   ],
-   "firstSeen": "2026-12-07T05:39:47Z",
-   "lastSeen": "2026-12-07T12:53:24Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "French media tycoon Bolloré slapped as he enters court for Togo bribery trial",
-     "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
-     "publishedAt": "2026-12-07T07:55:37Z"
+     "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+     "publishedAt": "2026-12-08T10:35:51Z"
     },
     {
      "source": "France 24",
-     "title": "French billionaire media tycoon Bolloré stands trial on corruption charges",
-     "url": "https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges",
-     "publishedAt": "2026-12-07T11:46:23Z"
+     "title": "Military exemption remains divise issue as Israel's Eisenkot strives to keep coalition together",
+     "url": "https://www.france24.com/en/video/20261208-military-exemption-remains-divise-issue-as-israel-s-eisenkot-strives-to-keep-coalition-together",
+     "publishedAt": "2026-12-08T11:03:19Z"
     },
     {
-     "source": "South China Morning Post",
-     "title": "Man slaps French billionaire Vincent Bollore as he enters court for trial",
-     "url": "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial",
-     "publishedAt": "2026-12-07T12:53:24Z"
+     "source": "The New York Times",
+     "title": "Why Israel’s Emerging Government Appears Fragile",
+     "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+     "publishedAt": "2026-12-08T13:41:17Z"
     },
     {
-     "source": "The Straits Times",
-     "title": "French billionaire Vincent Bollore stands trial on corruption charges",
-     "url": "https://www.straitstimes.com/world/europe/french-billionaire-vincent-bollore-stands-trial-on-corruption-charges",
-     "publishedAt": "2026-12-07T06:05:31Z"
+     "source": "The New York Times",
+     "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+     "publishedAt": "2026-12-08T14:09:41Z"
     },
     {
-     "source": "RFI",
-     "title": "French businessman Bolloré on trial over alleged bribery of Togo president",
-     "url": "https://www.rfi.fr/en/france/20261207-french-businessman-bollor%C3%A9-on-trial-over-alleged-bribery-of-togo-president",
-     "publishedAt": "2026-12-07T05:39:47Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "French tycoon Bolloré to stand trial over alleged Togo port deal corruption",
-     "url": "http://www.africanews.com/2026/12/07/french-tycoon-bollore-to-stand-trial-over-alleged-togo-port-deal-corruption/",
-     "publishedAt": "2026-12-07T09:01:03Z"
-    }
-   ]
-  },
-  {
-   "id": "f57ec8deec84",
-   "rank": 6,
-   "score": 5.348,
-   "category": "pravo",
-   "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case",
-   "summary": "HAMBURG, Germany, Dec 7 - A German-Iranian man known as \\\"White Tiger\\\" was sentenced to 9-1/2 years in jail on Monday, a first-of-its-kind verdict testing whether German law can hold someone acting online responsible for the death of a teenager thousands of miles away.",
-   "whyItMatters": null,
-   "location": null,
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "asia",
-    "americas"
-   ],
-   "firstSeen": "2026-12-07T08:52:57Z",
-   "lastSeen": "2026-12-07T11:56:00Z",
-   "aiSummary": false,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-     "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-07T11:52:38Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Germany jails man for murder in ‘white tiger’ online sadism case",
-     "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case",
-     "publishedAt": "2026-12-07T11:53:19Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case",
-     "url": "https://www.straitstimes.com/world/europe/german-court-to-rule-in-white-tiger-online-murder-case",
-     "publishedAt": "2026-12-07T08:52:57Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case",
-     "url": "https://www.thehindu.com/news/international/german-court-gives-9-12-year-sentence-in-white-tiger-online-murder-case/article71786709.ece",
-     "publishedAt": "2026-12-07T11:38:01Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Court sentences a German-Iranian man to 9-1/2 years in cybergrooming case",
-     "url": "https://abcnews.com/International/wireStory/court-sentences-german-iranian-man-9-12-years-138717540",
-     "publishedAt": "2026-12-07T11:52:07Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Key member of sadistic online network sentenced for murder and other charges in cyber grooming case",
-     "url": "https://news.sky.com/story/key-member-of-sadistic-online-network-sentenced-for-murder-and-other-charges-in-cyber-grooming-case-13621047",
-     "publishedAt": "2026-12-07T11:56:00Z"
-    }
-   ]
-  },
-  {
-   "id": "79104a554907",
-   "rank": 7,
-   "score": 5.023,
-   "category": "politika",
-   "title": "Le Pen meets Meloni in Rome amid European political maneuvering",
-   "summary": "French presidential hopeful Marine Le Pen met with Italian Prime Minister Giorgia Meloni in Rome. Le Pen, who leads opinion polls ahead of the French presidential vote in April, called for an alliance between France, Italy, and Spain to reform the European Union.",
-   "whyItMatters": "The meeting occurs as emboldened conservative and far-right parties look to build influence and explore possible alliances ahead of elections that could reshape Europe's political balance.",
-   "location": "Italy",
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "asia",
-    "americas"
-   ],
-   "firstSeen": "2026-12-06T17:09:55Z",
-   "lastSeen": "2026-12-07T11:55:20Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-06T17:18:09Z"
-    },
-    {
-     "source": "France 24",
-     "title": "French presidential elections: Is Le Pen's lead slipping?",
-     "url": "https://www.france24.com/en/video/20261207-french-presidential-elections-is-le-pen-s-lead-slipping",
-     "publishedAt": "2026-12-07T10:30:55Z"
-    },
-    {
-     "source": "France 24",
-     "title": "'The Republic is us': French presidential hopeful Glucksmann looks to build momentum",
-     "url": "https://www.france24.com/en/video/20261207-the-republic-is-us-french-presidential-hopeful-glucksmann-looks-to-build-momentum",
-     "publishedAt": "2026-12-07T10:40:31Z"
-    },
-    {
-     "source": "France 24",
-     "title": "France's Mélenchon urges young voters to 'emotionally blackmail' grandparents for votes",
-     "url": "https://www.france24.com/en/tv-shows/press-review/20261207-france-s-m%C3%A9lenchon-urges-young-voters-to-emotionally-blackmail-grandparents-for-votes",
-     "publishedAt": "2026-12-07T11:16:40Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "France's Le Pen says a 'bad' 2027 budget is better than no budget",
-     "url": "https://www.straitstimes.com/world/europe/frances-le-pen-says-a-bad-2027-budget-is-better-than-no-budget",
-     "publishedAt": "2026-12-07T11:55:20Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
-     "url": "https://abcnews.com/International/wireStory/le-pen-meets-meloni-rome-europes-conservatives-weigh-138703927",
-     "publishedAt": "2026-12-06T17:09:55Z"
-    },
-    {
-     "source": "RFI",
-     "title": "France's Le Pen calls for alliance with Italy, Spain to reform EU",
-     "url": "https://www.rfi.fr/en/france/20261207-france-s-le-pen-calls-for-alliance-with-italy-spain-to-reform-eu",
-     "publishedAt": "2026-12-07T10:29:56Z"
-    }
-   ]
-  },
-  {
-   "id": "5a4b8ba70791",
-   "rank": 8,
-   "score": 4.62,
-   "category": "politika",
-   "title": "US Senate Leader Chuck Schumer Announces He Will Not Seek Re-election in 2028",
-   "summary": "Democratic Senate leader Chuck Schumer announced on Sunday that he will not seek re-election in 2028. Schumer, who first won office in 1974, stated that he will use the remaining time to push the party's economic initiatives. He will cap his career in Congress with the next two years as Senate majority leader.",
-   "whyItMatters": null,
-   "location": "United States",
-   "sourceCount": 4,
-   "regions": [
-    "europe",
-    "americas",
-    "asia"
-   ],
-   "firstSeen": "2026-12-06T18:02:44Z",
-   "lastSeen": "2026-12-07T12:09:08Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-06T18:02:44Z"
-    },
-    {
-     "source": "France 24",
-     "title": "US Senate Democratic leader Chuck Schumer to step down in 2028",
-     "url": "https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028",
-     "publishedAt": "2026-12-07T10:47:05Z"
+     "source": "The New York Times",
+     "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+     "publishedAt": "2026-12-08T14:12:05Z"
     },
     {
      "source": "NPR",
@@ -621,112 +277,576 @@
      "publishedAt": "2026-12-07T12:09:08Z"
     },
     {
+     "source": "Euronews",
+     "title": "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
+     "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+     "publishedAt": "2026-12-07T10:27:23Z"
+    },
+    {
      "source": "The Hindu",
-     "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
-     "url": "https://www.thehindu.com/news/international/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article71785687.ece",
-     "publishedAt": "2026-12-07T05:01:05Z"
+     "title": "Gadi Eisenkot: What to know about Yashar party leader set to be Israel’s next Prime Minister",
+     "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+     "publishedAt": "2026-12-07T11:08:10Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Israel's Eisenkot ready to present minority government, seek to broaden it",
+     "url": "http://www.africanews.com/2026/12/07/israels-eisenkot-ready-to-present-minority-government-seek-to-broaden-it/",
+     "publishedAt": "2026-12-07T11:09:49Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Israelis react as Eisenkot forms new government to replace Netanyahu",
+     "url": "https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu",
+     "publishedAt": "2026-12-07T14:53:03Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "What would an Israel under Gadi Eisenkot look like?",
+     "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-what-to-know-possible-netanyahu-successor/",
+     "publishedAt": "2026-12-07T17:37:00Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "Former Israeli army chief Eisenkot says his unexpected coalition can oust Netanyahu",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-07/former-israeli-army-chief-gadi-eisenkot-says-his-coalition-may-have-votes-to-oust-netanyahu",
+     "publishedAt": "2026-12-07T22:58:26Z"
     }
    ]
   },
   {
-   "id": "0bc84c2f2fe9",
-   "rank": 9,
-   "score": 4.34,
+   "id": "ccbc6ba2631c",
+   "rank": 3,
+   "score": 9.235,
+   "category": "politika",
+   "title": "Trump Threatens Troop Withdrawals and Ukraine Aid Cuts Over US Shutdown",
+   "summary": "Donald Trump has threatened to withdraw US troops from Asia, Europe, and Africa, and halt aid to Ukraine if the US government shuts down. The threats were made ahead of a deadline for lawmakers to approve a spending measure.",
+   "whyItMatters": "The move is intended to pressure Democrats and Republicans to reach an agreement on a budget.",
+   "location": "United States",
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "americas",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-07T19:55:00Z",
+   "lastSeen": "2026-12-08T14:23:21Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+     "publishedAt": "2026-12-08T11:38:49Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-08T12:18:11Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
+     "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
+     "publishedAt": "2026-12-08T12:34:12Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
+     "url": "https://www.straitstimes.com/world/united-states/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+     "publishedAt": "2026-12-07T23:00:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout",
+     "url": "https://www.straitstimes.com/world/europe/zelenskiy-to-visit-finland-for-summit-on-ukraines-civilian-defence",
+     "publishedAt": "2026-12-08T04:12:55Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+     "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+     "publishedAt": "2026-12-07T20:39:01Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+     "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+     "publishedAt": "2026-12-08T08:40:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Hegseth prepared to halt Ukraine support if government shuts down",
+     "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+     "publishedAt": "2026-12-08T14:23:21Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+     "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+     "publishedAt": "2026-12-08T13:12:17Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+     "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+     "publishedAt": "2026-12-07T19:55:00Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
+     "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
+     "publishedAt": "2026-12-07T23:49:00Z"
+    }
+   ]
+  },
+  {
+   "id": "7e468dc99686",
+   "rank": 4,
+   "score": 9.151,
+   "category": "pravo",
+   "title": "Belgian Convicted Murderer Escapes Prison Disguised as Daughter",
+   "summary": "Jessica Lancini, who was serving 30 years in a prison near Brussels for the murder of her ex-husband in 2019, escaped by swapping clothes with her teenage daughter during a private visit. Authorities stated she escaped from the facility just outside Brussels.",
+   "whyItMatters": "A lawyer for the fugitive has called on her to surrender.",
+   "location": "Belgium",
+   "sourceCount": 9,
+   "regions": [
+    "americas",
+    "europe",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-07T14:23:00Z",
+   "lastSeen": "2026-12-08T13:23:37Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Belgian murderer swaps clothes with daughter to escape prison",
+     "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T17:08:23Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+     "publishedAt": "2026-12-07T21:10:21Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Belgian prison break: How did a murderer escape dressed as her daughter?",
+     "url": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss",
+     "publishedAt": "2026-12-08T13:23:37Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Lawyer urges Belgian fugitive to surrender after she escaped jail in daughter's clothes",
+     "url": "https://www.straitstimes.com/world/europe/lawyer-urges-belgian-fugitive-to-surrender-after-she-escaped-jail-in-daughters-clothes",
+     "publishedAt": "2026-12-08T11:48:35Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Convicted murderer swaps places with daughter to escape Belgian prison",
+     "url": "https://abcnews.com/International/wireStory/convicted-murderer-swaps-places-daughter-escape-belgian-prison-138720851",
+     "publishedAt": "2026-12-07T14:23:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Murderer escapes prison by swapping clothes with her daughter",
+     "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
+     "publishedAt": "2026-12-07T19:17:28Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Murderer escapes after swapping clothes with daughter",
+     "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+     "publishedAt": "2026-12-08T00:42:00Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
+     "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
+     "publishedAt": "2026-12-08T02:53:54Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Lawyer urges Belgian woman who escaped jail after swapping places with daughter to surrender",
+     "url": "https://timesofindia.indiatimes.com/world/europe/common-sense-decision-lawyer-urges-belgian-woman-who-escaped-prison-after-swapping-places-with-daughter-to-surrender/articleshow/136559979.cms",
+     "publishedAt": "2026-12-08T12:12:42Z"
+    }
+   ]
+  },
+  {
+   "id": "b3445f07d4d3",
+   "rank": 5,
+   "score": 6.366,
    "category": "spolecnost",
-   "title": "Tesla and SpaceX End Merger Talks",
-   "summary": "Elon Musk's Tesla and SpaceX have abandoned discussions regarding a potential mega-merger. The companies stated that they were unable to reach an agreement, with valuation cited as a sticking point.",
-   "whyItMatters": null,
+   "title": "Three Teenagers Charged After Chinese Chef Dies in New York Subway Attack",
+   "summary": "Chinese chef Liang Jie Cai, also known as Jacky, died after being severely beaten on a New York City subway platform. Three teenagers have been charged in connection with the fatal assault, with one suspect being 12 years old at the time of the attack. The incident has prompted protests across the US and calls from China for severe punishment of the attackers.",
+   "whyItMatters": "The death has sparked protests and led to demands from China for action against the violence.",
+   "location": "United States",
+   "sourceCount": 8,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-07T13:30:18Z",
+   "lastSeen": "2026-12-08T13:50:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "What we know about New York subway killing of chef Liang Jie Cai",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T20:04:54Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Mother of murdered New York chef Jacky Liang Jiecai has not been told about his death",
+     "url": "https://www.scmp.com/news/china/article/3377277/murdered-new-york-chefs-mother-has-not-been-told-about-his-death",
+     "publishedAt": "2026-12-08T12:30:12Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+     "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-08T12:34:08Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Was it because he was Chinese? New York subway murder heightens concerns about hate crime",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime",
+     "publishedAt": "2026-12-08T12:49:51Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "New York City teens charged with murder of Chinese chef on subway, China protests killing",
+     "url": "https://www.straitstimes.com/world/united-states/new-york-city-teens-charged-with-murder-on-subway-china-protests-killing",
+     "publishedAt": "2026-12-07T23:41:53Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "A fatal New York subway beating sparks a protest from China",
+     "url": "https://abcnews.com/International/wireStory/fatal-new-york-subway-beating-sparks-protest-china-138717437",
+     "publishedAt": "2026-12-07T13:30:18Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
+     "url": "https://www.euronews.com/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack",
+     "publishedAt": "2026-12-07T13:48:04Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Teen charged with murder as killing of chef sparks outrage",
+     "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
+     "publishedAt": "2026-12-07T21:57:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "A 17-year-old indicted on murder charges over Chinese chef’s death by assault in NYC subway",
+     "url": "https://www.thehindu.com/news/international/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/article71789600.ece",
+     "publishedAt": "2026-12-08T01:34:21Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
+     "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
+     "publishedAt": "2026-12-08T01:36:51Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
+     "url": "https://www.euronews.com/video/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant",
+     "publishedAt": "2026-12-08T08:02:18Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
+     "url": "http://www.africanews.com/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant/",
+     "publishedAt": "2026-12-08T08:02:25Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Who is Mary Ann Gay? Her 15-year-old daughter Lyanna Jackson is an accused in a fatal NYC subway attack on chef Jackey Liang",
+     "url": "https://timesofindia.indiatimes.com/world/us/who-is-mary-ann-gay-her-15-year-old-daughter-lyanna-jackson-is-an-accused-in-a-fatal-nyc-subway-attack-on-chef-jackey-liang-she-defends-daughter-demands-apology-from-nypd/articleshow/136563540.cms",
+     "publishedAt": "2026-12-08T13:50:00Z"
+    }
+   ]
+  },
+  {
+   "id": "2de9f5b454aa",
+   "rank": 6,
+   "score": 5.505,
+   "category": "politika",
+   "title": "Alexandria Ocasio-Cortez announces run for US Senate in 2028",
+   "summary": "Democratic Congresswoman Alexandria Ocasio-Cortez has announced her intention to run for the United States Senate in 2028. She stated that she plans to run to succeed Senate Minority Leader Chuck Schumer upon his retirement.",
+   "whyItMatters": "The announcement addresses speculation regarding a potential presidential run for Ocasio-Cortez.",
+   "location": "United States",
+   "sourceCount": 6,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-08T13:40:31Z",
+   "lastSeen": "2026-12-08T14:13:31Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Alexandria Ocasio-Cortez announces run for US Senate in 2028",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
+     "publishedAt": "2026-12-08T13:48:05Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-08T14:10:15Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate seat in 2028 – US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+     "publishedAt": "2026-12-08T14:13:31Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Progressive Alexandria Ocasio-Cortez launches bid to succeed Schumer in US Senate",
+     "url": "https://www.straitstimes.com/world/united-states/progressive-alexandria-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate",
+     "publishedAt": "2026-12-08T14:09:33Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Ocasio-Cortez says she will run for U.S. Senate in 2028",
+     "url": "https://www.thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece",
+     "publishedAt": "2026-12-08T13:40:31Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "Alexandria Ocasio-Cortez says she will run for Senate in 2028 to replace Schumer",
+     "url": "https://www.latimes.com/politics/story/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-senate-in-2028-to-replace-schumer",
+     "publishedAt": "2026-12-08T13:47:09Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in NY",
+     "url": "https://timesofindia.indiatimes.com/world/us/us-rep-alexandria-ocasio-cortez-announces-2028-senate-bid-to-succeed-chuck-schumer-in-new-york/articleshow/136563664.cms",
+     "publishedAt": "2026-12-08T13:52:01Z"
+    }
+   ]
+  },
+  {
+   "id": "f180a5e39a49",
+   "rank": 7,
+   "score": 5.488,
+   "category": "veda",
+   "title": "NASA releases first images from Nancy Grace Roman Space Telescope",
+   "summary": "NASA has published the first images captured by its Nancy Grace Roman Space Telescope. The telescope released seven images that show the vastness and beauty of the universe. These images include views of the Carina Nebula's cosmic cliffs and stars.",
+   "whyItMatters": "Scientists hope the telescope will usher in a new era of astronomy.",
    "location": null,
-   "sourceCount": 4,
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-07T21:11:52Z",
+   "lastSeen": "2026-12-08T12:46:34Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Nasa publishes first images of the Universe from new space telescope",
+     "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T21:42:06Z"
+    },
+    {
+     "source": "France 24",
+     "title": "'New era in astronomy': NASA's new Roman telescope opens its eyes, sees the big picture",
+     "url": "https://www.france24.com/en/video/20261208-new-era-in-astronomy-nasa-s-new-roman-telescope-opens-its-eyes-sees-the-big-picture",
+     "publishedAt": "2026-12-08T10:57:17Z"
+    },
+    {
+     "source": "France 24",
+     "title": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+     "url": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+     "publishedAt": "2026-12-08T11:54:40Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "NASA’s new telescope captures 300 million stars in an image",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
+     "publishedAt": "2026-12-08T12:46:34Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "NASA unveils Nancy Grace Roman Space Telescope’s ‘magical’ first images",
+     "url": "https://www.straitstimes.com/world/united-states/nasa-unveils-nancy-grace-roman-space-telescopes-magical-first-images",
+     "publishedAt": "2026-12-07T21:11:52Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Nancy Grace Roman telescope maps the sky; Hubble probes stars, Nasa needs both",
+     "url": "https://timesofindia.indiatimes.com/science/space/nancy-grace-roman-space-telescope-vs-hubble-nasa-says-each-roman-image-will-cover-at-least-100-times-more-sky-and-uncover-distant-planets-while-hubble-studies-exploding-stars-galaxy-formation-and-black-holes-here-is-why-astronomers-need-both/articleshow/136552876.cms",
+     "publishedAt": "2026-12-08T08:16:35Z"
+    }
+   ]
+  },
+  {
+   "id": "dfafdc80874b",
+   "rank": 8,
+   "score": 5.432,
+   "category": "konflikt",
+   "title": "Pakistan Conducted Overnight Airstrike in Afghanistan's Nimroz Province",
+   "summary": "Pakistan confirmed an overnight airstrike in Afghanistan's Nimroz province, resulting in the deaths of more than three dozen people. The attack targeted a site linked by Pakistan to a deadly assault on the Reko Diq mining project in southwest Pakistan. Afghan authorities reported that the Pakistani airstrikes struck a security post, killing three soldiers.",
+   "whyItMatters": "The strike occurred after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.",
+   "location": "Afghanistan",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-08T08:30:12Z",
+   "lastSeen": "2026-12-08T12:49:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+     "publishedAt": "2026-12-08T08:30:12Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Pakistan launches deadly strikes on Afghan border site after mine attack",
+     "url": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site",
+     "publishedAt": "2026-12-08T10:51:24Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Pakistan attacks Afghan site after terror attack on mine project",
+     "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-08T12:49:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
+     "url": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
+     "publishedAt": "2026-12-08T10:58:19Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Pakistan airstrike on Afghanistan security post kills 3, wounds 4",
+     "url": "https://www.thehindu.com/news/international/pakistan-airstrike-on-afghanistan-security-post-kills-3-wounds-4/article71791242.ece",
+     "publishedAt": "2026-12-08T12:41:19Z"
+    }
+   ]
+  },
+  {
+   "id": "da2839f52261",
+   "rank": 9,
+   "score": 5.264,
+   "category": "politika",
+   "title": "Trump Plans to Use TikTok Settlement Funds for Washington Arch",
+   "summary": "The White House stated that $300 million from a TikTok settlement would fund a proposed 76-meter triumphal arch in Washington. Vice-President JD Vance said the funds would benefit the American people, while a DOJ memo justified using the settlement funds for the enhancement of Washington.",
+   "whyItMatters": "The use of settlement funds for a presidential construction project has led to questions from experts and lawmakers.",
+   "location": "United States",
+   "sourceCount": 5,
    "regions": [
     "europe",
     "asia",
     "americas"
    ],
-   "firstSeen": "2026-12-07T02:20:00Z",
-   "lastSeen": "2026-12-07T13:04:24Z",
+   "firstSeen": "2026-12-07T20:59:09Z",
+   "lastSeen": "2026-12-08T11:57:52Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "The Guardian",
-     "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-     "publishedAt": "2026-12-07T12:43:41Z"
+     "source": "BBC News",
+     "title": "White House uses $300m in settlement funds for Trump's DC projects",
+     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-07T20:59:09Z"
     },
     {
-     "source": "BBC News",
-     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-07T13:04:24Z"
+     "source": "The Straits Times",
+     "title": "Trump DOJ memo justifies using TikTok settlement funds to pay for triumphal arch",
+     "url": "https://www.straitstimes.com/world/united-states/trump-doj-memo-justifies-using-tiktok-settlement-funds-to-pay-for-triumphal-arch",
+     "publishedAt": "2026-12-08T02:05:00Z"
+    },
+    {
+     "source": "NPR",
+     "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+     "publishedAt": "2026-12-08T11:57:52Z"
     },
     {
      "source": "The Hindu",
-     "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
-     "url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
-     "publishedAt": "2026-12-07T12:49:30Z"
+     "title": "Trump plans to use money from TikTok settlement to fund giant arch",
+     "url": "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece",
+     "publishedAt": "2026-12-08T02:03:49Z"
     },
     {
-     "source": "CNBC",
-     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-     "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-     "publishedAt": "2026-12-07T02:20:00Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-     "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-     "publishedAt": "2026-12-07T12:58:50Z"
+     "source": "Euronews",
+     "title": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington",
+     "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+     "publishedAt": "2026-12-08T04:40:52Z"
     }
    ]
   },
   {
-   "id": "649f9eab3193",
+   "id": "3ae8f537b701",
    "rank": 10,
-   "score": 4.321,
-   "category": "konflikt",
-   "title": "Houthi Attack Hits Skyscraper and Power Plant in Saudi Arabia",
-   "summary": "Yemen's Houthi rebels struck a skyscraper in Riyadh and a power plant on Saudi Arabia's Farasan Island on Sunday. The attacks, which are part of a series of recent strikes, have escalated tensions in the region.",
-   "whyItMatters": "The attacks are described as part of the latest front in the Iran war.",
-   "location": "Saudi Arabia",
+   "score": 5.163,
+   "category": "ekonomika",
+   "title": "Vietnam Unveils Plans for $919 Million Trump Tower in Hanoi",
+   "summary": "Vietnam has announced plans for an 86-story Trump Tower in Hanoi, a mixed-use project that includes 30 low-rise villas. The development, which costs over $900 million, is slated to begin construction in the third quarter of 2027 and finish in 2033.",
+   "whyItMatters": "The announcement comes as Vietnam seeks a trade deal with the U.S. amid discussions regarding potential U.S. tariffs on Vietnamese imports.",
+   "location": "Vietnam",
    "sourceCount": 5,
    "regions": [
     "americas",
     "europe",
     "asia"
    ],
-   "firstSeen": "2026-12-06T17:13:38Z",
-   "lastSeen": "2026-12-07T03:18:34Z",
+   "firstSeen": "2026-12-07T10:03:34Z",
+   "lastSeen": "2026-12-08T10:41:19Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "The New York Times",
-     "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-     "publishedAt": "2026-12-06T23:01:32Z"
+     "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+     "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+     "publishedAt": "2026-12-07T15:15:10Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Vietnam announces new 86-story Trump Tower in Hanoi",
+     "url": "https://www.washingtonpost.com/world/2026/12/07/vietnam-announces-new-86-story-trump-tower-hanoi/",
+     "publishedAt": "2026-12-07T19:20:00Z"
     },
     {
      "source": "The Guardian",
-     "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-     "publishedAt": "2026-12-07T01:05:11Z"
-    },
-    {
-     "source": "NPR",
-     "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-     "publishedAt": "2026-12-06T17:13:38Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
-     "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931",
-     "publishedAt": "2026-12-06T19:38:43Z"
+     "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+     "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+     "publishedAt": "2026-12-08T01:19:54Z"
     },
     {
      "source": "The Hindu",
-     "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
-     "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
-     "publishedAt": "2026-12-07T03:18:34Z"
+     "title": "Vietnam publishes $920 million ‘Trump Tower’ plans for Hanoi",
+     "url": "https://www.thehindu.com/news/international/vietnam-publishes-920-million-trump-tower-plans-for-hanoi/article71786462.ece",
+     "publishedAt": "2026-12-07T10:03:34Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Vietnam unveils plans for Trump Tower after new tariffs announced",
+     "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
+     "publishedAt": "2026-12-08T10:41:19Z"
     }
    ]
   }
