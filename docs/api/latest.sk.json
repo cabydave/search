@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-08",
- "overview": "Medzi globálne udalosti dnes patria politické zmeny v Nemecku a Izraeli spolu s medzinárodnými napätiami zahŕňajúcimi hrozby v oblasti americkej politiky. Iné významné správy sa týkajú smrteľného útoku v metróe v New Yorku, významných vesmírnych snímok od NASA a rozsiahlych plánov na rozvoj vo Vietname.",
+ "date": "2026-12-09",
+ "overview": "Medzi globálne udalosti dňa patria politické zmeny v Nemecku a pretrvávajúce napätie na Blízkom východe, do ktorého sú zapojené Irán, Saudská Arábia a Libanon. Prebiehajú aj medzinárodné právne kroky, pričom USA obvinili jednotlivcov z odklonu technológií a Spojené kráľovstvo podalo obvinenia proti britsko-iránskemu štátnikovi za údajnú špionáž.",
  "events": {
-  "b57b2eecf0c0": {
-   "title": "Krajne pravicový politik sa po prvýkrát od druhej svetovej vojny stal premiérom nemeckého spolkového štátu",
-   "summary": "Ulrich Siegmund, 36-ročný kandidát z krajne pravicovej Alternatívy pre Nemecko (AfD), bol zvolený premiérom Saska-Anhaltska, malého východonemeckého spolkového štátu. AfD získala v septembrových voľbách do spolkového štátu takmer 44 % hlasov a Siegmund v utorok vyhral hlasovanie v parlamente.",
-   "whyItMatters": "Toto víťazstvo predstavuje prvý prípad, keď sa v Nemecku od druhej svetovej vojny dostala k moci krajne pravicová strana.",
+  "c72b6ad7ad9b": {
+   "title": "Krajne pravicová strana AfD získava kontrolu nad vládou spolkovej krajiny Sasko-Anhaltsko",
+   "summary": "Alternatíva pre Nemecko (AfD), krajne pravicová strana, prevzala moc vo spolkovej krajine Sasko-Anhaltsko v Nemecku. Ulrich Siegmund z AfD sa stal premiérom po prekonaní odporu iných strán. Po víťazstve sa po celej Nemecku zhromaždili tisíce ľudí.",
+   "whyItMatters": "Voľba prvého extrémne pravicového štátneho premiéra Nemecka od druhej svetovej vojny má dôsledky mimo Nemecka.",
    "location": "Nemecko"
   },
-  "fd4c8a23af46": {
-   "title": "Gadi Eisenkot sa snaží vytvoriť novú izraelskú vládu, ktorá nahradí Netanjahua",
-   "summary": "Gadi Eisenkot, bývalý náčelník generálneho štábu ozbrojených síl, sa snaží v Izraeli vytvoriť novú vládu, ktorá by nahradila premiéra Benjamina Netanjahua. Eisenkot uviedol, že získal dostatočnú podporu na vytvorenie vládnej koalície, hoci priznal, že presne nevie, kto by do nej patril. Rozhovory prebiehajú, vrátane rokovaní s ultraortodoxnou stranou United Torah Judaism o otázkach, ako je vojenské oslobodenie.",
-   "whyItMatters": "Snaha Eisenkota vytvoriť novú vládu predstavuje historický hazard, keďže existujúca koalícia čelí hlasovaniu o dôvere v Knesete.",
+  "2d16fc7a4ba5": {
+   "title": "Írán ukladá jednodňové zatvorenie v čase nárastu chrípky a nedostatku paliva",
+   "summary": "Írán v utorok nařídil jednodňové zatvorenie vládnych úradov a podnikov. Toto opatrenie bolo prijaté s cieľom ušetriť palivo v dôsledku prudko rastúcich prípadov chrípky a problémov so zásobovaním energiou. Americkí predstavitelia uviedli, že americký ekonomický tlak dostal Teherán na pokraj.",
+   "whyItMatters": "Výpadok zdôrazňuje výzvy, ktorým čelí Irán v predvečer zimy v dôsledku nedostatku energie a dopadu vojny.",
+   "location": "Írán"
+  },
+  "f7d927d6e4df": {
+   "title": "Útok Húsíov poškodil výškovú budovu v Saudskej Arábii, 13 ľudí bolo zranených",
+   "summary": "Húsíjski rebeli zaútočili na Kingdom Tower v Rijáde v Saudskej Arábii, poškodili jeho fasádu a zranili 13 ľudí. Tento útok je súčasťou série húsíjskych útokov na saudske infraštruktúry. Húsíjska milícia uviedla, že útok bol odvetou za saudské útoky v Jemene.",
+   "whyItMatters": "Útok na významnú vežu opísali niektorí ako pokus poslať silný odkaz.",
+   "location": "Saudská Arábia"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot získa podporu ultraortodoxnej strany pred izraelským hlasovaním",
+   "summary": "Gadi Eisenkot, vodca opozície, dosiahol dohodu s ultrakonzervatívnou stranou o tom, že sa pridá k jeho koalícii. Tento vývoj prichádza v čase, keď sa Eisenkot pripravuje požiadať izraelský parlament, aby v štvrtok schválil jeho navrhovanú vládu, ktorá by potenciálne nahradila premiéra Benjamina Netanjahua.",
+   "whyItMatters": "Dohoda s ultrakonzervatívnou stranou sa považuje za odstránenie významnej prekážky v snaze Eisenkota stať sa premiérom.",
    "location": "Izrael"
   },
-  "ccbc6ba2631c": {
-   "title": "Trump hrozí stiahnutím vojsk a znížením pomoci Ukrajine v súvislosti so zatvorením vlády USA",
-   "summary": "Donald Trump vyhrozil, že stiahne americké jednotky z Ázie, Európy a Afriky a zastaví pomoc Ukrajine, ak sa americká vláda zatvorí. Tieto výhrazy boli urobené pred lehotou, ktorú majú zákonodarci na schválenie opatrenia o výdavkoch.",
-   "whyItMatters": "Tento krok má za cieľ vyviesť tlak na demokratov a republikánov, aby dosiahli dohodu o rozpočte.",
+  "2fab9e6d6ffc": {
+   "title": "Britský minister pre bezpečnosť tvrdí, že za kybernetickým útokom z júla na britskú spoločnosť pravdepodobne stojí Írán",
+   "summary": "Britská vláda uviedla, že je „veľmi pravdepodobné“, že za kybernetickým útokom, ktorý v júli zasiahol britskú spoločnosť, stojí Írán. Podľa správ bol tento incident súčasťou globálnej kampane zameranej na priemyselné zariadenia.",
+   "whyItMatters": "Minister obrany varoval, že národné štáty čoraz viac využívajú ofenzívne kybernetické operácie mimo konfliktu.",
+   "location": "Spojené kráľovstvo"
+  },
+  "1caa9fd82f0b": {
+   "title": "USA obvinili výkonného pracovníka z spiknutia s cieľom presmerovať čipy Nvidia do Číny",
+   "summary": "Ministerstvo spravodlivosti USA obvinilo troch jednotlivcov, vrátane čínskeho výkonného pracovníka, z spiknutia s cieľom nezákonne presmerovať do Číny počítačové servery s technológiou Nvidia. Jeden z výkonných pracovníkov je spojený so singapurskou firmou Megaspeed, ktorá je ústrednou súčasťou skandálu. Obvinenia boli oznámené v utorok.",
+   "whyItMatters": "Tento incident upútal pozornosť na to, ako Čína získala obmedzené čipy pre umelej inteligencie, ktoré sa považujú za kľúčový prvok v pretekoch v oblasti umelej inteligencie medzi USA a Čínou.",
    "location": "Spojené štáty"
   },
-  "7e468dc99686": {
-   "title": "Belgický odsúdený vrah unikne z väzenia preoblečený za dcéru",
-   "summary": "Jessica Lancini, ktorá v roku 2019 odpykávala 30 rokov väzenia vo väznici blízko Bruselu za vraždu svojho bývalého manžela, unikla tým, že si počas súkromnej návštevy vymenila oblečenie so svojou dospievajúcou dcérou. Úrady uviedli, že z ústavu tesne za Bruselom unikla.",
-   "whyItMatters": "Advokát uprchlice vyzval ju, aby sa vzdala.",
-   "location": "Belgicko"
+  "137d265b9990": {
+   "title": "Prívrženci Hizballáhu blokujú cesty v Bejrúte uprostred patového stavu vlády",
+   "summary": "Protesty prívržencov Hizballáhu zahŕňali uzatváranie ciest po celom Bejrúte, keďže politická patová situácia s libanonskou vládou pokračuje. Demonštrácie sa konali v súvislosti s rozhodnutím vlády postúpiť 13 osôb pred najvyšší súd pre podozrenie z pašovania výbušnín pre skupinu podporovanú Iránom. Počas protestov hádzali prívrženci Hizballáhu ohňostroje na bezpečnostné sily, ktoré reagovali výstrelmi slzného plynu s cieľom rozptýliť dav.",
+   "whyItMatters": "Pretrvávajúce napätie vyvoláva obavy z možnej širšej nestability v celej Libanone.",
+   "location": "Libanon"
   },
-  "b3445f07d4d3": {
-   "title": "Trojica teenagerov obvinená po smrti čínskeho kuchára pri útoku v newyorskom metrole",
-   "summary": "Čínsky šéfkuchár Liang Jie Cai, známy aj ako Jacky, zomrel po tom, čo bol ťažko zbitý na peróne newyorskej metra. V súvislosti so smrteľným útokom boli obvinení traja teenageri, pričom jeden podozrivý mal v čase útoku 12 rokov. Incident vyvolal protesty po celých USA a výzvy z Číny na prísne potrestanie útočníkov.",
-   "whyItMatters": "Smrť vyvolala protesty a viedla k požiadavkám Číny na konanie proti násiliu.",
-   "location": "Spojené štáty"
+  "7014af382fa5": {
+   "title": "Britsko-íranský muž obvinený zo špionáže v prospech Íránu medzi zamestnancami ministerstva zahraničných vecí",
+   "summary": "Britská polícia obvinila Siavasha Rastinifarda, britsko-iránskeho štátneho príslušníka, z trestného činu proti národnej bezpečnosti za údajné špionovanie zamestnancov ministerstva zahraničných vecí pre Irán. Minister zahraničných vecí po týchto obvineniach povolal íranského veľvyslanca. Rastinifard je údajne vykonával sledovanie zamestnancov.",
+   "whyItMatters": "Incident prehĺbil napätie medzi Spojeným kráľovstvom a Iránom.",
+   "location": "Spojené kráľovstvo"
   },
-  "2de9f5b454aa": {
-   "title": "Alexandria Ocasio-Cortez oznamuje kandidatúru do amerického Senátu v roku 2028",
-   "summary": "Demokratická kongresmanka Alexandria Ocasio-Cortez oznámila svoj zámer kandidovať do Senátu Spojených štátov v roku 2028. Uvedla, že plánuje kandidovať s cieľom nastať po Chuckovi Schumerovi ako vodcovi menšiny v Senáte po jeho odchode do dôchodku.",
-   "whyItMatters": "Oznámenie sa zaoberá špekuláciami týkajúcimi sa možnej prezidentskej kandidatúry Ocasio-Cortez.",
-   "location": "Spojené štáty"
+  "6d02ad379345": {
+   "title": "Severná Kórea vystrelila balistické rakety smerom k moru",
+   "summary": "Juhokórejské ozbrojené sily oznámili, že Severná Kórea v utorok vystrelila viacero balistických raket krátkeho doletu smerom k Východnému moru. Strely boli vypustené niekoľko dní potom, čo severokórejský vodca Kim Čong-un ukončil štátnu návštevu Číny.",
+   "whyItMatters": "Testy raket prebehli v kontexte regionálnej diplomacie, vrátane stretnutia Kim Čong-una a čínskeho prezidenta Si Ťin-pchinga.",
+   "location": "Východné more"
   },
-  "f180a5e39a49": {
-   "title": "NASA zverejňuje prvé snímky z vesmírneho teleskopu Nancy Grace Roman",
-   "summary": "NASA zverejnila prvé snímky, ktoré zachytil jej vesmírny teleskop Nancy Grace Roman. Teleskop zverejnil sedem snímok, ktoré ukazujú rozsiahlosť a krásu vesmíru. Tieto snímky zahŕňajú výhľady na kosmické útesy a hviezdy v mlhovine Carina.",
-   "whyItMatters": "Vedci dúfajú, že teleskop zaviedie novú éru astronómie.",
-   "location": null
-  },
-  "dfafdc80874b": {
-   "title": "Pakistán uskutočnil ceznocný letecký úder v afganskej provincii Nimroz",
-   "summary": "Pákistán potvrdil nočný letecký úder v afganskej provincii Nimroz, v dôsledku ktorého zahynulo viac ako tri desiatky ľudí. Útok bol namierený na lokalitu, ktorú Pákistán spája so smrteľným útokom na banský projekt Reko Diq v juhozápadnom Pákistane. Afganske úrady uviedli, že pákistánske letecké údery zasiahli bezpečnostnú základňu a zabilili troch vojakov.",
-   "whyItMatters": "Stávka nastala potom, čo Islámábád pripísal útok na banskú lokalitu v Balúčistane militantom so sídlom v Afganistane.",
-   "location": "Afganistan"
-  },
-  "da2839f52261": {
-   "title": "Trump plánuje použiť prostriedky z dohody o TikToku na Washingtonský oblúk",
-   "summary": "Bielý dom uviedol, že 300 miliónov dolárov z dohody s TikTokom bude financovať navrhovaný triumfálny oblúk vysoký 76 metrov vo Washingtone. Viceprezident JD Vance povedal, že prostriedky prinesú prospech americkému ľudu, zatiaľ čo memorandum Ministerstva spravodlivosti ospravedlnilo použitie prostriedkov z dohody na vylepšenie Washingtonu.",
-   "whyItMatters": "Využitie prostriedkov z rozpočtového určenia na prezidentský stavebný projekt vyvolalo otázky odborníkov a poslancov.",
-   "location": "Spojené štáty"
-  },
-  "3ae8f537b701": {
-   "title": "Vietnam predstavuje plány na Trump Tower v Hanoji za 919 miliónov dolárov",
-   "summary": "Vietnam oznámil plány na 86-poschodovú Trump Tower v Hanoji, projekt s viacúčelovým využitím, ktorý zahŕňa 30 nízkopodlažných vil. Stavba, ktorá stojí viac ako 900 miliónov dolárov, má začať v treťom štvrťroku 2027 a skončiť v roku 2033.",
-   "whyItMatters": "Toto oznámenie prichádza v čase, keď Vietnam usiluje o obchodnú dohodu s USA uprostred diskusií o možných amerických clách na vietnamský dovoz.",
-   "location": "Vietnam"
+  "55e8c40e6a6c": {
+   "title": "Britskí prokurátori obvinili Andrewa Tatea zo štyroch nových obvinení z sexuálnej činnosti",
+   "summary": "Britskí prokurátori obvinili influencera Andrewa Tatea zo štyroch nových bodov obvinenia za sexuálnu aktivitu zahŕňajúcu 15-ročnú dievčinu. Tieto obvinenia boli oznámené v stredu a pripájajú sa k 42 existujúcim bodom obvinenia vo Veľkej Británii, ktoré zahŕňajú znásilnenie a prostitúciu.",
+   "whyItMatters": null,
+   "location": "Spojené kráľovstvo"
   }
  }
 }

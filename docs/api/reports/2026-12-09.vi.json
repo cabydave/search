@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "vi",
+ "date": "2026-12-09",
+ "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm những chuyển biến chính trị tại Đức và căng thẳng đang tiếp diễn ở Trung Đông liên quan đến Iran, Ả Rập Xê Út và Lebanon. Các hành động pháp lý quốc tế cũng đang diễn ra, khi Mỹ truy tố các cá nhân về việc chuyển hướng công nghệ và Anh tiến hành truy tố một công dân Anh-Iran vì bị cáo buộc gián điệp.",
+ "events": {
+  "c72b6ad7ad9b": {
+   "title": "Đảng AfD cực hữu nắm quyền kiểm soát chính quyền bang Sachsen-Anhalt",
+   "summary": "Đảng Đường lối Thay thế cho nước Đức (AfD), một đảng cực hữu, đã nắm quyền tại bang Sachsen-Anhalt của Đức. Ulrich Siegmund thuộc AfD đã trở thành thủ hiến sau khi vượt qua sự phản đối từ các đảng khác. Hàng nghìn người đã tụ tập trên khắp nước Đức sau chiến thắng này.",
+   "whyItMatters": "Việc bầu ra thủ hiến bang cánh hữu cực đoan đầu tiên của Đức kể từ Thế chiến thứ hai có những hệ lụy vượt ra ngoài phạm vi Đức.",
+   "location": "Đức"
+  },
+  "2d16fc7a4ba5": {
+   "title": "Iran áp đặt lệnh đóng cửa một ngày giữa làn sóng cúm và tình trạng khan hiếm nhiên liệu",
+   "summary": "Iran đã ra lệnh đóng cửa các cơ quan chính phủ và doanh nghiệp trong một ngày vào thứ Tư. Biện pháp này được thực hiện nhằm tiết kiệm nhiên liệu do số ca nhiễm cúm tăng vọt và các vấn đề về nguồn cung năng lượng. Các quan chức Mỹ đã tuyên bố rằng áp lực kinh tế từ Mỹ đã đẩy Tehran đến bờ vực.",
+   "whyItMatters": "Việc đóng cửa làm nổi bật những thách thức mà Iran phải đối mặt trước mùa đông do thiếu hụt năng lượng và tác động của cuộc chiến.",
+   "location": "Iran"
+  },
+  "f7d927d6e4df": {
+   "title": "Cuộc tấn công của Houthi làm hư hại Tháp Vương quốc Ả Rập Xê Út, khiến 13 người bị thương",
+   "summary": "Lực lượng nổi dậy Houthi đã tấn công Tháp Kingdom ở Riyadh, Ả Rập Xê Út, làm hư hại mặt tiền tòa tháp và khiến 13 người bị thương. Cuộc tấn công này là một phần trong loạt vụ tấn công của Houthi nhằm vào cơ sở hạ tầng của Ả Rập Xê Út. Lực lượng dân quân Houthi tuyên bố cuộc tấn công là hành động trả đũa các cuộc tấn công của Ả Rập Xê Út tại Yemen.",
+   "whyItMatters": "Cuộc tấn công vào tháp biểu tượng đã được một số người mô tả là nỗ lực nhằm gửi đi một thông điệp mạnh mẽ.",
+   "location": "Ả Rập Xê Út"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot giành được sự ủng hộ của đảng Siêu Chính thống trước cuộc bỏ phiếu tại Israel",
+   "summary": "Gadi Eisenkot, một lãnh đạo phe đối lập, đã đạt thỏa thuận với một đảng cực hữu Do Thái để gia nhập liên minh của ông. Diễn biến này xảy ra trong lúc Eisenkot chuẩn bị yêu cầu quốc hội Israel phê chuẩn chính phủ do ông đề xuất vào thứ Năm, có khả năng thay thế Thủ tướng Benjamin Netanyahu.",
+   "whyItMatters": "Thỏa thuận với đảng cực đoan Chính thống được xem là đã gỡ bỏ một trở ngại lớn cho nỗ lực của Eisenkot nhằm trở thành thủ tướng.",
+   "location": "Israel"
+  },
+  "2fab9e6d6ffc": {
+   "title": "Bộ trưởng An ninh Anh cho biết Iran nhiều khả năng đứng sau vụ tấn công mạng hồi tháng 7 nhằm vào một công ty Anh",
+   "summary": "Chính phủ Anh tuyên bố rằng Iran \"rất có khả năng\" đứng sau một cuộc tấn công mạng đã ảnh hưởng đến một công ty Anh vào tháng 7. Theo báo cáo, sự việc này là một phần của chiến dịch toàn cầu nhắm vào các thiết bị công nghiệp.",
+   "whyItMatters": "Bộ trưởng An ninh cảnh báo rằng các quốc gia-dân tộc ngày càng sử dụng các hoạt động mạng tấn công bên ngoài bối cảnh xung đột.",
+   "location": "Vương quốc Anh"
+  },
+  "1caa9fd82f0b": {
+   "title": "Mỹ buộc tội một quan chức cấp cao âm mưu chuyển chip Nvidia sang Trung Quốc",
+   "summary": "Bộ Tư pháp Hoa Kỳ đã buộc tội ba cá nhân, trong đó có một giám đốc điều hành người Trung Quốc, về tội âm mưu chuyển trái phép các máy chủ máy tính sử dụng công nghệ của Nvidia sang Trung Quốc. Một giám đốc điều hành có liên hệ với công ty Singapore Megaspeed, đơn vị đóng vai trò trung tâm trong vụ bê bối. Các cáo buộc đã được công bố vào thứ Ba.",
+   "whyItMatters": "Vụ việc đã thu hút sự chú ý đến cách Trung Quốc có được các chip AI bị hạn chế, vốn được coi là yếu tố then chốt trong cuộc đua AI Mỹ - Trung.",
+   "location": "Hoa Kỳ"
+  },
+  "137d265b9990": {
+   "title": "Những người ủng hộ Hezbollah chặn đường ở Beirut trong bối cảnh đối đầu giữa chính phủ",
+   "summary": "Các cuộc biểu tình của những người ủng hộ Hezbollah đã khiến nhiều tuyến đường trên khắp Beirut bị phong tỏa, trong bối cảnh tình trạng đối đầu chính trị với chính phủ Lebanon vẫn tiếp diễn. Các cuộc biểu tình diễn ra sau quyết định của chính phủ đưa 13 cá nhân ra tòa án cấp cao vì bị nghi buôn lậu chất nổ cho nhóm được Iran hậu thuẫn này. Trong các cuộc biểu tình, những người ủng hộ Hezbollah đã ném pháo hoa vào lực lượng an ninh; lực lượng này đã đáp trả bằng cách bắn hơi cay để giải tán đám đông.",
+   "whyItMatters": "Những căng thẳng đang diễn ra làm dấy lên lo ngại về khả năng xảy ra bất ổn rộng hơn trên toàn Liban.",
+   "location": "Liban"
+  },
+  "7014af382fa5": {
+   "title": "Người Anh gốc Iran bị buộc tội do thám cho Iran trong đội ngũ Bộ Ngoại giao",
+   "summary": "Cảnh sát Anh đã buộc tội Siavash Rastinifard, công dân Anh-Iran, về tội xâm phạm an ninh quốc gia do bị cáo buộc do thám nhân viên Bộ Ngoại giao cho Iran. Bộ trưởng Ngoại giao đã triệu tập đại sứ Iran sau các cáo buộc này. Rastinifard bị cáo buộc đã tiến hành theo dõi nhân viên.",
+   "whyItMatters": "Sự việc đã làm gia tăng căng thẳng giữa Anh và Iran.",
+   "location": "Vương quốc Anh"
+  },
+  "6d02ad379345": {
+   "title": "Triều Tiên bắn tên lửa đạn đạo về phía biển",
+   "summary": "Quân đội Hàn Quốc đưa tin rằng Triều Tiên đã bắn nhiều tên lửa đạn đạo tầm ngắn về phía Biển Đông vào thứ Tư. Các vụ phóng diễn ra vài ngày sau khi nhà lãnh đạo Triều Tiên Kim Jong-un kết thúc chuyến thăm cấp nhà nước tới Trung Quốc.",
+   "whyItMatters": "Các cuộc thử tên lửa diễn ra trong bối cảnh ngoại giao khu vực, bao gồm cuộc gặp giữa Kim Jong-un và Tập Cận Bình của Trung Quốc.",
+   "location": "Biển Đông"
+  },
+  "55e8c40e6a6c": {
+   "title": "Các công tố viên Anh buộc tội Andrew Tate với bốn tội danh hoạt động tình dục mới",
+   "summary": "Các công tố viên Anh đã buộc tội người có ảnh hưởng Andrew Tate với bốn tội danh mới liên quan đến hoạt động tình dục với một cô gái 15 tuổi. Các cáo buộc này được công bố vào thứ Tư và bổ sung thêm vào 42 tội danh hiện có tại Anh, bao gồm hiếp dâm và mại dâm.",
+   "whyItMatters": null,
+   "location": "Vương quốc Anh"
+  }
+ }
+}

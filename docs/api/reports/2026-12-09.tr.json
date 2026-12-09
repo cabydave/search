@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "tr",
+ "date": "2026-12-09",
+ "overview": "Bugünkü küresel gelişmeler arasında Almanya'daki siyasi değişimler ile İran, Suudi Arabistan ve Lübnan'ın dahil olduğu Orta Doğu'daki süregelen gerilimler yer alıyor. Ayrıca uluslararası hukuki işlemler de sürüyor; ABD teknoloji aktarımı nedeniyle bireylere dava açarken, Birleşik Krallık da iddia edilen casusluk nedeniyle Britanyalı-İranlı bir vatandaşa karşı suçlamalar yürütüyor.",
+ "events": {
+  "c72b6ad7ad9b": {
+   "title": "Aşırı Sağcı AfD Partisi Saksonya-Anhalt Eyalet Hükümetinin Kontrolünü Ele Geçirdi",
+   "summary": "Aşırı sağcı bir parti olan Almanya için Alternatif (AfD), Almanya'nın Saksonya-Anhalt eyaletinde iktidarı ele geçirdi. AfD'li Ulrich Siegmund, diğer partilerin direncini aştıktan sonra başbakan oldu. Zaferin ardından Almanya genelinde binlerce kişi toplandı.",
+   "whyItMatters": "Almanya'nın İkinci Dünya Savaşı'ndan bu yana ilk aşırı sağ eyalet başbakanının seçilmesi, Almanya'nın ötesinde de etkiler doğuruyor.",
+   "location": "Almanya"
+  },
+  "2d16fc7a4ba5": {
+   "title": "İran, Grip Salgını ve Yakıt Kıtlığı Arasında Bir Günlük Kapanma Uyguluyor",
+   "summary": "İran, Çarşamba günü devlet dairelerinin ve işletmelerin bir günlüğüne kapatılması talimatını verdi. Bu önlem, artan grip enfeksiyonları ve enerji arzı sorunları nedeniyle yakıt tasarrufu sağlamak amacıyla alındı. ABD'li yetkililer, Amerikan ekonomik baskısının Tahran'ı sınırın eşiğine getirdiğini belirtti.",
+   "whyItMatters": "Kesinti, İran'ın enerji kıtlığı ve savaşın etkisi nedeniyle kışa girerken karşılaştığı zorlukları öne çıkarıyor.",
+   "location": "İran"
+  },
+  "f7d927d6e4df": {
+   "title": "Husilerin Saldırısı Suudi Krallığı Kulesine Hasar Verdi, 13 Kişi Yaralandı",
+   "summary": "Husî isyancıları, Suudi Arabistan'ın Riyad kentindeki Kingdom Tower'a saldırarak binanın cephesine hasar verdi ve 13 kişiyi yaraladı. Bu saldırı, Husîlerin Suudi altyapısına yönelik bir dizi saldırısının parçasıdır. Husî milisleri, saldırının Yemen'deki Suudi saldırılarına misilleme olduğunu açıkladı.",
+   "whyItMatters": "Simge kulesine yapılan saldırı, bazıları tarafından güçlü bir mesaj gönderme girişimi olarak nitelendirildi.",
+   "location": "Suudi Arabistan"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot, İsrail Oylaması Öncesinde Aşırı Ortodoks Partinin Desteğini Garanti Altına Aldı",
+   "summary": "Muhalefet lideri Gadi Eisenkot, koalisyonuna katılmak üzere aşırı Ortodoks bir partiyle anlaşmaya vardı. Bu gelişme, Eisenkot'un Perşembe günü İsrail parlamentosundan önerdiği hükümeti onaylamasını istemeye hazırlandığı sırada yaşandı; bu durum Başbakan Binyamin Netanyahu'nun yerini alabilecek.",
+   "whyItMatters": "Aşırı Ortodoks partisiyle yapılan anlaşma, Eisenkot'un başbakan olma adaylığı için önemli bir engelin aşıldığı şeklinde değerlendiriliyor.",
+   "location": "İsrail"
+  },
+  "2fab9e6d6ffc": {
+   "title": "İngiltere Güvenlik Bakanı, İran'ın Temmuz'da Bir İngiliz Şirketine Yönelik Siber Saldırının Arkasında Olma İhtimalinin Yüksek Olduğunu Söyledi",
+   "summary": "İngiltere hükümeti, İran'ın Temmuz ayında bir Britanya şirketini etkileyen siber saldırının arkasında olma ihtimalinin \"çok yüksek\" olduğunu açıkladı. Haberlere göre bu olay, endüstriyel cihazları hedef alan küresel bir kampanyanın parçasıydı.",
+   "whyItMatters": "Güvenlik bakanı, ulus devletlerin çatışma dışında giderek daha fazla saldırı amaçlı siber operasyonlar kullandığı konusunda uyardı.",
+   "location": "Birleşik Krallık"
+  },
+  "1caa9fd82f0b": {
+   "title": "ABD, Yöneticiyi Nvidia Çiplerini Çin'e Aktarmak İçin Komplo Kurmakla Suçluyor",
+   "summary": "ABD Adalet Bakanlığı, bir Çinli yönetici de dahil olmak üzere üç kişiyi, Nvidia teknolojisini barındıran bilgisayar sunucularını yasa dışı olarak Çin'e yönlendirmek amacıyla komplo kurmakla suçladı. Yöneticilerden biri, skandalın merkezinde yer alan Singapurlu Megaspeed firmasıyla bağlantılı. Suçlamalar Salı günü açıklandı.",
+   "whyItMatters": "Olay, ABD-Çin yapay zekâ yarışında kilit bir unsur olarak görülen kısıtlı yapay zekâ çiplerinin Çin tarafından nasıl elde edildiğine dikkat çekti.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "137d265b9990": {
+   "title": "Hizbullah Destekçileri, Hükümet Çıkmazı Sırasında Beyrut'ta Yolları Kapattı",
+   "summary": "Hizbullah destekçilerinin protestoları, Lübnan hükümetiyle siyasi çatışma sürerken Beyrut genelinde yol kapatmalarını da içerdi. Gösteriler, hükümetin İran destekli gruba patlayıcı kaçakçılığı şüphesiyle 13 kişiyi üst düzey bir mahkemeye sevk etme kararı üzerine gerçekleşti. Protestolar sırasında Hizbullah destekçileri güvenlik güçlerine havai fişek attı; güvenlik güçleri ise kalabalığı dağıtmak için göz yaşartıcı gaz ateşleyerek karşılık verdi.",
+   "whyItMatters": "Süregelen gerilimler, Lübnan genelinde olası daha geniş çaplı bir istikrarsızlık konusunda endişelere yol açıyor.",
+   "location": "Lübnan"
+  },
+  "7014af382fa5": {
+   "title": "Dışişleri Bakanlığı Personeli Olarak İran Adına Casusluk Yaptığı İddiasıyla İngiliz-İranlı Adam Hakkında Suçlama Yöneltildi",
+   "summary": "İngiltere polisi, İngiliz-İranlı Siavash Rastinifard'ı İran adına Dışişleri Bakanlığı personelini casuslukla gözetlediği iddiasıyla ulusal güvenlik suçuyla suçladı. Dışişleri Bakanı, suçlamaların ardından İran büyükelçisini çağırdı. Rastinifard'ın personeli gözetlediği iddia ediliyor.",
+   "whyItMatters": "Olay, Birleşik Krallık ile İran arasındaki gerilimi artırdı.",
+   "location": "Birleşik Krallık"
+  },
+  "6d02ad379345": {
+   "title": "Kuzey Kore Denize Doğru Balistik Füzeler Fırlattı",
+   "summary": "Güney Kore ordusu, Kuzey Kore'nin Çarşamba günü Doğu Denizi'ne doğru çok sayıda kısa menzilli balistik füze fırlattığını bildirdi. Fırlatmalar, Kuzey Kore lideri Kim Jong-un'un Çin'e yaptığı devlet ziyaretini tamamlamasından birkaç gün sonra gerçekleşti.",
+   "whyItMatters": "Füze denemeleri, Kim Jong-un ile Çin'in Xi Jinping'i arasındaki görüşme de dahil olmak üzere bölgesel diplomasi sürecinin ortasında gerçekleşti.",
+   "location": "Doğu Denizi"
+  },
+  "55e8c40e6a6c": {
+   "title": "İngiltere Savcıları Andrew Tate'a Dört Yeni Cinsel Faaliyet Suçlaması Yöneltti",
+   "summary": "Birleşik Krallık savcıları, influencer Andrew Tate'ı 15 yaşındaki bir kızla ilgili dört yeni cinsel faaliyet suçlamasıyla itham etti. Bu suçlamalar Çarşamba günü açıklandı ve tecavüz ile fuhuşu da içeren Birleşik Krallık'taki mevcut 42 suçlamaya ekleniyor.",
+   "whyItMatters": null,
+   "location": "Birleşik Krallık"
+  }
+ }
+}

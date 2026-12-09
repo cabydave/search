@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-08",
- "overview": "Tänään globaaleihin tapahtumiin kuuluvat poliittiset muutokset Saksassa ja Israelissa sekä kansainväliset jännitteet, joissa on kyse Yhdysvaltojen politiikan uhista. Muihin merkittäviin uutisiin kuuluvat surmaava metro-isku New Yorkissa, merkittävät NASAn avaruuskuvat sekä laajamittaiset kehityssuunnitelmat Vietnamissa.",
+ "date": "2026-12-09",
+ "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat poliittiset muutokset Saksassa sekä jatkuvat jännitteet Lähi-idässä, joissa ovat mukana Iran, Saudi-Arabia ja Libanon. Myös kansainvälisiä oikeudellisia toimenpiteitä toteutetaan: Yhdysvallat syyttelee yksityishenkilöitä teknologian väärinkäytöstä, ja Yhdistynyt kuningaskunta nostaa syytteet britti-iranilaisesta kansalaisesta epäillystä vakoilusta.",
  "events": {
-  "b57b2eecf0c0": {
-   "title": "Äärioikeistolainen poliitikko valittiin Saksan osavaltion pääministeriksi ensimmäistä kertaa toisen maailmansodan jälkeen",
-   "summary": "Ulrich Siegmund, 36-vuotias ehdokas äärioikeistolaisesta Saksan vaihtoehto -puolueesta (AfD), valittiin Saksan itärannikon pienen osavaltion Saksin-Anhaltin pääministeriksi. AfD sai lähes 44 % äänistä syyskuun osavaltiovaaleissa, ja Siegmund voitti parlamentin äänestyksen tiistaina.",
-   "whyItMatters": "Tämä voitto merkitsee ensimmäistä kertaa, kun äärioikeistolainen puolue on ottanut vallan Saksassa toisen maailmansodan jälkeen.",
+  "c72b6ad7ad9b": {
+   "title": "Äärioikeistolainen AfD-puolue saa hallinnan Saksin-Anhaltin osavaltion hallitukseen",
+   "summary": "Saksan vaihtoehto (AfD), äärioikeistolainen puolue, on ottanut vallan Saksan Saksin-Anhaltin osavaltiossa. AfD:n Ulrich Siegmund tuli pääministeriksi voittaessaan muiden puolueiden vastarinnan. Tuhannet ihmiset kokoontuivat mielenosoituksiin ympäri Saksaa voiton jälkeen.",
+   "whyItMatters": "Saksan ensimmäisen äärioikeiston osavaltionpääministerin valinta toisen maailmansodan jälkeen vaikuttaa myös Saksan ulkopuolelle.",
    "location": "Saksa"
   },
-  "fd4c8a23af46": {
-   "title": "Gadi Eisenkot pyrkii muodostamaan uuden Israelin hallituksen Netanyahun tilalle",
-   "summary": "Gadi Eisenkot, entinen maanpuolustusvoimien pääesikunnan päällikkö, yrittää muodostaa uuden hallituksen Israeliin pääministeri Benjamin Netanyahun tilalle. Eisenkot on ilmoittanut saaneensa riittävästi tukea hallituskoalition muodostamiseen, vaikka hän myönsi ettei tiennyt tarkalleen, ketkä siihen tulisivat. Neuvottelut ovat käynnissä, mukaan lukien ultraortodoksisen United Torah Judaism -puolueen kanssa kysymyksistä kuten sotilasvapautuksesta.",
-   "whyItMatters": "Eisenkon yrittäminen muodostaa uusi hallitus edustaa historiallista riskiä, sillä nykyinen koalitio joutuu Knessetissä luottamusäänestyksen eteen.",
+  "2d16fc7a4ba5": {
+   "title": "Iran asettaa yhden päivän sulkun flunssan nousun ja polttoaineen puutteen keskellä",
+   "summary": "Iran määräsi keskiviikkona hallinnon toimistojen ja yritysten sulkeutumisen yhdelle päivälle. Toimenpide otettiin polttoaineen säästämiseksi flunssatartuntojen räjähdysmäisen kasvun ja energianhankintavaikeuksien vuoksi. Yhdysvaltain viranomaiset ovat ilmoittaneet, että amerikkalainen taloudellinen paine on saanut Teheran rajalle.",
+   "whyItMatters": "Sulku korostaa haasteita, joita Iran kohtaa talvea kohti energiapulan ja sodan vaikutusten vuoksi.",
+   "location": "Iran"
+  },
+  "f7d927d6e4df": {
+   "title": "Houthien hyökkäys vahingoittaa Saudi-Arabian kuningaskunnan tornia, 13 loukkaantunutta",
+   "summary": "Houthi-kapinalliset iskivät Kingdom Toweriin Riyadissa, Saudi-Arabiassa, vahingoittaen sen julkisivua ja loukkaamalla 13 ihmistä. Tämä isku on osa sarjaa Houthien iskuja Saudi-Arabian infrastruktuuriin. Houthi-militsia ilmoitti, että isku oli vastatoimena Saudi-Arabian iskuille Jemenissä.",
+   "whyItMatters": "Joitakin kohteen torniin kohdistunutta hyökkäystä kuvasivat yrittämiseksi lähettää voimakas viesti.",
+   "location": "Saudi-Arabia"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot varmistaa ultraortodoksisen puolueen tukensa ennen Israelin äänestystä",
+   "summary": "Oppositiojohtaja Gadi Eisenkot on saavuttanut sopimuksen ultraortodoksisen puolueen kanssa liittyäkseen omaan hallituskoalitioonsa. Tämä kehitys tapahtuu, kun Eisenkot valmistautuu pyytämään Israelin parlamenttia hyväksymään hänen ehdottamansa hallituksen torstaina, mahdollisesti korvaamalla pääministeri Benjamin Netanyahu.",
+   "whyItMatters": "Sopimus ultrakonservatiivisen puolueen kanssa nähdään poistavan merkittävän esteen Eisenkotin pyrkimykselle tulla pääministeriksi.",
    "location": "Israel"
   },
-  "ccbc6ba2631c": {
-   "title": "Trump uhkaa joukkojen vetämisellä ja Ukrainalle myönnettävän avun leikkaamisella Yhdysvaltain hallinnon pysäytyksen vuoksi",
-   "summary": "Donald Trump on uhannut vetää Yhdysvaltain joukot Aasiasta, Euroopasta ja Afrikasta sekä lopettaa avun Ukrainalle, jos Yhdysvaltain hallitus sulkeutuu. Uhat esitettiin ennen määräaikaa, jonka kuluessa lainsäätäjien on hyväksyttävä menojen korotus.",
-   "whyItMatters": "Toimenpide on tarkoitettu painostamaan demokraatteja ja republikaaneja pääsemään sopimukseen budjetista.",
+  "2fab9e6d6ffc": {
+   "title": "Yhdistyneen kuningaskunnan turvallisuusministeri sanoo, että Iran on todennäköisesti takana heinäkuun kyberhyökkäyksessä brittiläistä yritystä vastaan",
+   "summary": "Yhdistyneen kuningaskunnan hallitus ilmoitti, että oli \"erittäin todennäköistä\", että Iran oli kyberhyökkäyksen takana, joka vaikutti brittiläiseen yritykseen heinäkuussa. Tämän tapahtuman kerrotaan olleen osa maailmanlaajuista kampanjaa, jonka kohde olivat teollisuuslaitteet.",
+   "whyItMatters": "Turvallisuusministeri varoitti, että kansallisvaltiot käyttävät yhä enemmän hyökkääviä kyberoperaatioita konfliktin ulkopuolella.",
+   "location": "Yhdistynyt kuningaskunta"
+  },
+  "1caa9fd82f0b": {
+   "title": "Yhdysvallat syyttää johtajaa suunnitelmasta ohjata Nvidian piirit Kiinaan",
+   "summary": "Yhdysvaltain oikeusministeriö on syyttänyt kolmea henkilöä, mukaan lukien yksi kiinalainen johtaja, siitä, että he ovat salassa sopineet ohjaamasta laittomasti Nvidia-teknologiaa sisältäviä tietokoneservereita Kiinaan. Yksi johtajista liittyy singapurlaiseen yritykseen Megaspeed, joka on keskeisessä asemassa skandaalissa. Syytteet julistettiin tiistaina.",
+   "whyItMatters": "Tapaus on herättänyt huomiota siihen, miten Kiina hankki rajoitetut tekoälypiirit, joita pidetään keskeisenä osana Yhdysvaltojen ja Kiinan tekoälykilpajuoksua.",
    "location": "Yhdysvallat"
   },
-  "7e468dc99686": {
-   "title": "Belgialainen tuomittu murhaaja pääsee vankilasta pakoon naamioituneena tyttärekseen",
-   "summary": "Jessica Lancini, joka oli vuonna 2019 tapettuaan entisen aviomiehensä suorittamassa 30 vuoden vankeusrangaistusta Brysselin lähellä sijaitsevassa vankilassa, pääsi paikasta vaihtamalla vaatteita teini-ikäisen tyttärensä kanssa yksityisvierailun aikana. Viranomaiset ilmoittivat, että hän pääsi paikasta juuri Brysselin ulkopuolella sijaitsevasta vankilasta.",
-   "whyItMatters": "Pakolaisen asianajaja on kehottanut tätä luovuttamaan itsensä.",
-   "location": "Belgia"
+  "137d265b9990": {
+   "title": "Hesbollan tukijat estävät teitä Beirutissa hallituksen umpikuopan keskellä",
+   "summary": "Hezbollahin tukijoiden mielenosoituksissa on suljettu teitä koko Beirutissa, kun poliittinen jännite Libanonin hallituksen kanssa jatkuu. Mielenosoitukset tapahtuivat hallituksen päätöksen johdosta lähettää 13 henkilöä korkeimpaan oikeuteen epäilyjen perusteella räjähteiden salakuljetuksesta Iranin tukemalle ryhmälle. Mielenosoitusten aikana Hezbollahin tukijat heittivät ilotulitteita turvajoukoille, jotka vastasivat ammattomalla kyynelkaasulla joukkojen hajottamiseksi.",
+   "whyItMatters": "Jatkuva jännite herättää huolta mahdollisesta laajemmasta epävakaudesta koko Libanonissa.",
+   "location": "Libanon"
   },
-  "b3445f07d4d3": {
-   "title": "Kolme nuorisoa syytettyjenä sen jälkeen, kun kiinalainen kokki kuoli New Yorkin metron hyökkäyksessä",
-   "summary": "Kiinalainen kokki Liang Jie Cai, tunnettu myös nimellä Jacky, kuoli sen jälkeen, kun häntä oli pahoin lyöty New Yorkin metron asemalla. Kolme nuorukaista on syytetty kuolemaan johtaneesta hyökkäyksestä; yksi epäilty oli 12-vuotias hyökkäyksen hetkellä. Tapaus on herättänyt mielenosoituksia Yhdysvalloissa laajalti sekä Kiinasta tulleita vaatimuksia, että hyökkääjiä rangaistaisiin ankarasti.",
-   "whyItMatters": "Kuolema on herättänyt mielenosoituksia ja johtanut Kiinan vaatimuksiin toimista väkivallan vastaisesti.",
-   "location": "Yhdysvallat"
+  "7014af382fa5": {
+   "title": "Britti-iranilainen mies syytetty Iranin puolesta vakoilusta ulkoasiainministeriön henkilöstön keskuudessa",
+   "summary": "Yhdistyneen kuningaskunnan poliisi syytti britti-iranilaista Siavash Rastinifardia kansallisen turvallisuuden rikoksesta väitetystä ulkoministeriön henkilöstön vakoilusta Iranin puolesta. Ulkoministeri kutsui iranilaisen suurlähettilään kuulemaan syytösten jälkeen. Rastinifardia syytetään henkilöstön valvonnasta.",
+   "whyItMatters": "Tapahtuma on lisännyt jännitteitä Yhdistyneen kuningaskunnan ja Iranin välillä.",
+   "location": "Yhdistynyt kuningaskunta"
   },
-  "2de9f5b454aa": {
-   "title": "Alexandria Ocasio-Cortez ilmoittaa ehdokkuudestaan Yhdysvaltain senaattiin vuonna 2028",
-   "summary": "Demokraattinen kongressiedustaja Alexandria Ocasio-Cortez on ilmoittanut aikovansa ehdottaa Yhdysvaltain senaattiin vuonna 2028. Hän sanoi suunnittelevansa ehdokkuuttaan, jotta hän voisi seurata senaatin vähemmistön johtajaa Chuck Schumeria tämän eläkkeelle siirtymisen jälkeen.",
-   "whyItMatters": "Tiedote käsittelee spekulaatioita Ocasio-Cortezin mahdollisesta presidenttiehdokkuudesta.",
-   "location": "Yhdysvallat"
+  "6d02ad379345": {
+   "title": "Pohjois-Korea ampuu ballistisia ohjuksia meren suuntaan",
+   "summary": "Etelä-Korean puolustusvoimat ilmoitti, että Pohjois-Korea ampui keskiviikkona useita lyhyen kantaman ballistisia ohjuksia Itämeren suuntaan. Laukaukset tapahtuivat päiviä sen jälkeen, kun Pohjois-Korean johtaja Kim Jong-un oli päättänyt valtiokäyntinsä Kiinassa.",
+   "whyItMatters": "Ohjuskokeet tapahtuivat alueellisen diplomaattisen toiminnan keskellä, mukaan lukien Kim Jong-unin ja Kiinan Xi Jinpingin tapaaminen.",
+   "location": "Itämeri"
   },
-  "f180a5e39a49": {
-   "title": "NASA julkistaa ensimmäiset kuvat Nancy Grace Roman -avaruusteleskoopista",
-   "summary": "NASA on julkaissut ensimmäiset kuvat, jotka sen Nancy Grace Roman -avaruusteleskoopi on ottanut. Teleskooppi julkaisi seitsemän kuvaa, jotka osoittavat maailmankaikkeuden laajuuden ja kauneuden. Näihin kuviin kuuluu näkymiä Carinan sumun kosmisista rinteistä ja tähdistä.",
-   "whyItMatters": "Tutkijat toivovat, että teleskoopi aloittaa uuden tähtitieteen aikakauden.",
-   "location": null
-  },
-  "dfafdc80874b": {
-   "title": "Pakistan suoritti yön yli kestäneen ilmahyökkäyksen Afganistanin Nimrozin maakunnassa",
-   "summary": "Pakistan vahvisti yön yli kestäneen ilmahyökkäyksen Afganistanin Nimrozin maakunnassa, joka johti yli kolmenkymmenen henkilön kuolemaan. Hyökkäyksen kohteena oli paikka, jonka Pakistan on yhdistänyt surmaavaan hyökkäykseen Reko Diq -kaivosprojektiin Lounais-Pakistanissa. Afganistanin viranomaiset raportoivat, että Pakistanin ilmahyökkäykset osuivat turvapostille ja tappoivat kolme sotilasta.",
-   "whyItMatters": "Lakko tapahtui sen jälkeen, kun Islamabad syytti Afganistanissa toimivia militantteja hyökkäyksestä kaivosalueelle Balochistanissa.",
-   "location": "Afganistan"
-  },
-  "da2839f52261": {
-   "title": "Trump suunnittelee käyttävänsä TikTokin sovintorahat Washingtonin kaariin",
-   "summary": "Valkoinen talo ilmoitti, että TikTokin sovinnosta saatavat 300 miljoonaa dollaria rahoittaisivat ehdotettua 76 metriä korkeaa triumpfikaarta Washingtonissa. Varapresidentti JD Vance sanoi, että varat hyödyttäisivät amerikkalaista kansaa, kun taas Oikeusministeriön muistio perusteli sovinnon varojen käyttämistä Washingtonin parantamiseen.",
-   "whyItMatters": "Asutusrahastojen käyttö presidentin rakennushankkeeseen on herättänyt kysymyksiä asiantuntijoiden ja lainsäätäjien keskuudessa.",
-   "location": "Yhdysvallat"
-  },
-  "3ae8f537b701": {
-   "title": "Vietnam julkistaa suunnitelmat 919 miljoonan dollarin Trump Towerista Hanoissa",
-   "summary": "Vietnam on ilmoittanut suunnitelmista 86-kerroksisesta Trump Tower -tornista Hanoissa; kyseessä on monikäyttöprojekti, johon kuuluu 30 matalaa vilaata. Yli 900 miljoonan dollarin hankkeen rakentaminen on tarkoitus aloittaa vuoden 2027 kolmannella vuosineljänneksellä ja saada päätökseen vuonna 2033.",
-   "whyItMatters": "Tiedote tulee ajankohtana, jolloin Vietnam pyrkii kauppasopimukseen Yhdysvaltojen kanssa keskustelujen keskellä mahdollisista Yhdysvaltain tulleista Vietnamin tuontiin.",
-   "location": "Vietnam"
+  "55e8c40e6a6c": {
+   "title": "Yhdistyneen kuningaskunnan syyttäjät syyttävät Andrew Tatea neljästä uudesta seksuaalisen toiminnan syytteestä",
+   "summary": "Yhdistyneen kuningaskunnan syyttäjät asettivat vaikuttajalle Andrew Tateille neljä uutta syytettä 15-vuotiaan tytön osallistumisesta seksuaaliseen toimintaan. Nämä syytteet julistettiin keskiviikkona, ja ne lisätään Yhdistyneessä kuningaskunnassa jo oleviin 42 syytteeseen, joihin kuuluvat raiskaus ja prostituutio.",
+   "whyItMatters": null,
+   "location": "Yhdistynyt kuningaskunta"
   }
  }
 }

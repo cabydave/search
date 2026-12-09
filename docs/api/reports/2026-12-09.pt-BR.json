@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-09",
+ "overview": "Os eventos globais de hoje incluem mudanças políticas na Alemanha e tensões contínuas no Oriente Médio envolvendo Irã, Arábia Saudita e Líbano. Também estão ocorrendo ações legais internacionais: os EUA acusam indivíduos por desvio de tecnologia, e o Reino Unido move acusações contra um cidadão britânico-iraniano por suposta espionagem.",
+ "events": {
+  "c72b6ad7ad9b": {
+   "title": "Partido de extrema direita AfD assume controle do governo estadual da Saxônia-Anhalt",
+   "summary": "A Alternativa para a Alemanha (AfD), um partido de extrema direita, assumiu o poder no estado da Saxônia-Anhalt, na Alemanha. Ulrich Siegmund, do AfD, tornou-se primeiro-ministro após superar a resistência de outros partidos. Milhares de pessoas se reuniram em toda a Alemanha após a vitória.",
+   "whyItMatters": "A eleição do primeiro ministro estadual de extrema direita da Alemanha desde a Segunda Guerra Mundial tem implicações que vão além da Alemanha.",
+   "location": "Alemanha"
+  },
+  "2d16fc7a4ba5": {
+   "title": "Irã impõe fechamento de um dia em meio ao surto de gripe e escassez de combustível",
+   "summary": "O Irã ordenou o fechamento por um dia dos órgãos governamentais e das empresas na quarta-feira. A medida foi tomada para economizar combustível devido ao aumento acentuado das infecções por gripe e aos problemas no fornecimento de energia. Autoridades dos EUA afirmaram que a pressão econômica americana levou Teerã à beira do colapso.",
+   "whyItMatters": "O apagão destaca os desafios que o Irã enfrenta com a chegada do inverno devido à escassez de energia e ao impacto da guerra.",
+   "location": "Irã"
+  },
+  "f7d927d6e4df": {
+   "title": "Ataque dos Houthi danifica torre do Reino da Arábia Saudita e fere 13",
+   "summary": "Rebeldes houthis atingiram a Torre Kingdom em Riade, Arábia Saudita, danificando sua fachada e ferindo 13 pessoas. Este ataque faz parte de uma série de ataques houthis contra infraestruturas sauditas. A milícia houthi declarou que o ataque foi em retaliação a ataques sauditas no Iêmen.",
+   "whyItMatters": "O ataque à torre emblemática foi descrito por alguns como uma tentativa de enviar uma mensagem poderosa.",
+   "location": "Arábia Saudita"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot Garante Apoio do Partido Ultraortodoxo Antes da Votação em Israel",
+   "summary": "Gadi Eisenkot, um líder da oposição, chegou a um acordo com um partido ultraortodoxo para se juntar à sua coalizão. Esse desdobramento ocorre enquanto Eisenkot se prepara para pedir ao parlamento de Israel que aprove seu governo proposto na quinta-feira, podendo substituir o primeiro-ministro Benjamin Netanyahu.",
+   "whyItMatters": "O acordo com o partido ultraortodoxo é visto como a superação de um obstáculo significativo para a candidatura de Eisenkot a primeiro-ministro.",
+   "location": "Israel"
+  },
+  "2fab9e6d6ffc": {
+   "title": "Ministro da Segurança do Reino Unido diz que Irã provavelmente está por trás de ciberataque em julho contra empresa britânica",
+   "summary": "O governo do Reino Unido afirmou que o Irã tinha \"grande probabilidade\" de estar por trás de um ciberataque que afetou uma empresa britânica em julho. Segundo relatos, esse incidente fez parte de uma campanha global voltada a dispositivos industriais.",
+   "whyItMatters": "O ministro da Segurança alertou que os Estados-nação estão cada vez mais utilizando operações cibernéticas ofensivas fora de conflitos.",
+   "location": "Reino Unido"
+  },
+  "1caa9fd82f0b": {
+   "title": "EUA Acusam Executivo de Conspirar para Desviar Chips da Nvidia para a China",
+   "summary": "O Departamento de Justiça dos EUA acusou três indivíduos, incluindo um executivo chinês, de conspirar para desviar ilegalmente para a China servidores de computador com tecnologia da Nvidia. Um dos executivos está ligado à empresa singapurense Megaspeed, que é central no escândalo. As acusações foram anunciadas na terça-feira.",
+   "whyItMatters": "O incidente chamou a atenção para a forma como a China obteve chips de IA restritos, considerados um elemento-chave na corrida entre EUA e China pela IA.",
+   "location": "Estados Unidos"
+  },
+  "137d265b9990": {
+   "title": "Apoiadores do Hezbollah bloqueiam estradas em Beirute em meio ao impasse governamental",
+   "summary": "Protestos de apoiadores do Hezbollah envolveram o fechamento de estradas em toda Beirute, enquanto continua o impasse político com o governo libanês. As manifestações ocorreram devido à decisão do governo de encaminhar 13 pessoas a um tribunal superior por suspeita de contrabando de explosivos para o grupo apoiado pelo Irã. Durante os protestos, apoiadores do Hezbollah lançaram fogos de artifício contra as forças de segurança, que responderam disparando gás lacrimogêneo para dispersar as multidões.",
+   "whyItMatters": "As tensões contínuas geram preocupações com uma possível instabilidade mais ampla em todo o Líbano.",
+   "location": "Líbano"
+  },
+  "7014af382fa5": {
+   "title": "Homem britânico-iraniano é acusado de espionar para o Irã entre funcionários do Ministério das Relações Exteriores",
+   "summary": "A polícia britânica acusou Siavash Rastinifard, um cidadão britânico-iraniano, de crime contra a segurança nacional por supostamente espionar funcionários do Ministério das Relações Exteriores para o Irã. O Secretário de Relações Exteriores convocou o embaixador iraniano após as acusações. Alega-se que Rastinifard realizou vigilância sobre os funcionários.",
+   "whyItMatters": "O incidente intensificou as tensões entre o Reino Unido e o Irã.",
+   "location": "Reino Unido"
+  },
+  "6d02ad379345": {
+   "title": "Coreia do Norte Dispara Mísseis Balísticos em Direção ao Mar",
+   "summary": "Os militares da Coreia do Sul informaram que a Coreia do Norte disparou vários mísseis balísticos de curto alcance em direção ao Mar do Leste na quarta-feira. Os lançamentos ocorreram dias após o líder norte-coreano, Kim Jong-un, concluir uma visita de Estado à China.",
+   "whyItMatters": "Os testes de mísseis ocorreram em meio à diplomacia regional, incluindo uma reunião entre Kim Jong-un e Xi Jinping, da China.",
+   "location": "Mar Leste"
+  },
+  "55e8c40e6a6c": {
+   "title": "Promotores do Reino Unido acusam Andrew Tate de quatro novas infrações relacionadas a atividade sexual",
+   "summary": "Promotores do Reino Unido acusaram o influenciador Andrew Tate de quatro novas infrações relacionadas a atividade sexual envolvendo uma menina de 15 anos. Essas acusações foram anunciadas na quarta-feira e se somam às 42 já existentes no Reino Unido, que incluem estupro e prostituição.",
+   "whyItMatters": null,
+   "location": "Reino Unido"
+  }
+ }
+}

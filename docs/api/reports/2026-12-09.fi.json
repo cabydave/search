@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fi",
+ "date": "2026-12-09",
+ "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat poliittiset muutokset Saksassa sekä jatkuvat jännitteet Lähi-idässä, joissa ovat mukana Iran, Saudi-Arabia ja Libanon. Myös kansainvälisiä oikeudellisia toimenpiteitä toteutetaan: Yhdysvallat syyttelee yksityishenkilöitä teknologian väärinkäytöstä, ja Yhdistynyt kuningaskunta nostaa syytteet britti-iranilaisesta kansalaisesta epäillystä vakoilusta.",
+ "events": {
+  "c72b6ad7ad9b": {
+   "title": "Äärioikeistolainen AfD-puolue saa hallinnan Saksin-Anhaltin osavaltion hallitukseen",
+   "summary": "Saksan vaihtoehto (AfD), äärioikeistolainen puolue, on ottanut vallan Saksan Saksin-Anhaltin osavaltiossa. AfD:n Ulrich Siegmund tuli pääministeriksi voittaessaan muiden puolueiden vastarinnan. Tuhannet ihmiset kokoontuivat mielenosoituksiin ympäri Saksaa voiton jälkeen.",
+   "whyItMatters": "Saksan ensimmäisen äärioikeiston osavaltionpääministerin valinta toisen maailmansodan jälkeen vaikuttaa myös Saksan ulkopuolelle.",
+   "location": "Saksa"
+  },
+  "2d16fc7a4ba5": {
+   "title": "Iran asettaa yhden päivän sulkun flunssan nousun ja polttoaineen puutteen keskellä",
+   "summary": "Iran määräsi keskiviikkona hallinnon toimistojen ja yritysten sulkeutumisen yhdelle päivälle. Toimenpide otettiin polttoaineen säästämiseksi flunssatartuntojen räjähdysmäisen kasvun ja energianhankintavaikeuksien vuoksi. Yhdysvaltain viranomaiset ovat ilmoittaneet, että amerikkalainen taloudellinen paine on saanut Teheran rajalle.",
+   "whyItMatters": "Sulku korostaa haasteita, joita Iran kohtaa talvea kohti energiapulan ja sodan vaikutusten vuoksi.",
+   "location": "Iran"
+  },
+  "f7d927d6e4df": {
+   "title": "Houthien hyökkäys vahingoittaa Saudi-Arabian kuningaskunnan tornia, 13 loukkaantunutta",
+   "summary": "Houthi-kapinalliset iskivät Kingdom Toweriin Riyadissa, Saudi-Arabiassa, vahingoittaen sen julkisivua ja loukkaamalla 13 ihmistä. Tämä isku on osa sarjaa Houthien iskuja Saudi-Arabian infrastruktuuriin. Houthi-militsia ilmoitti, että isku oli vastatoimena Saudi-Arabian iskuille Jemenissä.",
+   "whyItMatters": "Joitakin kohteen torniin kohdistunutta hyökkäystä kuvasivat yrittämiseksi lähettää voimakas viesti.",
+   "location": "Saudi-Arabia"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot varmistaa ultraortodoksisen puolueen tukensa ennen Israelin äänestystä",
+   "summary": "Oppositiojohtaja Gadi Eisenkot on saavuttanut sopimuksen ultraortodoksisen puolueen kanssa liittyäkseen omaan hallituskoalitioonsa. Tämä kehitys tapahtuu, kun Eisenkot valmistautuu pyytämään Israelin parlamenttia hyväksymään hänen ehdottamansa hallituksen torstaina, mahdollisesti korvaamalla pääministeri Benjamin Netanyahu.",
+   "whyItMatters": "Sopimus ultrakonservatiivisen puolueen kanssa nähdään poistavan merkittävän esteen Eisenkotin pyrkimykselle tulla pääministeriksi.",
+   "location": "Israel"
+  },
+  "2fab9e6d6ffc": {
+   "title": "Yhdistyneen kuningaskunnan turvallisuusministeri sanoo, että Iran on todennäköisesti takana heinäkuun kyberhyökkäyksessä brittiläistä yritystä vastaan",
+   "summary": "Yhdistyneen kuningaskunnan hallitus ilmoitti, että oli \"erittäin todennäköistä\", että Iran oli kyberhyökkäyksen takana, joka vaikutti brittiläiseen yritykseen heinäkuussa. Tämän tapahtuman kerrotaan olleen osa maailmanlaajuista kampanjaa, jonka kohde olivat teollisuuslaitteet.",
+   "whyItMatters": "Turvallisuusministeri varoitti, että kansallisvaltiot käyttävät yhä enemmän hyökkääviä kyberoperaatioita konfliktin ulkopuolella.",
+   "location": "Yhdistynyt kuningaskunta"
+  },
+  "1caa9fd82f0b": {
+   "title": "Yhdysvallat syyttää johtajaa suunnitelmasta ohjata Nvidian piirit Kiinaan",
+   "summary": "Yhdysvaltain oikeusministeriö on syyttänyt kolmea henkilöä, mukaan lukien yksi kiinalainen johtaja, siitä, että he ovat salassa sopineet ohjaamasta laittomasti Nvidia-teknologiaa sisältäviä tietokoneservereita Kiinaan. Yksi johtajista liittyy singapurlaiseen yritykseen Megaspeed, joka on keskeisessä asemassa skandaalissa. Syytteet julistettiin tiistaina.",
+   "whyItMatters": "Tapaus on herättänyt huomiota siihen, miten Kiina hankki rajoitetut tekoälypiirit, joita pidetään keskeisenä osana Yhdysvaltojen ja Kiinan tekoälykilpajuoksua.",
+   "location": "Yhdysvallat"
+  },
+  "137d265b9990": {
+   "title": "Hesbollan tukijat estävät teitä Beirutissa hallituksen umpikuopan keskellä",
+   "summary": "Hezbollahin tukijoiden mielenosoituksissa on suljettu teitä koko Beirutissa, kun poliittinen jännite Libanonin hallituksen kanssa jatkuu. Mielenosoitukset tapahtuivat hallituksen päätöksen johdosta lähettää 13 henkilöä korkeimpaan oikeuteen epäilyjen perusteella räjähteiden salakuljetuksesta Iranin tukemalle ryhmälle. Mielenosoitusten aikana Hezbollahin tukijat heittivät ilotulitteita turvajoukoille, jotka vastasivat ammattomalla kyynelkaasulla joukkojen hajottamiseksi.",
+   "whyItMatters": "Jatkuva jännite herättää huolta mahdollisesta laajemmasta epävakaudesta koko Libanonissa.",
+   "location": "Libanon"
+  },
+  "7014af382fa5": {
+   "title": "Britti-iranilainen mies syytetty Iranin puolesta vakoilusta ulkoasiainministeriön henkilöstön keskuudessa",
+   "summary": "Yhdistyneen kuningaskunnan poliisi syytti britti-iranilaista Siavash Rastinifardia kansallisen turvallisuuden rikoksesta väitetystä ulkoministeriön henkilöstön vakoilusta Iranin puolesta. Ulkoministeri kutsui iranilaisen suurlähettilään kuulemaan syytösten jälkeen. Rastinifardia syytetään henkilöstön valvonnasta.",
+   "whyItMatters": "Tapahtuma on lisännyt jännitteitä Yhdistyneen kuningaskunnan ja Iranin välillä.",
+   "location": "Yhdistynyt kuningaskunta"
+  },
+  "6d02ad379345": {
+   "title": "Pohjois-Korea ampuu ballistisia ohjuksia meren suuntaan",
+   "summary": "Etelä-Korean puolustusvoimat ilmoitti, että Pohjois-Korea ampui keskiviikkona useita lyhyen kantaman ballistisia ohjuksia Itämeren suuntaan. Laukaukset tapahtuivat päiviä sen jälkeen, kun Pohjois-Korean johtaja Kim Jong-un oli päättänyt valtiokäyntinsä Kiinassa.",
+   "whyItMatters": "Ohjuskokeet tapahtuivat alueellisen diplomaattisen toiminnan keskellä, mukaan lukien Kim Jong-unin ja Kiinan Xi Jinpingin tapaaminen.",
+   "location": "Itämeri"
+  },
+  "55e8c40e6a6c": {
+   "title": "Yhdistyneen kuningaskunnan syyttäjät syyttävät Andrew Tatea neljästä uudesta seksuaalisen toiminnan syytteestä",
+   "summary": "Yhdistyneen kuningaskunnan syyttäjät asettivat vaikuttajalle Andrew Tateille neljä uutta syytettä 15-vuotiaan tytön osallistumisesta seksuaaliseen toimintaan. Nämä syytteet julistettiin keskiviikkona, ja ne lisätään Yhdistyneessä kuningaskunnassa jo oleviin 42 syytteeseen, joihin kuuluvat raiskaus ja prostituutio.",
+   "whyItMatters": null,
+   "location": "Yhdistynyt kuningaskunta"
+  }
+ }
+}

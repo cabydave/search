@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-09",
+ "overview": "Mezi globální události tohoto dne patří politické změny v Německu a pokračující napětí na Blízkém východě zahrnující Írán, Saúdskou Arábii a Libanon. Probíhají také mezinárodní právní kroky, přičemž USA obviňují jednotlivce z odklonu technologií a Spojené království vede trestní řízení proti britsko-íránskému státnímu příslušníkovi za údajnou špionáž.",
+ "events": {
+  "c72b6ad7ad9b": {
+   "title": "Krajně pravicová strana AfD získává kontrolu nad vládou spolkové země Sasko-Anhaltsko",
+   "summary": "Alternativa pro Německo (AfD), krajně pravicová strana, se ujala moci ve spolkové zemi Sasko-Anhaltsko v Německu. Ulrich Siegmund z AfD se stal premiérem poté, co překonal odpor ostatních stran. Po vítězství se po celém Německu shromáždily tisíce lidí.",
+   "whyItMatters": "Zvolení prvního krajně pravicového hlavy spolkové zemské vlády v Německu od druhé světové války má důsledky i mimo Německo.",
+   "location": "Německo"
+  },
+  "2d16fc7a4ba5": {
+   "title": "Írán uvaluje jednodenní uzavření v době nárůstu chřipky a nedostatku paliva",
+   "summary": "Írán ve středu nařídil jednodenní uzavření vládních úřadů a podniků. Toto opatření bylo přijato za účelem úspory paliva kvůli prudkému nárůstu případů chřipky a problémům s dodávkami energie. Američtí představitelé uvedli, že americký ekonomický tlak přivedl Teherán na pokraj.",
+   "whyItMatters": "Výpadek zdůrazňuje výzvy, kterým Írán čelí před nadcházející zimou kvůli nedostatku energie a dopadům války.",
+   "location": "Írán"
+  },
+  "f7d927d6e4df": {
+   "title": "Útok Húsíů poškodil věž Saúdského království, 13 zraněno",
+   "summary": "Húsíovští povstalci zaútočili na Kingdom Tower v Rijádu v Saúdské Arábii, poškodili jeho fasádu a zranili 13 lidí. Tento útok je součástí série húsíovských úderů na saúdskou infrastrukturu. Húsíovská milice uvedla, že útok byl odvetou za saúdské útoky v Jemenu.",
+   "whyItMatters": "Útok na významnou věž popsal někdo jako pokus poslat silné poselství.",
+   "location": "Saúdská Arábie"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot získává podporu ultraortodoxní strany před izraelským hlasováním",
+   "summary": "Gadi Eisenkot, vůdce opozice, uzavřel dohodu s ultrareligiózní stranou o vstupu do své koalice. K této události dochází v době, kdy se Eisenkot chystá ve čtvrtek požádat izraelský parlament o schválení své navrhované vlády, která by mohla nahradit premiéra Benjamina Netanjahua.",
+   "whyItMatters": "Dohoda s ultranáboženskou stranou je vnímána jako překonání významné překážky v Eisenkotově snaze stát se premiérem.",
+   "location": "Izrael"
+  },
+  "2fab9e6d6ffc": {
+   "title": "Britský ministr pro bezpečnost říká, že Írán pravděpodobně stojí za kybernetickým útokem z července na britskou firmu",
+   "summary": "Britská vláda uvedla, že je „velmi pravděpodobné“, že za kybernetickým útokem, který v červenci zasáhl britskou společnost, stojí Írán. Podle zpráv byl tento incident součástí globální kampaně zaměřené na průmyslová zařízení.",
+   "whyItMatters": "Ministr obrany varoval, že národní státy stále častěji používají útočné kybernetické operace mimo konflikt.",
+   "location": "Spojené království"
+  },
+  "1caa9fd82f0b": {
+   "title": "USA obvinily výkonného pracovníka ze spiknutí za účelem přesměrování čipů Nvidia do Číny",
+   "summary": "Ministerstvo spravedlnosti USA obvinilo tři osoby, včetně čínského vedoucího pracovníka, ze spiknutí za účelem nezákonného přesměrování počítačových serverů s technologií Nvidia do Číny. Jeden z vedoucích pracovníků je spojen se singapurskou firmou Megaspeed, která je ústřední součástí skandálu. Obvinění byla oznámena v úterý.",
+   "whyItMatters": "Tento incident upoutal pozornost k tomu, jak Čína získala omezené čipy pro umělou inteligenci, které jsou považovány za klíčový prvek v závodě USA–Čína v oblasti umělé inteligence.",
+   "location": "Spojené státy"
+  },
+  "137d265b9990": {
+   "title": "Příznivci Hizballáhu blokují silnice v Bejrútu uprostřed patové situace ve vládě",
+   "summary": "Protesty příznivců Hizballáhu zahrnovaly uzavření silnic po celém Bejrútu, zatímco pokračuje politická patová situace s libanonskou vládou. Demonstrace se konaly kvůli rozhodnutí vlády postoupit 13 osob k nejvyššímu soudu v souvislosti s podezřením z pašování výbušnin pro skupinu podporovanou Íránem. Během protestů házeli příznivci Hizballáhu ohňostrojky na bezpečnostní síly, které reagovaly vypuštěním slzného plynu k rozehnání davů.",
+   "whyItMatters": "Pokračující napětí vyvolává obavy z možné širší nestability v celém Libanonu.",
+   "location": "Libanon"
+  },
+  "7014af382fa5": {
+   "title": "Britsko-íránský muž obviněn ze špionáže pro Írán mezi zaměstnanci ministerstva zahraničí",
+   "summary": "Britská policie obvinila Siavase Rastinifarda, britsko-íránského státního příslušníka, z trestného činu proti národní bezpečnosti za údajné špionování zaměstnanců ministerstva zahraničí pro Írán. Ministr zahraničí po obviněních předvolal íránského velvyslance. Rastinifard je údajně prováděl sledování zaměstnanců.",
+   "whyItMatters": "Incident prohloubil napětí mezi Spojeným královstvím a Íránem.",
+   "location": "Spojené království"
+  },
+  "6d02ad379345": {
+   "title": "Severní Korea vystřelila balistické střely směrem k moři",
+   "summary": "Jihokorejská armáda oznámila, že Severní Korea ve středu vypálila několik balistických raket krátkého doletu směrem k Východočínskému moři. Starty se uskutečnily několik dní poté, co severokorejský vůdce Kim Čong-un ukončil státní návštěvu Číny.",
+   "whyItMatters": "Testy raket proběhly uprostřed regionální diplomacie, včetně setkání Kim Čong-una s čínským prezidentem Si Ťin-pchingem.",
+   "location": "Východní moře"
+  }
+ }
+}

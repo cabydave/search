@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2026-12-09",
+ "overview": "Dagens globala händelser inkluderar politiska förskjutningar i Tyskland och pågående spänningar i Mellanöstern som involverar Iran, Saudiarabien och Libanon. Internationella rättsliga åtgärder pågår också, där USA åtalat enskilda personer för omdirigering av teknologi och Storbritannien förföljer åtal mot en brittisk-iransk medborgare för påstådd spionverksamhet.",
+ "events": {
+  "c72b6ad7ad9b": {
+   "title": "Högerextrema AfD-partiet tar kontroll över delstatsregeringen i Sachsen-Anhalt",
+   "summary": "Alternativ för Tyskland (AfD), en högerextrem parti, har tagit makten i delstaten Sachsen-Anhalt i Tyskland. Ulrich Siegmund från AfD blev statsminister efter att ha övervunnit motstånd från andra partier. Tusentals människor samlades i hela Tyskland efter segern.",
+   "whyItMatters": "Valet av Tysklands första högerextrema statsminister sedan andra världskriget har konsekvenser bortom Tyskland.",
+   "location": "Tyskland"
+  },
+  "2d16fc7a4ba5": {
+   "title": "Iran inför en dagars stängning mitt i influensavågen och bränslebrist",
+   "summary": "Iran beordrade på onsdagen en endagarsstängning av statliga myndigheter och företag. Åtgärden vidtogs för att spara bränsle på grund av kraftigt ökande influensainfektioner och problem med energiförsörjningen. Amerikanska tjänstemän har uttalat att amerikansk ekonomisk press har fört Teheran till bristningsgränsen.",
+   "whyItMatters": "Stängningen belyser utmaningar som Iran står inför inför vintern på grund av energibrist och krigets effekter.",
+   "location": "Iran"
+  },
+  "f7d927d6e4df": {
+   "title": "Houthi-attack skadar Tower i Saudiarabien, 13 skadade",
+   "summary": "Houthi-rebeller attackerade Kingdom Tower i Riyad, Saudiarabien, vilket skadade dess fasad och ledde till att 13 personer skadades. Detta angrepp är en del av en serie Houthi-angrepp mot saudisk infrastruktur. Houthi-milisen uppger att attacken var ett svar på saudiska attacker i Jemen.",
+   "whyItMatters": "Anfallet mot landmärketorn beskrevs av vissa som ett försök att skicka en kraftfull signal.",
+   "location": "Saudiarabien"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot säkrar ultraortodox partiellt stöd inför israeliskt val",
+   "summary": "Gadi Eisenkot, en oppositionsledare, har kommit överens med en ultraortodox parti om att ansluta sig till hans koalition. Denna utveckling kommer samtidigt som Eisenkot förbereder sig för att på torsdag be Israels parlament godkänna hans föreslagna regering, vilket potentiellt skulle ersätta premiärminister Benjamin Netanyahu.",
+   "whyItMatters": "Avtalet med den ultraortodoxa partin ses som att man tagit bort ett betydande hinder för Eisenkots ansats att bli premiärminister.",
+   "location": "Israel"
+  },
+  "2fab9e6d6ffc": {
+   "title": "Storbritanniens säkerhetsminister säger att Iran troligen ligger bakom cyberattacken i juli mot ett brittiskt företag",
+   "summary": "Den brittiska regeringen uppger att Iran med \"stor sannolikhet\" stod bakom en cyberattack som drabbade ett brittiskt företag i juli. Enligt uppgift var detta incident en del av en global kampanj riktad mot industriella enheter.",
+   "whyItMatters": "Säkerhetsministern varnade för att nationella stater i allt högre grad använder offensiva cyberr operationer utanför konflikter.",
+   "location": "Storbritannien"
+  },
+  "1caa9fd82f0b": {
+   "title": "USA åtalar chef för konspiration att omdirigera Nvidia-chip till Kina",
+   "summary": "USA:s justitiedepartement har åtalat tre personer, däribland en kinesisk chef, för att ha konspirerat för att olagligt omdirigera datorservrar med Nvidias teknik till Kina. En chef är kopplad till det singaporianska företaget Megaspeed, som är centralt i skandalen. Åtalen tillkännagavs på tisdagen.",
+   "whyItMatters": "Händelsen har dragit uppmärksamhet till hur Kina fick tag på restriktiva AI-chip, som betraktas som en nyckelfaktor i USA:s och Kinas AI-lopp.",
+   "location": "Förenta staterna"
+  },
+  "137d265b9990": {
+   "title": "Hezbollah-anhängare blockerar vägar i Beirut mitt under regeringsdödläget",
+   "summary": "Protester av Hezbollah-anhängare har inneburit stängda vägar över hela Beirut medan den politiska blockaden med den libanesiska regeringen fortsätter. Demonstrationerna ägde rum efter regeringens beslut att hänskjuta 13 personer till en högsta domstol för misstanke om smuggling av sprängämnen till gruppen som stöds av Iran. Under protesterna kastade Hezbollah-anhängare fyrverkerier mot säkerhetsstyrkorna, vilka svarade genom att avfyra tårgas för att sprida upp folkmassorna.",
+   "whyItMatters": "De pågående spänningarna väcker farhågor för potentiell bredare instabilitet i hela Libanon.",
+   "location": "Libanon"
+  },
+  "7014af382fa5": {
+   "title": "Brittisk-iransk man åtalad för spioneri för Iran bland utrikesdepartementets personal",
+   "summary": "Den brittiska polisen har åtalat Siavash Rastinifard, medborgare i Storbritannien och Iran, för ett brott mot nationell säkerhet för att han påstås ha spionerat på personal vid utrikesdepartementet för Irans räkning. Utrikesministern kallade till sig den iranska ambassadören efter åtalet. Rastinifard påstås ha bedrivit övervakning av personalen.",
+   "whyItMatters": "Händelsen har förvärrat spänningarna mellan Storbritannien och Iran.",
+   "location": "Storbritannien"
+  },
+  "6d02ad379345": {
+   "title": "Nordkorea avfyrar ballistiska missiler mot havet",
+   "summary": "Sydkoreas militär rapporterade att Nordkorea på onsdagen avfyrade flera kortdistansballistiska missiler mot Östersjön. Avfyrningarna ägde rum några dagar efter att Nordkoreas ledare Kim Jong-un avslutat ett statsbesök i Kina.",
+   "whyItMatters": "Missiltesterna ägde rum mitt i regional diplomatik, inklusive ett möte mellan Kim Jong-un och Kinas Xi Jinping.",
+   "location": "Östersjön"
+  },
+  "55e8c40e6a6c": {
+   "title": "Brittiska åklagare åtalar Andrew Tate för fyra nya anklagelser om sexuell aktivitet",
+   "summary": "Brittiska åklagare har åtalat influencern Andrew Tate för fyra nya åtalspunkter om sexuell aktivitet som involverar en 15-årig flicka. Dessa åtalspunkter tillkännagavs på onsdagen och utgör ett tillägg till 42 befintliga åtalspunkter i Storbritannien, vilka inkluderar våldtäkt och prostitution.",
+   "whyItMatters": null,
+   "location": "Storbritannien"
+  }
+ }
+}

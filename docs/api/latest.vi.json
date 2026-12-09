@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-08",
- "overview": "Các sự kiện toàn cầu hôm nay bao gồm những chuyển biến chính trị tại Đức và Israel, cùng với căng thẳng quốc tế liên quan đến các mối đe dọa chính sách từ Mỹ. Các tin tức quan trọng khác bao gồm vụ tấn công chết người trong tàu điện ngầm ở New York, những hình ảnh không gian quan trọng từ NASA, và các kế hoạch phát triển quy mô lớn tại Việt Nam.",
+ "date": "2026-12-09",
+ "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm những chuyển biến chính trị tại Đức và căng thẳng đang tiếp diễn ở Trung Đông liên quan đến Iran, Ả Rập Xê Út và Lebanon. Các hành động pháp lý quốc tế cũng đang diễn ra, khi Mỹ truy tố các cá nhân về việc chuyển hướng công nghệ và Anh tiến hành truy tố một công dân Anh-Iran vì bị cáo buộc gián điệp.",
  "events": {
-  "b57b2eecf0c0": {
-   "title": "Chính trị gia cực hữu lần đầu tiên kể từ Thế chiến II được bầu làm thủ hiến một bang của Đức",
-   "summary": "Ulrich Siegmund, ứng cử viên 36 tuổi đến từ Đảng Thay thế cho nước Đức cực hữu (AfD), đã được bầu làm thủ hiến bang Sachsen-Anhalt, một bang nhỏ ở miền đông nước Đức. AfD giành được gần 44% số phiếu trong cuộc bầu cử cấp bang hồi tháng Chín, và Siegmund đã thắng phiếu tại nghị viện vào thứ Ba.",
-   "whyItMatters": "Chiến thắng này đánh dấu lần đầu tiên một đảng cực hữu nắm quyền ở Đức kể từ Thế chiến thứ hai.",
+  "c72b6ad7ad9b": {
+   "title": "Đảng AfD cực hữu nắm quyền kiểm soát chính quyền bang Sachsen-Anhalt",
+   "summary": "Đảng Đường lối Thay thế cho nước Đức (AfD), một đảng cực hữu, đã nắm quyền tại bang Sachsen-Anhalt của Đức. Ulrich Siegmund thuộc AfD đã trở thành thủ hiến sau khi vượt qua sự phản đối từ các đảng khác. Hàng nghìn người đã tụ tập trên khắp nước Đức sau chiến thắng này.",
+   "whyItMatters": "Việc bầu ra thủ hiến bang cánh hữu cực đoan đầu tiên của Đức kể từ Thế chiến thứ hai có những hệ lụy vượt ra ngoài phạm vi Đức.",
    "location": "Đức"
   },
-  "fd4c8a23af46": {
-   "title": "Gadi Eisenkot nỗ lực thành lập chính phủ Israel mới để thay thế Netanyahu",
-   "summary": "Gadi Eisenkot, cựu Tham mưu trưởng quân đội, đang cố gắng thành lập một chính phủ mới tại Israel để thay thế Thủ tướng Benjamin Netanyahu. Eisenkot cho biết ông đã có được đủ sự ủng hộ để thành lập một liên minh cầm quyền, dù ông thừa nhận không biết chính xác ai sẽ nằm trong liên minh đó. Các cuộc đàm phán vẫn đang diễn ra, bao gồm với đảng Chủ nghĩa Do Thái Torah Thống nhất cực hữu về các vấn đề như miễn trừ quân sự.",
-   "whyItMatters": "Nỗ lực của Eisenkot nhằm thành lập một chính phủ mới là một canh bạc mang tính lịch sử, khi liên minh hiện tại đang đối mặt với cuộc bỏ phiếu tín nhiệm tại Knesset.",
+  "2d16fc7a4ba5": {
+   "title": "Iran áp đặt lệnh đóng cửa một ngày giữa làn sóng cúm và tình trạng khan hiếm nhiên liệu",
+   "summary": "Iran đã ra lệnh đóng cửa các cơ quan chính phủ và doanh nghiệp trong một ngày vào thứ Tư. Biện pháp này được thực hiện nhằm tiết kiệm nhiên liệu do số ca nhiễm cúm tăng vọt và các vấn đề về nguồn cung năng lượng. Các quan chức Mỹ đã tuyên bố rằng áp lực kinh tế từ Mỹ đã đẩy Tehran đến bờ vực.",
+   "whyItMatters": "Việc đóng cửa làm nổi bật những thách thức mà Iran phải đối mặt trước mùa đông do thiếu hụt năng lượng và tác động của cuộc chiến.",
+   "location": "Iran"
+  },
+  "f7d927d6e4df": {
+   "title": "Cuộc tấn công của Houthi làm hư hại Tháp Vương quốc Ả Rập Xê Út, khiến 13 người bị thương",
+   "summary": "Lực lượng nổi dậy Houthi đã tấn công Tháp Kingdom ở Riyadh, Ả Rập Xê Út, làm hư hại mặt tiền tòa tháp và khiến 13 người bị thương. Cuộc tấn công này là một phần trong loạt vụ tấn công của Houthi nhằm vào cơ sở hạ tầng của Ả Rập Xê Út. Lực lượng dân quân Houthi tuyên bố cuộc tấn công là hành động trả đũa các cuộc tấn công của Ả Rập Xê Út tại Yemen.",
+   "whyItMatters": "Cuộc tấn công vào tháp biểu tượng đã được một số người mô tả là nỗ lực nhằm gửi đi một thông điệp mạnh mẽ.",
+   "location": "Ả Rập Xê Út"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot giành được sự ủng hộ của đảng Siêu Chính thống trước cuộc bỏ phiếu tại Israel",
+   "summary": "Gadi Eisenkot, một lãnh đạo phe đối lập, đã đạt thỏa thuận với một đảng cực hữu Do Thái để gia nhập liên minh của ông. Diễn biến này xảy ra trong lúc Eisenkot chuẩn bị yêu cầu quốc hội Israel phê chuẩn chính phủ do ông đề xuất vào thứ Năm, có khả năng thay thế Thủ tướng Benjamin Netanyahu.",
+   "whyItMatters": "Thỏa thuận với đảng cực đoan Chính thống được xem là đã gỡ bỏ một trở ngại lớn cho nỗ lực của Eisenkot nhằm trở thành thủ tướng.",
    "location": "Israel"
   },
-  "ccbc6ba2631c": {
-   "title": "Trump đe dọa rút quân và cắt viện trợ cho Ukraine trong bối cảnh chính phủ Mỹ đóng cửa",
-   "summary": "Donald Trump đã đe dọa rút quân Mỹ khỏi châu Á, châu Âu và châu Phi, đồng thời ngừng viện trợ cho Ukraine nếu chính phủ Mỹ đóng cửa. Những lời đe dọa này được đưa ra trước hạn chót mà các nhà lập pháp phải phê duyệt một biện pháp chi tiêu.",
-   "whyItMatters": "Động thái này nhằm gây áp lực lên Đảng Dân chủ và Đảng Cộng hòa để họ đạt được thỏa thuận về ngân sách.",
+  "2fab9e6d6ffc": {
+   "title": "Bộ trưởng An ninh Anh cho biết Iran nhiều khả năng đứng sau vụ tấn công mạng hồi tháng 7 nhằm vào một công ty Anh",
+   "summary": "Chính phủ Anh tuyên bố rằng Iran \"rất có khả năng\" đứng sau một cuộc tấn công mạng đã ảnh hưởng đến một công ty Anh vào tháng 7. Theo báo cáo, sự việc này là một phần của chiến dịch toàn cầu nhắm vào các thiết bị công nghiệp.",
+   "whyItMatters": "Bộ trưởng An ninh cảnh báo rằng các quốc gia-dân tộc ngày càng sử dụng các hoạt động mạng tấn công bên ngoài bối cảnh xung đột.",
+   "location": "Vương quốc Anh"
+  },
+  "1caa9fd82f0b": {
+   "title": "Mỹ buộc tội một quan chức cấp cao âm mưu chuyển chip Nvidia sang Trung Quốc",
+   "summary": "Bộ Tư pháp Hoa Kỳ đã buộc tội ba cá nhân, trong đó có một giám đốc điều hành người Trung Quốc, về tội âm mưu chuyển trái phép các máy chủ máy tính sử dụng công nghệ của Nvidia sang Trung Quốc. Một giám đốc điều hành có liên hệ với công ty Singapore Megaspeed, đơn vị đóng vai trò trung tâm trong vụ bê bối. Các cáo buộc đã được công bố vào thứ Ba.",
+   "whyItMatters": "Vụ việc đã thu hút sự chú ý đến cách Trung Quốc có được các chip AI bị hạn chế, vốn được coi là yếu tố then chốt trong cuộc đua AI Mỹ - Trung.",
    "location": "Hoa Kỳ"
   },
-  "7e468dc99686": {
-   "title": "Kẻ sát nhân bị kết án người Bỉ trốn khỏi nhà tù bằng cách giả dạng thành con gái",
-   "summary": "Jessica Lancini, người đang thụ án 30 năm tại một nhà tù gần Brussels vì tội sát hại chồng cũ vào năm 2019, đã trốn thoát bằng cách đổi quần áo với con gái tuổi teen của mình trong một lần thăm riêng. Các nhà chức trách cho biết cô đã trốn khỏi cơ sở này nằm ngay bên ngoài Brussels.",
-   "whyItMatters": "Một luật sư của kẻ bỏ trốn đã kêu gọi cô ấy đầu hàng.",
-   "location": "Bỉ"
+  "137d265b9990": {
+   "title": "Những người ủng hộ Hezbollah chặn đường ở Beirut trong bối cảnh đối đầu giữa chính phủ",
+   "summary": "Các cuộc biểu tình của những người ủng hộ Hezbollah đã khiến nhiều tuyến đường trên khắp Beirut bị phong tỏa, trong bối cảnh tình trạng đối đầu chính trị với chính phủ Lebanon vẫn tiếp diễn. Các cuộc biểu tình diễn ra sau quyết định của chính phủ đưa 13 cá nhân ra tòa án cấp cao vì bị nghi buôn lậu chất nổ cho nhóm được Iran hậu thuẫn này. Trong các cuộc biểu tình, những người ủng hộ Hezbollah đã ném pháo hoa vào lực lượng an ninh; lực lượng này đã đáp trả bằng cách bắn hơi cay để giải tán đám đông.",
+   "whyItMatters": "Những căng thẳng đang diễn ra làm dấy lên lo ngại về khả năng xảy ra bất ổn rộng hơn trên toàn Liban.",
+   "location": "Liban"
   },
-  "b3445f07d4d3": {
-   "title": "Ba thiếu niên bị buộc tội sau cái chết của đầu bếp Trung Quốc trong vụ tấn công trên tàu điện ngầm New York",
-   "summary": "Đầu bếp người Trung Quốc Liang Jie Cai, còn được gọi là Jacky, đã tử vong sau khi bị đánh đập dã man trên sân ga tàu điện ngầm ở thành phố New York. Ba thiếu niên đã bị buộc tội liên quan đến vụ tấn công gây tử vong, trong đó một nghi phạm mới 12 tuổi vào thời điểm xảy ra vụ tấn công. Sự việc đã làm bùng lên các cuộc biểu tình trên khắp nước Mỹ và những lời kêu gọi từ Trung Quốc yêu cầu trừng phạt nghiêm khắc những kẻ tấn công.",
-   "whyItMatters": "Cái chết đã làm bùng phát các cuộc biểu tình và dẫn đến yêu cầu từ Trung Quốc về việc hành động nhằm chống lại bạo lực.",
-   "location": "Hoa Kỳ"
+  "7014af382fa5": {
+   "title": "Người Anh gốc Iran bị buộc tội do thám cho Iran trong đội ngũ Bộ Ngoại giao",
+   "summary": "Cảnh sát Anh đã buộc tội Siavash Rastinifard, công dân Anh-Iran, về tội xâm phạm an ninh quốc gia do bị cáo buộc do thám nhân viên Bộ Ngoại giao cho Iran. Bộ trưởng Ngoại giao đã triệu tập đại sứ Iran sau các cáo buộc này. Rastinifard bị cáo buộc đã tiến hành theo dõi nhân viên.",
+   "whyItMatters": "Sự việc đã làm gia tăng căng thẳng giữa Anh và Iran.",
+   "location": "Vương quốc Anh"
   },
-  "2de9f5b454aa": {
-   "title": "Alexandria Ocasio-Cortez công bố tranh cử Thượng viện Hoa Kỳ năm 2028",
-   "summary": "Nữ nghị sĩ Đảng Dân chủ Alexandria Ocasio-Cortez đã công bố ý định tranh cử vào Thượng viện Hoa Kỳ năm 2028. Bà cho biết dự định tranh cử để kế nhiệm Lãnh đạo phe thiểu số tại Thượng viện Chuck Schumer sau khi ông nghỉ hưu.",
-   "whyItMatters": "Thông báo này giải đáp những đồn đoán về khả năng Ocasio-Cortez tranh cử tổng thống.",
-   "location": "Hoa Kỳ"
+  "6d02ad379345": {
+   "title": "Triều Tiên bắn tên lửa đạn đạo về phía biển",
+   "summary": "Quân đội Hàn Quốc đưa tin rằng Triều Tiên đã bắn nhiều tên lửa đạn đạo tầm ngắn về phía Biển Đông vào thứ Tư. Các vụ phóng diễn ra vài ngày sau khi nhà lãnh đạo Triều Tiên Kim Jong-un kết thúc chuyến thăm cấp nhà nước tới Trung Quốc.",
+   "whyItMatters": "Các cuộc thử tên lửa diễn ra trong bối cảnh ngoại giao khu vực, bao gồm cuộc gặp giữa Kim Jong-un và Tập Cận Bình của Trung Quốc.",
+   "location": "Biển Đông"
   },
-  "f180a5e39a49": {
-   "title": "NASA công bố những hình ảnh đầu tiên từ Kính viễn vọng Không gian Nancy Grace Roman",
-   "summary": "NASA đã công bố những hình ảnh đầu tiên do Kính viễn vọng Không gian Nancy Grace Roman của cơ quan này chụp được. Kính viễn vọng đã phát hành bảy hình ảnh thể hiện sự bao la và vẻ đẹp của vũ trụ. Những hình ảnh này bao gồm các cảnh nhìn về những vách đá vũ trụ và các ngôi sao của Tinh vân Carina.",
-   "whyItMatters": "Các nhà khoa học hy vọng kính viễn vọng sẽ mở ra một kỷ nguyên mới của thiên văn học.",
-   "location": null
-  },
-  "dfafdc80874b": {
-   "title": "Pakistan thực hiện cuộc không kích qua đêm tại tỉnh Nimroz của Afghanistan",
-   "summary": "Pakistan xác nhận một cuộc không kích qua đêm tại tỉnh Nimroz của Afghanistan, khiến hơn ba chục người thiệt mạng. Cuộc tấn công nhắm vào một địa điểm mà Pakistan cho là có liên quan đến vụ tấn công chết người nhằm vào dự án khai thác mỏ Reko Diq ở tây nam Pakistan. Chính quyền Afghanistan đưa tin rằng các cuộc không kích của Pakistan đã đánh trúng một chốt an ninh, khiến ba binh sĩ thiệt mạng.",
-   "whyItMatters": "Vụ tấn công xảy ra sau khi Islamabad quy trách nhiệm về vụ tấn công một khu mỏ ở Balochistan cho các phần tử vũ trang có căn cứ tại Afghanistan.",
-   "location": "Afghanistan"
-  },
-  "da2839f52261": {
-   "title": "Trump dự định dùng tiền thỏa thuận TikTok để xây Cổng Vòm Washington",
-   "summary": "Nhà Trắng cho biết 300 triệu USD từ thỏa thuận của TikTok sẽ được dùng để tài trợ cho công trình cổng chiến thắng cao 76 mét đang được đề xuất tại Washington. Phó Tổng thống JD Vance nói rằng số tiền này sẽ mang lại lợi ích cho người dân Mỹ, trong khi một bản ghi nhớ của Bộ Tư pháp biện minh cho việc sử dụng số tiền từ thỏa thuận để nâng cấp Washington.",
-   "whyItMatters": "Việc sử dụng quỹ định cư cho một dự án xây dựng của tổng thống đã làm dấy lên những câu hỏi từ các chuyên gia và nhà lập pháp.",
-   "location": "Hoa Kỳ"
-  },
-  "3ae8f537b701": {
-   "title": "Việt Nam công bố kế hoạch xây Trump Tower tại Hà Nội với giá trị 919 triệu USD",
-   "summary": "Việt Nam đã công bố kế hoạch xây dựng Trump Tower cao 86 tầng tại Hà Nội, một dự án đa chức năng bao gồm 30 biệt thự tầng thấp. Dự án có chi phí hơn 900 triệu USD, dự kiến khởi công vào quý ba năm 2027 và hoàn thành vào năm 2033.",
-   "whyItMatters": "Thông báo được đưa ra trong bối cảnh Việt Nam đang tìm kiếm một thỏa thuận thương mại với Mỹ, giữa lúc các cuộc thảo luận đang diễn ra về khả năng Mỹ áp thuế quan đối với hàng nhập khẩu từ Việt Nam.",
-   "location": "Việt Nam"
+  "55e8c40e6a6c": {
+   "title": "Các công tố viên Anh buộc tội Andrew Tate với bốn tội danh hoạt động tình dục mới",
+   "summary": "Các công tố viên Anh đã buộc tội người có ảnh hưởng Andrew Tate với bốn tội danh mới liên quan đến hoạt động tình dục với một cô gái 15 tuổi. Các cáo buộc này được công bố vào thứ Tư và bổ sung thêm vào 42 tội danh hiện có tại Anh, bao gồm hiếp dâm và mại dâm.",
+   "whyItMatters": null,
+   "location": "Vương quốc Anh"
   }
  }
 }

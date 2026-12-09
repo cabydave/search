@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-08",
- "overview": "Os eventos globais de hoje incluem mudanças políticas na Alemanha e em Israel, além de tensões internacionais envolvendo ameaças à política dos EUA. Outras notícias importantes abrangem um ataque fatal no metrô de Nova York, imagens espaciais significativas da NASA e planos de desenvolvimento em larga escala no Vietnã.",
+ "date": "2026-12-09",
+ "overview": "Os eventos globais de hoje incluem mudanças políticas na Alemanha e tensões contínuas no Oriente Médio envolvendo Irã, Arábia Saudita e Líbano. Também estão ocorrendo ações legais internacionais: os EUA acusam indivíduos por desvio de tecnologia, e o Reino Unido move acusações contra um cidadão britânico-iraniano por suposta espionagem.",
  "events": {
-  "b57b2eecf0c0": {
-   "title": "Político de extrema direita é eleito primeiro-ministro de estado alemão pela primeira vez desde a Segunda Guerra Mundial",
-   "summary": "Ulrich Siegmund, candidato de 36 anos da extrema-direita Alternativa para a Alemanha (AfD), foi eleito primeiro-ministro da Saxônia-Anhalt, um pequeno estado do leste da Alemanha. A AfD obteve quase 44% dos votos nas eleições estaduais de setembro, e Siegmund venceu a votação no parlamento na terça-feira.",
-   "whyItMatters": "Esta vitória marca a primeira vez que um partido de extrema direita assume o poder na Alemanha desde a Segunda Guerra Mundial.",
+  "c72b6ad7ad9b": {
+   "title": "Partido de extrema direita AfD assume controle do governo estadual da Saxônia-Anhalt",
+   "summary": "A Alternativa para a Alemanha (AfD), um partido de extrema direita, assumiu o poder no estado da Saxônia-Anhalt, na Alemanha. Ulrich Siegmund, do AfD, tornou-se primeiro-ministro após superar a resistência de outros partidos. Milhares de pessoas se reuniram em toda a Alemanha após a vitória.",
+   "whyItMatters": "A eleição do primeiro ministro estadual de extrema direita da Alemanha desde a Segunda Guerra Mundial tem implicações que vão além da Alemanha.",
    "location": "Alemanha"
   },
-  "fd4c8a23af46": {
-   "title": "Gadi Eisenkot se esforça para formar novo governo israelense que substitua Netanyahu",
-   "summary": "Gadi Eisenkot, ex-chefe do Estado-Maior das Forças Armadas, está tentando formar um novo governo em Israel para substituir o primeiro-ministro Benjamin Netanyahu. Eisenkot afirmou ter garantido apoio suficiente para formar uma coalizão governamental, embora tenha admitido não saber exatamente quem faria parte dela. As negociações continuam, incluindo com o partido ultraortodoxo União Judaísmo da Torá, sobre questões como a isenção militar.",
-   "whyItMatters": "A tentativa de Eisenkot de formar um novo governo representa uma aposta histórica, já que a coalizão atual enfrenta uma votação de confiança no Knesset.",
+  "2d16fc7a4ba5": {
+   "title": "Irã impõe fechamento de um dia em meio ao surto de gripe e escassez de combustível",
+   "summary": "O Irã ordenou o fechamento por um dia dos órgãos governamentais e das empresas na quarta-feira. A medida foi tomada para economizar combustível devido ao aumento acentuado das infecções por gripe e aos problemas no fornecimento de energia. Autoridades dos EUA afirmaram que a pressão econômica americana levou Teerã à beira do colapso.",
+   "whyItMatters": "O apagão destaca os desafios que o Irã enfrenta com a chegada do inverno devido à escassez de energia e ao impacto da guerra.",
+   "location": "Irã"
+  },
+  "f7d927d6e4df": {
+   "title": "Ataque dos Houthi danifica torre do Reino da Arábia Saudita e fere 13",
+   "summary": "Rebeldes houthis atingiram a Torre Kingdom em Riade, Arábia Saudita, danificando sua fachada e ferindo 13 pessoas. Este ataque faz parte de uma série de ataques houthis contra infraestruturas sauditas. A milícia houthi declarou que o ataque foi em retaliação a ataques sauditas no Iêmen.",
+   "whyItMatters": "O ataque à torre emblemática foi descrito por alguns como uma tentativa de enviar uma mensagem poderosa.",
+   "location": "Arábia Saudita"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot Garante Apoio do Partido Ultraortodoxo Antes da Votação em Israel",
+   "summary": "Gadi Eisenkot, um líder da oposição, chegou a um acordo com um partido ultraortodoxo para se juntar à sua coalizão. Esse desdobramento ocorre enquanto Eisenkot se prepara para pedir ao parlamento de Israel que aprove seu governo proposto na quinta-feira, podendo substituir o primeiro-ministro Benjamin Netanyahu.",
+   "whyItMatters": "O acordo com o partido ultraortodoxo é visto como a superação de um obstáculo significativo para a candidatura de Eisenkot a primeiro-ministro.",
    "location": "Israel"
   },
-  "ccbc6ba2631c": {
-   "title": "Trump ameaça retirar tropas e cortar ajuda à Ucrânia devido ao shutdown nos EUA",
-   "summary": "Donald Trump ameaçou retirar as tropas dos EUA da Ásia, da Europa e da África, e suspender a ajuda à Ucrânia se o governo dos EUA for fechado. As ameaças foram feitas antes do prazo para que os legisladores aprovem uma medida de gastos.",
-   "whyItMatters": "A medida tem como objetivo pressionar Democratas e Republicanos a chegarem a um acordo sobre o orçamento.",
+  "2fab9e6d6ffc": {
+   "title": "Ministro da Segurança do Reino Unido diz que Irã provavelmente está por trás de ciberataque em julho contra empresa britânica",
+   "summary": "O governo do Reino Unido afirmou que o Irã tinha \"grande probabilidade\" de estar por trás de um ciberataque que afetou uma empresa britânica em julho. Segundo relatos, esse incidente fez parte de uma campanha global voltada a dispositivos industriais.",
+   "whyItMatters": "O ministro da Segurança alertou que os Estados-nação estão cada vez mais utilizando operações cibernéticas ofensivas fora de conflitos.",
+   "location": "Reino Unido"
+  },
+  "1caa9fd82f0b": {
+   "title": "EUA Acusam Executivo de Conspirar para Desviar Chips da Nvidia para a China",
+   "summary": "O Departamento de Justiça dos EUA acusou três indivíduos, incluindo um executivo chinês, de conspirar para desviar ilegalmente para a China servidores de computador com tecnologia da Nvidia. Um dos executivos está ligado à empresa singapurense Megaspeed, que é central no escândalo. As acusações foram anunciadas na terça-feira.",
+   "whyItMatters": "O incidente chamou a atenção para a forma como a China obteve chips de IA restritos, considerados um elemento-chave na corrida entre EUA e China pela IA.",
    "location": "Estados Unidos"
   },
-  "7e468dc99686": {
-   "title": "Assassino Belga Condenado Foge da Prisão Disfarçado de Filha",
-   "summary": "Jessica Lancini, que cumpria 30 anos de prisão em uma penitenciária perto de Bruxelas pelo assassinato do ex-marido em 2019, fugiu trocando de roupa com a filha adolescente durante uma visita privada. As autoridades informaram que ela escapou da unidade situada nos arredores de Bruxelas.",
-   "whyItMatters": "Um advogado do fugitivo pediu que ela se entregasse.",
-   "location": "Bélgica"
+  "137d265b9990": {
+   "title": "Apoiadores do Hezbollah bloqueiam estradas em Beirute em meio ao impasse governamental",
+   "summary": "Protestos de apoiadores do Hezbollah envolveram o fechamento de estradas em toda Beirute, enquanto continua o impasse político com o governo libanês. As manifestações ocorreram devido à decisão do governo de encaminhar 13 pessoas a um tribunal superior por suspeita de contrabando de explosivos para o grupo apoiado pelo Irã. Durante os protestos, apoiadores do Hezbollah lançaram fogos de artifício contra as forças de segurança, que responderam disparando gás lacrimogêneo para dispersar as multidões.",
+   "whyItMatters": "As tensões contínuas geram preocupações com uma possível instabilidade mais ampla em todo o Líbano.",
+   "location": "Líbano"
   },
-  "b3445f07d4d3": {
-   "title": "Três adolescentes são acusados após cozinheiro chinês morrer em ataque no metrô de Nova York",
-   "summary": "O chef chinês Liang Jie Cai, também conhecido como Jacky, morreu após ser severamente espancado em uma plataforma do metrô de Nova York. Três adolescentes foram acusados em conexão com o ataque fatal, sendo que um dos suspeitos tinha 12 anos no momento do ataque. O incidente provocou protestos em todo os EUA e apelos da China por punição severa aos agressores.",
-   "whyItMatters": "A morte provocou protestos e levou a China a exigir ações contra a violência.",
-   "location": "Estados Unidos"
+  "7014af382fa5": {
+   "title": "Homem britânico-iraniano é acusado de espionar para o Irã entre funcionários do Ministério das Relações Exteriores",
+   "summary": "A polícia britânica acusou Siavash Rastinifard, um cidadão britânico-iraniano, de crime contra a segurança nacional por supostamente espionar funcionários do Ministério das Relações Exteriores para o Irã. O Secretário de Relações Exteriores convocou o embaixador iraniano após as acusações. Alega-se que Rastinifard realizou vigilância sobre os funcionários.",
+   "whyItMatters": "O incidente intensificou as tensões entre o Reino Unido e o Irã.",
+   "location": "Reino Unido"
   },
-  "2de9f5b454aa": {
-   "title": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado dos EUA em 2028",
-   "summary": "A congressista democrata Alexandria Ocasio-Cortez anunciou sua intenção de concorrer ao Senado dos Estados Unidos em 2028. Ela declarou que planeja se candidatar para suceder o líder da minoria no Senado, Chuck Schumer, após a aposentadoria dele.",
-   "whyItMatters": "O anúncio aborda as especulações sobre uma possível candidatura presidencial de Ocasio-Cortez.",
-   "location": "Estados Unidos"
+  "6d02ad379345": {
+   "title": "Coreia do Norte Dispara Mísseis Balísticos em Direção ao Mar",
+   "summary": "Os militares da Coreia do Sul informaram que a Coreia do Norte disparou vários mísseis balísticos de curto alcance em direção ao Mar do Leste na quarta-feira. Os lançamentos ocorreram dias após o líder norte-coreano, Kim Jong-un, concluir uma visita de Estado à China.",
+   "whyItMatters": "Os testes de mísseis ocorreram em meio à diplomacia regional, incluindo uma reunião entre Kim Jong-un e Xi Jinping, da China.",
+   "location": "Mar Leste"
   },
-  "f180a5e39a49": {
-   "title": "NASA divulga primeiras imagens do Telescópio Espacial Nancy Grace Roman",
-   "summary": "A NASA publicou as primeiras imagens capturadas por seu Telescópio Espacial Nancy Grace Roman. O telescópio divulgou sete imagens que mostram a vastidão e a beleza do universo. Essas imagens incluem vistas das falésias cósmicas e das estrelas da Nebulosa de Carina.",
-   "whyItMatters": "Os cientistas esperam que o telescópio inaugure uma nova era da astronomia.",
-   "location": null
-  },
-  "dfafdc80874b": {
-   "title": "Paquistão realizou ataque aéreo noturno na província de Nimroz, no Afeganistão",
-   "summary": "O Paquistão confirmou um ataque aéreo durante a noite na província de Nimroz, no Afeganistão, que resultou na morte de mais de três dúzias de pessoas. O ataque teve como alvo um local ligado pelo Paquistão a um assalto mortal ao projeto de mineração Reko Diq, no sudoeste do Paquistão. Autoridades afegãs informaram que os ataques aéreos paquistaneses atingiram um posto de segurança, matando três soldados.",
-   "whyItMatters": "O ataque ocorreu após Islamabad culpar militantes baseados no Afeganistão por um assalto a uma mina em Baluchistão.",
-   "location": "Afeganistão"
-  },
-  "da2839f52261": {
-   "title": "Trump planeja usar fundos do acordo do TikTok para o Arco de Washington",
-   "summary": "A Casa Branca declarou que US$ 300 milhões provenientes de um acordo com o TikTok financiariam um arco triunfal proposto com 76 metros em Washington. O vice-presidente JD Vance afirmou que os recursos beneficiariam o povo americano, enquanto um memorando do DOJ justificou o uso dos recursos do acordo para a valorização de Washington.",
-   "whyItMatters": "O uso de recursos do assentamento para um projeto de construção presidencial gerou questionamentos de especialistas e legisladores.",
-   "location": "Estados Unidos"
-  },
-  "3ae8f537b701": {
-   "title": "Vietnã revela planos para Torre Trump em Hanói, com custo de US$ 919 milhões",
-   "summary": "O Vietnã anunciou planos para uma Torre Trump de 86 andares em Hanói, um projeto de uso misto que inclui 30 vilas de baixa altura. O empreendimento, que custa mais de US$ 900 milhões, tem previsão de iniciar a construção no terceiro trimestre de 2027 e ser concluído em 2033.",
-   "whyItMatters": "O anúncio surge enquanto o Vietnã busca um acordo comercial com os EUA em meio a discussões sobre possíveis tarifas norte-americanas sobre importações vietnamitas.",
-   "location": "Vietnã"
+  "55e8c40e6a6c": {
+   "title": "Promotores do Reino Unido acusam Andrew Tate de quatro novas infrações relacionadas a atividade sexual",
+   "summary": "Promotores do Reino Unido acusaram o influenciador Andrew Tate de quatro novas infrações relacionadas a atividade sexual envolvendo uma menina de 15 anos. Essas acusações foram anunciadas na quarta-feira e se somam às 42 já existentes no Reino Unido, que incluem estupro e prostituição.",
+   "whyItMatters": null,
+   "location": "Reino Unido"
   }
  }
 }

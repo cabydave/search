@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-08",
- "overview": "Bugünkü küresel gelişmeler arasında Almanya ve İsrail'deki siyasi değişimlerin yanı sıra ABD politikası tehditlerini içeren uluslararası gerilimler yer alıyor. Diğer önemli haberler arasında New York'ta meydana gelen ölümcül metro saldırısı, NASA'dan gelen önemli uzay görüntüleri ve Vietnam'daki büyük ölçekli kalkınma planları bulunuyor.",
+ "date": "2026-12-09",
+ "overview": "Bugünkü küresel gelişmeler arasında Almanya'daki siyasi değişimler ile İran, Suudi Arabistan ve Lübnan'ın dahil olduğu Orta Doğu'daki süregelen gerilimler yer alıyor. Ayrıca uluslararası hukuki işlemler de sürüyor; ABD teknoloji aktarımı nedeniyle bireylere dava açarken, Birleşik Krallık da iddia edilen casusluk nedeniyle Britanyalı-İranlı bir vatandaşa karşı suçlamalar yürütüyor.",
  "events": {
-  "b57b2eecf0c0": {
-   "title": "Aşırı sağcı siyasetçi, II. Dünya Savaşı'ndan bu yana ilk kez Alman eyaletinin başbakanı seçildi",
-   "summary": "Aşırı sağcı Almanya İçin Alternatif (AfD) partisinden 36 yaşındaki aday Ulrich Siegmund, Almanya'nın doğusundaki küçük bir eyalet olan Saksonya-Anhalt'ın başbakanı seçildi. AfD, Eylül ayındaki eyalet seçimlerinde oyların yaklaşık %44'ünü aldı ve Siegmund Salı günü parlamentoda yapılan oylamayı kazandı.",
-   "whyItMatters": "Bu zafer, II. Dünya Savaşı'ndan bu yana Almanya'da bir aşırı sağ partinin iktidara gelmesinin ilk kez gerçekleştiğini gösteriyor.",
+  "c72b6ad7ad9b": {
+   "title": "Aşırı Sağcı AfD Partisi Saksonya-Anhalt Eyalet Hükümetinin Kontrolünü Ele Geçirdi",
+   "summary": "Aşırı sağcı bir parti olan Almanya için Alternatif (AfD), Almanya'nın Saksonya-Anhalt eyaletinde iktidarı ele geçirdi. AfD'li Ulrich Siegmund, diğer partilerin direncini aştıktan sonra başbakan oldu. Zaferin ardından Almanya genelinde binlerce kişi toplandı.",
+   "whyItMatters": "Almanya'nın İkinci Dünya Savaşı'ndan bu yana ilk aşırı sağ eyalet başbakanının seçilmesi, Almanya'nın ötesinde de etkiler doğuruyor.",
    "location": "Almanya"
   },
-  "fd4c8a23af46": {
-   "title": "Gadi Eisenkot, Netanyahu'nun Yerine Yeni İsrail Hükümeti Kurmak İçin Çaba Gösteriyor",
-   "summary": "Eski askeri genelkurmay başkanı Gadi Eisenkot, İsrail'de Başbakan Binyamin Netanyahu'nun yerine geçecek yeni bir hükümet kurmaya çalışıyor. Eisenkot, iktidar koalisyonu kurmak için yeterli desteği sağladığını belirtti; ancak koalisyonda tam olarak kimlerin yer alacağını bilmediğini de itiraf etti. Askerlik muafiyeti gibi konularla ilgili olarak aşırı Ortodoks United Torah Judaism partisiyle görüşmeler sürüyor.",
-   "whyItMatters": "Eisenkot'un yeni bir hükümet kurma girişimi, mevcut koalisyonun Knesset'te güven oylamasıyla karşı karşıya kalması nedeniyle tarihi bir risk anlamına geliyor.",
+  "2d16fc7a4ba5": {
+   "title": "İran, Grip Salgını ve Yakıt Kıtlığı Arasında Bir Günlük Kapanma Uyguluyor",
+   "summary": "İran, Çarşamba günü devlet dairelerinin ve işletmelerin bir günlüğüne kapatılması talimatını verdi. Bu önlem, artan grip enfeksiyonları ve enerji arzı sorunları nedeniyle yakıt tasarrufu sağlamak amacıyla alındı. ABD'li yetkililer, Amerikan ekonomik baskısının Tahran'ı sınırın eşiğine getirdiğini belirtti.",
+   "whyItMatters": "Kesinti, İran'ın enerji kıtlığı ve savaşın etkisi nedeniyle kışa girerken karşılaştığı zorlukları öne çıkarıyor.",
+   "location": "İran"
+  },
+  "f7d927d6e4df": {
+   "title": "Husilerin Saldırısı Suudi Krallığı Kulesine Hasar Verdi, 13 Kişi Yaralandı",
+   "summary": "Husî isyancıları, Suudi Arabistan'ın Riyad kentindeki Kingdom Tower'a saldırarak binanın cephesine hasar verdi ve 13 kişiyi yaraladı. Bu saldırı, Husîlerin Suudi altyapısına yönelik bir dizi saldırısının parçasıdır. Husî milisleri, saldırının Yemen'deki Suudi saldırılarına misilleme olduğunu açıkladı.",
+   "whyItMatters": "Simge kulesine yapılan saldırı, bazıları tarafından güçlü bir mesaj gönderme girişimi olarak nitelendirildi.",
+   "location": "Suudi Arabistan"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot, İsrail Oylaması Öncesinde Aşırı Ortodoks Partinin Desteğini Garanti Altına Aldı",
+   "summary": "Muhalefet lideri Gadi Eisenkot, koalisyonuna katılmak üzere aşırı Ortodoks bir partiyle anlaşmaya vardı. Bu gelişme, Eisenkot'un Perşembe günü İsrail parlamentosundan önerdiği hükümeti onaylamasını istemeye hazırlandığı sırada yaşandı; bu durum Başbakan Binyamin Netanyahu'nun yerini alabilecek.",
+   "whyItMatters": "Aşırı Ortodoks partisiyle yapılan anlaşma, Eisenkot'un başbakan olma adaylığı için önemli bir engelin aşıldığı şeklinde değerlendiriliyor.",
    "location": "İsrail"
   },
-  "ccbc6ba2631c": {
-   "title": "Trump, ABD Hükümetinin Kapanması Nedeniyle Asker Çekme ve Ukrayna'ya Yapılan Yardımın Azaltılmasıyla Tehdit Ediyor",
-   "summary": "Donald Trump, ABD hükümeti kapanırsa ABD birliklerini Asya, Avrupa ve Afrika'dan çekme ve Ukrayna'ya yapılan yardımı durdurma tehdidinde bulundu. Tehditler, milletvekillerinin bir harcama önlemini onaylaması için belirlenen son tarihten önce geldi.",
-   "whyItMatters": "Bu hamle, Demokratlar ve Cumhuriyetçileri bütçe konusunda anlaşmaya varmaya zorlamayı amaçlıyor.",
+  "2fab9e6d6ffc": {
+   "title": "İngiltere Güvenlik Bakanı, İran'ın Temmuz'da Bir İngiliz Şirketine Yönelik Siber Saldırının Arkasında Olma İhtimalinin Yüksek Olduğunu Söyledi",
+   "summary": "İngiltere hükümeti, İran'ın Temmuz ayında bir Britanya şirketini etkileyen siber saldırının arkasında olma ihtimalinin \"çok yüksek\" olduğunu açıkladı. Haberlere göre bu olay, endüstriyel cihazları hedef alan küresel bir kampanyanın parçasıydı.",
+   "whyItMatters": "Güvenlik bakanı, ulus devletlerin çatışma dışında giderek daha fazla saldırı amaçlı siber operasyonlar kullandığı konusunda uyardı.",
+   "location": "Birleşik Krallık"
+  },
+  "1caa9fd82f0b": {
+   "title": "ABD, Yöneticiyi Nvidia Çiplerini Çin'e Aktarmak İçin Komplo Kurmakla Suçluyor",
+   "summary": "ABD Adalet Bakanlığı, bir Çinli yönetici de dahil olmak üzere üç kişiyi, Nvidia teknolojisini barındıran bilgisayar sunucularını yasa dışı olarak Çin'e yönlendirmek amacıyla komplo kurmakla suçladı. Yöneticilerden biri, skandalın merkezinde yer alan Singapurlu Megaspeed firmasıyla bağlantılı. Suçlamalar Salı günü açıklandı.",
+   "whyItMatters": "Olay, ABD-Çin yapay zekâ yarışında kilit bir unsur olarak görülen kısıtlı yapay zekâ çiplerinin Çin tarafından nasıl elde edildiğine dikkat çekti.",
    "location": "Amerika Birleşik Devletleri"
   },
-  "7e468dc99686": {
-   "title": "Belçikalı Mahkûm Katil, Kızı Kılığına Girerek Hapisten Kaçtı",
-   "summary": "2019'da eski kocasını öldürdüğü için Brüksel yakınlarındaki bir hapishanede 30 yıl hapis cezası çeken Jessica Lancini, özel bir ziyaret sırasında genç kızıyla kıyafet değiştirerek kaçtı. Yetkililer, onun Brüksel'in hemen dışındaki cezaevinden kaçtığını açıkladı.",
-   "whyItMatters": "Kaçağın avukatı, ondan teslim olmasını istedi.",
-   "location": "Belçika"
+  "137d265b9990": {
+   "title": "Hizbullah Destekçileri, Hükümet Çıkmazı Sırasında Beyrut'ta Yolları Kapattı",
+   "summary": "Hizbullah destekçilerinin protestoları, Lübnan hükümetiyle siyasi çatışma sürerken Beyrut genelinde yol kapatmalarını da içerdi. Gösteriler, hükümetin İran destekli gruba patlayıcı kaçakçılığı şüphesiyle 13 kişiyi üst düzey bir mahkemeye sevk etme kararı üzerine gerçekleşti. Protestolar sırasında Hizbullah destekçileri güvenlik güçlerine havai fişek attı; güvenlik güçleri ise kalabalığı dağıtmak için göz yaşartıcı gaz ateşleyerek karşılık verdi.",
+   "whyItMatters": "Süregelen gerilimler, Lübnan genelinde olası daha geniş çaplı bir istikrarsızlık konusunda endişelere yol açıyor.",
+   "location": "Lübnan"
   },
-  "b3445f07d4d3": {
-   "title": "Çinli Şefin New York Metro Saldırısında Ölmesinin Ardından Üç Genç Hakkında Suçlama Yöneltildi",
-   "summary": "Jacky olarak da bilinen Çinli şef Liang Jie Cai, New York City'deki bir metro istasyonunda ağır şekilde dövüldükten sonra hayatını kaybetti. Ölümcül saldırıyla bağlantılı olarak üç genç hakkında suçlama yöneltildi; şüphelilerden biri saldırı sırasında 12 yaşındaydı. Olay, ABD genelinde protestolara ve Çin'den saldırganlara ağır ceza verilmesi çağrılarına yol açtı.",
-   "whyItMatters": "Ölüm protestolara yol açtı ve Çin'in şiddete karşı harekete geçilmesi yönündeki taleplerine neden oldu.",
-   "location": "Amerika Birleşik Devletleri"
+  "7014af382fa5": {
+   "title": "Dışişleri Bakanlığı Personeli Olarak İran Adına Casusluk Yaptığı İddiasıyla İngiliz-İranlı Adam Hakkında Suçlama Yöneltildi",
+   "summary": "İngiltere polisi, İngiliz-İranlı Siavash Rastinifard'ı İran adına Dışişleri Bakanlığı personelini casuslukla gözetlediği iddiasıyla ulusal güvenlik suçuyla suçladı. Dışişleri Bakanı, suçlamaların ardından İran büyükelçisini çağırdı. Rastinifard'ın personeli gözetlediği iddia ediliyor.",
+   "whyItMatters": "Olay, Birleşik Krallık ile İran arasındaki gerilimi artırdı.",
+   "location": "Birleşik Krallık"
   },
-  "2de9f5b454aa": {
-   "title": "Alexandria Ocasio-Cortez, 2028'de ABD Senatosu'na adaylığını açıkladı",
-   "summary": "Demokrat Kongre Üyesi Alexandria Ocasio-Cortez, 2028'de Amerika Birleşik Devletleri Senatosu'na aday olma niyetini açıkladı. Senato Azınlık Lideri Chuck Schumer emekli olduğunda onun yerine geçmek üzere aday olmayı planladığını belirtti.",
-   "whyItMatters": "Duyuru, Ocasio-Cortez'in olası başkanlık yarışına ilişkin spekülasyonlara değiniyor.",
-   "location": "Amerika Birleşik Devletleri"
+  "6d02ad379345": {
+   "title": "Kuzey Kore Denize Doğru Balistik Füzeler Fırlattı",
+   "summary": "Güney Kore ordusu, Kuzey Kore'nin Çarşamba günü Doğu Denizi'ne doğru çok sayıda kısa menzilli balistik füze fırlattığını bildirdi. Fırlatmalar, Kuzey Kore lideri Kim Jong-un'un Çin'e yaptığı devlet ziyaretini tamamlamasından birkaç gün sonra gerçekleşti.",
+   "whyItMatters": "Füze denemeleri, Kim Jong-un ile Çin'in Xi Jinping'i arasındaki görüşme de dahil olmak üzere bölgesel diplomasi sürecinin ortasında gerçekleşti.",
+   "location": "Doğu Denizi"
   },
-  "f180a5e39a49": {
-   "title": "NASA, Nancy Grace Roman Uzay Teleskobu'ndan ilk görüntüleri yayımladı",
-   "summary": "NASA, Nancy Grace Roman Uzay Teleskobu tarafından çekilen ilk görüntüleri yayımladı. Teleskop, evrenin enginliğini ve güzelliğini gösteren yedi görüntü yayımladı. Bu görüntüler arasında Carina Bulutsusu'nun kozmik uçurumlarına ve yıldızlarına ait görünümler yer alıyor.",
-   "whyItMatters": "Bilim insanları teleskopun astronomide yeni bir çağın başlangıcını getireceğini umuyor.",
-   "location": null
-  },
-  "dfafdc80874b": {
-   "title": "Pakistan, Afganistan'ın Nimroz Eyaleti'nde Gece Boyunca Hava Saldırısı Düzenledi",
-   "summary": "Pakistan, Afganistan'ın Nimroz eyaletinde gece boyunca düzenlenen bir hava saldırısını doğruladı; saldırı sonucunda otuzdan fazla kişi hayatını kaybetti. Saldırı, Pakistan tarafından güneybatı Pakistan'daki Reko Diq madencilik projesine yönelik ölümcül bir saldırıyla bağlantılı olduğu belirtilen bir mevkiye yönelikti. Afgan yetkililer, Pakistan hava saldırılarının bir güvenlik noktasına isabet ettiğini ve üç askerin öldüğünü bildirdi.",
-   "whyItMatters": "Saldırı, İslamabad'ın Belucistan'daki bir maden sahasına düzenlenen saldırının Afganistan merkezli militanlara bağlanmasının ardından meydana geldi.",
-   "location": "Afganistan"
-  },
-  "da2839f52261": {
-   "title": "Trump, TikTok Uzlaşma Fonlarını Washington Kemerli Köprüsü İçin Kullanmayı Planlıyor",
-   "summary": "Beyaz Saray, TikTok anlaşmasından elde edilecek 300 milyon doların Washington'da önerilen 76 metrelik bir zafer takı için kullanılacağını açıkladı. Başkan Yardımcısı JD Vance, fonların Amerikan halkına fayda sağlayacağını söylerken, Adalet Bakanlığı'na ait bir muhtıra anlaşma fonlarının Washington'un geliştirilmesi için kullanılmasını meşrulaştırdı.",
-   "whyItMatters": "Yerleşim fonlarının bir başkanlık inşaat projesi için kullanılması, uzmanlar ve milletvekilleri tarafından sorulara yol açtı.",
-   "location": "Amerika Birleşik Devletleri"
-  },
-  "3ae8f537b701": {
-   "title": "Vietnam, Hanoi'de 919 Milyon Dolarlık Trump Kulesi İçin Planları Açıkladı",
-   "summary": "Vietnam, Hanoi'de 86 katlı bir Trump Tower için planlar açıkladı; bu karma kullanımlı proje 30 alçak katlı villa içeriyor. 900 milyon doların üzerinde maliyeti olan geliştirme projesinin inşaatına 2027'nin üçüncü çeyreğinde başlanması ve 2033'te tamamlanması planlanıyor.",
-   "whyItMatters": "Bu açıklama, Vietnam'ın ABD'nin Vietnam ithalatına uygulayabileceği olası gümrük tarifelerine ilişkin görüşmeler sürerken ABD ile bir ticaret anlaşması aradığı bir dönemde geldi.",
-   "location": "Vietnam"
+  "55e8c40e6a6c": {
+   "title": "İngiltere Savcıları Andrew Tate'a Dört Yeni Cinsel Faaliyet Suçlaması Yöneltti",
+   "summary": "Birleşik Krallık savcıları, influencer Andrew Tate'ı 15 yaşındaki bir kızla ilgili dört yeni cinsel faaliyet suçlamasıyla itham etti. Bu suçlamalar Çarşamba günü açıklandı ve tecavüz ile fuhuşu da içeren Birleşik Krallık'taki mevcut 42 suçlamaya ekleniyor.",
+   "whyItMatters": null,
+   "location": "Birleşik Krallık"
   }
  }
 }

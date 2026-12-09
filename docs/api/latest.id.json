@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-08",
- "overview": "Peristiwa global hari ini mencakup perubahan politik di Jerman dan Israel, serta ketegangan internasional yang melibatkan ancaman kebijakan AS. Berita penting lainnya mencakup serangan fatal di kereta bawah tanah di New York, citra luar angkasa utama dari NASA, dan rencana pembangunan berskala besar di Vietnam.",
+ "date": "2026-12-09",
+ "overview": "Peristiwa global hari ini mencakup perubahan politik di Jerman dan ketegangan yang berlanjut di Timur Tengah yang melibatkan Iran, Arab Saudi, dan Lebanon. Tindakan hukum internasional juga sedang berlangsung, dengan AS menuntut individu-individu terkait penyimpangan teknologi dan Inggris mengajukan tuntutan terhadap seorang warga negara Inggris-Iran atas dugaan spionase.",
  "events": {
-  "b57b2eecf0c0": {
-   "title": "Politisi sayap kanan ekstrem terpilih sebagai perdana menteri negara bagian Jerman untuk pertama kalinya sejak Perang Dunia II",
-   "summary": "Ulrich Siegmund, kandidat berusia 36 tahun dari partai sayap kanan ekstrem Alternatif untuk Jerman (AfD), terpilih sebagai perdana menteri Sachsen-Anhalt, sebuah negara bagian kecil di Jerman timur. AfD meraih hampir 44% suara dalam pemilihan negara bagian pada September, dan Siegmund memenangkan pemungutan suara di parlemen pada hari Selasa.",
-   "whyItMatters": "Kemenangan ini menandai pertama kalinya sebuah partai sayap kanan ekstrem berkuasa di Jerman sejak Perang Dunia II.",
+  "c72b6ad7ad9b": {
+   "title": "Partai AfD Sayap Kanan Jauh Menguasai Pemerintah Negara Bagian Sachsen-Anhalt",
+   "summary": "Partai Sayap Kanan Jauh Alternatif untuk Jerman (AfD) telah berkuasa di negara bagian Sachsen-Anhalt, Jerman. Ulrich Siegmund dari AfD menjadi perdana menteri setelah mengatasi perlawanan dari partai-partai lain. Ribuan orang berkumpul di seluruh Jerman menyusul kemenangan tersebut.",
+   "whyItMatters": "Pemilihan perdana menteri negara sayap kanan ekstrem pertama Jerman sejak Perang Dunia Kedua memiliki implikasi yang melampaui Jerman.",
    "location": "Jerman"
   },
-  "fd4c8a23af46": {
-   "title": "Gadi Eisenkot Berupaya Membentuk Pemerintah Israel Baru untuk Menggantikan Netanyahu",
-   "summary": "Gadi Eisenkot, mantan Kepala Staf Militer, sedang berupaya membentuk pemerintahan baru di Israel untuk menggantikan Perdana Menteri Benjamin Netanyahu. Eisenkot menyatakan bahwa ia telah memperoleh dukungan yang cukup untuk membentuk koalisi pemerintahan, meskipun ia mengakui tidak tahu secara pasti siapa saja yang akan berada di dalamnya. Pembicaraan masih berlangsung, termasuk dengan partai ultra-Ortodoks United Torah Judaism mengenai isu-isu seperti pengecualian militer.",
-   "whyItMatters": "Upaya Eisenkot untuk membentuk pemerintahan baru merupakan taruhan bersejarah karena koalisi yang ada menghadapi pemungutan suara kepercayaan di Knesset.",
+  "2d16fc7a4ba5": {
+   "title": "Iran Memberlakukan Penutupan Selama Satu Hari di Tengah Lonjakan Flu dan Kelangkaan Bahan Bakar",
+   "summary": "Iran memerintahkan penutupan selama satu hari terhadap kantor pemerintah dan usaha pada hari Rabu. Langkah tersebut diambil untuk menghemat bahan bakar akibat lonjakan infeksi flu dan masalah pasokan energi. Pejabat AS menyatakan bahwa tekanan ekonomi Amerika telah membawa Teheran ke ambang batas.",
+   "whyItMatters": "Pemadaman tersebut menyoroti tantangan yang dihadapi Iran menjelang musim dingin akibat kelangkaan energi dan dampak perang.",
+   "location": "Iran"
+  },
+  "f7d927d6e4df": {
+   "title": "Serangan Houthi Merusak Menara Kerajaan Arab Saudi, 13 Orang Terluka",
+   "summary": "Pemberontak Houthi menyerang Kingdom Tower di Riyadh, Arab Saudi, merusak fasadnya dan melukai 13 orang. Serangan ini merupakan bagian dari serangkaian serangan Houthi terhadap infrastruktur Saudi. Milisi Houthi menyatakan bahwa serangan tersebut merupakan balasan atas serangan Saudi di Yaman.",
+   "whyItMatters": "Serangan terhadap menara penanda itu digambarkan oleh sebagian orang sebagai upaya untuk mengirimkan pesan yang kuat.",
+   "location": "Arab Saudi"
+  },
+  "9d6d675ae3d2": {
+   "title": "Eisenkot Memperoleh Dukungan Partai Ultra-Ortodoks Menjelang Pemungutan Suara Israel",
+   "summary": "Gadi Eisenkot, seorang pemimpin oposisi, telah mencapai kesepakatan dengan sebuah partai ultra-Ortodoks untuk bergabung ke dalam koalisinya. Perkembangan ini muncul saat Eisenkot bersiap meminta parlemen Israel menyetujui pemerintahan yang ia usulkan pada hari Kamis, yang berpotensi menggantikan Perdana Menteri Benjamin Netanyahu.",
+   "whyItMatters": "Kesepakatan dengan partai ultra-ortodoks dianggap telah menghilangkan hambatan besar bagi pencalonan Eisenkot menjadi perdana menteri.",
    "location": "Israel"
   },
-  "ccbc6ba2631c": {
-   "title": "Trump Ancam Penarikan Pasukan dan Pemotongan Bantuan ke Ukraina Akibat Pemadaman Pemerintah AS",
-   "summary": "Donald Trump mengancam akan menarik pasukan AS dari Asia, Eropa, dan Afrika, serta menghentikan bantuan kepada Ukraina jika pemerintah AS dibubarkan. Ancaman tersebut dilontarkan menjelang tenggat waktu bagi para anggota legislatif untuk menyetujui langkah pengeluaran.",
-   "whyItMatters": "Langkah ini dimaksudkan untuk menekan Partai Demokrat dan Partai Republik agar mencapai kesepakatan mengenai anggaran.",
+  "2fab9e6d6ffc": {
+   "title": "Menteri Keamanan Inggris Bilang Iran Kemungkinan Berada di Balik Serangan Siber Juli terhadap Perusahaan Inggris",
+   "summary": "Pemerintah Inggris menyatakan bahwa Iran \"sangat mungkin\" berada di balik serangan siber yang memengaruhi sebuah perusahaan Inggris pada bulan Juli. Insiden ini dilaporkan merupakan bagian dari kampanye global yang menargetkan perangkat industri.",
+   "whyItMatters": "Menteri Keamanan memperingatkan bahwa negara-negara semakin sering menggunakan operasi siber ofensif di luar konflik.",
+   "location": "Inggris"
+  },
+  "1caa9fd82f0b": {
+   "title": "AS Menuduh Eksekutif Bersekongkol untuk Mengalihkan Chip Nvidia ke Tiongkok",
+   "summary": "Departemen Kehakiman AS telah menuduh tiga orang, termasuk seorang eksekutif Tiongkok, atas konspirasi untuk secara ilegal memindahkan server komputer yang menggunakan teknologi Nvidia ke Tiongkok. Salah satu eksekutif tersebut terkait dengan perusahaan Singapura Megaspeed, yang menjadi inti skandal ini. Tuduhan-tuduhan tersebut diumumkan pada hari Selasa.",
+   "whyItMatters": "Insiden ini telah menarik perhatian terhadap bagaimana Tiongkok memperoleh chip AI yang dibatasi, yang dianggap sebagai elemen kunci dalam perlombaan AI AS-Tiongkok.",
    "location": "Amerika Serikat"
   },
-  "7e468dc99686": {
-   "title": "Pembunuh yang Divonis Bersalah dari Belgia Melarikan Diri dari Penjara dengan Berpura-pura Jadi Putrinya",
-   "summary": "Jessica Lancini, yang menjalani hukuman 30 tahun di sebuah penjara dekat Brussel atas pembunuhan mantan suaminya pada 2019, melarikan diri dengan menukar pakaian dengan putrinya yang masih remaja saat kunjungan pribadi. Pihak berwenang menyatakan bahwa ia melarikan diri dari fasilitas tersebut yang berada tepat di luar Brussel.",
-   "whyItMatters": "Seorang pengacara bagi buronan telah memintanya untuk menyerah.",
-   "location": "Belgia"
+  "137d265b9990": {
+   "title": "Pendukung Hezbollah Menyumbat Jalan di Beirut di Tengah Kebuntuan Pemerintah",
+   "summary": "Protes oleh pendukung Hizbullah telah menyebabkan penutupan jalan di seluruh Beirut seiring berlanjutnya kebuntuan politik dengan pemerintah Lebanon. Aksi demonstrasi tersebut terjadi atas keputusan pemerintah untuk mengirim 13 orang ke pengadilan tertinggi karena diduga melakukan penyelundupan bahan peledak bagi kelompok yang didukung Iran itu. Selama protes, pendukung Hizbullah melemparkan kembang api ke pasukan keamanan, yang kemudian merespons dengan menembakkan gas air mata untuk membubarkan kerumunan.",
+   "whyItMatters": "Ketegangan yang terus berlangsung menimbulkan kekhawatiran akan potensi ketidakstabilan yang lebih luas di seluruh Lebanon.",
+   "location": "Libanon"
   },
-  "b3445f07d4d3": {
-   "title": "Tiga Remaja Didakwa Setelah Koki Tionghoa Meninggal dalam Serangan di Kereta Bawah Tanah New York",
-   "summary": "Koki Tionghoa Liang Jie Cai, yang juga dikenal sebagai Jacky, meninggal setelah dipukuli habis-habisan di peron kereta bawah tanah New York City. Tiga remaja telah didakwa terkait serangan mematikan tersebut, dengan satu tersangka berusia 12 tahun saat serangan terjadi. Insiden ini memicu protes di seluruh AS serta seruan dari Tiongkok agar para penyerang dihukum berat.",
-   "whyItMatters": "Kematian tersebut telah memicu protes dan menimbulkan tuntutan dari Tiongkok agar ada tindakan terhadap kekerasan tersebut.",
-   "location": "Amerika Serikat"
+  "7014af382fa5": {
+   "title": "Pria Inggris-Iran Dituntut karena Mengintai untuk Iran di Kalangan Staf Kementerian Luar Negeri",
+   "summary": "Polisi Inggris menuduh Siavash Rastinifard, warga negara Inggris-Iran, atas tindak pidana keamanan nasional karena diduga melakukan spionase terhadap staf Kementerian Luar Negeri untuk Iran. Menteri Luar Negeri memanggil duta besar Iran menyusul tuduhan tersebut. Rastinifard diduga telah melakukan pengawasan terhadap para staf.",
+   "whyItMatters": "Insiden tersebut telah memperdalam ketegangan antara Inggris dan Iran.",
+   "location": "Britania Raya"
   },
-  "2de9f5b454aa": {
-   "title": "Alexandria Ocasio-Cortez mengumumkan pencalonan untuk Senat AS pada 2028",
-   "summary": "Anggota Kongres dari Partai Demokrat, Alexandria Ocasio-Cortez, telah mengumumkan niatnya untuk mencalonkan diri di Senat Amerika Serikat pada tahun 2028. Ia menyatakan bahwa ia berencana mencalonkan diri untuk menggantikan Pemimpin Minoritas Senat Chuck Schumer setelah ia pensiun.",
-   "whyItMatters": "Pengumuman tersebut menanggapi spekulasi mengenai kemungkinan Ocasio-Cortez mencalonkan diri sebagai presiden.",
-   "location": "Amerika Serikat"
+  "6d02ad379345": {
+   "title": "Korea Utara Menembakkan Rudal Balistik Menuju Laut",
+   "summary": "Militer Korea Selatan melaporkan bahwa Korea Utara menembakkan sejumlah rudal balistik jarak pendek ke Laut Timur pada hari Rabu. Peluncuran tersebut terjadi beberapa hari setelah pemimpin Korea Utara Kim Jong-un menyelesaikan kunjungan kenegaraan ke Tiongkok.",
+   "whyItMatters": "Uji coba rudal tersebut berlangsung di tengah diplomasi regional, termasuk pertemuan antara Kim Jong-un dan Xi Jinping dari Tiongkok.",
+   "location": "Laut Timur"
   },
-  "f180a5e39a49": {
-   "title": "NASA merilis gambar pertama dari Teleskop Luar Angkasa Nancy Grace Roman",
-   "summary": "NASA telah merilis gambar-gambar pertama yang ditangkap oleh Teleskop Luar Angkasa Nancy Grace Roman miliknya. Teleskop tersebut merilis tujuh gambar yang menunjukkan luasnya dan keindahan alam semesta. Gambar-gambar ini mencakup pemandangan tebing kosmik dan bintang-bintang di Nebula Carina.",
-   "whyItMatters": "Para ilmuwan berharap teleskop ini akan membuka era baru dalam astronomi.",
-   "location": null
-  },
-  "dfafdc80874b": {
-   "title": "Pakistan Melancarkan Serangan Udara Sepanjang Malam di Provinsi Nimroz, Afghanistan",
-   "summary": "Pakistan mengonfirmasi serangan udara semalam di provinsi Nimroz, Afghanistan, yang menyebabkan lebih dari tiga lusin orang tewas. Serangan itu menargetkan sebuah lokasi yang dikaitkan Pakistan dengan serangan mematikan terhadap proyek pertambangan Reko Diq di barat daya Pakistan. Otoritas Afghanistan melaporkan bahwa serangan udara Pakistan menghantam pos keamanan, menewaskan tiga tentara.",
-   "whyItMatters": "Serangan itu terjadi setelah Islamabad menyalahkan militan yang berbasis di Afghanistan atas serangan terhadap lokasi pertambangan di Balochistan.",
-   "location": "Afganistan"
-  },
-  "da2839f52261": {
-   "title": "Trump Berencana Menggunakan Dana Penyelesaian TikTok untuk Gerbang Washington",
-   "summary": "Gedung Putih menyatakan bahwa $300 juta dari penyelesaian sengketa TikTok akan membiayai rencana pembangunan gerbang kemenangan setinggi 76 meter di Washington. Wakil Presiden JD Vance mengatakan dana tersebut akan bermanfaat bagi rakyat Amerika, sementara memo Departemen Kehakiman membenarkan penggunaan dana penyelesaian untuk peningkatan kawasan Washington.",
-   "whyItMatters": "Penggunaan dana penyelesaian untuk proyek konstruksi presiden telah memicu pertanyaan dari para ahli dan anggota legislatif.",
-   "location": "Amerika Serikat"
-  },
-  "3ae8f537b701": {
-   "title": "Vietnam Mengumumkan Rencana Trump Tower Senilai $919 Juta di Hanoi",
-   "summary": "Vietnam telah mengumumkan rencana pembangunan Trump Tower setinggi 86 lantai di Hanoi, sebuah proyek campuran yang mencakup 30 vila bertingkat rendah. Proyek ini, dengan biaya lebih dari 900 juta dolar AS, dijadwalkan memulai konstruksi pada kuartal ketiga tahun 2027 dan selesai pada tahun 2033.",
-   "whyItMatters": "Pengumuman tersebut muncul saat Vietnam berupaya mencapai kesepakatan perdagangan dengan AS di tengah pembahasan mengenai potensi tarif AS terhadap impor dari Vietnam.",
-   "location": "Vietnam"
+  "55e8c40e6a6c": {
+   "title": "Jaksa Inggris Tuduh Andrew Tate dengan Empat Dakwaan Baru Terkait Aktivitas Seksual",
+   "summary": "Jaksa Inggris menuduh influencer Andrew Tate dengan empat tuduhan baru terkait aktivitas seksual yang melibatkan seorang gadis berusia 15 tahun. Tuduhan-tuduhan ini diumumkan pada hari Rabu dan merupakan tambahan dari 42 tuduhan yang sudah ada di Inggris, yang mencakup pemerkosaan dan prostitusi.",
+   "whyItMatters": null,
+   "location": "Inggris"
   }
  }
 }
