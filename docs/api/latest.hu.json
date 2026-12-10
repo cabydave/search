@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-09",
- "overview": "A mai globális események közé tartoznak a németországi politikai változások, valamint az Iránt, Szaúd-Arábiát és Libanont érintő, folyamatban lévő feszültségek a Közel-Keleten. Nemzetközi jogi eljárások is folynak: az Egyesült Államok egyéneket vádol technológia-elcsábítással, míg az Egyesült Királyság megvádol egy brit-iráni állampolgárt feltételezett kémkedéssel.",
+ "date": "2026-12-10",
+ "overview": "A mai globális események jelentős politikai fejleményeket tartalmaznak, többek között lehetséges változásokat az izraeli kormányban és a szélsőjobboldali pártok emelkedését Németországban. A nemzetközi feszültségek azonban világvezetők konfliktusokra és szankciókra vonatkozó nyilatkozataiban is megmutatkoznak, valamint olyan belső kérdésekben is, mint az energiahiány Iránban.",
  "events": {
-  "c72b6ad7ad9b": {
-   "title": "A szélsőjobboldali AfD-párt uralmat szerez a Szász-Anhalt tartományi kormány felett",
-   "summary": "A Németország Alternatívája (AfD) szélsőjobboldali párt hatalomra került Németország Szász-Anhalt tartományában. Az AfD-től Ulrich Siegmund miniszterelnök lett más pártok ellenállásának leküzdése után. A győzelem után több ezer ember gyűlt össze egész Németországban.",
-   "whyItMatters": "Németország második világháború óta első szélsőjobboldali tartományi miniszterelnökének megválasztásának vannak Németországon túli következményei.",
-   "location": "Németország"
+  "faf2933ee8d6": {
+   "title": "Putyin beszél a nyilvánossághoz, kijelenti az ukránországi győzelmet, említi a nukleáris kockázatokat",
+   "summary": "Vlagyimir Putyin elnök éves, televíziós kérdés-válasz-fórumát a orosz néppel arra használta, hogy szóhoz jutjon Ukrajna háborújáról. Kijelentette, hogy Kelet-Ukrajna meghódítása elkerülhetetlen volt, és hogy Oroszország megvizsgálja, milyen megállapodások lehetnek szóba jöhetőek a keleti donyecki régió többi részének megszerzése után. Putyin továbbá nyilatkozatokat tett a nukleáris erejről, és megerősítette Oroszország katonai jelenlétét Kalinyingrádban.",
+   "whyItMatters": "A orosz vezető katonai célokra és nukleáris képességekre vonatkozó, európai szövetségesekhez intézett nyilatkozatai jelentősnek tekinthetők.",
+   "location": "Ukrajna"
   },
-  "2d16fc7a4ba5": {
-   "title": "Irán egy napos leállítást rendel el a flútámadás és az üzemanyaghiány közepette",
-   "summary": "Irán szerdán egy napra leállította a kormányhivatalokat és az üzleteket. A lépést az üzemanyag megtakarítása érdekében hozták, a rohamosan növekvő influenzafertőzések és az energiaellátási problémák miatt. Amerikai tisztviselők azt mondták, hogy az amerikai gazdasági nyomás Teheránt a szélén tartja.",
-   "whyItMatters": "A leállás rávilágít arra a kihívásokra, amelyekkel az Irán téli időszak előtt szembesül az energiahiány és a háború hatása miatt.",
-   "location": "Irán"
-  },
-  "f7d927d6e4df": {
-   "title": "Húszi támadás károsítja a Szaúd-Arábia Királyság tornyát, 13-an megsebesültek",
-   "summary": "A hútita lázadók megtámadták a Kingdom Tower-t Rijádban, Szaúd-Arábiában, megrongálták annak homlokzatát, és 13 embert sérülést okoztak. Ez a támadás a hútita csapások sorozatának része Szaúd-Arábia infrastruktúrája ellen. A hútita milícia azt nyilatkozta, hogy a támadás válaszlépés volt Szaúd-Arábia jemeni támadásaira.",
-   "whyItMatters": "Egyesek az emlékműtorony elleni támadást erős üzenet eljuttatásának kísérletének írták le.",
-   "location": "Szaúd-Arábia"
-  },
-  "9d6d675ae3d2": {
-   "title": "Eisenkot biztosítja az ultraortodox párt támogatását Izrael szavazása előtt",
-   "summary": "Gadi Eisenkot, az ellenzék egyik vezetője megállapodást kötött egy ultraortodox párttal arról, hogy csatlakozzon koalíciójához. Ez a fejlemény akkor történik, amikor Eisenkot arra készül, hogy csütörtökön Izrael parlamentjétől kérje a javasolt kormánya jóváhagyását, ami potenciálisan lecserélheti Benjamin Netanjahu miniszterelnököt.",
-   "whyItMatters": "Az ultraradikális ortodox párttal kötött megállapodást úgy tekintik, hogy jelentős akadályt távolít el Eisenkot miniszterelnök-jelöltségének útjából.",
+  "ddcff85d4c19": {
+   "title": "Eisenkot készül új izraeli kormányt alakítani a megállapodás elérése után",
+   "summary": "Gadi Eisenkot, egy korábbi katonai vezér, úton van ahhoz, hogy Izrael miniszterelnöke legyen, és potenciálisan Benjamin Netanjahu helyére léphet. Megállapodás született egy ultraortodox párttal, amely kompromisszumot tesz szükségessé valamennyi izraeli számára előírt katonai szolgálat ügyében. A Knesszetnek szerdán kellett volna szavaznia az új kormányról.",
+   "whyItMatters": "A csütörtöki szavazás eldönti Benjamin Netanjahu mandátumának végét és egy új izraeli kormány létrehozását.",
    "location": "Izrael"
   },
-  "2fab9e6d6ffc": {
-   "title": "A brit biztonsági miniszter szerint valószínűleg Irán áll a brit vállalat elleni júliusi kibertámadás mögött",
-   "summary": "A brit kormány azt nyilatkozta, hogy „nagyon valószínű”, hogy Irán állt egy olyan kibertámadás mögött, amely júliusban érintett egy brit vállalatot. A jelentések szerint ez az esemény egy ipari eszközöket célzó globális kampány része volt.",
-   "whyItMatters": "A biztonsági miniszter figyelmeztetett, hogy a nemzetállamok egyre inkább támadó kiberműveleteket folytatnak konfliktuson kívül.",
+  "aa9845afe3ba": {
+   "title": "Navi Pillay megkapja a Nobel-békedíjat, és beszédet mond az ICC-szankciókról",
+   "summary": "Dél-afrikai jogtudós, Navi Pillay 2026-ban Osloban kapta meg a Nobel-békedíjat. Nyilatkozataiban arra szólította fel az Nemzetközi Büntetőbíróságot (ICC) támogató országokat, hogy gyakorlati támogatást nyújtsanak az Egyesült Államok szankcióival szemben. Emellett bírálta az Egyesült Államokat és Oroszországot amiatt, hogy támadják azokat a szervezeteket, amelyeknek feladata a szörnyűségek elkövetőinek megbüntetése.",
+   "whyItMatters": "Pillay megjegyzései rávilágítanak a geopolitikai feszültségek közepette a nemzetközi jogi intézmények előtt álló kihívásokra.",
+   "location": "Norvégia"
+  },
+  "cd45668a8d2b": {
+   "title": "Húszi támadás károsítja a Kingdom Tower-t Rijádban, 13-an megsebesültek",
+   "summary": "A hútita csoport megtámadta a Kingdom Towert, egy szuperraktárt Szaúd-Arábia fővárosában, Rijádban. A szaúdi hatóságok közölték, hogy a támadás károsította a torony homlokzatát, és 13 embert sebesített meg, köztük hat külföldi állampolgárt. A hútita médiában azt mondták, a támadások válaszlépések voltak a szaúdi támadásokra Jemenben.",
+   "whyItMatters": "A támadás a riad elleni légi csapások sorozatának része; a húszi média szerint a csapások válaszlépések voltak Szaúd-Arábia jemeni intézkedéseire.",
+   "location": "Szaúd-Arábia"
+  },
+  "c51a150aac06": {
+   "title": "Irán országos leállítást vezet be az üzemanyag megtakarítása érdekében az energiahiányok közepette",
+   "summary": "Irán ideiglenes zárásra rendelte a kormányhivatalokat, üzleteket, valamint egyes iskolákat és egyetemeket az üzemanyag megtakarítása érdekében. A lezárás a háborúval és a folyamatos szankciókkal összefüggésbe hozott energiaellátási hiányok közepette történik. A hatóságok ezeket a intézkedéseket hozták, ahogy az energiaügyek romlanak.",
+   "whyItMatters": "A leállás rávilágít azokra a kihívásokra, amelyekkel Irán szembesül a háború és az Egyesült Államok gazdasági nyomása miatt.",
+   "location": "Irán"
+  },
+  "3b53a51e77c9": {
+   "title": "A szélsőjobboldali AfD állami kormányzatot szerez Németországban",
+   "summary": "A szélsőjobboldali Németországért Alternatíva (AfD) hatalomra került a Szász-Anhalt tartományban, így vezetője lett az első szélsőjobboldali német tartományvezető 1945 óta. Az AfD nyilatkozatot és 100 napos kormányzati cselekvési tervet terjesztett elő. Az új tartományi kormány elindult egy közszolgálati műsorszórási megállapodás megszüntetése felé.",
+   "whyItMatters": "Az AfD sikere olyan fejleményként kerül megemlítésre, amely megrázza Európát.",
+   "location": "Németország"
+  },
+  "f142561b2005": {
+   "title": "A kolumbiai elnök azt állítja, hogy egy drón támadás a Pastosban lévő helikopterét célozta meg",
+   "summary": "Kolumbia elnöke, Abelardo de la Espriella azt nyilatkozta, hogy helikoptere célpontja volt egy drón támadásnak Pastos városában. A incidens egy halálos áldozattal és egy súlyosan sérült személlyel járt. De la Espriella a történteket „terrorista támadásnak” nevezte.",
+   "whyItMatters": "Az esemény aggodalmat váltott ki az Egyesült Államok külügyminiszteréből, Marco Rubióból.",
+   "location": "Kolumbia"
+  },
+  "60b9c9abac35": {
+   "title": "Az Nvidia 1 dollárra csökkenti Jensen Huang fizetését a vizsgálatok közepette",
+   "summary": "Az Nvidia 1 dollárra csökkentette Jensen Huang vezérigazgató éves alapbérezését. Emellett 2028-ig sem kap semmilyen bónuszt. Huangnak titkosított körülmények között kell tanúskodnia az Egyesült Államok törvényhozói előtt.",
+   "whyItMatters": "A vizsgálat Nvidia Kínának történő chiptermékes értékesítésével kapcsolatos tevékenységére irányuló nyomozásokból, valamint egy kínai üzletembernőt érintő vádakból ered.",
+   "location": "USA"
+  },
+  "31dd165fe5bc": {
+   "title": "Egyesült Királyság általános utazási vízumtilalmat vezet be az eritreai állampolgárokra",
+   "summary": "A brit kormány betiltotta, hogy bármely eritreai belépjen az országba. A döntés az eritreai kormány azon elutasítását követi, hogy visszavigyje a kiutasított személyeket és a menedékjog iránti kérelmük elutasított kérelmezőit.",
+   "whyItMatters": "A brit belügyminiszter kijelentette, hogy a tilalom figyelmeztetésként szolgál más országok számára.",
    "location": "Egyesült Királyság"
   },
-  "1caa9fd82f0b": {
-   "title": "Az Egyesült Államok vád alá helyezi a vezetőt az Nvidia-chipek Kínába terelésére irányuló összeesküvésben",
-   "summary": "Az Egyesült Államok Igazságügyi Minisztériuma három személyt, köztük egy kínai vezetőt, vád alá helyezett azzal, hogy összeesküdtek arra, hogy jogellenesen Kínába irányítsák át az Nvidia technológiáját tartalmazó számítógépes szervereket. Egy vezető kapcsolatban áll a skandálus központi szereplője, a singapúri Megaspeed céggel. A vádakat kedden jelentették be.",
-   "whyItMatters": "A incidens ráirányította a figyelmet arra, hogyan szerezte meg Kína a korlátozott AI-chipeket, amelyeket kulcsfontosságú elemnek tekintenek az Egyesült Államok–Kína közötti AI-versenyben.",
-   "location": "Egyesült Államok"
-  },
-  "137d265b9990": {
-   "title": "A Hezbollah támogatói útvonalakat zárnak el Bejrútban a kormányos álláspontváltás közepette",
-   "summary": "A Hezbollah támogatóinak tiltakozásai során egész Bejrútban lezárták az utakat, miközben folytatódik a politikai patthelyzet a libanoni kormánnyal. A tüntetések a kormány arról szóló döntése miatt zajlottak, hogy 13 személyt egy felsőbírósághoz utaljon az iráni támogatású csoport számára robbanóanyagokba való gyanús csempészés miatt. A tiltakozások során a Hezbollah támogatói lufikat dobtak a biztonsági erőkre, amelyek válaszként könnygázt lőttek ki a tömegek szétoszlatása érdekében.",
-   "whyItMatters": "A folyamatos feszültségek aggodalmat keltenek a Libanon egészén végig terjedő lehetséges szélesebb körű instabilitás miatt.",
+  "cd4b7e856863": {
+   "title": "A Hezbollah támogatói útkat blokkolnak Libanonban a kormánnyal fennálló pattanás közepette",
+   "summary": "A Hezbollah támogatói egymást követő kilenc napon át tüntetnek és elzárják az utakat Libanonban. A tiltakozások a kormány azon törekvésére válaszul folynak, hogy felfegyverzetlenítse az iráni támogatású csoportot, valamint egy kabinetdöntésre, amely szerint csoportjának 13 tagját robbanóanyag-kereskedelemben elítéli.",
+   "whyItMatters": "A fokozódó feszültségek aggodalmat keltenek az országos kiterjedésű szélesebb körű instabilitás miatt.",
    "location": "Libanon"
-  },
-  "7014af382fa5": {
-   "title": "Brit-iráni férfi vád alá helyezték azért, mert a külügyminisztérium munkatársai számára Irán javára kémkedett",
-   "summary": "A brit rendőrség bűncselekmény vádjával illette Siavash Rastinifardot, egy brit-iráni állampolgárt, nemzeti biztonsági bűncselekménnyel azért, mert állítólag az Irán számára kémkedett a Külügyminisztérium munkatársai ellen. A külügyminiszter a vádak bejelentését követően idézte meg az iráni nagykövetet. Rastinifardról állítólag úgy szerezte be a munkatársakról a megfigyelési adatokat, hogy őket megfigyelte.",
-   "whyItMatters": "Az esemény fokozta a feszültséget az Egyesült Királyság és Irán között.",
-   "location": "Egyesült Királyság"
-  },
-  "6d02ad379345": {
-   "title": "Észak-Korea ballisztikus rakétákat lő a tenger felé",
-   "summary": "Dél-Korea hadserege jelentette, hogy Észak-Korea szerdán több rövid hatótávolságú ballisztikus rakétát lőtt a Keleti-tenger felé. A kilövések azután történtek, hogy Észak-Korea vezetője, Kim Dzsong-un néhány nappal korábban befejezte Kínába tett állami látogatását.",
-   "whyItMatters": "A rakétavizsgálatok regionális diplomácia közepette zajlottak, beleértve Kim Dzsong-un és Kína Xi Jinpingje közötti találkozót is.",
-   "location": "Keleti-tenger"
-  },
-  "55e8c40e6a6c": {
-   "title": "A brit ügyészek négy új szexuális tevékenységgel kapcsolatos váddal illetik Andrew Tate-ot",
-   "summary": "A brit ügyészek négy új váddal illették az influencert, Andrew Tate-et egy 15 éves lányt érintő szexuális tevékenység miatt. Ezeket a vádakat szerdán jelentették be, és ezek a Nagy-Britanniában már meglévő 42 vádhoz járulnak hozzá, amelyek között nemi erőszak és prostitúció is szerepel.",
-   "whyItMatters": null,
-   "location": "Egyesült Királyság"
   }
  }
 }

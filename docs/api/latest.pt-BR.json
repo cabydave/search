@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-09",
- "overview": "Os eventos globais de hoje incluem mudanças políticas na Alemanha e tensões contínuas no Oriente Médio envolvendo Irã, Arábia Saudita e Líbano. Também estão ocorrendo ações legais internacionais: os EUA acusam indivíduos por desvio de tecnologia, e o Reino Unido move acusações contra um cidadão britânico-iraniano por suposta espionagem.",
+ "date": "2026-12-10",
+ "overview": "Os eventos globais de hoje apresentam desenvolvimentos políticos significativos, incluindo possíveis mudanças no governo israelense e o crescimento de partidos de extrema direita na Alemanha. As tensões internacionais também são evidentes por meio de declarações de líderes mundiais sobre conflitos e sanções, além de questões domésticas como a escassez de energia no Irã.",
  "events": {
-  "c72b6ad7ad9b": {
-   "title": "Partido de extrema direita AfD assume controle do governo estadual da Saxônia-Anhalt",
-   "summary": "A Alternativa para a Alemanha (AfD), um partido de extrema direita, assumiu o poder no estado da Saxônia-Anhalt, na Alemanha. Ulrich Siegmund, do AfD, tornou-se primeiro-ministro após superar a resistência de outros partidos. Milhares de pessoas se reuniram em toda a Alemanha após a vitória.",
-   "whyItMatters": "A eleição do primeiro ministro estadual de extrema direita da Alemanha desde a Segunda Guerra Mundial tem implicações que vão além da Alemanha.",
-   "location": "Alemanha"
+  "faf2933ee8d6": {
+   "title": "Putin se dirige ao público, afirma vitória na Ucrânia, menciona riscos nucleares",
+   "summary": "O presidente Vladimir Putin utilizou sua sessão anual de perguntas e respostas televisionada com o povo russo para abordar a guerra na Ucrânia. Ele afirmou que a conquista do leste da Ucrânia era inevitável e que a Rússia avaliaria quais acordos poderiam estar em jogo após tomar o restante da região oriental de Donetsk. Putin também fez declarações sobre o poder nuclear e reforçou a presença militar da Rússia em Kaliningrado.",
+   "whyItMatters": "As declarações do líder russo sobre objetivos militares e capacidades nucleares direcionadas a aliados europeus são significativas.",
+   "location": "Ucrânia"
   },
-  "2d16fc7a4ba5": {
-   "title": "Irã impõe fechamento de um dia em meio ao surto de gripe e escassez de combustível",
-   "summary": "O Irã ordenou o fechamento por um dia dos órgãos governamentais e das empresas na quarta-feira. A medida foi tomada para economizar combustível devido ao aumento acentuado das infecções por gripe e aos problemas no fornecimento de energia. Autoridades dos EUA afirmaram que a pressão econômica americana levou Teerã à beira do colapso.",
-   "whyItMatters": "O apagão destaca os desafios que o Irã enfrenta com a chegada do inverno devido à escassez de energia e ao impacto da guerra.",
-   "location": "Irã"
-  },
-  "f7d927d6e4df": {
-   "title": "Ataque dos Houthi danifica torre do Reino da Arábia Saudita e fere 13",
-   "summary": "Rebeldes houthis atingiram a Torre Kingdom em Riade, Arábia Saudita, danificando sua fachada e ferindo 13 pessoas. Este ataque faz parte de uma série de ataques houthis contra infraestruturas sauditas. A milícia houthi declarou que o ataque foi em retaliação a ataques sauditas no Iêmen.",
-   "whyItMatters": "O ataque à torre emblemática foi descrito por alguns como uma tentativa de enviar uma mensagem poderosa.",
-   "location": "Arábia Saudita"
-  },
-  "9d6d675ae3d2": {
-   "title": "Eisenkot Garante Apoio do Partido Ultraortodoxo Antes da Votação em Israel",
-   "summary": "Gadi Eisenkot, um líder da oposição, chegou a um acordo com um partido ultraortodoxo para se juntar à sua coalizão. Esse desdobramento ocorre enquanto Eisenkot se prepara para pedir ao parlamento de Israel que aprove seu governo proposto na quinta-feira, podendo substituir o primeiro-ministro Benjamin Netanyahu.",
-   "whyItMatters": "O acordo com o partido ultraortodoxo é visto como a superação de um obstáculo significativo para a candidatura de Eisenkot a primeiro-ministro.",
+  "ddcff85d4c19": {
+   "title": "Eisenkot Pronto para Formar Novo Governo Israelense Após Acordo Alcançado",
+   "summary": "Gadi Eisenkot, ex-chefe militar, está no caminho para se tornar primeiro-ministro de Israel, podendo substituir Benjamin Netanyahu. Foi alcançado um acordo com um partido ultraortodoxo, que exige um compromisso sobre o recrutamento obrigatório para todos os israelenses. A Knesset estava prevista para votar sobre o novo governo na quinta-feira.",
+   "whyItMatters": "O voto de quinta-feira determinará o fim do mandato de Benjamin Netanyahu e a formação de um novo governo israelense.",
    "location": "Israel"
   },
-  "2fab9e6d6ffc": {
-   "title": "Ministro da Segurança do Reino Unido diz que Irã provavelmente está por trás de ciberataque em julho contra empresa britânica",
-   "summary": "O governo do Reino Unido afirmou que o Irã tinha \"grande probabilidade\" de estar por trás de um ciberataque que afetou uma empresa britânica em julho. Segundo relatos, esse incidente fez parte de uma campanha global voltada a dispositivos industriais.",
-   "whyItMatters": "O ministro da Segurança alertou que os Estados-nação estão cada vez mais utilizando operações cibernéticas ofensivas fora de conflitos.",
+  "aa9845afe3ba": {
+   "title": "Navi Pillay recebe Prêmio Nobel da Paz e fala sobre sanções do TPI",
+   "summary": "A jurista sul-africana Navi Pillay recebeu o Prêmio Nobel da Paz de 2026 em Oslo. Em declarações, ela apelou às nações que apoiam o Tribunal Penal Internacional (TPI) para que oferecessem apoio prático contra as sanções dos EUA. Ela também criticou os EUA e a Rússia por atacarem instituições destinadas a punir autores de atrocidades.",
+   "whyItMatters": "Os comentários de Pillay destacam os desafios enfrentados pelas instituições jurídicas internacionais em meio a tensões geopolíticas.",
+   "location": "Noruega"
+  },
+  "cd45668a8d2b": {
+   "title": "Ataque dos Houthi danifica Torre do Reino em Riade e deixa 13 feridos",
+   "summary": "O grupo Houthi atingiu a Torre Kingdom, um arranha-céu na capital da Arábia Saudita, Riade. As autoridades sauditas informaram que o ataque danificou a fachada da torre e feriu 13 pessoas, incluindo seis estrangeiros. A mídia Houthi afirmou que os ataques foram em retaliação aos ataques sauditas no Iêmen.",
+   "whyItMatters": "O ataque faz parte de uma série de ataques aéreos contra Riade, com a mídia houthi alegando que os bombardeios foram retaliação às ações sauditas no Iêmen.",
+   "location": "Arábia Saudita"
+  },
+  "c51a150aac06": {
+   "title": "Irã implementa fechamento em todo o país para economizar combustível diante da escassez de energia",
+   "summary": "O Irã ordenou o fechamento temporário de repartições governamentais, empresas e algumas escolas e universidades, em um esforço para economizar combustível. O encerramento ocorre em meio a escassez no fornecimento de energia atribuída à guerra e às sanções contínuas. As autoridades adotaram essas medidas à medida que os problemas energéticos pioram.",
+   "whyItMatters": "O fechamento destaca os desafios que o Irã enfrenta devido à guerra e à pressão econômica dos EUA.",
+   "location": "Irã"
+  },
+  "3b53a51e77c9": {
+   "title": "AfD de extrema direita conquista governo estadual na Alemanha",
+   "summary": "A extrema-direita Alternativa para a Alemanha (AfD) assumiu o poder no estado da Saxônia-Anhalt, tornando seu líder o primeiro chefe de um estado alemão de extrema-direita desde 1945. A AfD apresentou um manifesto e um plano de ação de 100 dias para o governo. O novo governo estadual tomou medidas para cancelar um acordo de radiodifusão pública.",
+   "whyItMatters": "O sucesso do AfD é considerado um desenvolvimento que está abalando a Europa.",
+   "location": "Alemanha"
+  },
+  "f142561b2005": {
+   "title": "Presidente colombiano afirma que ataque com drone visou seu helicóptero em Pastos",
+   "summary": "O presidente colombiano Abelardo de la Espriella declarou que seu helicóptero foi alvo de um ataque com drone na cidade de Pastos. O incidente resultou em uma pessoa morta e outra gravemente ferida. De la Espriella descreveu o evento como um \"ataque terrorista\".",
+   "whyItMatters": "O incidente gerou preocupação no Secretário de Estado dos EUA, Marco Rubio.",
+   "location": "Colômbia"
+  },
+  "60b9c9abac35": {
+   "title": "Nvidia Corta Salário de Jensen Huang para US$ 1 em Meio a Críticas",
+   "summary": "A Nvidia reduziu o salário-base anual do CEO Jensen Huang para US$ 1. Ele também não receberá nenhum bônus até 2028. Huang está programado para depor perante legisladores dos EUA em um ambiente confidencial.",
+   "whyItMatters": "O escrutínio decorre de investigações sobre as operações da Nvidia relativas à venda de chips para a China e de alegações envolvendo uma empresária chinesa.",
+   "location": "EUA"
+  },
+  "31dd165fe5bc": {
+   "title": "Reino Unido impõe proibição geral de visto de viagem a cidadãos eritreus",
+   "summary": "O governo do Reino Unido proibiu todos os eritreus de visitar o país. A decisão ocorre após a recusa do governo eritreu em receber de volta deportados e solicitantes de asilo cujos pedidos foram negados.",
+   "whyItMatters": "O Secretário do Interior britânico afirmou que a proibição serve como um aviso a outros países.",
    "location": "Reino Unido"
   },
-  "1caa9fd82f0b": {
-   "title": "EUA Acusam Executivo de Conspirar para Desviar Chips da Nvidia para a China",
-   "summary": "O Departamento de Justiça dos EUA acusou três indivíduos, incluindo um executivo chinês, de conspirar para desviar ilegalmente para a China servidores de computador com tecnologia da Nvidia. Um dos executivos está ligado à empresa singapurense Megaspeed, que é central no escândalo. As acusações foram anunciadas na terça-feira.",
-   "whyItMatters": "O incidente chamou a atenção para a forma como a China obteve chips de IA restritos, considerados um elemento-chave na corrida entre EUA e China pela IA.",
-   "location": "Estados Unidos"
-  },
-  "137d265b9990": {
-   "title": "Apoiadores do Hezbollah bloqueiam estradas em Beirute em meio ao impasse governamental",
-   "summary": "Protestos de apoiadores do Hezbollah envolveram o fechamento de estradas em toda Beirute, enquanto continua o impasse político com o governo libanês. As manifestações ocorreram devido à decisão do governo de encaminhar 13 pessoas a um tribunal superior por suspeita de contrabando de explosivos para o grupo apoiado pelo Irã. Durante os protestos, apoiadores do Hezbollah lançaram fogos de artifício contra as forças de segurança, que responderam disparando gás lacrimogêneo para dispersar as multidões.",
-   "whyItMatters": "As tensões contínuas geram preocupações com uma possível instabilidade mais ampla em todo o Líbano.",
+  "cd4b7e856863": {
+   "title": "Apoiadores do Hezbollah Bloqueiam Estradas no Líbano em Meio ao Impasse com o Governo",
+   "summary": "Apoiadores do Hezbollah vêm protestando e bloqueando estradas no Líbano há nove dias consecutivos. Os protestos são uma resposta à pressão do governo para desarmar o grupo apoiado pelo Irã e a uma decisão do gabinete de levar 13 de seus membros a julgamento por contrabando de explosivos.",
+   "whyItMatters": "As tensões crescentes levantam preocupações com uma instabilidade mais ampla em todo o país.",
    "location": "Líbano"
-  },
-  "7014af382fa5": {
-   "title": "Homem britânico-iraniano é acusado de espionar para o Irã entre funcionários do Ministério das Relações Exteriores",
-   "summary": "A polícia britânica acusou Siavash Rastinifard, um cidadão britânico-iraniano, de crime contra a segurança nacional por supostamente espionar funcionários do Ministério das Relações Exteriores para o Irã. O Secretário de Relações Exteriores convocou o embaixador iraniano após as acusações. Alega-se que Rastinifard realizou vigilância sobre os funcionários.",
-   "whyItMatters": "O incidente intensificou as tensões entre o Reino Unido e o Irã.",
-   "location": "Reino Unido"
-  },
-  "6d02ad379345": {
-   "title": "Coreia do Norte Dispara Mísseis Balísticos em Direção ao Mar",
-   "summary": "Os militares da Coreia do Sul informaram que a Coreia do Norte disparou vários mísseis balísticos de curto alcance em direção ao Mar do Leste na quarta-feira. Os lançamentos ocorreram dias após o líder norte-coreano, Kim Jong-un, concluir uma visita de Estado à China.",
-   "whyItMatters": "Os testes de mísseis ocorreram em meio à diplomacia regional, incluindo uma reunião entre Kim Jong-un e Xi Jinping, da China.",
-   "location": "Mar Leste"
-  },
-  "55e8c40e6a6c": {
-   "title": "Promotores do Reino Unido acusam Andrew Tate de quatro novas infrações relacionadas a atividade sexual",
-   "summary": "Promotores do Reino Unido acusaram o influenciador Andrew Tate de quatro novas infrações relacionadas a atividade sexual envolvendo uma menina de 15 anos. Essas acusações foram anunciadas na quarta-feira e se somam às 42 já existentes no Reino Unido, que incluem estupro e prostituição.",
-   "whyItMatters": null,
-   "location": "Reino Unido"
   }
  }
 }

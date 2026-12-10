@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "date": "2026-12-10",
+ "overview": "Zu den globalen Ereignissen des Tages zählen bedeutende politische Entwicklungen, darunter mögliche Veränderungen in der israelischen Regierung und der Aufstieg rechtsextremer Parteien in Deutschland. Die internationalen Spannungen zeigen sich auch in Äußerungen von Weltführern zu Konflikten und Sanktionen sowie in innerstaatlichen Problemen wie dem Energiemangel im Iran.",
+ "events": {
+  "faf2933ee8d6": {
+   "title": "Putin wendet sich an die Öffentlichkeit, behauptet Sieg in der Ukraine, erwähnt nukleare Risiken",
+   "summary": "Präsident Wladimir Putin nutzte seine jährliche, im Fernsehen übertragene Frage-und-Antwort-Runde mit dem russischen Volk, um sich zur Ukraine-Krieg zu äußern. Er erklärte, die Eroberung des Ostens der Ukraine sei unvermeidlich gewesen und Russland werde prüfen, welche Deals möglich seien, nachdem es den Rest der östlichen Region Donezk eingenommen habe. Putin machte zudem Äußerungen zur nuklearen Macht und verstärkte die militärische Präsenz Russlands in Kaliningrad.",
+   "whyItMatters": "Die Aussagen des russischen Staatschefs zu militärischen Zielen und nuklearen Fähigkeiten, die an europäische Verbündete gerichtet sind, sind bedeutsam.",
+   "location": "Ukraine"
+  },
+  "ddcff85d4c19": {
+   "title": "Eisenkot bereit, nach Erreichen einer Einigung eine neue israelische Regierung zu bilden",
+   "summary": "Gadi Eisenkot, ein ehemaliger Militärchef, ist auf dem Weg, Israels Premierminister zu werden und könnte damit Benjamin Netanjahu ersetzen. Ein Abkommen mit einer ultraorthodoxen Partei wurde erzielt, das einen Kompromiss zur verpflichtenden Wehrpflicht für alle Israelis erfordert. Die Knesset sollte am Donnerstag über die neue Regierung abstimmen.",
+   "whyItMatters": "Die Abstimmung am Donnerstag wird über das Ende der Amtszeit von Benjamin Netanjahu und die Bildung einer neuen israelischen Regierung entscheiden.",
+   "location": "Israel"
+  },
+  "aa9845afe3ba": {
+   "title": "Navi Pillay erhält den Friedensnobelpreis und spricht über die Sanktionen des Internationalen Strafgerichtshofs",
+   "summary": "Die südafrikanische Juristin Navi Pillay erhielt den Friedensnobelpreis 2026 in Oslo. In ihren Äußerungen forderte sie Staaten, die den Internationalen Strafgerichtshof (IStGH) unterstützen, auf, praktische Unterstützung gegen US-Sanktionen zu leisten. Außerdem kritisierte sie die USA und Russland dafür, Institutionen anzugreifen, die dazu dienen sollen, Täter von Gräueltaten zu bestrafen.",
+   "whyItMatters": "Pillays Kommentare heben die Herausforderungen hervor, mit denen internationale Rechtsinstitutionen angesichts geopolitischer Spannungen konfrontiert sind.",
+   "location": "Norwegen"
+  },
+  "cd45668a8d2b": {
+   "title": "Huthi-Angriff beschädigt Kingdom-Turm in Riad, 13 verletzt",
+   "summary": "Die Huthi-Gruppe griff den Kingdom Tower an, einen Wolkenkratzer in der saudi-arabischen Hauptstadt Riad. Die saudischen Behörden berichteten, dass der Angriff die Fassade des Turms beschädigte und 13 Menschen verletzte, darunter sechs Ausländer. Huthi-Medien erklärten, die Angriffe seien Vergeltung für saudische Angriffe im Jemen.",
+   "whyItMatters": "Der Angriff ist Teil einer Reihe von Luftangriffen auf Riad; die Huthi-Medien behaupten, die Schläge seien Vergeltung für saudische Handlungen im Jemen.",
+   "location": "Saudi-Arabien"
+  },
+  "c51a150aac06": {
+   "title": "Iran führt landesweite Schließung ein, um angesichts von Energiemangel Kraftstoff zu sparen",
+   "summary": "Der Iran hat die vorübergehende Schließung von Regierungsbehörden, Unternehmen sowie einiger Schulen und Universitäten angeordnet, um Treibstoff zu sparen. Die Schließungen erfolgen angesichts von Engpässen bei der Energieversorgung, die auf den Krieg und die anhaltenden Sanktionen zurückgeführt werden. Die Behörden haben diese Maßnahmen ergriffen, da sich die Energieprobleme verschärfen.",
+   "whyItMatters": "Der Shutdown unterstreicht die Herausforderungen, vor denen der Iran aufgrund des Krieges und des wirtschaftlichen Drucks aus den USA steht.",
+   "location": "Iran"
+  },
+  "3b53a51e77c9": {
+   "title": "Rechtsextreme AfD gewinnt Landesregierung in Deutschland",
+   "summary": "Die rechtsextreme Alternative für Deutschland (AfD) hat in dem Bundesland Sachsen-Anhalt die Macht übernommen und damit ihren Vorsitzenden zum ersten rechtsextremen Regierungschef eines deutschen Bundeslandes seit 1945 gemacht. Die AfD hat ein Manifest sowie einen 100-Tage-Aktionsplan für die Regierung vorgelegt. Die neue Landesregierung hat beschlossen, eine Vereinbarung über öffentlich-rechtliche Rundfunkbeiträge aufzukündigen.",
+   "whyItMatters": "Der Erfolg der AfD wird als eine Entwicklung gewertet, die Europa erschüttert.",
+   "location": "Deutschland"
+  },
+  "f142561b2005": {
+   "title": "Kolumbianischer Präsident behauptet, Drohnenangriff habe in Pastos seinen Hubschrauber ins Visier genommen",
+   "summary": "Der kolumbianische Präsident Abelardo de la Espriella erklärte, sein Hubschrauber sei in der Stadt Pastos Ziel eines Drohnenangriffs gewesen. Bei dem Vorfall kam eine Person ums Leben und eine weitere wurde schwer verletzt. De la Espriella bezeichnete den Vorfall als „terroristischen Angriff“.",
+   "whyItMatters": "Der Vorfall rief Besorgnis beim US-Außenminister Marco Rubio hervor.",
+   "location": "Kolumbien"
+  },
+  "60b9c9abac35": {
+   "title": "Nvidia kürzt das Gehalt von Jensen Huang auf 1 Dollar angesichts der Kritik",
+   "summary": "Nvidia hat das jährliche Grundgehalt von CEO Jensen Huang auf 1 Dollar gesenkt. Außerdem wird er bis 2028 keine Boni erhalten. Huang soll vor US-Gesetzgebern unter Verschluss aussagen.",
+   "whyItMatters": "Die Prüfung ergibt sich aus Ermittlungen zu Nvidias Geschäftspraktiken bei Chipverkäufen nach China sowie aus Vorwürfen im Zusammenhang mit einer chinesischen Geschäftsfrau.",
+   "location": "USA"
+  },
+  "31dd165fe5bc": {
+   "title": "Großbritannien verhängt pauschalen Reisewisumstopp für Staatsangehörige Eritreas",
+   "summary": "Die britische Regierung hat allen Eritreern die Einreise ins Land verboten. Die Entscheidung folgt auf die Weigerung der eritreischen Regierung, Abschiebeempfänger und abgelehnte Asylbewerber zurückzunehmen.",
+   "whyItMatters": "Der britische Innenminister erklärte, das Verbot diene als Warnung an andere Länder.",
+   "location": "Vereinigtes Königreich"
+  },
+  "cd4b7e856863": {
+   "title": "Hisbollah-Anhänger blockieren Straßen im Libanon angesichts des Patts mit der Regierung",
+   "summary": "Unterstützer der Hisbollah demonstrieren seit neun Tagen in Folge im Libanon und blockieren Straßen. Die Proteste sind eine Reaktion auf das Bestreben der Regierung, die vom Iran unterstützte Gruppe zu entwaffnen, sowie auf eine Kabinettentscheidung, 13 ihrer Mitglieder wegen des Schmuggels von Sprengstoff vor Gericht zu stellen.",
+   "whyItMatters": "Die zunehmenden Spannungen wecken Bedenken hinsichtlich einer umfassenderen Instabilität im ganzen Land.",
+   "location": "Libanon"
+  }
+ }
+}

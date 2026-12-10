@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-09",
- "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat poliittiset muutokset Saksassa sekä jatkuvat jännitteet Lähi-idässä, joissa ovat mukana Iran, Saudi-Arabia ja Libanon. Myös kansainvälisiä oikeudellisia toimenpiteitä toteutetaan: Yhdysvallat syyttelee yksityishenkilöitä teknologian väärinkäytöstä, ja Yhdistynyt kuningaskunta nostaa syytteet britti-iranilaisesta kansalaisesta epäillystä vakoilusta.",
+ "date": "2026-12-10",
+ "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät merkittäviä poliittisia kehityskulkuja, mukaan lukien mahdolliset muutokset Israelin hallituksessa ja äärioikeistopuolueiden nousu Saksassa. Kansainväliset jännitteet ilmenevät myös maailman johtajien lausunnoista konflikteista ja pakotteista sekä kotimaisista kysymyksistä, kuten energiapulasta Iranissa.",
  "events": {
-  "c72b6ad7ad9b": {
-   "title": "Äärioikeistolainen AfD-puolue saa hallinnan Saksin-Anhaltin osavaltion hallitukseen",
-   "summary": "Saksan vaihtoehto (AfD), äärioikeistolainen puolue, on ottanut vallan Saksan Saksin-Anhaltin osavaltiossa. AfD:n Ulrich Siegmund tuli pääministeriksi voittaessaan muiden puolueiden vastarinnan. Tuhannet ihmiset kokoontuivat mielenosoituksiin ympäri Saksaa voiton jälkeen.",
-   "whyItMatters": "Saksan ensimmäisen äärioikeiston osavaltionpääministerin valinta toisen maailmansodan jälkeen vaikuttaa myös Saksan ulkopuolelle.",
-   "location": "Saksa"
+  "faf2933ee8d6": {
+   "title": "Putin puhuu yleisölle, vahvistaa voiton Ukrainassa ja mainitsee ydinaseiden riskit",
+   "summary": "Presidentti Vladimir Putin käytti vuosittaista televisioituja kysymys- ja vastauskeskustelujaan venäläisten kanssa sotaa Ukrainassa käsitelläkseen. Hän totesi, että Itä-Ukrainan valtaaminen oli välttämätöntä ja että Venäjä näkee, millaisia sopimuksia pöydällä saattaa olla, kun se on otettanut lopun Itä-Donetskin alueesta. Putin esitti myös lausuntoja ydinvoimasta ja vahvisti Venäjän sotilaallista läsnäoloa Kaliningradissa.",
+   "whyItMatters": "Venäjän johtajan lausunnot sotilaallisia tavoitteita ja ydinasekykyä koskien, jotka on osoitettu Euroopan liittolaisille, ovat merkittäviä.",
+   "location": "Ukraina"
   },
-  "2d16fc7a4ba5": {
-   "title": "Iran asettaa yhden päivän sulkun flunssan nousun ja polttoaineen puutteen keskellä",
-   "summary": "Iran määräsi keskiviikkona hallinnon toimistojen ja yritysten sulkeutumisen yhdelle päivälle. Toimenpide otettiin polttoaineen säästämiseksi flunssatartuntojen räjähdysmäisen kasvun ja energianhankintavaikeuksien vuoksi. Yhdysvaltain viranomaiset ovat ilmoittaneet, että amerikkalainen taloudellinen paine on saanut Teheran rajalle.",
-   "whyItMatters": "Sulku korostaa haasteita, joita Iran kohtaa talvea kohti energiapulan ja sodan vaikutusten vuoksi.",
-   "location": "Iran"
-  },
-  "f7d927d6e4df": {
-   "title": "Houthien hyökkäys vahingoittaa Saudi-Arabian kuningaskunnan tornia, 13 loukkaantunutta",
-   "summary": "Houthi-kapinalliset iskivät Kingdom Toweriin Riyadissa, Saudi-Arabiassa, vahingoittaen sen julkisivua ja loukkaamalla 13 ihmistä. Tämä isku on osa sarjaa Houthien iskuja Saudi-Arabian infrastruktuuriin. Houthi-militsia ilmoitti, että isku oli vastatoimena Saudi-Arabian iskuille Jemenissä.",
-   "whyItMatters": "Joitakin kohteen torniin kohdistunutta hyökkäystä kuvasivat yrittämiseksi lähettää voimakas viesti.",
-   "location": "Saudi-Arabia"
-  },
-  "9d6d675ae3d2": {
-   "title": "Eisenkot varmistaa ultraortodoksisen puolueen tukensa ennen Israelin äänestystä",
-   "summary": "Oppositiojohtaja Gadi Eisenkot on saavuttanut sopimuksen ultraortodoksisen puolueen kanssa liittyäkseen omaan hallituskoalitioonsa. Tämä kehitys tapahtuu, kun Eisenkot valmistautuu pyytämään Israelin parlamenttia hyväksymään hänen ehdottamansa hallituksen torstaina, mahdollisesti korvaamalla pääministeri Benjamin Netanyahu.",
-   "whyItMatters": "Sopimus ultrakonservatiivisen puolueen kanssa nähdään poistavan merkittävän esteen Eisenkotin pyrkimykselle tulla pääministeriksi.",
+  "ddcff85d4c19": {
+   "title": "Eisenkot valmistautuu muodostamaan uuden Israelin hallituksen sopimuksen saavutettuaan",
+   "summary": "Gadi Eisenkot, entinen puolustusvoimien päällikkö, on matkalla tulemaan Israelin pääministeriksi ja voi mahdollisesti korvata Benjamin Netanyahun. Ultraortodoksisen puolueen kanssa saavutettiin sopimus, joka edellyttää kompromissia pakollisesta asepalveluksesta kaikille israelilaisille. Knesset oli tarkoitus äänestää uudesta hallituksesta torstaina.",
+   "whyItMatters": "Torstain äänestys määrittää Benjamin Netanyahun toimikauden päättymisen ja uuden Israelin hallituksen muodostamisen.",
    "location": "Israel"
   },
-  "2fab9e6d6ffc": {
-   "title": "Yhdistyneen kuningaskunnan turvallisuusministeri sanoo, että Iran on todennäköisesti takana heinäkuun kyberhyökkäyksessä brittiläistä yritystä vastaan",
-   "summary": "Yhdistyneen kuningaskunnan hallitus ilmoitti, että oli \"erittäin todennäköistä\", että Iran oli kyberhyökkäyksen takana, joka vaikutti brittiläiseen yritykseen heinäkuussa. Tämän tapahtuman kerrotaan olleen osa maailmanlaajuista kampanjaa, jonka kohde olivat teollisuuslaitteet.",
-   "whyItMatters": "Turvallisuusministeri varoitti, että kansallisvaltiot käyttävät yhä enemmän hyökkääviä kyberoperaatioita konfliktin ulkopuolella.",
-   "location": "Yhdistynyt kuningaskunta"
+  "aa9845afe3ba": {
+   "title": "Navi Pillay saa Nobelin rauhanpalkinnon ja puhuu ICC:n pakotteista",
+   "summary": "Etelä-Afrikan oikeustieteilijä Navi Pillay sai Oslossa vuoden 2026 Nobel-rauhanpalkinnon. Lausunnoissaan hän kehotti kansoja, jotka tukevat Kansainvälistä rikostuomioistuinta (ICC), tarjoamaan käytännönläheistä tukea Yhdysvaltojen pakotteita vastaan. Hän myös arvosti Yhdysvaltoja ja Venäjää siitä, että ne hyökkäsivät instituutioihin, joiden tarkoituksena on rangaista julmuuksien tekijöitä.",
+   "whyItMatters": "Pillayn kommentit korostavat haasteita, joita kansainväliset oikeusinstituutiot kohtaavat geopoliittisten jännitteiden keskellä.",
+   "location": "Norja"
   },
-  "1caa9fd82f0b": {
-   "title": "Yhdysvallat syyttää johtajaa suunnitelmasta ohjata Nvidian piirit Kiinaan",
-   "summary": "Yhdysvaltain oikeusministeriö on syyttänyt kolmea henkilöä, mukaan lukien yksi kiinalainen johtaja, siitä, että he ovat salassa sopineet ohjaamasta laittomasti Nvidia-teknologiaa sisältäviä tietokoneservereita Kiinaan. Yksi johtajista liittyy singapurlaiseen yritykseen Megaspeed, joka on keskeisessä asemassa skandaalissa. Syytteet julistettiin tiistaina.",
-   "whyItMatters": "Tapaus on herättänyt huomiota siihen, miten Kiina hankki rajoitetut tekoälypiirit, joita pidetään keskeisenä osana Yhdysvaltojen ja Kiinan tekoälykilpajuoksua.",
+  "cd45668a8d2b": {
+   "title": "Houthien hyökkäys vahingoittaa Kingdom Toweria Riyadissa, 13 loukkaantunutta",
+   "summary": "Houthien ryhmä iski Kingdom Toweriin, pilvenpiirtäjään Saudi-Arabian pääkaupungissa Riyadissa. Saudi-arabialaiset viranomaiset ilmoittivat, että isku vaurioitti tornin julkisivua ja loukkasi 13 ihmistä, mukaan lukien kuusi ulkomaalaista. Houthien mediat ilmoittivat, että iskut olivat vastauksena Saudi-Arabian iskuille Jemenissä.",
+   "whyItMatters": "Hyökkäys on osa sarjaa ilmahyökkäyksiä Riadhiin, ja huthien mediat väittävät, että iskut olivat vastatoimi Saudi-Arabian toimille Jemenissä.",
+   "location": "Saudi-Arabia"
+  },
+  "c51a150aac06": {
+   "title": "Iran toteuttaa maanlaajuisen sulkemisen polttoaineen säästämiseksi energiapulan keskellä",
+   "summary": "Iran on määrännyt hallinnon toimistojen, yritysten sekä joitakin kouluja ja yliopistoja suljettaviksi väliaikaisesti polttoaineen säästämiseksi. Sulku tulee sodalle ja jatkuville pakotteille annettavissa olevien energian saatavuuden puutteiden keskellä. Viranomaiset ovat ottaneet nämä toimenpiteet, kun energiakysymykset pahenevat.",
+   "whyItMatters": "Sulku korostaa haasteita, joita Iran kohtaa sodan ja Yhdysvaltojen taloudellisen paineen vuoksi.",
+   "location": "Iran"
+  },
+  "3b53a51e77c9": {
+   "title": "Äärioikeistolainen AfD saa Saksassa osavaltionhallituksen",
+   "summary": "Äärioikeistolainen Alternatiivi Saksalle (AfD) on ottanut vallan Saksin-Anhaltin osavaltiossa, mikä tekee sen johtajasta ensimmäisen äärioikeiston osavaltionjohtajan Saksassa vuodesta 1945 lähtien. AfD on esittänyt hallitukselle manifestin ja 100 päivän toimintasuunnitelman. Uusi osavaltionhallitus on ryhtynyt purkamaan yleisradiotoiminnasta tehdyn sopimuksen.",
+   "whyItMatters": "AfD:n menestystä pidetään kehityksenä, joka hämmentää Eurooppaa.",
+   "location": "Saksa"
+  },
+  "f142561b2005": {
+   "title": "Kolumbian presidentti väittää, että droonihyökkäys kohdistui hänen helikopteriinsa Pastoksessa",
+   "summary": "Kolumbian presidentti Abelardo de la Espriella ilmoitti, että hänen helikopterinsa oli kohteena droonihyökkäykselle Pastosin kaupungissa. Tapauksessa yksi henkilö kuoli ja toinen loukkaantui vakavasti. De la Espriella kuvaili tapahtumaa \"terroristihyökkäykseksi\".",
+   "whyItMatters": "Tapaus herätti huolta Yhdysvaltain ulkoministeri Marcon Rubion keskuudessa.",
+   "location": "Kolumbia"
+  },
+  "60b9c9abac35": {
+   "title": "Nvidia leikkaa Jensen Huangin palkan 1 dollariksi tarkastelun keskellä",
+   "summary": "Nvidia on alentanut toimitusjohtaja Jensen Huangin vuosipalkan 1 dollariksi. Hän ei myöskään saa minkäänlaisia palkkioita vuoteen 2028 asti. Huang on määrä antaa todistuksensa Yhdysvaltain lainsäätäjien edessä salassa pidettävässä ympäristössä.",
+   "whyItMatters": "Tarkastelu johtuu tutkimuksista Nvidian toiminnasta liittyen piirien myyntiin Kiinaan sekä syytöksistä, joihin liittyy kiinalainen liikemiesnainen.",
    "location": "Yhdysvallat"
   },
-  "137d265b9990": {
-   "title": "Hesbollan tukijat estävät teitä Beirutissa hallituksen umpikuopan keskellä",
-   "summary": "Hezbollahin tukijoiden mielenosoituksissa on suljettu teitä koko Beirutissa, kun poliittinen jännite Libanonin hallituksen kanssa jatkuu. Mielenosoitukset tapahtuivat hallituksen päätöksen johdosta lähettää 13 henkilöä korkeimpaan oikeuteen epäilyjen perusteella räjähteiden salakuljetuksesta Iranin tukemalle ryhmälle. Mielenosoitusten aikana Hezbollahin tukijat heittivät ilotulitteita turvajoukoille, jotka vastasivat ammattomalla kyynelkaasulla joukkojen hajottamiseksi.",
-   "whyItMatters": "Jatkuva jännite herättää huolta mahdollisesta laajemmasta epävakaudesta koko Libanonissa.",
+  "31dd165fe5bc": {
+   "title": "Yhdistynyt kuningaskunta asettaa kaikenkattavan matkavisumikiellon Eritrean kansalaisille",
+   "summary": "Yhdistyneen kuningaskunnan hallitus on kieltänyt kaikkia eritrealaisia tulemasta maahan. Päätös seuraa eritrealaisen hallituksen kieltäytymistä ottamaan takaisin palautettavat henkilöt ja hylätyt turvapaikanhakijat.",
+   "whyItMatters": "Britannian sisäministeri totesi, että kielto toimii varoituksena muille maille.",
+   "location": "Yhdistynyt kuningaskunta"
+  },
+  "cd4b7e856863": {
+   "title": "Hezbollahin tukijat estävät teitä Libanonissa hallituksen kanssa vallitsevan jumittumisen keskellä",
+   "summary": "Hezbollahin tukijat ovat mielenosoittaneet ja estäneet teitä Libanonissa yhdeksän peräkkäistä päivää. Mielenosoitukset ovat vastauksena hallituksen pyrkimykseen aseistaa Iranin tukema ryhmä ja hallituksen päättämiseen tuomita 13 sen jäsentä räjähteiden salakuljetuksesta.",
+   "whyItMatters": "Kasvavat jännitteet herättävät huolta laajemmasta epävakaudesta koko maassa.",
    "location": "Libanon"
-  },
-  "7014af382fa5": {
-   "title": "Britti-iranilainen mies syytetty Iranin puolesta vakoilusta ulkoasiainministeriön henkilöstön keskuudessa",
-   "summary": "Yhdistyneen kuningaskunnan poliisi syytti britti-iranilaista Siavash Rastinifardia kansallisen turvallisuuden rikoksesta väitetystä ulkoministeriön henkilöstön vakoilusta Iranin puolesta. Ulkoministeri kutsui iranilaisen suurlähettilään kuulemaan syytösten jälkeen. Rastinifardia syytetään henkilöstön valvonnasta.",
-   "whyItMatters": "Tapahtuma on lisännyt jännitteitä Yhdistyneen kuningaskunnan ja Iranin välillä.",
-   "location": "Yhdistynyt kuningaskunta"
-  },
-  "6d02ad379345": {
-   "title": "Pohjois-Korea ampuu ballistisia ohjuksia meren suuntaan",
-   "summary": "Etelä-Korean puolustusvoimat ilmoitti, että Pohjois-Korea ampui keskiviikkona useita lyhyen kantaman ballistisia ohjuksia Itämeren suuntaan. Laukaukset tapahtuivat päiviä sen jälkeen, kun Pohjois-Korean johtaja Kim Jong-un oli päättänyt valtiokäyntinsä Kiinassa.",
-   "whyItMatters": "Ohjuskokeet tapahtuivat alueellisen diplomaattisen toiminnan keskellä, mukaan lukien Kim Jong-unin ja Kiinan Xi Jinpingin tapaaminen.",
-   "location": "Itämeri"
-  },
-  "55e8c40e6a6c": {
-   "title": "Yhdistyneen kuningaskunnan syyttäjät syyttävät Andrew Tatea neljästä uudesta seksuaalisen toiminnan syytteestä",
-   "summary": "Yhdistyneen kuningaskunnan syyttäjät asettivat vaikuttajalle Andrew Tateille neljä uutta syytettä 15-vuotiaan tytön osallistumisesta seksuaaliseen toimintaan. Nämä syytteet julistettiin keskiviikkona, ja ne lisätään Yhdistyneessä kuningaskunnassa jo oleviin 42 syytteeseen, joihin kuuluvat raiskaus ja prostituutio.",
-   "whyItMatters": null,
-   "location": "Yhdistynyt kuningaskunta"
   }
  }
 }

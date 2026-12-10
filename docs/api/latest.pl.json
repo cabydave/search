@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-09",
- "overview": "Do globalnych wydarzeń tego dnia należą zmiany polityczne w Niemczech oraz utrzymujące się napięcia na Bliskim Wschodzie z udziałem Iranu, Arabii Saudyjskiej i Libanu. Trwają również międzynarodowe działania prawne: USA oskarżają osoby o przekierowanie technologii, a Wielka Brytania wnosi zarzuty przeciwko obywatelowi brytyjsko-irańskiemu pod zarzutem domniemanego szpiegostwa.",
+ "date": "2026-12-10",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują istotne zmiany polityczne, w tym potencjalne zmiany w rządzie Izraela oraz wzrost partii skrajnie prawicowych w Niemczech. Napięcia międzynarodowe są również widoczne w oświadczeniach przywódców świata dotyczących konfliktów i sankcji, obok kwestii krajowych, takich jak niedobory energii w Iranie.",
  "events": {
-  "c72b6ad7ad9b": {
-   "title": "Skrajnie prawicowa partia AfD przejmuje kontrolę nad rządem landu Saksonia-Anhalt",
-   "summary": "Alternatywa dla Niemiec (AfD), partia skrajnie prawicowa, przejęła władzę w landzie Saksonia-Anhalt w Niemczech. Ulrich Siegmund z AfD został premierem po pokonaniu oporu ze strony innych partii. Po zwycięstwie tysiące ludzi zgromadziły się w całych Niemczech.",
-   "whyItMatters": "Wybór pierwszego w historii Niemiec premiera o skrajnie prawicowych poglądach od czasów II wojny światowej ma konsekwencje wykraczające poza granice Niemiec.",
-   "location": "Niemcy"
+  "faf2933ee8d6": {
+   "title": "Putin zwraca się do opinii publicznej, potwierdza zwycięstwo na Ukrainie, wspomina o zagrożeniach nuklearnych",
+   "summary": "Prezydent Władimir Putin wykorzystał swoją coroczną telewizyjną sesję pytań i odpowiedzi z rosyjskim narodem, aby odnieść się do wojny na Ukrainie. Stwierdził, że podbój wschodniej Ukrainy był nieunikniony i że Rosja zobaczy, jakie układy mogą leżeć na stole po zajęciu reszty wschodniego regionu donieckiego. Putin wygłosił także wypowiedzi dotyczące potęgi nuklearnej oraz wzmocnił obecność wojskową Rosji w Kaliningradzie.",
+   "whyItMatters": "Oświadczenia rosyjskiego przywódcy dotyczące celów wojskowych i zdolności nuklearnych skierowane do europejskich sojuszników są istotne.",
+   "location": "Ukraina"
   },
-  "2d16fc7a4ba5": {
-   "title": "Iran wprowadza jednodniowe zamknięcie w obliczu wzrostu zachorowań na grypę i niedoborów paliwa",
-   "summary": "W środę Iran nakazał jednodniowe zamknięcie urzędów państwowych i firm. Środek ten podjęto w celu oszczędzania paliwa z powodu gwałtownego wzrostu zachorowań na grypę oraz problemów z dostawami energii. Urzędnicy USA oświadczyli, że amerykańska presja gospodarcza doprowadziła Teheran na skraj przepaści.",
-   "whyItMatters": "Zamknięcie uwypukla wyzwania, przed którymi stoi Iran w okresie zbliżającej się zimy, z powodu niedoborów energii i skutków wojny.",
-   "location": "Iran"
-  },
-  "f7d927d6e4df": {
-   "title": "Atak Huti uszkadza wieżę Królestwa Arabii Saudyjskiej, 13 rannych",
-   "summary": "Powstańcy Huti zaatakowali Kingdom Tower w Rijadzie w Arabii Saudyjskiej, uszkadzając jego fasadę i raniąc 13 osób. Atak ten jest częścią serii ataków Huti na infrastrukturę Arabii Saudyjskiej. Milicja Huti oświadczyła, że atak był odwetem za saudyjskie ataki w Jemenie.",
-   "whyItMatters": "Atak na wieżę będącą punktem orientacyjnym został przez niektórych opisany jako próba wysłania mocnego przesłania.",
-   "location": "Arabia Saudyjska"
-  },
-  "9d6d675ae3d2": {
-   "title": "Eisenkot zapewnia sobie poparcie partii ultraortodoksyjnych przed izraelskim głosowaniem",
-   "summary": "Gadi Eisenkot, przywódca opozycji, zawarł porozumienie z partią ultraortodoksyjną w sprawie dołączenia do jego koalicji. Ta informacja pojawia się w momencie, gdy Eisenkot przygotowuje się do zwrócenia się w czwartek do izraelskiego parlamentu o zatwierdzenie proponowanego przez niego rządu, który mógłby zastąpić premiera Benjamina Netanjahu.",
-   "whyItMatters": "Umowa z partią ultraortodoksyjną jest postrzegana jako usunięcie istotnej przeszkody w staraniach Eisenkota o objęcie stanowiska premiera.",
+  "ddcff85d4c19": {
+   "title": "Eisenkot gotowy utworzyć nowy rząd Izraela po osiągnięciu porozumienia",
+   "summary": "Gadi Eisenkot, były szef wojska, jest na dobrej drodze, by zostać premierem Izraela i potencjalnie zastąpić Benjamina Netanjahu. Osiągnięto porozumienie z partią ultraortodoksyjną, które wymaga kompromisu w kwestii obowiązkowej służby wojskowej dla wszystkich Izraelczyków. W Knesecie zaplanowano na czwartek głosowanie nad nowym rządem.",
+   "whyItMatters": "Głosowanie w czwartek zadecyduje o zakończeniu urzędowania Benjamina Netanjahu i utworzeniu nowego rządu Izraela.",
    "location": "Izrael"
   },
-  "2fab9e6d6ffc": {
-   "title": "Minister bezpieczeństwa Wielkiej Brytanii twierdzi, że Iran prawdopodobnie stoi za atakiem cybernetycznym z lipca na brytyjską firmę",
-   "summary": "Rząd Wielkiej Brytanii oświadczył, że „z dużym prawdopodobieństwem” za atakiem cybernetycznym, który w lipcu dotknął brytyjską firmę, stał Iran. Jak podano, incydent ten był częścią globalnej kampanii wymierzonej w urządzenia przemysłowe.",
-   "whyItMatters": "Minister obrony ostrzegł, że państwa narodowe coraz częściej prowadzą ofensywne operacje cybernetyczne poza konfliktem.",
-   "location": "Wielka Brytania"
+  "aa9845afe3ba": {
+   "title": "Navi Pillay otrzymuje Nagrodę Nobla za Pokój i wypowiada się na temat sankcji Międzynarodowego Trybunału Karnego",
+   "summary": "Południowoafrykańska prawniczka Navi Pillay otrzymała w Oslo Nagrodę Nobla za Pokój w 2026 roku. W swoich wypowiedziach wezwała państwa wspierające Międzynarodowy Trybunał Karny (MTK) do udzielenia praktycznego wsparcia w obliczu sankcji USA. Skrytykowała również Stany Zjednoczone i Rosję za ataki na instytucje mające na celu karanie sprawców okrucieństw.",
+   "whyItMatters": "Komentarze Pillaya podkreślają wyzwania, przed którymi stoją międzynarodowe instytucje prawne w obliczu napięć geopolitycznych.",
+   "location": "Norwegia"
   },
-  "1caa9fd82f0b": {
-   "title": "USA oskarżają dyrektora wykonawczego o spisek w celu przekierowania chipów Nvidii do Chin",
-   "summary": "Departament Sprawiedliwości USA postawił trzem osobom, w tym chińskiemu dyrektorowi, zarzuty spiskowania w celu nielegalnego przeniesienia do Chin serwerów komputerowych wykorzystujących technologię Nvidii. Jeden z dyrektorów jest powiązany ze singapurską firmą Megaspeed, która odgrywa kluczową rolę w tym skandalu. Zarzuty ogłoszono we wtorek.",
-   "whyItMatters": "Incydent zwrócił uwagę na to, w jaki sposób Chiny pozyskały ograniczone chipy AI, które są postrzegane jako kluczowy element wyścigu w dziedzinie sztucznej inteligencji między USA a Chinami.",
-   "location": "Stany Zjednoczone"
+  "cd45668a8d2b": {
+   "title": "Atak Huti uszkadza Kingdom Tower w Rijadzie, 13 osób rannych",
+   "summary": "Ugrupowanie Huti zaatakowało Kingdom Tower – drapacz chmur w stolicy Arabii Saudyjskiej, Rijadzie. Władze Arabii Saudyjskiej poinformowały, że atak uszkodził fasadę wieży i ranił 13 osób, w tym sześciu obcokrajowców. Media Huti podały, że ataki były odwetem za saudyjskie ataki w Jemenie.",
+   "whyItMatters": "Atak jest częścią serii nalotów na Rijad, a media Huti twierdzą, że uderzenia były odwetem za działania Arabii Saudyjskiej w Jemenie.",
+   "location": "Arabia Saudyjska"
   },
-  "137d265b9990": {
-   "title": "Wyznawcy Hezbollahu blokują drogi w Bejrucie w obliczu impasu rządowego",
-   "summary": "Protesty zwolenników Hezbollahu obejmowały zamykanie dróg w całym Bejrucie, podczas gdy trwa impas polityczny z rządem Libanu. Demonstracje odbyły się w związku z decyzją rządu o skierowaniu 13 osób do najwyższego sądu w związku z podejrzeniem przemytu materiałów wybuchowych dla grupy wspieranej przez Iran. Podczas protestów zwolennicy Hezbollahu rzucali fajerwerkami w siły bezpieczeństwa, które odpowiedziały strzałem gazem łzawiącym, aby rozproszyć tłumy.",
-   "whyItMatters": "Trwające napięcia budzą obawy o potencjalną szerszą niestabilność w całym Libanie.",
-   "location": "Liban"
+  "c51a150aac06": {
+   "title": "Iran wprowadza ogólnokrajowe zamknięcie w celu oszczędzania paliwa w obliczu niedoborów energii",
+   "summary": "Iran nakazał tymczasowe zamknięcie urzędów rządowych, firm oraz niektórych szkół i uniwersytetów w celu oszczędzania paliwa. Zamknięcia dokonano w obliczu niedoborów dostaw energii przypisywanych wojnie i utrzymującym się sankcjom. Władze podjęły te środki, gdy problemy energetyczne się nasilają.",
+   "whyItMatters": "Zamknięcie podkreśla wyzwania, przed którymi stoi Iran z powodu wojny i presji gospodarczej ze strony USA.",
+   "location": "Iran"
   },
-  "7014af382fa5": {
-   "title": "Brytyjsko-irański mężczyzna oskarżony o szpiegowanie na rzecz Iranu wśród personelu Ministerstwa Spraw Zagranicznych",
-   "summary": "Brytyjska policja postawiła Siavashowi Rastinifardowi, obywatelowi Wielkiej Brytanii i Iranu, zarzut naruszenia bezpieczeństwa narodowego za rzekome szpiegowanie pracowników Ministerstwa Spraw Zagranicznych na rzecz Iranu. Sekretarz ds. zagranicznych wezwał ambasadora Iranu po postawieniu zarzutów. Rastinifardowi zarzuca się prowadzenie inwigilacji pracowników.",
-   "whyItMatters": "Incydent zaostrzył napięcia między Wielką Brytanią a Iranem.",
+  "3b53a51e77c9": {
+   "title": "Skrajnie prawicowa AfD zdobywa rządy krajowe w Niemczech",
+   "summary": "Skrajnie prawicowa Alternatywa dla Niemiec (AfD) przejęła władzę w kraju związkowym Saksonia-Anhalt, czyniąc swojego lidera pierwszym skrajnie prawicowym szefem niemieckiego kraju związkowego od 1945 r. AfD przedstawiła manifest oraz 100-dniowy plan działań dla rządu. Nowy rząd krajowy zdecydował się anulować umowę dotyczącą nadawania publicznego.",
+   "whyItMatters": "Sukces AfD jest odnotowywany jako zjawisko, które wstrząsa Europą.",
+   "location": "Niemcy"
+  },
+  "f142561b2005": {
+   "title": "Prezydent Kolumbii twierdzi, że atak dronem był wymierzony w jego helikopter w Pastos",
+   "summary": "Prezydent Kolumbii Abelardo de la Espriella oświadczył, że jego helikopter był celem ataku drona w mieście Pastos. W wyniku incydentu jedna osoba zginęła, a druga została poważnie ranna. De la Espriella określił to wydarzenie jako „atak terrorystyczny”.",
+   "whyItMatters": "Incydent wzbudził zaniepokojenie sekretarza stanu USA Marco Rubią.",
+   "location": "Kolumbia"
+  },
+  "60b9c9abac35": {
+   "title": "Nvidia drastycznie obniża pensję Jensena Huanga do 1 dolara w obliczu kontroli",
+   "summary": "Nvidia obniżyła roczną podstawową pensję dyrektora generalnego Jensena Huanga do 1 dolara. Nie otrzyma również żadnych premii do 2028 roku. Huang ma zeznawać przed amerykańskimi ustawodawcami w warunkach niejawnych.",
+   "whyItMatters": "To śledztwo wynika z dochodzeń w sprawie działań Nvidii dotyczących sprzedaży chipów do Chin oraz zarzutów związanych z chińską bizneswoman.",
+   "location": "USA"
+  },
+  "31dd165fe5bc": {
+   "title": "Wielka Brytania nakłada powszechny zakaz wiz turystycznych dla obywateli Erytrei",
+   "summary": "Rząd Wielkiej Brytanii zakazał wszystkim Erytrejczykom wjazdu do kraju. Decyzja ta nastąpiła po odmowie rządu Erytrei przyjęcia z powrotem deportowanych oraz osób, którym odmówiono azylu.",
+   "whyItMatters": "Brytyjski minister spraw wewnętrznych oświadczył, że zakaz stanowi ostrzeżenie dla innych krajów.",
    "location": "Zjednoczone Królestwo"
   },
-  "6d02ad379345": {
-   "title": "Korea Północna wystrzeliła pociski balistyczne w kierunku morza",
-   "summary": "Wojsko Korei Południowej poinformowało, że w środę Korea Północna wystrzeliła kilka krótkodystansowych pocisków balistycznych w kierunku Morza Wschodniochińskiego. Wystrzelenia miały miejsce kilka dni po zakończeniu przez przywódcę Korei Północnej Kim Dzong Una wizyty państwowej w Chinach.",
-   "whyItMatters": "Testy pocisków odbyły się w kontekście dyplomacji regionalnej, w tym spotkania Kim Dzong Una z chińskim Xi Jinpingiem.",
-   "location": "Morze Wschodnie"
-  },
-  "55e8c40e6a6c": {
-   "title": "Prokuratorzy brytyjscy oskarżają Andrew Tate'a o cztery nowe zarzuty dotyczące aktywności seksualnej",
-   "summary": "Brytyjscy prokuratorzy postawili influencerowi Andrewowi Tate'owi cztery nowe zarzuty dotyczące aktywności seksualnej z udziałem 15-letniej dziewczyny. Zarzuty te ogłoszono w środę i stanowią dodatek do 42 istniejących zarzutów w Wielkiej Brytanii, obejmujących gwałt i prostytucję.",
-   "whyItMatters": null,
-   "location": "Wielka Brytania"
+  "cd4b7e856863": {
+   "title": "Wyznawcy Hezbollahu blokują drogi w Libanie w obliczu impasu z rządem",
+   "summary": "Przywódcy Hezbollahu od dziewięciu kolejnych dni protestują i blokują drogi w Libanie. Protesty są odpowiedzią na dążenia rządu do rozbrojenia grupy wspieranej przez Iran oraz na decyzję gabinetu o postawieniu 13 jej członków przed sądem za przemyt materiałów wybuchowych.",
+   "whyItMatters": "Rosnące napięcia budzą obawy o szerszą niestabilność w całym kraju.",
+   "location": "Liban"
   }
  }
 }

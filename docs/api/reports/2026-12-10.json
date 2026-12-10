@@ -1,0 +1,901 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T18:15:29Z",
+ "summarizer": "local-llm",
+ "overview": "Global events today feature significant political developments, including potential changes in Israeli government and the rise of far-right parties in Germany. International tensions are also evident through statements from world leaders regarding conflicts and sanctions, alongside domestic issues like energy shortages in Iran.",
+ "stats": {
+  "sources": 26,
+  "articles": 601,
+  "clusters": 397
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "faf2933ee8d6",
+   "rank": 1,
+   "score": 14.312,
+   "category": "konflikt",
+   "title": "Putin addresses public, asserts victory in Ukraine, mentions nuclear risks",
+   "summary": "President Vladimir Putin used his annual televised question and answer session with the Russian people to address the war in Ukraine. He stated that the conquest of eastern Ukraine was inevitable and that Russia would see what deals might be on the table after taking the rest of the eastern Donetsk region. Putin also made statements regarding nuclear might and bolstered Russia’s military presence in Kaliningrad.",
+   "whyItMatters": "The statements from the Russian leader regarding military aims and nuclear capabilities directed at European allies are significant.",
+   "location": "Ukraine",
+   "sourceCount": 15,
+   "regions": [
+    "americas",
+    "europe",
+    "asia",
+    "mideast",
+    "africa"
+   ],
+   "firstSeen": "2026-12-10T07:13:13Z",
+   "lastSeen": "2026-12-10T17:35:14Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+     "publishedAt": "2026-12-10T13:42:04Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-10T13:44:50Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Putin refuses to give timeline for ending Ukraine war",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
+     "publishedAt": "2026-12-10T14:15:32Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end",
+     "publishedAt": "2026-12-10T14:54:07Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+     "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+     "publishedAt": "2026-12-10T15:37:31Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Putin boasts about war gains and nuclear weapons in year-end news conference",
+     "url": "https://www.washingtonpost.com/world/2026/12/10/russian-president-putin-boasts-about-war-gains-nuclear-weapons-news-conference/",
+     "publishedAt": "2026-12-10T15:39:14Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+     "url": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+     "publishedAt": "2026-12-10T16:00:55Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+     "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+     "publishedAt": "2026-12-10T16:11:58Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+     "url": "https://www.straitstimes.com/world/europe/putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+     "publishedAt": "2026-12-10T10:23:37Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+     "url": "https://www.straitstimes.com/world/europe/putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in1",
+     "publishedAt": "2026-12-10T11:38:02Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+     "publishedAt": "2026-12-10T13:18:59Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Putin on Ukraine war, the Russian economy and relations with the US",
+     "url": "https://www.straitstimes.com/world/europe/putin-on-ukraine-war-the-russian-economy-and-relations-with-the-us",
+     "publishedAt": "2026-12-10T13:32:53Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Putin is set to hold his annual year-end news conference",
+     "url": "https://abcnews.com/International/wireStory/putin-set-hold-annual-year-end-news-conference-138808106",
+     "publishedAt": "2026-12-10T07:13:13Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+     "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
+     "publishedAt": "2026-12-10T12:38:00Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Putin refuses to give timeline for end of Ukraine invasion",
+     "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
+     "publishedAt": "2026-12-10T13:22:34Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Putin touts nuclear arsenal during marathon year-end press conference",
+     "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/",
+     "publishedAt": "2026-12-10T17:25:25Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
+     "url": "https://www.thehindu.com/news/international/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-his-year-end-news-conference/article71801223.ece",
+     "publishedAt": "2026-12-10T17:35:14Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
+     "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+     "publishedAt": "2026-12-10T13:25:18Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Putin doubles down on war in year-end press conference, threatens NATO, invokes Roman Empire",
+     "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
+     "publishedAt": "2026-12-10T13:05:17Z"
+    }
+   ]
+  },
+  {
+   "id": "ddcff85d4c19",
+   "rank": 2,
+   "score": 13.574,
+   "category": "politika",
+   "title": "Eisenkot Poised to Form New Israeli Government After Deal Reached",
+   "summary": "Gadi Eisenkot, a former military chief, is on track to become Israel's prime minister, potentially replacing Benjamin Netanyahu. A deal with an ultra-Orthodox party was reached, which requires a compromise on mandatory conscription for all Israelis. The Knesset was scheduled to vote on the new government on Thursday.",
+   "whyItMatters": "The vote on Thursday will determine the end of Benjamin Netanyahu's tenure and the formation of a new Israeli government.",
+   "location": "Israel",
+   "sourceCount": 13,
+   "regions": [
+    "americas",
+    "europe",
+    "asia",
+    "mideast",
+    "africa"
+   ],
+   "firstSeen": "2026-12-09T12:57:00Z",
+   "lastSeen": "2026-12-10T18:12:18Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu",
+     "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
+     "publishedAt": "2026-12-09T14:15:00Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Knesset to vote on installing new Israeli government on Thursday",
+     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+     "publishedAt": "2026-12-09T17:28:04Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+     "publishedAt": "2026-12-09T19:38:42Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "What awaits Eisenkot if he ousts Netanyahu in Israel",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377565/what-awaits-eisenkot-if-he-ousts-netanyahu-israel",
+     "publishedAt": "2026-12-10T07:40:33Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+     "url": "https://www.france24.com/en/video/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+     "publishedAt": "2026-12-10T13:20:35Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Diverse faces from left to right in Eisenkot coalition government",
+     "url": "https://www.france24.com/en/video/20261210-diverse-faces-from-left-to-right-in-eisenkot-coalition-government",
+     "publishedAt": "2026-12-10T13:22:01Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Israel: Who's who in Gadi Eisenkot's proposed government",
+     "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
+     "publishedAt": "2026-12-10T13:30:43Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Who could be in the new Israeli government?",
+     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who",
+     "publishedAt": "2026-12-10T15:08:07Z"
+    },
+    {
+     "source": "France 24",
+     "title": "🔴Live: Eisenkot addresses the Knesset ahead of vote on new government",
+     "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+     "publishedAt": "2026-12-10T15:45:47Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Israel: 'Strange coalition of different ideologies and political outlooks across political spectrum'",
+     "url": "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum",
+     "publishedAt": "2026-12-10T15:55:03Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Israel: 'Secular, religious, Jews, Arabs, ultra-Orthodox, left & right-wingers all sitting together'",
+     "url": "https://www.france24.com/en/secular-religious-jews-arabs-ultra-orthodox-left-and-right-wingers-all-sitting-together",
+     "publishedAt": "2026-12-10T16:04:21Z"
+    },
+    {
+     "source": "France 24",
+     "title": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt",
+     "url": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt",
+     "publishedAt": "2026-12-10T16:55:42Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+     "publishedAt": "2026-12-10T17:09:07Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "publishedAt": "2026-12-10T17:29:00Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Israeli parliament expected to oust Netanyahu and install new government today",
+     "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
+     "publishedAt": "2026-12-10T18:09:37Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Read Gadi Eisenkot’s speech to Israel’s Parliament.",
+     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/read-gadi-eisenkots-speech-to-israels-parliament",
+     "publishedAt": "2026-12-10T18:12:15Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
+     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+     "publishedAt": "2026-12-10T18:12:18Z"
+    },
+    {
+     "source": "NPR",
+     "title": "What to know about Israel's new government",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+     "publishedAt": "2026-12-10T09:44:44Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+     "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
+     "publishedAt": "2026-12-09T12:57:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Is The Netanyahu Era Over?",
+     "url": "https://www.cbsnews.com/video/is-netanyahu-era-over/",
+     "publishedAt": "2026-12-09T23:05:06Z"
+    }
+   ]
+  },
+  {
+   "id": "aa9845afe3ba",
+   "rank": 3,
+   "score": 12.593,
+   "category": "pravo",
+   "title": "Navi Pillay Receives Nobel Peace Prize and Addresses ICC Sanctions",
+   "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize in Oslo. In statements, she called on nations supporting the International Criminal Court (ICC) to provide practical support against US sanctions. She also criticized the US and Russia for attacking institutions meant to punish perpetrators of atrocities.",
+   "whyItMatters": "Pillay's comments highlight challenges facing international legal institutions amid geopolitical tensions.",
+   "location": "Norway",
+   "sourceCount": 10,
+   "regions": [
+    "asia",
+    "americas",
+    "europe",
+    "mideast",
+    "africa"
+   ],
+   "firstSeen": "2026-12-09T15:52:09Z",
+   "lastSeen": "2026-12-10T17:36:34Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
+     "url": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
+     "publishedAt": "2026-12-10T13:45:32Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Navi Pillay, a judge vilified by Trump, receives her Nobel Peace Prize",
+     "url": "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/",
+     "publishedAt": "2026-12-10T14:30:00Z"
+    },
+    {
+     "source": "France 24",
+     "title": "REPLAY: S. African judge Navi Pillay receives Nobel Peace Prize in Oslo",
+     "url": "https://www.france24.com/en/video/20261210-replay-s-african-judge-navi-pillay-receives-nobel-peace-prize-in-oslo",
+     "publishedAt": "2026-12-10T15:32:18Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+     "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+     "publishedAt": "2026-12-10T16:05:48Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
+     "publishedAt": "2026-12-10T16:24:19Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+     "publishedAt": "2026-12-10T16:43:10Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions",
+     "url": "https://www.straitstimes.com/world/europe/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-icc-facing-us-sanctions",
+     "publishedAt": "2026-12-10T11:02:22Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+     "url": "https://www.straitstimes.com/world/europe/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+     "publishedAt": "2026-12-10T12:12:17Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure",
+     "url": "https://abcnews.com/International/wireStory/nobel-peace-prize-winner-navi-pillay-international-legal-138788286",
+     "publishedAt": "2026-12-09T15:52:09Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Nobel Prize 2026: Full list of this year’s winners",
+     "url": "https://www.thehindu.com/news/international/nobel-prize-2026-date-timings-ist-how-to-watch/article71546193.ece",
+     "publishedAt": "2026-12-10T06:59:03Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Navi Pillay | The jurist and a redemption",
+     "url": "https://www.thehindu.com/news/international/navi-pillay-the-jurist-and-a-redemption/article71569258.ece",
+     "publishedAt": "2026-12-10T07:13:14Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
+     "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
+     "publishedAt": "2026-12-10T07:16:20Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "ICC is 'not going away', says Nobel Peace Prize winner Navi Pillay",
+     "url": "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
+     "publishedAt": "2026-12-10T08:58:34Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
+     "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+     "publishedAt": "2026-12-10T15:46:38Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Pix of the Day, 10th December 2026: Nobel Peace Prize winner Navi Pillay defends ICC",
+     "url": "http://www.africanews.com/2026/12/10/pix-of-the-day-10th-december-2026-nobel-peace-prize-winner-navi-pillay-defends-icc/",
+     "publishedAt": "2026-12-10T16:07:38Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
+     "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
+     "publishedAt": "2026-12-10T16:10:51Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
+     "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
+     "publishedAt": "2026-12-10T17:20:28Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+     "publishedAt": "2026-12-10T17:36:26Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "url": "http://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/",
+     "publishedAt": "2026-12-10T17:36:34Z"
+    }
+   ]
+  },
+  {
+   "id": "cd45668a8d2b",
+   "rank": 4,
+   "score": 7.949,
+   "category": "konflikt",
+   "title": "Houthi Attack Damages Kingdom Tower in Riyadh, Injures 13",
+   "summary": "The Houthi group struck the Kingdom Tower, a skyscraper in Saudi Arabia's capital, Riyadh. Saudi authorities reported that the attack damaged the tower's facade and injured 13 people, including six foreign nationals. Houthi media stated the strikes were in retaliation for Saudi attacks in Yemen.",
+   "whyItMatters": "The attack is part of a series of aerial assaults on Riyadh, with Houthi media claiming the strikes were retaliation for Saudi actions in Yemen.",
+   "location": "Saudi Arabia",
+   "sourceCount": 7,
+   "regions": [
+    "americas",
+    "europe",
+    "africa",
+    "asia"
+   ],
+   "firstSeen": "2026-12-09T14:26:45Z",
+   "lastSeen": "2026-12-10T17:25:59Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+     "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
+     "publishedAt": "2026-12-09T17:43:08Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+     "publishedAt": "2026-12-09T19:00:14Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+     "publishedAt": "2026-12-09T19:27:05Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+     "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+     "publishedAt": "2026-12-09T14:26:45Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Yemen’s Houthis say they targeted Riyadh tower and Jeddah port",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-riyadh-tower-and-jeddah-port/article71796105.ece",
+     "publishedAt": "2026-12-09T14:27:27Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+     "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+     "publishedAt": "2026-12-10T14:30:51Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Saudi-led coalition launched widespread strikes on Yemen.",
+     "url": "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen",
+     "publishedAt": "2026-12-10T16:25:50Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+     "url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
+     "publishedAt": "2026-12-10T17:25:59Z"
+    }
+   ]
+  },
+  {
+   "id": "c51a150aac06",
+   "rank": 5,
+   "score": 7.616,
+   "category": "ekonomika",
+   "title": "Iran Implements Nationwide Shutdown to Conserve Fuel Amid Energy Shortages",
+   "summary": "Iran has ordered the temporary closure of government offices, businesses, and some schools and universities in an effort to conserve fuel. The shutdown comes amid energy supply shortages attributed to the war and continued sanctions. Authorities have taken these measures as energy issues worsen.",
+   "whyItMatters": "The shutdown highlights the challenges Iran faces due to the war and economic pressure from the US.",
+   "location": "Iran",
+   "sourceCount": 6,
+   "regions": [
+    "europe",
+    "americas",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2026-12-09T12:32:30Z",
+   "lastSeen": "2026-12-10T17:01:34Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+     "publishedAt": "2026-12-09T12:32:30Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+     "publishedAt": "2026-12-09T16:46:34Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+     "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+     "publishedAt": "2026-12-10T16:34:04Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Iran orders nationwide shutdown to save energy amid fuel shortages",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
+     "publishedAt": "2026-12-09T15:15:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Tehran residents react as Iran shuts schools and banks to save fuel",
+     "url": "https://www.euronews.com/2026/12/09/tehran-residents-react-as-iran-shuts-schools-and-banks-to-save-fuel",
+     "publishedAt": "2026-12-09T15:45:51Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Iranian province closes schools, universities to save energy",
+     "url": "https://www.thehindu.com/news/international/iranian-province-closes-schools-universities-to-save-energy/article71800974.ece",
+     "publishedAt": "2026-12-10T17:01:34Z"
+    }
+   ]
+  },
+  {
+   "id": "3b53a51e77c9",
+   "rank": 6,
+   "score": 7.2,
+   "category": "politika",
+   "title": "Far-Right AfD Gains State Government in Germany",
+   "summary": "The far-right Alternative for Germany (AfD) has taken power in the state of Saxony-Anhalt, making its leader the first far-right head of a German state since 1945. The AfD has presented a manifesto and a 100-day action plan for government. The new state government has moved to scrap a public broadcast deal.",
+   "whyItMatters": "The AfD's success is noted as a development that is rattling Europe.",
+   "location": "Germany",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "americas",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2026-12-09T21:44:43Z",
+   "lastSeen": "2026-12-10T17:22:57Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "The Far Right AfD’s Win in Germany Rattles Europe",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "publishedAt": "2026-12-09T21:44:43Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Germany’s far-right AfD now has a state government: What’s next?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
+     "publishedAt": "2026-12-10T14:12:10Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "What can Germany's far-right AfD do with its new power in east?",
+     "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-10T16:12:12Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "AfD leader joins talks with state premiers for first time",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
+     "publishedAt": "2026-12-10T17:08:57Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+     "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+     "publishedAt": "2026-12-10T17:22:57Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Germany’s far-right state government moves to scrap public broadcast deal",
+     "url": "https://www.straitstimes.com/world/europe/germanys-far-right-state-government-moves-to-scrap-public-broadcast-deal",
+     "publishedAt": "2026-12-10T15:16:37Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Germany's AfD moves to end regional public broadcasting agreement",
+     "url": "https://www.straitstimes.com/world/europe/germanys-afd-moves-to-end-regional-public-broadcasting-agreement",
+     "publishedAt": "2026-12-10T15:26:25Z"
+    }
+   ]
+  },
+  {
+   "id": "f142561b2005",
+   "rank": 7,
+   "score": 6.961,
+   "category": "konflikt",
+   "title": "Colombian President Claims Drone Attack Targeted His Helicopter in Pastos",
+   "summary": "Colombian President Abelardo de la Espriella stated his helicopter was the target of a drone attack in the city of Pastos. The incident resulted in one person killed and another seriously injured. De la Espriella described the event as a 'terrorist attack'.",
+   "whyItMatters": "The incident drew concern from US Secretary of State Marco Rubio.",
+   "location": "Colombia",
+   "sourceCount": 9,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-09T23:05:45Z",
+   "lastSeen": "2026-12-10T12:39:22Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Colombian president says he survived an attempted drone attack",
+     "url": "https://www.washingtonpost.com/world/2026/12/09/colombian-president-de-la-espriella-says-he-survived-attempted-drone-attack/",
+     "publishedAt": "2026-12-09T23:05:45Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Colombia president says his helicopter targeted in drone attack",
+     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+     "publishedAt": "2026-12-09T23:29:12Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Colombia president says he was targeted by drone strike",
+     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-10T04:04:00Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+     "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-10T06:07:39Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+     "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+     "publishedAt": "2026-12-10T08:24:59Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Colombian President says his helicopter targeted by drone strike, one dead",
+     "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
+     "publishedAt": "2026-12-10T01:11:40Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
+     "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
+     "publishedAt": "2026-12-10T04:08:17Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Colombian president says his chopper was targeted by drone strike",
+     "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
+     "publishedAt": "2026-12-10T12:39:22Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
+     "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+     "publishedAt": "2026-12-09T23:21:04Z"
+    }
+   ]
+  },
+  {
+   "id": "60b9c9abac35",
+   "rank": 8,
+   "score": 6.458,
+   "category": "politika",
+   "title": "Nvidia Slashes Jensen Huang's Salary to $1 Amid Scrutiny",
+   "summary": "Nvidia has reduced the annual base salary of CEO Jensen Huang to $1. He will also not receive any bonuses until 2028. Huang is scheduled to testify before US lawmakers in a classified setting.",
+   "whyItMatters": "The scrutiny stems from investigations into Nvidia's operations regarding chip sales to China and allegations involving a Chinese businesswoman.",
+   "location": "USA",
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-10T02:04:00Z",
+   "lastSeen": "2026-12-10T17:25:08Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+     "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-10T06:44:00Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-10T10:10:25Z"
+    },
+    {
+     "source": "France 24",
+     "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+     "url": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
+     "publishedAt": "2026-12-10T13:19:08Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Nvidia’s Jensen Huang faces classified US Congress interview over China AI chip sales",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+     "publishedAt": "2026-12-10T16:42:26Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+     "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
+     "publishedAt": "2026-12-10T02:04:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+     "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
+     "publishedAt": "2026-12-10T11:32:47Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "publishedAt": "2026-12-10T03:13:46Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "publishedAt": "2026-12-10T17:25:08Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of possible fines over Taiwan sales",
+     "url": "https://en.mercopress.com/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible-fines-over-taiwan-sales?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-10T04:21:00Z"
+    }
+   ]
+  },
+  {
+   "id": "31dd165fe5bc",
+   "rank": 9,
+   "score": 6.08,
+   "category": "politika",
+   "title": "UK Imposes Blanket Travel Visa Ban on Eritrean Nationals",
+   "summary": "The UK government has banned all Eritreans from visiting the country. The decision follows the Eritrean government's refusal to take back deportees and failed asylum seekers.",
+   "whyItMatters": "The British Home Secretary stated the ban serves as a warning to other countries.",
+   "location": "United Kingdom",
+   "sourceCount": 4,
+   "regions": [
+    "mideast",
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-10T12:45:20Z",
+   "lastSeen": "2026-12-10T18:11:35Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+     "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+     "publishedAt": "2026-12-10T15:55:26Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+     "publishedAt": "2026-12-10T17:42:51Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+     "publishedAt": "2026-12-10T18:11:35Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.K. bars Eritrean nationals, citing refusal to accept deportations",
+     "url": "https://www.thehindu.com/news/international/uk-bars-eritrean-nationals-citing-refusal-to-accept-deportations/article71799501.ece",
+     "publishedAt": "2026-12-10T12:45:20Z"
+    }
+   ]
+  },
+  {
+   "id": "cd4b7e856863",
+   "rank": 10,
+   "score": 5.404,
+   "category": "politika",
+   "title": "Hezbollah Supporters Block Roads in Lebanon Amid Standoff with Government",
+   "summary": "Hezbollah supporters have been demonstrating and blocking roads in Lebanon for nine consecutive days. The protests are in response to the government's push to disarm the Iran-backed group and a cabinet decision to put 13 of its members on trial for smuggling explosives.",
+   "whyItMatters": "The escalating tensions raise concerns about broader instability across the country.",
+   "location": "Lebanon",
+   "sourceCount": 5,
+   "regions": [
+    "americas",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-09T17:41:43Z",
+   "lastSeen": "2026-12-10T14:28:05Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+     "publishedAt": "2026-12-09T19:20:32Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
+     "publishedAt": "2026-12-10T14:04:49Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "What is Lebanon's Hezbollah?",
+     "url": "https://www.straitstimes.com/world/middle-east/what-is-lebanons-hezbollah1",
+     "publishedAt": "2026-12-10T14:28:05Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Hezbollah supporters block roads for hours in show of force against government",
+     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
+     "publishedAt": "2026-12-09T17:41:43Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
+     "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
+     "publishedAt": "2026-12-10T07:13:28Z"
+    }
+   ]
+  }
+ ]
+}

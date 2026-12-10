@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-10",
+ "overview": "Súčasné globálne udalosti zahŕňajú významné politické vývoje, vrátane možných zmien v izraelskej vláde a vzostupu krajne pravicových strán v Nemecku. Medzinárodné napätie sa tiež prejavuje prostredníctvom vyhlásení svetových lídrov o konfliktoch a sankciách, spolu s domácimi problémami, akými sú nedostatky energie v Iráne.",
+ "events": {
+  "faf2933ee8d6": {
+   "title": "Putin sa obracia k verejnosti, tvrdí víťazstvo na Ukrajine, spomína jadrové riziká",
+   "summary": "Prezident Vladimir Putin využil svoju každoročnú televíznu reláciu otázok a odpovedí s ruským ľudom na to, aby sa vyjadril k vojne na Ukrajine. Uvedol, že dobytie východnej Ukrajiny bolo nevyhnutné a že Rusko zistí, aké dohody by mohli byť na stole po obsadení zvyšku východnej časti Doneckej oblasti. Putin sa tiež vyjadril k jadrovej sile a posilnil vojenskú prítomnosť Ruska v Kaliningrade.",
+   "whyItMatters": "Výroky ruského vodcu týkajúce sa vojenských cieľov a jadrových kapacít namierené na európskych spojencov sú významné.",
+   "location": "Ukrajina"
+  },
+  "ddcff85d4c19": {
+   "title": "Eisenkot je pripravený vytvoriť novú izraelskú vládu po dosiahnutí dohody",
+   "summary": "Gadi Eisenkot, bývalý vojenský veliteľ, je na ceste stať sa izraelským premiérom a potenciálne nahradiť Benjamina Netanjahua. Dosiahlo sa dohodnutie s ultraortodoxnou stranou, ktoré si vyžaduje kompromis ohľadom povinnej vojenskej služby pre všetkých Izraelčanov. Kneset mal v stredu hlasovať o novej vláde.",
+   "whyItMatters": "Hlasovanie v štvrtok určí koniec funkčného obdobia Benjamina Netanjahua a vytvorenie novej izraelskej vlády.",
+   "location": "Izrael"
+  },
+  "aa9845afe3ba": {
+   "title": "Navi Pillay získava Nobelovu cenu mieru a hovorí o sankciách ICC",
+   "summary": "Juhoafrická právnička Navi Pillay dostala v Oslu Nobelovu cenu mieru za rok 2026. Vo vyhláseniach vyzvala štáty podporujúce Medzinárodný trestný súd (ICC), aby poskytli praktickú podporu proti americkým sankciám. Kritizovala tiež USA a Rusko za útoky na inštitúcie určené na potrestanie páchateľov zvěrstiev.",
+   "whyItMatters": "Pillayove komentáre zdôrazňujú výzvy, ktorým čelia medzinárodné právne inštitúcie v prostredí geopolitických napätí.",
+   "location": "Nórsko"
+  },
+  "cd45668a8d2b": {
+   "title": "Útok Húsíov poškodil Kingdom Tower v Rijáde, 13 zranených",
+   "summary": "Skupina Húsíov zaútočila na Kingdom Tower, mrakodrap v hlavnom meste Saudskej Arábie Rijáde. Saudské úrady uviedli, že útok poškodil fasádu veže a zranil 13 ľudí vrátane šiestich cudzincov. Húsíjské médiá uviedli, že údery boli odvetou za saudské útoky v Jemene.",
+   "whyItMatters": "Útok je súčasťou série leteckých útokov na Rijád, pričom húsíjske médiá tvrdia, že údery boli odvetou za kroky Saúdskej Arábie v Jemene.",
+   "location": "Saudská Arábia"
+  },
+  "c51a150aac06": {
+   "title": "Írán zavádza celonárodné uzatvorenie s cieľom šetriť palivo v čase nedostatku energie",
+   "summary": "Írán nařídil dočasné zatvorenie vládnych úradov, podnikov a niektorých škôl a univerzít v snaze ušetriť palivo. Toto zatvorenie prichádza uprostred nedostatkov dodávok energie, ktoré sa pripisujú vojne a pokračujúcim sankciám. Úrady prijali tieto opatrenia v súvislosti so zhoršovaním sa energetických problémov.",
+   "whyItMatters": "Výpadok zdôrazňuje výzvy, ktorým čelí Irán v dôsledku vojny a ekonomickej pressie zo strany USA.",
+   "location": "Írán"
+  },
+  "3b53a51e77c9": {
+   "title": "Krajne pravicová AfD získava vládu spolkovej krajiny v Nemecku",
+   "summary": "Krajne pravicová Alternatíva pre Nemecko (AfD) získala moc vo spolkovej krajine Sasko-Anhaltsko, čím sa jej vodca stal prvým krajne pravicovým hlavou nemeckej spolkovej krajiny od roku 1945. AfD predstavila manifest a 100-dňový akčný plán pre vládu. Nová spolková krajinská vláda sa rozhodla zrušiť dohodu o verejnom vysielaní.",
+   "whyItMatters": "Úspech AfD sa označuje za vývoj, ktorý otresá Európou.",
+   "location": "Nemecko"
+  },
+  "f142561b2005": {
+   "title": "Kolumbijský prezident tvrdí, že útok dronomom bol v Pastose zameraný na jeho vrtuľník",
+   "summary": "Kolumbijský prezident Abelardo de la Espriella uviedol, že jeho vrtuľník bol cieľom útoku dronu v meste Pastos. V dôsledku incidentu zahynula jedna osoba a ďalšia bola vážne zranená. De la Espriella označil udalosť za „teroristický útok“.",
+   "whyItMatters": "Incident vyvolal obavy amerického ministra zahraničných vecí Marca Rubia.",
+   "location": "Kolumbia"
+  },
+  "60b9c9abac35": {
+   "title": "Nvidia drasticky znižuje plat Jensena Huanga na 1 USD uprostred kontroly",
+   "summary": "Nvidia znížila ročný základný plat generálneho riaditeľa Jensena Hwanga na 1 dolár. Do roku 2028 takisto nebude dostávať žiadne bonusy. Huang má pred americkými zákonodarcami vypovedať v utajenom prostredí.",
+   "whyItMatters": "Dôkladná kontrola vyplýva z vyšetrovaní činnosti Nvidia týkajúcich sa predaja čipov do Číny a z obvinení súvisiacich s čínskou podnikateľkou.",
+   "location": "USA"
+  },
+  "31dd165fe5bc": {
+   "title": "Veľká Británia ukladá všeobecný zákaz cestovných víz pre občanov Eritreje",
+   "summary": "Vláda Spojeného kráľovstva zakázala všetkým Eritrejcom navštevovať krajinu. Rozhodnutie nasleduje po odmietnutí eritrejskej vlády prevziať späť deportovaných osôb a žiadateľov o azyl, ktorým bola azylová žiadosť zamietnutá.",
+   "whyItMatters": "Britský minister vnútra uviedol, že zákaz slúži ako varovanie pre iné krajiny.",
+   "location": "Spojené kráľovstvo"
+  },
+  "cd4b7e856863": {
+   "title": "Prívrženci Hizballáhu blokujú cesty v Libane v čase patovej situácie s vládou",
+   "summary": "Prívrženci Hizballáhu už deväť po sebe nasledujúcich dní demonštrujú a blokujú cesty v Libanone. Protesty sú reakciou na snahu vlády odzbrojiť skupinu podporovanú Íránom a na rozhodnutie kabinetu postaviť 13 jej členov pred súd za pašovanie výbušnín.",
+   "whyItMatters": "Rastúce napätie vyvoláva obavy z širšej nestability v celej krajine.",
+   "location": "Libanon"
+  }
+ }
+}

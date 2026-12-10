@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-10",
+ "overview": "Verdensbegivenhederne i dag præges af betydelige politiske udviklinger, herunder mulige ændringer i den israelske regering og fremkomsten af yderhøjrefløjspartier i Tyskland. Internationale spændinger er også tydelige gennem udtalelser fra verdensledere om konflikter og sanktioner, sammen med indenlandske problemer som energimangel i Iran.",
+ "events": {
+  "faf2933ee8d6": {
+   "title": "Putin henvender sig til offentligheden, påstår sejr i Ukraine, nævner nukleære risici",
+   "summary": "Præsident Vladimir Putin brugte sin årlige tv-udsendte spørgsmål-og-svar-session med det russiske folk til at tage fat på krigen i Ukraine. Han udtalte, at erobringen af østlige Ukraine var uundgåelig, og at Rusland ville se, hvilke aftaler der måske lå på bordet, efter at have taget resten af den østlige del af Donetsk-regionen. Putin udtalte sig også om nuklear magt og styrkede Ruslands militære tilstedeværelse i Kaliningrad.",
+   "whyItMatters": "Udtalelserne fra den russiske leder om militære mål og kernevåbenkapaciteter rettet mod europæiske allierede er betydningsfulde.",
+   "location": "Ukraina"
+  },
+  "ddcff85d4c19": {
+   "title": "Eisenkot klar til at danne ny israelsk regering efter aftale er nået",
+   "summary": "Gadi Eisenkot, en tidligere militærchef, er på vej til at blive Israels premierminister og kan potentielt erstatte Benjamin Netanyahu. Der er opnået en aftale med et ultraortodoks parti, som kræver en kompromis om obligatorisk værnepligt for alle israelere. Knesset skulle på torsdag stemme om den nye regering.",
+   "whyItMatters": "Afstemningen på torsdag vil afgøre afslutningen på Benjamins Netanyahus embedsperiode og dannelsen af en ny israelsk regering.",
+   "location": "Israel"
+  },
+  "aa9845afe3ba": {
+   "title": "Navi Pillay modtager Nobels fredspris og taler om ICC's sanktioner",
+   "summary": "Den sydafrikanske jurist Navi Pillay modtog Nobels fredspris 2026 i Oslo. I udtalelser opfordrede hun nationer, der støtter Den Internationale Straffedomstol (ICC), til at yde praktisk støtte mod amerikanske sanktioner. Hun kritiserede også USA og Rusland for at angribe institutioner, der er ment til at straffe gerningsmænd til grusomheder.",
+   "whyItMatters": "Pillays kommentarer fremhæver udfordringer, som internationale retlige institutioner står over for i lyset af geopolitiske spændinger.",
+   "location": "Norge"
+  },
+  "cd45668a8d2b": {
+   "title": "Houthi-angreb beskadiger Kingdom Tower i Riyad, 13 såret",
+   "summary": "Houthigruppen angreb Kingdom Tower, en skyskraber i Saudi-Arabiens hovedstad Riyadh. De saudiske myndigheder rapporterede, at angrebet beskadigede tårnets facade og førte til, at 13 personer blev såret, herunder seks udenlandske statsborgere. Houthi-medier udtalte, at angrebene var hævn for saudiske angreb i Yemen.",
+   "whyItMatters": "Angrebet er en del af en række luftangreb på Riyad, hvor houthi-medier hævder, at angrebene var hævn for saudiske handlinger i Yemen.",
+   "location": "Saudi-Arabien"
+  },
+  "c51a150aac06": {
+   "title": "Iran indfører landdækkende nedlukning for at spare brændstof midt i energimangel",
+   "summary": "Iran har ordnet midlertidig lukning af offentlige kontorer, virksomheder samt nogle skoler og universiteter i et forsøg på at spare brændstof. Lukningen kommer midt i mangel på energiforsyning, som tilskrives krigen og de fortsatte sanktioner. Myndighederne har truffet disse foranstaltninger, mens energiproblemerne forværres.",
+   "whyItMatters": "Nedlukningen fremhæver de udfordringer, Iran står over for på grund af krigen og den økonomiske pres fra USA.",
+   "location": "Iran"
+  },
+  "3b53a51e77c9": {
+   "title": "Højreradikale AfD får statsregering i Tyskland",
+   "summary": "Yderhøjrepartiet Alternative for Germany (AfD) har taget magten i delstaten Sachsen-Anhalt, hvilket gør dets leder til den første yderhøjreleder af en tysk delstat siden 1945. AfD har præsenteret et manifest og en 100-dages handlingsplan for regeringen. Den nye delstatsregering har besluttet at ophæve en aftale om offentlig udsendelse.",
+   "whyItMatters": "AfD's succes bemærkes som en udvikling, der ryster Europa.",
+   "location": "Tyskland"
+  },
+  "f142561b2005": {
+   "title": "Colombias præsident påstår, at en droneangriff var rettet mod hans helikopter i Pastos",
+   "summary": "Den colombianske præsident Abelardo de la Espriella udtalte, at hans helikopter var mål for et dronangreb i byen Pastos. Hændelsen resulterede i, at én person blev dræbt og en anden alvorligt såret. De la Espriella beskrev hændelsen som et \"terrorangreb\".",
+   "whyItMatters": "Hændelsen vakte bekymring hos USA's udenrigsminister Marco Rubio.",
+   "location": "Colombia"
+  },
+  "60b9c9abac35": {
+   "title": "Nvidia skærer Jensens Huangs løn til 1 dollar midt i kritisk øjeprøvelse",
+   "summary": "Nvidia har nedsat den årlige grundløn til CEO Jensen Huang til 1 $. Han vil heller ikke modtage nogen bonusser før 2028. Huang er planlagt til at vidne for amerikanske lovgivere i et fortroligt miljø.",
+   "whyItMatters": "Granskningen stammer fra undersøgelser af Nvidias aktiviteter vedrørende chipsalg til Kina og anklager, der involverer en kinesisk forretningskvinde.",
+   "location": "USA"
+  },
+  "31dd165fe5bc": {
+   "title": "Storbritannien indfører generel rejsevisumforbud mod eritreanske statsborgere",
+   "summary": "Den britiske regering har forbudt alle eritreere at besøge landet. Beslutningen følger efter, at den eritreiske regering har nægtet at tage tilbage deporterede og afviste asylansøgere.",
+   "whyItMatters": "Den britiske indenrigsminister udtalte, at forbuddet fungerer som en advarsel til andre lande.",
+   "location": "Storbritannien"
+  },
+  "cd4b7e856863": {
+   "title": "Hezbollah-støtter blokerer veje i Libanon midt i en impasse med regeringen",
+   "summary": "Hizbollah-støtter har i ni på hinanden følgende dage demonstreret og blokeret veje i Libanon. Protesterne er en reaktion på regeringens forsøg på at opløse den af Iran støttede gruppe og på et kabinetbeslutning om at stille 13 af dens medlemmer for retten for smugling af sprængstof.",
+   "whyItMatters": "Den eskalerende spænding vækker bekymring for bredere ustabilitet i hele landet.",
+   "location": "Libanon"
+  }
+ }
+}

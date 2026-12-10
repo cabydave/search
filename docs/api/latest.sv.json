@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sv",
- "date": "2026-12-09",
- "overview": "Dagens globala händelser inkluderar politiska förskjutningar i Tyskland och pågående spänningar i Mellanöstern som involverar Iran, Saudiarabien och Libanon. Internationella rättsliga åtgärder pågår också, där USA åtalat enskilda personer för omdirigering av teknologi och Storbritannien förföljer åtal mot en brittisk-iransk medborgare för påstådd spionverksamhet.",
+ "date": "2026-12-10",
+ "overview": "Dagens globala händelser präglas av betydande politiska utvecklingar, bland annat möjliga förändringar i den israeliska regeringen och framväxten av högerextrema partier i Tyskland. Internationella spänningar syns också i uttalanden från världsledare om konflikter och sanktioner, tillsammans med inrikesfrågor som energibrist i Iran.",
  "events": {
-  "c72b6ad7ad9b": {
-   "title": "Högerextrema AfD-partiet tar kontroll över delstatsregeringen i Sachsen-Anhalt",
-   "summary": "Alternativ för Tyskland (AfD), en högerextrem parti, har tagit makten i delstaten Sachsen-Anhalt i Tyskland. Ulrich Siegmund från AfD blev statsminister efter att ha övervunnit motstånd från andra partier. Tusentals människor samlades i hela Tyskland efter segern.",
-   "whyItMatters": "Valet av Tysklands första högerextrema statsminister sedan andra världskriget har konsekvenser bortom Tyskland.",
-   "location": "Tyskland"
+  "faf2933ee8d6": {
+   "title": "Putin vänder sig till allmänheten, hävdar seger i Ukraina, nämner kärnvapenrisker",
+   "summary": "President Vladimir Putin använde sin årliga sända fråge- och svarsinsats i TV med det ryska folket för att ta upp kriget i Ukraina. Han hävdade att erövringen av östra Ukraina var oundviklig och att Ryssland skulle se vilka avtal som kunde ligga på bordet efter att ha tagit resten av den östra delen av Donetsk-regionen. Putin gjorde också uttalanden om kärnvapenmakt och stärkte Rysslands militära närvaro i Kaliningrad.",
+   "whyItMatters": "Uttalandena från den ryske ledaren om militära mål och kärnvapenkapaciteter riktade mot europeiska allierade är betydelsefulla.",
+   "location": "Ukraina"
   },
-  "2d16fc7a4ba5": {
-   "title": "Iran inför en dagars stängning mitt i influensavågen och bränslebrist",
-   "summary": "Iran beordrade på onsdagen en endagarsstängning av statliga myndigheter och företag. Åtgärden vidtogs för att spara bränsle på grund av kraftigt ökande influensainfektioner och problem med energiförsörjningen. Amerikanska tjänstemän har uttalat att amerikansk ekonomisk press har fört Teheran till bristningsgränsen.",
-   "whyItMatters": "Stängningen belyser utmaningar som Iran står inför inför vintern på grund av energibrist och krigets effekter.",
-   "location": "Iran"
-  },
-  "f7d927d6e4df": {
-   "title": "Houthi-attack skadar Tower i Saudiarabien, 13 skadade",
-   "summary": "Houthi-rebeller attackerade Kingdom Tower i Riyad, Saudiarabien, vilket skadade dess fasad och ledde till att 13 personer skadades. Detta angrepp är en del av en serie Houthi-angrepp mot saudisk infrastruktur. Houthi-milisen uppger att attacken var ett svar på saudiska attacker i Jemen.",
-   "whyItMatters": "Anfallet mot landmärketorn beskrevs av vissa som ett försök att skicka en kraftfull signal.",
-   "location": "Saudiarabien"
-  },
-  "9d6d675ae3d2": {
-   "title": "Eisenkot säkrar ultraortodox partiellt stöd inför israeliskt val",
-   "summary": "Gadi Eisenkot, en oppositionsledare, har kommit överens med en ultraortodox parti om att ansluta sig till hans koalition. Denna utveckling kommer samtidigt som Eisenkot förbereder sig för att på torsdag be Israels parlament godkänna hans föreslagna regering, vilket potentiellt skulle ersätta premiärminister Benjamin Netanyahu.",
-   "whyItMatters": "Avtalet med den ultraortodoxa partin ses som att man tagit bort ett betydande hinder för Eisenkots ansats att bli premiärminister.",
+  "ddcff85d4c19": {
+   "title": "Eisenkot redo att bilda ny israelisk regering efter att avtal uppnåtts",
+   "summary": "Gadi Eisenkot, en tidigare militärchef, är på väg att bli Israels premiärminister och kan potentiellt ersätta Benjamin Netanyahu. Ett avtal har nåtts med en ultraortodox parti, vilket kräver en kompromiss om obligatorisk värnplikt för alla israeler. Knesset skulle enligt plan rösta om den nya regeringen på torsdag.",
+   "whyItMatters": "Omröstningen på torsdag kommer att avgöra slutet på Benjamins Netanyahus mandatperiod och bildandet av en ny israelisk regering.",
    "location": "Israel"
   },
-  "2fab9e6d6ffc": {
-   "title": "Storbritanniens säkerhetsminister säger att Iran troligen ligger bakom cyberattacken i juli mot ett brittiskt företag",
-   "summary": "Den brittiska regeringen uppger att Iran med \"stor sannolikhet\" stod bakom en cyberattack som drabbade ett brittiskt företag i juli. Enligt uppgift var detta incident en del av en global kampanj riktad mot industriella enheter.",
-   "whyItMatters": "Säkerhetsministern varnade för att nationella stater i allt högre grad använder offensiva cyberr operationer utanför konflikter.",
+  "aa9845afe3ba": {
+   "title": "Navi Pillay får Nobels fredspris och höll ett anförande om ICC:s sanktioner",
+   "summary": "Den sydafrikanska juristen Navi Pillay mottog 2026 års Nobels fredspris i Oslo. I uttalanden uppmanade hon stater som stöder Internationella brottmålsdomstolen (ICC) att ge praktiskt stöd mot USA:s sanktioner. Hon kritiserade också USA och Ryssland för att attackera institutioner som är avsedda att bestraffa gärningsmän till grymheter.",
+   "whyItMatters": "Pillays kommentarer belyser utmaningar som internationella rättsliga institutioner står inför i en tid av geopolitisk spänning.",
+   "location": "Norge"
+  },
+  "cd45668a8d2b": {
+   "title": "Houthi-attack skadar Kingdom Tower i Riyad, 13 skadade",
+   "summary": "Houthigruppen attackerade Kingdom Tower, en skyskrapa i Saudiarabiens huvudstad Riyadh. Saudiska myndigheter rapporterade att attacken skadade tornets fasad och att 13 personer skadades, däribland sex utländska medborgare. Houthi-medier uppger att attackerna var vedergällning för saudiska attacker i Jemen.",
+   "whyItMatters": "Anfallet är en del av en serie luftangrepp mot Riad, där huthi-medier hävdar att attackerna var vedergällning för saudiska åtgärder i Jemen.",
+   "location": "Saudiarabien"
+  },
+  "c51a150aac06": {
+   "title": "Iran inför landomfattande nedstängning för att spara bränsle mitt i energibrister",
+   "summary": "Iran har beordrat tillfällig stängning av statliga kontor, företag samt vissa skolor och universitet i ett försök att spara bränsle. Stängningen sker mitt under brist på energiförsörjning som tillskrivs kriget och de fortsatta sanktionerna. Myndigheterna har vidtagit dessa åtgärder i takt med att energiproblemen förvärras.",
+   "whyItMatters": "Stängningen belyser de utmaningar Iran står inför på grund av kriget och den ekonomiska pressen från USA.",
+   "location": "Iran"
+  },
+  "3b53a51e77c9": {
+   "title": "Högerextrema AfD får statsregering i Tyskland",
+   "summary": "Den högerextrema Alternativ för Tyskland (AfD) har tagit makten i delstaten Sachsen-Anhalt, vilket gör dess ledare till den första högerextreme chefen för en tysk delstat sedan 1945. AfD har lagt fram ett manifest och en 100-dagarsaktionsplan för regeringen. Den nya delstatsregeringen har gått vidare med att upphäva en avtal om offentlig sändning.",
+   "whyItMatters": "AfD:s framgång noteras som en utveckling som skakar Europa.",
+   "location": "Tyskland"
+  },
+  "f142561b2005": {
+   "title": "Kolumbiens president hävdar att en drönarattack riktade sig mot hans helikopter i Pastos",
+   "summary": "Den colombianske presidenten Abelardo de la Espriella uppger att hans helikopter var mål för en drönarattack i staden Pastos. Händelsen resulterade i att en person dödades och en annan allvarligt skadades. De la Espriella beskrev händelsen som ett \"terroristattacker\".",
+   "whyItMatters": "Händelsen väckte oro hos USA:s utrikesminister Marco Rubio.",
+   "location": "Kolumbien"
+  },
+  "60b9c9abac35": {
+   "title": "Nvidia skär Jensens Huangs lön till 1 dollar mitt i granskning",
+   "summary": "Nvidia har sänkt VD Jensen Huangs årliga grundlön till 1 dollar. Han kommer heller inte att få några bonusar förrän 2028. Huang ska vittna inför amerikanska lagstiftare i en hemlig miljö.",
+   "whyItMatters": "Granskningen härrör från utredningar av Nvidias verksamhet när det gäller chipförsäljning till Kina och anklagelser som rör en kinesisk affärskvinna.",
+   "location": "USA"
+  },
+  "31dd165fe5bc": {
+   "title": "Storbritannien inför generellt resevisumförbud för eritreanska medborgare",
+   "summary": "Den brittiska regeringen har förbjudit alla eritreer att besöka landet. Beslutet följer på den eritreiska regeringens vägran att ta tillbaka utvisade personer och asylsökande som fått avslag.",
+   "whyItMatters": "Den brittiske inrikesministern uttalade att förbudet fungerar som en varning till andra länder.",
    "location": "Storbritannien"
   },
-  "1caa9fd82f0b": {
-   "title": "USA åtalar chef för konspiration att omdirigera Nvidia-chip till Kina",
-   "summary": "USA:s justitiedepartement har åtalat tre personer, däribland en kinesisk chef, för att ha konspirerat för att olagligt omdirigera datorservrar med Nvidias teknik till Kina. En chef är kopplad till det singaporianska företaget Megaspeed, som är centralt i skandalen. Åtalen tillkännagavs på tisdagen.",
-   "whyItMatters": "Händelsen har dragit uppmärksamhet till hur Kina fick tag på restriktiva AI-chip, som betraktas som en nyckelfaktor i USA:s och Kinas AI-lopp.",
-   "location": "Förenta staterna"
-  },
-  "137d265b9990": {
-   "title": "Hezbollah-anhängare blockerar vägar i Beirut mitt under regeringsdödläget",
-   "summary": "Protester av Hezbollah-anhängare har inneburit stängda vägar över hela Beirut medan den politiska blockaden med den libanesiska regeringen fortsätter. Demonstrationerna ägde rum efter regeringens beslut att hänskjuta 13 personer till en högsta domstol för misstanke om smuggling av sprängämnen till gruppen som stöds av Iran. Under protesterna kastade Hezbollah-anhängare fyrverkerier mot säkerhetsstyrkorna, vilka svarade genom att avfyra tårgas för att sprida upp folkmassorna.",
-   "whyItMatters": "De pågående spänningarna väcker farhågor för potentiell bredare instabilitet i hela Libanon.",
+  "cd4b7e856863": {
+   "title": "Hezbollah-anhängare blockerar vägar i Libanon mitt i dödläget med regeringen",
+   "summary": "Hizbollah-anhängare har demonstrerat och blockerat vägar i Libanon i nio på varandra följande dagar. Protesterna är ett svar på regeringens insatser för att avväpna den iransstödda gruppen och ett kabinetsbeslut att ställa 13 av dess medlemmar inför rätta för smuggling av sprängämnen.",
+   "whyItMatters": "De eskalerande spänningarna väcker farhågor för bredare instabilitet i hela landet.",
    "location": "Libanon"
-  },
-  "7014af382fa5": {
-   "title": "Brittisk-iransk man åtalad för spioneri för Iran bland utrikesdepartementets personal",
-   "summary": "Den brittiska polisen har åtalat Siavash Rastinifard, medborgare i Storbritannien och Iran, för ett brott mot nationell säkerhet för att han påstås ha spionerat på personal vid utrikesdepartementet för Irans räkning. Utrikesministern kallade till sig den iranska ambassadören efter åtalet. Rastinifard påstås ha bedrivit övervakning av personalen.",
-   "whyItMatters": "Händelsen har förvärrat spänningarna mellan Storbritannien och Iran.",
-   "location": "Storbritannien"
-  },
-  "6d02ad379345": {
-   "title": "Nordkorea avfyrar ballistiska missiler mot havet",
-   "summary": "Sydkoreas militär rapporterade att Nordkorea på onsdagen avfyrade flera kortdistansballistiska missiler mot Östersjön. Avfyrningarna ägde rum några dagar efter att Nordkoreas ledare Kim Jong-un avslutat ett statsbesök i Kina.",
-   "whyItMatters": "Missiltesterna ägde rum mitt i regional diplomatik, inklusive ett möte mellan Kim Jong-un och Kinas Xi Jinping.",
-   "location": "Östersjön"
-  },
-  "55e8c40e6a6c": {
-   "title": "Brittiska åklagare åtalar Andrew Tate för fyra nya anklagelser om sexuell aktivitet",
-   "summary": "Brittiska åklagare har åtalat influencern Andrew Tate för fyra nya åtalspunkter om sexuell aktivitet som involverar en 15-årig flicka. Dessa åtalspunkter tillkännagavs på onsdagen och utgör ett tillägg till 42 befintliga åtalspunkter i Storbritannien, vilka inkluderar våldtäkt och prostitution.",
-   "whyItMatters": null,
-   "location": "Storbritannien"
   }
  }
 }
