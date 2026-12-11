@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-10",
- "overview": "Evenimentele globale de astăzi includ evoluții politice semnificative, inclusiv posibile schimbări în guvernul israelian și ascensiunea partidelor de extremă dreapta din Germania. Tensiunile internaționale sunt, de asemenea, evidente prin declarațiile liderilor mondiali privind conflictele și sancțiunile, alături de probleme interne precum penurile de energie din Iran.",
+ "date": "2026-12-11",
+ "overview": "Evenimentele globale de astăzi includ schimbări politice semnificative, precum jurământul de funcție al unui nou prim-ministru în Israel și avansarea unei propuneri legislative privind finanțarea pe termen scurt în Senatul SUA. Evoluțiile internaționale includ, de asemenea, acordarea Premiului Nobel pentru Pace, un ciclon care afectează Maldivele și rapoarte privind posibile breșe de date care implică personalități publice.",
  "events": {
-  "faf2933ee8d6": {
-   "title": "Putin se adresează publicului, afirmă victoria în Ucraina, menționează riscurile nucleare",
-   "summary": "Președintele Vladimir Putin și-a folosit sesiunea anuală televizată de întrebări și răspunsuri cu poporul rus pentru a aborda războiul din Ucraina. El a afirmat că cucerirea estului Ucrainei era inevitabilă și că Rusia va vedea ce acorduri ar putea fi pe masă după ce va prelua restul regiunii Donețk de est. Putin a făcut, de asemenea, declarații privind puterea nucleară și a consolidat prezența militară a Rusiei în Kaliningrad.",
-   "whyItMatters": "Declarațiile liderului rus privind obiectivele militare și capacitățile nucleare adresate aliaților europeni sunt semnificative.",
-   "location": "Ucraina"
-  },
-  "ddcff85d4c19": {
-   "title": "Eisenkot pe cale să formeze un nou guvern israelian după încheierea acordului",
-   "summary": "Gadi Eisenkot, un fost șef militar, este pe cale să devină prim-ministrul Israelului, putând înlocui pe Benjamin Netanyahu. S-a ajuns la un acord cu o partidă ultraortodoxă, care presupune un compromis privind recrutarea obligatorie pentru toți israelienii. Knessetul urma să voteze joi asupra noului guvern.",
-   "whyItMatters": "Votul de joi va hotărî sfârșitul mandatului lui Benjamin Netanyahu și formarea unui nou guvern israelian.",
+  "85656ec40606": {
+   "title": "Gadi Eisenkot a depus jurământul ca noul prim-ministru al Israelului",
+   "summary": "Gadi Eisenkot, un fost șef militar, a fost jurat ca noul prim-ministru al Israelului, înlocuindu-l pe Benjamin Netanyahu. Eisenkot a condus o coaliție care a inclus sprijin din partea partidelor arabe. El a făcut declarații privind vindecarea diviziunii naționale și restabilirea prestigiului internațional.",
+   "whyItMatters": "Conducerea lui Eisenkot marchează o schimbare față de guvernul anterior de extremă dreapta și implică o coaliție cu un sprijin divers.",
    "location": "Israel"
   },
-  "aa9845afe3ba": {
-   "title": "Navi Pillay primește Premiul Nobel pentru Pace și se adresează sancțiunilor CPI",
-   "summary": "Jurista sud-africană Navi Pillay a primit Premiul Nobel pentru Pace 2026 la Oslo. În declarații, ea a chemat statele care susțin Curtea Penală Internațională (CPI) să ofere sprijin practic împotriva sancțiunilor SUA. Ea a criticat, de asemenea, SUA și Rusia pentru că atacă instituțiile menite să pedepsească autorii atrocităților.",
-   "whyItMatters": "Comentariile lui Pillay evidențiază provocările cu care se confruntă instituțiile juridice internaționale în contextul tensiunilor geopolitice.",
+  "a19e96c1257e": {
+   "title": "O bombă plasată într-o mașină ucide patru persoane în centrul Kievului; Ucraina o învinovățește pe Rusia",
+   "summary": "Patru persoane, inclusiv oficiali militari de rang înalt, au fost ucise vineri într-un atentat cu bombă la mașină în centrul Kievului. Autoritățile ucrainene au declarat că Rusia se afla în spatele atacului, care a avut loc pe strada Velyka Zhytomyrska.",
+   "whyItMatters": "Autoritățile ucrainene investighează atacul ca fiind un act de terorism, iar acesta a ridicat întrebări cu privire la noile tactici folosite de Rusia.",
+   "location": "Ucraina"
+  },
+  "f76b345ca205": {
+   "title": "Canada va înființa primul serviciu de spionaj străin",
+   "summary": "Prim-ministrul Mark Carney a anunțat că Canada își construiește prima serviciu de spionaj extern, despre care se spune că este echivalent cu MI6 din Regatul Unit. Această măsură face parte dintr-un plan de modernizare a capacităților de colectare a informațiilor.",
+   "whyItMatters": "Crearea agenției este legată de eforturile de a reduce dependența Canadei față de Statele Unite în contextul unor alianțe geopolitice tensionate.",
+   "location": "Canada"
+  },
+  "2359d05000f1": {
+   "title": "Maimuța Punch, faimoasă pe Internet, a murit la un grădinar zoologic din Japonia",
+   "summary": "Punch, un macac japonez în vârstă de un an, a murit vineri la un grădiniță zoologică din apropierea orașului Tokyo. Macacul a devenit cunoscut la nivel internațional datorită legăturii sale cu o jucărie de orangutan plușat, după ce a fost abandonat de mama sa. Reprezentanții grădiniței zoologice au declarat că suferea de o infecție parazitară.",
+   "whyItMatters": "Macacul devenise o senzație internațională pe rețelele sociale.",
+   "location": "Japonia"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Marea Britanie investighează o breșă de date care a expus înregistrările de călătorie ale unor personalități publice",
+   "summary": "Marea Britanie investighează o posibilă breșă de date care implică deficiențe ale sistemului de imigrație în șase țări. Un cercetător în securitate cibernetică a pretins că a avut acces la documente de călătorie aparținând unor persoane precum Prințul Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron și Narendra Modi.",
+   "whyItMatters": "Violația a expus înregistrări legate de cetățeni britanici și de milioane de alți călători.",
+   "location": "Marea Britanie"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay primește Premiul Nobel pentru Pace 2026 la Oslo",
+   "summary": "Jurista sud-africană Navi Pillay a primit Premiul Nobel pentru Pace 2026 la Primăria din Oslo. În discursul său de acceptare, a vorbit despre experiențele sale trăite în timpul apartheidului din Africa de Sud și a condamnat sancțiunile SUA împotriva Curții Penale Internaționale.",
+   "whyItMatters": "Decizia comitetului Nobel de a acorda premiul a stârnit reacții negative din partea președintelui Donald Trump și a guvernului israelian.",
    "location": "Norvegia"
   },
-  "cd45668a8d2b": {
-   "title": "Atacul houthi a avariat Kingdom Tower din Riad, rănind 13 persoane",
-   "summary": "Gruparea Houthi a lovit Kingdom Tower, un zgârie-nori din capitala Arabiei Saudite, Riyadh. Autoritățile saudite au raportat că atacul a avariat fațada turnului și a rănit 13 persoane, inclusiv șase cetățeni străini. Mass-media houthi a declarat că atacurile au fost o represalie pentru atacurile saudite din Yemen.",
-   "whyItMatters": "Atacul face parte dintr-o serie de asalturi aeriene asupra Riadului, iar mass-media houthită susține că loviturile au fost o represalie pentru acțiunile Arabiei Saudite în Yemen.",
-   "location": "Arabia Saudită"
+  "a8caa5df9f30": {
+   "title": "Ciclonul Kaani lovește Maldivele, declanșând declararea unei catastrofe și evacuări",
+   "summary": "Ciclonul Kaani a atins uscatul în Maldive, care a declarat stare de dezastre națională. Furtuna a adus ploaie persistentă, vânturi puternice și creșterea nivelului mării în arhipelag. Aproximativ 5.000 de locuitori au fost evacuați.",
+   "whyItMatters": "Ciclonul este menționat ca fiind primul care lovește Maldivele în aproape 150 de ani.",
+   "location": "Maldive"
   },
-  "c51a150aac06": {
-   "title": "Iranul impune o închidere la nivel național pentru a economisi combustibil în contextul penuriei de energie",
-   "summary": "Iranul a ordonat închiderea temporară a birourilor guvernamentale, a întreprinderilor și a unor școli și universități, în efortul de a economisi combustibil. Închiderea survine pe fondul penuriei de aprovizionare cu energie atribuite războiului și sancțiunilor continue. Autoritățile au luat aceste măsuri pe măsură ce problemele energetice se agravează.",
-   "whyItMatters": "Închiderea evidențiază provocările cu care se confruntă Iranul din cauza războiului și a presiunii economice din partea SUA.",
-   "location": "Iran"
+  "9c61ebfed00b": {
+   "title": "Senatul SUA avansează proiectul de lege privind finanțarea pe termen scurt pentru a evita închiderea guvernului",
+   "summary": "Senatul SUA a avansat un proiect de lege privind finanțarea pe termen scurt cu un vot de 85-14, pentru a preveni intrarea în funcțiune a mecanismului de oprire a activității guvernului la miezul nopții din 12 decembrie. Această măsură ar menține guvernul activ până pe 19 martie, deși negocierile pentru un acord de finanțare pe termen lung continuă.",
+   "whyItMatters": "Posibilitatea închiderii guvernului a decurs din divergențele dintre democrați și republicani privind cheltuielile legate de războiul președintelui Donald Trump cu Iranul.",
+   "location": "Statele Unite"
   },
-  "3b53a51e77c9": {
-   "title": "AfD de extremă dreapta câștigă guvernul statului în Germania",
-   "summary": "Extrema dreaptă Alternativa pentru Germania (AfD) a preluat puterea în landul Saxonia-Anhalt, făcându-l pe liderul său primul șef de stat german de extremă dreapta din 1945. AfD a prezentat un manifest și un plan de acțiune pe 100 de zile pentru guvernare. Noul guvern al landului a trecut la anularea unui acord privind difuzarea publică.",
-   "whyItMatters": "Reușita AfD este menționată ca o evoluție care zguduie Europa.",
-   "location": "Germania"
+  "83a0bc8dab2a": {
+   "title": "Trump raportează că Putin este de acord cu încetările focului în perioada sărbătorilor în Ucraina",
+   "summary": "Președintele Donald Trump a declarat că președintele rus Vladimir Putin a fost de acord cu două încetări ale focului în perioada sărbătorilor în Ucraina, care să acopere Anul Nou și Crăciunul ortodox. Se relatează că acordul includea, de asemenea, dispoziții privind o schimbare de prizonieri de 3.404 persoane. Moscova a confirmat ulterior acordul.",
+   "whyItMatters": null,
+   "location": "Ucraina"
   },
-  "f142561b2005": {
-   "title": "Președintele Columbiei susține că un atac cu dronă a vizat elicopterul său în Pastos",
-   "summary": "Președintele columbian Abelardo de la Espriella a declarat că elicopterul său a fost ținta unui atac cu dronă în orașul Pastos. Incidentul a avut ca urmare moartea unei persoane și rănirea gravă a alteia. De la Espriella a descris evenimentul drept un „atac terorist”.",
-   "whyItMatters": "Incidentul a stârnit îngrijorarea secretarului de stat al SUA, Marco Rubio.",
-   "location": "Colombia"
-  },
-  "60b9c9abac35": {
-   "title": "Nvidia reduce drastic salariul lui Jensen Huang la 1 USD în contextul controalelor",
-   "summary": "Nvidia a redus salariul de bază anual al CEO-ului Jensen Huang la 1 USD. De asemenea, acesta nu va primi niciun bonus până în 2028. Huang urmează să depună mărturie în fața legislatorilor americani într-un cadru confidențial.",
-   "whyItMatters": "Verificarea provine din investigații privind activitățile Nvidia referitoare la vânzările de cipuri către China și din acuzații care o implică pe o femeie de afaceri chineză.",
-   "location": "SUA"
-  },
-  "31dd165fe5bc": {
-   "title": "Marea Britanie impune o interdicție generală de viză de călătorie pentru cetățenii eritreeni",
-   "summary": "Guvernul Regatului Unit a interzis tuturor eritreenilor să viziteze țara. Decizia vine în urma refuzului guvernului eritreean de a-și prelua înapoi persoanele deportate și solicitanții de azil respinși.",
-   "whyItMatters": "Secretarul de Interne britanic a declarat că interdicția servește drept avertisment pentru alte țări.",
-   "location": "Regatul Unit"
-  },
-  "cd4b7e856863": {
-   "title": "Susținătorii Hezbollah blochează drumurile din Liban în contextul impasului cu guvernul",
-   "summary": "Susținătorii Hezbollah au demonstrat și au blocat drumuri în Liban timp de nouă zile consecutive. Protestele reprezintă un răspuns la efortul guvernului de a dezarma gruparea susținută de Iran și la o decizie a cabinetului de a-i da în judecată pe 13 dintre membrii săi pentru contrabandă cu explozivi.",
-   "whyItMatters": "Tensiunile în creștere ridică îngrijorări cu privire la o instabilitate mai largă la nivelul întregii țări.",
-   "location": "Liban"
+  "17a34cb2eeef": {
+   "title": "Indonezia îl alege pe ministrul agriculturii ca nou vicepreședinte",
+   "summary": "Legislatorii indonezieni au ținut o sesiune specială pentru a alege un nou vicepreședinte, alegându-l pe ministrul Agriculturii, Amran Sulaiman, pentru a-l înlocui pe Gibran Rakabuming Raka. Această măsură survine pe fondul investigărilor autorităților asupra unei presupuse conspirații de subminare a administrației președintelui Prabowo.",
+   "whyItMatters": "Alegerile fac parte dintr-o reechilibrare mai amplă, în contextul în care Prabowo încearcă să consolideze puterea în mijlocul investigațiilor privind aliați de rang înalt.",
+   "location": "Indonezia"
   }
  }
 }

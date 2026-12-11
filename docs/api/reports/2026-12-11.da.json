@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-11",
+ "overview": "Verdensbegivenheder i dag omfatter betydelige politiske skift, såsom indvielsen af en ny premierminister i Israel og fremskridt med et lovforslag om kortfristet finansiering i USAs Senat. De internationale udviklinger omfatter også tildelingen af Nobels fredspris, en cyklon, der rammer Maldiverne, og rapporter om potentielle databrud, der involverer offentlige personer.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot indviet som Israels nye premierminister",
+   "summary": "Gadi Eisenkot, en tidligere militærchef, blev indviet som Israels nye premierminister og afløste Benjamin Netanyahu. Eisenkot ledte en koalition, der omfattede støtte fra arabiske partier. Han har udtalt sig om at helbrede den nationale splittelse og genoprette landets internationale anseelse.",
+   "whyItMatters": "Eisenkots ledelse markerer en ændring i forhold til den tidligere højreekstreme regering og indebærer en koalition med mangfoldig støtte.",
+   "location": "Israel"
+  },
+  "a19e96c1257e": {
+   "title": "Bilbombe dræber fire personer i central Kyiv; Ukraine skylder på Rusland",
+   "summary": "Fire personer, herunder højtstående militære embedsmænd, blev dræbt i en bilbombeangreb i centrum af Kyiv på fredag. De ukrainske myndigheder oplyste, at Rusland stod bag angrebet, som fandt sted på Velyka Zhytomyrska-gaden.",
+   "whyItMatters": "Angrebet undersøges af de ukrainske myndigheder som et terrorakt og har rejst spørgsmål om nye taktikker, som Rusland anvender.",
+   "location": "Ukraina"
+  },
+  "f76b345ca205": {
+   "title": "Canada skal oprette den første udenlandske spiontjeneste",
+   "summary": "Premierminister Mark Carney meddelte, at Canada opbygger sin første udenlandske efterretningstjeneste, som beskrives som svarende til Storbritanniens MI6. Trinnet er en del af en plan om at modernisere evnerne til efterretningsindsamling.",
+   "whyItMatters": "Oprettelsen af agenturet er forbundet med bestræbelser på at reducere Canadas afhængighed af USA midt i spændte geopolitiske alliancer.",
+   "location": "Canada"
+  },
+  "2359d05000f1": {
+   "title": "Internettets berømte Monkey Punch dør i en japansk zoo",
+   "summary": "Punch, en etårig japansk makak, døde på fredag på et dyrepark nær Tokyo. Makaken blev internationalt kendt for sin tilknytning til et fyldt orangutanglegetøj efter at være blevet forladt af sin mor. Dyreparkens ansatte udtalte, at han led af en parasitinfektion.",
+   "whyItMatters": "Makaken var blevet en international sensation på sociale medier.",
+   "location": "Japan"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Storbritannien undersøger datalek, der afslørede rejseoplysninger om offentlige personer",
+   "summary": "Storbritannien undersøger en potentiel databrud vedrørende sårbarheder i indvandringsystemer i seks lande. En cybersikkerhedsforsker påstod at have adgang til rejsedokumenter, der tilhørte personer som prins Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron og Narendra Modi.",
+   "whyItMatters": "Bruddet afslørede oplysninger knyttet til britiske statsborgere og millioner af andre rejsende.",
+   "location": "Storbritannien"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay modtager Nobels fredspris 2026 i Oslo",
+   "summary": "Den sydafrikanske jurist Navi Pillay modtog Nobels fredspris 2026 på Oslo rådhus. I sin takketale talte hun om sine oplevelser med at leve under apartheid i Sydafrika og fordømte USA's sanktioner mod Den Internationale Straffedomstol.",
+   "whyItMatters": "Nobelkomitéens beslutning om at tildele prisen mødte modreaktion fra præsident Donald Trump og den israelske regering.",
+   "location": "Norge"
+  },
+  "a8caa5df9f30": {
+   "title": "Cyclonen Kaani rammer Maldiverne og udløser erklæring om katastrofe og evakueringer",
+   "summary": "Cyklonen Kaani nåede land på Maldiverne, som har erklæret national katastrofe. Stormen bragte vedvarende regn, kraftig vind og stigende havvande til øgruppen. Cirka 5.000 indbyggere blev evakueret.",
+   "whyItMatters": "Cyklonen er blevet noteret som den første, der rammer Maldiverne i næsten 150 år.",
+   "location": "Maldiverne"
+  },
+  "9c61ebfed00b": {
+   "title": "USA's Senat fremskynder lovforslag om kortsigtet finansiering for at undgå regeringsnedlukning",
+   "summary": "Den amerikanske Senat fremsatte et kortsigtet finansieringslovforslag med en stemmeafgivelse på 85-14 for at forhindre, at regeringen lukkes ned fra midnat den 12. december. Denne foranstaltning ville holde regeringen åben indtil den 19. marts, selvom der fortsat forhandles om en langsigtet finansieringsaftale.",
+   "whyItMatters": "Muligheden for en nedlukning af regeringen stammede fra uenigheder mellem demokrater og republikanere om udgifter forbundet med præsident Donald Trumps krig mod Iran.",
+   "location": "Forenede Stater"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump rapporterer: Putin er enig i ferievilkårlige våbenhvileaftaler i Ukraine",
+   "summary": "Præsident Donald Trump udtalte, at den russiske præsident Vladimir Putin havde gået ind for to ferievåbenhvileaftaler i Ukraine, der dækker nytår og den ortodokse jul. Aftalen omfattede ifølge rapporter også ordninger for en udveksling af fanger på 3.404 personer. Moskva bekræftede senere aftalen.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonesien vælger landbrugsminister som ny vicepræsident",
+   "summary": "Indonesiske lovgivere afholdt en særlig session for at vælge en ny vicepræsident og valgte landbrugsminister Amran Sulaiman til at erstatte Gibran Rakabuming Raka. Dette skridt kommer, mens myndighederne efterforsker en påstået konspiration mod at undergrave præsident Prabowos administration.",
+   "whyItMatters": "Valget er en del af en bredere omfordeling, idet Prabowo søger at konsolidere magten midt i efterforskninger af højtstående allierede.",
+   "location": "Indonesien"
+  }
+ }
+}

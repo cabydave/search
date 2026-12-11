@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-11",
+ "overview": "Gli eventi globali di oggi includono significativi cambiamenti politici, come l'insediamento di un nuovo Primo Ministro in Israele e l'avanzamento di un disegno di legge sul finanziamento a breve termine al Senato degli Stati Uniti. Gli sviluppi internazionali includono anche l'assegnazione del Premio Nobel per la Pace, un ciclone che colpisce le Maldive e resoconti riguardanti potenziali violazioni dei dati che coinvolgono personalità pubbliche.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot giura come nuovo Primo Ministro di Israele",
+   "summary": "Gadi Eisenkot, ex capo militare, è stato insediato come nuovo primo ministro di Israele, in sostituzione di Benjamin Netanyahu. Eisenkot ha guidato una coalizione che includeva il sostegno di partiti arabi. Ha rilasciato dichiarazioni riguardanti la guarigione delle divisioni nazionali e il ripristino del prestigio internazionale.",
+   "whyItMatters": "La guida di Eisenkot segna un cambiamento rispetto al precedente governo di estrema destra e prevede una coalizione con un sostegno eterogeneo.",
+   "location": "Israele"
+  },
+  "a19e96c1257e": {
+   "title": "Bomba su auto uccide quattro persone a Kiev centrale; l'Ucraina incolpa la Russia",
+   "summary": "Venerdì quattro persone, tra cui alti funzionari dell'esercito, sono state uccise in un attentato con autobomba nel centro di Kiev. Le autorità ucraine hanno affermato che dietro l'attacco c'era la Russia; l'episodio è avvenuto in via Velyka Zhytomyrska.",
+   "whyItMatters": "Le autorità ucraine stanno indagando sull'attacco come atto di terrorismo, e ciò ha sollevato interrogativi sulle nuove tattiche utilizzate dalla Russia.",
+   "location": "Ucraina"
+  },
+  "f76b345ca205": {
+   "title": "Il Canada istituirà il primo servizio di spionaggio estero",
+   "summary": "Il primo ministro Mark Carney ha annunciato che il Canada sta creando il proprio primo servizio di spionaggio estero, descritto come equivalente al MI6 del Regno Unito. La mossa rientra in un piano per modernizzare le capacità di raccolta delle informazioni.",
+   "whyItMatters": "La creazione dell'agenzia è legata agli sforzi per ridurre la dipendenza del Canada dagli Stati Uniti in un contesto di alleanze geopolitiche tese.",
+   "location": "Canada"
+  },
+  "2359d05000f1": {
+   "title": "Il famoso in rete Monkey Punch muore in un zoo giapponese",
+   "summary": "Punch, un macaco giapponese di un anno, è morto venerdì in uno zoo vicino a Tokyo. Il macaco è diventato noto a livello internazionale per il legame con un giocattolo di orangotango di peluche dopo essere stato abbandonato dalla madre. I responsabili dello zoo hanno dichiarato che soffriva di un'infezione parassitaria.",
+   "whyItMatters": "Il macaco era diventato una sensazione internazionale sui social media.",
+   "location": "Giappone"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Il Regno Unito indaga su una violazione dei dati che ha reso noti i registri di viaggio di personalità pubbliche",
+   "summary": "Il Regno Unito sta indagando su una possibile violazione dei dati che coinvolge difetti nel sistema di immigrazione in sei paesi. Un ricercatore di cybersecurity ha affermato di aver ottenuto accesso a documenti di viaggio appartenenti a persone come il principe Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron e Narendra Modi.",
+   "whyItMatters": "La violazione ha messo a nudo registri collegati a cittadini britannici e a milioni di altri viaggiatori.",
+   "location": "Regno Unito"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay riceve il Premio Nobel per la Pace 2026 a Oslo",
+   "summary": "La giurista sudafricana Navi Pillay ha ricevuto il Premio Nobel per la Pace 2026 presso il Municipio di Oslo. Nel suo discorso di accettazione, ha parlato delle sue esperienze vissute durante l'apartheid in Sudafrica e ha condannato le sanzioni statunitensi contro la Corte penale internazionale.",
+   "whyItMatters": "La decisione del comitato Nobel di assegnare il premio ha suscitato reazioni negative da parte del presidente Donald Trump e del governo israeliano.",
+   "location": "Norvegia"
+  },
+  "a8caa5df9f30": {
+   "title": "Il ciclone Kaani colpisce le Maldive, innescando la dichiarazione di disastro e le evacuazioni",
+   "summary": "Il ciclone Kaani ha toccato terra alle Maldive, che hanno dichiarato lo stato di calamità nazionale. La tempesta ha portato piogge persistenti, forti venti e mareggiate all'arcipelago. Sono stati evacuati circa 5.000 abitanti.",
+   "whyItMatters": "Il ciclone è considerato il primo a colpire le Maldive da quasi 150 anni.",
+   "location": "Maldive"
+  },
+  "9c61ebfed00b": {
+   "title": "Il Senato degli Stati Uniti fa avanzare il disegno di legge sul finanziamento a breve termine per evitare la chiusura del governo",
+   "summary": "Il Senato degli Stati Uniti ha approvato un disegno di legge sul finanziamento a breve termine con 85 voti a favore e 14 contrari, per evitare che il governo vada in shutdown a mezzanotte del 12 dicembre. Questa misura manterrebbe il governo operativo fino al 19 marzo, sebbene le trattative su un accordo di finanziamento a lungo termine siano ancora in corso.",
+   "whyItMatters": "La possibilità di una chiusura del governo derivava dalle divisioni tra Democratici e Repubblicani sulle spese legate alla guerra del presidente Donald Trump contro l'Iran.",
+   "location": "Stati Uniti"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump: Putin accetta cessate il fuoco festive in Ucraina",
+   "summary": "Il presidente Donald Trump ha dichiarato che il presidente russo Vladimir Putin ha accettato due cessate il fuoco durante le festività in Ucraina, che coprono il Capodanno e il Natale ortodosso. Si riferisce inoltre che l'accordo comprendesse disposizioni per uno scambio di prigionieri di 3.404 persone. In seguito, Mosca ha confermato l'accordo.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "17a34cb2eeef": {
+   "title": "L'Indonesia elegge il ministro dell'Agricoltura come nuovo vicepresidente",
+   "summary": "I legislatori indonesiani hanno tenuto una sessione speciale per eleggere un nuovo vicepresidente, scegliendo il ministro dell'Agricoltura Amran Sulaiman per sostituire Gibran Rakabuming Raka. Questa mossa avviene mentre le autorità indagano su un presunto complotto volto a minare l'amministrazione del presidente Prabowo.",
+   "whyItMatters": "Le elezioni fanno parte di un più ampio riassetto, mentre Prabowo cerca di consolidare il potere in mezzo alle indagini sui suoi alleati di alto livello.",
+   "location": "Indonesia"
+  }
+ }
+}

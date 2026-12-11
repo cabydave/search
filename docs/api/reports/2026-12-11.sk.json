@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-11",
+ "overview": "Medzi globálne udalosti dnes patria významné politické zmeny, ako je inaugurácia nového premiéra v Izraeli a postup návrhu zákona o krátkodobom financovaní v Senáte USA. Medzi medzinárodné udalosti patria aj udelenie Nobelovej ceny mieru, cyklón zasiahnuvší Maldívské ostrovy a správy týkajúce sa možných narušení údajov zahŕňajúcich verejných osobností.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot bol zaprisahaný ako nový premiér Izraela",
+   "summary": "Gadi Eisenkot, bývalý vojenský šéf, bol uvedený do funkcie nového izraelského premiéra a nahradil Benjamina Netanjahua. Eisenkot viedol koalíciu, ktorá zahŕňala podporu arabských strán. Vyhlásil sa k uzdraveniu národného rozdelenia a obnoveniu medzinárodného postavenia.",
+   "whyItMatters": "Vedenie Eisenkota predstavuje zmenu oproti predchádzajúcej krajne pravicovej vláde a zahŕňa koalíciu s rozmanitou podporou.",
+   "location": "Izrael"
+  },
+  "a19e96c1257e": {
+   "title": "Autobomba zabila štyroch ľudí v centrálnom Kyjeve; Ukrajina obviňuje Rusko",
+   "summary": "Štyria ľudia vrátane vysokých armádnych predstaviteľov zahynuli v piatok pri bombovom útoku na auto v centrálnej časti Kyjeva. Ukrajinské orgány uviedli, že za útokom stálo Rusko; k útoku došlo na ulici Velyka Zhytomyrska.",
+   "whyItMatters": "Útok vyšetrujú ukrajinské orgány ako teroristický čin a vyvolal otázky ohľadom nových taktík, ktoré Rusko používa.",
+   "location": "Ukrajina"
+  },
+  "f76b345ca205": {
+   "title": "Kanada zriadi prvú zahraničnú špionážnu službu",
+   "summary": "Premiér Mark Carney oznámil, že Kanada buduje svoju prvú zahraničnú špionážnu službu, ktorá je opísaná ako ekvivalent britskej MI6. Tento krok je súčasťou plánu na modernizáciu kapacít na zber spravodajských informácií.",
+   "whyItMatters": "Vznik agentúry súvisí s úsilím znížiť kanadskú závislosť od Spojených štátov v čase napätých geopolitických aliancií.",
+   "location": "Kanada"
+  },
+  "2359d05000f1": {
+   "title": "Internetovo známy Monkey Punch zomrel v japonskom zoo",
+   "summary": "Punch, jednoročný japonský makak, zomrel v piatok v zoo blízko Tokia. Makak sa stal medzinárodne známym vďaka svojmu vzťahu k plyšovému hračkovému orangutanovi potom, čo ho opustila matka. Predstavitelia zoo uviedli, že trpel parazitárnym ochorením.",
+   "whyItMatters": "Makak sa stal medzinárodnou senzáciou na sociálnych médiách.",
+   "location": "Japonsko"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Veľká Británia vyšetruje narušenie údajov, ktoré odhalilo cestovné záznamy verejných osobností",
+   "summary": "Spojené kráľovstvo vyšetruje možný únik údajov spojený s chybami v imigračnom systéme v šiestich krajinách. Výskumník kybernetickej bezpečnosti tvrdil, že má prístup k cestovným dokumentom osôb, ako sú princ Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron a Narendra Modi.",
+   "whyItMatters": "Narušenie bezpečnosti odhalilo záznamy spojené s britskými občanmi a miliónmi ďalších cestujúcich.",
+   "location": "Spojené kráľovstvo"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay dostáva Nobelovu cenu mieru za rok 2026 v Oslie",
+   "summary": "Juhoafrická právnička Navi Pillay prijala Nobelovu cenu mieru za rok 2026 v radnici v Oslu. Vo svojom prijímacom prejave hovorila o svojich skúsenostiach s životom počas apartheidu v Južnej Afrike a odsoudila americké sankcie voči Medzinárodnému trestnému súdu.",
+   "whyItMatters": "Rozhodnutie Nobelovho výboru udeliť cenu vyvolalo odpor prezidenta Donalda Trumpa a izraelskej vlády.",
+   "location": "Nórsko"
+  },
+  "a8caa5df9f30": {
+   "title": "Cyklón Kaani zasiahne Maldívy, čo spôsobí vyhlásenie katastrofy a evakuácie",
+   "summary": "Cyklón Kaani vstúpil na pevninu na Maledivách, ktoré vyhlásili stav národnej katastrofy. Búrka priniesla do archipélagu nepretržitý dážď, silný vietor a stúpajúce hladiny mora. Približne 5 000 obyvateľov bolo evakuovaných.",
+   "whyItMatters": "Cyklón je označovaný za prvý, ktorý zasiahol Maldívy za takmer 150 rokov.",
+   "location": "Maldívy"
+  },
+  "9c61ebfed00b": {
+   "title": "Senát USA posúva návrh zákona o krátkodobom financovaní, aby sa zabránilo uzavretiu vlády",
+   "summary": "Senát USA schválil krátkodobý návrh zákona o financovaní hlasovaním 85:14, aby zabránil tomu, aby sa 12. decembra o polnoci začalo zatvorenie vlády. Toto opatrenie by udržalo vládu v činnosti do 19. marca, hoci rokovania o dlhodobom dohode o financovaní stále prebiehajú.",
+   "whyItMatters": "Možnosť zatvorenia vlády vyplývala z rozporov medzi demokratmi a republikánmi ohľadom výdavkov súvisiacich s vojnou prezidenta Donalda Trumpa proti Iránu.",
+   "location": "Spojené štáty"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump uvádza, že Putin súhlasí s dovolenkovými prestávkami vo výstreloch na Ukrajine",
+   "summary": "Prezident Donald Trump uviedol, že ruský prezident Vladimir Putin súhlasil so dvoma sviatočnými prestávkami vo výstreloch na Ukrajine, ktoré zahŕňajú Nový rok a pravoslávne Vianoce. Podľa správ dohoda tiež zahŕňala opatrenia na výmenu väzňov vo výške 3 404 osôb. Moskva neskôr dohodu potvrdila.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonézia zvolila ministra poľnohospodárstva za nového viceprezidenta",
+   "summary": "Indonézski zákonodarci usporiadali mimoriadne zasadnutie na zvolenie nového viceprezidenta a zvolili ministra poľnohospodárstva Amrana Sulaimana, aby nahradil Gibrana Rakabuminga Raku. Tento krok prichádza v čase, keď orgány vyšetrujú údajný spiknutie s cieľom podkopať administratívu prezidenta Prabowa.",
+   "whyItMatters": "Voľby sú súčasťou širšieho preusporiadania, keďže Prabowo sa snaží upevniť moc v čase vyšetrovaní svojich vysokopostavených spojencov.",
+   "location": "Indonézia"
+  }
+ }
+}

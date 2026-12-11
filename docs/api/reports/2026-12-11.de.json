@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "date": "2026-12-11",
+ "overview": "Zu den globalen Ereignissen heute gehören bedeutende politische Veränderungen, wie die Vereidigung eines neuen Premierministers in Israel und der Fortschritt eines Gesetzentwurfs für kurzfristige Finanzmittel im US-Senat. Zu den internationalen Entwicklungen zählen außerdem die Verleihung des Friedensnobelpreises, ein Zyklon, der die Malediven trifft, sowie Berichte über mögliche Datenpannen mit öffentlichen Persönlichkeiten.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot als neuer Premierminister Israels vereidigt",
+   "summary": "Gadi Eisenkot, ein ehemaliger Militärbefehlshaber, wurde als neuer israelischer Ministerpräsident vereidigt und löste Benjamin Netanjahu ab. Eisenkot führte eine Koalition an, die Unterstützung arabischer Parteien umfasste. Er hat Aussagen zur Überwindung nationaler Spaltungen und zur Wiederherstellung des internationalen Ansehens gemacht.",
+   "whyItMatters": "Eisenkots Führung markiert eine Abkehr von der vorherigen rechtsextremen Regierung und beinhaltet eine Koalition mit vielfältiger Unterstützung.",
+   "location": "Israel"
+  },
+  "a19e96c1257e": {
+   "title": "Autobombe tötet vier Menschen in Zentral-Kiew; Ukraine macht Russland verantwortlich",
+   "summary": "Am Freitag wurden bei einer Autobombe im Zentrum von Kiew vier Menschen getötet, darunter hochrangige Militärbeamte. Die ukrainischen Behörden erklärten, Russland stecke hinter dem Anschlag, der in der Wolodymyrska-Straße stattfand.",
+   "whyItMatters": "Der Angriff wird von den ukrainischen Behörden als terroristischer Akt untersucht und wirft Fragen zu neuen Taktiken Russlands auf.",
+   "location": "Ukraine"
+  },
+  "f76b345ca205": {
+   "title": "Kanada wird ersten ausländischen Spionagedienst einrichten",
+   "summary": "Premierminister Mark Carney kündigte an, dass Kanada seinen ersten ausländischen Spionagedienst aufbaut, der als dem britischen MI6 vergleichbar beschrieben wird. Der Schritt ist Teil eines Plans zur Modernisierung der Fähigkeiten zur Nachrichtenerhebung.",
+   "whyItMatters": "Die Gründung der Behörde hängt mit Bemühungen zusammen, die Abhängigkeit Kanadas von den Vereinigten Staaten inmitten angespannter geopolitischer Allianzen zu verringern.",
+   "location": "Kanada"
+  },
+  "2359d05000f1": {
+   "title": "Im Internet berühmter Affenpunch stirbt in einem japanischen Zoo",
+   "summary": "Punch, ein einjähriger japanischer Makak, starb am Freitag in einem Zoo in der Nähe von Tokio. Der Makak wurde international bekannt für seine Bindung an ein Stofforang-Utan-Spielzeug, nachdem er von seiner Mutter verlassen worden war. Zoovertreter gaben an, dass er an einer parasitären Infektion litt.",
+   "whyItMatters": "Der Makak war in den sozialen Medien zu einer internationalen Sensation geworden.",
+   "location": "Japan"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Großbritannien untersucht Datenpanne, die Reiseaufzeichnungen von Prominenten offengelegt hat",
+   "summary": "Das Vereinigte Königreich untersucht einen möglichen Datenleck, das auf Schwachstellen im Einwanderungssystem in sechs Ländern zurückzuführen ist. Ein Cybersicherheitsforscher behauptete, Zugriff auf Reisedokumente von Personen wie Prinz Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron und Narendra Modi zu haben.",
+   "whyItMatters": "Der Sicherheitsvorfall legte Aufzeichnungen offen, die mit britischen Staatsangehörigen und Millionen weiteren Reisenden in Verbindung standen.",
+   "location": "Vereinigtes Königreich"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay erhält den Friedensnobelpreis 2026 in Oslo",
+   "summary": "Die südafrikanische Juristin Navi Pillay erhielt den Friedensnobelpreis 2026 im Rathaus von Oslo. In ihrer Dankesrede sprach sie über ihre Erfahrungen während der Apartheid in Südafrika und verurteilte die US-Sanktionen gegen das Internationale Strafgerichtshof.",
+   "whyItMatters": "Die Entscheidung des Nobelpreiskomitees, den Preis zu verleihen, stieß auf heftige Kritik von Präsident Donald Trump und der israelischen Regierung.",
+   "location": "Norwegen"
+  },
+  "a8caa5df9f30": {
+   "title": "Cyclon Kaani trifft die Malediven, löst eine Katastrophenverkündung und Evakuierungen aus",
+   "summary": "Der Zyklon Kaani erreichte die Malediven, die den Ausnahmezustand wegen einer nationalen Katastrophe ausgerufen haben. Der Sturm brachte an dem Archipel anhaltenden Regen, starke Winde und steigende Meeresspiegel mit sich. Etwa 5.000 Einwohner wurden evakuiert.",
+   "whyItMatters": "Der Zyklon gilt als der erste, der die Malediven seit fast 150 Jahren trifft.",
+   "location": "Malediven"
+  },
+  "9c61ebfed00b": {
+   "title": "US-Senat bringt Gesetzentwurf für kurzfristige Finanzierung voran, um Regierungsstilllegung zu verhindern",
+   "summary": "Der US-Senat verabschiedete mit einer Stimmenverteilung von 85 zu 14 einen kurzfristigen Finanzierungsgesetzentwurf, um zu verhindern, dass am Mitternacht des 12. Dezembers eine Regierungsstilllegung beginnt. Diese Maßnahme würde die Regierung bis zum 19. März in Betrieb halten, wobei über einen langfristigen Finanzierungsvertrag weiterhin verhandelt wird.",
+   "whyItMatters": "Die Möglichkeit einer Regierungsschließung ergab sich aus Differenzen zwischen Demokraten und Republikanern über Ausgaben im Zusammenhang mit Präsident Donald Trumps Krieg gegen den Iran.",
+   "location": "Vereinigte Staaten"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump berichtet: Putin stimmt Feiertags-Waffenstillständen in der Ukraine zu",
+   "summary": "Präsident Donald Trump erklärte, der russische Präsident Wladimir Putin habe sich auf zwei Feiertagswaffenstillstände in der Ukraine geeinigt, die das Neujahr und das orthodoxe Weihnachtsfest umfassen. Dem Bericht zufolge umfasste die Vereinbarung außerdem Regelungen für einen Gefangenenaustausch von 3.404 Personen. Moskau bestätigte die Vereinbarung später.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonesien wählt Landwirtschaftsminister zum neuen Vizepräsidenten",
+   "summary": "Indonesische Gesetzgeber hielten eine Sondersitzung ab, um einen neuen Vizepräsidenten zu wählen, und entschieden sich für Landwirtschaftsminister Amran Sulaiman als Nachfolger von Gibran Rakabuming Raka. Dieser Schritt erfolgt, während die Behörden einen mutmaßlichen Versuch untersuchen, die Regierung von Präsident Prabowo zu untergraben.",
+   "whyItMatters": "Die Wahl ist Teil einer umfassenderen Neuausrichtung, da Prabowo versucht, die Macht zu konsolidieren, während Ermittlungen gegen hochrangige Verbündete laufen.",
+   "location": "Indonesien"
+  }
+ }
+}

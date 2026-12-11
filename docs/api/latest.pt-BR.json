@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-10",
- "overview": "Os eventos globais de hoje apresentam desenvolvimentos políticos significativos, incluindo possíveis mudanças no governo israelense e o crescimento de partidos de extrema direita na Alemanha. As tensões internacionais também são evidentes por meio de declarações de líderes mundiais sobre conflitos e sanções, além de questões domésticas como a escassez de energia no Irã.",
+ "date": "2026-12-11",
+ "overview": "Os eventos globais de hoje incluem mudanças políticas significativas, como a posse de um novo primeiro-ministro em Israel e o avanço de um projeto de lei de financiamento de curto prazo no Senado dos EUA. Os desdobramentos internacionais também incluem a concessão do Prêmio Nobel da Paz, um ciclone que atinge as Maldivas e relatos sobre possíveis vazamentos de dados envolvendo personalidades públicas.",
  "events": {
-  "faf2933ee8d6": {
-   "title": "Putin se dirige ao público, afirma vitória na Ucrânia, menciona riscos nucleares",
-   "summary": "O presidente Vladimir Putin utilizou sua sessão anual de perguntas e respostas televisionada com o povo russo para abordar a guerra na Ucrânia. Ele afirmou que a conquista do leste da Ucrânia era inevitável e que a Rússia avaliaria quais acordos poderiam estar em jogo após tomar o restante da região oriental de Donetsk. Putin também fez declarações sobre o poder nuclear e reforçou a presença militar da Rússia em Kaliningrado.",
-   "whyItMatters": "As declarações do líder russo sobre objetivos militares e capacidades nucleares direcionadas a aliados europeus são significativas.",
-   "location": "Ucrânia"
-  },
-  "ddcff85d4c19": {
-   "title": "Eisenkot Pronto para Formar Novo Governo Israelense Após Acordo Alcançado",
-   "summary": "Gadi Eisenkot, ex-chefe militar, está no caminho para se tornar primeiro-ministro de Israel, podendo substituir Benjamin Netanyahu. Foi alcançado um acordo com um partido ultraortodoxo, que exige um compromisso sobre o recrutamento obrigatório para todos os israelenses. A Knesset estava prevista para votar sobre o novo governo na quinta-feira.",
-   "whyItMatters": "O voto de quinta-feira determinará o fim do mandato de Benjamin Netanyahu e a formação de um novo governo israelense.",
+  "85656ec40606": {
+   "title": "Gadi Eisenkot toma posse como novo primeiro-ministro de Israel",
+   "summary": "Gadi Eisenkot, ex-chefe militar, tomou posse como novo primeiro-ministro de Israel, substituindo Benjamin Netanyahu. Eisenkot liderou uma coalizão que incluiu apoio de partidos árabes. Ele fez declarações sobre a cura da divisão nacional e a restauração do prestígio internacional.",
+   "whyItMatters": "A liderança de Eisenkot representa uma mudança em relação ao governo de extrema direita anterior e envolve uma coalizão com apoio diversificado.",
    "location": "Israel"
   },
-  "aa9845afe3ba": {
-   "title": "Navi Pillay recebe Prêmio Nobel da Paz e fala sobre sanções do TPI",
-   "summary": "A jurista sul-africana Navi Pillay recebeu o Prêmio Nobel da Paz de 2026 em Oslo. Em declarações, ela apelou às nações que apoiam o Tribunal Penal Internacional (TPI) para que oferecessem apoio prático contra as sanções dos EUA. Ela também criticou os EUA e a Rússia por atacarem instituições destinadas a punir autores de atrocidades.",
-   "whyItMatters": "Os comentários de Pillay destacam os desafios enfrentados pelas instituições jurídicas internacionais em meio a tensões geopolíticas.",
-   "location": "Noruega"
+  "a19e96c1257e": {
+   "title": "Carro-bomba mata quatro pessoas no centro de Kiev; Ucrânia culpa a Rússia",
+   "summary": "Quatro pessoas, incluindo altos oficiais do exército, morreram em um atentado com carro-bomba no centro de Kiev na sexta-feira. As autoridades ucranianas afirmaram que a Rússia estava por trás do ataque, que ocorreu na rua Velyka Zhytomyrska.",
+   "whyItMatters": "O ataque está sendo investigado pelas autoridades ucranianas como um ato de terrorismo e levantou questões sobre novas táticas utilizadas pela Rússia.",
+   "location": "Ucrânia"
   },
-  "cd45668a8d2b": {
-   "title": "Ataque dos Houthi danifica Torre do Reino em Riade e deixa 13 feridos",
-   "summary": "O grupo Houthi atingiu a Torre Kingdom, um arranha-céu na capital da Arábia Saudita, Riade. As autoridades sauditas informaram que o ataque danificou a fachada da torre e feriu 13 pessoas, incluindo seis estrangeiros. A mídia Houthi afirmou que os ataques foram em retaliação aos ataques sauditas no Iêmen.",
-   "whyItMatters": "O ataque faz parte de uma série de ataques aéreos contra Riade, com a mídia houthi alegando que os bombardeios foram retaliação às ações sauditas no Iêmen.",
-   "location": "Arábia Saudita"
+  "f76b345ca205": {
+   "title": "Canadá vai criar primeiro serviço de espionagem estrangeiro",
+   "summary": "O primeiro-ministro Mark Carney anunciou que o Canadá está criando seu primeiro serviço de espionagem estrangeiro, descrito como equivalente ao MI6 do Reino Unido. A medida faz parte de um plano para modernizar as capacidades de coleta de inteligência.",
+   "whyItMatters": "A criação da agência está ligada a esforços para reduzir a dependência do Canadá em relação aos Estados Unidos em meio a alianças geopolíticas tensas.",
+   "location": "Canadá"
   },
-  "c51a150aac06": {
-   "title": "Irã implementa fechamento em todo o país para economizar combustível diante da escassez de energia",
-   "summary": "O Irã ordenou o fechamento temporário de repartições governamentais, empresas e algumas escolas e universidades, em um esforço para economizar combustível. O encerramento ocorre em meio a escassez no fornecimento de energia atribuída à guerra e às sanções contínuas. As autoridades adotaram essas medidas à medida que os problemas energéticos pioram.",
-   "whyItMatters": "O fechamento destaca os desafios que o Irã enfrenta devido à guerra e à pressão econômica dos EUA.",
-   "location": "Irã"
+  "2359d05000f1": {
+   "title": "Macaco famoso na internet morre em zoológico japonês",
+   "summary": "Punch, um macaco japonês com um ano de idade, morreu na sexta-feira em um zoológico perto de Tóquio. O macaco ficou conhecido internacionalmente por seu vínculo com um brinquedo de orangotango de pelúcia após ter sido abandonado pela mãe. Autoridades do zoológico informaram que ele sofria de uma infecção parasitária.",
+   "whyItMatters": "O macaco havia se tornado uma sensação internacional nas redes sociais.",
+   "location": "Japão"
   },
-  "3b53a51e77c9": {
-   "title": "AfD de extrema direita conquista governo estadual na Alemanha",
-   "summary": "A extrema-direita Alternativa para a Alemanha (AfD) assumiu o poder no estado da Saxônia-Anhalt, tornando seu líder o primeiro chefe de um estado alemão de extrema-direita desde 1945. A AfD apresentou um manifesto e um plano de ação de 100 dias para o governo. O novo governo estadual tomou medidas para cancelar um acordo de radiodifusão pública.",
-   "whyItMatters": "O sucesso do AfD é considerado um desenvolvimento que está abalando a Europa.",
-   "location": "Alemanha"
-  },
-  "f142561b2005": {
-   "title": "Presidente colombiano afirma que ataque com drone visou seu helicóptero em Pastos",
-   "summary": "O presidente colombiano Abelardo de la Espriella declarou que seu helicóptero foi alvo de um ataque com drone na cidade de Pastos. O incidente resultou em uma pessoa morta e outra gravemente ferida. De la Espriella descreveu o evento como um \"ataque terrorista\".",
-   "whyItMatters": "O incidente gerou preocupação no Secretário de Estado dos EUA, Marco Rubio.",
-   "location": "Colômbia"
-  },
-  "60b9c9abac35": {
-   "title": "Nvidia Corta Salário de Jensen Huang para US$ 1 em Meio a Críticas",
-   "summary": "A Nvidia reduziu o salário-base anual do CEO Jensen Huang para US$ 1. Ele também não receberá nenhum bônus até 2028. Huang está programado para depor perante legisladores dos EUA em um ambiente confidencial.",
-   "whyItMatters": "O escrutínio decorre de investigações sobre as operações da Nvidia relativas à venda de chips para a China e de alegações envolvendo uma empresária chinesa.",
-   "location": "EUA"
-  },
-  "31dd165fe5bc": {
-   "title": "Reino Unido impõe proibição geral de visto de viagem a cidadãos eritreus",
-   "summary": "O governo do Reino Unido proibiu todos os eritreus de visitar o país. A decisão ocorre após a recusa do governo eritreu em receber de volta deportados e solicitantes de asilo cujos pedidos foram negados.",
-   "whyItMatters": "O Secretário do Interior britânico afirmou que a proibição serve como um aviso a outros países.",
+  "9aaaa91dbc0b": {
+   "title": "Reino Unido investiga vazamento de dados que expõe registros de viagens de figuras públicas",
+   "summary": "O Reino Unido está investigando uma possível violação de dados envolvendo falhas no sistema de imigração em seis países. Um pesquisador de cibersegurança alegou ter acesso a documentos de viagem pertencentes a pessoas como o Príncipe Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron e Narendra Modi.",
+   "whyItMatters": "A violação expôs registros ligados a cidadãos britânicos e a milhões de outros viajantes.",
    "location": "Reino Unido"
   },
-  "cd4b7e856863": {
-   "title": "Apoiadores do Hezbollah Bloqueiam Estradas no Líbano em Meio ao Impasse com o Governo",
-   "summary": "Apoiadores do Hezbollah vêm protestando e bloqueando estradas no Líbano há nove dias consecutivos. Os protestos são uma resposta à pressão do governo para desarmar o grupo apoiado pelo Irã e a uma decisão do gabinete de levar 13 de seus membros a julgamento por contrabando de explosivos.",
-   "whyItMatters": "As tensões crescentes levantam preocupações com uma instabilidade mais ampla em todo o país.",
-   "location": "Líbano"
+  "25fc01c9e236": {
+   "title": "Navi Pillay recebe o Prêmio Nobel da Paz de 2026 em Oslo",
+   "summary": "A jurista sul-africana Navi Pillay recebeu o Prêmio Nobel da Paz de 2026 na Prefeitura de Oslo. Em seu discurso de aceitação, ela falou sobre suas experiências vivendo durante o apartheid na África do Sul e condenou as sanções dos EUA contra a Corte Penal Internacional.",
+   "whyItMatters": "A decisão do comitê do Nobel de conceder o prêmio foi recebida com reação negativa do presidente Donald Trump e do governo israelense.",
+   "location": "Noruega"
+  },
+  "a8caa5df9f30": {
+   "title": "Ciclone Kaani atinge Maldivas, desencadeando declaração de desastre e evacuações",
+   "summary": "O Ciclone Kaani atingiu o solo nas Maldivas, que declararam estado de desastre nacional. A tempestade trouxe chuvas persistentes, ventos fortes e marés elevadas ao arquipélago. Cerca de 5.000 moradores foram evacuados.",
+   "whyItMatters": "O ciclone é considerado o primeiro a atingir as Maldivas em quase 150 anos.",
+   "location": "Maldivas"
+  },
+  "9c61ebfed00b": {
+   "title": "Senado dos EUA avança com projeto de financiamento de curto prazo para evitar paralisação do governo",
+   "summary": "O Senado dos EUA aprovou um projeto de lei de financiamento de curto prazo com votação de 85 a 14 para evitar o fechamento do governo a partir da meia-noite de 12 de dezembro. Essa medida manterá o governo em funcionamento até 19 de março, embora as negociações para um acordo de financiamento de longo prazo ainda estejam em andamento.",
+   "whyItMatters": "A possibilidade de paralisação do governo surgiu de divergências entre democratas e republicanos sobre gastos ligados à guerra do presidente Donald Trump contra o Irã.",
+   "location": "Estados Unidos"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump informa que Putin concorda com cessar-fogo nas festas na Ucrânia",
+   "summary": "O presidente Donald Trump declarou que o presidente russo, Vladimir Putin, concordou com dois cessar-fogos durante feriados na Ucrânia, abrangendo o Ano Novo e o Natal Ortodoxo. Segundo relatos, o acordo também incluía arranjos para uma troca de prisioneiros envolvendo 3.404 pessoas. Moscou confirmou posteriormente o acordo.",
+   "whyItMatters": null,
+   "location": "Ucrânia"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonésia elege ministro da Agricultura como novo vice-presidente",
+   "summary": "Legisladores indonésios realizaram uma sessão especial para eleger um novo vice-presidente, escolhendo o ministro da Agricultura, Amran Sulaiman, para substituir Gibran Rakabuming Raka. Essa medida ocorre enquanto as autoridades investigam uma suposta conspiração para minar a administração do presidente Prabowo.",
+   "whyItMatters": "A eleição faz parte de um realinhamento mais amplo, à medida que Prabowo busca consolidar o poder em meio a investigações contra aliados de alto escalão.",
+   "location": "Indonésia"
   }
  }
 }

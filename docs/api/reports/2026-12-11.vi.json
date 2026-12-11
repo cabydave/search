@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "vi",
+ "date": "2026-12-11",
+ "overview": "Các sự kiện toàn cầu hôm nay bao gồm những chuyển biến chính trị quan trọng, chẳng hạn như lễ tuyên thệ nhậm chức Thủ tướng mới tại Israel và việc tiến triển dự luật tài trợ ngắn hạn tại Thượng viện Hoa Kỳ. Các diễn biến quốc tế cũng bao gồm việc trao Giải Nobel Hòa bình, một cơn bão ảnh hưởng đến Maldives, và các báo cáo liên quan đến khả năng xảy ra rò rỉ dữ liệu nhắm vào những nhân vật công chúng.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot tuyên thệ nhậm chức Thủ tướng mới của Israel",
+   "summary": "Gadi Eisenkot, cựu tham mưu trưởng quân đội, đã tuyên thệ nhậm chức thủ tướng mới của Israel, thay thế Benjamin Netanyahu. Eisenkot lãnh đạo một liên minh có sự ủng hộ từ các đảng Ả Rập. Ông đã đưa ra các tuyên bố về việc xoa dịu sự chia rẽ trong nước và khôi phục vị thế quốc tế.",
+   "whyItMatters": "Sự lãnh đạo của Eisenkot đánh dấu sự thay đổi so với chính phủ cực hữu trước đó và bao gồm một liên minh có sự ủng hộ đa dạng.",
+   "location": "Israel"
+  },
+  "a19e96c1257e": {
+   "title": "Bom ô tô giết bốn người ở trung tâm Kyiv; Ukraine đổ lỗi cho Nga",
+   "summary": "Bốn người, trong đó có các quan chức cấp cao của quân đội, đã thiệt mạng trong một vụ đánh bom ô tô ở trung tâm Kyiv hôm thứ Sáu. Nhà chức trách Ukraine cho biết Nga đứng sau vụ tấn công xảy ra trên phố Velyka Zhytomyrska.",
+   "whyItMatters": "Các nhà chức trách Ukraine đang điều tra vụ tấn công này như một hành vi khủng bố, và điều này đã làm dấy lên những câu hỏi về các chiến thuật mới do Nga sử dụng.",
+   "location": "Ukraine"
+  },
+  "f76b345ca205": {
+   "title": "Canada sẽ thành lập cơ quan gián điệp nước ngoài đầu tiên",
+   "summary": "Thủ tướng Mark Carney thông báo Canada đang xây dựng cơ quan tình báo nước ngoài đầu tiên của mình, được mô tả là tương đương với MI6 của Anh. Động thái này là một phần trong kế hoạch hiện đại hóa năng lực thu thập thông tin tình báo.",
+   "whyItMatters": "Việc thành lập cơ quan này gắn liền với những nỗ lực nhằm giảm sự phụ thuộc của Canada vào Hoa Kỳ trong bối cảnh các liên minh địa chính trị đang căng thẳng.",
+   "location": "Canada"
+  },
+  "2359d05000f1": {
+   "title": "Con khỉ Punch nổi tiếng trên mạng qua đời tại sở thú Nhật Bản",
+   "summary": "Punch, một con khỉ macaca Nhật Bản một tuổi, đã chết vào thứ Sáu tại một vườn thú gần Tokyo. Con khỉ này trở nên nổi tiếng trên toàn cầu nhờ mối gắn bó với một con búp bê orangutan bằng vải sau khi bị mẹ bỏ rơi. Các quan chức vườn thú cho biết nó đang mắc bệnh nhiễm ký sinh trùng.",
+   "whyItMatters": "Con khỉ macaque đã trở thành hiện tượng lan truyền khắp thế giới trên mạng xã hội.",
+   "location": "Nhật Bản"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Anh điều tra vụ rò rỉ dữ liệu làm lộ hồ sơ đi lại của các nhân vật công chúng",
+   "summary": "Vương quốc Anh đang điều tra một vụ rò rỉ dữ liệu tiềm tàng liên quan đến các lỗ hổng trong hệ thống nhập cư trên sáu quốc gia. Một nhà nghiên cứu an ninh mạng tuyên bố đã có quyền truy cập vào các giấy tờ đi lại thuộc về những cá nhân như Hoàng tử Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron và Narendra Modi.",
+   "whyItMatters": "Vụ rò rỉ đã làm lộ các hồ sơ liên quan đến công dân Anh và hàng triệu du khách khác.",
+   "location": "Vương quốc Anh"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay nhận Giải Nobel Hòa bình 2026 tại Oslo",
+   "summary": "Nhà luật học Nam Phi Navi Pillay đã nhận Giải Nobel Hòa bình 2026 tại Tòa thị chính Oslo. Trong bài phát biểu nhận giải, bà đã nói về những trải nghiệm sống qua chế độ phân biệt chủng tộc ở Nam Phi và lên án các lệnh trừng phạt của Mỹ đối với Tòa án Hình sự Quốc tế.",
+   "whyItMatters": "Quyết định trao giải của ủy ban Nobel đã vấp phải sự phản đối từ Tổng thống Donald Trump và chính phủ Israel.",
+   "location": "Na Uy"
+  },
+  "a8caa5df9f30": {
+   "title": "Bão Kaani tấn công Maldives, khiến việc ban bố tình trạng thảm họa và các hoạt động sơ tán được triển khai",
+   "summary": "Bão Cyclone Kaani đã đổ bộ vào Maldives, nơi đã tuyên bố tình trạng thảm họa quốc gia. Cơn bão đã mang đến cho quần đảo mưa kéo dài, gió mạnh và mực nước biển dâng cao. Khoảng 5.000 cư dân đã được sơ tán.",
+   "whyItMatters": "Cơn bão được ghi nhận là cơn đầu tiên tấn công Maldives trong gần 150 năm.",
+   "location": "Maldives"
+  },
+  "9c61ebfed00b": {
+   "title": "Thượng viện Mỹ đưa dự luật tài trợ ngắn hạn tiến triển để tránh đóng cửa chính phủ",
+   "summary": "Thượng viện Hoa Kỳ đã thông qua dự luật tài trợ ngắn hạn với tỷ lệ phiếu 85-14 nhằm ngăn chính phủ đóng cửa bắt đầu từ nửa đêm ngày 12 tháng 12. Biện pháp này sẽ giữ cho chính phủ hoạt động đến ngày 19 tháng 3, tuy nhiên các cuộc đàm phán về thỏa thuận tài trợ dài hạn vẫn đang tiếp diễn.",
+   "whyItMatters": "Khả năng chính phủ đóng cửa bắt nguồn từ sự bất đồng giữa Đảng Dân chủ và Đảng Cộng hòa về chi tiêu liên quan đến cuộc chiến của Tổng thống Donald Trump với Iran.",
+   "location": "Hoa Kỳ"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump đưa tin Putin đồng ý tạm ngừng bắn trong dịp lễ ở Ukraine",
+   "summary": "Tổng thống Donald Trump tuyên bố rằng Tổng thống Nga Vladimir Putin đã đồng ý với hai lệnh ngừng bắn trong dịp lễ tại Ukraine, bao gồm dịp Năm Mới và Giáng sinh Chính thống giáo. Theo thông tin, thỏa thuận cũng bao gồm các sắp xếp về việc trao đổi tù nhân với 3.404 người. Sau đó, Moscow đã xác nhận thỏa thuận này.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonesia bầu Bộ trưởng Nông nghiệp làm Phó Tổng thống mới",
+   "summary": "Các nhà lập pháp Indonesia đã tổ chức phiên họp đặc biệt để bầu một phó tổng thống mới, chọn Bộ trưởng Nông nghiệp Amran Sulaiman thay thế Gibran Rakabuming Raka. Động thái này diễn ra trong bối cảnh các nhà chức trách đang điều tra một âm mưu bị cáo buộc nhằm làm suy yếu chính quyền của Tổng thống Prabowo.",
+   "whyItMatters": "Cuộc bầu cử là một phần của sự tái cơ cấu rộng lớn hơn khi Prabowo tìm cách củng cố quyền lực giữa lúc các cuộc điều tra đang diễn ra đối với những đồng minh cấp cao.",
+   "location": "Indonesia"
+  }
+ }
+}

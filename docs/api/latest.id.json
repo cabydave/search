@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-10",
- "overview": "Peristiwa global hari ini menampilkan perkembangan politik yang signifikan, termasuk kemungkinan perubahan pemerintah Israel dan kebangkitan partai-partai sayap kanan ekstrem di Jerman. Ketegangan internasional juga terlihat jelas melalui pernyataan para pemimpin dunia mengenai konflik dan sanksi, seiring dengan isu-isu domestik seperti kelangkaan energi di Iran.",
+ "date": "2026-12-11",
+ "overview": "Peristiwa global hari ini mencakup pergeseran politik yang signifikan, seperti pelantikan Perdana Menteri baru di Israel dan kemajuan rancangan undang-undang pendanaan jangka pendek di Senat AS. Perkembangan internasional juga mencakup pemberian Hadiah Nobel Perdamaian, siklon yang menghantam Maladewa, serta laporan terkait potensi pelanggaran data yang melibatkan tokoh publik.",
  "events": {
-  "faf2933ee8d6": {
-   "title": "Putin berbicara di hadapan publik, menyatakan kemenangan di Ukraina, menyebut risiko nuklir",
-   "summary": "Presiden Vladimir Putin menggunakan sesi tanya jawab tahunan yang disiarkan televisi dengan rakyat Rusia untuk membahas perang di Ukraina. Ia menyatakan bahwa penaklukan Ukraina timur tak terelakkan dan bahwa Rusia akan melihat kesepakatan apa saja yang mungkin ada setelah menguasai sisa wilayah Donetsk timur. Putin juga membuat pernyataan terkait kekuatan nuklir dan memperkuat kehadiran militer Rusia di Kaliningrad.",
-   "whyItMatters": "Pernyataan dari pemimpin Rusia mengenai tujuan militer dan kemampuan nuklir yang ditujukan kepada sekutu-sekutu Eropa merupakan hal yang signifikan.",
-   "location": "Ukraina"
-  },
-  "ddcff85d4c19": {
-   "title": "Eisenkot Siap Bentuk Pemerintah Israel Baru Setelah Kesepakatan Tercapai",
-   "summary": "Gadi Eisenkot, mantan kepala militer, sedang dalam jalur untuk menjadi Perdana Menteri Israel, berpotensi menggantikan Benjamin Netanyahu. Kesepakatan dengan partai ultra-Ortodoks telah tercapai, yang mengharuskan kompromi mengenai wajib militer bagi seluruh warga Israel. Knesset dijadwalkan akan memilih pemerintahan baru pada hari Kamis.",
-   "whyItMatters": "Pemungutan suara pada hari Kamis akan menentukan berakhirnya masa jabatan Benjamin Netanyahu dan pembentukan pemerintah Israel yang baru.",
+  "85656ec40606": {
+   "title": "Gadi Eisenkot dilantik sebagai Perdana Menteri baru Israel",
+   "summary": "Gadi Eisenkot, mantan kepala militer, dilantik sebagai perdana menteri baru Israel, menggantikan Benjamin Netanyahu. Eisenkot memimpin koalisi yang mendapat dukungan dari partai-partai Arab. Ia telah menyampaikan pernyataan terkait penyembuhan perpecahan nasional dan pemulihan posisi internasional.",
+   "whyItMatters": "Kepemimpinan Eisenkot menandai perubahan dari pemerintah sayap kanan ekstrem sebelumnya dan melibatkan koalisi dengan beragam dukungan.",
    "location": "Israel"
   },
-  "aa9845afe3ba": {
-   "title": "Navi Pillay Menerima Hadiah Nobel Perdamaian dan Berbicara tentang Sanksi ICC",
-   "summary": "Ahli hukum Afrika Selatan Navi Pillay menerima Hadiah Nobel Perdamaian 2026 di Oslo. Dalam pernyataannya, ia menyerukan kepada negara-negara yang mendukung Pengadilan Pidana Internasional (ICC) untuk memberikan dukungan praktis dalam menghadapi sanksi AS. Ia juga mengkritik AS dan Rusia karena menyerang lembaga-lembaga yang dimaksudkan untuk menghukum pelaku kekejaman.",
-   "whyItMatters": "Komentar Pillay menyoroti tantangan yang dihadapi lembaga hukum internasional di tengah ketegangan geopolitik.",
+  "a19e96c1257e": {
+   "title": "Bom Mobil Menewaskan Empat Orang di Pusat Kyiv; Ukraina Menyalahkan Rusia",
+   "summary": "Empat orang, termasuk pejabat tinggi militer, tewas dalam serangan bom mobil di pusat Kyiv pada Jumat. Otoritas Ukraina menyatakan bahwa Rusia berada di balik serangan tersebut, yang terjadi di Jalan Velyka Zhytomyrska.",
+   "whyItMatters": "Serangan tersebut sedang diselidiki oleh otoritas Ukraina sebagai tindakan terorisme dan telah memunculkan pertanyaan mengenai taktik baru yang digunakan Rusia.",
+   "location": "Ukraina"
+  },
+  "f76b345ca205": {
+   "title": "Kanada Akan Mendirikan Layanan Mata-Mata Asing Pertama",
+   "summary": "Perdana Menteri Mark Carney mengumumkan bahwa Kanada sedang membangun dinas mata-mata luar negeri pertamanya, yang disebut setara dengan MI6 Inggris. Langkah ini merupakan bagian dari rencana untuk memodernisasi kemampuan pengumpulan intelijen.",
+   "whyItMatters": "Pembentukan badan tersebut terkait dengan upaya mengurangi ketergantungan Kanada pada Amerika Serikat di tengah aliansi geopolitik yang tegang.",
+   "location": "Kanada"
+  },
+  "2359d05000f1": {
+   "title": "Monkey Punch yang Terkenal di Internet Meninggal di Kebun Binatang Jepang",
+   "summary": "Punch, seekor makaka Jepang berusia satu tahun, meninggal pada hari Jumat di sebuah kebun binatang dekat Tokyo. Makaka tersebut menjadi terkenal di tingkat internasional karena ikatannya dengan mainan orangutan berbentuk boneka setelah ditinggalkan oleh induknya. Pihak kebun binatang menyatakan bahwa ia menderita infeksi parasit.",
+   "whyItMatters": "Makaka itu telah menjadi sensasi internasional di media sosial.",
+   "location": "Jepang"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Inggris Selidiki Pelanggaran Data yang Mengungkap Rekam Perjalanan Tokoh Publik",
+   "summary": "Inggris sedang menyelidiki kemungkinan pelanggaran data yang melibatkan celah dalam sistem imigrasi di enam negara. Seorang peneliti keamanan siber mengklaim telah mendapatkan akses ke dokumen perjalanan milik individu seperti Pangeran Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron, dan Narendra Modi.",
+   "whyItMatters": "Pelanggaran keamanan tersebut mengungkap catatan yang terkait dengan warga negara Inggris dan jutaan pelancong lainnya.",
+   "location": "Inggris"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay Menerima Hadiah Nobel Perdamaian 2026 di Oslo",
+   "summary": "Ahli hukum Afrika Selatan Navi Pillay menerima Hadiah Nobel Perdamaian 2026 di Balai Kota Oslo. Dalam pidato penerimaannya, ia berbicara tentang pengalaman hidupnya selama masa apartheid di Afrika Selatan dan mengutuk sanksi Amerika Serikat terhadap Pengadilan Pidana Internasional.",
+   "whyItMatters": "Keputusan komite Nobel untuk menganugerahkan hadiah tersebut menuai reaksi negatif dari Presiden Donald Trump dan pemerintah Israel.",
    "location": "Norwegia"
   },
-  "cd45668a8d2b": {
-   "title": "Serangan Houthi Merusak Kingdom Tower di Riyadh, 13 Orang Terluka",
-   "summary": "Kelompok Houthi menyerang Kingdom Tower, sebuah gedung pencakar langit di Riyadh, ibu kota Arab Saudi. Otoritas Saudi melaporkan bahwa serangan tersebut merusak fasad menara dan melukai 13 orang, termasuk enam warga negara asing. Media Houthi menyatakan bahwa serangan-serangan itu merupakan pembalasan atas serangan Saudi di Yaman.",
-   "whyItMatters": "Serangan tersebut merupakan bagian dari serangkaian serangan udara terhadap Riyadh, dengan media Houthi mengklaim bahwa serangan-serangan itu adalah pembalasan atas tindakan Arab Saudi di Yaman.",
-   "location": "Arab Saudi"
+  "a8caa5df9f30": {
+   "title": "Siklon Kaani menghantam Maladewa, memicu deklarasi bencana dan evakuasi",
+   "summary": "Siklon Kaani mendarat di Maladewa, yang telah menyatakan keadaan bencana nasional. Badai tersebut membawa hujan terus-menerus, angin kencang, dan pasang laut yang meningkat ke kepulauan tersebut. Sekitar 5.000 penduduk dievakuasi.",
+   "whyItMatters": "Siklon ini tercatat sebagai siklon pertama yang menghantam Maladewa dalam hampir 150 tahun.",
+   "location": "Maladewa"
   },
-  "c51a150aac06": {
-   "title": "Iran Melakukan Penutupan Nasional untuk Menghemat Bahan Bakar di Tengah Kelangkaan Energi",
-   "summary": "Iran telah memerintahkan penutupan sementara kantor pemerintah, bisnis, serta sejumlah sekolah dan universitas dalam upaya menghemat bahan bakar. Penutupan tersebut terjadi di tengah kelangkaan pasokan energi akibat perang dan sanksi yang berlanjut. Pihak berwenang telah mengambil langkah-langkah ini seiring memburuknya masalah energi.",
-   "whyItMatters": "Pembatasan tersebut menyoroti tantangan yang dihadapi Iran akibat perang dan tekanan ekonomi dari AS.",
-   "location": "Iran"
+  "9c61ebfed00b": {
+   "title": "Senat AS Mendorong RUU Pendanaan Jangka Pendek untuk Menghindari Pemadaman Pemerintah",
+   "summary": "Senat AS mengesahkan rancangan undang-undang pendanaan jangka pendek dengan hasil pemungutan suara 85-14 untuk mencegah pemerintah ditutup mulai tengah malam tanggal 12 Desember. Langkah ini akan menjaga pemerintah tetap beroperasi hingga 19 Maret, meskipun negosiasi mengenai kesepakatan pendanaan jangka panjang masih berlangsung.",
+   "whyItMatters": "Kemungkinan penutupan pemerintah berasal dari perpecahan antara Partai Demokrat dan Partai Republik terkait pengeluaran yang terkait dengan perang Presiden Donald Trump melawan Iran.",
+   "location": "Amerika Serikat"
   },
-  "3b53a51e77c9": {
-   "title": "AfD Sayap Kanan Jauh Meraih Pemerintahan Negara Bagian di Jerman",
-   "summary": "Partai sayap kanan ekstrem Alternative für Deutschland (AfD) telah menguasai negara bagian Sachsen-Anhalt, menjadikan pemimpinnya sebagai kepala negara bagian Jerman dari kalangan sayap kanan ekstrem pertama sejak 1945. AfD telah menyampaikan manifesto dan rencana aksi 100 hari untuk pemerintahan. Pemerintah negara bagian yang baru telah mengambil langkah untuk membatalkan kesepakatan penyiaran publik.",
-   "whyItMatters": "Kesuksesan AfD dicatat sebagai perkembangan yang mengguncang Eropa.",
-   "location": "Jerman"
+  "83a0bc8dab2a": {
+   "title": "Trump Melaporkan Putin Setuju Gencatan Senjata Saat Liburan di Ukraina",
+   "summary": "Presiden Donald Trump menyatakan bahwa Presiden Rusia Vladimir Putin menyetujui dua gencatan senjata saat hari libur di Ukraina, mencakup Tahun Baru dan Natal Ortodoks. Kesepakatan tersebut juga dilaporkan mencakup pengaturan pertukaran tawanan sebanyak 3.404 orang. Moskow kemudian mengonfirmasi kesepakatan tersebut.",
+   "whyItMatters": null,
+   "location": "Ukraina"
   },
-  "f142561b2005": {
-   "title": "Presiden Kolombia Klaim Serangan Drone Menargetkan Helikopternya di Pastos",
-   "summary": "Presiden Kolombia Abelardo de la Espriella menyatakan helikopternya menjadi sasaran serangan drone di kota Pastos. Insiden tersebut mengakibatkan satu orang tewas dan satu orang lainnya terluka parah. De la Espriella menyebut peristiwa itu sebagai 'serangan teroris'.",
-   "whyItMatters": "Insiden tersebut menimbulkan kekhawatiran dari Menteri Luar Negeri AS Marco Rubio.",
-   "location": "Kolombia"
-  },
-  "60b9c9abac35": {
-   "title": "Nvidia Potong Gaji Jensen Huang Jadi $1 di Tengah Pemeriksaan",
-   "summary": "Nvidia telah menurunkan gaji dasar tahunan CEO Jensen Huang menjadi $1. Ia juga tidak akan menerima bonus apa pun hingga 2028. Huang dijadwalkan memberikan kesaksian di hadapan para anggota legislatif AS dalam suasana tertutup.",
-   "whyItMatters": "Pemeriksaan tersebut berasal dari penyelidikan terhadap operasi Nvidia terkait penjualan chip ke Tiongkok dan tuduhan yang melibatkan seorang wanita pengusaha Tiongkok.",
-   "location": "AS"
-  },
-  "31dd165fe5bc": {
-   "title": "Inggris Memberlakukan Larangan Visa Perjalanan Secara Umum terhadap Warga Eritrea",
-   "summary": "Pemerintah Inggris telah melarang semua warga Eritrea untuk mengunjungi negara tersebut. Keputusan ini diambil setelah pemerintah Eritrea menolak menerima kembali orang-orang yang dideportasi dan pencari suaka yang permohonannya ditolak.",
-   "whyItMatters": "Menteri Dalam Negeri Inggris menyatakan bahwa larangan tersebut berfungsi sebagai peringatan bagi negara-negara lain.",
-   "location": "Inggris Raya"
-  },
-  "cd4b7e856863": {
-   "title": "Pendukung Hezbollah Memblokir Jalan di Lebanon di Tengah Ketegangan dengan Pemerintah",
-   "summary": "Para pendukung Hezbollah telah berdemonstrasi dan memblokir jalan-jalan di Lebanon selama sembilan hari berturut-turut. Aksi protes tersebut merupakan respons terhadap upaya pemerintah untuk melucuti senjata kelompok yang didukung Iran dan keputusan kabinet untuk mengadili 13 anggotanya atas tuduhan penyelundupan bahan peledak.",
-   "whyItMatters": "Meningkatnya ketegangan menimbulkan kekhawatiran akan ketidakstabilan yang lebih luas di seluruh negeri.",
-   "location": "Libanon"
+  "17a34cb2eeef": {
+   "title": "Indonesia Memilih Menteri Pertanian sebagai Wakil Presiden Baru",
+   "summary": "Para pembuat undang-undang Indonesia menggelar sidang khusus untuk memilih wakil presiden baru, dengan memilih Menteri Pertanian Amran Sulaiman untuk menggantikan Gibran Rakabuming Raka. Langkah ini terjadi saat otoritas menyelidiki dugaan konspirasi untuk melemahkan pemerintahan Presiden Prabowo.",
+   "whyItMatters": "Pemilu merupakan bagian dari penataan ulang yang lebih luas ketika Prabowo berupaya memperkuat kekuasaannya di tengah penyelidikan terhadap sekutu-sekutu senior.",
+   "location": "Indonesia"
   }
  }
 }

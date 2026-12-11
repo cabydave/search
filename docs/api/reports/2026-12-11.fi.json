@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fi",
+ "date": "2026-12-11",
+ "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät merkittäviä poliittisia muutoksia, kuten uuden pääministerin vannottamisen virkaan Israelissa ja lyhyen aikavälin rahoituslakiesityksen etenemisen Yhdysvaltain senaatissa. Kansainvälisiin kehityskulkuihin kuuluvat myös Nobelin rauhanpalkinnon myöntäminen, Maldiveja koetteleva sykloni sekä raportit mahdollisista tietoturvaloukkauksista, joihin liittyy julkisuuden henkilöitä.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot vannoi valan Israelin uutena pääministerinä",
+   "summary": "Gadi Eisenkot, entinen sotilasjohtaja, vannoi valan Israelin uudeksi pääministeriksi ja korvasi Benjamin Netanyahun. Eisenkot johti hallituskuntaa, johon kuului arabipuolueiden tuki. Hän on antanut lausuntoja kansallisen jakautumisen parantamisesta ja kansainvälisen aseman palauttamisesta.",
+   "whyItMatters": "Eisenkotin johtajuus merkitsee muutosta edelliseen äärioikeistohallitukseen, ja siihen liittyy moninaista tukea saava koalitio.",
+   "location": "Israel"
+  },
+  "a19e96c1257e": {
+   "title": "Autobomba tappaa neljä ihmistä Kiovan keskustassa; Ukraina syyttää Venäjää",
+   "summary": "Neljä ihmistä, mukaan lukien korkeat armeijan virkamiehet, kuoli perjantaina autobommauksessa Kiovan keskustassa. Ukrainan viranomaiset ilmoittivat, että Venäjä oli hyökkäyksen takana; se tapahtui Velyka Zhytomyrska-kadulla.",
+   "whyItMatters": "Ukrainan viranomaiset tutkivat hyökkäystä terroriteonana, ja se on herättänyt kysymyksiä Venäjän käyttämistä uusista taktiikoista.",
+   "location": "Ukraina"
+  },
+  "f76b345ca205": {
+   "title": "Kanada perustaa ensimmäisen ulkomaisen vakoilupalvelun",
+   "summary": "Pääministeri Mark Carney ilmoitti, että Kanada perustaa ensimmäisen ulkomaalaisvakoilupalvelunsa, jota kuvataan vastaavaksi Yhdistyneen kuningaskunnan MI6:lle. Toimi on osa suunnitelmaa tiedustelutietojen keräämisen kyvykkyyksien nykyaikaistamiseksi.",
+   "whyItMatters": "Viraston perustaminen liittyy pyrkimyksiin vähentää Kanadan riippuvuutta Yhdysvalloista jännittyneiden geopoliittisten liittoumien keskellä.",
+   "location": "Kanada"
+  },
+  "2359d05000f1": {
+   "title": "Internetissä kuuluisa Monkey Punch on kuollut japanilaisessa eläintarhassa",
+   "summary": "Punch, yhden vuoden ikäinen japanilainen makaki, kuoli perjantaina Tokion lähellä sijaitsevassa eläintarhassa. Makakista tuli kansainvälisesti tunnettu sidoksensa täytettyyn orangutani-lelukuoreen jälkeen, kun äitinsä hylkäsi hänet. Eläintarhan viranomaiset ilmoittivat, että se kärsi loistartunnasta.",
+   "whyItMatters": "Makaki oli tullut sosiaalisessa mediassa kansainväliseksi sensaatioksi.",
+   "location": "Japani"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Yhdistynyt kuningaskunta tutkii tietoturvavyyhtymää, joka paljasti julkisten henkilöiden matkatiedot",
+   "summary": "Yhdistynyt kuningaskunta tutkii mahdollista tietoturvaloukkausta, johon liittyy maahanmuuttojärjestelmien puutteita kuudessa maassa. Yksi kyberturvallisuustutkija väitti saaneensa pääsyn matkustusasiakirjoihin, jotka kuuluvat muun muassa prinssi Harrylle, Meghanille, Sam Altmanille, Bill Gatesille, Emmanuel Macronille ja Narendra Modille.",
+   "whyItMatters": "Läpimurto paljasti Brittein saarten kansalaisiin liittyviä tietoja sekä miljoonien muiden matkailijoiden tietoja.",
+   "location": "Yhdistynyt kuningaskunta"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay saa vuoden 2026 Nobelin rauhanpalkinnon Oslossa",
+   "summary": "Etelä-Afrikan oikeustieteilijä Navi Pillay sai vuoden 2026 Nobelin rauhanpalkinnon Oslossa kaupungintalossa. Vastaanottopuheessaan hän puhui kokemuksistaan apartheidin aikana Etelä-Afrikassa elämisenä ja tuomitsi Yhdysvaltojen pakotteet Kansainväliselle rikostuomioistuimelle.",
+   "whyItMatters": "Nobel-komitean päätös myöntää palkinto kohtasi vastareaktion presidentti Donald Trumpilta ja Israelin hallitukselta.",
+   "location": "Norja"
+  },
+  "a8caa5df9f30": {
+   "title": "Kykloni Kaani iskee Maldiiveille, mikä johtaa katastrofikirjaukseen ja evakuointeihin",
+   "summary": "Sykloon Kaani saapui maihin Maldiveilla, joka on julistanut kansallisen katastrofihälytyksen. Myrsky toi saaristoon jatkuvaa sataa, voimakkaita tuulia ja nousevia merivesiä. Noin 5 000 asukasta evakuoitiin.",
+   "whyItMatters": "Sykloonia pidetään ensimmäisenä, joka iskee Maldiiveihin lähes 150 vuoden aikana.",
+   "location": "Maldiivit"
+  },
+  "9c61ebfed00b": {
+   "title": "Yhdysvaltain senaatti viemässä lyhyen aikavälin rahoituslakiesitystä eteenpäin hallituksen sulkemisen estämiseksi",
+   "summary": "Yhdysvaltain senaatti hyväksyi lyhyen aikavälin rahoituslakiesityksen äänin 85–14 estääkseen hallituksen toiminnan pysähtymisen alkaemasta 12. joulukuuta keskiyöllä. Tämä toimenpide pitäisi hallituksen avoimena 19. maaliskuuta asti, vaikka pitkän aikavälin rahoitusneuvottelut ovat edelleen käynnissä.",
+   "whyItMatters": "Hallituksen toiminnan pysähtymisen mahdollisuus johtui demokraattien ja republikaanien välisistä erimielisyyksistä presidentti Donald Trumpin Irania vastaan käymään sotaan liittyvistä menojen osista.",
+   "location": "Yhdysvallat"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trumpin mukaan Putin hyväksyy lomaviikoittaiset aselepot Ukrainassa",
+   "summary": "Presidentti Donald Trump ilmoitti, että Venäjän presidentti Vladimir Putin oli suostunut kahteen lomaviipymyssopimukseen Ukrainassa, jotka kattoivat uuden vuoden ja ortodoksisen joulujuhlan. Raporttien mukaan sopimukseen sisältyi myös järjestelyjä 3 404 henkilön vankojenvaihdoksesta. Moskova vahvisti myöhemmin sopimuksen.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonesia valitsee maatalousministerin uudeksi varapresidentiksi",
+   "summary": "Indonesian lainsäätäjät pitivät erityistä istuntoa uuden varapresidentin valitsemiseksi ja valitsivat maatalousministeri Amran Sulaimanin Gibran Rakabuming Rakan tilalle. Tämä tapahtuu, kun viranomaiset tutkivat väitettyä suunnitelmaa heikentää presidentti Prabowon hallintoa.",
+   "whyItMatters": "Vaalit ovat osa laajempaa uudelleenjärjestelyä, kun Prabowo pyrkii vahvistamaan valtaansa korkeiden liittolaistensa tutkintojen keskellä.",
+   "location": "Indonesia"
+  }
+ }
+}

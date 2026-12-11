@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2026-12-11",
+ "overview": "A mai globális események közé tartoznak jelentős politikai változások, például egy új miniszterelnök eskütétele Izraelben és egy rövid távú finanszírozási törvényjavaslat előrehaladása az amerikai Szenátusban. A nemzetközi fejlemények között szerepel továbbá egy Nobel-békedíj odaítélése, egy a Maldív-szigeteket érintő ciklon, valamint jelentések a közszemélyeket érintő lehetséges adatvesztésekről.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot esküt tett Izrael új miniszterelnökeként",
+   "summary": "Gadi Eisenkot, korábbi katonai főparancsnok beiktatták Izrael új miniszterelnökévé, Benjamin Netanjahu helyére lépve. Eisenkot egy koalíciót vezetett, amely arab pártok támogatását is magában foglalta. Kijelentéseket tett a nemzeti szakadék begyógyításáról és a nemzetközi tekintély helyreállításáról.",
+   "whyItMatters": "Eisenkot vezetése elmozdulást jelent a korábbi szélsőjobboldali kormánytól, és sokféle támogatáson alapuló koalíciót foglal magában.",
+   "location": "Izrael"
+  },
+  "a19e96c1257e": {
+   "title": "Autóbomba négy embert öl meg Kijev központjában; Ukrajna Oroszországot teszi felelőssé",
+   "summary": "Ötvenegyedikén négy ember, köztük magas rangú hadseregi tisztviselők, halt meg egy autóbomba-robbantásban Kijev központjában. Az ukrán hatóságok szerint Oroszország állt a Velyka Zhytomyrska utcaon történt támadás mögött.",
+   "whyItMatters": "Az ukrán hatóságok terrorcselekményként vizsgálják a támadást, és ez kérdéseket vetett fel Oroszország által alkalmazott új taktikák kapcsán.",
+   "location": "Ukrajna"
+  },
+  "f76b345ca205": {
+   "title": "Kanada létrehozza az első külföldi hírszerző szolgálatot",
+   "summary": "Mark Carney miniszterelnök bejelentette, hogy Kanada első külföldi hírszerző szolgálatát hozza létre, amelyet az Egyesült Királyság MI6-ával egyenértékűnek írnak le. A lépés a hírszerzési adatgyűjtési képességek modernizálását célzó terv része.",
+   "whyItMatters": "Az ügynökség létrehozása összefügg azzal a törekvéssel, hogy csökkentsék Kanada függőségét az Egyesült Államoktól feszült geopolitikai szövetségek közepette.",
+   "location": "Kanada"
+  },
+  "2359d05000f1": {
+   "title": "Az interneten híres Monkey Punch elhal a japán állatkertben",
+   "summary": "Punch, egy éves japán makákó pénteken halt meg Tokió közelében található állatkertben. A makákó nemzetközi hírnévre tett szert egy babaorangután játékhoz fűződő kötődése miatt, miután anyja elhagyta. Az állatkert tisztviselői azt közölték, hogy parazita fertőzésben szenvedett.",
+   "whyItMatters": "A makákó nemzetközi szenzációvá vált a közösségi médiában.",
+   "location": "Japán"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Egyesült Királyság vizsgálja az adatlopást, amely nyilvános személyek utazási adatait tette közzé",
+   "summary": "Egyesült Királyság vizsgál egy lehetséges adatvédelmi incidenset, amely hat országban az immigrációs rendszer hiányosságaival kapcsolatos. Egy kiberbiztonsági kutató azt állította, hozzáférést szerzett olyan személyek utazási dokumentumaihoz, mint Harry herceg, Meghan, Sam Altman, Bill Gates, Emmanuel Macron és Narendra Modi.",
+   "whyItMatters": "A behatolás olyan nyilvántartásokat tett közzé, amelyek brit állampolgárokhoz és több millió más utazóhoz kapcsolódtak.",
+   "location": "Egyesült Királyság"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay megkapja a 2026-os Nobel-békedíjat Oslóban",
+   "summary": "Dél-afrikai jogtudós, Navi Pillay kapta meg a 2026-os Nobel-békedíjat az oslói városházában. Elfogadó beszédében arról szólt, hogyan élt át az apartheidot Dél-Afrikában, és elítélte az Egyesült Államok Nemzetközi Büntetőbírósággal szembeni szankcióit.",
+   "whyItMatters": "A Nobel-bizottság döntése a díj odaítéléséről ellentmondásos reakciókat váltott ki Donald Trump elnöktől és az izraeli kormánytól.",
+   "location": "Norvégia"
+  },
+  "a8caa5df9f30": {
+   "title": "A Kaani-ciklon eléri a Maldív-szigeteket, ami katasztrófahirdetést és evakuációkat vált ki",
+   "summary": "A Kaani-ciklon partra ért a Maldív-szigeteken, amely nemzeti katasztrófaállapotot hirdetett. A vihar tartós esőt, erős széllel járó vihart és emelkedő tengerszintet hozott az szigetcsoportra. Körülbelül 5000 lakost evakuáltak.",
+   "whyItMatters": "A ciklonot mint az elsőt jegyzik, amely közel 150 év után éri el a Maldív-szigeteket.",
+   "location": "Maldív-szigetek"
+  },
+  "9c61ebfed00b": {
+   "title": "Az amerikai Szenátus előmozdítja a rövid távú finanszírozási törvényjavaslatot a kormányzati leállás elkerülése érdekében",
+   "summary": "Az amerikai Szenátus 85–14 szavazattal előmozdított egy rövid távú finanszírozási törvényjavaslatot annak érdekében, hogy megakadályozza a kormányzati működés leállását december 12-én éjfélkor. Ez a lépés a kormányzat működését március 19-ig fenntartaná, bár a hosszú távú finanszírozási megállapodásról továbbra is folynak a tárgyalások.",
+   "whyItMatters": "A kormányzati leállás lehetősége abból eredt, hogy szakadék tátongott a demokraták és a republikánusok között az elnök, Donald Trump Iránnal folytatott háborújához kapcsolódó kiadások ügyében.",
+   "location": "Egyesült Államok"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump jelenti: Putyin hajlandó ünnepek alatt fegyverszünetre Ukrajnában",
+   "summary": "Donald Trump elnök azt nyilatkozta, hogy Oroszország elnöke, Vlagyimir Putyin hozzájárult Ukrajnában két ünnepi fegyverszünethez, amelyek az Újévet és az ortodox karácsonyt ölelik fel. A megállapodás szerint jelentések szerint 3404 személyt érintő fogolycsere rendelkezéseit is tartalmazta. Moszkva később megerősítette a megállapodást.",
+   "whyItMatters": null,
+   "location": "Ukrajna"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonézia mezőgazdasági minisztert választ új alelnöknek",
+   "summary": "Az indonéz törvényhozók külön ülést tartottak egy új alelnök megválasztására, és Amran Sulaiman mezőgazdasági minisztert választották Gibran Rakabuming Raka helyére. Ez a lépés akkor történik, amikor a hatóságok egy állítólagos, Prabowo elnök kormányzatát aláásni célzó összeesküvést vizsgálnak.",
+   "whyItMatters": "A választás szélesebb átrendeződés része, mivel Prabowo igyekszik megszilárdítani hatalmát a felsővezető szövetségesei elleni vizsgálatok közepette.",
+   "location": "Indonézia"
+  }
+ }
+}

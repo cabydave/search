@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pl",
+ "date": "2026-12-11",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują istotne zmiany polityczne, takie jak zaprzysiężenie nowego premiera w Izraelu oraz przegłosowanie projektu ustawy o krótkoterminowym finansowaniu w Senacie USA. Wśród wydarzeń międzynarodowych znajdują się również przyznanie Nagrody Nobla za Pokój, cyklon uderzający w Malediwy oraz doniesienia dotyczące potencjalnych naruszeń danych obejmujących osoby publiczne.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot zaprzysiężony jako nowy premier Izraela",
+   "summary": "Gadi Eisenkot, były szef wojska, złożył przysięgę jako nowy premier Izraela, zastępując Benjamina Netanjahu. Eisenkot kierował koalicją, która obejmowała poparcie partii arabskich. Wygłosił wypowiedzi dotyczące gojenia podziałów narodowych i przywracania pozycji międzynarodowej.",
+   "whyItMatters": "Przywództwo Eisenkota stanowi zmianę w stosunku do poprzedniego rządu skrajnie prawicowego i obejmuje koalicję cieszącą się zróżnicowanym poparciem.",
+   "location": "Izrael"
+  },
+  "a19e96c1257e": {
+   "title": "Bomba samochodowa zabija cztery osoby w centrum Kijowa; Ukraina obwinia Rosję",
+   "summary": "Cztery osoby, w tym wysokiej rangi oficerowie armii, zginęły w piątek w wyniku zamachu samochodowego w centrum Kijowa. Władze Ukrainy oświadczyły, że za atakiem stała Rosja; do zdarzenia doszło przy ulicy Welyka Żytomyrska.",
+   "whyItMatters": "Atak jest badany przez władze ukraińskie jako akt terroryzmu i wywołał pytania dotyczące nowych taktyk stosowanych przez Rosję.",
+   "location": "Ukraina"
+  },
+  "f76b345ca205": {
+   "title": "Kanada utworzy pierwszą zagraniczną służbę szpiegowską",
+   "summary": "Premier Mark Carney ogłosił, że Kanada tworzy swój pierwszy zagraniczny wywiad, który określa się jako równoważny brytyjskiemu MI6. Ten krok jest częścią planu modernizacji możliwości gromadzenia wywiadu.",
+   "whyItMatters": "Utworzenie agencji wiąże się z wysiłkami na rzecz zmniejszenia zależności Kanady od Stanów Zjednoczonych w obliczu napiętych sojuszy geopolitycznych.",
+   "location": "Kanada"
+  },
+  "2359d05000f1": {
+   "title": "Znany w internecie małpa Punch zmarła w japońskim zoo",
+   "summary": "Punch, roczny japoński makak, zmarł w piątek w zoo w pobliżu Tokio. Makak stał się znany na całym świecie dzięki więzi z pluszową zabawką w kształcie orangutana po tym, jak porzuciła go matka. Przedstawiciele zoo poinformowali, że cierpiał na zakażenie pasożytnicze.",
+   "whyItMatters": "Makak stał się międzynarodową sensacją w mediach społecznościowych.",
+   "location": "Japonia"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Wielka Brytania bada naruszenie danych, które ujawniło dane podróży osób publicznych",
+   "summary": "Wielka Brytania bada potencjalne naruszenie danych związane z lukami w systemie imigracyjnym w sześciu krajach. Badacz cyberbezpieczeństwa twierdził, że uzyskał dostęp do dokumentów podróży należących do takich osób jak książę Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron i Narendra Modi.",
+   "whyItMatters": "Luka ujawniła dane powiązane z obywatelami Wielkiej Brytanii oraz milionami innych podróżnych.",
+   "location": "Wielka Brytania"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay otrzymuje Nagrodę Nobla za Pokój 2026 w Oslo",
+   "summary": "Południowoafrykańska prawniczka Navi Pillay otrzymała Nagrodę Nobla za Pokój w 2026 roku w Ratuszu w Oslo. W swoim przemówieniu przyjmującym nagrodę opowiedziała o doświadczeniach związanych z życiem w czasach apartheidu w Południowej Afryce i potępiła sankcje USA wobec Międzynarodowego Trybunału Karnego.",
+   "whyItMatters": "Decyzja komitetu Noblowskiego o przyznaniu nagrody spotkała się z krytyką ze strony prezydenta Donalda Trumpa i rządu Izraela.",
+   "location": "Norwegia"
+  },
+  "a8caa5df9f30": {
+   "title": "Cyklon Kaani uderza w Malediwy, co skutkuje ogłoszeniem stanu klęski żywiołowej i ewakuacjami",
+   "summary": "Cyklon Kaani dotarł na ląd na Malediwach, które ogłosiły stan krajowej klęski żywiołowej. Burza przyniosła na archipelag nieustanny deszcz, silne wiatry i rosnące fale morskie. Ewakuowano około 5000 mieszkańców.",
+   "whyItMatters": "Cyklon jest uznawany za pierwszy, który uderzył w Malediwy od prawie 150 lat.",
+   "location": "Malediwy"
+  },
+  "9c61ebfed00b": {
+   "title": "Senat USA przekazuje do dalszych prac projekt ustawy o krótkoterminowym finansowaniu, aby uniknąć zamknięcia rządu",
+   "summary": "Senat USA przegłosował ustawę o krótkoterminowym finansowaniu większością 85 do 14 głosów, aby zapobiec zamknięciu rządu rozpoczynającemu się o północy 12 grudnia. Środek ten utrzymałby działanie rządu do 19 marca, choć nadal trwają negocjacje w sprawie długoterminowego porozumienia finansowego.",
+   "whyItMatters": "Możliwość zamknięcia rządu wynikała z podziałów między Demokratami a Republikanami w kwestii wydatków związanych z wojną prezydenta Donalda Trumpa z Iranem.",
+   "location": "Stany Zjednoczone"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump informuje, że Putin zgadza się na świąteczne rozejmy na Ukrainie",
+   "summary": "Prezydent Donald Trump oświadczył, że prezydent Rosji Władimir Putin zgodził się na dwie przerwy w działaniach wojennych z okazji świąt na Ukrainie, obejmujące Nowy Rok i Boże Narodzenie prawosławne. Jak podano, porozumienie obejmowało również ustalenia dotyczące wymiany jeńców – 3404 osób. Moskwa później potwierdziła porozumienie.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonezja wybiera ministra rolnictwa na nowego wiceprezydenta",
+   "summary": "Indonezyjscy ustawodawcy zwołali specjalną sesję w celu wyboru nowego wiceprezydenta, wybierając ministra rolnictwa Amrana Sulaimana na miejsce Gibrana Rakabuminga Raki. Krok ten następuje w momencie, gdy władze badają domniemany spisek mający podważyć administrację prezydenta Prabowo.",
+   "whyItMatters": "Wybory są częścią szerszego przegrupowania, gdy Prabowo dąży do skonsolidowania władzy w obliczu śledztw dotyczących wysokich rangą sojuszników.",
+   "location": "Indonezja"
+  }
+ }
+}

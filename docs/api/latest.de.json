@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-10",
- "overview": "Zu den globalen Ereignissen des Tages zählen bedeutende politische Entwicklungen, darunter mögliche Veränderungen in der israelischen Regierung und der Aufstieg rechtsextremer Parteien in Deutschland. Die internationalen Spannungen zeigen sich auch in Äußerungen von Weltführern zu Konflikten und Sanktionen sowie in innerstaatlichen Problemen wie dem Energiemangel im Iran.",
+ "date": "2026-12-11",
+ "overview": "Zu den globalen Ereignissen heute gehören bedeutende politische Veränderungen, wie die Vereidigung eines neuen Premierministers in Israel und der Fortschritt eines Gesetzentwurfs für kurzfristige Finanzmittel im US-Senat. Zu den internationalen Entwicklungen zählen außerdem die Verleihung des Friedensnobelpreises, ein Zyklon, der die Malediven trifft, sowie Berichte über mögliche Datenpannen mit öffentlichen Persönlichkeiten.",
  "events": {
-  "faf2933ee8d6": {
-   "title": "Putin wendet sich an die Öffentlichkeit, behauptet Sieg in der Ukraine, erwähnt nukleare Risiken",
-   "summary": "Präsident Wladimir Putin nutzte seine jährliche, im Fernsehen übertragene Frage-und-Antwort-Runde mit dem russischen Volk, um sich zur Ukraine-Krieg zu äußern. Er erklärte, die Eroberung des Ostens der Ukraine sei unvermeidlich gewesen und Russland werde prüfen, welche Deals möglich seien, nachdem es den Rest der östlichen Region Donezk eingenommen habe. Putin machte zudem Äußerungen zur nuklearen Macht und verstärkte die militärische Präsenz Russlands in Kaliningrad.",
-   "whyItMatters": "Die Aussagen des russischen Staatschefs zu militärischen Zielen und nuklearen Fähigkeiten, die an europäische Verbündete gerichtet sind, sind bedeutsam.",
-   "location": "Ukraine"
-  },
-  "ddcff85d4c19": {
-   "title": "Eisenkot bereit, nach Erreichen einer Einigung eine neue israelische Regierung zu bilden",
-   "summary": "Gadi Eisenkot, ein ehemaliger Militärchef, ist auf dem Weg, Israels Premierminister zu werden und könnte damit Benjamin Netanjahu ersetzen. Ein Abkommen mit einer ultraorthodoxen Partei wurde erzielt, das einen Kompromiss zur verpflichtenden Wehrpflicht für alle Israelis erfordert. Die Knesset sollte am Donnerstag über die neue Regierung abstimmen.",
-   "whyItMatters": "Die Abstimmung am Donnerstag wird über das Ende der Amtszeit von Benjamin Netanjahu und die Bildung einer neuen israelischen Regierung entscheiden.",
+  "85656ec40606": {
+   "title": "Gadi Eisenkot als neuer Premierminister Israels vereidigt",
+   "summary": "Gadi Eisenkot, ein ehemaliger Militärbefehlshaber, wurde als neuer israelischer Ministerpräsident vereidigt und löste Benjamin Netanjahu ab. Eisenkot führte eine Koalition an, die Unterstützung arabischer Parteien umfasste. Er hat Aussagen zur Überwindung nationaler Spaltungen und zur Wiederherstellung des internationalen Ansehens gemacht.",
+   "whyItMatters": "Eisenkots Führung markiert eine Abkehr von der vorherigen rechtsextremen Regierung und beinhaltet eine Koalition mit vielfältiger Unterstützung.",
    "location": "Israel"
   },
-  "aa9845afe3ba": {
-   "title": "Navi Pillay erhält den Friedensnobelpreis und spricht über die Sanktionen des Internationalen Strafgerichtshofs",
-   "summary": "Die südafrikanische Juristin Navi Pillay erhielt den Friedensnobelpreis 2026 in Oslo. In ihren Äußerungen forderte sie Staaten, die den Internationalen Strafgerichtshof (IStGH) unterstützen, auf, praktische Unterstützung gegen US-Sanktionen zu leisten. Außerdem kritisierte sie die USA und Russland dafür, Institutionen anzugreifen, die dazu dienen sollen, Täter von Gräueltaten zu bestrafen.",
-   "whyItMatters": "Pillays Kommentare heben die Herausforderungen hervor, mit denen internationale Rechtsinstitutionen angesichts geopolitischer Spannungen konfrontiert sind.",
-   "location": "Norwegen"
+  "a19e96c1257e": {
+   "title": "Autobombe tötet vier Menschen in Zentral-Kiew; Ukraine macht Russland verantwortlich",
+   "summary": "Am Freitag wurden bei einer Autobombe im Zentrum von Kiew vier Menschen getötet, darunter hochrangige Militärbeamte. Die ukrainischen Behörden erklärten, Russland stecke hinter dem Anschlag, der in der Wolodymyrska-Straße stattfand.",
+   "whyItMatters": "Der Angriff wird von den ukrainischen Behörden als terroristischer Akt untersucht und wirft Fragen zu neuen Taktiken Russlands auf.",
+   "location": "Ukraine"
   },
-  "cd45668a8d2b": {
-   "title": "Huthi-Angriff beschädigt Kingdom-Turm in Riad, 13 verletzt",
-   "summary": "Die Huthi-Gruppe griff den Kingdom Tower an, einen Wolkenkratzer in der saudi-arabischen Hauptstadt Riad. Die saudischen Behörden berichteten, dass der Angriff die Fassade des Turms beschädigte und 13 Menschen verletzte, darunter sechs Ausländer. Huthi-Medien erklärten, die Angriffe seien Vergeltung für saudische Angriffe im Jemen.",
-   "whyItMatters": "Der Angriff ist Teil einer Reihe von Luftangriffen auf Riad; die Huthi-Medien behaupten, die Schläge seien Vergeltung für saudische Handlungen im Jemen.",
-   "location": "Saudi-Arabien"
+  "f76b345ca205": {
+   "title": "Kanada wird ersten ausländischen Spionagedienst einrichten",
+   "summary": "Premierminister Mark Carney kündigte an, dass Kanada seinen ersten ausländischen Spionagedienst aufbaut, der als dem britischen MI6 vergleichbar beschrieben wird. Der Schritt ist Teil eines Plans zur Modernisierung der Fähigkeiten zur Nachrichtenerhebung.",
+   "whyItMatters": "Die Gründung der Behörde hängt mit Bemühungen zusammen, die Abhängigkeit Kanadas von den Vereinigten Staaten inmitten angespannter geopolitischer Allianzen zu verringern.",
+   "location": "Kanada"
   },
-  "c51a150aac06": {
-   "title": "Iran führt landesweite Schließung ein, um angesichts von Energiemangel Kraftstoff zu sparen",
-   "summary": "Der Iran hat die vorübergehende Schließung von Regierungsbehörden, Unternehmen sowie einiger Schulen und Universitäten angeordnet, um Treibstoff zu sparen. Die Schließungen erfolgen angesichts von Engpässen bei der Energieversorgung, die auf den Krieg und die anhaltenden Sanktionen zurückgeführt werden. Die Behörden haben diese Maßnahmen ergriffen, da sich die Energieprobleme verschärfen.",
-   "whyItMatters": "Der Shutdown unterstreicht die Herausforderungen, vor denen der Iran aufgrund des Krieges und des wirtschaftlichen Drucks aus den USA steht.",
-   "location": "Iran"
+  "2359d05000f1": {
+   "title": "Im Internet berühmter Affenpunch stirbt in einem japanischen Zoo",
+   "summary": "Punch, ein einjähriger japanischer Makak, starb am Freitag in einem Zoo in der Nähe von Tokio. Der Makak wurde international bekannt für seine Bindung an ein Stofforang-Utan-Spielzeug, nachdem er von seiner Mutter verlassen worden war. Zoovertreter gaben an, dass er an einer parasitären Infektion litt.",
+   "whyItMatters": "Der Makak war in den sozialen Medien zu einer internationalen Sensation geworden.",
+   "location": "Japan"
   },
-  "3b53a51e77c9": {
-   "title": "Rechtsextreme AfD gewinnt Landesregierung in Deutschland",
-   "summary": "Die rechtsextreme Alternative für Deutschland (AfD) hat in dem Bundesland Sachsen-Anhalt die Macht übernommen und damit ihren Vorsitzenden zum ersten rechtsextremen Regierungschef eines deutschen Bundeslandes seit 1945 gemacht. Die AfD hat ein Manifest sowie einen 100-Tage-Aktionsplan für die Regierung vorgelegt. Die neue Landesregierung hat beschlossen, eine Vereinbarung über öffentlich-rechtliche Rundfunkbeiträge aufzukündigen.",
-   "whyItMatters": "Der Erfolg der AfD wird als eine Entwicklung gewertet, die Europa erschüttert.",
-   "location": "Deutschland"
-  },
-  "f142561b2005": {
-   "title": "Kolumbianischer Präsident behauptet, Drohnenangriff habe in Pastos seinen Hubschrauber ins Visier genommen",
-   "summary": "Der kolumbianische Präsident Abelardo de la Espriella erklärte, sein Hubschrauber sei in der Stadt Pastos Ziel eines Drohnenangriffs gewesen. Bei dem Vorfall kam eine Person ums Leben und eine weitere wurde schwer verletzt. De la Espriella bezeichnete den Vorfall als „terroristischen Angriff“.",
-   "whyItMatters": "Der Vorfall rief Besorgnis beim US-Außenminister Marco Rubio hervor.",
-   "location": "Kolumbien"
-  },
-  "60b9c9abac35": {
-   "title": "Nvidia kürzt das Gehalt von Jensen Huang auf 1 Dollar angesichts der Kritik",
-   "summary": "Nvidia hat das jährliche Grundgehalt von CEO Jensen Huang auf 1 Dollar gesenkt. Außerdem wird er bis 2028 keine Boni erhalten. Huang soll vor US-Gesetzgebern unter Verschluss aussagen.",
-   "whyItMatters": "Die Prüfung ergibt sich aus Ermittlungen zu Nvidias Geschäftspraktiken bei Chipverkäufen nach China sowie aus Vorwürfen im Zusammenhang mit einer chinesischen Geschäftsfrau.",
-   "location": "USA"
-  },
-  "31dd165fe5bc": {
-   "title": "Großbritannien verhängt pauschalen Reisewisumstopp für Staatsangehörige Eritreas",
-   "summary": "Die britische Regierung hat allen Eritreern die Einreise ins Land verboten. Die Entscheidung folgt auf die Weigerung der eritreischen Regierung, Abschiebeempfänger und abgelehnte Asylbewerber zurückzunehmen.",
-   "whyItMatters": "Der britische Innenminister erklärte, das Verbot diene als Warnung an andere Länder.",
+  "9aaaa91dbc0b": {
+   "title": "Großbritannien untersucht Datenpanne, die Reiseaufzeichnungen von Prominenten offengelegt hat",
+   "summary": "Das Vereinigte Königreich untersucht einen möglichen Datenleck, das auf Schwachstellen im Einwanderungssystem in sechs Ländern zurückzuführen ist. Ein Cybersicherheitsforscher behauptete, Zugriff auf Reisedokumente von Personen wie Prinz Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron und Narendra Modi zu haben.",
+   "whyItMatters": "Der Sicherheitsvorfall legte Aufzeichnungen offen, die mit britischen Staatsangehörigen und Millionen weiteren Reisenden in Verbindung standen.",
    "location": "Vereinigtes Königreich"
   },
-  "cd4b7e856863": {
-   "title": "Hisbollah-Anhänger blockieren Straßen im Libanon angesichts des Patts mit der Regierung",
-   "summary": "Unterstützer der Hisbollah demonstrieren seit neun Tagen in Folge im Libanon und blockieren Straßen. Die Proteste sind eine Reaktion auf das Bestreben der Regierung, die vom Iran unterstützte Gruppe zu entwaffnen, sowie auf eine Kabinettentscheidung, 13 ihrer Mitglieder wegen des Schmuggels von Sprengstoff vor Gericht zu stellen.",
-   "whyItMatters": "Die zunehmenden Spannungen wecken Bedenken hinsichtlich einer umfassenderen Instabilität im ganzen Land.",
-   "location": "Libanon"
+  "25fc01c9e236": {
+   "title": "Navi Pillay erhält den Friedensnobelpreis 2026 in Oslo",
+   "summary": "Die südafrikanische Juristin Navi Pillay erhielt den Friedensnobelpreis 2026 im Rathaus von Oslo. In ihrer Dankesrede sprach sie über ihre Erfahrungen während der Apartheid in Südafrika und verurteilte die US-Sanktionen gegen das Internationale Strafgerichtshof.",
+   "whyItMatters": "Die Entscheidung des Nobelpreiskomitees, den Preis zu verleihen, stieß auf heftige Kritik von Präsident Donald Trump und der israelischen Regierung.",
+   "location": "Norwegen"
+  },
+  "a8caa5df9f30": {
+   "title": "Cyclon Kaani trifft die Malediven, löst eine Katastrophenverkündung und Evakuierungen aus",
+   "summary": "Der Zyklon Kaani erreichte die Malediven, die den Ausnahmezustand wegen einer nationalen Katastrophe ausgerufen haben. Der Sturm brachte an dem Archipel anhaltenden Regen, starke Winde und steigende Meeresspiegel mit sich. Etwa 5.000 Einwohner wurden evakuiert.",
+   "whyItMatters": "Der Zyklon gilt als der erste, der die Malediven seit fast 150 Jahren trifft.",
+   "location": "Malediven"
+  },
+  "9c61ebfed00b": {
+   "title": "US-Senat bringt Gesetzentwurf für kurzfristige Finanzierung voran, um Regierungsstilllegung zu verhindern",
+   "summary": "Der US-Senat verabschiedete mit einer Stimmenverteilung von 85 zu 14 einen kurzfristigen Finanzierungsgesetzentwurf, um zu verhindern, dass am Mitternacht des 12. Dezembers eine Regierungsstilllegung beginnt. Diese Maßnahme würde die Regierung bis zum 19. März in Betrieb halten, wobei über einen langfristigen Finanzierungsvertrag weiterhin verhandelt wird.",
+   "whyItMatters": "Die Möglichkeit einer Regierungsschließung ergab sich aus Differenzen zwischen Demokraten und Republikanern über Ausgaben im Zusammenhang mit Präsident Donald Trumps Krieg gegen den Iran.",
+   "location": "Vereinigte Staaten"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump berichtet: Putin stimmt Feiertags-Waffenstillständen in der Ukraine zu",
+   "summary": "Präsident Donald Trump erklärte, der russische Präsident Wladimir Putin habe sich auf zwei Feiertagswaffenstillstände in der Ukraine geeinigt, die das Neujahr und das orthodoxe Weihnachtsfest umfassen. Dem Bericht zufolge umfasste die Vereinbarung außerdem Regelungen für einen Gefangenenaustausch von 3.404 Personen. Moskau bestätigte die Vereinbarung später.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonesien wählt Landwirtschaftsminister zum neuen Vizepräsidenten",
+   "summary": "Indonesische Gesetzgeber hielten eine Sondersitzung ab, um einen neuen Vizepräsidenten zu wählen, und entschieden sich für Landwirtschaftsminister Amran Sulaiman als Nachfolger von Gibran Rakabuming Raka. Dieser Schritt erfolgt, während die Behörden einen mutmaßlichen Versuch untersuchen, die Regierung von Präsident Prabowo zu untergraben.",
+   "whyItMatters": "Die Wahl ist Teil einer umfassenderen Neuausrichtung, da Prabowo versucht, die Macht zu konsolidieren, während Ermittlungen gegen hochrangige Verbündete laufen.",
+   "location": "Indonesien"
   }
  }
 }

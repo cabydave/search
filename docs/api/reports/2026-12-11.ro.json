@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "ro",
+ "date": "2026-12-11",
+ "overview": "Evenimentele globale de astăzi includ schimbări politice semnificative, precum jurământul de funcție al unui nou prim-ministru în Israel și avansarea unei propuneri legislative privind finanțarea pe termen scurt în Senatul SUA. Evoluțiile internaționale includ, de asemenea, acordarea Premiului Nobel pentru Pace, un ciclon care afectează Maldivele și rapoarte privind posibile breșe de date care implică personalități publice.",
+ "events": {
+  "85656ec40606": {
+   "title": "Gadi Eisenkot a depus jurământul ca noul prim-ministru al Israelului",
+   "summary": "Gadi Eisenkot, un fost șef militar, a fost jurat ca noul prim-ministru al Israelului, înlocuindu-l pe Benjamin Netanyahu. Eisenkot a condus o coaliție care a inclus sprijin din partea partidelor arabe. El a făcut declarații privind vindecarea diviziunii naționale și restabilirea prestigiului internațional.",
+   "whyItMatters": "Conducerea lui Eisenkot marchează o schimbare față de guvernul anterior de extremă dreapta și implică o coaliție cu un sprijin divers.",
+   "location": "Israel"
+  },
+  "a19e96c1257e": {
+   "title": "O bombă plasată într-o mașină ucide patru persoane în centrul Kievului; Ucraina o învinovățește pe Rusia",
+   "summary": "Patru persoane, inclusiv oficiali militari de rang înalt, au fost ucise vineri într-un atentat cu bombă la mașină în centrul Kievului. Autoritățile ucrainene au declarat că Rusia se afla în spatele atacului, care a avut loc pe strada Velyka Zhytomyrska.",
+   "whyItMatters": "Autoritățile ucrainene investighează atacul ca fiind un act de terorism, iar acesta a ridicat întrebări cu privire la noile tactici folosite de Rusia.",
+   "location": "Ucraina"
+  },
+  "f76b345ca205": {
+   "title": "Canada va înființa primul serviciu de spionaj străin",
+   "summary": "Prim-ministrul Mark Carney a anunțat că Canada își construiește prima serviciu de spionaj extern, despre care se spune că este echivalent cu MI6 din Regatul Unit. Această măsură face parte dintr-un plan de modernizare a capacităților de colectare a informațiilor.",
+   "whyItMatters": "Crearea agenției este legată de eforturile de a reduce dependența Canadei față de Statele Unite în contextul unor alianțe geopolitice tensionate.",
+   "location": "Canada"
+  },
+  "2359d05000f1": {
+   "title": "Maimuța Punch, faimoasă pe Internet, a murit la un grădinar zoologic din Japonia",
+   "summary": "Punch, un macac japonez în vârstă de un an, a murit vineri la un grădiniță zoologică din apropierea orașului Tokyo. Macacul a devenit cunoscut la nivel internațional datorită legăturii sale cu o jucărie de orangutan plușat, după ce a fost abandonat de mama sa. Reprezentanții grădiniței zoologice au declarat că suferea de o infecție parazitară.",
+   "whyItMatters": "Macacul devenise o senzație internațională pe rețelele sociale.",
+   "location": "Japonia"
+  },
+  "9aaaa91dbc0b": {
+   "title": "Marea Britanie investighează o breșă de date care a expus înregistrările de călătorie ale unor personalități publice",
+   "summary": "Marea Britanie investighează o posibilă breșă de date care implică deficiențe ale sistemului de imigrație în șase țări. Un cercetător în securitate cibernetică a pretins că a avut acces la documente de călătorie aparținând unor persoane precum Prințul Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron și Narendra Modi.",
+   "whyItMatters": "Violația a expus înregistrări legate de cetățeni britanici și de milioane de alți călători.",
+   "location": "Marea Britanie"
+  },
+  "25fc01c9e236": {
+   "title": "Navi Pillay primește Premiul Nobel pentru Pace 2026 la Oslo",
+   "summary": "Jurista sud-africană Navi Pillay a primit Premiul Nobel pentru Pace 2026 la Primăria din Oslo. În discursul său de acceptare, a vorbit despre experiențele sale trăite în timpul apartheidului din Africa de Sud și a condamnat sancțiunile SUA împotriva Curții Penale Internaționale.",
+   "whyItMatters": "Decizia comitetului Nobel de a acorda premiul a stârnit reacții negative din partea președintelui Donald Trump și a guvernului israelian.",
+   "location": "Norvegia"
+  },
+  "a8caa5df9f30": {
+   "title": "Ciclonul Kaani lovește Maldivele, declanșând declararea unei catastrofe și evacuări",
+   "summary": "Ciclonul Kaani a atins uscatul în Maldive, care a declarat stare de dezastre națională. Furtuna a adus ploaie persistentă, vânturi puternice și creșterea nivelului mării în arhipelag. Aproximativ 5.000 de locuitori au fost evacuați.",
+   "whyItMatters": "Ciclonul este menționat ca fiind primul care lovește Maldivele în aproape 150 de ani.",
+   "location": "Maldive"
+  },
+  "9c61ebfed00b": {
+   "title": "Senatul SUA avansează proiectul de lege privind finanțarea pe termen scurt pentru a evita închiderea guvernului",
+   "summary": "Senatul SUA a avansat un proiect de lege privind finanțarea pe termen scurt cu un vot de 85-14, pentru a preveni intrarea în funcțiune a mecanismului de oprire a activității guvernului la miezul nopții din 12 decembrie. Această măsură ar menține guvernul activ până pe 19 martie, deși negocierile pentru un acord de finanțare pe termen lung continuă.",
+   "whyItMatters": "Posibilitatea închiderii guvernului a decurs din divergențele dintre democrați și republicani privind cheltuielile legate de războiul președintelui Donald Trump cu Iranul.",
+   "location": "Statele Unite"
+  },
+  "83a0bc8dab2a": {
+   "title": "Trump raportează că Putin este de acord cu încetările focului în perioada sărbătorilor în Ucraina",
+   "summary": "Președintele Donald Trump a declarat că președintele rus Vladimir Putin a fost de acord cu două încetări ale focului în perioada sărbătorilor în Ucraina, care să acopere Anul Nou și Crăciunul ortodox. Se relatează că acordul includea, de asemenea, dispoziții privind o schimbare de prizonieri de 3.404 persoane. Moscova a confirmat ulterior acordul.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "17a34cb2eeef": {
+   "title": "Indonezia îl alege pe ministrul agriculturii ca nou vicepreședinte",
+   "summary": "Legislatorii indonezieni au ținut o sesiune specială pentru a alege un nou vicepreședinte, alegându-l pe ministrul Agriculturii, Amran Sulaiman, pentru a-l înlocui pe Gibran Rakabuming Raka. Această măsură survine pe fondul investigărilor autorităților asupra unei presupuse conspirații de subminare a administrației președintelui Prabowo.",
+   "whyItMatters": "Alegerile fac parte dintr-o reechilibrare mai amplă, în contextul în care Prabowo încearcă să consolideze puterea în mijlocul investigațiilor privind aliați de rang înalt.",
+   "location": "Indonezia"
+  }
+ }
+}
