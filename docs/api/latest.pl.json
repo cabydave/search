@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-11",
- "overview": "Dzisiejsze wydarzenia globalne obejmują istotne zmiany polityczne, takie jak zaprzysiężenie nowego premiera w Izraelu oraz przegłosowanie projektu ustawy o krótkoterminowym finansowaniu w Senacie USA. Wśród wydarzeń międzynarodowych znajdują się również przyznanie Nagrody Nobla za Pokój, cyklon uderzający w Malediwy oraz doniesienia dotyczące potencjalnych naruszeń danych obejmujących osoby publiczne.",
+ "date": "2026-12-12",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują zmiany polityczne w Izraelu i Belgii oraz rozwój sytuacji dyplomatycznej dotyczącej Ukrainy. Do istotnych incydentów zaliczają się również eksplozja w Serbii oraz roszczenie związane z cyberbezpieczeństwem dotyczące międzynarodowych danych paszportowych.",
  "events": {
-  "85656ec40606": {
-   "title": "Gadi Eisenkot zaprzysiężony jako nowy premier Izraela",
-   "summary": "Gadi Eisenkot, były szef wojska, złożył przysięgę jako nowy premier Izraela, zastępując Benjamina Netanjahu. Eisenkot kierował koalicją, która obejmowała poparcie partii arabskich. Wygłosił wypowiedzi dotyczące gojenia podziałów narodowych i przywracania pozycji międzynarodowej.",
-   "whyItMatters": "Przywództwo Eisenkota stanowi zmianę w stosunku do poprzedniego rządu skrajnie prawicowego i obejmuje koalicję cieszącą się zróżnicowanym poparciem.",
+  "c560ea3d4aae": {
+   "title": "Nowy premier Izraela Gadi Eisenkot staje w obliczu wyzwań w obliczu zmian politycznych",
+   "summary": "Gadi Eisenkot został nowym premierem Izraela. Prezydent USA Donald Trump zaprosił go do Białego Domu. Eisenkot podjął działania mające na celu ograniczenie przemocy na Zachodnim Brzegu, przywracając zatrzymanie administracyjne dla izraelskich osadników.",
+   "whyItMatters": "Zdolność Eisenkota do odzyskania poparcia za granicą zależy od pokazania postępów w kierunku pokoju na Zachodnim Brzegu, w Gazie i w Iranie.",
    "location": "Izrael"
   },
-  "a19e96c1257e": {
-   "title": "Bomba samochodowa zabija cztery osoby w centrum Kijowa; Ukraina obwinia Rosję",
-   "summary": "Cztery osoby, w tym wysokiej rangi oficerowie armii, zginęły w piątek w wyniku zamachu samochodowego w centrum Kijowa. Władze Ukrainy oświadczyły, że za atakiem stała Rosja; do zdarzenia doszło przy ulicy Welyka Żytomyrska.",
-   "whyItMatters": "Atak jest badany przez władze ukraińskie jako akt terroryzmu i wywołał pytania dotyczące nowych taktyk stosowanych przez Rosję.",
+  "fd0ed74d2569": {
+   "title": "Wybuch w serbskiej fabryce materiałów wybuchowych: co najmniej 11 zabitych, setki rannych",
+   "summary": "W sobotę w fabryce materiałów wybuchowych w pobliżu Belgradu w Serbii doszło do potężnej eksplozji. W wyniku zdarzenia zginęło co najmniej 11 osób, a ponad 1600 zostało rannych; niektóre doniesienia wskazują na ponad 1700 rannych. Wybuch uszkodził pobliskie domy i spowodował konieczność ewakuacji.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "0c6f466790d0": {
+   "title": "Trump i Putin ogłaszają świąteczne zawieszenia broni oraz wymianę jeńców na Ukrainie",
+   "summary": "Prezydent Donald Trump ogłosił, że prezydent Rosji Władimir Putin zgodził się na dwie przerwy w działaniach wojennych podczas świąt na Ukrainie oraz na porozumienia dotyczące wymiany tysięcy jeńców. Prezydent Ukrainy Wołodymyr Zełenski potwierdził poparcie dla tymczasowego zawieszenia broni i wymiany jeńców po odrębnych rozmowach z prezydentem Trumpem.",
+   "whyItMatters": "Zełenski oświadczył, że rozejm stwarza możliwość negocjacji trwałego pokoju.",
    "location": "Ukraina"
   },
-  "f76b345ca205": {
-   "title": "Kanada utworzy pierwszą zagraniczną służbę szpiegowską",
-   "summary": "Premier Mark Carney ogłosił, że Kanada tworzy swój pierwszy zagraniczny wywiad, który określa się jako równoważny brytyjskiemu MI6. Ten krok jest częścią planu modernizacji możliwości gromadzenia wywiadu.",
-   "whyItMatters": "Utworzenie agencji wiąże się z wysiłkami na rzecz zmniejszenia zależności Kanady od Stanów Zjednoczonych w obliczu napiętych sojuszy geopolitycznych.",
-   "location": "Kanada"
+  "3e07d31a85ae": {
+   "title": "Premier Belgii Bart De Wever rezygnuje po impasie w sprawie budżetu",
+   "summary": "Premier Belgii Bart De Wever zrezygnował w sobotę po tym, jak jego rząd koalicyjny pięciu partii nie zdołał dojść do porozumienia w sprawie budżetu. Pałac Królewski poinformował, że premier złożył rezygnację swojego rządu w następstwie załamania negocjacji budżetowych. Król Filip przyjął rezygnację, co doprowadziło do kryzysu politycznego w Belgii.",
+   "whyItMatters": "Belgia jest wymieniana jako jeden z krajów najbardziej zadłużonych w Unii Europejskiej, obok Francji i Włoch.",
+   "location": "Belgia"
   },
-  "2359d05000f1": {
-   "title": "Znany w internecie małpa Punch zmarła w japońskim zoo",
-   "summary": "Punch, roczny japoński makak, zmarł w piątek w zoo w pobliżu Tokio. Makak stał się znany na całym świecie dzięki więzi z pluszową zabawką w kształcie orangutana po tym, jak porzuciła go matka. Przedstawiciele zoo poinformowali, że cierpiał na zakażenie pasożytnicze.",
-   "whyItMatters": "Makak stał się międzynarodową sensacją w mediach społecznościowych.",
+  "873546062557": {
+   "title": "Lekarze w Gazie ratują niemowlę po tym, jak izraelski atak zabił rodziców",
+   "summary": "Lekarze w południowym szpitalu w Gazie przeprowadzili pilną cesarską cięcie, aby wydobyć dziecko, po tym jak jego ciężarna matka i ojciec zginęli w izraelskim ataku powietrznym. Podobno dziecko było w stanie krytycznym, a odłamki znajdowały się blisko jego serca.",
+   "whyItMatters": "Do incydentu doszło w ciągu pierwszych dwóch dni urzędowania Gadi'ego Eisenkota jako nowego premiera Izraela.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
+   "title": "Internetowo słynny Małpa Punch zmarł w japońskim zoo",
+   "summary": "Punch, 16-miesięczny makak, który zyskał międzynarodową uwagę dzięki więzi z pluszową zabawką, zmarł w zoo w Japonii. Przedstawiciele zoo poinformowali, że makak cierpiał na zakażenie pasożytnicze. Fani zebrali się w zoo w pobliżu Tokio, aby oddać hołd małpie.",
+   "whyItMatters": "Małpa stała się sławna w mediach społecznościowych po tym, jak porzuciła ją matka.",
    "location": "Japonia"
   },
-  "9aaaa91dbc0b": {
-   "title": "Wielka Brytania bada naruszenie danych, które ujawniło dane podróży osób publicznych",
-   "summary": "Wielka Brytania bada potencjalne naruszenie danych związane z lukami w systemie imigracyjnym w sześciu krajach. Badacz cyberbezpieczeństwa twierdził, że uzyskał dostęp do dokumentów podróży należących do takich osób jak książę Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron i Narendra Modi.",
-   "whyItMatters": "Luka ujawniła dane powiązane z obywatelami Wielkiej Brytanii oraz milionami innych podróżnych.",
-   "location": "Wielka Brytania"
+  "a42f4ed8e14e": {
+   "title": "Kataloński separatysta Carles Puigdemont wraca do Hiszpanii po wygnaniu",
+   "summary": "Carles Puigdemont, przywódca katalońskich separatystów, powrócił do Hiszpanii po niemal dekadzie na wygnaniu. Uciekł do Belgii w 2017 roku po nieudanej próbie uzyskania niepodległości, a od tego czasu otrzymał amnestię. Po powrocie dąży do ożywienia nacisków na niepodległość Katalonii.",
+   "whyItMatters": "Jego powrót następuje w momencie, gdy w Madrycie kształtuje się rząd prawicowy.",
+   "location": "Hiszpania"
   },
-  "25fc01c9e236": {
-   "title": "Navi Pillay otrzymuje Nagrodę Nobla za Pokój 2026 w Oslo",
-   "summary": "Południowoafrykańska prawniczka Navi Pillay otrzymała Nagrodę Nobla za Pokój w 2026 roku w Ratuszu w Oslo. W swoim przemówieniu przyjmującym nagrodę opowiedziała o doświadczeniach związanych z życiem w czasach apartheidu w Południowej Afryce i potępiła sankcje USA wobec Międzynarodowego Trybunału Karnego.",
-   "whyItMatters": "Decyzja komitetu Noblowskiego o przyznaniu nagrody spotkała się z krytyką ze strony prezydenta Donalda Trumpa i rządu Izraela.",
-   "location": "Norwegia"
+  "0e86b3626573": {
+   "title": "Premier Indii Modi odwiedza Kanadę, aby sfinalizować umowę handlową",
+   "summary": "Premier Indii Narendra Modi przybył w piątek do Toronto na dwudniową wizytę w Kanadzie. Oczekuje się, że spotka się z premierem Kanady Markiem Carneym, aby sfinalizować nową umowę handlową. Wizyta ta stanowi pierwszą oficjalną wizytę dwustronną Modiego w Kanadzie od ponad dekady.",
+   "whyItMatters": "Wizyta następuje po latach napięć dyplomatycznych, a Kanada określiła Indie jako „zaufanego partnera”, z którym zamierza pogłębiać więzi.",
+   "location": "Kanada"
   },
-  "a8caa5df9f30": {
-   "title": "Cyklon Kaani uderza w Malediwy, co skutkuje ogłoszeniem stanu klęski żywiołowej i ewakuacjami",
-   "summary": "Cyklon Kaani dotarł na ląd na Malediwach, które ogłosiły stan krajowej klęski żywiołowej. Burza przyniosła na archipelag nieustanny deszcz, silne wiatry i rosnące fale morskie. Ewakuowano około 5000 mieszkańców.",
-   "whyItMatters": "Cyklon jest uznawany za pierwszy, który uderzył w Malediwy od prawie 150 lat.",
-   "location": "Malediwy"
-  },
-  "9c61ebfed00b": {
-   "title": "Senat USA przekazuje do dalszych prac projekt ustawy o krótkoterminowym finansowaniu, aby uniknąć zamknięcia rządu",
-   "summary": "Senat USA przegłosował ustawę o krótkoterminowym finansowaniu większością 85 do 14 głosów, aby zapobiec zamknięciu rządu rozpoczynającemu się o północy 12 grudnia. Środek ten utrzymałby działanie rządu do 19 marca, choć nadal trwają negocjacje w sprawie długoterminowego porozumienia finansowego.",
-   "whyItMatters": "Możliwość zamknięcia rządu wynikała z podziałów między Demokratami a Republikanami w kwestii wydatków związanych z wojną prezydenta Donalda Trumpa z Iranem.",
+  "71f95487e44e": {
+   "title": "Senat USA przyjmuje ustawę o tymczasowym finansowaniu, aby zapobiec zamknięciu rządu",
+   "summary": "Senat USA przyjął ustawę o tymczasowym finansowaniu, aby zapobiec zamknięciu rządu tuż przed terminem o północy. Ustawa, która finansuje większość agencji federalnych do 19 marca, została przyjęta przez Senat i przekazana prezydentowi Donaldowi Trumpowi do podpisu. Było to węższe rozwiązanie przyjęte przez Izbę Reprezentantów po próbach opracowania szerszego pakietu.",
+   "whyItMatters": null,
    "location": "Stany Zjednoczone"
   },
-  "83a0bc8dab2a": {
-   "title": "Trump informuje, że Putin zgadza się na świąteczne rozejmy na Ukrainie",
-   "summary": "Prezydent Donald Trump oświadczył, że prezydent Rosji Władimir Putin zgodził się na dwie przerwy w działaniach wojennych z okazji świąt na Ukrainie, obejmujące Nowy Rok i Boże Narodzenie prawosławne. Jak podano, porozumienie obejmowało również ustalenia dotyczące wymiany jeńców – 3404 osób. Moskwa później potwierdziła porozumienie.",
-   "whyItMatters": null,
-   "location": "Ukraina"
-  },
-  "17a34cb2eeef": {
-   "title": "Indonezja wybiera ministra rolnictwa na nowego wiceprezydenta",
-   "summary": "Indonezyjscy ustawodawcy zwołali specjalną sesję w celu wyboru nowego wiceprezydenta, wybierając ministra rolnictwa Amrana Sulaimana na miejsce Gibrana Rakabuminga Raki. Krok ten następuje w momencie, gdy władze badają domniemany spisek mający podważyć administrację prezydenta Prabowo.",
-   "whyItMatters": "Wybory są częścią szerszego przegrupowania, gdy Prabowo dąży do skonsolidowania władzy w obliczu śledztw dotyczących wysokich rangą sojuszników.",
-   "location": "Indonezja"
+  "aacb09648bca": {
+   "title": "Badacz cyberbezpieczeństwa twierdzi, że ma dostęp do milionów paszportów na całym świecie",
+   "summary": "Badacz ds. cyberbezpieczeństwa twierdził, że uzyskał dostęp do danych paszportowych i wizowych z sześciu krajów: Nigerii, Zambii, Fidżi, Etiopii, Sri Lanki i Ghany. Ujawnione dane obejmowały informacje o przywódcach świata, takich jak Emmanuel Macron i Narendra Modi, oraz o znanych osobistościach, takich jak książę Harry, Meghan, Sam Altman i Bill Gates.",
+   "whyItMatters": "Luka ujawniła dokumenty podróży milionów osób z kilku krajów.",
+   "location": "Globalny"
   }
  }
 }

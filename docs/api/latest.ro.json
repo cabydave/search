@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-11",
- "overview": "Evenimentele globale de astăzi includ schimbări politice semnificative, precum jurământul de funcție al unui nou prim-ministru în Israel și avansarea unei propuneri legislative privind finanțarea pe termen scurt în Senatul SUA. Evoluțiile internaționale includ, de asemenea, acordarea Premiului Nobel pentru Pace, un ciclon care afectează Maldivele și rapoarte privind posibile breșe de date care implică personalități publice.",
+ "date": "2026-12-12",
+ "overview": "Evenimentele globale de astăzi includ schimbări politice în Israel și Belgia, precum și evoluții diplomatice privind Ucraina. Incidente semnificative au implicat, de asemenea, o explozie în Serbia și o reclamație legată de securitatea cibernetică referitoare la datele internaționale din pașapoarte.",
  "events": {
-  "85656ec40606": {
-   "title": "Gadi Eisenkot a depus jurământul ca noul prim-ministru al Israelului",
-   "summary": "Gadi Eisenkot, un fost șef militar, a fost jurat ca noul prim-ministru al Israelului, înlocuindu-l pe Benjamin Netanyahu. Eisenkot a condus o coaliție care a inclus sprijin din partea partidelor arabe. El a făcut declarații privind vindecarea diviziunii naționale și restabilirea prestigiului internațional.",
-   "whyItMatters": "Conducerea lui Eisenkot marchează o schimbare față de guvernul anterior de extremă dreapta și implică o coaliție cu un sprijin divers.",
+  "c560ea3d4aae": {
+   "title": "Noul prim-ministru israelian, Gadi Eisenkot, se confruntă cu provocări în contextul schimbărilor politice",
+   "summary": "Gadi Eisenkot a devenit noul prim-ministru al Israelului. A fost invitat la Casa Albă de președintele SUA, Donald Trump. Eisenkot a întreprins măsuri pentru a limita violența din Cisiordania prin reintroducerea detenției administrative pentru coloniștii israelieni.",
+   "whyItMatters": "Capacitatea lui Eisenkot de a recâștiga sprijinul din străinătate depinde de demonstrarea progresului către pace în Cisiordania, Gaza și Iran.",
    "location": "Israel"
   },
-  "a19e96c1257e": {
-   "title": "O bombă plasată într-o mașină ucide patru persoane în centrul Kievului; Ucraina o învinovățește pe Rusia",
-   "summary": "Patru persoane, inclusiv oficiali militari de rang înalt, au fost ucise vineri într-un atentat cu bombă la mașină în centrul Kievului. Autoritățile ucrainene au declarat că Rusia se afla în spatele atacului, care a avut loc pe strada Velyka Zhytomyrska.",
-   "whyItMatters": "Autoritățile ucrainene investighează atacul ca fiind un act de terorism, iar acesta a ridicat întrebări cu privire la noile tactici folosite de Rusia.",
+  "fd0ed74d2569": {
+   "title": "Explozia de la o fabrică serbă de explozivi ucide cel puțin 11 persoane și rănește sute",
+   "summary": "Sâmbătă a avut loc o explozie masivă la o fabrică de explozivi din apropierea Belgradului, Serbia. Incidentul a provocat cel puțin 11 decese și peste 1.600 de răniți, unele rapoarte indicând peste 1.700 de răniți. Explozia a avariat case din apropiere și a determinat evacuări.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "0c6f466790d0": {
+   "title": "Trump și Putin anunță încetări ale focului în perioada sărbătorilor și un schimb de prizonieri în Ucraina",
+   "summary": "Președintele Donald Trump a anunțat că președintele Rusiei, Vladimir Putin, a fost de acord cu două încetări ale focului în timpul sărbătorilor în Ucraina și cu măsurile pentru schimbul a mii de prizonieri. Președintele Ucrainei, Volodimir Zelenski, a confirmat sprijinul pentru încetarea temporară a focului și pentru schimbul de prizonieri, în urma unor apeluri separate cu președintele Trump.",
+   "whyItMatters": "Zelenski a declarat că armistițiul oferă o oportunitate de a negocia o pace durabilă.",
    "location": "Ucraina"
   },
-  "f76b345ca205": {
-   "title": "Canada va înființa primul serviciu de spionaj străin",
-   "summary": "Prim-ministrul Mark Carney a anunțat că Canada își construiește prima serviciu de spionaj extern, despre care se spune că este echivalent cu MI6 din Regatul Unit. Această măsură face parte dintr-un plan de modernizare a capacităților de colectare a informațiilor.",
-   "whyItMatters": "Crearea agenției este legată de eforturile de a reduce dependența Canadei față de Statele Unite în contextul unor alianțe geopolitice tensionate.",
-   "location": "Canada"
+  "3e07d31a85ae": {
+   "title": "Prim-ministrul belgian Bart De Wever demisionează după blocajul bugetar",
+   "summary": "Prim-ministrul belgian Bart De Wever a demisionat sâmbătă, după ce guvernul său de coaliție format din cinci partide nu a reușit să ajungă la un acord privind bugetul. Palatul Regal a declarat că prim-ministrul a depus demisia guvernului său în urma eșuării negocierilor bugetare. Regele Philippe a acceptat demisia, ceea ce a dus la o criză politică în Belgia.",
+   "whyItMatters": "Belgia este menționată ca unul dintre cele mai îndatorate țări din Uniunea Europeană, alături de Franța și Italia.",
+   "location": "Belgia"
   },
-  "2359d05000f1": {
-   "title": "Maimuța Punch, faimoasă pe Internet, a murit la un grădinar zoologic din Japonia",
-   "summary": "Punch, un macac japonez în vârstă de un an, a murit vineri la un grădiniță zoologică din apropierea orașului Tokyo. Macacul a devenit cunoscut la nivel internațional datorită legăturii sale cu o jucărie de orangutan plușat, după ce a fost abandonat de mama sa. Reprezentanții grădiniței zoologice au declarat că suferea de o infecție parazitară.",
-   "whyItMatters": "Macacul devenise o senzație internațională pe rețelele sociale.",
+  "873546062557": {
+   "title": "Medici din Gaza salvează un bebeluș după ce un atac israelian îi ucide pe părinți",
+   "summary": "Medici de la un spital din sudul Gazei au efectuat o cezariană de urgență pentru a naște un copil, după ce mama și tatăl acestuia, care erau însărcinați, au fost uciși într-un atac aerian israelian. Se raportează că copilul se afla în stare critică, având fragmente de proiectil lângă inimă.",
+   "whyItMatters": "Incidentul a avut loc în primele două zile ale mandatului lui Gadi Eisenkot ca noul prim-ministru al Israelului.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
+   "title": "Maimuța Punch, faimoasă pe Internet, moare la un grădiniță zoologică din Japonia",
+   "summary": "Punch, un macac de 16 luni care a atras atenția internațională datorită legăturii sale cu o jucărie umplută, a murit la un grădină zoologică din Japonia. Reprezentanții grădinii zoologice au declarat că macacul suferea de o infecție parazitară. Fanii s-au adunat la grădina zoologică din apropierea Tokioului pentru a-i aduce un omagiu maimuței.",
+   "whyItMatters": "Maimuța a devenit faimoasă pe rețelele sociale după ce a fost abandonată de mama sa.",
    "location": "Japonia"
   },
-  "9aaaa91dbc0b": {
-   "title": "Marea Britanie investighează o breșă de date care a expus înregistrările de călătorie ale unor personalități publice",
-   "summary": "Marea Britanie investighează o posibilă breșă de date care implică deficiențe ale sistemului de imigrație în șase țări. Un cercetător în securitate cibernetică a pretins că a avut acces la documente de călătorie aparținând unor persoane precum Prințul Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron și Narendra Modi.",
-   "whyItMatters": "Violația a expus înregistrări legate de cetățeni britanici și de milioane de alți călători.",
-   "location": "Marea Britanie"
+  "a42f4ed8e14e": {
+   "title": "Separatiștul catalan Carles Puigdemont se întoarce în Spania după exil",
+   "summary": "Carles Puigdemont, un lider separatist catalan, s-a întors în Spania după aproape un deceniu de exil. A fugit în Belgia în 2017, în urma unei încercări eșuate de independență, iar de atunci i-a fost acordată amnistia. La întoarcerea sa, încearcă să relanseze efortul pentru independența catalană.",
+   "whyItMatters": "Întoarcerea sa survine într-un moment în care se conturează un guvern de dreapta la Madrid.",
+   "location": "Spania"
   },
-  "25fc01c9e236": {
-   "title": "Navi Pillay primește Premiul Nobel pentru Pace 2026 la Oslo",
-   "summary": "Jurista sud-africană Navi Pillay a primit Premiul Nobel pentru Pace 2026 la Primăria din Oslo. În discursul său de acceptare, a vorbit despre experiențele sale trăite în timpul apartheidului din Africa de Sud și a condamnat sancțiunile SUA împotriva Curții Penale Internaționale.",
-   "whyItMatters": "Decizia comitetului Nobel de a acorda premiul a stârnit reacții negative din partea președintelui Donald Trump și a guvernului israelian.",
-   "location": "Norvegia"
+  "0e86b3626573": {
+   "title": "Prim-ministrul indian Modi vizitează Canada pentru a finaliza acordul comercial",
+   "summary": "Prim-ministrul Indiei, Narendra Modi, a sosit vineri la Toronto pentru o vizită de două zile în Canada. Se așteaptă ca el să se întâlnească cu prim-ministrul Canadei, Mark Carney, pentru a finaliza un nou acord comercial. Această vizită marchează prima vizită oficială bilaterală a lui Modi în Canada din ultimii peste zece ani.",
+   "whyItMatters": "Vizita survine după ani de tensiuni diplomatice, iar Canada a descris India ca fiind un „partener de încredere” cu care intenționează să adâncească legăturile.",
+   "location": "Canada"
   },
-  "a8caa5df9f30": {
-   "title": "Ciclonul Kaani lovește Maldivele, declanșând declararea unei catastrofe și evacuări",
-   "summary": "Ciclonul Kaani a atins uscatul în Maldive, care a declarat stare de dezastre națională. Furtuna a adus ploaie persistentă, vânturi puternice și creșterea nivelului mării în arhipelag. Aproximativ 5.000 de locuitori au fost evacuați.",
-   "whyItMatters": "Ciclonul este menționat ca fiind primul care lovește Maldivele în aproape 150 de ani.",
-   "location": "Maldive"
-  },
-  "9c61ebfed00b": {
-   "title": "Senatul SUA avansează proiectul de lege privind finanțarea pe termen scurt pentru a evita închiderea guvernului",
-   "summary": "Senatul SUA a avansat un proiect de lege privind finanțarea pe termen scurt cu un vot de 85-14, pentru a preveni intrarea în funcțiune a mecanismului de oprire a activității guvernului la miezul nopții din 12 decembrie. Această măsură ar menține guvernul activ până pe 19 martie, deși negocierile pentru un acord de finanțare pe termen lung continuă.",
-   "whyItMatters": "Posibilitatea închiderii guvernului a decurs din divergențele dintre democrați și republicani privind cheltuielile legate de războiul președintelui Donald Trump cu Iranul.",
+  "71f95487e44e": {
+   "title": "Senatul SUA adoptă un proiect de lege privind finanțarea provizorie pentru a evita închiderea guvernului",
+   "summary": "Senatul SUA a adoptat o legislație privind finanțarea provizorie pentru a preveni o închidere a guvernului, chiar înainte de termenul limită de la miezul nopții. Proiectul de lege, care finanțează majoritatea agențiilor federale până pe 19 martie, a fost adoptat de Senat și trimis președintelui Donald Trump pentru semnare. Legislația a fost o măsură mai restrânsă adoptată de Camera Reprezentanților, după încercările de a elabora un pachet mai amplu.",
+   "whyItMatters": null,
    "location": "Statele Unite"
   },
-  "83a0bc8dab2a": {
-   "title": "Trump raportează că Putin este de acord cu încetările focului în perioada sărbătorilor în Ucraina",
-   "summary": "Președintele Donald Trump a declarat că președintele rus Vladimir Putin a fost de acord cu două încetări ale focului în perioada sărbătorilor în Ucraina, care să acopere Anul Nou și Crăciunul ortodox. Se relatează că acordul includea, de asemenea, dispoziții privind o schimbare de prizonieri de 3.404 persoane. Moscova a confirmat ulterior acordul.",
-   "whyItMatters": null,
-   "location": "Ucraina"
-  },
-  "17a34cb2eeef": {
-   "title": "Indonezia îl alege pe ministrul agriculturii ca nou vicepreședinte",
-   "summary": "Legislatorii indonezieni au ținut o sesiune specială pentru a alege un nou vicepreședinte, alegându-l pe ministrul Agriculturii, Amran Sulaiman, pentru a-l înlocui pe Gibran Rakabuming Raka. Această măsură survine pe fondul investigărilor autorităților asupra unei presupuse conspirații de subminare a administrației președintelui Prabowo.",
-   "whyItMatters": "Alegerile fac parte dintr-o reechilibrare mai amplă, în contextul în care Prabowo încearcă să consolideze puterea în mijlocul investigațiilor privind aliați de rang înalt.",
-   "location": "Indonezia"
+  "aacb09648bca": {
+   "title": "Cercetător în securitate cibernetică susține că are acces la milioane de pașapoarte la nivel global",
+   "summary": "Un cercetător în securitate cibernetică a afirmat că a avut acces la înregistrările de pașapoarte și vize din șase țări: Nigeria, Zambia, Fiji, Etiopia, Sri Lanka și Ghana. Datele expuse au inclus înregistrări ale liderilor mondiali, precum Emmanuel Macron și Narendra Modi, și ale unor personalități proeminente precum Prințul Harry, Meghan, Sam Altman și Bill Gates.",
+   "whyItMatters": "Violația a expus documentele de călătorie ale milioanelor de persoane din mai multe țări.",
+   "location": "Global"
   }
  }
 }

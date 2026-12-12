@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-11",
- "overview": "Verdenshendingar i dag omfattar betydelege politiske skifte, som innsetjinga av ein ny statsminister i Israel og framdrifta av eit lovforslag om kortvarig finansiering i USAs senat. Internasjonale utviklingstrekk omfattar òg tildelinga av Nobels fredspris, ein cyklon som rår over Maldivene, og rapportar om mogelege datalekkasjar som involverer offentlige personar.",
+ "date": "2026-12-12",
+ "overview": "Verdenshendingar i dag omfattar politiske skifte i Israel og Belgia, samt diplomatiske utviklingstrekk knytte til Ukraina. Betydelege hendingar omfatta òg ei eksplosjon i Serbia og eit påstand om cybersikkerheit knytt til internasjonale passdata.",
  "events": {
-  "85656ec40606": {
-   "title": "Gadi Eisenkot innviet som ny statsminister i Israel",
-   "summary": "Gadi Eisenkot, ein tidlegare militærsjef, vart innviet som Israels nye statsminister og tok over for Benjamin Netanyahu. Eisenkot leia ei koalisjon som omfatta støtte frå arabiske partier. Han har gitt uttalelser om å helbrede nasjonal splittelse og gjenopprette internasjonal anseelse.",
-   "whyItMatters": "Eisenkots leiarstil er eit skifte frå den tidlegare høgreextreme regjeringa og inneber ei koalisjon med variert støtte.",
+  "c560ea3d4aae": {
+   "title": "Den nye israelske statsministeren Gadi Eisenkot står overfor utfordringar midt i politiske endringar",
+   "summary": "Gadi Eisenkot har vorte Israels nye statsminister. Han er invitert til Det hvite hus av USA-president Donald Trump. Eisenkot har sett i verk tiltak for å dempe volda på Vestbredden ved å gjeninnføre administrativ frihetsberøving for israelske bosetjarar.",
+   "whyItMatters": "Eisenkots evne til å vinne tilbake støtte i utlandet avheng av at det blir vist framgang mot fred på Vestbredden, i Gaza og i Iran.",
    "location": "Israel"
   },
-  "a19e96c1257e": {
-   "title": "Bilbombe dreper fire personar i sentrale Kyiv; Ukraina skuldar Russland",
-   "summary": "Fire personar, inkludert høge militære embetsmenn, vart drepte i ein bilbombe i sentrum av Kyiv på fredag. Ukrainiske myndigheiter oppgav at Russland stod bak angrepet, som fann stad på Velyka Zhytomyrska-gata.",
-   "whyItMatters": "Angrepet blir undersøkt av dei ukrainske myndigheitene som eit terrorhandling, og har vekkja spørsmål om nye taktikkar som Russland nyttar.",
+  "fd0ed74d2569": {
+   "title": "Eksplosjon ved serbisk sprengstofffabrikk dreper minst 11, skader hundrevis",
+   "summary": "Ein enorm eksplosjon skjedde på ein sprengstofffabrikk nær Belgrad i Serbia på laurdag. Hendinga førte til minst 11 dødsfall og over 1 600 skadde, medan nokre rapportar tyder på at meir enn 1 700 vart skadde. Eksplosjonen skada nærliggjande bustader og tvinga fram evakueringar.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "0c6f466790d0": {
+   "title": "Trump og Putin kunngjer ferievapenvilar og utveksling av fanger i Ukraina",
+   "summary": "President Donald Trump kunngjorde at den russiske presidenten Vladimir Putin hadde gått med på to ferievapenvilar i Ukraina og ordningar for utveksling av tusenvis av fanger. Den ukrainske presidenten Volodymyr Zelensky bekrefta støtte til den midlertidige vapenvilaren og fangeutvekslingen etter separate samtalar med president Trump.",
+   "whyItMatters": "Zelensky sa at våpenhvilen gir ei høve til å forhandle fram ein varig fred.",
    "location": "Ukraina"
   },
-  "f76b345ca205": {
-   "title": "Canada skal opprette den første utanlandske spiontenesta",
-   "summary": "Statsminister Mark Carney kunngjorde at Canada bygger si første utanlandske spiontjeneste, som blir skildra som tilsvarende MI6 i Storbritannia. Trekket er ein del av ein plan om å modernisere evnene til etterretningsinnsamling.",
-   "whyItMatters": "Opprettinga av byrået er knytt til innsatsar for å redusere Kanadas avhengigheit av USA midt i anspente geopolitiske alliansar.",
-   "location": "Canada"
+  "3e07d31a85ae": {
+   "title": "Den belgiske statsministeren Bart De Wever går av etter budsjettblokkade",
+   "summary": "Den belgiske statsministeren Bart De Wever gav seg av laurdag etter at koalisjonsregjeringa hans med fem partier ikkje klarte å bli samde om eit budsjett. Det kongelege palasset opplyste at statsministeren la fram regjeringa si avgåing etter at budsjettforhandlingane brast saman. Kong Philippe godtok avgåinga, noko som førte til ein politisk krise i Belgia.",
+   "whyItMatters": "Belgia blir nemnt som eitt av dei mest gjeldsbelasta landa i Den europeiske unionen, saman med Frankrike og Italia.",
+   "location": "Belgia"
   },
-  "2359d05000f1": {
+  "873546062557": {
+   "title": "Leger i Gaza redder baby etter at israelsk angrep dreper foreldra",
+   "summary": "Lekarar ved eit sjukehus i sør-Gaza utførte ein nødkeisersnitt for å føde eit barn etter at den gravide mora og faren hans vart drepte i ein israelsk luftangrep. Barnet var ifølgje rapportar i kritisk tilstand med splinter nær hjartet.",
+   "whyItMatters": "Hendinga skjedde i løpet av dei første to dagane av Gadi Eisenkots periode som Israels nye statsminister.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
    "title": "Internettberømt Monkey Punch dør i ein japansk zoo",
-   "summary": "Punch, ein énårig japansk makak, døydde på fredag i eit dyrepark nær Tokyo. Makaken vart internasjonalt kjend for bandet sitt til ein stoffdukka orangutanleikepute etter å ha vorte forlatta av mora si. Tilsynsmyndigheitene i dyreparken oppgav at han led av ein parasittinfeksjon.",
-   "whyItMatters": "Makaken hadde vorte ein internasjonal sensasjon på sosiale medium.",
+   "summary": "Punch, ein 16 månader gammal makak som fekk internasjonal merksemd for bandet sitt til ein fylt lekepute, er død på eit dyrepark i Japan. Dyreparkansatte opplyste at makaken led av ein parasittinfeksjon. Fans samla seg ved dyreparken nær Tokyo for å vise respekt for apan.",
+   "whyItMatters": "Apen vart berømt på sosiale medium etter å ha vorte forlatta av mora si.",
    "location": "Japan"
   },
-  "9aaaa91dbc0b": {
-   "title": "Storbritannia granskar datalekkasje som avdekte reiserutinar til offentlige personar",
-   "summary": "Storbritannia granskar ein mogleg datalekkasje knytt til svakheiter i innvandringsystema i seks land. Ein forskar på cybersikkerheit hevda å ha tilgang til reisedokument som høyrer til personar som prins Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron og Narendra Modi.",
-   "whyItMatters": "Bruddet avdekte opplysningar knytte til britiske statsborgarar og millionar av andre reisande.",
-   "location": "Storbritannia"
+  "a42f4ed8e14e": {
+   "title": "Katalansk separatist Carles Puigdemont returnerer til Spania etter eksil",
+   "summary": "Carles Puigdemont, ein katalansk separatistleiar, har returnert til Spania etter nesten eit tiår i eksil. Han flykta til Belgia i 2017 etter eit mislykka forsøk på uavhengighet, og har sidan fått amnesti. Ved sin returnering søkjer han å gjenoppta presset for katalansk uavhengighet.",
+   "whyItMatters": "Tilbaketuren hans kjem samstundes som ei høgreregjering tek form i Madrid.",
+   "location": "Spania"
   },
-  "25fc01c9e236": {
-   "title": "Navi Pillay får Nobels fredspris 2026 i Oslo",
-   "summary": "Den sørafrikanske juristen Navi Pillay fekk Nobels fredspris 2026 på Oslo rådhus. I takketalen sin snakka ho om erfaringane sine med å leve gjennom apartheid i Sør-Afrika, og fordømde amerikanske sanksjonar mot Den internasjonale straffedomstolen.",
-   "whyItMatters": "Nobelkomiteens avgjerd om å tildele prisen møtte motreaksjon frå president Donald Trump og den israelske regjeringa.",
-   "location": "Norge"
+  "0e86b3626573": {
+   "title": "Den indiske statsministeren Modi besøker Canada for å ferdigstille handelsavtalen",
+   "summary": "Den indiske statsministeren Narendra Modi kom til Toronto på fredag for eit todagarsbesøk i Canada. Han ventast å møte den kanadiske statsministeren Mark Carney for å ferdigstille ein ny handelsavtale. Dette besøket markerer det første offisielle bilaterale besøket til Modi i Canada på meir enn ti år.",
+   "whyItMatters": "Besøket kjem etter år med diplomatisk spenning, og Canada har omtalt India som ein «påliteleg partner» som det ønskjer å forsterke bånda til.",
+   "location": "Canada"
   },
-  "a8caa5df9f30": {
-   "title": "Cyklonen Kaani treffer Maldivene og utløser erklæring om katastrofe og evakueringar",
-   "summary": "Cyklon Kaani nådde land i Maldivene, som har erklært nasjonal katastrofe. Stormen førte vedvarande regn, kraftig vind og stigande hav til arkipelaget. Omtrent 5 000 innbyggjarar vart evakuerte.",
-   "whyItMatters": "Cyklonen blir merka som den første som treffer Maldivene på nesten 150 år.",
-   "location": "Maldivene"
-  },
-  "9c61ebfed00b": {
-   "title": "USAs senat sender lovforslaget om korttidsfinansiering vidare for å unngå stenging av regjeringa",
-   "summary": "USAs senat vedtok eit korttidsfinansieringslovforslag med 85–14 røyster for å hindre at ein stenging av regjeringa startar midnatt den 12. desember. Denne tiltaka ville halde regjeringa oppe til 19. mars, sjølv om forhandlingane om ein langsiktig finansieringsavtale framleis pågår.",
-   "whyItMatters": "Moglegheita for ein stenging av regjeringa springe ut av uenigheter mellom demokratar og republikanar om utgifter knytte til president Donald Trumps krig mot Iran.",
+  "71f95487e44e": {
+   "title": "USAs senat vedtar mellombels finansieringslov for å unngå stenging av regjeringa",
+   "summary": "USAs senat vedtok mellombels finansieringslovgjeving for å hindre ein stenging av regjeringa rett før fristen midnatt. Lovforslaget, som finansierer dei fleste føderale etatar fram til 19. mars, vart vedteke i senatet og sendt til president Donald Trump for underskrift. Lovgjevinga var eit snevrare tiltak som vart vedteke i representantenes hus, etter forsøk på å setje saman eit breiare pakkeforslag.",
+   "whyItMatters": null,
    "location": "USA"
   },
-  "83a0bc8dab2a": {
-   "title": "Trump rapporterer at Putin går med på ferievapenvilar i Ukraina",
-   "summary": "President Donald Trump sa at den russiske presidenten Vladimir Putin hadde gått med på to ferievapenvilar i Ukraina, som dekte nyttår og ortodoks jul. Avtalen omfatta ifølge rapportar òg ordningar for ein utveksling av fanger på 3 404 personar. Moskva bekrefta seinare avtalen.",
-   "whyItMatters": null,
-   "location": "Ukraina"
-  },
-  "17a34cb2eeef": {
-   "title": "Indonesia velger landbruksminister som ny visepresident",
-   "summary": "Indonesiske lovgjevarar heldt ei spesiell sesjon for å velje ein ny visepresident og valde landbruksminister Amran Sulaiman til å erstatte Gibran Rakabuming Raka. Dette skjer medan styresmaktene etterforskar ein påstått sammensvergelse for å undergrave president Prabowos administrasjon.",
-   "whyItMatters": "Valget er ein del av ei breiare omfordeling, medan Prabowo søkjer å konsolidere makta i lys av etterforskingar mot høytståande allierte.",
-   "location": "Indonesia"
+  "aacb09648bca": {
+   "title": "Cybersikkerheitsforskar hevdar tilgang til millionar av pass verda over",
+   "summary": "Ein forskar på cybersikkerheit hevda å ha fått tilgang til pass- og visumopplysningar frå seks land: Nigeria, Zambia, Fiji, Etiopia, Sri Lanka og Ghana. Dei avslørte dataa omfatta opplysningar om verdensledere som Emmanuel Macron og Narendra Modi, samt profilerte personar som prins Harry, Meghan, Sam Altman og Bill Gates.",
+   "whyItMatters": "Bruddet avdekte reisedokument for millionar av personar i fleire land.",
+   "location": "Globalt"
   }
  }
 }

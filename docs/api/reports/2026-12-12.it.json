@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-12",
+ "overview": "Gli eventi globali di oggi includono cambiamenti politici in Israele e in Belgio, nonché sviluppi diplomatici riguardanti l'Ucraina. Incidenti significativi hanno coinvolto anche un'esplosione in Serbia e una denuncia sulla sicurezza informatica relativa ai dati dei passaporti internazionali.",
+ "events": {
+  "c560ea3d4aae": {
+   "title": "Il nuovo primo ministro israeliano Gadi Eisenkot affronta sfide in mezzo ai cambiamenti politici",
+   "summary": "Gadi Eisenkot è diventato il nuovo Primo Ministro di Israele. È stato invitato alla Casa Bianca dal presidente degli Stati Uniti Donald Trump. Eisenkot ha adottato misure per contenere la violenza nella Cisgiordania, ripristinando la detenzione amministrativa per gli insediamenti israeliani.",
+   "whyItMatters": "La capacità di Eisenkot di riconquistare il sostegno estero dipende dalla dimostrazione di progressi verso la pace nella Cisgiordania, a Gaza e in Iran.",
+   "location": "Israele"
+  },
+  "fd0ed74d2569": {
+   "title": "Esplosione in una fabbrica di esplosivi serba: almeno 11 morti, centinaia di feriti",
+   "summary": "Sabato si è verificata una potente esplosione in una fabbrica di esplosivi vicino a Belgrado, in Serbia. L'incidente ha causato almeno 11 morti e oltre 1.600 feriti, con alcune segnalazioni che indicano più di 1.700 feriti. L'esplosione ha danneggiato abitazioni vicine e ha imposto evacuazioni.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "0c6f466790d0": {
+   "title": "Trump e Putin annunciano cessate il fuoco festive e scambio di prigionieri in Ucraina",
+   "summary": "Il presidente Donald Trump ha annunciato che il presidente russo Vladimir Putin ha accettato due cessate il fuoco durante le festività in Ucraina e disposizioni per uno scambio di migliaia di prigionieri. Il presidente ucraino Volodymyr Zelensky ha confermato il sostegno al cessate il fuoco temporaneo e allo scambio di prigionieri, in seguito a colloqui separati con il presidente Trump.",
+   "whyItMatters": "Zelensky ha affermato che la tregua rappresenta un'opportunità per negoziare una pace duratura.",
+   "location": "Ucraina"
+  },
+  "3e07d31a85ae": {
+   "title": "Il primo ministro belga Bart De Wever si dimette dopo il blocco sul bilancio",
+   "summary": "Sabato il primo ministro belga Bart De Wever si è dimesso dopo che il suo governo di coalizione a cinque partiti non era riuscito a raggiungere un accordo sul bilancio. Il Palazzo Reale ha dichiarato che il primo ministro ha presentato le dimissioni del proprio governo in seguito allo stallo dei negoziati sul bilancio. Il re Filippo ha accettato le dimissioni, provocando una crisi politica in Belgio.",
+   "whyItMatters": "Il Belgio è considerato uno dei paesi più indebitati dell'Unione europea, insieme a Francia e Italia.",
+   "location": "Belgio"
+  },
+  "873546062557": {
+   "title": "Medici di Gaza salvano un neonato dopo che un attacco israeliano ha ucciso i genitori",
+   "summary": "I medici di un ospedale nel sud di Gaza hanno eseguito un taglio cesareo d'emergenza per far nascere un bambino, dopo che la madre e il padre incinti erano stati uccisi in un attacco aereo israeliano. Si riferisce che il bambino fosse in condizioni critiche, con schegge vicino al cuore.",
+   "whyItMatters": "L'incidente è avvenuto durante i primi due giorni del mandato di Gadi Eisenkot come nuovo primo ministro di Israele.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
+   "title": "Il famoso in rete Monkey Punch muore in un zoo giapponese",
+   "summary": "Punch, un macaco di 16 mesi che ha attirato l'attenzione internazionale per il suo legame con un peluche, è morto in uno zoo in Giappone. I funzionari dello zoo hanno dichiarato che il macaco soffriva di un'infezione parassitaria. I fan si sono radunati allo zoo vicino a Tokyo per rendere omaggio alla scimmia.",
+   "whyItMatters": "La scimmia è diventata famosa sui social media dopo essere stata abbandonata dalla madre.",
+   "location": "Giappone"
+  },
+  "a42f4ed8e14e": {
+   "title": "Il separatista catalano Carles Puigdemont torna in Spagna dopo l'esilio",
+   "summary": "Carles Puigdemont, un leader separatista catalano, è tornato in Spagna dopo quasi un decennio in esilio. È fuggito in Belgio nel 2017 in seguito a un tentativo fallito di indipendenza e da allora gli è stata concessa l'amnistia. Al suo ritorno, cerca di ravvivare la spinta per l'indipendenza catalana.",
+   "whyItMatters": "Il suo ritorno avviene mentre a Madrid si sta formando un governo di destra.",
+   "location": "Spagna"
+  },
+  "0e86b3626573": {
+   "title": "Il primo ministro indiano Modi visita il Canada per definire l'accordo commerciale",
+   "summary": "Il primo ministro indiano Narendra Modi è arrivato a Toronto venerdì per una visita di due giorni in Canada. Si prevede che incontri il primo ministro canadese Mark Carney per definire un nuovo accordo commerciale. Questa visita segna la prima visita bilaterale ufficiale di Modi in Canada da oltre un decennio.",
+   "whyItMatters": "La visita arriva dopo anni di tensioni diplomatiche, e il Canada ha definito l'India un \"partner affidabile\" con cui intende approfondire i legami.",
+   "location": "Canada"
+  },
+  "71f95487e44e": {
+   "title": "Il Senato degli Stati Uniti approva il disegno di legge sul finanziamento provvisorio per evitare la chiusura del governo",
+   "summary": "Il Senato degli Stati Uniti ha approvato una legge di finanziamento provvisorio per evitare la chiusura del governo poco prima della scadenza di mezzanotte. Il disegno di legge, che finanzia la maggior parte delle agenzie federali fino al 19 marzo, è stato approvato dal Senato e inviato al presidente Donald Trump per la firma. La normativa era una misura più ristretta approvata dalla Camera dopo i tentativi di elaborare un pacchetto più ampio.",
+   "whyItMatters": null,
+   "location": "Stati Uniti"
+  },
+  "aacb09648bca": {
+   "title": "Ricercatore di cybersicurezza rivendica l'accesso a milioni di passaporti in tutto il mondo",
+   "summary": "Un ricercatore di cybersecurity ha affermato di aver avuto accesso ai registri passaporti e visti di sei paesi: Nigeria, Zambia, Fiji, Etiopia, Sri Lanka e Ghana. I dati divulgati includevano registrazioni di leader mondiali, come Emmanuel Macron e Narendra Modi, e personalità di spicco come il principe Harry, Meghan, Sam Altman e Bill Gates.",
+   "whyItMatters": "La violazione ha esposto i documenti di viaggio di milioni di persone in diverse nazioni.",
+   "location": "Globale"
+  }
+ }
+}

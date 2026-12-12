@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-11",
- "overview": "Peristiwa global hari ini mencakup pergeseran politik yang signifikan, seperti pelantikan Perdana Menteri baru di Israel dan kemajuan rancangan undang-undang pendanaan jangka pendek di Senat AS. Perkembangan internasional juga mencakup pemberian Hadiah Nobel Perdamaian, siklon yang menghantam Maladewa, serta laporan terkait potensi pelanggaran data yang melibatkan tokoh publik.",
+ "date": "2026-12-12",
+ "overview": "Peristiwa global hari ini mencakup perubahan politik di Israel dan Belgia, serta perkembangan diplomatik terkait Ukraina. Insiden penting lainnya juga melibatkan ledakan di Serbia dan klaim keamanan siber terkait data paspor internasional.",
  "events": {
-  "85656ec40606": {
-   "title": "Gadi Eisenkot dilantik sebagai Perdana Menteri baru Israel",
-   "summary": "Gadi Eisenkot, mantan kepala militer, dilantik sebagai perdana menteri baru Israel, menggantikan Benjamin Netanyahu. Eisenkot memimpin koalisi yang mendapat dukungan dari partai-partai Arab. Ia telah menyampaikan pernyataan terkait penyembuhan perpecahan nasional dan pemulihan posisi internasional.",
-   "whyItMatters": "Kepemimpinan Eisenkot menandai perubahan dari pemerintah sayap kanan ekstrem sebelumnya dan melibatkan koalisi dengan beragam dukungan.",
+  "c560ea3d4aae": {
+   "title": "Perdana Menteri Israel Baru Gadi Eisenkot Menghadapi Tantangan di Tengah Perubahan Politik",
+   "summary": "Gadi Eisenkot telah menjadi Perdana Menteri baru Israel. Ia telah diundang ke Gedung Putih oleh Presiden AS Donald Trump. Eisenkot telah mengambil langkah-langkah untuk menekan kekerasan di Tepi Barat dengan menghidupkan kembali penahanan administratif bagi pemukim Israel.",
+   "whyItMatters": "Kemampuan Eisenkot untuk merebut kembali dukungan dari luar negeri bergantung pada penunjukan kemajuan menuju perdamaian di Tepi Barat, Gaza, dan Iran.",
    "location": "Israel"
   },
-  "a19e96c1257e": {
-   "title": "Bom Mobil Menewaskan Empat Orang di Pusat Kyiv; Ukraina Menyalahkan Rusia",
-   "summary": "Empat orang, termasuk pejabat tinggi militer, tewas dalam serangan bom mobil di pusat Kyiv pada Jumat. Otoritas Ukraina menyatakan bahwa Rusia berada di balik serangan tersebut, yang terjadi di Jalan Velyka Zhytomyrska.",
-   "whyItMatters": "Serangan tersebut sedang diselidiki oleh otoritas Ukraina sebagai tindakan terorisme dan telah memunculkan pertanyaan mengenai taktik baru yang digunakan Rusia.",
+  "fd0ed74d2569": {
+   "title": "Ledakan di pabrik bahan peledak Serbia menewaskan sedikitnya 11 orang, melukai ratusan",
+   "summary": "Ledakan besar terjadi di sebuah pabrik bahan peledak dekat Belgrade, Serbia, pada hari Sabtu. Insiden tersebut menyebabkan setidaknya 11 orang tewas dan lebih dari 1.600 orang terluka, dengan beberapa laporan menunjukkan lebih dari 1.700 orang terluka. Ledakan itu merusak rumah-rumah di sekitar dan memaksa evakuasi.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "0c6f466790d0": {
+   "title": "Trump dan Putin Umumkan Gencatan Senjata Saat Libur dan Pertukaran Tawanan di Ukraina",
+   "summary": "Presiden Donald Trump mengumumkan bahwa Presiden Rusia Vladimir Putin menyetujui gencatan senjata selama hari libur di Ukraina sebanyak dua kali serta pengaturan pertukaran ribuan tawanan. Presiden Ukraina Volodymyr Zelensky mengonfirmasi dukungan terhadap gencatan senjata sementara dan pertukaran tawanan setelah melakukan pembicaraan terpisah dengan Presiden Trump.",
+   "whyItMatters": "Zelensky menyatakan gencatan senjata merupakan peluang untuk bernegosiasi perdamaian yang berkelanjutan.",
    "location": "Ukraina"
   },
-  "f76b345ca205": {
-   "title": "Kanada Akan Mendirikan Layanan Mata-Mata Asing Pertama",
-   "summary": "Perdana Menteri Mark Carney mengumumkan bahwa Kanada sedang membangun dinas mata-mata luar negeri pertamanya, yang disebut setara dengan MI6 Inggris. Langkah ini merupakan bagian dari rencana untuk memodernisasi kemampuan pengumpulan intelijen.",
-   "whyItMatters": "Pembentukan badan tersebut terkait dengan upaya mengurangi ketergantungan Kanada pada Amerika Serikat di tengah aliansi geopolitik yang tegang.",
-   "location": "Kanada"
+  "3e07d31a85ae": {
+   "title": "Perdana Menteri Belgia Bart De Wever Mengundurkan Diri Setelah Kemacetan Anggaran",
+   "summary": "Perdana Menteri Belgia Bart De Wever mengundurkan diri pada hari Sabtu setelah pemerintahan koalisi lima partainya gagal mencapai kesepakatan mengenai anggaran. Istana Kerajaan menyatakan bahwa perdana menteri menyerahkan pengunduran diri pemerintahannya menyusul gagalnya negosiasi anggaran. Raja Philippe menerima pengunduran diri tersebut, sehingga memicu krisis politik di Belgia.",
+   "whyItMatters": "Belgia tercatat sebagai salah satu negara dengan utang tertinggi di Uni Eropa, sejajar dengan Prancis dan Italia.",
+   "location": "Belgia"
   },
-  "2359d05000f1": {
+  "873546062557": {
+   "title": "Dokter Gaza Selamatkan Bayi Setelah Serangan Israel Membunuh Orang Tuanya",
+   "summary": "Para dokter di sebuah rumah sakit di Gaza selatan melakukan operasi sesar darurat untuk melahirkan seorang bayi setelah ibu dan ayahnya yang sedang hamil tewas dalam serangan udara Israel. Dilaporkan bahwa bayi tersebut berada dalam kondisi kritis dengan serpihan peluru dekat jantungnya.",
+   "whyItMatters": "Insiden tersebut terjadi pada dua hari pertama masa jabatan Gadi Eisenkot sebagai perdana menteri baru Israel.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
    "title": "Monkey Punch yang Terkenal di Internet Meninggal di Kebun Binatang Jepang",
-   "summary": "Punch, seekor makaka Jepang berusia satu tahun, meninggal pada hari Jumat di sebuah kebun binatang dekat Tokyo. Makaka tersebut menjadi terkenal di tingkat internasional karena ikatannya dengan mainan orangutan berbentuk boneka setelah ditinggalkan oleh induknya. Pihak kebun binatang menyatakan bahwa ia menderita infeksi parasit.",
-   "whyItMatters": "Makaka itu telah menjadi sensasi internasional di media sosial.",
+   "summary": "Punch, seekor monyet makak berusia 16 bulan yang mendapat perhatian internasional karena ikatannya dengan mainan boneka, telah meninggal di sebuah kebun binatang di Jepang. Pihak kebun binatang menyatakan bahwa monyet makak tersebut menderita infeksi parasit. Para penggemar berkumpul di kebun binatang dekat Tokyo untuk memberikan penghormatan kepada monyet itu.",
+   "whyItMatters": "Monyet itu menjadi terkenal di media sosial setelah ditinggalkan oleh induknya.",
    "location": "Jepang"
   },
-  "9aaaa91dbc0b": {
-   "title": "Inggris Selidiki Pelanggaran Data yang Mengungkap Rekam Perjalanan Tokoh Publik",
-   "summary": "Inggris sedang menyelidiki kemungkinan pelanggaran data yang melibatkan celah dalam sistem imigrasi di enam negara. Seorang peneliti keamanan siber mengklaim telah mendapatkan akses ke dokumen perjalanan milik individu seperti Pangeran Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron, dan Narendra Modi.",
-   "whyItMatters": "Pelanggaran keamanan tersebut mengungkap catatan yang terkait dengan warga negara Inggris dan jutaan pelancong lainnya.",
-   "location": "Inggris"
+  "a42f4ed8e14e": {
+   "title": "Separatis Katalan Carles Puigdemont Kembali ke Spanyol Setelah Pengasingan",
+   "summary": "Carles Puigdemont, seorang pemimpin separatis Katalan, telah kembali ke Spanyol setelah hampir satu dekade dalam pengasingan. Ia melarikan diri ke Belgia pada 2017 menyusul upaya kemerdekaan yang gagal dan sejak itu telah diberikan amnesti. Setelah kembali, ia berupaya menghidupkan kembali dorongan menuju kemerdekaan Katalan.",
+   "whyItMatters": "Kembalinya ia terjadi saat pemerintahan sayap kanan mulai terbentuk di Madrid.",
+   "location": "Spanyol"
   },
-  "25fc01c9e236": {
-   "title": "Navi Pillay Menerima Hadiah Nobel Perdamaian 2026 di Oslo",
-   "summary": "Ahli hukum Afrika Selatan Navi Pillay menerima Hadiah Nobel Perdamaian 2026 di Balai Kota Oslo. Dalam pidato penerimaannya, ia berbicara tentang pengalaman hidupnya selama masa apartheid di Afrika Selatan dan mengutuk sanksi Amerika Serikat terhadap Pengadilan Pidana Internasional.",
-   "whyItMatters": "Keputusan komite Nobel untuk menganugerahkan hadiah tersebut menuai reaksi negatif dari Presiden Donald Trump dan pemerintah Israel.",
-   "location": "Norwegia"
+  "0e86b3626573": {
+   "title": "Perdana Menteri India Modi Kunjungi Kanada untuk Menyelesaikan Kesepakatan Perdagangan",
+   "summary": "Perdana Menteri India Narendra Modi tiba di Toronto pada hari Jumat untuk kunjungan dua hari ke Kanada. Ia diperkirakan akan bertemu dengan Perdana Menteri Kanada Mark Carney untuk menyelesaikan kesepakatan perdagangan baru. Kunjungan ini menandai kunjungan bilateral resmi pertama Modi ke Kanada dalam lebih dari satu dekade.",
+   "whyItMatters": "Kunjungan ini terjadi setelah bertahun-tahun ketegangan diplomatik, dan Kanada menyebut India sebagai \"mitra yang dapat dipercaya\" yang ingin ia perdalam hubungannya.",
+   "location": "Kanada"
   },
-  "a8caa5df9f30": {
-   "title": "Siklon Kaani menghantam Maladewa, memicu deklarasi bencana dan evakuasi",
-   "summary": "Siklon Kaani mendarat di Maladewa, yang telah menyatakan keadaan bencana nasional. Badai tersebut membawa hujan terus-menerus, angin kencang, dan pasang laut yang meningkat ke kepulauan tersebut. Sekitar 5.000 penduduk dievakuasi.",
-   "whyItMatters": "Siklon ini tercatat sebagai siklon pertama yang menghantam Maladewa dalam hampir 150 tahun.",
-   "location": "Maladewa"
-  },
-  "9c61ebfed00b": {
-   "title": "Senat AS Mendorong RUU Pendanaan Jangka Pendek untuk Menghindari Pemadaman Pemerintah",
-   "summary": "Senat AS mengesahkan rancangan undang-undang pendanaan jangka pendek dengan hasil pemungutan suara 85-14 untuk mencegah pemerintah ditutup mulai tengah malam tanggal 12 Desember. Langkah ini akan menjaga pemerintah tetap beroperasi hingga 19 Maret, meskipun negosiasi mengenai kesepakatan pendanaan jangka panjang masih berlangsung.",
-   "whyItMatters": "Kemungkinan penutupan pemerintah berasal dari perpecahan antara Partai Demokrat dan Partai Republik terkait pengeluaran yang terkait dengan perang Presiden Donald Trump melawan Iran.",
+  "71f95487e44e": {
+   "title": "Senat AS Mengesahkan Rancangan Undang-Undang Pendanaan Sementara untuk Mencegah Pemadaman Pemerintahan",
+   "summary": "Senat AS mengesahkan rancangan undang-undang pendanaan sementara untuk mencegah penutupan pemerintah tepat sebelum tenggat tengah malam. Rancangan undang-undang yang membiayai sebagian besar lembaga federal hingga 19 Maret itu disahkan oleh Senat dan dikirim kepada Presiden Donald Trump untuk ditandatangani. Rancangan undang-undang tersebut merupakan langkah yang lebih sempit setelah disahkan oleh Dewan Perwakilan Rakyat, menyusul upaya menyusun paket yang lebih luas.",
+   "whyItMatters": null,
    "location": "Amerika Serikat"
   },
-  "83a0bc8dab2a": {
-   "title": "Trump Melaporkan Putin Setuju Gencatan Senjata Saat Liburan di Ukraina",
-   "summary": "Presiden Donald Trump menyatakan bahwa Presiden Rusia Vladimir Putin menyetujui dua gencatan senjata saat hari libur di Ukraina, mencakup Tahun Baru dan Natal Ortodoks. Kesepakatan tersebut juga dilaporkan mencakup pengaturan pertukaran tawanan sebanyak 3.404 orang. Moskow kemudian mengonfirmasi kesepakatan tersebut.",
-   "whyItMatters": null,
-   "location": "Ukraina"
-  },
-  "17a34cb2eeef": {
-   "title": "Indonesia Memilih Menteri Pertanian sebagai Wakil Presiden Baru",
-   "summary": "Para pembuat undang-undang Indonesia menggelar sidang khusus untuk memilih wakil presiden baru, dengan memilih Menteri Pertanian Amran Sulaiman untuk menggantikan Gibran Rakabuming Raka. Langkah ini terjadi saat otoritas menyelidiki dugaan konspirasi untuk melemahkan pemerintahan Presiden Prabowo.",
-   "whyItMatters": "Pemilu merupakan bagian dari penataan ulang yang lebih luas ketika Prabowo berupaya memperkuat kekuasaannya di tengah penyelidikan terhadap sekutu-sekutu senior.",
-   "location": "Indonesia"
+  "aacb09648bca": {
+   "title": "Peneliti Keamanan Siber Klaim Memiliki Akses ke Jutaan Paspor di Seluruh Dunia",
+   "summary": "Seorang peneliti keamanan siber mengklaim telah mengakses catatan paspor dan visa dari enam negara: Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, dan Ghana. Data yang bocor mencakup catatan para pemimpin dunia, seperti Emmanuel Macron dan Narendra Modi, serta tokoh-tokoh terkenal seperti Pangeran Harry, Meghan, Sam Altman, dan Bill Gates.",
+   "whyItMatters": "Pelanggaran keamanan tersebut mengungkap dokumen perjalanan jutaan orang dari berbagai negara.",
+   "location": "Global"
   }
  }
 }

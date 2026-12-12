@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-12",
+ "overview": "Mezi dnešní globální události patří politické posuny v Izraeli a Belgii a diplomatický vývoj týkající se Ukrajiny. Významné incidenty zahrnovaly také výbuch v Srbsku a tvrzení o kybernetické bezpečnosti týkající se mezinárodních údajů z pasů.",
+ "events": {
+  "c560ea3d4aae": {
+   "title": "Nový izraelský premiér Gadi Eisenkot čelí výzvám uprostřed politických změn",
+   "summary": "Gadi Eisenkot se stal novým premiérem Izraele. Americký prezident Donald Trump ho pozval do Bílého domu. Eisenkot podnikl kroky k omezení násilí na Západním břehu tím, že obnovil správní zadržování izraelských osadníků.",
+   "whyItMatters": "Schopnost Eisenkota znovu získat podporu v zahraničí závisí na tom, zda se projeví pokrok směrem k míru na Západním břehu, v Gaze a v Íránu.",
+   "location": "Izrael"
+  },
+  "fd0ed74d2569": {
+   "title": "Výbuch v srbské továrně na výbušniny si vyžádal nejméně 11 mrtvých a stovky zraněných",
+   "summary": "V sobotu došlo k masivní explozi v továrně na výbušniny poblíž Bělehradu v Srbsku. Incident si vyžádal nejméně 11 obětí na životech a více než 1 600 zraněných, přičemž některé zprávy uvádějí více než 1 700 zraněných. Výbuch poškodil blízké domy a vynutil evakuace.",
+   "whyItMatters": null,
+   "location": "Srbsko"
+  },
+  "0c6f466790d0": {
+   "title": "Trump a Putin oznámili sváteční příměří a výměnu vězňů na Ukrajině",
+   "summary": "Prezident Donald Trump oznámil, že ruský prezident Vladimir Putin souhlasil se dvěma svátečními příměřími na Ukrajině a s opatřeními k výměně tisíců vězňů. Ukrajinský prezident Volodymyr Zelenskyj potvrdil podporu dočasného příměří a výměny vězňů po samostatných rozhovorech s prezidentem Trumpem.",
+   "whyItMatters": "Zelenskyj uvedl, že příměří představuje příležitost vyjednat trvalý mír.",
+   "location": "Ukrajina"
+  },
+  "3e07d31a85ae": {
+   "title": "Belgický premiér Bart De Wever rezignuje po patové situaci kolem rozpočtu",
+   "summary": "Belgický premiér Bart De Wever v sobotu rezignoval poté, co se jeho koaliční vláda pěti stran nedokázala dohodnout na rozpočtu. Královský palác uvedl, že premiér podal demisi své vlády po zhroucení rozpočtových jednání. Král Filip demisi přijal, což vedlo k politické krizi v Belgii.",
+   "whyItMatters": "Belgie je označována za jednu z nejvíce zadlužených zemí Evropské unie, spolu s Francií a Itálií.",
+   "location": "Belgie"
+  },
+  "873546062557": {
+   "title": "Lékaři v Gaze zachránili dítě poté, co izraelský úder zabil rodiče",
+   "summary": "Lékaři v jedné nemocnici na jihu Gazy provedli nouzový císařský řez, aby porodili dítě poté, co byla jeho těhotná matka a otec zabiti při izraelském leteckém útoku. Podle zpráv bylo dítě v kritickém stavu s střepinami poblíž srdce.",
+   "whyItMatters": "K incidentu došlo během prvních dvou dnů funkčního období Gadiho Eisenkota jako nového izraelského premiéra.",
+   "location": "Gaza"
+  },
+  "a42f4ed8e14e": {
+   "title": "Katalánský separatista Carles Puigdemont se po exilu vrací do Španělska",
+   "summary": "Carles Puigdemont, katalánský separatistický vůdce, se po téměř deseti letech v exilu vrátil do Španělska. V roce 2017 uprchl do Belgie po neúspěšném pokusu o nezávislost a od té doby mu byla udělena amnestie. Po svém návratu se snaží obnovit úsilí o katalánskou nezávislost.",
+   "whyItMatters": "Jeho návrat přichází v době, kdy se v Madridu formuje pravicová vláda.",
+   "location": "Španělsko"
+  },
+  "0e86b3626573": {
+   "title": "Indický premiér Módí navštíví Kanadu, aby dokončil obchodní dohodu",
+   "summary": "Indický premiér Narendra Modi přicestoval v pátek do Toronta na dvoudenní návštěvu Kanady. Očekává se, že se setká s kanadským premiérem Markem Carnym, aby dokončil novou obchodní dohodu. Tato návštěva představuje první oficiální dvoustrannou návštěvu Modiho v Kanadě za více než deset let.",
+   "whyItMatters": "Návštěva přichází po letech diplomatického napětí a Kanada označila Indii za „důvěryhodného partnera“, s nímž usiluje o prohloubení vztahů.",
+   "location": "Kanada"
+  },
+  "71f95487e44e": {
+   "title": "Senát USA schválil dočasný zákon o financování, aby zabránil uzavření vlády",
+   "summary": "Americký Senát schválil dočasnou legislativu o financování, aby zabránil uzavření vlády těsně před termínem o půlnoci. Návrh zákona, který financuje většinu federálních agentur do 19. března, schválil Senát a poslal ho prezidentovi Donaldu Trumpovi k podpisu. Tato legislativa byla užším opatřením schváleným Sněmovnou reprezentantů po pokusech sestavit širší balíček.",
+   "whyItMatters": null,
+   "location": "Spojené státy"
+  },
+  "aacb09648bca": {
+   "title": "Výzkumník v oblasti kybernetické bezpečnosti tvrdí, že má přístup k milionům pasů po celém světě",
+   "summary": "Výzkumník v oblasti kybernetické bezpečnosti tvrdil, že získal přístup k záznamům o pasech a vízech ze šesti zemí: Nigérie, Zambie, Fidži, Etiopie, Srí Lanky a Ghany. Mezi zveřejněnými údaji byly záznamy světových vůdců, jako jsou Emmanuel Macron a Narendra Modi, a významných osobností, jako je princ Harry, Meghan, Sam Altman a Bill Gates.",
+   "whyItMatters": "Tato narušení bezpečnosti odhalila cestovní doklady milionů osob v několika zemích.",
+   "location": "Globální"
+  }
+ }
+}

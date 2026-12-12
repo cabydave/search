@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-11",
- "overview": "Gli eventi globali di oggi includono significativi cambiamenti politici, come l'insediamento di un nuovo Primo Ministro in Israele e l'avanzamento di un disegno di legge sul finanziamento a breve termine al Senato degli Stati Uniti. Gli sviluppi internazionali includono anche l'assegnazione del Premio Nobel per la Pace, un ciclone che colpisce le Maldive e resoconti riguardanti potenziali violazioni dei dati che coinvolgono personalità pubbliche.",
+ "date": "2026-12-12",
+ "overview": "Gli eventi globali di oggi includono cambiamenti politici in Israele e in Belgio, nonché sviluppi diplomatici riguardanti l'Ucraina. Incidenti significativi hanno coinvolto anche un'esplosione in Serbia e una denuncia sulla sicurezza informatica relativa ai dati dei passaporti internazionali.",
  "events": {
-  "85656ec40606": {
-   "title": "Gadi Eisenkot giura come nuovo Primo Ministro di Israele",
-   "summary": "Gadi Eisenkot, ex capo militare, è stato insediato come nuovo primo ministro di Israele, in sostituzione di Benjamin Netanyahu. Eisenkot ha guidato una coalizione che includeva il sostegno di partiti arabi. Ha rilasciato dichiarazioni riguardanti la guarigione delle divisioni nazionali e il ripristino del prestigio internazionale.",
-   "whyItMatters": "La guida di Eisenkot segna un cambiamento rispetto al precedente governo di estrema destra e prevede una coalizione con un sostegno eterogeneo.",
+  "c560ea3d4aae": {
+   "title": "Il nuovo primo ministro israeliano Gadi Eisenkot affronta sfide in mezzo ai cambiamenti politici",
+   "summary": "Gadi Eisenkot è diventato il nuovo Primo Ministro di Israele. È stato invitato alla Casa Bianca dal presidente degli Stati Uniti Donald Trump. Eisenkot ha adottato misure per contenere la violenza nella Cisgiordania, ripristinando la detenzione amministrativa per gli insediamenti israeliani.",
+   "whyItMatters": "La capacità di Eisenkot di riconquistare il sostegno estero dipende dalla dimostrazione di progressi verso la pace nella Cisgiordania, a Gaza e in Iran.",
    "location": "Israele"
   },
-  "a19e96c1257e": {
-   "title": "Bomba su auto uccide quattro persone a Kiev centrale; l'Ucraina incolpa la Russia",
-   "summary": "Venerdì quattro persone, tra cui alti funzionari dell'esercito, sono state uccise in un attentato con autobomba nel centro di Kiev. Le autorità ucraine hanno affermato che dietro l'attacco c'era la Russia; l'episodio è avvenuto in via Velyka Zhytomyrska.",
-   "whyItMatters": "Le autorità ucraine stanno indagando sull'attacco come atto di terrorismo, e ciò ha sollevato interrogativi sulle nuove tattiche utilizzate dalla Russia.",
+  "fd0ed74d2569": {
+   "title": "Esplosione in una fabbrica di esplosivi serba: almeno 11 morti, centinaia di feriti",
+   "summary": "Sabato si è verificata una potente esplosione in una fabbrica di esplosivi vicino a Belgrado, in Serbia. L'incidente ha causato almeno 11 morti e oltre 1.600 feriti, con alcune segnalazioni che indicano più di 1.700 feriti. L'esplosione ha danneggiato abitazioni vicine e ha imposto evacuazioni.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "0c6f466790d0": {
+   "title": "Trump e Putin annunciano cessate il fuoco festive e scambio di prigionieri in Ucraina",
+   "summary": "Il presidente Donald Trump ha annunciato che il presidente russo Vladimir Putin ha accettato due cessate il fuoco durante le festività in Ucraina e disposizioni per uno scambio di migliaia di prigionieri. Il presidente ucraino Volodymyr Zelensky ha confermato il sostegno al cessate il fuoco temporaneo e allo scambio di prigionieri, in seguito a colloqui separati con il presidente Trump.",
+   "whyItMatters": "Zelensky ha affermato che la tregua rappresenta un'opportunità per negoziare una pace duratura.",
    "location": "Ucraina"
   },
-  "f76b345ca205": {
-   "title": "Il Canada istituirà il primo servizio di spionaggio estero",
-   "summary": "Il primo ministro Mark Carney ha annunciato che il Canada sta creando il proprio primo servizio di spionaggio estero, descritto come equivalente al MI6 del Regno Unito. La mossa rientra in un piano per modernizzare le capacità di raccolta delle informazioni.",
-   "whyItMatters": "La creazione dell'agenzia è legata agli sforzi per ridurre la dipendenza del Canada dagli Stati Uniti in un contesto di alleanze geopolitiche tese.",
-   "location": "Canada"
+  "3e07d31a85ae": {
+   "title": "Il primo ministro belga Bart De Wever si dimette dopo il blocco sul bilancio",
+   "summary": "Sabato il primo ministro belga Bart De Wever si è dimesso dopo che il suo governo di coalizione a cinque partiti non era riuscito a raggiungere un accordo sul bilancio. Il Palazzo Reale ha dichiarato che il primo ministro ha presentato le dimissioni del proprio governo in seguito allo stallo dei negoziati sul bilancio. Il re Filippo ha accettato le dimissioni, provocando una crisi politica in Belgio.",
+   "whyItMatters": "Il Belgio è considerato uno dei paesi più indebitati dell'Unione europea, insieme a Francia e Italia.",
+   "location": "Belgio"
   },
-  "2359d05000f1": {
+  "873546062557": {
+   "title": "Medici di Gaza salvano un neonato dopo che un attacco israeliano ha ucciso i genitori",
+   "summary": "I medici di un ospedale nel sud di Gaza hanno eseguito un taglio cesareo d'emergenza per far nascere un bambino, dopo che la madre e il padre incinti erano stati uccisi in un attacco aereo israeliano. Si riferisce che il bambino fosse in condizioni critiche, con schegge vicino al cuore.",
+   "whyItMatters": "L'incidente è avvenuto durante i primi due giorni del mandato di Gadi Eisenkot come nuovo primo ministro di Israele.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
    "title": "Il famoso in rete Monkey Punch muore in un zoo giapponese",
-   "summary": "Punch, un macaco giapponese di un anno, è morto venerdì in uno zoo vicino a Tokyo. Il macaco è diventato noto a livello internazionale per il legame con un giocattolo di orangotango di peluche dopo essere stato abbandonato dalla madre. I responsabili dello zoo hanno dichiarato che soffriva di un'infezione parassitaria.",
-   "whyItMatters": "Il macaco era diventato una sensazione internazionale sui social media.",
+   "summary": "Punch, un macaco di 16 mesi che ha attirato l'attenzione internazionale per il suo legame con un peluche, è morto in uno zoo in Giappone. I funzionari dello zoo hanno dichiarato che il macaco soffriva di un'infezione parassitaria. I fan si sono radunati allo zoo vicino a Tokyo per rendere omaggio alla scimmia.",
+   "whyItMatters": "La scimmia è diventata famosa sui social media dopo essere stata abbandonata dalla madre.",
    "location": "Giappone"
   },
-  "9aaaa91dbc0b": {
-   "title": "Il Regno Unito indaga su una violazione dei dati che ha reso noti i registri di viaggio di personalità pubbliche",
-   "summary": "Il Regno Unito sta indagando su una possibile violazione dei dati che coinvolge difetti nel sistema di immigrazione in sei paesi. Un ricercatore di cybersecurity ha affermato di aver ottenuto accesso a documenti di viaggio appartenenti a persone come il principe Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron e Narendra Modi.",
-   "whyItMatters": "La violazione ha messo a nudo registri collegati a cittadini britannici e a milioni di altri viaggiatori.",
-   "location": "Regno Unito"
+  "a42f4ed8e14e": {
+   "title": "Il separatista catalano Carles Puigdemont torna in Spagna dopo l'esilio",
+   "summary": "Carles Puigdemont, un leader separatista catalano, è tornato in Spagna dopo quasi un decennio in esilio. È fuggito in Belgio nel 2017 in seguito a un tentativo fallito di indipendenza e da allora gli è stata concessa l'amnistia. Al suo ritorno, cerca di ravvivare la spinta per l'indipendenza catalana.",
+   "whyItMatters": "Il suo ritorno avviene mentre a Madrid si sta formando un governo di destra.",
+   "location": "Spagna"
   },
-  "25fc01c9e236": {
-   "title": "Navi Pillay riceve il Premio Nobel per la Pace 2026 a Oslo",
-   "summary": "La giurista sudafricana Navi Pillay ha ricevuto il Premio Nobel per la Pace 2026 presso il Municipio di Oslo. Nel suo discorso di accettazione, ha parlato delle sue esperienze vissute durante l'apartheid in Sudafrica e ha condannato le sanzioni statunitensi contro la Corte penale internazionale.",
-   "whyItMatters": "La decisione del comitato Nobel di assegnare il premio ha suscitato reazioni negative da parte del presidente Donald Trump e del governo israeliano.",
-   "location": "Norvegia"
+  "0e86b3626573": {
+   "title": "Il primo ministro indiano Modi visita il Canada per definire l'accordo commerciale",
+   "summary": "Il primo ministro indiano Narendra Modi è arrivato a Toronto venerdì per una visita di due giorni in Canada. Si prevede che incontri il primo ministro canadese Mark Carney per definire un nuovo accordo commerciale. Questa visita segna la prima visita bilaterale ufficiale di Modi in Canada da oltre un decennio.",
+   "whyItMatters": "La visita arriva dopo anni di tensioni diplomatiche, e il Canada ha definito l'India un \"partner affidabile\" con cui intende approfondire i legami.",
+   "location": "Canada"
   },
-  "a8caa5df9f30": {
-   "title": "Il ciclone Kaani colpisce le Maldive, innescando la dichiarazione di disastro e le evacuazioni",
-   "summary": "Il ciclone Kaani ha toccato terra alle Maldive, che hanno dichiarato lo stato di calamità nazionale. La tempesta ha portato piogge persistenti, forti venti e mareggiate all'arcipelago. Sono stati evacuati circa 5.000 abitanti.",
-   "whyItMatters": "Il ciclone è considerato il primo a colpire le Maldive da quasi 150 anni.",
-   "location": "Maldive"
-  },
-  "9c61ebfed00b": {
-   "title": "Il Senato degli Stati Uniti fa avanzare il disegno di legge sul finanziamento a breve termine per evitare la chiusura del governo",
-   "summary": "Il Senato degli Stati Uniti ha approvato un disegno di legge sul finanziamento a breve termine con 85 voti a favore e 14 contrari, per evitare che il governo vada in shutdown a mezzanotte del 12 dicembre. Questa misura manterrebbe il governo operativo fino al 19 marzo, sebbene le trattative su un accordo di finanziamento a lungo termine siano ancora in corso.",
-   "whyItMatters": "La possibilità di una chiusura del governo derivava dalle divisioni tra Democratici e Repubblicani sulle spese legate alla guerra del presidente Donald Trump contro l'Iran.",
+  "71f95487e44e": {
+   "title": "Il Senato degli Stati Uniti approva il disegno di legge sul finanziamento provvisorio per evitare la chiusura del governo",
+   "summary": "Il Senato degli Stati Uniti ha approvato una legge di finanziamento provvisorio per evitare la chiusura del governo poco prima della scadenza di mezzanotte. Il disegno di legge, che finanzia la maggior parte delle agenzie federali fino al 19 marzo, è stato approvato dal Senato e inviato al presidente Donald Trump per la firma. La normativa era una misura più ristretta approvata dalla Camera dopo i tentativi di elaborare un pacchetto più ampio.",
+   "whyItMatters": null,
    "location": "Stati Uniti"
   },
-  "83a0bc8dab2a": {
-   "title": "Trump: Putin accetta cessate il fuoco festive in Ucraina",
-   "summary": "Il presidente Donald Trump ha dichiarato che il presidente russo Vladimir Putin ha accettato due cessate il fuoco durante le festività in Ucraina, che coprono il Capodanno e il Natale ortodosso. Si riferisce inoltre che l'accordo comprendesse disposizioni per uno scambio di prigionieri di 3.404 persone. In seguito, Mosca ha confermato l'accordo.",
-   "whyItMatters": null,
-   "location": "Ucraina"
-  },
-  "17a34cb2eeef": {
-   "title": "L'Indonesia elegge il ministro dell'Agricoltura come nuovo vicepresidente",
-   "summary": "I legislatori indonesiani hanno tenuto una sessione speciale per eleggere un nuovo vicepresidente, scegliendo il ministro dell'Agricoltura Amran Sulaiman per sostituire Gibran Rakabuming Raka. Questa mossa avviene mentre le autorità indagano su un presunto complotto volto a minare l'amministrazione del presidente Prabowo.",
-   "whyItMatters": "Le elezioni fanno parte di un più ampio riassetto, mentre Prabowo cerca di consolidare il potere in mezzo alle indagini sui suoi alleati di alto livello.",
-   "location": "Indonesia"
+  "aacb09648bca": {
+   "title": "Ricercatore di cybersicurezza rivendica l'accesso a milioni di passaporti in tutto il mondo",
+   "summary": "Un ricercatore di cybersecurity ha affermato di aver avuto accesso ai registri passaporti e visti di sei paesi: Nigeria, Zambia, Fiji, Etiopia, Sri Lanka e Ghana. I dati divulgati includevano registrazioni di leader mondiali, come Emmanuel Macron e Narendra Modi, e personalità di spicco come il principe Harry, Meghan, Sam Altman e Bill Gates.",
+   "whyItMatters": "La violazione ha esposto i documenti di viaggio di milioni di persone in diverse nazioni.",
+   "location": "Globale"
   }
  }
 }

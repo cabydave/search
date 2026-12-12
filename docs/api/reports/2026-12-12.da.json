@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-12",
+ "overview": "Dagens globale begivenheder omfatter politiske skift i Israel og Belgien samt diplomatiske udviklinger vedrørende Ukraine. Betydelige hændelser omfattede også en eksplosion i Serbien og et krav inden for cybersikkerhed vedrørende internationale pasoplysninger.",
+ "events": {
+  "c560ea3d4aae": {
+   "title": "Den nye israelske premierminister Gadi Eisenkot står over for udfordringer midt i politiske skift",
+   "summary": "Gadi Eisenkot er blevet Israels nye premierminister. Han er blevet inviteret til Det Hvide Hus af USA's præsident Donald Trump. Eisenkot har truffet tiltag for at bremse volden på Vestbredden ved at genindføre administrativ frihedsberøvelse for israelske bosættere.",
+   "whyItMatters": "Eisenkots evne til at vinde støtte i udlandet tilbage afhænger af, at der vises fremskridt mod fred på Vestbredden, i Gaza og i Iran.",
+   "location": "Israel"
+  },
+  "fd0ed74d2569": {
+   "title": "Eksplosion i serbisk sprængstoffabrik dræber mindst 11 og sårer hundredvis",
+   "summary": "En massiv eksplosion fandt sted på en sprængstoffabrik nær Belgrad i Serbien på lørdag. Hændelsen resulterede i mindst 11 dødsfald og over 1.600 tilskadekomne, hvor nogle rapporter indikerer mere end 1.700 tilskadekomne. Eksplosionen beskadigede nærliggende huse og tvang til evakueringer.",
+   "whyItMatters": null,
+   "location": "Serbien"
+  },
+  "0c6f466790d0": {
+   "title": "Trump og Putin meddeler ferievilkårlige våbenhvileaftaler og udveksling af fanger i Ukraine",
+   "summary": "Præsident Donald Trump meddelte, at den russiske præsident Vladimir Putin havde accepteret to ferievilkårlige våbenhvileaftaler i Ukraine samt ordninger om udveksling af tusindvis af fanger. Den ukrainske præsident Volodymyr Zelensky bekræftede støtte til den midlertidige våbenhvile og fangeudvekslingen efter separate samtaler med præsident Trump.",
+   "whyItMatters": "Zelensky udtalte, at våbenhvilen giver en mulighed for at forhandle om en varig fred.",
+   "location": "Ukraine"
+  },
+  "3e07d31a85ae": {
+   "title": "Den belgiske premierminister Bart De Wever træder tilbage efter budgetblokade",
+   "summary": "Den belgiske premierminister Bart De Wever trådte tilbage på lørdag, efter at hans regering i koalition med fem partier ikke kunne blive enige om et budget. Det Kongelige Palads oplyste, at premierministeren indgav sin regerings afsked efter, at budgetforhandlingerne var gået i stå. Kong Philippe accepterede afskeden, hvilket førte til en politisk krise i Belgien.",
+   "whyItMatters": "Belgien nævnes som et af de mest gældsbelastede lande i Den Europæiske Union, sammen med Frankrig og Italien.",
+   "location": "Belgien"
+  },
+  "873546062557": {
+   "title": "Læger i Gaza redder baby efter israelsk angreb dræber forældre",
+   "summary": "Læger på et sydligt hospital i Gaza udførte en nødkesarsnit for at føde et barn, efter at barnets gravide mor og far var blevet dræbt i et israelsk luftangreb. Barnet var ifølge rapporter i kritisk tilstand med skrapneller tæt på hjertet.",
+   "whyItMatters": "Hændelsen fandt sted i løbet af de første to dage af Gadi Eisenkots embedsperiode som Israels nye premierminister.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
+   "title": "Internetberømt Monkey Punch dør i en japansk zoo",
+   "summary": "Punch, en 16 måneder gammel makak, der fik international opmærksomhed for sin tilknytning til et plyslegetøj, er død på et dyrepark i Japan. Dyreparkens ansatte oplyste, at makaken led af en parasitinfektion. Fans samledes ved dyreparken tæt på Tokyo for at vise respekt for apen.",
+   "whyItMatters": "Apen blev berømt på sociale medier efter at være blevet forladt af sin mor.",
+   "location": "Japan"
+  },
+  "a42f4ed8e14e": {
+   "title": "Den katalanske separatist Carles Puigdemont vender tilbage til Spanien efter eksil",
+   "summary": "Carles Puigdemont, en catalansk separatistisk leder, er vendt tilbage til Spanien efter næsten et årti i eksil. Han flygtede til Belgien i 2017 efter et mislykket uafhængighedsforsøg og har siden fået amnesti. Ved sin tilbagevenden søger han at genoplive presset for catalansk uafhængighed.",
+   "whyItMatters": "Hans tilbagevenden kommer, mens en højreorienteret regering tager form i Madrid.",
+   "location": "Spanien"
+  },
+  "0e86b3626573": {
+   "title": "Indiens premierminister Modi besøger Canada for at afslutte handelsaftalen",
+   "summary": "Den indiske premierminister Narendra Modi ankom til Toronto på fredag til et to-dagesbesøg i Canada. Han forventes at mødes med den canadiske premierminister Mark Carney for at færdigforhandle en ny handelsaftale. Dette besøg markerer Modis første officielle bilaterale besøg i Canada i mere end et årti.",
+   "whyItMatters": "Besøget kommer efter år med diplomatiske spændinger, og Canada har beskrevet Indien som en \"pålidelig partner\", som landet sigter mod at fordybe båndene til.",
+   "location": "Canada"
+  },
+  "71f95487e44e": {
+   "title": "Den amerikanske senat vedtager midlertidig finansieringslov for at undgå regeringsnedlukning",
+   "summary": "Den amerikanske Senat vedtog midlertidig finansieringslovgivning for at forhindre en regeringsnedlukning lige før en deadline kl. midnat. Lovforslaget, som finansierer de fleste føderale myndigheder frem til den 19. marts, blev vedtaget af Senatet og sendt til præsident Donald Trump til underskrift. Lovgivningen var et mere snævert forslag, der var vedtaget i Repræsentanternes Hus, efter forsøg på at samle et bredere pakkeforløb.",
+   "whyItMatters": null,
+   "location": "Forenede Stater"
+  },
+  "aacb09648bca": {
+   "title": "Cybersikkerhedsforsker påstår adgang til millioner af pas globalt",
+   "summary": "En forsker inden for cybersikkerhed hævdede at have fået adgang til pas- og visumoplysninger fra seks lande: Nigeria, Zambia, Fiji, Etiopien, Sri Lanka og Ghana. De offentliggjorte data omfattede oplysninger om verdensledere som Emmanuel Macron og Narendra Modi samt prominente personer som prins Harry, Meghan, Sam Altman og Bill Gates.",
+   "whyItMatters": "Bruddet udsatte rejsedokumenter for millioner af personer i flere lande.",
+   "location": "Global"
+  }
+ }
+}

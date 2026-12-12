@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-11",
- "overview": "Zu den globalen Ereignissen heute gehören bedeutende politische Veränderungen, wie die Vereidigung eines neuen Premierministers in Israel und der Fortschritt eines Gesetzentwurfs für kurzfristige Finanzmittel im US-Senat. Zu den internationalen Entwicklungen zählen außerdem die Verleihung des Friedensnobelpreises, ein Zyklon, der die Malediven trifft, sowie Berichte über mögliche Datenpannen mit öffentlichen Persönlichkeiten.",
+ "date": "2026-12-12",
+ "overview": "Zu den globalen Ereignissen des Tages zählen politische Veränderungen in Israel und Belgien sowie diplomatische Entwicklungen im Zusammenhang mit der Ukraine. Zu den bedeutenden Vorfällen gehörten außerdem eine Explosion in Serbien und eine Cybersecurity-Anschuldigung bezüglich internationaler Passdaten.",
  "events": {
-  "85656ec40606": {
-   "title": "Gadi Eisenkot als neuer Premierminister Israels vereidigt",
-   "summary": "Gadi Eisenkot, ein ehemaliger Militärbefehlshaber, wurde als neuer israelischer Ministerpräsident vereidigt und löste Benjamin Netanjahu ab. Eisenkot führte eine Koalition an, die Unterstützung arabischer Parteien umfasste. Er hat Aussagen zur Überwindung nationaler Spaltungen und zur Wiederherstellung des internationalen Ansehens gemacht.",
-   "whyItMatters": "Eisenkots Führung markiert eine Abkehr von der vorherigen rechtsextremen Regierung und beinhaltet eine Koalition mit vielfältiger Unterstützung.",
+  "c560ea3d4aae": {
+   "title": "Neuer israelischer Ministerpräsident Gadi Eisenkot sieht sich angesichts politischer Veränderungen Herausforderungen gegenüber",
+   "summary": "Gadi Eisenkot ist Israels neuer Premierminister geworden. Er wurde vom US-Präsidenten Donald Trump ins Weiße Haus eingeladen. Eisenkot hat Maßnahmen ergriffen, um die Gewalt im Westjordanland einzudämmen, indem er die administrativen Inhaftierungen für israelische Siedler wieder eingeführt hat.",
+   "whyItMatters": "Eisenkots Fähigkeit, die Unterstützung im Ausland zurückzugewinnen, hängt davon ab, dass Fortschritte hin zu Frieden im Westjordanland, in Gaza und im Iran sichtbar werden.",
    "location": "Israel"
   },
-  "a19e96c1257e": {
-   "title": "Autobombe tötet vier Menschen in Zentral-Kiew; Ukraine macht Russland verantwortlich",
-   "summary": "Am Freitag wurden bei einer Autobombe im Zentrum von Kiew vier Menschen getötet, darunter hochrangige Militärbeamte. Die ukrainischen Behörden erklärten, Russland stecke hinter dem Anschlag, der in der Wolodymyrska-Straße stattfand.",
-   "whyItMatters": "Der Angriff wird von den ukrainischen Behörden als terroristischer Akt untersucht und wirft Fragen zu neuen Taktiken Russlands auf.",
+  "fd0ed74d2569": {
+   "title": "Explosion in einer serbischen Sprengstofffabrik tötet mindestens 11 Menschen, verletzt Hunderte",
+   "summary": "Am Samstag ereignete sich eine massive Explosion in einer Sprengstofffabrik in der Nähe von Belgrad, Serbien. Bei dem Vorfall kamen mindestens 11 Menschen ums Leben und mehr als 1.600 wurden verletzt; einige Berichte deuten auf mehr als 1.700 Verletzte hin. Die Explosion beschädigte nahegelegene Häuser und führte zu Evakuierungen.",
+   "whyItMatters": null,
+   "location": "Serbien"
+  },
+  "0c6f466790d0": {
+   "title": "Trump und Putin kündigen Feiertagswaffenruhe und Gefangenenaustausch in der Ukraine an",
+   "summary": "Präsident Donald Trump kündigte an, dass der russische Präsident Wladimir Putin zwei Feuerpausen an Feiertagen in der Ukraine sowie Regelungen für den Austausch Tausender Gefangener zugestimmt habe. Der ukrainische Präsident Wolodymyr Selenskyj bestätigte seine Unterstützung für die vorübergehende Feuerpause und den Gefangenenaustausch nach getrennten Gesprächen mit Präsident Trump.",
+   "whyItMatters": "Selenskyj erklärte, die Waffenruhe biete die Gelegenheit, einen dauerhaften Frieden auszuhandeln.",
    "location": "Ukraine"
   },
-  "f76b345ca205": {
-   "title": "Kanada wird ersten ausländischen Spionagedienst einrichten",
-   "summary": "Premierminister Mark Carney kündigte an, dass Kanada seinen ersten ausländischen Spionagedienst aufbaut, der als dem britischen MI6 vergleichbar beschrieben wird. Der Schritt ist Teil eines Plans zur Modernisierung der Fähigkeiten zur Nachrichtenerhebung.",
-   "whyItMatters": "Die Gründung der Behörde hängt mit Bemühungen zusammen, die Abhängigkeit Kanadas von den Vereinigten Staaten inmitten angespannter geopolitischer Allianzen zu verringern.",
-   "location": "Kanada"
+  "3e07d31a85ae": {
+   "title": "Belgiens Premierminister Bart De Wever tritt nach Haushaltsblockade zurück",
+   "summary": "Der belgische Premierminister Bart De Wever trat am Samstag zurück, nachdem seine Regierungskoalition aus fünf Parteien keine Einigung über einen Haushalt erzielen konnte. Der Königspalast erklärte, der Premierminister habe den Rücktritt seiner Regierung nach dem Scheitern der Haushaltsverhandlungen erklärt. König Philippe nahm den Rücktritt an, was zu einer politischen Krise in Belgien führte.",
+   "whyItMatters": "Belgien gilt zusammen mit Frankreich und Italien als eines der am stärksten verschuldeten Länder der Europäischen Union.",
+   "location": "Belgien"
   },
-  "2359d05000f1": {
+  "873546062557": {
+   "title": "Ärzte in Gaza retten Baby, nachdem israelischer Angriff Eltern getötet hat",
+   "summary": "Ärzte in einem Krankenhaus im Süden Gazas führten einen Not-Kaiserschnitt durch, um ein Baby zur Welt zu bringen, nachdem seine schwangere Mutter und sein Vater bei einem israelischen Luftangriff getötet worden waren. Berichten zufolge befand sich das Baby in kritischem Zustand, mit Schrapnellen in der Nähe seines Herzens.",
+   "whyItMatters": "Der Vorfall ereignete sich in den ersten beiden Tagen von Gadi Eisenkots Amtszeit als neuer israelischer Premierminister.",
+   "location": "Gaza"
+  },
+  "2b013385df98": {
    "title": "Im Internet berühmter Affenpunch stirbt in einem japanischen Zoo",
-   "summary": "Punch, ein einjähriger japanischer Makak, starb am Freitag in einem Zoo in der Nähe von Tokio. Der Makak wurde international bekannt für seine Bindung an ein Stofforang-Utan-Spielzeug, nachdem er von seiner Mutter verlassen worden war. Zoovertreter gaben an, dass er an einer parasitären Infektion litt.",
-   "whyItMatters": "Der Makak war in den sozialen Medien zu einer internationalen Sensation geworden.",
+   "summary": "Punch, ein 16 Monate alter Makak, der durch seine Bindung an ein Stofftier internationale Aufmerksamkeit erlangte, ist in einem Zoo in Japan gestorben. Zoovertreter gaben an, dass der Makak an einer parasitären Infektion litt. Fans versammelten sich im Zoo nahe Tokio, um dem Affen die letzte Ehre zu erweisen.",
+   "whyItMatters": "Der Affe wurde in den sozialen Medien berühmt, nachdem seine Mutter ihn verlassen hatte.",
    "location": "Japan"
   },
-  "9aaaa91dbc0b": {
-   "title": "Großbritannien untersucht Datenpanne, die Reiseaufzeichnungen von Prominenten offengelegt hat",
-   "summary": "Das Vereinigte Königreich untersucht einen möglichen Datenleck, das auf Schwachstellen im Einwanderungssystem in sechs Ländern zurückzuführen ist. Ein Cybersicherheitsforscher behauptete, Zugriff auf Reisedokumente von Personen wie Prinz Harry, Meghan, Sam Altman, Bill Gates, Emmanuel Macron und Narendra Modi zu haben.",
-   "whyItMatters": "Der Sicherheitsvorfall legte Aufzeichnungen offen, die mit britischen Staatsangehörigen und Millionen weiteren Reisenden in Verbindung standen.",
-   "location": "Vereinigtes Königreich"
+  "a42f4ed8e14e": {
+   "title": "Katalanischer Separatist Carles Puigdemont kehrt nach dem Exil nach Spanien zurück",
+   "summary": "Carles Puigdemont, ein katalanischer Separatistenführer, ist nach fast einem Jahrzehnt im Exil nach Spanien zurückgekehrt. Er floh 2017 nach Belgien infolge eines gescheiterten Unabhängigkeitsversuchs und wurde seither amnestiert. Mit seiner Rückkehr versucht er, den Druck für die katalanische Unabhängigkeit wiederzubeleben.",
+   "whyItMatters": "Seine Rückkehr erfolgt, während sich in Madrid eine rechtsgerichtete Regierung formt.",
+   "location": "Spanien"
   },
-  "25fc01c9e236": {
-   "title": "Navi Pillay erhält den Friedensnobelpreis 2026 in Oslo",
-   "summary": "Die südafrikanische Juristin Navi Pillay erhielt den Friedensnobelpreis 2026 im Rathaus von Oslo. In ihrer Dankesrede sprach sie über ihre Erfahrungen während der Apartheid in Südafrika und verurteilte die US-Sanktionen gegen das Internationale Strafgerichtshof.",
-   "whyItMatters": "Die Entscheidung des Nobelpreiskomitees, den Preis zu verleihen, stieß auf heftige Kritik von Präsident Donald Trump und der israelischen Regierung.",
-   "location": "Norwegen"
+  "0e86b3626573": {
+   "title": "Indischer Premierminister Modi besucht Kanada, um Handelsabkommen abzuschließen",
+   "summary": "Der indische Premierminister Narendra Modi traf am Freitag in Toronto ein, um Kanada für zwei Tage zu besuchen. Er wird voraussichtlich mit dem kanadischen Premierminister Mark Carney zusammentreffen, um einen neuen Handelsvertrag abzuschließen. Dieser Besuch markiert Modis ersten offiziellen bilateralen Besuch in Kanada seit mehr als einem Jahrzehnt.",
+   "whyItMatters": "Der Besuch erfolgt nach Jahren diplomatischer Spannungen, und Kanada hat Indien als „vertrauenswürdigen Partner“ bezeichnet, mit dem es die Beziehungen vertiefen will.",
+   "location": "Kanada"
   },
-  "a8caa5df9f30": {
-   "title": "Cyclon Kaani trifft die Malediven, löst eine Katastrophenverkündung und Evakuierungen aus",
-   "summary": "Der Zyklon Kaani erreichte die Malediven, die den Ausnahmezustand wegen einer nationalen Katastrophe ausgerufen haben. Der Sturm brachte an dem Archipel anhaltenden Regen, starke Winde und steigende Meeresspiegel mit sich. Etwa 5.000 Einwohner wurden evakuiert.",
-   "whyItMatters": "Der Zyklon gilt als der erste, der die Malediven seit fast 150 Jahren trifft.",
-   "location": "Malediven"
-  },
-  "9c61ebfed00b": {
-   "title": "US-Senat bringt Gesetzentwurf für kurzfristige Finanzierung voran, um Regierungsstilllegung zu verhindern",
-   "summary": "Der US-Senat verabschiedete mit einer Stimmenverteilung von 85 zu 14 einen kurzfristigen Finanzierungsgesetzentwurf, um zu verhindern, dass am Mitternacht des 12. Dezembers eine Regierungsstilllegung beginnt. Diese Maßnahme würde die Regierung bis zum 19. März in Betrieb halten, wobei über einen langfristigen Finanzierungsvertrag weiterhin verhandelt wird.",
-   "whyItMatters": "Die Möglichkeit einer Regierungsschließung ergab sich aus Differenzen zwischen Demokraten und Republikanern über Ausgaben im Zusammenhang mit Präsident Donald Trumps Krieg gegen den Iran.",
+  "71f95487e44e": {
+   "title": "US-Senat verabschiedet Übergangsfinanzierungsgesetz, um Regierungsstillstand abzuwenden",
+   "summary": "Der US-Senat verabschiedete kurz vor einer Mitternachtsfrist eine Übergangsfinanzierungsgesetzgebung, um einen Regierungsstillstand zu verhindern. Der Gesetzentwurf, der die meisten Bundesbehörden bis zum 19. März finanziert, wurde vom Senat verabschiedet und an Präsident Donald Trump zur Unterzeichnung weitergeleitet. Die Gesetzgebung war eine engere Maßnahme, die bereits vom Repräsentantenhaus verabschiedet worden war, nach Versuchen, ein umfassenderes Paket zusammenzustellen.",
+   "whyItMatters": null,
    "location": "Vereinigte Staaten"
   },
-  "83a0bc8dab2a": {
-   "title": "Trump berichtet: Putin stimmt Feiertags-Waffenstillständen in der Ukraine zu",
-   "summary": "Präsident Donald Trump erklärte, der russische Präsident Wladimir Putin habe sich auf zwei Feiertagswaffenstillstände in der Ukraine geeinigt, die das Neujahr und das orthodoxe Weihnachtsfest umfassen. Dem Bericht zufolge umfasste die Vereinbarung außerdem Regelungen für einen Gefangenenaustausch von 3.404 Personen. Moskau bestätigte die Vereinbarung später.",
-   "whyItMatters": null,
-   "location": "Ukraine"
-  },
-  "17a34cb2eeef": {
-   "title": "Indonesien wählt Landwirtschaftsminister zum neuen Vizepräsidenten",
-   "summary": "Indonesische Gesetzgeber hielten eine Sondersitzung ab, um einen neuen Vizepräsidenten zu wählen, und entschieden sich für Landwirtschaftsminister Amran Sulaiman als Nachfolger von Gibran Rakabuming Raka. Dieser Schritt erfolgt, während die Behörden einen mutmaßlichen Versuch untersuchen, die Regierung von Präsident Prabowo zu untergraben.",
-   "whyItMatters": "Die Wahl ist Teil einer umfassenderen Neuausrichtung, da Prabowo versucht, die Macht zu konsolidieren, während Ermittlungen gegen hochrangige Verbündete laufen.",
-   "location": "Indonesien"
+  "aacb09648bca": {
+   "title": "Cybersicherheitsforscher behauptet Zugriff auf Millionen von Pässen weltweit",
+   "summary": "Ein Cybersecurity-Forscher behauptete, Zugriff auf Pass- und Visadaten aus sechs Ländern erlangt zu haben: Nigeria, Sambia, Fidschi, Äthiopien, Sri Lanka und Ghana. Zu den offengelegten Daten gehörten Aufzeichnungen über Weltführer wie Emmanuel Macron und Narendra Modi sowie prominente Persönlichkeiten wie Prinz Harry, Meghan, Sam Altman und Bill Gates.",
+   "whyItMatters": "Der Sicherheitsvorfall hat Reisedokumente von Millionen von Personen in mehreren Ländern offengelegt.",
+   "location": "Global"
   }
  }
 }
