@@ -1,62 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-12",
- "overview": "Medzi globálne udalosti dnes patria politické zmeny v Izraeli a Belgicku a diplomatický vývoj týkajúci sa Ukrajiny. Významné incidenty zahŕňali aj výbuch v Srbsku a nárok v oblasti kybernetickej bezpečnosti týkajúci sa medzinárodných údajov z pasu.",
+ "date": "2026-12-13",
+ "overview": "Medzi globálne udalosti dňa patria významné politické vývoje v Izraeli a Francúzsku spolu s veľkými medzinárodnými obchodnými dohodami a bezpečnostnými incidentmi po celom svete. Úrady vyšetrujú smrteľnú exploziu v Srbsku, zatiaľ čo rôzne regionálne konflikty a diplomatické posuny naďalej priťahujú medzinárodnú pozornosť.",
  "events": {
-  "c560ea3d4aae": {
-   "title": "Nový izraelský premiér Gadi Eisenkot čelí výzvam v čase politických zmen",
-   "summary": "Gadi Eisenkot sa stal novým premiérom Izraela. Americký prezident Donald Trump ho pozval do Bieleho domu. Eisenkot podnikol kroky na obmedzenie násilia na Západnom brehu tým, že obnovil administratívne zadržiavanie izraelských osadníkov.",
-   "whyItMatters": "Schopnosť Eisenkota získať späť podporu v zahraničí závisí od preukázania pokroku smerom k mieru na Západnom brehu, v Gaze a v Iráne.",
-   "location": "Izrael"
-  },
-  "fd0ed74d2569": {
-   "title": "Výbuch v srbskej továrni na výbušniny si vyžiadal najmenej 11 obetí na životoch a stovky zranených",
-   "summary": "V sobotu došlo k obrovskému výbuchu vo výrobni výbušnín poblíž Bělehradu v Srbsku. K incidentu dôjde aspoň 11 úmrtí a viac ako 1 600 zranení, pričom niektoré správy naznačujú viac ako 1 700 zranených. Výbuch poškodil blízke domy a viedol k evakuáciám.",
-   "whyItMatters": null,
+  "9107683f945a": {
+   "title": "Smrteľný výbuch v srbskej továrni na výbušniny si vyžiadal najmenej 11 obetí a stovky zranených",
+   "summary": "Masívna explozia v obrannej priemyselnej továrni Prva Iskra poblíž Bielehradu v Srbsku si vyžiadala najmenej 11 obetí na životoch a viac ako 1 700 zranených. Úrady vyšetrujú príčinu viacerých výbuchov, pričom sabotáž nie je vylúčená.",
+   "whyItMatters": "Tento incident podnietil Srbsko, aby začalo trojdňový národný smútok.",
    "location": "Srbsko"
   },
-  "0c6f466790d0": {
-   "title": "Trump a Putin oznamujú sviatočné prestávky vo výstreloch a výmenu väzňov na Ukrajine",
-   "summary": "Prezident Donald Trump oznámil, že ruský prezident Vladimir Putin súhlasil so dvoma sviatočnými prestávkami vo výstreloch na Ukrajine a s dohodami o výmene tisícov väzňov. Ukrajinský prezident Volodymyr Zelenskyj potvrdil podporu predočasného prímieru a výmeny väzňov po samostatných rozhovoroch s prezidentom Trumpom.",
-   "whyItMatters": "Zelensky uviedol, že prímier predstavuje príležitosť vyjednať trvalý mier.",
-   "location": "Ukrajina"
+  "a52a8b87de33": {
+   "title": "Kanada a India dokončujú komplexnú obchodnú dohodu",
+   "summary": "Kanada a India dosiahli významnú obchodnú dohodu, uviedol premiér Mark Carney. Podľa správ dohoda znižuje alebo odstraňuje clá na 95 percentách vzájomného obchodu a jej cieľom je viac ako zdvojnásobiť bilaterálny obchod do roku 2030. Dohoda prichádza v čase, keď obchodné rokovania so Spojenými štátmi zostávajú napäté.",
+   "whyItMatters": "Dohoda signalizuje posun v kanadskej zahraničnej politike a dochádza k nej uprostred globálnej obchodnej vojny Spojených štátov.",
+   "location": "Kanada a India"
   },
-  "3e07d31a85ae": {
-   "title": "Belgický premiér Bart De Wever odstupuje po blokáde v rozpočte",
-   "summary": "Belgický premiér Bart De Wever v sobotu odstúpil potom, čo sa jeho koaličná vláda piatich strán nedohodla na rozpočte. Kráľovský palác uviedol, že premiér podal rezignáciu svojej vlády po zrútení rozpočtových rokovaní. Kráľ Filip rezignáciu prijal, čo viedlo k politickej kríze v Belgicku.",
-   "whyItMatters": "Belgicko je uvádzané ako jedna z najviac zadlžených krajín Európskej únie, spolu s Francúzskom a Talianskom.",
-   "location": "Belgicko"
-  },
-  "873546062557": {
-   "title": "Lekári v Gaze zachránia dieťa potom, čo izraelský úder zabil rodičov",
-   "summary": "Lekári v južnej gazskej nemocnici vykonali núdzový cisársky rez s cieľom pripustiť na svet dieťa potom, čo boli jeho tehotná matka a otec zabití pri izraelskom leteckom útoku. Podľa správ bol dieťa v kritickom stave s strelivovými úlomkami v blízkosti srdca.",
-   "whyItMatters": "K incidentu došlo počas prvých dvoch dní funkčného obdobia Gadiho Eisenkota ako nového izraelského premiéra.",
-   "location": "Gaza"
-  },
-  "a42f4ed8e14e": {
-   "title": "Katalánsky separatista Carles Puigdemont sa po exile vracia do Španielska",
-   "summary": "Carles Puigdemont, katalánsky separatistický vodca, sa vrátil do Španielska po takmer desaťročí v exilu. V roku 2017 uprel do Belgicka po neúspešnom pokuse o nezávislosť a odvtedy mu bola udelená amnestia. Po svojom návrate sa snaží obnoviť úsilie o katalánsku nezávislosť.",
-   "whyItMatters": "Jeho návrat prichádza v čase, keď sa v Madride formuje pravicová vláda.",
-   "location": "Španielsko"
-  },
-  "0e86b3626573": {
-   "title": "Indický premiér Modi navštívi Kanadu, aby dohodu o obchode finalizoval",
-   "summary": "Indický premiér Narendra Modi pricestoval v piatok do Toronta na dvojdňovú návštevu Kanady. Očakáva sa, že sa stretnie s kanadským premiérom Markom Carneym, aby finalizoval novú obchodnú dohodu. Táto návšteva predstavuje prvú oficiálnu bilaterálnu návštevu Modija v Kanade za viac ako desať rokov.",
-   "whyItMatters": "Návšteva prichádza po rokoch diplomatického napätia a Kanada označila Indiu za „dôveryhodného partnera“, s ktorým sa usiluje prehlbiť vzťahy.",
-   "location": "Kanada"
-  },
-  "71f95487e44e": {
-   "title": "Senát USA schválil návrh zákona o dočasnom financovaní na zabránenie uzavretiu vlády",
-   "summary": "Americký Senát schválil prechodnú legislatívu o financovaní, aby zabránil zastaveniu činnosti vlády tesne pred lehotou o pôlnoci. Návrh zákona, ktorý financuje väčšinu federálnych agentúr do 19. marca, schválil Senát a poslal ho prezidentovi Donaldovi Trumpovi na podpis. Táto legislatíva bola užší opatrením, ktoré schválila Snemovňa reprezentantov, po pokusoch o zostavenie širšieho balíka.",
+  "3c1b2694460c": {
+   "title": "Pápež Lev menúva prvých sedem kardinálov vrátane arcibiskupa z New Yorku",
+   "summary": "Pápež Lev v nedeľu oznámil, že po prvýkrát počas svojho pontifikátu vymenuje sedem nových kardinálov. Medzi vymenovanými sú newyorský arcibiskup Ronald Hicks a pařížsky arcibiskup Laurent Ulrich. Vatikánska ceremoniál k ustanoveniu nových kardinálov je naplánovaná na 22. februára.",
    "whyItMatters": null,
+   "location": "Vatikán"
+  },
+  "95ba0bdb4f35": {
+   "title": "Izraelský premiér Eisenkot zaháji vyšetrovanie bezpečnostných zlyhaní z 7. októbra",
+   "summary": "Izraelský premiér Gadi Eisenkot oznámil, že jeho nová vláda zaháji vyšetrovanie bezpečnostných zlyhaní pred útokmi vedenými Hamasom 7. októbra 2023. Útoky spôsobili smrť viac ako 1 200 ľudí, prevažne civilistov, a zajatie 251 rukojemníkov. Eisenkot plánuje predložiť tento návrh na hlasovanie na zasadnutí kabinetu.",
+   "whyItMatters": "Vyšetrovanie sa zaoberá bezpečnostnými zlyhaniami po najsmrteľnejšom dni v histórii Izraela.",
+   "location": "Izrael"
+  },
+  "382063c73b44": {
+   "title": "Francúzski Zelení podporujú Jean-Luca Mélenchona vo prezidentských voľbách v roku 2027",
+   "summary": "Členovia Francúzskej zelenej strany hlasovali za podporu kandidatúry ultravľavo orientovaného politika Jean-Luca Mélenchona vo prezidentských voľbách v roku 2027. V dôsledku hlasovania sa vodkyňa Zelených Marine Tondelier stiahla z francúzskej prezidentskej súťaže v roku 2027.",
+   "whyItMatters": "Podpora je určená na to, aby pomohla poraziť krajnú pravicu.",
+   "location": "Francúzsko"
+  },
+  "e87f84232bba": {
+   "title": "Mítinky za a proti novej izraelskej vláde prechádzajú Tel Avivom",
+   "summary": "Tisíce ľudí sa zhromaždili v Tel Avive na demonštráciách, ktoré podporovali aj odmietali novú izraelskú vládu vedenú Gadim Eisenkom. Protesty proti vláde zahŕňali prípady násilia, pričom sa objavili správy o zraneniach policajtov a o zatýkaníach zo strany úradov.",
+   "whyItMatters": "Demonštrácie sa konali v čase, keď bývalý premiér Benjamin Netanjahu vyzval ľudí, aby vyjadrili svoje názory.",
+   "location": "Izrael"
+  },
+  "c0412407093f": {
+   "title": "Celosvetové zhromaždenia vzdávajú hold čínskemu kuchárovi zabitému pri útoku v newyorskom metrole",
+   "summary": "Čínsky šéfkuchár Jacky Liang Jiecai, 42 rokov, zomrel po tom, čo ho pred dvoma týždňami zbili teenageri v newyorskom metrole. Udalosti nazvané „Národný deň Jackyho Lianga“ sa uskutočnili formou zhromaždení a pochodov po celých Spojených štátoch, Európe a Ázii. Prezident Donald Trump uviedol, že rodina čínskeho imigranta pricestovala do Spojených štátov.",
+   "whyItMatters": "Vražda vyvolala celonárodné protesty a pietne zhromaždenia na počesť zosnulých.",
    "location": "Spojené štáty"
   },
-  "aacb09648bca": {
-   "title": "Výskumník v oblasti kybernetickej bezpečnosti tvrdí, že má prístup k miliónom pasov po celom svete",
-   "summary": "Výskumník kybernetickej bezpečnosti tvrdil, že získal prístup k záznamom o pasoch a vízach zo šiestich krajín: Nigérie, Zambie, Fidži, Etiópie, Srí Lanky a Ghany. Medzi odhalenými údajmi boli záznamy o svetových lídroch, ako sú Emmanuel Macron a Narendra Modi, a významných osobnostiach, akými sú princ Harry, Meghan, Sam Altman a Bill Gates.",
-   "whyItMatters": "Porušenie vystavilo cestovné doklady miliónov osôb v viacerých krajinách.",
-   "location": "Globálny"
+  "0600489f8aa0": {
+   "title": "Útoky Húsíov na Saudskú Arábiu a smrteľný útok na väzenie v Jemene",
+   "summary": "Jemenská skupina Húsíov sa prihlásila k zodpovednosti za údery na Saudskú Arábiu, ktoré zasiahli Rijád, Džiddu a ropovod. Oddelene Húsíovia oznámili smrteľný útok na väzenie v Saade v Jemene, pri ktorom podľa nich zahynulo viac ako 50 ľudí.",
+   "whyItMatters": null,
+   "location": "Jemen a Saudská Arábia"
+  },
+  "cc6d9a11c0e5": {
+   "title": "Nový izraelský minister zahraničných vecí sľubuje, že sa zaoberie diplomatickými vzťahmi a utrpením Palestínčanov",
+   "summary": "Nový izraelský minister zahraničných vecí Jair Lapid sa zaviazal zaoberať sa spôsobom, akým krajina spravuje diplomaciu, a obnoviť medzinárodný obraz Izraela. Lapid tiež odsúdil útoky na Palestínčanov na okupovanej Západnej brehe a životné podmienky v Gaze označil za tragédiu. Uvedol, že utrpenie v Gaze nepriaznivo neovplyvňuje bezpečnosť Izraela.",
+   "whyItMatters": "Nový minister sa snaží obnoviť obraz Izraela v zahraničí a načrtnúť cestu k mieru s Palestínčanmi.",
+   "location": "Izrael"
   }
  }
 }

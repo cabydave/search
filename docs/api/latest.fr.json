@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-12",
- "overview": "Les événements mondiaux d'aujourd'hui comprennent des changements politiques en Israël et en Belgique, ainsi que des développements diplomatiques concernant l'Ukraine. Des incidents majeurs ont également impliqué une explosion en Serbie et une allégation en matière de cybersécurité relative aux données internationales de passeports.",
+ "date": "2026-12-13",
+ "overview": "Parmi les événements mondiaux de la journée figurent des développements politiques majeurs en Israël et en France, ainsi que d'importants accords commerciaux internationaux et des incidents de sécurité dans le monde entier. Les autorités enquêtent sur une explosion mortelle en Serbie, tandis que divers conflits régionaux et évolutions diplomatiques continuent d'attirer l'attention internationale.",
  "events": {
-  "c560ea3d4aae": {
-   "title": "Le nouveau Premier ministre israélien, Gadi Eisenkot, fait face à des défis dans un contexte de bouleversements politiques",
-   "summary": "Gadi Eisenkot est devenu le nouveau Premier ministre d'Israël. Il a été invité à la Maison-Blanche par le président américain Donald Trump. Eisenkot a pris des mesures pour endiguer la violence en Cisjordanie en rétablissant la détention administrative pour les colons israéliens.",
-   "whyItMatters": "La capacité d'Eisenkot à regagner le soutien international dépend de la démonstration de progrès vers la paix en Cisjordanie, à Gaza et en Iran.",
-   "location": "Israël"
-  },
-  "fd0ed74d2569": {
-   "title": "Explosion dans une usine serbe d'explosifs : au moins 11 morts, des centaines de blessés",
-   "summary": "Une énorme explosion s'est produite samedi dans une usine d'explosifs près de Belgrade, en Serbie. L'incident a fait au moins 11 morts et plus de 1 600 blessés, certaines sources indiquant plus de 1 700 blessés. L'explosion a endommagé des habitations voisines et entraîné des évacuations.",
-   "whyItMatters": null,
+  "9107683f945a": {
+   "title": "Une explosion mortelle dans une usine serbe d'explosifs fait au moins 11 morts et des centaines de blessés",
+   "summary": "Une énorme explosion à l'usine de l'industrie de défense Prva Iskra, près de Belgrade, en Serbie, a fait au moins 11 morts et plus de 1 700 blessés. Les autorités enquêtent sur la cause des multiples explosions, le sabotage n'étant pas exclu.",
+   "whyItMatters": "L'incident a conduit la Serbie à instaurer trois jours de deuil national.",
    "location": "Serbie"
   },
-  "0c6f466790d0": {
-   "title": "Trump et Poutine annoncent des cessez-le-feu pendant les fêtes et un échange de prisonniers en Ukraine",
-   "summary": "Le président Donald Trump a annoncé que le président russe Vladimir Poutine avait accepté deux cessez-le-feu pendant les fêtes en Ukraine ainsi que des dispositions en vue d'un échange de milliers de prisonniers. Le président ukrainien Volodymyr Zelensky a confirmé son soutien au cessez-le-feu temporaire et à l'échange de prisonniers, après des appels distincts avec le président Trump.",
-   "whyItMatters": "Zelensky a déclaré que la trêve offrait une opportunité de négocier une paix durable.",
-   "location": "Ukraine"
+  "a52a8b87de33": {
+   "title": "Le Canada et l'Inde finalisent un vaste accord commercial",
+   "summary": "Le Canada et l'Inde ont conclu un important accord commercial, selon le Premier ministre Mark Carney. L'accord réduirait ou supprimerait les droits de douane sur 95 % des échanges commerciaux mutuels et vise à plus que doubler le commerce bilatéral d'ici 2030. Cet accord intervient alors que les négociations commerciales avec les États-Unis restent tendues.",
+   "whyItMatters": "Cet accord marque un tournant dans la politique étrangère canadienne et intervient au milieu de la guerre commerciale mondiale menée par les États-Unis.",
+   "location": "Canada et Inde"
   },
-  "3e07d31a85ae": {
-   "title": "Le Premier ministre belge Bart De Wever démissionne après un blocage budgétaire",
-   "summary": "Le Premier ministre belge Bart De Wever a démissionné samedi après que son gouvernement de coalition à cinq partis n'a pas réussi à s'accorder sur un budget. Le Palais royal a indiqué que le Premier ministre avait présenté la démission de son gouvernement suite à l'échec des négociations budgétaires. Le roi Philippe a accepté cette démission, provoquant une crise politique en Belgique.",
-   "whyItMatters": "La Belgique est considérée comme l'un des pays les plus endettés de l'Union européenne, aux côtés de la France et de l'Italie.",
-   "location": "Belgique"
-  },
-  "873546062557": {
-   "title": "Des médecins à Gaza sauvent un bébé après qu'une frappe israélienne a tué ses parents",
-   "summary": "Des médecins d'un hôpital du sud de Gaza ont pratiqué une césarienne d'urgence pour mettre au monde un bébé après que sa mère et son père, tous deux enceints, ont été tués dans une frappe aérienne israélienne. Le bébé se trouverait dans un état critique, avec des éclats près de son cœur.",
-   "whyItMatters": "L'incident s'est produit au cours des deux premiers jours du mandat de Gadi Eisenkot en tant que nouveau Premier ministre d'Israël.",
-   "location": "Gaza"
-  },
-  "2b013385df98": {
-   "title": "Le singe Punch, célèbre sur Internet, meurt dans un zoo japonais",
-   "summary": "Punch, un macaque de 16 mois qui a attiré l'attention internationale en raison de son lien avec une peluche, est mort dans un zoo au Japon. Les responsables du zoo ont indiqué que le macaque souffrait d'une infection parasitaire. Des fans se sont rassemblés dans le zoo près de Tokyo pour rendre hommage au singe.",
-   "whyItMatters": "Le singe est devenu célèbre sur les réseaux sociaux après avoir été abandonné par sa mère.",
-   "location": "Japon"
-  },
-  "a42f4ed8e14e": {
-   "title": "Le séparatiste catalan Carles Puigdemont retourne en Espagne après son exil",
-   "summary": "Carles Puigdemont, un dirigeant séparatiste catalan, est revenu en Espagne après près d'une décennie en exil. Il s'est enfui en Belgique en 2017 à la suite d'une tentative d'indépendance avortée et a depuis bénéficié d'une amnistie. À son retour, il cherche à relancer la lutte pour l'indépendance catalane.",
-   "whyItMatters": "Son retour intervient alors qu’un gouvernement de droite se met en place à Madrid.",
-   "location": "Espagne"
-  },
-  "0e86b3626573": {
-   "title": "Le Premier ministre indien Modi se rend au Canada pour finaliser un accord commercial",
-   "summary": "Le Premier ministre indien Narendra Modi est arrivé à Toronto vendredi pour une visite de deux jours au Canada. Il devrait rencontrer le Premier ministre canadien Mark Carney afin de finaliser un nouveau accord commercial. Cette visite marque la première visite bilatérale officielle de Modi au Canada depuis plus d'une décennie.",
-   "whyItMatters": "Cette visite intervient après des années de tensions diplomatiques, et le Canada a qualifié l'Inde de « partenaire de confiance » avec lequel il entend approfondir ses liens.",
-   "location": "Canada"
-  },
-  "71f95487e44e": {
-   "title": "Le Sénat américain adopte un projet de loi de financement provisoire pour éviter la paralysie du gouvernement",
-   "summary": "Le Sénat américain a adopté une législation de financement provisoire pour éviter une paralysie du gouvernement juste avant l'échéance de minuit. Le projet de loi, qui finance la plupart des agences fédérales jusqu'au 19 mars, a été adopté par le Sénat et transmis au président Donald Trump pour signature. Cette législation était une mesure plus restreinte ayant été approuvée par la Chambre après des tentatives de mettre en place un ensemble plus large.",
+  "3c1b2694460c": {
+   "title": "Le pape Léon nomme les sept premiers cardinaux, dont l'archevêque de New York",
+   "summary": "Le pape Léon a annoncé dimanche qu'il nommerait sept nouveaux cardinaux pour la première fois de son pontificat. Parmi les personnes nommées figurent l'archevêque de New York, Ronald Hicks, et l'archevêque de Paris, Laurent Ulrich. La cérémonie vaticane d'installation des nouveaux cardinaux est prévue le 22 février.",
    "whyItMatters": null,
+   "location": "Vatican"
+  },
+  "95ba0bdb4f35": {
+   "title": "Le Premier ministre israélien Eisenkot va ouvrir une enquête sur les défaillances de sécurité du 7 octobre",
+   "summary": "Le Premier ministre israélien Gadi Eisenkot a annoncé que son nouveau gouvernement ouvrirait une enquête sur les défaillances en matière de sécurité ayant précédé les attaques menées par le Hamas le 7 octobre 2023. Ces attaques ont entraîné la mort de plus de 1 200 personnes, principalement des civils, et la prise d'otages de 251 personnes. Eisenkot compte soumettre cette proposition au vote lors d'une réunion du cabinet.",
+   "whyItMatters": "L'enquête porte sur les défaillances de sécurité survenues après le jour le plus meurtrier de l'histoire d'Israël.",
+   "location": "Israël"
+  },
+  "382063c73b44": {
+   "title": "Les Français verts soutiennent Jean-Luc Mélenchon pour l'élection présidentielle de 2027",
+   "summary": "Les membres du Parti vert français ont voté en faveur du soutien à la candidature du politicien d'extrême gauche Jean-Luc Mélenchon à l'élection présidentielle de 2027. À la suite de ce vote, la dirigeante des Verts, Marine Tondelier, s'est retirée de la course à la présidence française de 2027.",
+   "whyItMatters": "Ce soutien vise à aider à vaincre l'extrême droite.",
+   "location": "France"
+  },
+  "e87f84232bba": {
+   "title": "Des rassemblements en faveur et contre le nouveau gouvernement israélien balayent Tel-Aviv",
+   "summary": "Des milliers de personnes se sont rassemblées à Tel-Aviv pour des manifestations en faveur ou contre le nouveau gouvernement israélien dirigé par Gadi Eisenkot. Les protestations contre ce gouvernement ont été marquées par des actes de violence, avec des informations faisant état de policiers blessés et d'arrestations effectuées par les autorités.",
+   "whyItMatters": "Les manifestations ont eu lieu alors que l'ancien Premier ministre Benjamin Netanyahu appelait les gens à exprimer leurs opinions.",
+   "location": "Israël"
+  },
+  "c0412407093f": {
+   "title": "Des rassemblements mondiaux rendent hommage à un chef chinois tué dans l'attaque du métro de New York",
+   "summary": "Le chef chinois Jacky Liang Jiecai, 42 ans, est mort après avoir été battu par des adolescents dans le métro de New York il y a deux semaines. Des événements baptisés « Journée nationale Jacky Liang » ont eu lieu avec des rassemblements et des marches aux États-Unis, en Europe et en Asie. Le président Donald Trump a déclaré que la famille de l'immigrant chinois était arrivée aux États-Unis.",
+   "whyItMatters": "Ce meurtre a déclenché des manifestations et des veillées à l'échelle nationale pour honorer les victimes.",
    "location": "États-Unis"
   },
-  "aacb09648bca": {
-   "title": "Chercheur en cybersécurité affirme avoir accès à des millions de passeports dans le monde",
-   "summary": "Un chercheur en cybersécurité a affirmé avoir eu accès aux dossiers de passeports et de visas de six pays : le Nigeria, la Zambie, les Fidji, l'Éthiopie, le Sri Lanka et le Ghana. Les données divulguées comprenaient des informations sur des dirigeants mondiaux tels qu'Emmanuel Macron et Narendra Modi, ainsi que sur des personnalités de premier plan comme le prince Harry, Meghan, Sam Altman et Bill Gates.",
-   "whyItMatters": "La faille a exposé les documents de voyage de millions de personnes dans plusieurs pays.",
-   "location": "Globale"
+  "0600489f8aa0": {
+   "title": "Attaques houthis contre l'Arabie saoudite et attaque meurtrière contre une prison au Yémen",
+   "summary": "Le groupe houthi yéménite a revendiqué des frappes contre l'Arabie saoudite visant Riyad, Djeddah et une oléoduc. Par ailleurs, les Houthis ont rapporté une attaque meurtrière contre une prison à Saada, au Yémen, qui, selon eux, aurait fait plus de 50 morts.",
+   "whyItMatters": null,
+   "location": "Yémen et Arabie saoudite"
+  },
+  "cc6d9a11c0e5": {
+   "title": "Le nouveau ministre israélien des Affaires étrangères s'engage à traiter les relations diplomatiques et la souffrance palestinienne",
+   "summary": "Le nouveau ministre des Affaires étrangères d'Israël, Yair Lapid, s'est engagé à rectifier la manière dont le pays mène sa diplomatie et à restaurer l'image internationale d'Israël. Lapid a également dénoncé les attaques contre les Palestiniens en Cisjordanie occupée et qualifié les conditions de vie à Gaza de tragédie. Il a affirmé que la souffrance à Gaza ne contribuait pas à la sécurité d'Israël.",
+   "whyItMatters": "Le nouveau ministre entend restaurer l'image d'Israël à l'étranger et tracer une voie vers la paix avec les Palestiniens.",
+   "location": "Israël"
+  },
+  "a5f4616805e0": {
+   "title": "Tigre en fuite repris après une recherche d'une semaine dans le sud de l'Inde",
+   "summary": "Des responsables indiens ont capturé un tigre mâle de 12 ans après une recherche de huit jours dans le sud de l'Inde. Le tigre s'était échappé d'un centre de sauvetage à Vandalur, près de Chennai, le 5 décembre. La recherche a impliqué des drones thermiques, des éléphants dressés, des chiens et des appâts constitués d'animaux vivants.",
+   "whyItMatters": null,
+   "location": "Inde"
   }
  }
 }

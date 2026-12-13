@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-12",
- "overview": "A mai globális események közé tartoznak az izraeli és a belga politikai változások, valamint az Ukrajnával kapcsolatos diplomáciai fejlemények. Jelentős incidensek között szerepelt továbbá egy robbanás Szerbiában, valamint egy kiberbiztonsági igény nemzetközi útleveles adatokkal kapcsolatban.",
+ "date": "2026-12-13",
+ "overview": "A nap globális eseményei közé tartoznak az Izraelben és Franciaországban bekövetkezett jelentős politikai fejlemények, valamint a világszerte megkötött nagy nemzetközi kereskedelmi megállapodások és biztonsági incidensek. A hatóságok egy halálos robbanást vizsgálnak Szerbiában, miközben a különféle regionális konfliktusok és diplomáciai fordulatok továbbra is nemzetközi figyelmet vonnak magukra.",
  "events": {
-  "c560ea3d4aae": {
-   "title": "Az izraeli új miniszterelnök, Gadi Eisenkot kihívásokkal néz szembe a politikai változások közepette",
-   "summary": "Gadi Eisenkot Izrael új miniszterelnöke lett. Az amerikai elnök, Donald Trump meghívta a Fehér Házba. Eisenkot lépéseket tett a Nyugati Parton uralkodó erőszak visszaszorítása érdekében az izraeli telepesekre vonatkozó adminisztratív fogva tartás újbóli bevezetésével.",
-   "whyItMatters": "Eisenkot képessége arra, hogy visszaszerezze a külföldi támogatást, attól függ, hogy a Nyugati Parton, Gázában és Iránban mutat-e előrelépést a béké felé.",
-   "location": "Izrael"
-  },
-  "fd0ed74d2569": {
-   "title": "Robbanás Szerbia robbanóanyag-gyárában: legalább 11 halott, százak sérültek",
-   "summary": "Szombaton hatalmas robbanás történt egy robbanóanyag-gyárban Szerbia Belgrádja közelében. A esemény legalább 11 halálesetet és több mint 1600 sérülést okozott; egyes jelentések szerint több mint 1700-en sérültek meg. A robbanás károsította a közeli házakat, és evakuációkat tett szükségessé.",
-   "whyItMatters": null,
+  "9107683f945a": {
+   "title": "Halálos robbanás szerb robbanóanyag-gyárban: legalább 11 halott, százak sebesültek",
+   "summary": "Egy hatalmas robbanás Szerbia Belgrád közelében található Prva Iskra védelmiipari üzemében legalább 11 ember halálát okozta, és több mint 1700 embert sértett meg. A hatóságok vizsgálják a több robbanás okát, a sabotázst nem zárják ki.",
+   "whyItMatters": "Az esemény arra késztette Szerbiát, hogy háromnapos nemzeti gyászt kezdjen el.",
    "location": "Szerbia"
   },
-  "0c6f466790d0": {
-   "title": "Trump és Putyin bejelentik az ünnepi fegyverszüneteket és a foglyok cseréjét Ukrajnában",
-   "summary": "Donald Trump elnök bejelentette, hogy Oroszország elnöke, Vlagyimir Putyin hozzájárult Ukrajnában két ünnepi fegyverszünethez, valamint ahhoz a megállapodáshoz, hogy több ezer foglyot cseréljenek ki. Volodimir Zelenszkij ukrán elnök megerősítette a ideiglenes fegyverszünet és a fogolycsere támogatását Trump elnökkel folytatott külön-külön telefonbeszélgetések után.",
-   "whyItMatters": "Zelenszkij elmondta, hogy a fegyverszünet lehetőséget kínál egy tartós békéről való tárgyalásra.",
-   "location": "Ukrajna"
+  "a52a8b87de33": {
+   "title": "Kanada és India véglegesíti a széles körű kereskedelmi megállapodást",
+   "summary": "Kanada és India jelentős kereskedelmi megállapodásra jutott – állítja Mark Carney miniszterelnök. A megállapodásról úgy számolnak be, hogy csökkenti vagy megszünteti a vámokat a kölcsönös kereskedelem 95 százalékán, és célja, hogy 2030-ra több mint megduplázza a kétoldalú kereskedelmet. A megállapodás arra az időre születik, amikor az Egyesült Államokkal folyó kereskedelmi tárgyalások továbbra is feszültek.",
+   "whyItMatters": "A megállapodás jelez egy elmozdulást Kanada külpolitikájában, és az Egyesült Államok globális kereskedelmi háborúja közepette jelenik meg.",
+   "location": "Kanada és India"
   },
-  "3e07d31a85ae": {
-   "title": "A belga miniszterelnök, Bart De Wever lemond a költségvetési patthelyzet után",
-   "summary": "A belga miniszterelnök, Bart De Wever szombaton lemondott miután ötpárti koalíciós kormánya nem tudott megállapodni költségvetésben. A Királyi Palota közölte, hogy a miniszterelnök a költségvetési tárgyalások meghiúsulása után benyújtotta kormánya lemondását. VI. Fülöp király elfogadta a lemondást, ami politikai válsághoz vezetett Belgiumban.",
-   "whyItMatters": "Belgiát a Franciaországgal és Olaszországgal együtt az Európai Unió egyik legnagyobb adóssággal terhelt országaként említik.",
-   "location": "Belgium"
-  },
-  "873546062557": {
-   "title": "Gázai orvosok megmentik a csecsemőt miután izraeli támadás megöli a szüleit",
-   "summary": "Egy déli gázai kórház orvosai vészhelyzeti császármetszést végeztek egy csecsemő születéséhez, miután terhes anyja és apja izraeli légitámadásban halt meg. A hírek szerint a csecsemő kritikus állapotban volt, és törmelékdarabok kerültek a szíve közelébe.",
-   "whyItMatters": "Az esemény Gadi Eisenkot Izrael új miniszterelnökeként töltött hivatali idejének első két napján történt.",
-   "location": "Gázá"
-  },
-  "2b013385df98": {
-   "title": "Az interneten híressé vált Monkey Punch meghalt egy japán állatkertben",
-   "summary": "Punch, egy 16 hónapos makákó, aki egy bábúval való kötődése miatt nemzetközi figyelmet kapott, meghalt egy japán állatkertben. Az állatkerti tisztviselők közölték, hogy a makákó parazita fertőzésben szenvedett. A rajongók Tokió közelében lévő állatkertben gyűltek össze, hogy tiszteletüket tárják a majmnak.",
-   "whyItMatters": "A majom híressé vált a közösségi médiában miután anyja elhagyta.",
-   "location": "Japán"
-  },
-  "a42f4ed8e14e": {
-   "title": "Katalán szeparatista, Carles Puigdemont visszatér Spanyolországba a száműzetés után",
-   "summary": "Carles Puigdemont katalán szeparatista vezető közel egy évtizedes száműzetés után Spanyolországba tért vissza. 2017-ben menekült Belgiumba a kudarcot vallott függetlenségi kísérlet után, és azóta amnesztiát kapott. Visszatérésekor arra törekszik, hogy újra életre keltsen egy katalán függetlenségért folytatott erőfeszítést.",
-   "whyItMatters": "Visszatérése arra az időre esik, amikor Madridban jobbközép kormány alakul ki.",
-   "location": "Spanyolország"
-  },
-  "0e86b3626573": {
-   "title": "India miniszterelnöke, Modi Kanadába látogat a kereskedelmi megállapodás véglegesítése érdekében",
-   "summary": "India miniszterelnöke, Narendra Modi pénteken érkezett Torontóba Kanadába két napos látogatásra. Várhatóan találkozik Mark Carney kanadai miniszterelnökkel egy új kereskedelmi megállapodás véglegesítése érdekében. Ez a látogatás Modi első hivatalos kétoldalú látogatása Kanadába több mint egy évtized alatt.",
-   "whyItMatters": "A látogatás évekig tartó diplomáciai feszültségek után történik, és Kanada Indiát „bizalmi partnernak” nevezte, akivel a kapcsolatok elmélyítését kívánja.",
-   "location": "Kanada"
-  },
-  "71f95487e44e": {
-   "title": "Az amerikai Szenátus elfogadta az ideiglenes finanszírozási törvényjavaslatot a kormányzati leállás elkerülése érdekében",
-   "summary": "Az amerikai Szenátus ideiglenes finanszírozási törvényt fogadott el, hogy megakadályozza a kormányzati leállást, közvetlenül egy éjféli határidő előtt. A törvényjavaslat, amely a legtöbb szövetségi ügynökséget március 19-ig finanszírozza, a Szenátus által elfogadásra került, és aláírásra Donald Trump elnöknek küldték. A jogszabály szűkebb körű intézkedés volt, amelyet a Ház fogadott el, miután kísérletek történtek szélesebb körű csomag összeállítására.",
+  "3c1b2694460c": {
+   "title": "X. Leó pápa kinevezi az első hét kardinált, köztük a newyorki érseket",
+   "summary": "X. Leó pápa vasárnap bejelentette, hogy pápasága során először hét új kardinált nevez ki. A kinevezettek között szerepel Ronald Hicks newyorki érsek és Laurent Ulrich párizsi érsek is. Az új kardinálusok beiktatására szolgáló vatikáni ceremónia február 22-re van tervezve.",
    "whyItMatters": null,
+   "location": "Vatikán"
+  },
+  "95ba0bdb4f35": {
+   "title": "Izrael miniszterelnöke, Eisenkot október 7-i biztonsági hiányosságai miatt vizsgálatot indít",
+   "summary": "Izrael miniszterelnöke, Gadi Eisenkot bejelentette, hogy új kormánya vizsgálatot indít azokba a biztonsági hiányosságokba, amelyek megelőzték a Hamász által vezetett 2023. október 7-i támadásokat. A támadások következtében több mint 1200 ember, főként polgári áldozat vesztette életét, és 251 embert vettek oltalomba. Eisenkot tervezi, hogy a javaslatot kormányülésen szavazásra bocsátja.",
+   "whyItMatters": "A vizsgálat az Izrael történetének leghalálosabb napja után bekövetkezett biztonsági meghiúsulásokkal foglalkozik.",
+   "location": "Izrael"
+  },
+  "382063c73b44": {
+   "title": "A francia Zöldek támogatják Jean-Luc Mélenchont a 2027-es elnökválasztáson",
+   "summary": "A Francia Zöld Párt tagjai szavaztak arról, hogy támogassák a szélsőbaloldali politikus, Jean-Luc Mélenchon indulását a 2027-es elnökválasztáson. A szavazás eredményeként a Zöldek vezetője, Marine Tondelier visszalépett a 2027-es francia elnökválasztási versenyből.",
+   "whyItMatters": "A támogatás arra szolgál, hogy segítsen legyőzni a szélsőjobbot.",
+   "location": "Franciaország"
+  },
+  "e87f84232bba": {
+   "title": "Az új izraeli kormány melletti és ellene szóló tüntetések átfogják Tel-Avivot",
+   "summary": "Több ezer ember gyűlt össze Tel-Avivban tüntetésekre, amelyek mind a Gadi Eisenkot vezette új izraeli kormányt támogatták, mind ellenezték. A kormány elleni tiltakozások során erőszakos esetek is előfordultak; jelentések szóltak rendőrök sérüléseiről, valamint arról, hogy a hatóságok letartóztatásokat hajtottak végre.",
+   "whyItMatters": "A tüntetések akkor zajlottak, amikor Benjamin Netanjahu volt miniszterelnök arra szólította fel az embereket, hogy kifejezzék véleményüket.",
+   "location": "Izrael"
+  },
+  "c0412407093f": {
+   "title": "Világszerte tartott megemlékezések tisztelegnek a New York-i metró támadásában megölt kínai séf előtt",
+   "summary": "A 42 éves kínai szakács, Jacky Liang Jiecai két héttel ezelőtt meghalt miután tinédzserek megverték a new-yorki metróban. A „Nemzeti Jacky Liang Nap” néven elnevezett események tüntetésekkel és felvonulásokkal zajlottak az Egyesült Államokban, Európában és Ázsiában. Donald Trump elnök azt nyilatkozta, hogy a kínai bevándorló család megérkezett az Egyesült Államokba.",
+   "whyItMatters": "A gyilkosság országos tiltakozásokat és emlékezési gyűléseket váltott ki a halottnak tisztelettel adózva.",
    "location": "Egyesült Államok"
   },
-  "aacb09648bca": {
-   "title": "A kiberbiztonsági kutató állítja, hozzáférése van a világszerte lévő millióknyi útlevelel",
-   "summary": "Egy kiberbiztonsági kutató azt állította, hozzáférhetett hat ország – Nigéria, Zambia, Fidzsi, Etiópia, Srí Lanka és Ghána – útleveles és vízumnyilvántartásaihoz. A nyilvánosságra került adatok között világvezetők, például Emmanuel Macron és Narendra Modi, valamint nagy figyelemmel kísért személyek, mint Harry herceg, Meghan, Sam Altman és Bill Gates adatai is szerepeltek.",
-   "whyItMatters": "A behatolás több országban élő milliók utazási dokumentumait tette nyilvánvalóvá.",
-   "location": "Globális"
+  "0600489f8aa0": {
+   "title": "Hútita támadások Szaúd-Arábiával szemben és halálos börtönroham Jemenben",
+   "summary": "Jemen hútita csoportja vállalta a Szaúd-Arábiára irányuló, Rijádot, Dzsiddát és egy olajvezetéket célzó támadások felelősségét. Különben a hútik halálos támadásról számoltak be Jemen Saada városában egy börtön ellen, amelyről azt állították, hogy több mint 50 embert ölt meg.",
+   "whyItMatters": null,
+   "location": "Jemen és Szaúd-Arábia"
+  },
+  "cc6d9a11c0e5": {
+   "title": "Izrael új külügyminisztere esküszik, hogy foglalkozik a diplomáciai kapcsolatokkal és a palesztin szenvedéssel",
+   "summary": "Izrael új külügyminisztere, Jair Lapid azt ígérte, hogy foglalkozik az ország diplomáciai kezelésével, és helyreállítja Izrael nemzetközi imázsát. Lapid elítélte a palesztinok elleni támadásokat a megszállt Nyugati Parton, és tragédiának nevezte a Gázában uralkodó életkörülményeket. Kijelentette, hogy Gáza szenvedése nem járul hozzá Izrael biztonságához.",
+   "whyItMatters": "Az új miniszter célja, hogy helyreállítsa Izrael külföldi imázsát, és megrajzolja az utat a palesztinokkal való békéhez.",
+   "location": "Izrael"
+  },
+  "a5f4616805e0": {
+   "title": "Menekült tigris újra elfogva dél-indiai, egy hétig tartó keresés után",
+   "summary": "Indiai tisztviselők egy 12 éves hím pandát fogtak el Dél-Indiában nyolc napos keresés után. A panda december 5-én szökött meg egy Vandalurban, Chennai közelében található mentőközpontból. A keresés során hődrónokat, képzett elefántokat, kutyákat és élő állati csalételt használtak.",
+   "whyItMatters": null,
+   "location": "India"
   }
  }
 }

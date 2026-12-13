@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-12",
- "overview": "Dzisiejsze wydarzenia globalne obejmują zmiany polityczne w Izraelu i Belgii oraz rozwój sytuacji dyplomatycznej dotyczącej Ukrainy. Do istotnych incydentów zaliczają się również eksplozja w Serbii oraz roszczenie związane z cyberbezpieczeństwem dotyczące międzynarodowych danych paszportowych.",
+ "date": "2026-12-13",
+ "overview": "Do globalnych wydarzeń tego dnia należą istotne zmiany polityczne w Izraelu i Francji, obok ważnych międzynarodowych umów handlowych oraz incydentów bezpieczeństwa na całym świecie. Władze badają śmiertelny wybuch w Serbii, podczas gdy różne konflikty regionalne i zmiany dyplomatyczne nadal przyciągają uwagę międzynarodową.",
  "events": {
-  "c560ea3d4aae": {
-   "title": "Nowy premier Izraela Gadi Eisenkot staje w obliczu wyzwań w obliczu zmian politycznych",
-   "summary": "Gadi Eisenkot został nowym premierem Izraela. Prezydent USA Donald Trump zaprosił go do Białego Domu. Eisenkot podjął działania mające na celu ograniczenie przemocy na Zachodnim Brzegu, przywracając zatrzymanie administracyjne dla izraelskich osadników.",
-   "whyItMatters": "Zdolność Eisenkota do odzyskania poparcia za granicą zależy od pokazania postępów w kierunku pokoju na Zachodnim Brzegu, w Gazie i w Iranie.",
-   "location": "Izrael"
-  },
-  "fd0ed74d2569": {
-   "title": "Wybuch w serbskiej fabryce materiałów wybuchowych: co najmniej 11 zabitych, setki rannych",
-   "summary": "W sobotę w fabryce materiałów wybuchowych w pobliżu Belgradu w Serbii doszło do potężnej eksplozji. W wyniku zdarzenia zginęło co najmniej 11 osób, a ponad 1600 zostało rannych; niektóre doniesienia wskazują na ponad 1700 rannych. Wybuch uszkodził pobliskie domy i spowodował konieczność ewakuacji.",
-   "whyItMatters": null,
+  "9107683f945a": {
+   "title": "Śmiertelna eksplozja w serbskiej fabryce materiałów wybuchowych: co najmniej 11 ofiar śmiertelnych, setki rannych",
+   "summary": "Potężna eksplozja w fabryce przemysłu obronnego Prva Iskra w pobliżu Belgradu w Serbii spowodowała śmierć co najmniej 11 osób i rany u ponad 1700. Władze badają przyczynę wielokrotnych eksplozji, nie wykluczając sabotażu.",
+   "whyItMatters": "Incydent skłonił Serbię do ogłoszenia trzydniowego żałoby narodowej.",
    "location": "Serbia"
   },
-  "0c6f466790d0": {
-   "title": "Trump i Putin ogłaszają świąteczne zawieszenia broni oraz wymianę jeńców na Ukrainie",
-   "summary": "Prezydent Donald Trump ogłosił, że prezydent Rosji Władimir Putin zgodził się na dwie przerwy w działaniach wojennych podczas świąt na Ukrainie oraz na porozumienia dotyczące wymiany tysięcy jeńców. Prezydent Ukrainy Wołodymyr Zełenski potwierdził poparcie dla tymczasowego zawieszenia broni i wymiany jeńców po odrębnych rozmowach z prezydentem Trumpem.",
-   "whyItMatters": "Zełenski oświadczył, że rozejm stwarza możliwość negocjacji trwałego pokoju.",
-   "location": "Ukraina"
+  "a52a8b87de33": {
+   "title": "Kanada i Indie finalizują kompleksowe porozumienie handlowe",
+   "summary": "Kanada i Indie osiągnęły ważną umowę handlową – poinformował premier Mark Carney. Donosi się, że porozumienie obniża lub znosi cła na 95 procent wzajemnego handlu i ma na celu ponad dwukrotne zwiększenie handlu dwustronnego do 2030 roku. Umowa ta zapada w czasie, gdy negocjacje handlowe ze Stanami Zjednoczonymi pozostają napięte.",
+   "whyItMatters": "Porozumienie sygnalizuje zmianę w kanadyjskiej polityce zagranicznej i następuje w obliczu światowej wojny handlowej Stanów Zjednoczonych.",
+   "location": "Kanada i Indie"
   },
-  "3e07d31a85ae": {
-   "title": "Premier Belgii Bart De Wever rezygnuje po impasie w sprawie budżetu",
-   "summary": "Premier Belgii Bart De Wever zrezygnował w sobotę po tym, jak jego rząd koalicyjny pięciu partii nie zdołał dojść do porozumienia w sprawie budżetu. Pałac Królewski poinformował, że premier złożył rezygnację swojego rządu w następstwie załamania negocjacji budżetowych. Król Filip przyjął rezygnację, co doprowadziło do kryzysu politycznego w Belgii.",
-   "whyItMatters": "Belgia jest wymieniana jako jeden z krajów najbardziej zadłużonych w Unii Europejskiej, obok Francji i Włoch.",
-   "location": "Belgia"
-  },
-  "873546062557": {
-   "title": "Lekarze w Gazie ratują niemowlę po tym, jak izraelski atak zabił rodziców",
-   "summary": "Lekarze w południowym szpitalu w Gazie przeprowadzili pilną cesarską cięcie, aby wydobyć dziecko, po tym jak jego ciężarna matka i ojciec zginęli w izraelskim ataku powietrznym. Podobno dziecko było w stanie krytycznym, a odłamki znajdowały się blisko jego serca.",
-   "whyItMatters": "Do incydentu doszło w ciągu pierwszych dwóch dni urzędowania Gadi'ego Eisenkota jako nowego premiera Izraela.",
-   "location": "Gaza"
-  },
-  "2b013385df98": {
-   "title": "Internetowo słynny Małpa Punch zmarł w japońskim zoo",
-   "summary": "Punch, 16-miesięczny makak, który zyskał międzynarodową uwagę dzięki więzi z pluszową zabawką, zmarł w zoo w Japonii. Przedstawiciele zoo poinformowali, że makak cierpiał na zakażenie pasożytnicze. Fani zebrali się w zoo w pobliżu Tokio, aby oddać hołd małpie.",
-   "whyItMatters": "Małpa stała się sławna w mediach społecznościowych po tym, jak porzuciła ją matka.",
-   "location": "Japonia"
-  },
-  "a42f4ed8e14e": {
-   "title": "Kataloński separatysta Carles Puigdemont wraca do Hiszpanii po wygnaniu",
-   "summary": "Carles Puigdemont, przywódca katalońskich separatystów, powrócił do Hiszpanii po niemal dekadzie na wygnaniu. Uciekł do Belgii w 2017 roku po nieudanej próbie uzyskania niepodległości, a od tego czasu otrzymał amnestię. Po powrocie dąży do ożywienia nacisków na niepodległość Katalonii.",
-   "whyItMatters": "Jego powrót następuje w momencie, gdy w Madrycie kształtuje się rząd prawicowy.",
-   "location": "Hiszpania"
-  },
-  "0e86b3626573": {
-   "title": "Premier Indii Modi odwiedza Kanadę, aby sfinalizować umowę handlową",
-   "summary": "Premier Indii Narendra Modi przybył w piątek do Toronto na dwudniową wizytę w Kanadzie. Oczekuje się, że spotka się z premierem Kanady Markiem Carneym, aby sfinalizować nową umowę handlową. Wizyta ta stanowi pierwszą oficjalną wizytę dwustronną Modiego w Kanadzie od ponad dekady.",
-   "whyItMatters": "Wizyta następuje po latach napięć dyplomatycznych, a Kanada określiła Indie jako „zaufanego partnera”, z którym zamierza pogłębiać więzi.",
-   "location": "Kanada"
-  },
-  "71f95487e44e": {
-   "title": "Senat USA przyjmuje ustawę o tymczasowym finansowaniu, aby zapobiec zamknięciu rządu",
-   "summary": "Senat USA przyjął ustawę o tymczasowym finansowaniu, aby zapobiec zamknięciu rządu tuż przed terminem o północy. Ustawa, która finansuje większość agencji federalnych do 19 marca, została przyjęta przez Senat i przekazana prezydentowi Donaldowi Trumpowi do podpisu. Było to węższe rozwiązanie przyjęte przez Izbę Reprezentantów po próbach opracowania szerszego pakietu.",
+  "3c1b2694460c": {
+   "title": "Papież Leon mianuje pierwszych siedmiu kardynałów, w tym arcybiskupa Nowego Jorku",
+   "summary": "Papież Leon ogłosił w niedzielę, że po raz pierwszy podczas swojego pontyfikatu mianuje siedmiu nowych kardynałów. Wśród mianowanych są arcybiskup Nowego Jorku Ronald Hicks oraz arcybiskup Paryża Laurent Ulrich. Ceremonia watykańska z okazji mianowania nowych kardynałów zaplanowana jest na 22 lutego.",
    "whyItMatters": null,
+   "location": "Watykan"
+  },
+  "95ba0bdb4f35": {
+   "title": "Premier Izraela Eisenkot wszcznie dochodzenie w sprawie niepowodzeń w zakresie bezpieczeństwa z 7 października",
+   "summary": "Premier Izraela Gadi Eisenkot ogłosił, że jego nowy rząd wszcznie dochodzenie w sprawie niepowodzeń w dziedzinie bezpieczeństwa, które poprzedziły ataki kierowane przez Hamas 7 października 2023 r. W wyniku ataków zginęło ponad 1200 osób, głównie cywilów, a 251 osób wzięto jako zakładników. Eisenkot planuje poddać tę propozycję pod głosowanie na posiedzeniu gabinetu.",
+   "whyItMatters": "Śledztwo dotyczy awarii w zakresie bezpieczeństwa po najkrwawszym dniu w historii Izraela.",
+   "location": "Izrael"
+  },
+  "382063c73b44": {
+   "title": "Francuscy Zieloni popierają Jean-Luca Mélenchona w wyborach prezydenckich w 2027 roku",
+   "summary": "Członkowie francuskiej Partii Zielonych zagłosowali za poparciem kandydatury skrajnie lewicowego polityka Jeana-Luca Mélenchona w wyborach prezydenckich w 2027 r. W wyniku głosowania liderka Zielonych Marine Tondelier wycofała się z rywalizacji o prezydenturę Francji w 2027 r.",
+   "whyItMatters": "Wsparcie ma na celu pomoc w pokonaniu skrajnej prawicy.",
+   "location": "Francja"
+  },
+  "e87f84232bba": {
+   "title": "Zbiórki poparcia i sprzeciwu wobec nowego rządu Izraela ogarniają Tel Awiw",
+   "summary": "Tysiące osób zgromadziło się w Tel Awiwie na demonstracjach popierających i sprzeciwiających się nowemu rządowi Izraela kierowanemu przez Gadi’ego Eisenkota. Protesty przeciwko rządowi obejmowały przypadki przemocy; pojawiały się doniesienia o rannych policjantach oraz o aresztowaniach dokonanych przez władze.",
+   "whyItMatters": "Demonstracje odbyły się, gdy były premier Benjamin Netanjahu wezwał ludzi do wyrażania swoich opinii.",
+   "location": "Izrael"
+  },
+  "c0412407093f": {
+   "title": "Światowe wiecze upamiętniają chińskiego szefa kuchni zabitego w ataku w nowojorskim metrze",
+   "summary": "Chiński szef kuchni Jacky Liang Jiecai, 42 lata, zmarł po tym, jak dwa tygodnie temu został pobity przez nastolatków w metrze w Nowym Jorku. Wydarzenia nazwane „Narodowym Dniem Jacky'ego Lianga” odbyły się w formie wieców i marszów w całych Stanach Zjednoczonych, Europie i Azji. Prezydent Donald Trump oświadczył, że rodzina chińskiego imigranta przybyła do Stanów Zjednoczonych.",
+   "whyItMatters": "Zabójstwo wywołało ogólnokrajowe protesty i czuwania na cześć ofiary.",
    "location": "Stany Zjednoczone"
   },
-  "aacb09648bca": {
-   "title": "Badacz cyberbezpieczeństwa twierdzi, że ma dostęp do milionów paszportów na całym świecie",
-   "summary": "Badacz ds. cyberbezpieczeństwa twierdził, że uzyskał dostęp do danych paszportowych i wizowych z sześciu krajów: Nigerii, Zambii, Fidżi, Etiopii, Sri Lanki i Ghany. Ujawnione dane obejmowały informacje o przywódcach świata, takich jak Emmanuel Macron i Narendra Modi, oraz o znanych osobistościach, takich jak książę Harry, Meghan, Sam Altman i Bill Gates.",
-   "whyItMatters": "Luka ujawniła dokumenty podróży milionów osób z kilku krajów.",
-   "location": "Globalny"
+  "0600489f8aa0": {
+   "title": "Ataki Huti na Arabię Saudyjską i śmiertelny atak na więzienie w Jemenie",
+   "summary": "Jemeńska grupa Huti przyznała się do ataków na Arabię Saudyjską wymierzonych w Rijad, Dżuddę i rurociąg. Odrębnie Huti poinformowali o śmiertelnym ataku na więzienie w Saadzie w Jemenie, w wyniku którego, jak twierdzą, zginęło ponad 50 osób.",
+   "whyItMatters": null,
+   "location": "Jemen i Arabia Saudyjska"
+  },
+  "cc6d9a11c0e5": {
+   "title": "Nowy minister spraw zagranicznych Izraela zapowiada zajęcie się stosunkami dyplomatycznymi i cierpieniem Palestyńczyków",
+   "summary": "Nowy minister spraw zagranicznych Izraela, Jair Lapid, zobowiązał się zająć sposobem, w jaki kraj prowadzi politykę dyplomatyczną, oraz przywrócić międzynarodowy wizerunek Izraela. Lapid potępił także ataki na Palestyńczyków na okupowanym Zachodnim Brzegu i określił warunki życia w Gazie jako tragedię. Stwierdził, że cierpienie Gazy nie przyczynia się do bezpieczeństwa Izraela.",
+   "whyItMatters": "Nowy minister zamierza przywrócić wizerunek Izraela za granicą oraz nakreślić drogę do pokoju z Palestyńczykami.",
+   "location": "Izrael"
+  },
+  "a5f4616805e0": {
+   "title": "Uciekły tygrys ponownie schwytany po tygodniowych poszukiwaniach w południowych Indiach",
+   "summary": "Indyjscy urzędnicy schwytali 12-letniego tygrysa po ośmiodniowych poszukiwaniach w południowych Indiach. Tygrys uciekł z ośrodka ratunkowego w Vandalur, niedaleko Chennai, 5 grudnia. W poszukiwaniach wykorzystano drony termowizyjne, wyszkolone słonie, psy oraz żywe zwierzęta jako przynętę.",
+   "whyItMatters": null,
+   "location": "Indie"
   }
  }
 }

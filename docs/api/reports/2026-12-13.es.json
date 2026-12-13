@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-13",
+ "overview": "Los acontecimientos globales de hoy incluyen avances políticos significativos en Israel y Francia, junto con importantes acuerdos comerciales internacionales e incidentes de seguridad en todo el mundo. Las autoridades investigan una explosión mortal en Serbia, mientras que diversos conflictos regionales y cambios diplomáticos siguen atrayendo la atención internacional.",
+ "events": {
+  "9107683f945a": {
+   "title": "Explosión mortal en fábrica de explosivos serbia deja al menos 11 muertos y cientos heridos",
+   "summary": "Una enorme explosión en la fábrica de la industria de defensa Prva Iskra, cerca de Belgrado, Serbia, ha causado al menos 11 muertos y más de 1.700 heridos. Las autoridades investigan la causa de las múltiples explosiones, sin descartar el sabotaje.",
+   "whyItMatters": "El incidente llevó a Serbia a declarar tres días de luto nacional.",
+   "location": "Serbia"
+  },
+  "a52a8b87de33": {
+   "title": "Canadá e India finalizan un amplio acuerdo comercial",
+   "summary": "Canadá e India han alcanzado un importante acuerdo comercial, según el primer ministro Mark Carney. Se informa de que el acuerdo reduce o elimina los aranceles sobre el 95 % del comercio mutuo y tiene como objetivo más que duplicar el comercio bilateral para 2030. El acuerdo se produce mientras las negociaciones comerciales con Estados Unidos siguen siendo tensas.",
+   "whyItMatters": "El acuerdo marca un cambio en la política exterior canadiense y se produce en medio de la guerra comercial global de Estados Unidos.",
+   "location": "Canadá e India"
+  },
+  "3c1b2694460c": {
+   "title": "El papa León nombra a los primeros siete cardenales, entre ellos el arzobispo de Nueva York",
+   "summary": "El papa León anunció el domingo que nombrará a siete nuevos cardenales por primera vez en su pontificado. Entre los nombrados se encuentran el arzobispo de Nueva York, Ronald Hicks, y el arzobispo de París, Laurent Ulrich. La ceremonia vaticana para instalar a los nuevos cardenales está prevista para el 22 de febrero.",
+   "whyItMatters": null,
+   "location": "Vaticano"
+  },
+  "95ba0bdb4f35": {
+   "title": "El primer ministro israelí Eisenkot iniciará una investigación sobre los fallos de seguridad del 7 de octubre",
+   "summary": "El primer ministro israelí, Gadi Eisenkot, anunció que su nuevo gobierno iniciará una investigación sobre los fallos de seguridad previos a los ataques liderados por Hamás el 7 de octubre de 2023. Los ataques provocaron la muerte de más de 1.200 personas, principalmente civiles, y la toma de 251 rehenes. Eisenkot planea someter la propuesta a votación en una reunión del gabinete.",
+   "whyItMatters": "La investigación aborda los fallos de seguridad tras el día más mortífero de la historia de Israel.",
+   "location": "Israel"
+  },
+  "382063c73b44": {
+   "title": "Los Verdes franceses apoyan a Jean-Luc Mélenchon para las elecciones presidenciales de 2027",
+   "summary": "Los miembros del Partido Verde francés votaron a favor de apoyar la candidatura del político de extrema izquierda Jean-Luc Mélenchon en las elecciones presidenciales de 2027. Como resultado de la votación, la líder de Los Verdes, Marine Tondelier, se retiró de la contienda presidencial francesa de 2027.",
+   "whyItMatters": "El apoyo tiene como objetivo ayudar a derrotar a la extrema derecha.",
+   "location": "Francia"
+  },
+  "e87f84232bba": {
+   "title": "Las manifestaciones a favor y en contra del nuevo gobierno israelí recorren Tel Aviv",
+   "summary": "Miles de personas se reunieron en Tel Aviv para manifestaciones tanto a favor como en contra del nuevo gobierno israelí liderado por Gadi Eisenkot. Las protestas contra el gobierno incluyeron episodios de violencia, con informes de agentes de policía heridos y detenciones realizadas por las autoridades.",
+   "whyItMatters": "Las manifestaciones se produjeron mientras el ex primer ministro Benjamin Netanyahu instaba a la gente a expresar sus opiniones.",
+   "location": "Israel"
+  },
+  "c0412407093f": {
+   "title": "Mítines mundiales rinden homenaje al chef chino asesinado en el ataque del metro de Nueva York",
+   "summary": "El chef chino Jacky Liang Jiecai, de 42 años, murió tras ser golpeado por adolescentes en el metro de Nueva York hace dos semanas. Se celebraron actos denominados \"Día Nacional de Jacky Liang\", con concentraciones y marchas por Estados Unidos, Europa y Asia. El presidente Donald Trump declaró que la familia del inmigrante chino ha llegado a Estados Unidos.",
+   "whyItMatters": "El asesinato desató protestas y vigilias en todo el país para honrar a los fallecidos.",
+   "location": "Estados Unidos"
+  },
+  "0600489f8aa0": {
+   "title": "Ataques hutíes contra Arabia Saudí y letal ataque a una prisión en Yemen",
+   "summary": "El grupo hutí de Yemen reivindicó la responsabilidad de los ataques contra Arabia Saudí dirigidos a Riad, Yeda y un oleoducto. Por separado, los hutíes informaron de un ataque mortal contra una prisión en Saada, Yemen, que, según afirmaron, dejó más de 50 muertos.",
+   "whyItMatters": null,
+   "location": "Yemen y Arabia Saudí"
+  },
+  "cc6d9a11c0e5": {
+   "title": "El nuevo ministro de Asuntos Exteriores de Israel se compromete a abordar las relaciones diplomáticas y el sufrimiento palestino",
+   "summary": "El nuevo ministro de Asuntos Exteriores de Israel, Yair Lapid, se comprometió a abordar la forma en que el país gestiona la diplomacia y a restaurar la imagen internacional de Israel. Lapid también denunció los ataques contra palestinos en Cisjordania ocupada y calificó las condiciones de vida en Gaza como una tragedia. Manifestó que el sufrimiento de Gaza no contribuye a la seguridad de Israel.",
+   "whyItMatters": "El nuevo ministro tiene como objetivo restaurar la imagen de Israel en el extranjero y trazar un camino hacia la paz con los palestinos.",
+   "location": "Israel"
+  },
+  "a5f4616805e0": {
+   "title": "Tigre fugado recapturado tras una búsqueda de una semana en el sur de la India",
+   "summary": "Funcionarios indios capturaron a un tigre macho de 12 años tras una búsqueda de ocho días en el sur de la India. El tigre escapó de un centro de rescate en Vandalur, cerca de Chennai, el 5 de diciembre. La búsqueda contó con drones térmicos, elefantes adiestrados, perros y cebo con animales vivos.",
+   "whyItMatters": null,
+   "location": "India"
+  }
+ }
+}

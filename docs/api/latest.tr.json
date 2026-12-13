@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-12",
- "overview": "Bugünkü küresel gelişmeler arasında İsrail ve Belçika'daki siyasi değişimler ile Ukrayna'ya ilişkin diplomatik gelişmeler yer alıyor. Önemli olaylar arasında ayrıca Sırbiya'da meydana gelen bir patlama ve uluslararası pasaport verilerine ilişkin bir siber güvenlik iddiası bulunuyor.",
+ "date": "2026-12-13",
+ "overview": "Bugünkü küresel gelişmeler arasında İsrail ve Fransa'daki önemli siyasi gelişmelerin yanı sıra dünya çapında büyük uluslararası ticaret anlaşmaları ve güvenlik olayları yer alıyor. Yetkililer, Sırbistan'da meydana gelen ölümcül bir patlamayı soruştururken, çeşitli bölgesel çatışmalar ve diplomatik değişimler uluslararası ilgiyi çekmeye devam ediyor.",
  "events": {
-  "c560ea3d4aae": {
-   "title": "Yeni İsrail Başbakanı Gadi Eisenkot, Siyasi Değişimler Arasında Zorluklarla Karşı Karşıya",
-   "summary": "Gadi Eisenkot, İsrail'in yeni Başbakanı oldu. ABD Başkanı Donald Trump tarafından Beyaz Saray'a davet edildi. Eisenkot, İsrailli yerleşimciler için idari gözaltıyı yeniden uygulayarak Batı Şeria'daki şiddeti dizginlemek için adımlar attı.",
-   "whyItMatters": "Eisenkot'un yurt dışındaki desteği geri kazanma yeteneği, Batı Şeria, Gazze ve İran'da barışa doğru ilerleme kaydedilmesine bağlıdır.",
-   "location": "İsrail"
-  },
-  "fd0ed74d2569": {
-   "title": "Sırbistan'daki patlayıcı fabrikasındaki patlamada en az 11 kişi öldü, yüzlerce kişi yaralandı",
-   "summary": "Cumartesi günü Sırbistan'ın Belgrad kenti yakınlarındaki bir patlayıcı fabrikasında büyük bir patlama meydana geldi. Olay sonucunda en az 11 kişi hayatını kaybetti ve 1.600'den fazla kişi yaralandı; bazı raporlar ise 1.700'den fazla kişinin yaralandığını gösteriyor. Patlama, yakındaki evlere zarar verdi ve tahliyelere neden oldu.",
-   "whyItMatters": null,
+  "9107683f945a": {
+   "title": "Sırp Patlayıcı Fabrikasındaki Ölümcül Patlama En Az 11 Kişiyi Öldürdü, Yüzlercesini Yaraladı",
+   "summary": "Sırbistan'ın Belgrad kenti yakınlarındaki Prva Iskra savunma sanayi fabrikasında meydana gelen devasa patlamada en az 11 kişi hayatını kaybetti ve 1.700'den fazla kişi yaralandı. Yetkililer, sabotaj ihtimali göz ardı edilmeden çoklu patlamaların nedenini araştırıyor.",
+   "whyItMatters": "Olay, Sırbistan'ın üç günlük ulusal yas ilan etmesine yol açtı.",
    "location": "Sırbistan"
   },
-  "0c6f466790d0": {
-   "title": "Trump ve Putin, Ukrayna'da Tatil Süresince Ateşkes ve Esir Takasını Duyurdu",
-   "summary": "Başkan Donald Trump, Rusya Devlet Başkanı Vladimir Putin'in Ukrayna'da iki tatil dönemi ateşkesine ve binlerce esirin takası için düzenlemelere onay verdiğini açıkladı. Ukrayna Devlet Başkanı Volodymyr Zelensky, Başkan Trump ile ayrı ayrı yaptığı görüşmelerin ardından geçici ateşkesi ve esir takasını desteklediğini doğruladı.",
-   "whyItMatters": "Zelensky, ateşkesin kalıcı bir barış için müzakere etme fırsatı sunduğunu belirtti.",
-   "location": "Ukrayna"
+  "a52a8b87de33": {
+   "title": "Kanada ve Hindistan Kapsamlı Ticaret Anlaşmasını Tamamladı",
+   "summary": "Başbakan Mark Carney'e göre Kanada ve Hindistan önemli bir ticaret anlaşmasına vardı. Anlaşmanın karşılıklı ticaretin yüzde 95'inde gümrük tarifelerini azalttığı veya kaldırdığı bildiriliyor ve 2030'a kadar ikili ticareti iki katından fazla artırmayı hedefliyor. Anlaşma, ABD ile ticaret müzakerelerinin gergin seyretmeye devam ettiği bir dönemde geldi.",
+   "whyItMatters": "Anlaşma, Kanada'nın dış politikasında bir değişime işaret ediyor ve ABD'nin küresel ticaret savaşı sırasında gerçekleşiyor.",
+   "location": "Kanada ve Hindistan"
   },
-  "3e07d31a85ae": {
-   "title": "Belçika Başbakanı Bart De Wever, Bütçe Çıkmazının Ardından İstifa Etti",
-   "summary": "Belçika Başbakanı Bart De Wever, beş partili koalisyon hükümeti bütçe konusunda anlaşamayınca Cumartesi günü istifa etti. Kraliyet Sarayı, başbakanın bütçe müzakerelerinin sonuçsuz kalmasının ardından hükümetinin istifasını sunduğunu açıkladı. Kral Philippe istifayı kabul etti; bu da Belçika'da siyasi bir krize yol açtı.",
-   "whyItMatters": "Belçika, Fransa ve İtalya ile birlikte Avrupa Birliği'nin en borçlu ülkelerinden biri olarak bilinmektedir.",
-   "location": "Belçika"
-  },
-  "873546062557": {
-   "title": "Gazze'deki Doktorlar, İsrail Saldırısında Ebeveynlerini Kaybeden Bebeği Kurtardı",
-   "summary": "Gazze'nin güneyindeki bir hastanenin doktorları, hamile annesi ve babası İsrail hava saldırısında öldürüldükten sonra bir bebeği dünyaya getirmek için acil sezaryen yaptı. Haberlere göre bebek, kalbine yakın yerinde şarapnel parçaları bulunması nedeniyle kritik durumdaydı.",
-   "whyItMatters": "Olay, Gadi Eisenkot'un İsrail'in yeni başbakanı olarak görev süresinin ilk iki gününde meydana geldi.",
-   "location": "Gazze"
-  },
-  "2b013385df98": {
-   "title": "İnternette Ünlü Maymun Punch Japon Hayvanat Bahçesinde Öldü",
-   "summary": "Peluş bir oyuncakla kurduğu bağ sayesinde uluslararası ilgi gören 16 aylık makak Punch, Japonya'daki bir hayvanat bahçesinde hayatını kaybetti. Hayvanat bahçesi yetkilileri, makakın paraziter bir enfeksiyonla mücadele ettiğini belirtti. Hayranlar, maymuna saygılarını sunmak için Tokyo yakınlarındaki hayvanat bahçesinde toplandı.",
-   "whyItMatters": "Maymun, annesi tarafından terk edildikten sonra sosyal medyada ünlü oldu.",
-   "location": "Japonya"
-  },
-  "a42f4ed8e14e": {
-   "title": "Katalan Ayrılıkçısı Carles Puigdemont Sürgünden Sonra İspanya'ya Döndü",
-   "summary": "Katalan ayrılıkçı lider Carles Puigdemont, yaklaşık on yıl süren sürgünün ardından İspanya'ya döndü. 2017'de başarısız bir bağımsızlık girişiminin ardından Belçika'ya kaçmış ve o zamandan beri affedilmişti. Dönüşünde Katalan bağımsızlığı yönündeki çabayı yeniden canlandırmaya çalışıyor.",
-   "whyItMatters": "Onun dönüşü, Madrid'de sağcı bir hükümetin şekillenmesiyle gerçekleşiyor.",
-   "location": "İspanya"
-  },
-  "0e86b3626573": {
-   "title": "Hindistan Başbakanı Modi, Ticaret Anlaşmasını Sonuçlandırmak İçin Kanada'ya Gidiyor",
-   "summary": "Hindistan Başbakanı Narendra Modi, Kanada'ya iki günlük bir ziyaret için Cuma günü Toronto'ya geldi. Yeni bir ticaret anlaşmasını sonuçlandırmak üzere Kanada Başbakanı Mark Carney ile görüşmesi bekleniyor. Bu ziyaret, Modi'nin on yılı aşkın sürenin ardından Kanada'ya gerçekleştirdiği ilk resmî ikili ziyareti oluşturuyor.",
-   "whyItMatters": "Ziyaret, yıllar süren diplomatik gerilimlerin ardından geliyor ve Kanada, Hindistan'ı ilişkilerini derinleştirmeyi hedeflediği \"güvenilir ortak\" olarak nitelendirdi.",
-   "location": "Kanada"
-  },
-  "71f95487e44e": {
-   "title": "ABD Senatosu, Hükümetin Kapanmasını Önlemek İçin Geçici Finansman Yasa Tasarısını Kabul Etti",
-   "summary": "ABD Senatosu, hükümetin kapanmasını önlemek için gece yarısı son tarihinin hemen öncesinde geçici finansman yasasını kabul etti. 19 Mart'a kadar çoğu federal kurumu finanse eden yasa tasarısı Senato tarafından kabul edilerek imza için Başkan Donald Trump'a gönderildi. Bu mevzuat, daha kapsamlı bir paket oluşturma girişimlerinin ardından Temsilciler Meclisi'nden geçen daha dar kapsamlı bir düzenlemeydi.",
+  "3c1b2694460c": {
+   "title": "Papa Leo, New York Başpiskoposu da Dahil Olmak Üzere İlk Yedi Kardinali Atadı",
+   "summary": "Papa Leo, Pazar günü papalığı döneminde ilk kez yedi yeni kardinal atayacağını duyurdu. Atananlar arasında New York Başpiskoposu Ronald Hicks ve Paris Başpiskoposu Laurent Ulrich de bulunuyor. Yeni kardinallerin atanması için Vatikan'da düzenlenecek tören 22 Şubat'a planlandı.",
    "whyItMatters": null,
+   "location": "Vatikan"
+  },
+  "95ba0bdb4f35": {
+   "title": "İsrail Başbakanı Eisenkot, 7 Ekim güvenlik başarısızlıklarıyla ilgili soruşturma başlatacak",
+   "summary": "İsrail Başbakanı Gadi Eisenkot, yeni hükümetinin 7 Ekim 2023'te Hamas liderliğindeki saldırılardan önce yaşanan güvenlik başarısızlıklarıyla ilgili soruşturma başlatacağını açıkladı. Saldırılar, ağırlıklı olarak siviller olmak üzere 1.200'den fazla kişinin ölümüne ve 251 rehinenin alınmasına yol açtı. Eisenkot, teklifi kabine toplantısında oylamaya sunmayı planlıyor.",
+   "whyItMatters": "Soruşturma, İsrail tarihinin en ölümcül gününün ardından yaşanan güvenlik aksaklıklarını ele alıyor.",
+   "location": "İsrail"
+  },
+  "382063c73b44": {
+   "title": "Fransız Yeşilleri, 2027 cumhurbaşkanlığı seçimi için Jean-Luc Mélenchon'u destekliyor",
+   "summary": "Fransız Yeşiller Partisi üyeleri, aşırı solcu siyasetçi Jean-Luc Mélenchon'un 2027 cumhurbaşkanlığı seçimindeki adaylığını desteklemek için oy kullandı. Oylamanın sonucunda Yeşiller lideri Marine Tondelier, 2027 Fransız cumhurbaşkanlığı yarışından çekildi.",
+   "whyItMatters": "Destek, aşırı sağın yenilmesine yardımcı olmak amacı taşıyor.",
+   "location": "Fransa"
+  },
+  "e87f84232bba": {
+   "title": "Yeni İsrail hükümetine destek ve karşıt mitingler Tel Aviv'i sardı",
+   "summary": "Binlerce kişi, Gadi Eisenkot liderliğindeki yeni İsrail hükümetini destekleyen ve karşı çıkan gösteriler için Tel Aviv'de toplandı. Hükümete yönelik protestolarda şiddet olayları yaşandı; polisin yaralandığına ve yetkililer tarafından tutuklamalar yapıldığına dair haberler geldi.",
+   "whyItMatters": "Gösteriler, eski Başbakan Binyamin Netanyahu'nun halkı görüşlerini dile getirmeye çağırmasıyla meydana geldi.",
+   "location": "İsrail"
+  },
+  "c0412407093f": {
+   "title": "Dünya Çapındaki Dayanışma Gösterileri, New York Metro Saldırısında Öldürülen Çinli Şefi Onurlandırdı",
+   "summary": "42 yaşındaki Çinli şef Jacky Liang Jiecai, iki hafta önce New York City metrounda gençler tarafından dövülmesinin ardından hayatını kaybetti. \"Ulusal Jacky Liang Günü\" olarak adlandırılan etkinlikler, ABD, Avrupa ve Asya genelinde mitingler ve yürüyüşlerle gerçekleştirildi. Başkan Donald Trump, Çinli göçmenin ailesinin Amerika Birleşik Devletleri'ne ulaştığını açıkladı.",
+   "whyItMatters": "Cinayet, ülke çapında protestolara ve ölenleri anmak için düzenlenen uyanık nöbetlerine yol açtı.",
    "location": "Amerika Birleşik Devletleri"
   },
-  "aacb09648bca": {
-   "title": "Siber Güvenlik Araştırmacısı, Dünya Çapında Milyonlarca Pasapora Erişim Olduğunu İddia Ediyor",
-   "summary": "Bir siber güvenlik araştırmacısı, Nijerya, Zambiya, Fiji, Etiyopya, Sri Lanka ve Gana olmak üzere altı ülkenin pasaport ve vize kayıtlarına eriştiğini iddia etti. Sızdırılan veriler arasında Emmanuel Macron ve Narendra Modi gibi dünya liderlerinin yanı sıra Prens Harry, Meghan, Sam Altman ve Bill Gates gibi tanınmış isimlerin kayıtları da yer alıyordu.",
-   "whyItMatters": "Açık, birden fazla ülkedeki milyonlarca kişinin seyahat belgelerini ortaya çıkardı.",
-   "location": "Küresel"
+  "0600489f8aa0": {
+   "title": "Husilerin Suudi Arabistan'a Saldırıları ve Yemen'de Ölümcül Cezaevi Saldırısı",
+   "summary": "Yemen'deki Husi grubu, Suudi Arabistan'a yönelik Riyad, Cidde ve bir boru hattını hedef alan saldırıların sorumluluğunu üstlendi. Ayrıca Husiler, Yemen'in Saada kentindeki bir hapishaneye düzenlenen ve 50'den fazla kişinin öldüğünü belirttikleri ölümcül saldırıyı bildirdi.",
+   "whyItMatters": null,
+   "location": "Yemen ve Suudi Arabistan"
+  },
+  "cc6d9a11c0e5": {
+   "title": "İsrail'in Yeni Dışişleri Bakanı, Diplomatik İlişkileri ve Filistinlilerin Çektiği Acıları Ele Alacağına Söz Verdi",
+   "summary": "İsrail'in yeni Dışişleri Bakanı Yair Lapid, ülkenin diplomasiyi yürütme biçimini ele alacağına ve İsrail'in uluslararası imajını yeniden tesis edeceğine söz verdi. Lapid ayrıca işgal altındaki Batı Şeria'da Filistinlilere yönelik saldırıları kınadı ve Gazze'deki yaşam koşullarını bir trajedi olarak nitelendirdi. Gazze'nin çektiği acının İsrail'in güvenliğine katkı sağlamadığını belirtti.",
+   "whyItMatters": "Yeni bakan, İsrail'in yurt dışındaki imajını yeniden tesis etmeyi ve Filistinlilerle barışa giden bir yol haritası çizmeyi amaçlıyor.",
+   "location": "İsrail"
+  },
+  "a5f4616805e0": {
+   "title": "Güney Hindistan'da Bir Haftalık Aramanın Ardından Kaçan Kaplan Yeniden Yakalandı",
+   "summary": "Hindistanlı yetkililer, Güney Hindistan'da sekiz günlük bir aramanın ardından 12 yaşındaki bir erkek kaplanı yakaladı. Kaplan, 5 Aralık'ta Chennai yakınlarındaki Vandalur'daki bir kurtarma merkezinden kaçmıştı. Aramada termal dronlar, eğitilmiş filler, köpekler ve canlı hayvan yemi kullanıldı.",
+   "whyItMatters": null,
+   "location": "Hindistan"
   }
  }
 }

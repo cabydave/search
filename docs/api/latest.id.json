@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-12",
- "overview": "Peristiwa global hari ini mencakup perubahan politik di Israel dan Belgia, serta perkembangan diplomatik terkait Ukraina. Insiden penting lainnya juga melibatkan ledakan di Serbia dan klaim keamanan siber terkait data paspor internasional.",
+ "date": "2026-12-13",
+ "overview": "Peristiwa global hari ini mencakup perkembangan politik penting di Israel dan Prancis, bersamaan dengan perjanjian perdagangan internasional utama serta insiden keamanan di seluruh dunia. Pihak berwenang sedang menyelidiki ledakan mematikan di Serbia, sementara berbagai konflik regional dan pergeseran diplomatik terus menarik perhatian internasional.",
  "events": {
-  "c560ea3d4aae": {
-   "title": "Perdana Menteri Israel Baru Gadi Eisenkot Menghadapi Tantangan di Tengah Perubahan Politik",
-   "summary": "Gadi Eisenkot telah menjadi Perdana Menteri baru Israel. Ia telah diundang ke Gedung Putih oleh Presiden AS Donald Trump. Eisenkot telah mengambil langkah-langkah untuk menekan kekerasan di Tepi Barat dengan menghidupkan kembali penahanan administratif bagi pemukim Israel.",
-   "whyItMatters": "Kemampuan Eisenkot untuk merebut kembali dukungan dari luar negeri bergantung pada penunjukan kemajuan menuju perdamaian di Tepi Barat, Gaza, dan Iran.",
-   "location": "Israel"
-  },
-  "fd0ed74d2569": {
-   "title": "Ledakan di pabrik bahan peledak Serbia menewaskan sedikitnya 11 orang, melukai ratusan",
-   "summary": "Ledakan besar terjadi di sebuah pabrik bahan peledak dekat Belgrade, Serbia, pada hari Sabtu. Insiden tersebut menyebabkan setidaknya 11 orang tewas dan lebih dari 1.600 orang terluka, dengan beberapa laporan menunjukkan lebih dari 1.700 orang terluka. Ledakan itu merusak rumah-rumah di sekitar dan memaksa evakuasi.",
-   "whyItMatters": null,
+  "9107683f945a": {
+   "title": "Ledakan Mematikan di Pabrik Bahan Peledak Serbia Menewaskan Setidaknya 11 Orang, Melukai Ratusan",
+   "summary": "Ledakan besar di pabrik industri pertahanan Prva Iskra dekat Belgrade, Serbia, menewaskan setidaknya 11 orang dan melukai lebih dari 1.700 orang. Pihak berwenang sedang menyelidiki penyebab serangkaian ledakan tersebut, dengan kemungkinan sabotase belum dapat dikesampingkan.",
+   "whyItMatters": "Insiden tersebut mendorong Serbia untuk memulai masa berkabung nasional selama tiga hari.",
    "location": "Serbia"
   },
-  "0c6f466790d0": {
-   "title": "Trump dan Putin Umumkan Gencatan Senjata Saat Libur dan Pertukaran Tawanan di Ukraina",
-   "summary": "Presiden Donald Trump mengumumkan bahwa Presiden Rusia Vladimir Putin menyetujui gencatan senjata selama hari libur di Ukraina sebanyak dua kali serta pengaturan pertukaran ribuan tawanan. Presiden Ukraina Volodymyr Zelensky mengonfirmasi dukungan terhadap gencatan senjata sementara dan pertukaran tawanan setelah melakukan pembicaraan terpisah dengan Presiden Trump.",
-   "whyItMatters": "Zelensky menyatakan gencatan senjata merupakan peluang untuk bernegosiasi perdamaian yang berkelanjutan.",
-   "location": "Ukraina"
+  "a52a8b87de33": {
+   "title": "Kanada dan India Menyelesaikan Perjanjian Perdagangan Komprehensif",
+   "summary": "Kanada dan India telah mencapai kesepakatan perdagangan besar, menurut Perdana Menteri Mark Carney. Kesepakatan tersebut dilaporkan akan mengurangi atau menghapus tarif pada 95 persen perdagangan timbal balik dan bertujuan untuk lebih dari menggandakan perdagangan bilateral pada 2030. Kesepakatan ini muncul saat negosiasi perdagangan dengan Amerika Serikat masih tegang.",
+   "whyItMatters": "Perjanjian ini menandakan pergeseran dalam kebijakan luar negeri Kanada dan terjadi di tengah perang perdagangan global Amerika Serikat.",
+   "location": "Kanada dan India"
   },
-  "3e07d31a85ae": {
-   "title": "Perdana Menteri Belgia Bart De Wever Mengundurkan Diri Setelah Kemacetan Anggaran",
-   "summary": "Perdana Menteri Belgia Bart De Wever mengundurkan diri pada hari Sabtu setelah pemerintahan koalisi lima partainya gagal mencapai kesepakatan mengenai anggaran. Istana Kerajaan menyatakan bahwa perdana menteri menyerahkan pengunduran diri pemerintahannya menyusul gagalnya negosiasi anggaran. Raja Philippe menerima pengunduran diri tersebut, sehingga memicu krisis politik di Belgia.",
-   "whyItMatters": "Belgia tercatat sebagai salah satu negara dengan utang tertinggi di Uni Eropa, sejajar dengan Prancis dan Italia.",
-   "location": "Belgia"
-  },
-  "873546062557": {
-   "title": "Dokter Gaza Selamatkan Bayi Setelah Serangan Israel Membunuh Orang Tuanya",
-   "summary": "Para dokter di sebuah rumah sakit di Gaza selatan melakukan operasi sesar darurat untuk melahirkan seorang bayi setelah ibu dan ayahnya yang sedang hamil tewas dalam serangan udara Israel. Dilaporkan bahwa bayi tersebut berada dalam kondisi kritis dengan serpihan peluru dekat jantungnya.",
-   "whyItMatters": "Insiden tersebut terjadi pada dua hari pertama masa jabatan Gadi Eisenkot sebagai perdana menteri baru Israel.",
-   "location": "Gaza"
-  },
-  "2b013385df98": {
-   "title": "Monkey Punch yang Terkenal di Internet Meninggal di Kebun Binatang Jepang",
-   "summary": "Punch, seekor monyet makak berusia 16 bulan yang mendapat perhatian internasional karena ikatannya dengan mainan boneka, telah meninggal di sebuah kebun binatang di Jepang. Pihak kebun binatang menyatakan bahwa monyet makak tersebut menderita infeksi parasit. Para penggemar berkumpul di kebun binatang dekat Tokyo untuk memberikan penghormatan kepada monyet itu.",
-   "whyItMatters": "Monyet itu menjadi terkenal di media sosial setelah ditinggalkan oleh induknya.",
-   "location": "Jepang"
-  },
-  "a42f4ed8e14e": {
-   "title": "Separatis Katalan Carles Puigdemont Kembali ke Spanyol Setelah Pengasingan",
-   "summary": "Carles Puigdemont, seorang pemimpin separatis Katalan, telah kembali ke Spanyol setelah hampir satu dekade dalam pengasingan. Ia melarikan diri ke Belgia pada 2017 menyusul upaya kemerdekaan yang gagal dan sejak itu telah diberikan amnesti. Setelah kembali, ia berupaya menghidupkan kembali dorongan menuju kemerdekaan Katalan.",
-   "whyItMatters": "Kembalinya ia terjadi saat pemerintahan sayap kanan mulai terbentuk di Madrid.",
-   "location": "Spanyol"
-  },
-  "0e86b3626573": {
-   "title": "Perdana Menteri India Modi Kunjungi Kanada untuk Menyelesaikan Kesepakatan Perdagangan",
-   "summary": "Perdana Menteri India Narendra Modi tiba di Toronto pada hari Jumat untuk kunjungan dua hari ke Kanada. Ia diperkirakan akan bertemu dengan Perdana Menteri Kanada Mark Carney untuk menyelesaikan kesepakatan perdagangan baru. Kunjungan ini menandai kunjungan bilateral resmi pertama Modi ke Kanada dalam lebih dari satu dekade.",
-   "whyItMatters": "Kunjungan ini terjadi setelah bertahun-tahun ketegangan diplomatik, dan Kanada menyebut India sebagai \"mitra yang dapat dipercaya\" yang ingin ia perdalam hubungannya.",
-   "location": "Kanada"
-  },
-  "71f95487e44e": {
-   "title": "Senat AS Mengesahkan Rancangan Undang-Undang Pendanaan Sementara untuk Mencegah Pemadaman Pemerintahan",
-   "summary": "Senat AS mengesahkan rancangan undang-undang pendanaan sementara untuk mencegah penutupan pemerintah tepat sebelum tenggat tengah malam. Rancangan undang-undang yang membiayai sebagian besar lembaga federal hingga 19 Maret itu disahkan oleh Senat dan dikirim kepada Presiden Donald Trump untuk ditandatangani. Rancangan undang-undang tersebut merupakan langkah yang lebih sempit setelah disahkan oleh Dewan Perwakilan Rakyat, menyusul upaya menyusun paket yang lebih luas.",
+  "3c1b2694460c": {
+   "title": "Paus Leo Menunjuk Tujuh Kardinal Pertama, Termasuk Uskup Agung New York",
+   "summary": "Paus Leo mengumumkan pada hari Minggu bahwa ia akan menunjuk tujuh kardinal baru untuk pertama kalinya selama masa kepausannya. Mereka yang ditunjuk antara lain Uskup Agung New York Ronald Hicks dan Uskup Agung Paris Laurent Ulrich. Upacara Vatikan untuk mengangkat para kardinal baru dijadwalkan pada 22 Februari.",
    "whyItMatters": null,
+   "location": "Vatikan"
+  },
+  "95ba0bdb4f35": {
+   "title": "Perdana Menteri Israel Eisenkot akan membuka penyelidikan atas kegagalan keamanan pada 7 Oktober",
+   "summary": "Perdana Menteri Israel Gadi Eisenkot mengumumkan bahwa pemerintah barunya akan meluncurkan penyelidikan terhadap kegagalan keamanan yang mendahului serangan yang dipimpin Hamas pada 7 Oktober 2023. Serangan tersebut menyebabkan tewasnya lebih dari 1.200 orang, sebagian besar warga sipil, dan penculikan 251 sandera. Eisenkot berencana mengajukan usulan tersebut untuk diputuskan dalam rapat kabinet.",
+   "whyItMatters": "Pertanyaan tersebut membahas kegagalan keamanan setelah hari paling mematikan dalam sejarah Israel.",
+   "location": "Israel"
+  },
+  "382063c73b44": {
+   "title": "French Greens mendukung Jean-Luc Mélenchon untuk pemilihan presiden 2027",
+   "summary": "Anggota Partai Hijau Prancis memutuskan untuk mendukung pencalonan politisi sayap kiri ekstrem Jean-Luc Mélenchon dalam pemilihan presiden 2027. Akibat pemungutan suara tersebut, pemimpin Partai Hijau Marine Tondelier menarik diri dari persaingan pemilihan presiden Prancis 2027.",
+   "whyItMatters": "Dukungan ini dimaksudkan untuk membantu mengalahkan kelompok sayap kanan ekstrem.",
+   "location": "Prancis"
+  },
+  "e87f84232bba": {
+   "title": "Aksi dukungan dan penolakan terhadap pemerintah Israel baru memenuhi Tel Aviv",
+   "summary": "Ribuan orang berkumpul di Tel Aviv untuk demonstrasi yang mendukung maupun menentang pemerintah Israel baru yang dipimpin oleh Gadi Eisenkot. Aksi protes terhadap pemerintah tersebut mencakup insiden kekerasan, dengan laporan tentang polisi yang terluka dan penangkapan yang dilakukan oleh aparat.",
+   "whyItMatters": "Demonstrasi tersebut terjadi saat mantan Perdana Menteri Benjamin Netanyahu menyerukan agar masyarakat menyuarakan pendapat mereka.",
+   "location": "Israel"
+  },
+  "c0412407093f": {
+   "title": "Aksi Solidaritas Global Menghormati Koki Tionghoa yang Tewas dalam Serangan di Kereta Bawah Tanah New York",
+   "summary": "Koki Tionghoa Jacky Liang Jiecai, 42 tahun, meninggal setelah dipukuli oleh sekelompok remaja di kereta bawah tanah New York City dua minggu lalu. Acara-acara yang disebut \"Hari Nasional Jacky Liang\" digelar dengan aksi unjuk rasa dan pawai di seluruh AS, Eropa, dan Asia. Presiden Donald Trump menyatakan bahwa keluarga imigran Tionghoa tersebut telah tiba di Amerika Serikat.",
+   "whyItMatters": "Pembunuhan itu memicu protes dan upacara peringatan di seluruh negeri untuk menghormati para korban yang tewas.",
    "location": "Amerika Serikat"
   },
-  "aacb09648bca": {
-   "title": "Peneliti Keamanan Siber Klaim Memiliki Akses ke Jutaan Paspor di Seluruh Dunia",
-   "summary": "Seorang peneliti keamanan siber mengklaim telah mengakses catatan paspor dan visa dari enam negara: Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, dan Ghana. Data yang bocor mencakup catatan para pemimpin dunia, seperti Emmanuel Macron dan Narendra Modi, serta tokoh-tokoh terkenal seperti Pangeran Harry, Meghan, Sam Altman, dan Bill Gates.",
-   "whyItMatters": "Pelanggaran keamanan tersebut mengungkap dokumen perjalanan jutaan orang dari berbagai negara.",
-   "location": "Global"
+  "0600489f8aa0": {
+   "title": "Serangan Houthi terhadap Arab Saudi dan Serangan Mematikan di Penjara di Yaman",
+   "summary": "Kelompok Houthi Yaman mengklaim bertanggung jawab atas serangan-serangan terhadap Arab Saudi yang menyasar Riyadh, Jeddah, dan sebuah pipa. Secara terpisah, Houthi melaporkan serangan mematikan terhadap sebuah penjara di Saada, Yaman, yang menurut mereka menewaskan lebih dari 50 orang.",
+   "whyItMatters": null,
+   "location": "Yaman dan Arab Saudi"
+  },
+  "cc6d9a11c0e5": {
+   "title": "Menteri Luar Negeri Israel yang Baru Berjanji Akan Menangani Hubungan Diplomatik dan Penderitaan Rakyat Palestina",
+   "summary": "Menteri Luar Negeri baru Israel, Yair Lapid, berjanji akan menangani cara negara itu menjalankan diplomasi dan memulihkan citra internasional Israel. Lapid juga mengecam serangan terhadap warga Palestina di Tepi Barat yang diduduki dan menyebut kondisi hidup di Gaza sebagai tragedi. Ia menyatakan bahwa penderitaan Gaza tidak berkontribusi terhadap keamanan Israel.",
+   "whyItMatters": "Menteri baru bertujuan memulihkan citra Israel di luar negeri dan merumuskan jalan menuju perdamaian dengan warga Palestina.",
+   "location": "Israel"
+  },
+  "a5f4616805e0": {
+   "title": "Harimau yang Melarikan Diri Ditangkap Kembali Setelah Pencarian Selama Seminggu di India Selatan",
+   "summary": "Pejabat India menangkap seekor harimau jantan berusia 12 tahun setelah pencarian selama delapan hari di India selatan. Harimau itu melarikan diri dari pusat penyelamatan di Vandalur, dekat Chennai, pada 5 Desember. Pencarian tersebut melibatkan drone termal, gajah yang telah dilatih, anjing, dan umpan berupa hewan hidup.",
+   "whyItMatters": null,
+   "location": "India"
   }
  }
 }
