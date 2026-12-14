@@ -1,66 +1,66 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-13",
- "overview": "Gli eventi globali di oggi includono sviluppi politici significativi in Israele e in Francia, insieme a importanti accordi commerciali internazionali e incidenti di sicurezza in tutto il mondo. Le autorità stanno indagando su un'esplosione mortale in Serbia, mentre vari conflitti regionali e cambiamenti diplomatici continuano ad attirare l'attenzione internazionale.",
+ "date": "2026-12-14",
+ "overview": "Gli eventi globali di oggi includono sviluppi politici in Israele e in Russia, insieme a disastri naturali e incidenti internazionali. Le notizie rilevanti riguardano anche interruzioni economiche, tra cui un grave guasto a un servizio Microsoft che ha colpito una compagnia aerea indiana, e la violenza in corso in Colombia.",
  "events": {
-  "9107683f945a": {
-   "title": "L'esplosione mortale presso la fabbrica di esplosivi serba uccide almeno 11 persone e ne ferisce centinaia",
-   "summary": "Una massiccia esplosione presso lo stabilimento dell'industria difensiva Prva Iskra vicino a Belgrado, in Serbia, ha ucciso almeno 11 persone e ne ha ferite più di 1.700. Le autorità stanno indagando sulla causa delle molteplici esplosioni, senza escludere il sabotaggio.",
-   "whyItMatters": "L'incidente ha indotto la Serbia a dichiarare tre giorni di lutto nazionale.",
-   "location": "Serbia"
+  "530ddc8d0630": {
+   "title": "Il nuovo governo israeliano approva un'indagine sugli attacchi del 7 ottobre",
+   "summary": "Il nuovo governo israeliano ha approvato una commissione d'inchiesta statale sugli attacchi del 7 ottobre 2023 guidati da Hamas. L'indagine esaminerà le carenze che hanno portato alla violazione della sicurezza e includerà l'esame delle azioni dell'ex primo ministro Benjamin Netanyahu.",
+   "whyItMatters": "La mossa è vista come un tentativo della nuova coalizione di prendere le distanze dalla guida del precedente governo di Benjamin Netanyahu.",
+   "location": "Israele"
   },
-  "a52a8b87de33": {
-   "title": "Canada e India definiscono un ampio accordo commerciale",
-   "summary": "Secondo il primo ministro Mark Carney, Canada e India hanno raggiunto un importante accordo commerciale. Si riferisce che l'intesa riduca o elimini le tariffe sul 95 per cento del commercio reciproco e miri a più che raddoppiare il commercio bilaterale entro il 2030. L'accordo arriva mentre i negoziati commerciali con gli Stati Uniti restano tesi.",
-   "whyItMatters": "L'accordo segnala un cambiamento nella politica estera canadese e avviene nel contesto della guerra commerciale globale degli Stati Uniti.",
-   "location": "Canada e India"
+  "73fc43e59d39": {
+   "title": "Trump ospita il vertice del G20 in Florida, con incontro programmato con il leader israeliano",
+   "summary": "Il presidente Donald Trump ha ospitato i leader del G20 nel suo resort in Florida. Il nuovo leader israeliano Gadi Eisenkot incontrerà Trump la prossima settimana, e il vertice del G20 prevede anche discussioni sull'intelligenza artificiale.",
+   "whyItMatters": "Il vertice prevede discussioni su questioni globali e include incontri tra i leader mondiali.",
+   "location": "Florida"
   },
-  "3c1b2694460c": {
-   "title": "Papa Leone nomina i primi sette cardinali, tra cui l'arcivescovo di New York",
-   "summary": "Domenica papa Leone ha annunciato che nominerà sette nuovi cardinali per la prima volta durante il suo pontificato. Tra i nominati figurano l'arcivescovo di New York Ronald Hicks e l'arcivescovo di Parigi Laurent Ulrich. La cerimonia vaticana per l'insediamento dei nuovi cardinali è prevista per il 22 febbraio.",
+  "b64be6f2ea39": {
+   "title": "La Russia conferma tre cessate il fuoco festivi in Ucraina",
+   "summary": "Le forze armate russe hanno annunciato lunedì che osserveranno tre cessate il fuoco in Ucraina durante le festività di Natale e Capodanno. Le cessate il fuoco, ordinate dal presidente russo Vladimir Putin, saranno in vigore durante la festività occidentale di Natale, dal 24 al 26 dicembre.",
    "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin si rivolge al G20 tramite collegamento video, nega l'\"invasione\" dell'Ucraina",
+   "summary": "Il presidente russo Vladimir Putin si è espresso in videoconferenza al vertice del G20, affermando che la guerra in Ucraina riguarda la \"autodeterminazione\" e che la Russia è pronta a collaborare con l'Ucraina, gli Stati Uniti e l'Europa. Durante il suo intervento, Putin ha anche criticato le sanzioni occidentali contro la Russia. Il primo ministro britannico Andy Burnham ha giurato di \"denunciare\" la Russia al G20.",
+   "whyItMatters": "Le dichiarazioni di Putin e del Regno Unito riguardo al conflitto in Ucraina evidenziano prospettive internazionali divergenti sulla guerra.",
+   "location": "Ucraina"
+  },
+  "930bebc2da42": {
+   "title": "Terremoto: almeno 61 morti nel nord-ovest della Cina",
+   "summary": "Un forte terremoto ha colpito la provincia del Gansu, nel nord-ovest della Cina, uccidendo almeno 61-62 persone e ferendone tra 120 e 129. Le squadre di soccorso stanno operando in condizioni innevate e sotto lo zero mentre cercano sopravvissuti tra gli edifici crollati.",
+   "whyItMatters": null,
+   "location": "Cina"
+  },
+  "67df714debd7": {
+   "title": "Papa Leone XIV annuncia i primi sette nuovi cardinali",
+   "summary": "Domenica papa Leone XIV ha annunciato la nomina di sette nuovi cardinali. Tra i nominati figurano Ronald Aldon Hicks, arcivescovo di New York, e l'arcivescovo di Parigi. Il gruppo comprende due arcivescovi provenienti dall'Africa.",
+   "whyItMatters": "La nomina di nuovi cardinali fa parte del processo per i chierici che alla fine eleggeranno il suo successore.",
    "location": "Vaticano"
   },
-  "95ba0bdb4f35": {
-   "title": "Il primo ministro israeliano Eisenkot avvierà un'indagine sulle carenze di sicurezza del 7 ottobre",
-   "summary": "Il primo ministro israeliano Gadi Eisenkot ha annunciato che il suo nuovo governo avvierà un'indagine sulle carenze di sicurezza precedenti agli attacchi guidati da Hamas del 7 ottobre 2023. Gli attacchi hanno causato la morte di oltre 1.200 persone, per lo più civili, e il sequestro di 251 ostaggi. Eisenkot intende sottoporre la proposta a votazione in una riunione del gabinetto.",
-   "whyItMatters": "L'inchiesta riguarda le carenze di sicurezza verificatesi dopo il giorno più mortale nella storia di Israele.",
-   "location": "Israele"
+  "a3c4a157c27d": {
+   "title": "Violenza guerrigliera provoca almeno 19 morti in Colombia",
+   "summary": "Almeno 19 persone sono state uccise in Colombia durante un'ondata di violenza. Gli attacchi si sono verificati mentre i gruppi guerriglieri reagivano agli sforzi del presidente Abelardo de la Espriella per reprimere diversi gruppi.",
+   "whyItMatters": "La violenza è legata al tentativo del presidente de la Espriella di imporre le politiche del suo governo di destra.",
+   "location": "Colombia"
   },
-  "382063c73b44": {
-   "title": "Les Verts sostengono Jean-Luc Mélenchon per le elezioni presidenziali del 2027",
-   "summary": "I membri del Partito Verde francese hanno votato a favore della candidatura del politico di estrema sinistra Jean-Luc Mélenchon alle elezioni presidenziali del 2027. In seguito al voto, la leader dei Verdi Marine Tondelier si è ritirata dalla corsa alla presidenza francese del 2027.",
-   "whyItMatters": "Il sostegno è finalizzato ad aiutare a sconfiggere l'estrema destra.",
+  "e9a427891a18": {
+   "title": "L'UE sanziona l'Iran per gli attacchi informatici ai supermercati francesi",
+   "summary": "L'Unione europea ha imposto sanzioni contro un'unità informatica gestita dalle Guardie rivoluzionarie iraniane e contro tre comandanti. Le sanzioni sono arrivate in seguito ad attacchi informatici che hanno preso di mira frigoriferi e congelatori commerciali in tutta la Francia nell'ottobre scorso. L'UE ha affermato che l'unità ha condotto campagne su larga scala contro sistemi di controllo industriale a scopo di sabotaggio.",
+   "whyItMatters": "L'UE ha definito gli attacchi azioni maliziose contro la Francia e altri paesi.",
    "location": "Francia"
   },
-  "e87f84232bba": {
-   "title": "Mobilitazioni a favore e contro il nuovo governo israeliano travolgono Tel Aviv",
-   "summary": "Migliaia di persone si sono radunate a Tel Aviv per manifestazioni sia a sostegno sia contro il nuovo governo israeliano guidato da Gadi Eisenkot. Le proteste contro il governo hanno incluso episodi di violenza, con segnalazioni di poliziotti feriti e arresti effettuati dalle autorità.",
-   "whyItMatters": "Le manifestazioni si sono svolte mentre l'ex Primo Ministro Benjamin Netanyahu ha esortato la popolazione a esprimere le proprie opinioni.",
-   "location": "Israele"
-  },
-  "c0412407093f": {
-   "title": "Manifestazioni globali rendono omaggio al cuoco cinese ucciso nell'attacco alla metropolitana di New York",
-   "summary": "Lo chef cinese Jacky Liang Jiecai, 42 anni, è morto dopo essere stato picchiato da adolescenti sulla metropolitana di New York due settimane fa. Si sono tenuti eventi denominati \"Giornata nazionale di Jacky Liang\", con raduni e marce in tutto il mondo: Stati Uniti, Europa e Asia. Il presidente Donald Trump ha dichiarato che la famiglia dell'immigrato cinese è arrivata negli Stati Uniti.",
-   "whyItMatters": "L'omicidio ha scatenato proteste e veglie in tutto il paese per onorare la vittima.",
-   "location": "Stati Uniti"
-  },
-  "0600489f8aa0": {
-   "title": "Attacchi degli Houthi contro l'Arabia Saudita e mortale aggressione a una prigione nello Yemen",
-   "summary": "Il gruppo Houthi dello Yemen ha rivendicato la responsabilità di attacchi contro l'Arabia Saudita che hanno preso di mira Riyadh, Jeddah e un oleodotto. Separatamente, gli Houthi hanno riferito di un attacco mortale a una prigione a Saada, in Yemen, per il quale hanno dichiarato che sono state uccise più di 50 persone.",
+  "d5971b4e1d6f": {
+   "title": "Interruzione Microsoft causa centinaia di cancellazioni di voli per IndiGo",
+   "summary": "La più grande compagnia aerea dell'India, IndiGo, ha annullato oltre 200 voli a causa di un'interruzione globale di un servizio Microsoft che ne ha influenzato le operazioni. IndiGo ha dichiarato che i propri sistemi erano stati ripristinati e che le operazioni stavano tornando alla normalità. Microsoft ha affermato di non aver trovato indicazioni che l'interruzione fosse causata da una violazione della sicurezza informatica.",
    "whyItMatters": null,
-   "location": "Yemen e Arabia Saudita"
+   "location": "India"
   },
-  "cc6d9a11c0e5": {
-   "title": "Il nuovo ministro degli Esteri di Israele si impegna a occuparsi delle relazioni diplomatiche e della sofferenza palestinese",
-   "summary": "Il nuovo ministro degli Esteri di Israele, Yair Lapid, si è impegnato ad affrontare il modo in cui il Paese gestisce la diplomazia e a ripristinare l'immagine internazionale di Israele. Lapid ha inoltre denunciato gli attacchi contro i palestinesi nella Cisgiordania occupata e ha definito una tragedia le condizioni di vita a Gaza. Ha affermato che la sofferenza di Gaza non contribuisce alla sicurezza di Israele.",
-   "whyItMatters": "Il nuovo ministro mira a ripristinare l'immagine di Israele all'estero e a delineare un percorso verso la pace con i palestinesi.",
-   "location": "Israele"
-  },
-  "a5f4616805e0": {
-   "title": "Tigre fuggita ricatturata dopo una ricerca durata una settimana nell'India meridionale",
-   "summary": "Le autorità indiane hanno catturato un tigre maschio di 12 anni dopo una ricerca durata otto giorni nel sud dell'India. Il tigre era fuggito da un centro di recupero a Vandalur, vicino a Chennai, il 5 dicembre. La ricerca ha coinvolto droni termici, elefanti addestrati, cani e esche costituite da animali vivi.",
+  "d7a23d082718": {
+   "title": "Decine di persone temono di essere intrappolate dopo l'esplosione in una miniera di carbone del Bengala Occidentale",
+   "summary": "Si teme che più di 50 lavoratori siano intrappolati sottoterra dopo un'esplosione in una miniera di carbone nel Bengala Occidentale, in India. Le autorità hanno dichiarato che i livelli di monossido di carbonio hanno impedito ai soccorritori di raggiungere i lavoratori. Un ministro statale ha riferito che 57 persone si trovavano ancora all'interno.",
    "whyItMatters": null,
    "location": "India"
   }

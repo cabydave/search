@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pl",
+ "date": "2026-12-14",
+ "overview": "Do globalnych wydarzeń tego dnia należą rozwój sytuacji politycznej w Izraelu i Rosji, a także klęski żywiołowe i incydenty międzynarodowe. Ważne wiadomości obejmują również zakłócenia gospodarcze, w tym poważny awaria usługi Microsoft dotykająca indyjskiej linii lotniczej, oraz trwające przemoc w Kolumbii.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Nowy rząd Izraela zatwierdza dochodzenie w sprawie ataków z 7 października",
+   "summary": "Nowy rząd Izraela zatwierdził państwową komisję śledczą ds. ataków przeprowadzonych 7 października 2023 r. pod przywództwem Hamasu. Śledztwo zbada uchybienia, które doprowadziły do naruszenia bezpieczeństwa, i obejmie również analizę działań byłego premiera Benjamina Netanjahu.",
+   "whyItMatters": "Ten ruch jest postrzegany jako próba nowej koalicji, by zdystansować się od kierownictwa poprzedniego rządu Benjamina Netanjahu.",
+   "location": "Izrael"
+  },
+  "73fc43e59d39": {
+   "title": "Trump gospodarzuje szczyt G20 na Florydzie; zaplanowane spotkanie z przywódcą Izraela",
+   "summary": "Prezydent Donald Trump przyjął przywódców G20 w swoim ośrodku w Florydzie. Nowy przywódca Izraela Gadi Eisenkot ma spotkać się z Trumpem w przyszłym tygodniu, a szczyt G20 obejmuje również dyskusje na temat sztucznej inteligencji.",
+   "whyItMatters": "Szczyt obejmuje dyskusje na temat kwestii globalnych i zawiera spotkania przywódców świata.",
+   "location": "Floryda"
+  },
+  "b64be6f2ea39": {
+   "title": "Rosja potwierdza trzy świąteczne rozejmy na Ukrainie",
+   "summary": "Siły zbrojne Rosji ogłosiły w poniedziałek, że w okresie świąt Bożego Narodzenia i Nowego Roku będą przestrzegać trzech rozejmów na Ukrainie. Rozejmy, zarządzone przez prezydenta Rosji Władimira Putina, będą obowiązywać podczas zachodniego święta Bożego Narodzenia, od 24 do 26 grudnia.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin zwraca się do G20 przez połączenie wideo, zaprzecza „inwazji” na Ukrainę",
+   "summary": "Prezydent Rosji Władimir Putin przemówił na szczycie G20 przez połączenie wideo, stwierdzając, że wojna na Ukrainie dotyczy „samostanowienia” oraz że Rosja jest gotowa współpracować z Ukrainą, USA i Europą. Podczas swojego przemówienia Putin skrytykował także zachodnie sankcje wobec Rosji. Premier Wielkiej Brytanii Andy Burnham zapowiedział, że „zdemaskuje” Rosję na szczycie G20.",
+   "whyItMatters": "Oświadczenia Putina i Wielkiej Brytanii dotyczące konfliktu na Ukrainie podkreślają różne międzynarodowe perspektywy na wojnę.",
+   "location": "Ukraina"
+  },
+  "930bebc2da42": {
+   "title": "Trzęsienie ziemi pochłonęło życie co najmniej 61 osób w północno-zachodnich Chinach",
+   "summary": "Silne trzęsienie ziemi nawiedziło prowincję Gansu w północno-zachodnich Chinach, zabijając co najmniej 61–62 osoby i raniąc od 120 do 129 osób. Zespoły ratunkowe działają w warunkach śnieżnych i poniżej zera, poszukując ocalałych wśród zawalonych budynków.",
+   "whyItMatters": null,
+   "location": "Chiny"
+  },
+  "67df714debd7": {
+   "title": "Papież Leon XIV ogłasza pierwszych siedmiu nowych kardynałów",
+   "summary": "Papież Leon XIV ogłosił w niedzielę mianowanie siedmiu nowych kardynałów. Wśród mianowanych jest Ronald Aldon Hicks, arcybiskup Nowego Jorku, oraz arcybiskup Paryża. Grupa obejmuje dwóch arcybiskupów z Afryki.",
+   "whyItMatters": "Mianowanie nowych kardynałów jest częścią procesu dla duchownych, którzy ostatecznie wybiorą jego następcę.",
+   "location": "Watykan"
+  },
+  "a3c4a157c27d": {
+   "title": "Przemoc partyzancka powoduje co najmniej 19 ofiar śmiertelnych w Kolumbii",
+   "summary": "Co najmniej 19 osób zginęło w Kolumbii podczas wybuchu przemocy. Ataki miały miejsce, gdy grupy partyzanckie odpowiadały na działania prezydenta Abelardo de la Esprielli zmierzające do stłumienia różnych ugrupowań.",
+   "whyItMatters": "Przemoc jest powiązana z próbą prezydenta de la Esprielliego egzekwowania polityki jego prawicowego rządu.",
+   "location": "Kolumbia"
+  },
+  "e9a427891a18": {
+   "title": "UE nakłada sankcje na Iran z powodu cyberataków na francuskie supermarkety",
+   "summary": "Unia Europejska nałożyła sankcje na jednostkę cybernetyczną kierowaną przez Korpus Strażników Rewolucji Islamskiej w Iranie oraz na trzech dowódców. Sankcje zostały nałożone po atakach cybernetycznych, które w październiku wymierzone były w komercyjne lodówki i zamrażarki w całej Francji. UE oświadczyła, że jednostka prowadziła zakrojone na szeroką skalę kampanie przeciwko systemom sterowania przemysłowego w celach sabotażowych.",
+   "whyItMatters": "UE uznała te ataki za działania złośliwe wymierzone przeciwko Francji i innym krajom.",
+   "location": "Francja"
+  },
+  "d5971b4e1d6f": {
+   "title": "Awaria Microsoftu powoduje setki odwołań lotów IndiGo",
+   "summary": "Największa linia lotnicza Indii, IndiGo, odwołała ponad 200 lotów z powodu globalnego przerwy w działaniu usługi Microsoftu, która wpłynęła na jej operacje. IndiGo poinformowała, że jej systemy zostały przywrócone i operacje wracają do normy. Microsoft oświadczył, że nie znalazł wskazań, iż przerwa była spowodowana naruszeniem bezpieczeństwa cybernetycznego.",
+   "whyItMatters": null,
+   "location": "Indie"
+  },
+  "d7a23d082718": {
+   "title": "Dziesiątki osób obawiają się, że utknęły po wybuchu w kopalni węgla w Bengalu Zachodnim",
+   "summary": "Obawia się, że ponad 50 pracowników utknęło pod ziemią po wybuchu w kopalni węgla w Bengalu Zachodnim w Indiach. Urzędnicy poinformowali, że poziom tlenku węgla uniemożliwił ratownikom dotarcie do pracowników. Minister stanowy wspomniał, że 57 osób nadal znajduje się w środku.",
+   "whyItMatters": null,
+   "location": "Indie"
+  }
+ }
+}

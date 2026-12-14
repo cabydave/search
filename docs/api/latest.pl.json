@@ -1,66 +1,66 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-13",
- "overview": "Do globalnych wydarzeń tego dnia należą istotne zmiany polityczne w Izraelu i Francji, obok ważnych międzynarodowych umów handlowych oraz incydentów bezpieczeństwa na całym świecie. Władze badają śmiertelny wybuch w Serbii, podczas gdy różne konflikty regionalne i zmiany dyplomatyczne nadal przyciągają uwagę międzynarodową.",
+ "date": "2026-12-14",
+ "overview": "Do globalnych wydarzeń tego dnia należą rozwój sytuacji politycznej w Izraelu i Rosji, a także klęski żywiołowe i incydenty międzynarodowe. Ważne wiadomości obejmują również zakłócenia gospodarcze, w tym poważny awaria usługi Microsoft dotykająca indyjskiej linii lotniczej, oraz trwające przemoc w Kolumbii.",
  "events": {
-  "9107683f945a": {
-   "title": "Śmiertelna eksplozja w serbskiej fabryce materiałów wybuchowych: co najmniej 11 ofiar śmiertelnych, setki rannych",
-   "summary": "Potężna eksplozja w fabryce przemysłu obronnego Prva Iskra w pobliżu Belgradu w Serbii spowodowała śmierć co najmniej 11 osób i rany u ponad 1700. Władze badają przyczynę wielokrotnych eksplozji, nie wykluczając sabotażu.",
-   "whyItMatters": "Incydent skłonił Serbię do ogłoszenia trzydniowego żałoby narodowej.",
-   "location": "Serbia"
+  "530ddc8d0630": {
+   "title": "Nowy rząd Izraela zatwierdza dochodzenie w sprawie ataków z 7 października",
+   "summary": "Nowy rząd Izraela zatwierdził państwową komisję śledczą ds. ataków przeprowadzonych 7 października 2023 r. pod przywództwem Hamasu. Śledztwo zbada uchybienia, które doprowadziły do naruszenia bezpieczeństwa, i obejmie również analizę działań byłego premiera Benjamina Netanjahu.",
+   "whyItMatters": "Ten ruch jest postrzegany jako próba nowej koalicji, by zdystansować się od kierownictwa poprzedniego rządu Benjamina Netanjahu.",
+   "location": "Izrael"
   },
-  "a52a8b87de33": {
-   "title": "Kanada i Indie finalizują kompleksowe porozumienie handlowe",
-   "summary": "Kanada i Indie osiągnęły ważną umowę handlową – poinformował premier Mark Carney. Donosi się, że porozumienie obniża lub znosi cła na 95 procent wzajemnego handlu i ma na celu ponad dwukrotne zwiększenie handlu dwustronnego do 2030 roku. Umowa ta zapada w czasie, gdy negocjacje handlowe ze Stanami Zjednoczonymi pozostają napięte.",
-   "whyItMatters": "Porozumienie sygnalizuje zmianę w kanadyjskiej polityce zagranicznej i następuje w obliczu światowej wojny handlowej Stanów Zjednoczonych.",
-   "location": "Kanada i Indie"
+  "73fc43e59d39": {
+   "title": "Trump gospodarzuje szczyt G20 na Florydzie; zaplanowane spotkanie z przywódcą Izraela",
+   "summary": "Prezydent Donald Trump przyjął przywódców G20 w swoim ośrodku w Florydzie. Nowy przywódca Izraela Gadi Eisenkot ma spotkać się z Trumpem w przyszłym tygodniu, a szczyt G20 obejmuje również dyskusje na temat sztucznej inteligencji.",
+   "whyItMatters": "Szczyt obejmuje dyskusje na temat kwestii globalnych i zawiera spotkania przywódców świata.",
+   "location": "Floryda"
   },
-  "3c1b2694460c": {
-   "title": "Papież Leon mianuje pierwszych siedmiu kardynałów, w tym arcybiskupa Nowego Jorku",
-   "summary": "Papież Leon ogłosił w niedzielę, że po raz pierwszy podczas swojego pontyfikatu mianuje siedmiu nowych kardynałów. Wśród mianowanych są arcybiskup Nowego Jorku Ronald Hicks oraz arcybiskup Paryża Laurent Ulrich. Ceremonia watykańska z okazji mianowania nowych kardynałów zaplanowana jest na 22 lutego.",
+  "b64be6f2ea39": {
+   "title": "Rosja potwierdza trzy świąteczne rozejmy na Ukrainie",
+   "summary": "Siły zbrojne Rosji ogłosiły w poniedziałek, że w okresie świąt Bożego Narodzenia i Nowego Roku będą przestrzegać trzech rozejmów na Ukrainie. Rozejmy, zarządzone przez prezydenta Rosji Władimira Putina, będą obowiązywać podczas zachodniego święta Bożego Narodzenia, od 24 do 26 grudnia.",
    "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin zwraca się do G20 przez połączenie wideo, zaprzecza „inwazji” na Ukrainę",
+   "summary": "Prezydent Rosji Władimir Putin przemówił na szczycie G20 przez połączenie wideo, stwierdzając, że wojna na Ukrainie dotyczy „samostanowienia” oraz że Rosja jest gotowa współpracować z Ukrainą, USA i Europą. Podczas swojego przemówienia Putin skrytykował także zachodnie sankcje wobec Rosji. Premier Wielkiej Brytanii Andy Burnham zapowiedział, że „zdemaskuje” Rosję na szczycie G20.",
+   "whyItMatters": "Oświadczenia Putina i Wielkiej Brytanii dotyczące konfliktu na Ukrainie podkreślają różne międzynarodowe perspektywy na wojnę.",
+   "location": "Ukraina"
+  },
+  "930bebc2da42": {
+   "title": "Trzęsienie ziemi pochłonęło życie co najmniej 61 osób w północno-zachodnich Chinach",
+   "summary": "Silne trzęsienie ziemi nawiedziło prowincję Gansu w północno-zachodnich Chinach, zabijając co najmniej 61–62 osoby i raniąc od 120 do 129 osób. Zespoły ratunkowe działają w warunkach śnieżnych i poniżej zera, poszukując ocalałych wśród zawalonych budynków.",
+   "whyItMatters": null,
+   "location": "Chiny"
+  },
+  "67df714debd7": {
+   "title": "Papież Leon XIV ogłasza pierwszych siedmiu nowych kardynałów",
+   "summary": "Papież Leon XIV ogłosił w niedzielę mianowanie siedmiu nowych kardynałów. Wśród mianowanych jest Ronald Aldon Hicks, arcybiskup Nowego Jorku, oraz arcybiskup Paryża. Grupa obejmuje dwóch arcybiskupów z Afryki.",
+   "whyItMatters": "Mianowanie nowych kardynałów jest częścią procesu dla duchownych, którzy ostatecznie wybiorą jego następcę.",
    "location": "Watykan"
   },
-  "95ba0bdb4f35": {
-   "title": "Premier Izraela Eisenkot wszcznie dochodzenie w sprawie niepowodzeń w zakresie bezpieczeństwa z 7 października",
-   "summary": "Premier Izraela Gadi Eisenkot ogłosił, że jego nowy rząd wszcznie dochodzenie w sprawie niepowodzeń w dziedzinie bezpieczeństwa, które poprzedziły ataki kierowane przez Hamas 7 października 2023 r. W wyniku ataków zginęło ponad 1200 osób, głównie cywilów, a 251 osób wzięto jako zakładników. Eisenkot planuje poddać tę propozycję pod głosowanie na posiedzeniu gabinetu.",
-   "whyItMatters": "Śledztwo dotyczy awarii w zakresie bezpieczeństwa po najkrwawszym dniu w historii Izraela.",
-   "location": "Izrael"
+  "a3c4a157c27d": {
+   "title": "Przemoc partyzancka powoduje co najmniej 19 ofiar śmiertelnych w Kolumbii",
+   "summary": "Co najmniej 19 osób zginęło w Kolumbii podczas wybuchu przemocy. Ataki miały miejsce, gdy grupy partyzanckie odpowiadały na działania prezydenta Abelardo de la Esprielli zmierzające do stłumienia różnych ugrupowań.",
+   "whyItMatters": "Przemoc jest powiązana z próbą prezydenta de la Esprielliego egzekwowania polityki jego prawicowego rządu.",
+   "location": "Kolumbia"
   },
-  "382063c73b44": {
-   "title": "Francuscy Zieloni popierają Jean-Luca Mélenchona w wyborach prezydenckich w 2027 roku",
-   "summary": "Członkowie francuskiej Partii Zielonych zagłosowali za poparciem kandydatury skrajnie lewicowego polityka Jeana-Luca Mélenchona w wyborach prezydenckich w 2027 r. W wyniku głosowania liderka Zielonych Marine Tondelier wycofała się z rywalizacji o prezydenturę Francji w 2027 r.",
-   "whyItMatters": "Wsparcie ma na celu pomoc w pokonaniu skrajnej prawicy.",
+  "e9a427891a18": {
+   "title": "UE nakłada sankcje na Iran z powodu cyberataków na francuskie supermarkety",
+   "summary": "Unia Europejska nałożyła sankcje na jednostkę cybernetyczną kierowaną przez Korpus Strażników Rewolucji Islamskiej w Iranie oraz na trzech dowódców. Sankcje zostały nałożone po atakach cybernetycznych, które w październiku wymierzone były w komercyjne lodówki i zamrażarki w całej Francji. UE oświadczyła, że jednostka prowadziła zakrojone na szeroką skalę kampanie przeciwko systemom sterowania przemysłowego w celach sabotażowych.",
+   "whyItMatters": "UE uznała te ataki za działania złośliwe wymierzone przeciwko Francji i innym krajom.",
    "location": "Francja"
   },
-  "e87f84232bba": {
-   "title": "Zbiórki poparcia i sprzeciwu wobec nowego rządu Izraela ogarniają Tel Awiw",
-   "summary": "Tysiące osób zgromadziło się w Tel Awiwie na demonstracjach popierających i sprzeciwiających się nowemu rządowi Izraela kierowanemu przez Gadi’ego Eisenkota. Protesty przeciwko rządowi obejmowały przypadki przemocy; pojawiały się doniesienia o rannych policjantach oraz o aresztowaniach dokonanych przez władze.",
-   "whyItMatters": "Demonstracje odbyły się, gdy były premier Benjamin Netanjahu wezwał ludzi do wyrażania swoich opinii.",
-   "location": "Izrael"
-  },
-  "c0412407093f": {
-   "title": "Światowe wiecze upamiętniają chińskiego szefa kuchni zabitego w ataku w nowojorskim metrze",
-   "summary": "Chiński szef kuchni Jacky Liang Jiecai, 42 lata, zmarł po tym, jak dwa tygodnie temu został pobity przez nastolatków w metrze w Nowym Jorku. Wydarzenia nazwane „Narodowym Dniem Jacky'ego Lianga” odbyły się w formie wieców i marszów w całych Stanach Zjednoczonych, Europie i Azji. Prezydent Donald Trump oświadczył, że rodzina chińskiego imigranta przybyła do Stanów Zjednoczonych.",
-   "whyItMatters": "Zabójstwo wywołało ogólnokrajowe protesty i czuwania na cześć ofiary.",
-   "location": "Stany Zjednoczone"
-  },
-  "0600489f8aa0": {
-   "title": "Ataki Huti na Arabię Saudyjską i śmiertelny atak na więzienie w Jemenie",
-   "summary": "Jemeńska grupa Huti przyznała się do ataków na Arabię Saudyjską wymierzonych w Rijad, Dżuddę i rurociąg. Odrębnie Huti poinformowali o śmiertelnym ataku na więzienie w Saadzie w Jemenie, w wyniku którego, jak twierdzą, zginęło ponad 50 osób.",
+  "d5971b4e1d6f": {
+   "title": "Awaria Microsoftu powoduje setki odwołań lotów IndiGo",
+   "summary": "Największa linia lotnicza Indii, IndiGo, odwołała ponad 200 lotów z powodu globalnego przerwy w działaniu usługi Microsoftu, która wpłynęła na jej operacje. IndiGo poinformowała, że jej systemy zostały przywrócone i operacje wracają do normy. Microsoft oświadczył, że nie znalazł wskazań, iż przerwa była spowodowana naruszeniem bezpieczeństwa cybernetycznego.",
    "whyItMatters": null,
-   "location": "Jemen i Arabia Saudyjska"
+   "location": "Indie"
   },
-  "cc6d9a11c0e5": {
-   "title": "Nowy minister spraw zagranicznych Izraela zapowiada zajęcie się stosunkami dyplomatycznymi i cierpieniem Palestyńczyków",
-   "summary": "Nowy minister spraw zagranicznych Izraela, Jair Lapid, zobowiązał się zająć sposobem, w jaki kraj prowadzi politykę dyplomatyczną, oraz przywrócić międzynarodowy wizerunek Izraela. Lapid potępił także ataki na Palestyńczyków na okupowanym Zachodnim Brzegu i określił warunki życia w Gazie jako tragedię. Stwierdził, że cierpienie Gazy nie przyczynia się do bezpieczeństwa Izraela.",
-   "whyItMatters": "Nowy minister zamierza przywrócić wizerunek Izraela za granicą oraz nakreślić drogę do pokoju z Palestyńczykami.",
-   "location": "Izrael"
-  },
-  "a5f4616805e0": {
-   "title": "Uciekły tygrys ponownie schwytany po tygodniowych poszukiwaniach w południowych Indiach",
-   "summary": "Indyjscy urzędnicy schwytali 12-letniego tygrysa po ośmiodniowych poszukiwaniach w południowych Indiach. Tygrys uciekł z ośrodka ratunkowego w Vandalur, niedaleko Chennai, 5 grudnia. W poszukiwaniach wykorzystano drony termowizyjne, wyszkolone słonie, psy oraz żywe zwierzęta jako przynętę.",
+  "d7a23d082718": {
+   "title": "Dziesiątki osób obawiają się, że utknęły po wybuchu w kopalni węgla w Bengalu Zachodnim",
+   "summary": "Obawia się, że ponad 50 pracowników utknęło pod ziemią po wybuchu w kopalni węgla w Bengalu Zachodnim w Indiach. Urzędnicy poinformowali, że poziom tlenku węgla uniemożliwił ratownikom dotarcie do pracowników. Minister stanowy wspomniał, że 57 osób nadal znajduje się w środku.",
    "whyItMatters": null,
    "location": "Indie"
   }

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-14",
+ "overview": "Gli eventi globali di oggi includono sviluppi politici in Israele e in Russia, insieme a disastri naturali e incidenti internazionali. Le notizie rilevanti riguardano anche interruzioni economiche, tra cui un grave guasto a un servizio Microsoft che ha colpito una compagnia aerea indiana, e la violenza in corso in Colombia.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Il nuovo governo israeliano approva un'indagine sugli attacchi del 7 ottobre",
+   "summary": "Il nuovo governo israeliano ha approvato una commissione d'inchiesta statale sugli attacchi del 7 ottobre 2023 guidati da Hamas. L'indagine esaminerà le carenze che hanno portato alla violazione della sicurezza e includerà l'esame delle azioni dell'ex primo ministro Benjamin Netanyahu.",
+   "whyItMatters": "La mossa è vista come un tentativo della nuova coalizione di prendere le distanze dalla guida del precedente governo di Benjamin Netanyahu.",
+   "location": "Israele"
+  },
+  "73fc43e59d39": {
+   "title": "Trump ospita il vertice del G20 in Florida, con incontro programmato con il leader israeliano",
+   "summary": "Il presidente Donald Trump ha ospitato i leader del G20 nel suo resort in Florida. Il nuovo leader israeliano Gadi Eisenkot incontrerà Trump la prossima settimana, e il vertice del G20 prevede anche discussioni sull'intelligenza artificiale.",
+   "whyItMatters": "Il vertice prevede discussioni su questioni globali e include incontri tra i leader mondiali.",
+   "location": "Florida"
+  },
+  "b64be6f2ea39": {
+   "title": "La Russia conferma tre cessate il fuoco festivi in Ucraina",
+   "summary": "Le forze armate russe hanno annunciato lunedì che osserveranno tre cessate il fuoco in Ucraina durante le festività di Natale e Capodanno. Le cessate il fuoco, ordinate dal presidente russo Vladimir Putin, saranno in vigore durante la festività occidentale di Natale, dal 24 al 26 dicembre.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin si rivolge al G20 tramite collegamento video, nega l'\"invasione\" dell'Ucraina",
+   "summary": "Il presidente russo Vladimir Putin si è espresso in videoconferenza al vertice del G20, affermando che la guerra in Ucraina riguarda la \"autodeterminazione\" e che la Russia è pronta a collaborare con l'Ucraina, gli Stati Uniti e l'Europa. Durante il suo intervento, Putin ha anche criticato le sanzioni occidentali contro la Russia. Il primo ministro britannico Andy Burnham ha giurato di \"denunciare\" la Russia al G20.",
+   "whyItMatters": "Le dichiarazioni di Putin e del Regno Unito riguardo al conflitto in Ucraina evidenziano prospettive internazionali divergenti sulla guerra.",
+   "location": "Ucraina"
+  },
+  "930bebc2da42": {
+   "title": "Terremoto: almeno 61 morti nel nord-ovest della Cina",
+   "summary": "Un forte terremoto ha colpito la provincia del Gansu, nel nord-ovest della Cina, uccidendo almeno 61-62 persone e ferendone tra 120 e 129. Le squadre di soccorso stanno operando in condizioni innevate e sotto lo zero mentre cercano sopravvissuti tra gli edifici crollati.",
+   "whyItMatters": null,
+   "location": "Cina"
+  },
+  "67df714debd7": {
+   "title": "Papa Leone XIV annuncia i primi sette nuovi cardinali",
+   "summary": "Domenica papa Leone XIV ha annunciato la nomina di sette nuovi cardinali. Tra i nominati figurano Ronald Aldon Hicks, arcivescovo di New York, e l'arcivescovo di Parigi. Il gruppo comprende due arcivescovi provenienti dall'Africa.",
+   "whyItMatters": "La nomina di nuovi cardinali fa parte del processo per i chierici che alla fine eleggeranno il suo successore.",
+   "location": "Vaticano"
+  },
+  "a3c4a157c27d": {
+   "title": "Violenza guerrigliera provoca almeno 19 morti in Colombia",
+   "summary": "Almeno 19 persone sono state uccise in Colombia durante un'ondata di violenza. Gli attacchi si sono verificati mentre i gruppi guerriglieri reagivano agli sforzi del presidente Abelardo de la Espriella per reprimere diversi gruppi.",
+   "whyItMatters": "La violenza è legata al tentativo del presidente de la Espriella di imporre le politiche del suo governo di destra.",
+   "location": "Colombia"
+  },
+  "e9a427891a18": {
+   "title": "L'UE sanziona l'Iran per gli attacchi informatici ai supermercati francesi",
+   "summary": "L'Unione europea ha imposto sanzioni contro un'unità informatica gestita dalle Guardie rivoluzionarie iraniane e contro tre comandanti. Le sanzioni sono arrivate in seguito ad attacchi informatici che hanno preso di mira frigoriferi e congelatori commerciali in tutta la Francia nell'ottobre scorso. L'UE ha affermato che l'unità ha condotto campagne su larga scala contro sistemi di controllo industriale a scopo di sabotaggio.",
+   "whyItMatters": "L'UE ha definito gli attacchi azioni maliziose contro la Francia e altri paesi.",
+   "location": "Francia"
+  },
+  "d5971b4e1d6f": {
+   "title": "Interruzione Microsoft causa centinaia di cancellazioni di voli per IndiGo",
+   "summary": "La più grande compagnia aerea dell'India, IndiGo, ha annullato oltre 200 voli a causa di un'interruzione globale di un servizio Microsoft che ne ha influenzato le operazioni. IndiGo ha dichiarato che i propri sistemi erano stati ripristinati e che le operazioni stavano tornando alla normalità. Microsoft ha affermato di non aver trovato indicazioni che l'interruzione fosse causata da una violazione della sicurezza informatica.",
+   "whyItMatters": null,
+   "location": "India"
+  },
+  "d7a23d082718": {
+   "title": "Decine di persone temono di essere intrappolate dopo l'esplosione in una miniera di carbone del Bengala Occidentale",
+   "summary": "Si teme che più di 50 lavoratori siano intrappolati sottoterra dopo un'esplosione in una miniera di carbone nel Bengala Occidentale, in India. Le autorità hanno dichiarato che i livelli di monossido di carbonio hanno impedito ai soccorritori di raggiungere i lavoratori. Un ministro statale ha riferito che 57 persone si trovavano ancora all'interno.",
+   "whyItMatters": null,
+   "location": "India"
+  }
+ }
+}

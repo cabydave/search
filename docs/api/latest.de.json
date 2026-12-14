@@ -1,66 +1,66 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-13",
- "overview": "Zu den globalen Ereignissen an diesem Tag zählen bedeutende politische Entwicklungen in Israel und Frankreich sowie wichtige internationale Handelsabkommen und Sicherheitsvorfälle weltweit. Die Behörden untersuchen eine tödliche Explosion in Serbien, während verschiedene regionale Konflikte und diplomatische Verschiebungen weiterhin internationale Aufmerksamkeit auf sich ziehen.",
+ "date": "2026-12-14",
+ "overview": "Zu den globalen Ereignissen an diesem Tag gehören politische Entwicklungen in Israel und Russland sowie Naturkatastrophen und internationale Vorfälle. Wichtige Nachrichten berichten zudem über wirtschaftliche Störungen, darunter ein großer Ausfall eines Microsoft-Dienstes, der eine indische Fluggesellschaft betrifft, sowie anhaltende Gewalt in Kolumbien.",
  "events": {
-  "9107683f945a": {
-   "title": "Tödlicher Explosionsanschlag auf serbische Sprengstofffabrik: Mindestens 11 Tote, Hunderte Verletzte",
-   "summary": "Eine gewaltige Explosion in der Verteidigungsindustriefabrik Prva Iskra nahe Belgrad in Serbien hat mindestens 11 Menschen getötet und mehr als 1.700 verletzt. Die Behörden untersuchen die Ursache der mehrfachen Explosionen, wobei Sabotage nicht ausgeschlossen wird.",
-   "whyItMatters": "Der Vorfall veranlasste Serbien, drei Tage lang nationale Trauer anzusetzen.",
-   "location": "Serbien"
+  "530ddc8d0630": {
+   "title": "Neue israelische Regierung billigt Untersuchung der Angriffe vom 7. Oktober",
+   "summary": "Die neue Regierung Israels hat eine staatliche Untersuchungskommission zu den vom Hamas geführten Angriffen vom 7. Oktober 2023 genehmigt. Die Untersuchung wird Versäumnisse prüfen, die zur Sicherheitslücke führten, und auch das Handeln des ehemaligen Ministerpräsidenten Benjamin Netanjahu untersuchen.",
+   "whyItMatters": "Der Schritt wird als Versuch der neuen Koalition gesehen, sich von der Führung der vorherigen Regierung Benjamins Netanjahu zu distanzieren.",
+   "location": "Israel"
   },
-  "a52a8b87de33": {
-   "title": "Kanada und Indien finalisieren umfassendes Handelsabkommen",
-   "summary": "Kanada und Indien haben laut Premierminister Mark Carney eine bedeutende Handelsvereinbarung erzielt. Berichten zufolge senkt die Vereinbarung Zölle auf 95 Prozent des gegenseitigen Handels oder hebt sie ganz auf, und sie zielt darauf ab, den bilateralen Handel bis 2030 mehr als zu verdoppeln. Die Vereinbarung kommt zu einem Zeitpunkt, an dem die Handelsverhandlungen mit den Vereinigten Staaten weiterhin angespannt bleiben.",
-   "whyItMatters": "Die Vereinbarung signalisiert eine Wende in der kanadischen Außenpolitik und erfolgt vor dem Hintergrund des Handelskriegs der Vereinigten Staaten auf globaler Ebene.",
-   "location": "Kanada und Indien"
+  "73fc43e59d39": {
+   "title": "Trump veranstaltet G20-Gipfel in Florida, Treffen mit israelischem Staatschef ist geplant",
+   "summary": "Präsident Donald Trump empfing die G20-Staats- und Regierungschefs in seinem Resort in Florida. Der neue israelische Regierungschef Gadi Eisenkot wird sich nächste Woche mit Trump treffen, und auf dem G20-Gipfel finden ebenfalls Gespräche über künstliche Intelligenz statt.",
+   "whyItMatters": "Auf dem Gipfel finden Diskussionen zu globalen Themen statt, und es sind Treffen zwischen Weltführern vorgesehen.",
+   "location": "Florida"
   },
-  "3c1b2694460c": {
-   "title": "Papst Leo ernennt die ersten sieben Kardinäle, darunter den Erzbischof von New York",
-   "summary": "Papst Leo kündigte am Sonntag an, dass er zum ersten Mal während seines Pontifikats sieben neue Kardinäle ernennen wird. Zu den Ernannten gehören der Erzbischof von New York, Ronald Hicks, und der Erzbischof von Paris, Laurent Ulrich. Die vatikanische Zeremonie zur Inkardination der neuen Kardinäle ist für den 22. Februar angesetzt.",
+  "b64be6f2ea39": {
+   "title": "Russland bestätigt drei Feuerpausen an Feiertagen in der Ukraine",
+   "summary": "Die russischen Streitkräfte haben am Montag angekündigt, während der Weihnachts- und Neujahrsfeiertage drei Waffenstillstände in der Ukraine einzuhalten. Die von dem russischen Präsidenten Wladimir Putin angeordneten Waffenstillstände gelten während des westlichen Weihnachtsfeiertags vom 24. bis 26. Dezember.",
    "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin wendet sich per Videolink an die G20, bestreitet eine „Invasion“ der Ukraine",
+   "summary": "Der russische Präsident Wladimir Putin sprach über eine Videoverbindung auf dem G20-Gipfel und erklärte, der Krieg in der Ukraine gehe um „Selbstbestimmung“, und Russland sei bereit, mit der Ukraine, den USA und Europa zusammenzuarbeiten. In seiner Ansprache kritisierte Putin zudem die westlichen Sanktionen gegen Russland. Der britische Premierminister Andy Burnham versprach, Russland auf dem G20-Gipfel „anzuprangern“.",
+   "whyItMatters": "Die Aussagen von Putin und dem Vereinigten Königreich zum Konflikt in der Ukraine unterstreichen unterschiedliche internationale Perspektiven auf den Krieg.",
+   "location": "Ukraine"
+  },
+  "930bebc2da42": {
+   "title": "Erdbeben tötet mindestens 61 Menschen im Nordwesten Chinas",
+   "summary": "Ein starkes Erdbeben traf die Provinz Gansu im Nordwesten Chinas und tötete mindestens 61 bis 62 Menschen sowie verletzte zwischen 120 und 129 Personen. Rettungsteams arbeiten unter schneebedeckten und unter dem Gefrierpunkt liegenden Bedingungen, während sie nach Überlebenden unter eingestürzten Gebäuden suchen.",
+   "whyItMatters": null,
+   "location": "China"
+  },
+  "67df714debd7": {
+   "title": "Papst Leo XIV. kündigt die ersten sieben neuen Kardinäle an",
+   "summary": "Papst Leo XIV. kündigte am Sonntag die Ernennung von sieben neuen Kardinälen an. Unter den Ernannten sind Ronald Aldon Hicks, der Erzbischof von New York, sowie der Erzbischof von Paris. Die Gruppe umfasst zwei Erzbischöfe aus Afrika.",
+   "whyItMatters": "Die Ernennung neuer Kardinäle ist Teil des Verfahrens für Kirchenmänner, die schließlich seinen Nachfolger wählen werden.",
    "location": "Vatikan"
   },
-  "95ba0bdb4f35": {
-   "title": "Israelischer Ministerpräsident Eisenkot wird Untersuchung zu den Sicherheitsversäumnissen vom 7. Oktober einleiten",
-   "summary": "Der israelische Ministerpräsident Gadi Eisenkot kündigte an, dass seine neue Regierung eine Untersuchung zu den Sicherheitsversäumnissen vor den vom Hamas geführten Angriffen am 7. Oktober 2023 einleiten werde. Bei den Angriffen kamen mehr als 1.200 Menschen ums Leben, überwiegend Zivilisten, und 251 Personen wurden als Geiseln genommen. Eisenkot plant, den Vorschlag in einer Kabinettssitzung zur Abstimmung zu bringen.",
-   "whyItMatters": "Die Untersuchung befasst sich mit Sicherheitsversäumnissen nach dem tödlichsten Tag in der Geschichte Israels.",
-   "location": "Israel"
+  "a3c4a157c27d": {
+   "title": "Guerillagewalt führt in Kolumbien zu mindestens 19 Todesfällen",
+   "summary": "Mindestens 19 Menschen sind in Kolumbien bei einem Ausbruch von Gewalt getötet worden. Die Angriffe ereigneten sich, als Guerillagruppen gegen die Bemühungen von Präsident Abelardo de la Espriella reagierten, verschiedene Gruppen zu zerschlagen.",
+   "whyItMatters": "Die Gewalt steht im Zusammenhang mit dem Versuch von Präsident de la Espriella, die Politik seiner rechtsgerichteten Regierung durchzusetzen.",
+   "location": "Kolumbien"
   },
-  "382063c73b44": {
-   "title": "Les Verts unterstützen Jean-Luc Mélenchon für die Präsidentschaftswahl 2027",
-   "summary": "Mitglieder der französischen Grünen Partei stimmten dafür, die Kandidatur des ultralinken Politikers Jean-Luc Mélenchon bei der Präsidentschaftswahl 2027 zu unterstützen. Infolge dieser Abstimmung zog die Grünen-Vorsitzende Marine Tondelier aus dem französischen Präsidentschaftswahlkampf 2027 zurück.",
-   "whyItMatters": "Die Unterstützung soll dabei helfen, die extreme Rechte zu besiegen.",
+  "e9a427891a18": {
+   "title": "EU verhängt Sanktionen gegen den Iran wegen Cyberangriffen auf französische Supermärkte",
+   "summary": "Die Europäische Union verhängte Sanktionen gegen eine Cyber-Einheit unter der Leitung der Revolutionsgarden des Iran sowie gegen drei Kommandeure. Die Sanktionen folgten auf Cyberangriffe, die im Oktober in ganz Frankreich kommerzielle Kühlschränke und Gefriergeräte ins Visier nahmen. Die EU erklärte, die Einheit habe groß angelegte Kampagnen gegen industrielle Steuerungssysteme zu Sabotagezwecken durchgeführt.",
+   "whyItMatters": "Die EU bezeichnete die Angriffe als bösartige Handlungen gegen Frankreich und andere Länder.",
    "location": "Frankreich"
   },
-  "e87f84232bba": {
-   "title": "Für und gegen die neue israelische Regierung geführte Kundgebungen durchziehen Tel Aviv",
-   "summary": "Tausende versammelten sich in Tel Aviv zu Demonstrationen, die sowohl die neue israelische Regierung unter Führung von Gadi Eisenkot unterstützten als auch sich dagegen stellten. Zu den Protesten gegen die Regierung gehörten Gewalttaten; es wurden Berichte über verletzte Polizisten sowie Festnahmen durch die Behörden gemeldet.",
-   "whyItMatters": "Die Demonstrationen fanden statt, während der ehemalige Premierminister Benjamin Netanjahu die Menschen dazu aufrief, ihre Meinung zu äußern.",
-   "location": "Israel"
-  },
-  "c0412407093f": {
-   "title": "Weltweite Kundgebungen ehren chinesischen Koch, der bei Anschlag in U-Bahn in New York getötet wurde",
-   "summary": "Der chinesische Koch Jacky Liang Jiecai (42) starb vor zwei Wochen, nachdem er von Jugendlichen in der U-Bahn von New York City geschlagen worden war. Veranstaltungen unter dem Titel „Nationaler Jacky-Liang-Tag“ fanden mit Kundgebungen und Marschen in den USA, Europa und Asien statt. Präsident Donald Trump erklärte, die Familie des chinesischen Einwanderers sei in die Vereinigten Staaten eingetroffen.",
-   "whyItMatters": "Die Tötung löste landesweite Proteste und Gedenkveranstaltungen zur Ehrung der Verstorbenen aus.",
-   "location": "Vereinigte Staaten"
-  },
-  "0600489f8aa0": {
-   "title": "Huthi-Angriffe auf Saudi-Arabien und tödlicher Angriff auf ein Gefängnis im Jemen",
-   "summary": "Die Huthi-Gruppe aus dem Jemen bekannte sich zu Angriffen auf Saudi-Arabien, die Riad, Dschidda und eine Pipeline ins Visier nahmen. Unabhängig davon berichteten die Huthis von einem tödlichen Angriff auf ein Gefängnis in Saada im Jemen, bei dem nach ihren Angaben mehr als 50 Menschen getötet wurden.",
+  "d5971b4e1d6f": {
+   "title": "Microsoft-Ausfall führt zu Hunderten Flugstreichungen bei IndiGo",
+   "summary": "Indiens größte Fluggesellschaft IndiGo hat mehr als 200 Flüge wegen eines weltweiten Ausfalls eines Microsoft-Dienstes, der ihre Betriebsabläufe beeinträchtigte, gestrichen. IndiGo erklärte, seine Systeme seien wiederhergestellt und die Betriebsabläufe kehrten zur Normalität zurück. Microsoft erklärte, es habe keine Anzeichen dafür gefunden, dass der Ausfall durch einen Cybersecurity-Vorfall verursacht worden sei.",
    "whyItMatters": null,
-   "location": "Jemen und Saudi-Arabien"
+   "location": "Indien"
   },
-  "cc6d9a11c0e5": {
-   "title": "Neuer israelischer Außenminister verspricht, sich mit den diplomatischen Beziehungen und dem Leid der Palästinenser zu befassen",
-   "summary": "Israels neuer Außenminister Yair Lapid versprach, sich mit der Art und Weise auseinanderzusetzen, wie das Land Diplomatie betreibt, und Israels internationales Image wiederherzustellen. Lapid verurteilte zudem Angriffe auf Palästinenser im besetzten Westjordanland und bezeichnete die Lebensbedingungen in Gaza als Tragödie. Er erklärte, das Leid in Gaza trage nicht zur Sicherheit Israels bei.",
-   "whyItMatters": "Der neue Minister strebt an, Israels Image im Ausland wiederherzustellen und einen Weg zum Frieden mit den Palästinensern aufzuzeigen.",
-   "location": "Israel"
-  },
-  "a5f4616805e0": {
-   "title": "Entflohener Tiger nach wochenlanger Suche im Süden Indiens wieder eingefangen",
-   "summary": "Indische Behörden haben nach einer achttägigen Suche im Süden Indiens einen 12-jährigen männlichen Tiger gefangen genommen. Der Tiger war am 5. Dezember aus einem Rettungszentrum in Vandalur nahe Chennai entkommen. An der Suche waren Wärmebilddrohnen, ausgebildete Elefanten, Hunde und Köder mit lebenden Tieren beteiligt.",
+  "d7a23d082718": {
+   "title": "Dutzende befürchten, in einer Kohlemine in Westbengalen nach einer Explosion eingeschlossen zu sein",
+   "summary": "Nach einer Explosion in einem Kohlebergwerk in Westbengalen, Indien, befürchtet man, dass mehr als 50 Arbeiter unter der Erde eingeschlossen sind. Behördenvertreter erklärten, dass die Kohlenmonoxidkonzentrationen verhindert hätten, dass Rettungskräfte die Arbeiter erreichen konnten. Ein Minister des Bundesstaates erwähnte, dass sich noch 57 Personen im Inneren befänden.",
    "whyItMatters": null,
    "location": "Indien"
   }

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-14",
+ "overview": "Mezi globální události tohoto dne patří politický vývoj v Izraeli a Rusku spolu s přírodními katastrofami a mezinárodními incidenty. Významné zprávy se také zabývají ekonomickými poruchami, včetně rozsáhlého výpadku služby Microsoft, který zasáhl indickou leteckou společnost, a pokračujícím násilím v Kolumbii.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Nová izraelská vláda schvaluje vyšetřování útoků z 7. října",
+   "summary": "Nová izraelská vláda schválila státní vyšetřovací komisi k útokům z 7. října 2023 vedeným Hamásem. Vyšetřování bude zkoumat selhání, která vedla k bezpečnostnímu prolomení, a bude zahrnovat posouzení jednání bývalého premiéra Benjamina Netanjahua.",
+   "whyItMatters": "Tento krok je vnímán jako snaha nové koalice distancovat se od vedení předchozí vlády Benjamina Netanjahua.",
+   "location": "Izrael"
+  },
+  "73fc43e59d39": {
+   "title": "Trump pořádá summit G20 na Floridě, schůzka s izraelským vůdcem je naplánována",
+   "summary": "Prezident Donald Trump přijal lídry G20 ve svém resortu na Floridě. Nový izraelský vůdce Gadi Eisenkot se má příští týden setkat s Trumpem a summit G20 rovněž zahrnuje diskuse o umělé inteligenci.",
+   "whyItMatters": "Summit zahrnuje diskuse o globálních otázkách a obsahuje setkání světových lídrů.",
+   "location": "Flórida"
+  },
+  "b64be6f2ea39": {
+   "title": "Rusko potvrzuje tři sváteční příměří na Ukrajině",
+   "summary": "Ruské ozbrojené síly v pondělí oznámily, že během vánočních a novoročních svátků budou na Ukrajině dodržovat tři příměří. Příměří nařízená ruským prezidentem Vladimirem Putinem budou platit během západního vánočního svátku od 24. do 26. prosince.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin oslovuje G20 prostřednictvím videolinku, popírá „invazi“ na Ukrajinu",
+   "summary": "Ruský prezident Vladimir Putin hovořil na summitu G20 prostřednictvím video spojení a uvedl, že válka na Ukrajině se týká „sebeurčení“ a že Rusko je připraveno spolupracovat s Ukrajinou, USA a Evropou. Během svého projevu Putin také kritizoval západní sankce proti Rusku. Britský premiér Andy Burnham slíbil, že na G20 „ozve se“ proti Rusku.",
+   "whyItMatters": "Prohlášení Putina a Spojeného království k konfliktu na Ukrajině zdůrazňují odlišné mezinárodní pohledy na válku.",
+   "location": "Ukrajina"
+  },
+  "930bebc2da42": {
+   "title": "Zemětřesení si v severozápadní Číně vyžádalo nejméně 61 obětí",
+   "summary": "Silné zemětřesení zasáhlo provincii Gansu na severozápadě Číny, při němž zahynulo nejméně 61 až 62 lidí a bylo zraněno 120 až 129 lidí. Záchranné týmy působily ve sněhových podmínkách a pod bodem mrazu při pátrání po přeživších mezi zřícenými budovami.",
+   "whyItMatters": null,
+   "location": "Čína"
+  },
+  "67df714debd7": {
+   "title": "Papež Lev XIV. oznamuje prvních sedm nových kardinálů",
+   "summary": "Papež Lev XIV. v neděli oznámil jmenování sedmi nových kardinálů. Mezi jmenovanými je Ronald Aldon Hicks, arcibiskup newyorský, a arcibiskup pařížský. Skupina zahrnuje dva arcibiskupy z Afriky.",
+   "whyItMatters": "Jmenování nových kardinálů je součástí procesu pro církevní hodnostáře, kteří nakonec zvolí jeho nástupce.",
+   "location": "Vatikán"
+  },
+  "a3c4a157c27d": {
+   "title": "Guerillový násilí si v Kolumbii vyžádalo nejméně 19 obětí",
+   "summary": "V Kolumbii bylo při výbuchu násilí zabito nejméně 19 lidí. Útoky se odehrály, když partyzánské skupiny reagovaly odvetou na snahy prezidenta Abelarda de la Esprielly potlačit různé skupiny.",
+   "whyItMatters": "Násilí souvisí s pokusem prezidenta de la Esprielly prosadit politiky své pravicové vlády.",
+   "location": "Kolumbie"
+  },
+  "e9a427891a18": {
+   "title": "EU uvaluje sankce na Írán kvůli kybernetickým útokům na francouzské supermarkety",
+   "summary": "Evropská unie uvalila sankce na kybernetickou jednotku řízenou Íránskými revolučními gardami a na tři velitele. Sankce následovaly po kybernetických útocích, které v říjnu zasáhly komerční chladničky a mrazničky po celé Francii. EU uvedla, že tato jednotka prováděla rozsáhlé kampaně proti průmyslovým řídicím systémům za účelem sabotáže.",
+   "whyItMatters": "EU označila útoky za zlomyslné činy namířené proti Francii a dalším zemím.",
+   "location": "Francie"
+  },
+  "d5971b4e1d6f": {
+   "title": "Výpadek Microsoftu způsobuje stovky zrušení letů u IndiGo",
+   "summary": "Největší indická letecká společnost IndiGo zrušila více než 200 letů kvůli celosvětovému výpadku služby Microsoft, který ovlivnil její provoz. IndiGo uvedla, že její systémy byly obnoveny a provoz se vrací do normálu. Microsoft uvedl, že nenašel indicie, že by výpadek způsobil bezpečnostní incident v oblasti kybernetické bezpečnosti.",
+   "whyItMatters": null,
+   "location": "Indie"
+  },
+  "d7a23d082718": {
+   "title": "Desítky lidí se obávají, že uvízli po výbuchu v uhelném dole ve Západním Bengálsku",
+   "summary": "Obává se se, že více než 50 pracovníků je uvězněno pod zemí po výbuchu v uhelném dole v Západním Bengálsku v Indii. Úředníci uvedli, že hladiny oxidu uhelnatého zabránily záchranářům v dosažení pracovníků. Státní ministr zmínil, že 57 lidí je stále uvnitř.",
+   "whyItMatters": null,
+   "location": "Indie"
+  }
+ }
+}

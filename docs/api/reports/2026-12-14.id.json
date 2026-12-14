@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "id",
+ "date": "2026-12-14",
+ "overview": "Peristiwa global hari ini mencakup perkembangan politik di Israel dan Rusia, bersama dengan bencana alam dan insiden internasional. Berita penting juga mencakup gangguan ekonomi, termasuk gangguan layanan besar Microsoft yang berdampak pada maskapai penerbangan India, serta kekerasan yang terus berlangsung di Kolombia.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Pemerintah Baru Israel Menyetujui Penyelidikan atas Serangan 7 Oktober",
+   "summary": "Pemerintah baru Israel telah menyetujui komisi penyelidikan negara terhadap serangan yang dipimpin Hamas pada 7 Oktober 2023. Penyelidikan tersebut akan mengkaji kegagalan-kegagalan yang menyebabkan pelanggaran keamanan dan akan mencakup pemeriksaan tindakan mantan Perdana Menteri Benjamin Netanyahu.",
+   "whyItMatters": "Langkah ini dipandang sebagai upaya koalisi baru untuk menjauhkan diri dari kepemimpinan pemerintahan sebelumnya yang dipimpin Benjamin Netanyahu.",
+   "location": "Israel"
+  },
+  "73fc43e59d39": {
+   "title": "Trump Menyelenggarakan KTT G20 di Florida, Pertemuan dengan Pemimpin Israel Telah Dijadwalkan",
+   "summary": "Presiden Donald Trump menjamu para pemimpin G20 di resornya di Florida. Pemimpin Israel yang baru, Gadi Eisenkot, dijadwalkan bertemu Trump minggu depan, dan KTT G20 juga mencakup pembahasan tentang kecerdasan buatan.",
+   "whyItMatters": "Pertemuan puncak mencakup pembahasan mengenai isu-isu global dan termasuk pertemuan antara para pemimpin dunia.",
+   "location": "Florida"
+  },
+  "b64be6f2ea39": {
+   "title": "Rusia Konfirmasi Tiga Gencatan Senjata Saat Libur di Ukraina",
+   "summary": "Angkatan bersenjata Rusia mengumumkan pada hari Senin bahwa mereka akan menerapkan tiga gencatan senjata di Ukraina selama liburan Natal dan Tahun Baru. Gencatan senjata yang diperintahkan oleh Presiden Rusia Vladimir Putin akan berlaku selama liburan Natal di wilayah Barat, dari 24 Desember hingga 26 Desember.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin berbicara kepada G20 melalui tautan video, membantah 'invasi' Ukraina",
+   "summary": "Presiden Rusia Vladimir Putin berbicara dalam KTT G20 melalui tautan video, menyatakan bahwa perang di Ukraina berkaitan dengan \"penentuan nasib sendiri\" dan bahwa Rusia siap bekerja sama dengan Ukraina, AS, serta Eropa. Dalam pidatonya, Putin juga mengkritik sanksi Barat terhadap Rusia. Perdana Menteri Inggris Andy Burnham berjanji akan \"mengecam\" Rusia di G20.",
+   "whyItMatters": "Pernyataan dari Putin dan Inggris mengenai konflik di Ukraina menyoroti perbedaan perspektif internasional terhadap perang tersebut.",
+   "location": "Ukraina"
+  },
+  "930bebc2da42": {
+   "title": "Gempa Bumi Menewaskan Setidaknya 61 Orang di Tiongkok Barat Laut",
+   "summary": "Gempa bumi kuat melanda Provinsi Gansu di barat laut Tiongkok, menewaskan setidaknya 61 hingga 62 orang dan melukai antara 120 hingga 129 orang. Tim penyelamat telah beroperasi dalam kondisi bersalju dan suhu di bawah nol saat mencari korban selamat di antara bangunan-bangunan yang runtuh.",
+   "whyItMatters": null,
+   "location": "Tiongkok"
+  },
+  "67df714debd7": {
+   "title": "Paus Leo XIV Mengumumkan Tujuh Kardinal Baru Pertama",
+   "summary": "Paus Leo XIV mengumumkan penunjukan tujuh kardinal baru pada hari Minggu. Di antara yang ditunjuk adalah Ronald Aldon Hicks, Uskup Agung New York, dan Uskup Agung Paris. Kelompok tersebut mencakup dua Uskup Agung dari Afrika.",
+   "whyItMatters": "Pengangkatan kardinal baru merupakan bagian dari proses bagi para rohaniwan yang pada akhirnya akan memilih penerusnya.",
+   "location": "Vatikan"
+  },
+  "a3c4a157c27d": {
+   "title": "Kekerasan Gerilya Berujung pada Setidaknya 19 Kematian di Kolombia",
+   "summary": "Setidaknya 19 orang tewas di Kolombia dalam ledakan kekerasan. Serangan-serangan tersebut terjadi ketika kelompok gerilya membalas upaya Presiden Abelardo de la Espriella untuk menindak berbagai kelompok.",
+   "whyItMatters": "Kekerasan tersebut terkait dengan upaya Presiden de la Espriella untuk menegakkan kebijakan pemerintah sayap kanannya.",
+   "location": "Kolombia"
+  },
+  "e9a427891a18": {
+   "title": "Uni Eropa Mengenakan Sanksi terhadap Iran atas Serangan Siber terhadap Supermarket Prancis",
+   "summary": "Uni Eropa menjatuhkan sanksi terhadap sebuah unit siber yang dikelola oleh Garda Revolusi Iran dan tiga komandan. Sanksi tersebut menyusul serangan siber yang menargetkan kulkas dan freezer komersial di seluruh Prancis pada Oktober. Uni Eropa menyatakan bahwa unit tersebut melakukan kampanye berskala besar terhadap sistem kendali industri untuk tujuan sabotase.",
+   "whyItMatters": "UE menyebut serangan-serangan tersebut sebagai tindakan jahat terhadap Prancis dan negara-negara lain.",
+   "location": "Prancis"
+  },
+  "d5971b4e1d6f": {
+   "title": "Pemadaman Microsoft Menyebabkan Ratusan Penerbangan IndiGo Dibatalkan",
+   "summary": "Maskapai terbesar India, IndiGo, membatalkan lebih dari 200 penerbangan akibat gangguan layanan global Microsoft yang memengaruhi operasinya. IndiGo menyatakan sistemnya telah pulih dan operasinya kembali normal. Microsoft menyatakan belum menemukan indikasi bahwa gangguan tersebut disebabkan oleh pelanggaran keamanan siber.",
+   "whyItMatters": null,
+   "location": "India"
+  },
+  "d7a23d082718": {
+   "title": "Puluhan Orang Ditakutkan Terperangkap Setelah Ledakan di Tambang Batu Bara Benggala Barat",
+   "summary": "Lebih dari 50 pekerja dikhawatirkan terperangkap di bawah tanah setelah terjadi ledakan di tambang batu bara di Benggala Barat, India. Pejabat menyatakan bahwa kadar karbon monoksida telah menghalangi tim penyelamat untuk mencapai para pekerja. Seorang menteri negara bagian menyebutkan bahwa 57 orang masih berada di dalam.",
+   "whyItMatters": null,
+   "location": "India"
+  }
+ }
+}

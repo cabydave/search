@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-13",
- "overview": "Mezi globální události dnešního dne patří významné politické vývoje v Izraeli a Francii spolu s klíčovými mezinárodními obchodními dohodami a bezpečnostními incidenty po celém světě. Úřady vyšetřují smrtelnou explozi v Srbsku, zatímco různé regionální konflikty a diplomatické posuny nadále přitahují mezinárodní pozornost.",
+ "date": "2026-12-14",
+ "overview": "Mezi globální události tohoto dne patří politický vývoj v Izraeli a Rusku spolu s přírodními katastrofami a mezinárodními incidenty. Významné zprávy se také zabývají ekonomickými poruchami, včetně rozsáhlého výpadku služby Microsoft, který zasáhl indickou leteckou společnost, a pokračujícím násilím v Kolumbii.",
  "events": {
-  "9107683f945a": {
-   "title": "Smrtící výbuch v srbské továrně na výbušniny si vyžádal nejméně 11 mrtvých a stovky zraněných",
-   "summary": "Masivní výbuch v obranném průmyslovém závodě Prva Iskra poblíž Bělehradu v Srbsku si vyžádal nejméně 11 mrtvých a více než 1 700 zraněných. Úřady vyšetřují příčinu několika výbuchů, sabotáž není vyloučena.",
-   "whyItMatters": "Incident přiměl Srbsko zahájit třídenní státní smutek.",
-   "location": "Srbsko"
+  "530ddc8d0630": {
+   "title": "Nová izraelská vláda schvaluje vyšetřování útoků z 7. října",
+   "summary": "Nová izraelská vláda schválila státní vyšetřovací komisi k útokům z 7. října 2023 vedeným Hamásem. Vyšetřování bude zkoumat selhání, která vedla k bezpečnostnímu prolomení, a bude zahrnovat posouzení jednání bývalého premiéra Benjamina Netanjahua.",
+   "whyItMatters": "Tento krok je vnímán jako snaha nové koalice distancovat se od vedení předchozí vlády Benjamina Netanjahua.",
+   "location": "Izrael"
   },
-  "a52a8b87de33": {
-   "title": "Kanada a Indie dokončují rozsáhlou obchodní dohodu",
-   "summary": "Kanada a Indie dosáhly podle premiéra Marka Carneyho významné obchodní dohody. Podle zpráv dohoda snižuje nebo zrušuje cla u 95 procent vzájemného obchodu a jejím cílem je více než zdvojnásobit bilaterální obchod do roku 2030. Dohoda přichází v době, kdy obchodní jednání se Spojenými státy zůstávají napjatá.",
-   "whyItMatters": "Dohoda signalizuje posun v kanadské zahraniční politice a dochází k ní uprostřed globální obchodní války Spojených států.",
-   "location": "Kanada a Indie"
+  "73fc43e59d39": {
+   "title": "Trump pořádá summit G20 na Floridě, schůzka s izraelským vůdcem je naplánována",
+   "summary": "Prezident Donald Trump přijal lídry G20 ve svém resortu na Floridě. Nový izraelský vůdce Gadi Eisenkot se má příští týden setkat s Trumpem a summit G20 rovněž zahrnuje diskuse o umělé inteligenci.",
+   "whyItMatters": "Summit zahrnuje diskuse o globálních otázkách a obsahuje setkání světových lídrů.",
+   "location": "Flórida"
   },
-  "3c1b2694460c": {
-   "title": "Papež Lev jmenuje prvních sedm kardinálů, včetně arcibiskupa z New Yorku",
-   "summary": "Papež Lev v neděli oznámil, že poprvé během svého papežství jmenuje sedm nových kardinálů. Mezi jmenovanými jsou newyorský arcibiskup Ronald Hicks a pařížský arcibiskup Laurent Ulrich. Vatikánská ceremonie k uvedení nových kardinálů do úřadu je naplánována na 22. února.",
+  "b64be6f2ea39": {
+   "title": "Rusko potvrzuje tři sváteční příměří na Ukrajině",
+   "summary": "Ruské ozbrojené síly v pondělí oznámily, že během vánočních a novoročních svátků budou na Ukrajině dodržovat tři příměří. Příměří nařízená ruským prezidentem Vladimirem Putinem budou platit během západního vánočního svátku od 24. do 26. prosince.",
    "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin oslovuje G20 prostřednictvím videolinku, popírá „invazi“ na Ukrajinu",
+   "summary": "Ruský prezident Vladimir Putin hovořil na summitu G20 prostřednictvím video spojení a uvedl, že válka na Ukrajině se týká „sebeurčení“ a že Rusko je připraveno spolupracovat s Ukrajinou, USA a Evropou. Během svého projevu Putin také kritizoval západní sankce proti Rusku. Britský premiér Andy Burnham slíbil, že na G20 „ozve se“ proti Rusku.",
+   "whyItMatters": "Prohlášení Putina a Spojeného království k konfliktu na Ukrajině zdůrazňují odlišné mezinárodní pohledy na válku.",
+   "location": "Ukrajina"
+  },
+  "930bebc2da42": {
+   "title": "Zemětřesení si v severozápadní Číně vyžádalo nejméně 61 obětí",
+   "summary": "Silné zemětřesení zasáhlo provincii Gansu na severozápadě Číny, při němž zahynulo nejméně 61 až 62 lidí a bylo zraněno 120 až 129 lidí. Záchranné týmy působily ve sněhových podmínkách a pod bodem mrazu při pátrání po přeživších mezi zřícenými budovami.",
+   "whyItMatters": null,
+   "location": "Čína"
+  },
+  "67df714debd7": {
+   "title": "Papež Lev XIV. oznamuje prvních sedm nových kardinálů",
+   "summary": "Papež Lev XIV. v neděli oznámil jmenování sedmi nových kardinálů. Mezi jmenovanými je Ronald Aldon Hicks, arcibiskup newyorský, a arcibiskup pařížský. Skupina zahrnuje dva arcibiskupy z Afriky.",
+   "whyItMatters": "Jmenování nových kardinálů je součástí procesu pro církevní hodnostáře, kteří nakonec zvolí jeho nástupce.",
    "location": "Vatikán"
   },
-  "95ba0bdb4f35": {
-   "title": "Izraelský premiér Eisenkot zahájí vyšetřování bezpečnostních selhání ze 7. října",
-   "summary": "Izraelský premiér Gadi Eisenkot oznámil, že jeho nová vláda zahájí vyšetřování bezpečnostních selhání, k nimž došlo před útoky vedenými Hamásem dne 7. října 2023. Útoky si vyžádaly životy více než 1 200 lidí, převážně civilistů, a vedly k zajetí 251 rukojmích. Eisenkot plánuje předložit tento návrh k hlasování na zasedání kabinetu.",
-   "whyItMatters": "Vyšetřování se zabývá bezpečnostními selháními po nejsmrtelnějším dni v historii Izraele.",
-   "location": "Izrael"
+  "a3c4a157c27d": {
+   "title": "Guerillový násilí si v Kolumbii vyžádalo nejméně 19 obětí",
+   "summary": "V Kolumbii bylo při výbuchu násilí zabito nejméně 19 lidí. Útoky se odehrály, když partyzánské skupiny reagovaly odvetou na snahy prezidenta Abelarda de la Esprielly potlačit různé skupiny.",
+   "whyItMatters": "Násilí souvisí s pokusem prezidenta de la Esprielly prosadit politiky své pravicové vlády.",
+   "location": "Kolumbie"
   },
-  "382063c73b44": {
-   "title": "Francouzští Zelení podporují Jeana-Luca Mélenchona v prezidentských volbách v roce 2027",
-   "summary": "Členové Francouzské zelené strany hlasovali pro podporu kandidatury krajně levicového politika Jeana-Luca Mélenchona v prezidentských volbách v roce 2027. V důsledku tohoto hlasování se vůdkyně Zelených Marine Tondelier stáhla z francouzské prezidentské soutěže v roce 2027.",
-   "whyItMatters": "Tato podpora má pomoci porazit krajní pravici.",
+  "e9a427891a18": {
+   "title": "EU uvaluje sankce na Írán kvůli kybernetickým útokům na francouzské supermarkety",
+   "summary": "Evropská unie uvalila sankce na kybernetickou jednotku řízenou Íránskými revolučními gardami a na tři velitele. Sankce následovaly po kybernetických útocích, které v říjnu zasáhly komerční chladničky a mrazničky po celé Francii. EU uvedla, že tato jednotka prováděla rozsáhlé kampaně proti průmyslovým řídicím systémům za účelem sabotáže.",
+   "whyItMatters": "EU označila útoky za zlomyslné činy namířené proti Francii a dalším zemím.",
    "location": "Francie"
   },
-  "e87f84232bba": {
-   "title": "Mítinky pro a proti nové izraelské vládě zaplavují Tel Aviv",
-   "summary": "V Tel Avivu se shromáždily tisíce lidí na demonstracích, které podporovaly i vystupovaly proti nové izraelské vládě vedené Gadim Eisenkotem. Protesty proti vládě zahrnovaly případy násilí, přičemž se objevily zprávy o zraněních policistů a o zatýkáních prováděných úřady.",
-   "whyItMatters": "Demonstrace se konaly v době, kdy bývalý premiér Benjamin Netanjahu vyzval lidi, aby vyjádřili své názory.",
-   "location": "Izrael"
-  },
-  "c0412407093f": {
-   "title": "Celosvětové shromáždění vzdávají hold čínskému kuchaři zabitému při útoku v newyorském metru",
-   "summary": "Čínský šéfkuchař Jacky Liang Jiecai, 42 let, zemřel poté, co ho před dvěma týdny zbili teenageři v newyorském metru. Události nazvané „Národní den Jackyho Lianga“ se konaly formou shromáždění a pochodů po celých Spojených státech, Evropě a Asii. Prezident Donald Trump uvedl, že rodina čínského imigranta dorazila do Spojených států.",
-   "whyItMatters": "Tato vražda vyvolala celostátní protesty a pietní shromáždění na počest zesnulého.",
-   "location": "Spojené státy"
-  },
-  "0600489f8aa0": {
-   "title": "Útoky Húsíů na Saúdskou Arábii a smrtící útok na věznici v Jemenu",
-   "summary": "Jemenská húsíjská skupina převzala odpovědnost za údery na Saúdskou Arábii zaměřené na Rijád, Džiddu a ropovod. Odděleně húsíové oznámili smrtící útok na věznici v Saadě v Jemenu, při němž podle nich zahynulo více než 50 lidí.",
+  "d5971b4e1d6f": {
+   "title": "Výpadek Microsoftu způsobuje stovky zrušení letů u IndiGo",
+   "summary": "Největší indická letecká společnost IndiGo zrušila více než 200 letů kvůli celosvětovému výpadku služby Microsoft, který ovlivnil její provoz. IndiGo uvedla, že její systémy byly obnoveny a provoz se vrací do normálu. Microsoft uvedl, že nenašel indicie, že by výpadek způsobil bezpečnostní incident v oblasti kybernetické bezpečnosti.",
    "whyItMatters": null,
-   "location": "Jemen a Saúdská Arábie"
+   "location": "Indie"
   },
-  "cc6d9a11c0e5": {
-   "title": "Nový izraelský ministr zahraničí slibuje, že se bude zabývat diplomatickými vztahy a utrpením Palestinců",
-   "summary": "Nový izraelský ministr zahraničí Jair Lapid se zavázal řešit, jak země přistupuje k diplomacii, a obnovit mezinárodní image Izraele. Lapid také odsoudil útoky na Palestince na okupovaném Západním břehu a popsal životní podmínky v Gaze jako tragédii. Uvedl, že utrpení v Gaze nepřispívá k bezpečnosti Izraele.",
-   "whyItMatters": "Nový ministr usiluje o obnovení image Izraele v zahraničí a o nastínění cesty k míru s Palestinci.",
-   "location": "Izrael"
+  "d7a23d082718": {
+   "title": "Desítky lidí se obávají, že uvízli po výbuchu v uhelném dole ve Západním Bengálsku",
+   "summary": "Obává se se, že více než 50 pracovníků je uvězněno pod zemí po výbuchu v uhelném dole v Západním Bengálsku v Indii. Úředníci uvedli, že hladiny oxidu uhelnatého zabránily záchranářům v dosažení pracovníků. Státní ministr zmínil, že 57 lidí je stále uvnitř.",
+   "whyItMatters": null,
+   "location": "Indie"
   }
  }
 }

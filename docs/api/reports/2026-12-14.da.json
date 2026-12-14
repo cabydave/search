@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-14",
+ "overview": "Verdensbegivenheder i dag omfatter politiske udviklinger i Israel og Rusland, sammen med naturkatastrofer og internationale hændelser. Vigtige nyheder dækker også økonomiske forstyrrelser, herunder et større nedbrud i en Microsoft-tjeneste, der påvirker en indisk flyselskab, samt vedvarende vold i Colombia.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Israels nye regering godkender undersøgelse af angrebene den 7. oktober",
+   "summary": "Israels nye regering har godkendt en statslig undersøgelseskommission om angrebene den 7. oktober 2023 ledet af Hamas. Efterforskningen vil undersøge svigt, som førte til sikkerhedsbruddet, og vil omfatte en undersøgelse af handlingerne fra tidligere premierminister Benjamin Netanyahu.",
+   "whyItMatters": "Tricket ses som et forsøg fra den nye koalition på at distancere sig fra ledelsen i Benjamins Netanyahus tidligere regering.",
+   "location": "Israel"
+  },
+  "73fc43e59d39": {
+   "title": "Trump afholder G20-topmøde i Florida, møde med israelsk leder er planlagt",
+   "summary": "Præsident Donald Trump modtog G20-ledere på sit feriested i Florida. Den nye israelske leder Gadi Eisenkot skal mødes med Trump næste uge, og G20-topmødet omfatter også drøftelser om kunstig intelligens.",
+   "whyItMatters": "Topmødet omfatter drøftelser af globale spørgsmål og indeholder møder mellem verdensledere.",
+   "location": "Florida"
+  },
+  "b64be6f2ea39": {
+   "title": "Russland bekræfter tre ferievåbenhvileaftaler i Ukraine",
+   "summary": "Russlands væbnede styrker meddelte på mandag, at de vil overholde tre våbenhvileaftaler i Ukraine i løbet af jule- og nyttårshelgen. Våbenhvileaftalerne, som er beordret af den russiske præsident Vladimir Putin, vil være i kraft under den vestlige juleferie fra den 24. december til den 26. december.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin henvender sig til G20 via videolink og benægter en 'invation' af Ukraine",
+   "summary": "Den russiske præsident Vladimir Putin talte til G20-topmødet via videoforbindelse og udtalte, at krigen i Ukraine handler om \"selvbestemmelse\", og at Rusland er parat til at samarbejde med Ukraine, USA og Europa. Under sin tale kritiserede Putin også vestlige sanktioner mod Rusland. Det britiske premierminister Andy Burnham lovede at \"kritisere\" Rusland på G20-topmødet.",
+   "whyItMatters": "Udtalelserne fra Putin og Storbritannien om konflikten i Ukraine fremhæver forskellige internationale perspektiver på krigen.",
+   "location": "Ukraina"
+  },
+  "930bebc2da42": {
+   "title": "Jordskælv dræber mindst 61 i nordvestligt Kina",
+   "summary": "Et kraftigt jordskælv ramte Gansu-provinsen i det nordvestlige Kina og dræbte mindst 61 til 62 personer samt sårede mellem 120 og 129. Redningsteams har arbejdet under snevejr og temperaturer under nul, mens de søger efter overlevende blandt sammenstyrtede bygninger.",
+   "whyItMatters": null,
+   "location": "Kina"
+  },
+  "67df714debd7": {
+   "title": "Pave Leo XIV meddeler de første syv nye kardinaler",
+   "summary": "Pave Leo XIV. meddelte på søndag udpegelsen af syv nye kardinaler. Blandt de udpegede er Ronald Aldon Hicks, erkebiskoppen i New York, og erkebiskoppen i Paris. Gruppen omfatter to erkebiskopper fra Afrika.",
+   "whyItMatters": "Udnævnelsen af nye kardinaler er en del af processen for kirkefolk, som til sidst vil vælge hans efterfølger.",
+   "location": "Vatikan"
+  },
+  "a3c4a157c27d": {
+   "title": "Geriljavold fører til mindst 19 dødsfald i Colombia",
+   "summary": "Mindst 19 mennesker er blevet dræbt i Colombia under en udbrud af vold. Angrebene fandt sted, da geriljagrupper gjorde modstand mod præsident Abelardo de la Espriellas bestræbelser på at slå hårdt ned på forskellige grupper.",
+   "whyItMatters": "Volden er forbundet med præsident de la Espriellas forsøg på at gennemtvinge politikkerne i hans højreorienterede regering.",
+   "location": "Colombia"
+  },
+  "e9a427891a18": {
+   "title": "EU pålægger sanktioner mod Iran på grund af cyberangreb på franske supermarkeder",
+   "summary": "Den Europæiske Union pålagde sanktioner mod en cyberenhed, der drives af Irans Revolutionsgarde, og tre kommandører. Sanktionerne fulgte efter cyberangreb, der i oktober rettede sig mod kommercielle køleskabe og frysere over hele Frankrig. EU udtalte, at enheden gennemførte storestilet kampagner mod industrielle styresystemer med sabotageformål.",
+   "whyItMatters": "EU citerede angrebene som ondsindede handlinger mod Frankrig og andre lande.",
+   "location": "Frankrig"
+  },
+  "d5971b4e1d6f": {
+   "title": "Microsoft-udfald fører til hundreder af flyaflysninger for IndiGo",
+   "summary": "Indiens største flyselskab, IndiGo, aflyste over 200 flyvninger på grund af et globalt nedbrud i en Microsoft-tjeneste, som påvirkede driften. IndiGo oplyste, at systemerne var genoprettet, og at driften vendte tilbage til normalt. Microsoft oplyste, at selskabet ikke havde fundet tegn på, at nedbruddet var forårsaget af en cybersikkerhedskrænkelse.",
+   "whyItMatters": null,
+   "location": "Indien"
+  },
+  "d7a23d082718": {
+   "title": "Titusindvis frygter at være fanget efter eksplosion i kulmine i Vestbengalen",
+   "summary": "Der frygtes, at mere end 50 arbejdere er fanget under jorden efter en eksplosion i en kulmine i Vestbengalen, Indien. Myndigheder oplyste, at kuldioxidniveauerne har hindret redningsfolk i at nå arbejderne. En statsminister nævnte, at 57 personer stadig var inde.",
+   "whyItMatters": null,
+   "location": "Indien"
+  }
+ }
+}

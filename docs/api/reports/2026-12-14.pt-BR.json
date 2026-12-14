@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-14",
+ "overview": "Os eventos globais de hoje incluem desenvolvimentos políticos em Israel e na Rússia, além de desastres naturais e incidentes internacionais. As notícias importantes também abrangem interrupções econômicas, incluindo uma grande falha em um serviço da Microsoft que afetou uma companhia aérea indiana, e a violência contínua na Colômbia.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Novo governo de Israel aprova investigação sobre ataques de 7 de outubro",
+   "summary": "O novo governo de Israel aprovou uma comissão estatal de inquérito sobre os ataques liderados pelo Hamas em 7 de outubro de 2023. A investigação examinará as falhas que levaram à violação de segurança e incluirá a análise das ações do ex-primeiro-ministro Benjamin Netanyahu.",
+   "whyItMatters": "A medida é vista como um esforço da nova coalizão para se distanciar da liderança do governo anterior de Benjamin Netanyahu.",
+   "location": "Israel"
+  },
+  "73fc43e59d39": {
+   "title": "Trump sedia cúpula do G20 na Flórida, com reunião com líder israelense marcada",
+   "summary": "O presidente Donald Trump recebeu os líderes do G20 em seu resort na Flórida. O novo líder de Israel, Gadi Eisenkot, deve se encontrar com Trump na próxima semana, e a cúpula do G20 também inclui discussões sobre inteligência artificial.",
+   "whyItMatters": "A cúpula envolve discussões sobre questões globais e inclui reuniões entre líderes mundiais.",
+   "location": "Flórida"
+  },
+  "b64be6f2ea39": {
+   "title": "Rússia confirma três cessar-fogos de feriados na Ucrânia",
+   "summary": "As forças armadas da Rússia anunciaram na segunda-feira que observarão três cessar-fogos na Ucrânia durante as festas de Natal e Ano Novo. Os cessar-fogos, ordenados pelo presidente russo Vladimir Putin, estarão em vigor durante o feriado ocidental de Natal, de 24 a 26 de dezembro.",
+   "whyItMatters": null,
+   "location": "Ucrânia"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin se dirige ao G20 por link de vídeo e nega 'invasão' da Ucrânia",
+   "summary": "O presidente russo, Vladimir Putin, falou à cúpula do G20 por ligação de vídeo, afirmando que a guerra na Ucrânia se trata de \"autodeterminação\" e que a Rússia está pronta para trabalhar com a Ucrânia, os EUA e a Europa. Durante seu discurso, Putin também criticou as sanções ocidentais contra a Rússia. O primeiro-ministro do Reino Unido, Andy Burnham, prometeu \"denunciar\" a Rússia no G20.",
+   "whyItMatters": "As declarações de Putin e do Reino Unido sobre o conflito na Ucrânia destacam perspectivas internacionais divergentes sobre a guerra.",
+   "location": "Ucrânia"
+  },
+  "930bebc2da42": {
+   "title": "Terremoto mata pelo menos 61 pessoas no noroeste da China",
+   "summary": "Um forte terremoto atingiu a província de Gansu, no noroeste da China, matando pelo menos 61 a 62 pessoas e ferindo entre 120 e 129. Equipes de resgate vêm atuando em condições de neve e abaixo de zero enquanto procuram sobreviventes entre prédios desabados.",
+   "whyItMatters": null,
+   "location": "China"
+  },
+  "67df714debd7": {
+   "title": "Papa Leão XIV anuncia os primeiros sete novos cardeais",
+   "summary": "O Papa Leão XIV anunciou no domingo a nomeação de sete novos cardeais. Entre os nomeados estão Ronald Aldon Hicks, o Arcebispo de Nova York, e o arcebispo de Paris. O grupo inclui dois arcebispos da África.",
+   "whyItMatters": "A nomeação de novos cardeais faz parte do processo para os membros da Igreja que, eventualmente, elegerão seu sucessor.",
+   "location": "Vaticano"
+  },
+  "a3c4a157c27d": {
+   "title": "Violência de Guerrilha Causa Pelo Menos 19 Mortes na Colômbia",
+   "summary": "Pelo menos 19 pessoas foram mortas na Colômbia durante uma erupção de violência. Os ataques ocorreram enquanto grupos guerrilheiros revidavam aos esforços do presidente Abelardo de la Espriella para reprimir vários grupos.",
+   "whyItMatters": "A violência está ligada à tentativa do presidente de la Espriella de impor as políticas de seu governo de direita.",
+   "location": "Colômbia"
+  },
+  "e9a427891a18": {
+   "title": "UE impõe sanções ao Irã por ataques cibernéticos a supermercados franceses",
+   "summary": "A União Europeia impôs sanções a uma unidade cibernética operada pela Guarda Revolucionária do Irã e a três comandantes. As sanções vieram após ataques cibernéticos que visaram refrigeradores e congeladores comerciais em toda a França, em outubro. A UE afirmou que a unidade realizou campanhas em larga escala contra sistemas de controle industrial com fins de sabotagem.",
+   "whyItMatters": "A UE citou os ataques como ações maliciosas contra a França e outros países.",
+   "location": "França"
+  },
+  "d5971b4e1d6f": {
+   "title": "Interrupção da Microsoft causa centenas de cancelamentos de voos da IndiGo",
+   "summary": "A maior companhia aérea da Índia, a IndiGo, cancelou mais de 200 voos devido a uma interrupção global de um serviço da Microsoft que afetou suas operações. A IndiGo informou que seus sistemas haviam sido restaurados e que as operações estavam voltando ao normal. A Microsoft afirmou que não havia encontrado indícios de que a interrupção tenha sido causada por uma violação de segurança cibernética.",
+   "whyItMatters": null,
+   "location": "Índia"
+  },
+  "d7a23d082718": {
+   "title": "Dezenas em Pânico, Presos Após Explosão em Mina de Carvão em Bengala Ocidental",
+   "summary": "Tem-se medo de que mais de 50 trabalhadores estejam presos no subsolo após uma explosão em uma mina de carvão em Bengala Ocidental, na Índia. Autoridades declararam que os níveis de monóxido de carbono impediram que os socorristas chegassem até os trabalhadores. Um ministro estadual mencionou que 57 pessoas ainda estavam no interior.",
+   "whyItMatters": null,
+   "location": "Índia"
+  }
+ }
+}

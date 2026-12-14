@@ -1,66 +1,66 @@
 {
  "schemaVersion": 1,
  "language": "da",
- "date": "2026-12-13",
- "overview": "Verdensbegivenheder i dag omfatter betydelige politiske udviklinger i Israel og Frankrig, sammen med store internationale handelsaftaler og sikkerhedshændelser over hele verden. Myndighederne efterforsker en dødelig eksplosion i Serbien, mens forskellige regionale konflikter og diplomatiske skift fortsat tiltrækker international opmærksomhed.",
+ "date": "2026-12-14",
+ "overview": "Verdensbegivenheder i dag omfatter politiske udviklinger i Israel og Rusland, sammen med naturkatastrofer og internationale hændelser. Vigtige nyheder dækker også økonomiske forstyrrelser, herunder et større nedbrud i en Microsoft-tjeneste, der påvirker en indisk flyselskab, samt vedvarende vold i Colombia.",
  "events": {
-  "9107683f945a": {
-   "title": "Dødelig eksplosion ved serbisk sprængstoffabrik dræber mindst 11 og sårer hundreds",
-   "summary": "En massiv eksplosion ved forsvarsindustrifabrikken Prva Iskra tæt på Belgrad i Serbien kostede mindst 11 mennesker livet og sårede mere end 1.700. Myndighederne undersøger årsagen til de flere eksplosioner, og sabotage udelukkes ikke.",
-   "whyItMatters": "Hændelsen fik Serbien til at indlede tre dages national sorg.",
-   "location": "Serbien"
+  "530ddc8d0630": {
+   "title": "Israels nye regering godkender undersøgelse af angrebene den 7. oktober",
+   "summary": "Israels nye regering har godkendt en statslig undersøgelseskommission om angrebene den 7. oktober 2023 ledet af Hamas. Efterforskningen vil undersøge svigt, som førte til sikkerhedsbruddet, og vil omfatte en undersøgelse af handlingerne fra tidligere premierminister Benjamin Netanyahu.",
+   "whyItMatters": "Tricket ses som et forsøg fra den nye koalition på at distancere sig fra ledelsen i Benjamins Netanyahus tidligere regering.",
+   "location": "Israel"
   },
-  "a52a8b87de33": {
-   "title": "Canada og Indien afslutter omfattende handelsaftale",
-   "summary": "Canada og Indien har nået en stor handelsaftale, ifølge premierminister Mark Carney. Det rapporteres, at aftalen nedsætter eller ophæver told på 95 procent af den gensidige handel, og den sigter mod at mere end fordoble den bilaterale handel inden 2030. Aftalen kommer, mens handelsforhandlinger med USA forbliver spændte.",
-   "whyItMatters": "Aftalen signalerer en skifte i Canadas udenrigspolitik og finder sted midt i USA's globale handelskrig.",
-   "location": "Canada og Indien"
+  "73fc43e59d39": {
+   "title": "Trump afholder G20-topmøde i Florida, møde med israelsk leder er planlagt",
+   "summary": "Præsident Donald Trump modtog G20-ledere på sit feriested i Florida. Den nye israelske leder Gadi Eisenkot skal mødes med Trump næste uge, og G20-topmødet omfatter også drøftelser om kunstig intelligens.",
+   "whyItMatters": "Topmødet omfatter drøftelser af globale spørgsmål og indeholder møder mellem verdensledere.",
+   "location": "Florida"
   },
-  "3c1b2694460c": {
-   "title": "Pave Leo udpeger de første syv kardinaler, herunder New Yorks erkebiskop",
-   "summary": "Pave Leo meddelte på søndag, at han vil udpege syv nye kardinaler for første gang i sit pavetid. De udpegede omfatter New Yorks erkebiskop Ronald Hicks og Paris' erkebiskop Laurent Ulrich. Vatikanets ceremoni til indvielse af de nye kardinaler er planlagt til den 22. februar.",
+  "b64be6f2ea39": {
+   "title": "Russland bekræfter tre ferievåbenhvileaftaler i Ukraine",
+   "summary": "Russlands væbnede styrker meddelte på mandag, at de vil overholde tre våbenhvileaftaler i Ukraine i løbet af jule- og nyttårshelgen. Våbenhvileaftalerne, som er beordret af den russiske præsident Vladimir Putin, vil være i kraft under den vestlige juleferie fra den 24. december til den 26. december.",
    "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin henvender sig til G20 via videolink og benægter en 'invation' af Ukraine",
+   "summary": "Den russiske præsident Vladimir Putin talte til G20-topmødet via videoforbindelse og udtalte, at krigen i Ukraine handler om \"selvbestemmelse\", og at Rusland er parat til at samarbejde med Ukraine, USA og Europa. Under sin tale kritiserede Putin også vestlige sanktioner mod Rusland. Det britiske premierminister Andy Burnham lovede at \"kritisere\" Rusland på G20-topmødet.",
+   "whyItMatters": "Udtalelserne fra Putin og Storbritannien om konflikten i Ukraine fremhæver forskellige internationale perspektiver på krigen.",
+   "location": "Ukraina"
+  },
+  "930bebc2da42": {
+   "title": "Jordskælv dræber mindst 61 i nordvestligt Kina",
+   "summary": "Et kraftigt jordskælv ramte Gansu-provinsen i det nordvestlige Kina og dræbte mindst 61 til 62 personer samt sårede mellem 120 og 129. Redningsteams har arbejdet under snevejr og temperaturer under nul, mens de søger efter overlevende blandt sammenstyrtede bygninger.",
+   "whyItMatters": null,
+   "location": "Kina"
+  },
+  "67df714debd7": {
+   "title": "Pave Leo XIV meddeler de første syv nye kardinaler",
+   "summary": "Pave Leo XIV. meddelte på søndag udpegelsen af syv nye kardinaler. Blandt de udpegede er Ronald Aldon Hicks, erkebiskoppen i New York, og erkebiskoppen i Paris. Gruppen omfatter to erkebiskopper fra Afrika.",
+   "whyItMatters": "Udnævnelsen af nye kardinaler er en del af processen for kirkefolk, som til sidst vil vælge hans efterfølger.",
    "location": "Vatikan"
   },
-  "95ba0bdb4f35": {
-   "title": "Israels statsminister Eisenkot vil iværksætte en undersøgelse af sikkerhedsfejl den 7. oktober",
-   "summary": "Den israelske premierminister Gadi Eisenkot meddelte, at hans nye regering vil iværksætte en undersøgelse af sikkerhedsfejlene før angrebene ledet af Hamas den 7. oktober 2023. Angrebene resulterede i døden for over 1.200 mennesker, hovedsageligt civile, og i at 251 personer blev taget som gidsler. Eisenkot planlægger at lægge forslaget til afstemning på et kabinetmøde.",
-   "whyItMatters": "Undersøgelsen behandler sikkerhedsfejl efter den dødeligste dag i Israels historie.",
-   "location": "Israel"
+  "a3c4a157c27d": {
+   "title": "Geriljavold fører til mindst 19 dødsfald i Colombia",
+   "summary": "Mindst 19 mennesker er blevet dræbt i Colombia under en udbrud af vold. Angrebene fandt sted, da geriljagrupper gjorde modstand mod præsident Abelardo de la Espriellas bestræbelser på at slå hårdt ned på forskellige grupper.",
+   "whyItMatters": "Volden er forbundet med præsident de la Espriellas forsøg på at gennemtvinge politikkerne i hans højreorienterede regering.",
+   "location": "Colombia"
   },
-  "382063c73b44": {
-   "title": "De franske grønne støtter Jean-Luc Mélenchon til præsidentvalget i 2027",
-   "summary": "Medlemmer af det franske Grønne Parti stemte for at støtte den yderste venstres politiker Jean-Luc Mélenchons kandidatur i præsidentvalget i 2027. Som følge af afstemningen trak Grønnes leder Marine Tondelier sig tilbage fra det franske præsidentvalg i 2027.",
-   "whyItMatters": "Støtten er tænkt til at hjælpe med at besejre yderhøjrekanten.",
+  "e9a427891a18": {
+   "title": "EU pålægger sanktioner mod Iran på grund af cyberangreb på franske supermarkeder",
+   "summary": "Den Europæiske Union pålagde sanktioner mod en cyberenhed, der drives af Irans Revolutionsgarde, og tre kommandører. Sanktionerne fulgte efter cyberangreb, der i oktober rettede sig mod kommercielle køleskabe og frysere over hele Frankrig. EU udtalte, at enheden gennemførte storestilet kampagner mod industrielle styresystemer med sabotageformål.",
+   "whyItMatters": "EU citerede angrebene som ondsindede handlinger mod Frankrig og andre lande.",
    "location": "Frankrig"
   },
-  "e87f84232bba": {
-   "title": "Møder for og imod den nye israelske regering oversvømmer Tel Aviv",
-   "summary": "Tusindvis samledes i Tel Aviv til demonstrationer, som både støttede og modsatte sig den nye israelske regering ledet af Gadi Eisenkot. Protesterne mod regeringen omfattede voldshændelser, med rapporter om politifolk, der blev såret, og om anholdelser foretaget af myndighederne.",
-   "whyItMatters": "Demonstrationerne fandt sted, mens den tidligere premierminister Benjamin Netanyahu opfordrede folk til at give udtryk for deres meninger.",
-   "location": "Israel"
-  },
-  "c0412407093f": {
-   "title": "Verdensomspændende demonstrationer ærer den kinesiske kok, der blev dræbt i angrebet på New Yorks metro",
-   "summary": "Den kinesiske kok Jacky Liang Jiecai, 42, døde efter at være blevet slået af teenagere i New York Citys metro for to uger siden. Begivenheder med navnet \"National Jacky Liang Day\" fandt sted med demonstrationer og marcher over hele USA, Europa og Asien. Præsident Donald Trump udtalte, at familien til den kinesiske immigrant er ankommet til USA.",
-   "whyItMatters": "Drabet udløste landdækkende protester og vigiler til ære for de afdøde.",
-   "location": "Forenede Stater"
-  },
-  "0600489f8aa0": {
-   "title": "Houthi-angreb på Saudi-Arabien og dødelig fængselsangreb i Yemen",
-   "summary": "Jemens Houthigruppe tog ansvar for angreb på Saudi-Arabien rettet mod Riyad, Jeddah og en rørledning. Særligt rapporterede houthierne om et dødeligt angreb på et fængsel i Saada i Yemen, som de oplyste, at det kostede mere end 50 mennesker livet.",
+  "d5971b4e1d6f": {
+   "title": "Microsoft-udfald fører til hundreder af flyaflysninger for IndiGo",
+   "summary": "Indiens største flyselskab, IndiGo, aflyste over 200 flyvninger på grund af et globalt nedbrud i en Microsoft-tjeneste, som påvirkede driften. IndiGo oplyste, at systemerne var genoprettet, og at driften vendte tilbage til normalt. Microsoft oplyste, at selskabet ikke havde fundet tegn på, at nedbruddet var forårsaget af en cybersikkerhedskrænkelse.",
    "whyItMatters": null,
-   "location": "Jemen og Saudi-Arabien"
+   "location": "Indien"
   },
-  "cc6d9a11c0e5": {
-   "title": "Israels nye udenrigsminister lover at tage sig af diplomatiske forbindelser og det palæstinensiske lidelser",
-   "summary": "Israels nye udenrigsminister, Yair Lapid, lovede at tage fat på landets håndtering af diplomati og genoprette Israels internationale image. Lapid fordømte også angreb på palæstinensere på den okkuperede Vestbred og beskrev levevilkårene i Gaza som en tragedie. Han udtalte, at Gazas lidelser ikke bidrager til Israels sikkerhed.",
-   "whyItMatters": "Den nye minister har til formål at genoprette Israels omdømme i udlandet og skitsere en vej mod fred med palæstinenserne.",
-   "location": "Israel"
-  },
-  "a5f4616805e0": {
-   "title": "Flugtig tiger genindfanget efter ugelangt søg efter i sydlige Indien",
-   "summary": "Indiske myndigheder fangede en 12-årig hannetiger efter en ottedags søgning i sydindien. Tigeren slap fra et redningscenter i Vandalur tæt på Chennai den 5. december. Søgningen omfattede termiske droner, trænede elefanter, hunde og levende dyreagn.",
+  "d7a23d082718": {
+   "title": "Titusindvis frygter at være fanget efter eksplosion i kulmine i Vestbengalen",
+   "summary": "Der frygtes, at mere end 50 arbejdere er fanget under jorden efter en eksplosion i en kulmine i Vestbengalen, Indien. Myndigheder oplyste, at kuldioxidniveauerne har hindret redningsfolk i at nå arbejderne. En statsminister nævnte, at 57 personer stadig var inde.",
    "whyItMatters": null,
    "location": "Indien"
   }

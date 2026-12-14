@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2026-12-14",
+ "overview": "Les événements mondiaux de la journée comprennent des développements politiques en Israël et en Russie, ainsi que des catastrophes naturelles et des incidents internationaux. Les informations importantes portent également sur les perturbations économiques, notamment une importante panne d'un service Microsoft affectant une compagnie aérienne indienne, et la violence persistante en Colombie.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Le nouveau gouvernement israélien approuve une enquête sur les attaques du 7 octobre",
+   "summary": "Le nouveau gouvernement israélien a approuvé la création d'une commission d'enquête d'État sur les attaques menées par le Hamas le 7 octobre 2023. L'enquête examinera les défaillances ayant conduit à la brèche sécuritaire et portera également sur les actions de l'ancien Premier ministre Benjamin Netanyahu.",
+   "whyItMatters": "Cette mesure est perçue comme une tentative de la nouvelle coalition de se distancier de la direction du précédent gouvernement de Benjamin Netanyahu.",
+   "location": "Israël"
+  },
+  "73fc43e59d39": {
+   "title": "Trump accueille le sommet du G20 en Floride, avec une rencontre prévue avec le dirigeant israélien",
+   "summary": "Le président Donald Trump a accueilli les dirigeants du G20 dans son complexe hôtelier en Floride. Le nouveau dirigeant israélien, Gadi Eisenkot, doit rencontrer Trump la semaine prochaine, et le sommet du G20 comporte également des discussions sur l'intelligence artificielle.",
+   "whyItMatters": "Le sommet comprend des discussions sur les enjeux mondiaux et inclut des réunions entre les dirigeants du monde.",
+   "location": "Floride"
+  },
+  "b64be6f2ea39": {
+   "title": "La Russie confirme trois cessez-le-feu pendant les fêtes en Ukraine",
+   "summary": "Les forces armées russes ont annoncé lundi qu'elles observeraient trois cessez-le-feu en Ukraine pendant les fêtes de Noël et du Nouvel An. Ces cessez-le-feu, ordonnés par le président russe Vladimir Poutine, seront en vigueur durant le week-end de Noël occidental, du 24 au 26 décembre.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "db2bb7fb00dd": {
+   "title": "Poutine s'adresse au G20 par liaison vidéo et nie une « invasion » de l'Ukraine",
+   "summary": "Le président russe Vladimir Poutine s'est exprimé lors du sommet du G20 par liaison vidéo, affirmant que la guerre en Ukraine portait sur l'« autodétermination » et que la Russie était prête à travailler avec l'Ukraine, les États-Unis et l'Europe. Lors de son discours, Poutine a également critiqué les sanctions occidentales contre la Russie. Le Premier ministre britannique Andy Burnham s'est engagé à « dénoncer » la Russie au G20.",
+   "whyItMatters": "Les déclarations de Poutine et du Royaume-Uni concernant le conflit en Ukraine mettent en évidence des visions internationales divergentes sur la guerre.",
+   "location": "Ukraine"
+  },
+  "930bebc2da42": {
+   "title": "Un séisme fait au moins 61 morts dans le nord-ouest de la Chine",
+   "summary": "Un puissant séisme a frappé la province du Gansu, dans le nord-ouest de la Chine, faisant au moins 61 à 62 morts et entre 120 et 129 blessés. Les équipes de secours interviennent dans des conditions enneigées et sous zéro, à la recherche de survivants parmi les bâtiments effondrés.",
+   "whyItMatters": null,
+   "location": "Chine"
+  },
+  "67df714debd7": {
+   "title": "Le pape Léon XIV annonce les sept premiers nouveaux cardinaux",
+   "summary": "Le pape Léon XIV a annoncé dimanche la nomination de sept nouveaux cardinaux. Parmi les nommés figurent Ronald Aldon Hicks, archevêque de New York, et l'archevêque de Paris. Le groupe comprend deux archevêques d'Afrique.",
+   "whyItMatters": "La nomination de nouveaux cardinaux fait partie du processus pour les ecclésiastiques qui éliront finalement son successeur.",
+   "location": "Vatican"
+  },
+  "a3c4a157c27d": {
+   "title": "La violence des guérillas fait au moins 19 morts en Colombie",
+   "summary": "Au moins 19 personnes ont été tuées en Colombie lors d'une vague de violences. Les attaques ont eu lieu alors que des groupes guérilleros ripostaient aux efforts du président Abelardo de la Espriella visant à réprimer divers groupes.",
+   "whyItMatters": "La violence est liée à la tentative du président de la Espriella d'imposer les politiques de son gouvernement de droite.",
+   "location": "Colombie"
+  },
+  "e9a427891a18": {
+   "title": "L'UE sanctionne l'Iran pour des cyberattaques contre des supermarchés français",
+   "summary": "L'Union européenne a imposé des sanctions à une unité cyber dirigée par les Gardiens de la révolution iraniens et à trois commandants. Ces sanctions ont suivi des cyberattaques visant des réfrigérateurs et des congélateurs commerciaux dans toute la France en octobre. L'UE a indiqué que cette unité avait mené des campagnes à grande échelle contre des systèmes de contrôle industriels à des fins de sabotage.",
+   "whyItMatters": "L'UE a qualifié ces attaques d'actes malveillants contre la France et d'autres pays.",
+   "location": "France"
+  },
+  "d5971b4e1d6f": {
+   "title": "Panne Microsoft entraîne des centaines d'annulations de vols pour IndiGo",
+   "summary": "La plus grande compagnie aérienne indienne, IndiGo, a annulé plus de 200 vols en raison d'une panne mondiale du service Microsoft affectant ses opérations. IndiGo a indiqué que ses systèmes avaient été restaurés et que les opérations revenaient à la normale. Microsoft a déclaré n'avoir trouvé aucun indice suggérant que la panne était causée par une violation de la cybersécurité.",
+   "whyItMatters": null,
+   "location": "Inde"
+  },
+  "d7a23d082718": {
+   "title": "Des dizaines de personnes craignent d'être piégées après une explosion dans une mine de charbon du Bengale-Occidental",
+   "summary": "On craint que plus de 50 travailleurs soient piégés sous terre après une explosion dans une mine de charbon au Bengale-Occidental, en Inde. Les autorités ont indiqué que les niveaux de monoxyde de carbone avaient empêché les secouristes d'atteindre les travailleurs. Un ministre de l'État a précisé que 57 personnes se trouvaient encore à l'intérieur.",
+   "whyItMatters": null,
+   "location": "Inde"
+  }
+ }
+}

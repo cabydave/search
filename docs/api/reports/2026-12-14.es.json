@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-14",
+ "overview": "Los acontecimientos mundiales de hoy incluyen novedades políticas en Israel y Rusia, junto con desastres naturales e incidentes internacionales. Las noticias destacadas también abarcan perturbaciones económicas, como una importante interrupción de un servicio de Microsoft que afecta a una aerolínea india, y la violencia continua en Colombia.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "El nuevo gobierno de Israel aprueba una investigación sobre los ataques del 7 de octubre",
+   "summary": "El nuevo gobierno de Israel ha aprobado una comisión estatal de investigación sobre los ataques del 7 de octubre de 2023 liderados por Hamás. La investigación examinará las fallas que provocaron la brecha de seguridad e incluirá el análisis de las acciones del ex primer ministro Benjamin Netanyahu.",
+   "whyItMatters": "La medida se considera un intento de la nueva coalición por distanciarse del liderazgo del anterior gobierno de Benjamín Netanyahu.",
+   "location": "Israel"
+  },
+  "73fc43e59d39": {
+   "title": "Trump acoge la cumbre del G20 en Florida, con reunión programada con el líder israelí",
+   "summary": "El presidente Donald Trump recibió a los líderes del G20 en su complejo turístico de Florida. El nuevo líder de Israel, Gadi Eisenkot, tiene previsto reunirse con Trump la próxima semana, y la cumbre del G20 también incluye debates sobre inteligencia artificial.",
+   "whyItMatters": "La cumbre incluye debates sobre cuestiones globales y reuniones entre líderes mundiales.",
+   "location": "Florida"
+  },
+  "b64be6f2ea39": {
+   "title": "Rusia confirma tres alto el fuego festivo en Ucrania",
+   "summary": "Las fuerzas armadas de Rusia anunciaron el lunes que observarán tres ceses del fuego en Ucrania durante las fiestas de Navidad y Año Nuevo. Los ceses del fuego, ordenados por el presidente ruso Vladímir Putin, estarán en vigor durante el puente festivo occidental del 24 al 26 de diciembre.",
+   "whyItMatters": null,
+   "location": "Ucrania"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin se dirige al G20 mediante enlace de video y niega la \"invasión\" de Ucrania",
+   "summary": "El presidente ruso, Vladímir Putin, habló en la cumbre del G20 mediante enlace de video y afirmó que la guerra en Ucrania se trata de \"autodeterminación\" y que Rusia está dispuesta a trabajar con Ucrania, Estados Unidos y Europa. Durante su discurso, Putin también criticó las sanciones occidentales contra Rusia. El primer ministro del Reino Unido, Andy Burnham, prometió \"denunciar\" a Rusia en el G20.",
+   "whyItMatters": "Las declaraciones de Putin y del Reino Unido sobre el conflicto en Ucrania ponen de relieve las distintas perspectivas internacionales sobre la guerra.",
+   "location": "Ucrania"
+  },
+  "930bebc2da42": {
+   "title": "Un terremoto deja al menos 61 muertos en el noroeste de China",
+   "summary": "Un fuerte terremoto azotó la provincia de Gansu, en el noroeste de China, causando al menos 61 o 62 muertos y entre 120 y 129 heridos. Los equipos de rescate han estado trabajando en condiciones de nieve y temperaturas por debajo de cero mientras buscan supervivientes entre los edificios derrumbados.",
+   "whyItMatters": null,
+   "location": "China"
+  },
+  "67df714debd7": {
+   "title": "El papa León XIV anuncia los primeros siete nuevos cardenales",
+   "summary": "El papa León XIV anunció el domingo el nombramiento de siete nuevos cardenales. Entre los nombrados se encuentran Ronald Aldon Hicks, arzobispo de Nueva York, y el arzobispo de París. El grupo incluye a dos arzobispos de África.",
+   "whyItMatters": "El nombramiento de nuevos cardenales forma parte del proceso para los eclesiásticos que, con el tiempo, elegirán a su sucesor.",
+   "location": "Vaticano"
+  },
+  "a3c4a157c27d": {
+   "title": "Violencia guerrillera provoca al menos 19 muertes en Colombia",
+   "summary": "Al menos 19 personas han muerto en Colombia durante un estallido de violencia. Los ataques se produjeron mientras grupos guerrilleros respondían a los esfuerzos del presidente Abelardo de la Espriella por reprimir a diversos grupos.",
+   "whyItMatters": "La violencia está vinculada al intento del presidente de la Espriella de imponer las políticas de su gobierno de derechas.",
+   "location": "Colombia"
+  },
+  "e9a427891a18": {
+   "title": "La UE sanciona a Irán por ciberataques contra supermercados franceses",
+   "summary": "La Unión Europea impuso sanciones a una unidad cibernética dirigida por la Guardia Revolucionaria de Irán y a tres comandantes. Las sanciones se produjeron tras ciberataques que tuvieron como objetivo neveras y congeladores comerciales en toda Francia en octubre. La UE afirmó que la unidad llevó a cabo campañas a gran escala contra sistemas de control industrial con fines de sabotaje.",
+   "whyItMatters": "La UE calificó los ataques como acciones maliciosas contra Francia y otros países.",
+   "location": "Francia"
+  },
+  "d5971b4e1d6f": {
+   "title": "Interrupción de Microsoft provoca cientos de cancelaciones de vuelos para IndiGo",
+   "summary": "La mayor aerolínea de India, IndiGo, canceló más de 200 vuelos debido a una interrupción global del servicio de Microsoft que afectó a sus operaciones. IndiGo indicó que sus sistemas habían sido restaurados y que las operaciones estaban volviendo a la normalidad. Microsoft afirmó que no había encontrado indicios de que la interrupción se hubiera producido por una brecha de ciberseguridad.",
+   "whyItMatters": null,
+   "location": "India"
+  },
+  "d7a23d082718": {
+   "title": "Decenas de personas temen quedar atrapadas tras la explosión en una mina de carbón de Bengala Occidental",
+   "summary": "Se teme que más de 50 trabajadores estén atrapados bajo tierra tras una explosión en una mina de carbón en Bengala Occidental, India. Las autoridades indicaron que los niveles de monóxido de carbono han impedido que los rescatistas lleguen hasta los trabajadores. Un ministro estatal mencionó que 57 personas seguían dentro.",
+   "whyItMatters": null,
+   "location": "India"
+  }
+ }
+}

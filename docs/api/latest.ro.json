@@ -1,66 +1,66 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-13",
- "overview": "Evenimentele globale din această zi includ evoluții politice semnificative în Israel și Franța, alături de importante acorduri comerciale internaționale și incidente de securitate la nivel mondial. Autoritățile investighează o explozie mortală din Serbia, în timp ce diverse conflicte regionale și schimbări diplomatice continuă să atragă atenția internațională.",
+ "date": "2026-12-14",
+ "overview": "Evenimentele globale din această zi includ evoluții politice în Israel și Rusia, alături de dezastre naturale și incidente internaționale. Știrile semnificative acoperă, de asemenea, perturbările economice, inclusiv o întrerupere majoră a unui serviciu Microsoft care afectează o companie aeriană indiană, precum și violențele în curs din Columbia.",
  "events": {
-  "9107683f945a": {
-   "title": "Explozie mortală la o fabrică de explozivi din Serbia: cel puțin 11 morți, sute răniți",
-   "summary": "O explozie masivă la uzina din industria de apărare Prva Iskra, lângă Belgrad, Serbia, a ucis cel puțin 11 persoane și a rănit peste 1.700. Autoritățile investighează cauza exploziilor multiple, sabotajul nefiind exclus.",
-   "whyItMatters": "Incidentul a determinat Serbia să înceapă trei zile de doliu național.",
-   "location": "Serbia"
+  "530ddc8d0630": {
+   "title": "Noua guvernare a Israelului aprobă o anchetă privind atacurile din 7 octombrie",
+   "summary": "Noua guvernare a Israelului a aprobat o comisie de anchetă de stat privind atacurile din 7 octombrie 2023 conduse de Hamas. Ancheta va examina eșecurile care au dus la breșa de securitate și va include analizarea acțiunilor fostului prim-ministru Benjamin Netanyahu.",
+   "whyItMatters": "Măsura este privită ca o încercare a noii coaliții de a se distanța de conducerea guvernului anterior al lui Benjamin Netanyahu.",
+   "location": "Israel"
   },
-  "a52a8b87de33": {
-   "title": "Canada și India finalizează un acord comercial cuprinzător",
-   "summary": "Canada și India au ajuns la un acord comercial major, potrivit prim-ministrului Mark Carney. Se raportează că acordul reduce sau elimină tarifele la 95% din comerțul reciproc și urmărește să dubleze de peste două ori comerțul bilateral până în 2030. Acordul survine pe fondul faptului că negocierile comerciale cu Statele Unite rămân tensionate.",
-   "whyItMatters": "Acordul semnalează o schimbare în politica externă canadiană și are loc în contextul războiului comercial global al Statelor Unite.",
-   "location": "Canada și India"
+  "73fc43e59d39": {
+   "title": "Trump găzduiește summitul G20 în Florida, întâlnirea cu liderul israelian fiind programată",
+   "summary": "Președintele Donald Trump a găzduit liderii G20 la stațiunea sa din Florida. Noul lider israelian, Gadi Eisenkot, urmează să se întâlnească cu Trump săptămâna viitoare, iar summitul G20 include, de asemenea, discuții despre inteligența artificială.",
+   "whyItMatters": "Summitul presupune discuții pe teme globale și include întâlniri între liderii mondiali.",
+   "location": "Florida"
   },
-  "3c1b2694460c": {
-   "title": "Papa Leon numește primii șapte cardinali, inclusiv arhiepiscopul din New York",
-   "summary": "Papa Leon a anunțat duminică că va numi șapte noi cardinali, pentru prima dată în timpul pontificatului său. Printre cei numiți se numără arhiepiscopul din New York, Ronald Hicks, și arhiepiscopul din Paris, Laurent Ulrich. Ceremonia de la Vatican pentru instalarea noilor cardinali este programată pentru 22 februarie.",
+  "b64be6f2ea39": {
+   "title": "Rusia confirmă trei încetări ale focului în timpul sărbătorilor în Ucraina",
+   "summary": "Forțele armate ale Rusiei au anunțat luni că vor respecta trei încetări ale focului în Ucraina pe durata sărbătorilor de Crăciun și Anul Nou. Încetările focului, ordonate de președintele rus Vladimir Putin, vor fi în vigoare în timpul sărbătorii vestice de Crăciun, din 24 decembrie până pe 26 decembrie.",
    "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin se adresează G20 prin legătură video, neagă „invazia” Ucrainei",
+   "summary": "Președintele Rusiei, Vladimir Putin, a vorbit la summitul G20 prin legătură video, afirmând că războiul din Ucraina are legătură cu „autodeterminarea” și că Rusia este pregătită să colaboreze cu Ucraina, SUA și Europa. În timpul discursului său, Putin a criticat, de asemenea, sancțiunile occidentale împotriva Rusiei. Prim-ministrul Regatului Unit, Andy Burnham, a promis că va „denunța” Rusia la G20.",
+   "whyItMatters": "Declarațiile lui Putin și ale Regatului Unit privind conflictul din Ucraina evidențiază perspective internaționale diferite asupra războiului.",
+   "location": "Ucraina"
+  },
+  "930bebc2da42": {
+   "title": "Cutremurul ucide cel puțin 61 de persoane în nord-vestul Chinei",
+   "summary": "Un cutremur puternic a lovit provincia Gansu, din nord-vestul Chinei, ucigând cel puțin 61–62 de persoane și rănind între 120 și 129. Echipele de salvare au acționat în condiții de zăpadă și sub zero, în timp ce căutau supraviețuitori printre clădirile prăbușite.",
+   "whyItMatters": null,
+   "location": "China"
+  },
+  "67df714debd7": {
+   "title": "Papa Leon al XIV-lea anunță primii șapte noi cardinali",
+   "summary": "Papa Leon al XIV-lea a anunțat duminică numirea a șapte noi cardinali. Printre cei numiți se află Ronald Aldon Hicks, Arhiepiscopul New York-ului, și arhiepiscopul Parisului. Grupul include doi arhiepiscopi din Africa.",
+   "whyItMatters": "Numirea noilor cardinali face parte din procesul pentru ierarhii bisericești care, în cele din urmă, îl vor alege pe succesorul său.",
    "location": "Vatican"
   },
-  "95ba0bdb4f35": {
-   "title": "Prim-ministrul israelian Eisenkot va lansa o anchetă privind eșecurile de securitate din 7 octombrie",
-   "summary": "Prim-ministrul israelian Gadi Eisenkot a anunțat că noul său guvern va lansa o anchetă asupra eșecurilor de securitate dinaintea atacurilor conduse de Hamas din 7 octombrie 2023. Atacurile au dus la moartea a peste 1.200 de persoane, în principal civili, și la luarea de ostatici a 251 de persoane. Eisenkot intenționează să supună propunerea votului într-o ședință a cabinetului.",
-   "whyItMatters": "Investigația abordează eșecurile de securitate în urma celei mai sângeroase zile din istoria Israelului.",
-   "location": "Israel"
+  "a3c4a157c27d": {
+   "title": "Violența de tip guerrilă duce la cel puțin 19 decese în Columbia",
+   "summary": "Cel puțin 19 persoane au fost ucise în Columbia în timpul unei erupții de violență. Atacurile au avut loc pe măsură ce grupările guerrilere ripostau la eforturile președintelui Abelardo de la Espriella de a reprima diverse grupări.",
+   "whyItMatters": "Violența este legată de încercarea președintelui de la Espriella de a impune politicile guvernului său de dreapta.",
+   "location": "Colombia"
   },
-  "382063c73b44": {
-   "title": "Verzii francezi îl susțin pe Jean-Luc Mélenchon pentru alegerile prezidențiale din 2027",
-   "summary": "Membrii Partidului Verde Francez au votat pentru a sprijini candidatura politicianului de extremă stângă Jean-Luc Mélenchon la alegerile prezidențiale din 2027. Ca urmare a votului, lidera Verzilor, Marine Tondelier, s-a retras din cursa prezidențială franceză din 2027.",
-   "whyItMatters": "Sprijinul are scopul de a ajuta la înfrângerea extremei drepte.",
+  "e9a427891a18": {
+   "title": "UE impune sancțiuni Iranului din cauza atacurilor cibernetice asupra supermarketurilor franceze",
+   "summary": "Uniunea Europeană a impus sancțiuni asupra unei unități cibernetice conduse de Garda Revoluționară a Iranului și a trei comandanți. Sancțiunile au urmat unor atacuri cibernetice care au vizat frigidere și congelatoare comerciale din întreaga Franță în octombrie. UE a declarat că unitatea a desfășurat campanii la scară largă împotriva sistemelor de control industrial în scop de sabotaj.",
+   "whyItMatters": "UE a invocat atacurile ca fiind acțiuni malevoase împotriva Franței și altor țări.",
    "location": "Franța"
   },
-  "e87f84232bba": {
-   "title": "Manifestațiile în favoarea și împotriva noului guvern israelian cuprind Tel Aviv",
-   "summary": "Mii de persoane s-au adunat la Tel Aviv pentru demonstrații atât în sprijinul, cât și împotriva noului guvern israelian condus de Gadi Eisenkot. Protestele împotriva guvernului au inclus cazuri de violență, fiind raportate răniri ale polițiștilor și arestări efectuate de autorități.",
-   "whyItMatters": "Demonstrațiile au avut loc în timp ce fostul prim-ministru Benjamin Netanyahu a chemat oamenii să-și exprime opiniile.",
-   "location": "Israel"
-  },
-  "c0412407093f": {
-   "title": "Mitinguri la nivel mondial îi onorează pe bucătarul chinez ucis în atacul din metroul din New York",
-   "summary": "Bucătarul chinez Jacky Liang Jiecai, în vârstă de 42 de ani, a murit după ce a fost bătut de adolescenți în metroul din New York acum două săptămâni. Evenimentele numite „Ziua Națională Jacky Liang” au avut loc cu mitinguri și marșuri în întreaga SUA, Europa și Asia. Președintele Donald Trump a declarat că familia imigrantului chinez a sosit în Statele Unite.",
-   "whyItMatters": "Uciderea a declanșat proteste și veghere la nivel național pentru a onora persoana decedată.",
-   "location": "Statele Unite"
-  },
-  "0600489f8aa0": {
-   "title": "Atacurile Houthi asupra Arabiei Saudite și atacul mortal la închisoare din Yemen",
-   "summary": "Gruparea Houthi din Yemen și-a asumat responsabilitatea pentru atacuri asupra Arabiei Saudite care au vizat Riadul, Jeddah-ul și un conductă. Într-un alt context, Houthii au raportat un atac mortal asupra unei închisori din Saada, Yemen, despre care au afirmat că a ucis peste 50 de persoane.",
+  "d5971b4e1d6f": {
+   "title": "Pana Microsoft provoacă sute de anulări de zboruri pentru IndiGo",
+   "summary": "Cea mai mare companie aeriană din India, IndiGo, a anulat peste 200 de zboruri din cauza unei întreruperi globale a serviciilor Microsoft care a afectat operațiunile sale. IndiGo a declarat că sistemele sale fuseseră restaurate și că operațiunile reveneau la normal. Microsoft a declarat că nu găsise indicii că întreruperea fusese cauzată de o breșă de securitate cibernetică.",
    "whyItMatters": null,
-   "location": "Yemen și Arabia Saudită"
+   "location": "India"
   },
-  "cc6d9a11c0e5": {
-   "title": "Noul ministru de externe al Israelului promite să abordeze relațiile diplomatice și suferința palestiniană",
-   "summary": "Noul ministru de externe al Israelului, Yair Lapid, s-a angajat să abordeze modul în care țara gestionează diplomația și să restabilească imaginea internațională a Israelului. Lapid a denunțat, de asemenea, atacurile împotriva palestinienilor din Cisiordania ocupată și a descris condițiile de trai din Gaza ca fiind o tragedie. El a afirmat că suferința din Gaza nu contribuie la securitatea Israelului.",
-   "whyItMatters": "Noul ministru urmărește să restabilească imaginea Israelului în străinătate și să contureze o cale spre pace cu palestinienii.",
-   "location": "Israel"
-  },
-  "a5f4616805e0": {
-   "title": "Tigrul evadat reținut din nou după o căutare de o săptămână în sudul Indiei",
-   "summary": "Oficialii indieni au capturat un tigru mascul de 12 ani după o căutare de opt zile în sudul Indiei. Tigrul a scăpat dintr-un centru de salvare din Vandalur, lângă Chennai, pe 5 decembrie. Căutarea a implicat drone termice, elefanți dresați, câini și momeală cu animale vii.",
+  "d7a23d082718": {
+   "title": "Zeci de persoane se tem că au rămas prinse după explozia dintr-o mină de cărbune din Bengala de Vest",
+   "summary": "Se teme că peste 50 de muncitori sunt blocați sub pământ în urma unei explozii la o mină de cărbune din Bengalul de Vest, India. Oficialii au declarat că nivelurile de monoxid de carbon au împiedicat echipajele de salvare să ajungă la muncitori. Un ministru al statului a menționat că 57 de persoane se aflau încă în interior.",
    "whyItMatters": null,
    "location": "India"
   }

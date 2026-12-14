@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "tr",
+ "date": "2026-12-14",
+ "overview": "Bugünkü küresel olaylar arasında İsrail ve Rusya'daki siyasi gelişmelerin yanı sıra doğal afetler ve uluslararası olaylar yer alıyor. Önemli haberler ayrıca, Hindistan merkezli bir havayolu şirketini etkileyen büyük bir Microsoft hizmet kesintisi ve Kolombiya'da süregelen şiddeti de içeren ekonomik aksaklıkları kapsıyor.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "İsrail'in Yeni Hükümeti 7 Ekim Saldırılarına İlişkin Soruşturmayı Onayladı",
+   "summary": "İsrail'in yeni hükümeti, Hamas liderliğindeki 7 Ekim 2023 saldırılarına ilişkin bir devlet soruşturma komisyonunu onayladı. Soruşturma, güvenlik açığına yol açan eksiklikleri inceleyecek ve eski Başbakan Binyamin Netanyahu'nun eylemlerinin incelenmesini de kapsayacak.",
+   "whyItMatters": "Bu hamle, yeni koalisyonun Benjamin Netanyahu'nun önceki hükümetinin liderliğinden uzaklaşma çabası olarak görülüyor.",
+   "location": "İsrail"
+  },
+  "73fc43e59d39": {
+   "title": "Trump, Florida'da G20 Zirvesi'ne Ev Sahipliği Yapıyor; İsrail Lideriyle Toplantısı Planlandı",
+   "summary": "Başkan Donald Trump, Florida'daki tatil köyünde G20 liderlerini ağırladı. İsrail'in yeni lideri Gadi Eisenkot'un gelecek hafta Trump ile görüşmesi planlanıyor ve G20 zirvesinde yapay zekâ konusundaki tartışmalar da yer alıyor.",
+   "whyItMatters": "Zirve, küresel meseleler üzerine görüşmeleri kapsar ve dünya liderleri arasındaki toplantıları içerir.",
+   "location": "Florida"
+  },
+  "b64be6f2ea39": {
+   "title": "Rusya, Ukrayna'da Üç Tatil Ateşkesini Onayladı",
+   "summary": "Rusya silahlı kuvvetleri Pazartesi günü, Noel ve Yeni Yıl tatilleri boyunca Ukrayna'da üç ateşkes uygulayacaklarını duyurdu. Rusya Devlet Başkanı Vladimir Putin tarafından emredilen ateşkesler, 24 Aralık'tan 26 Aralık'a kadar sürecek olan Batı Noel tatili boyunca yürürlükte olacak.",
+   "whyItMatters": null,
+   "location": "Ukrayna"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin, G20'ye video bağlantısıyla hitap etti, Ukrayna'ya yönelik 'işgal'i reddetti",
+   "summary": "Rusya Devlet Başkanı Vladimir Putin, G20 zirvesiyle video bağlantısı üzerinden konuşarak Ukrayna'daki savaşın \"kendi kaderini tayin etme\" meselesi olduğunu ve Rusya'nın Ukrayna, ABD ve Avrupa ile çalışmaya hazır olduğunu belirtti. Konuşması sırasında Putin ayrıca Rusya'ya yönelik Batılı yaptırımları eleştirdi. Birleşik Krallık Başbakanı Andy Burnham, G20'de Rusya'yı \"gündeme getireceğine\" söz verdi.",
+   "whyItMatters": "Putin ve Birleşik Krallık'ın Ukrayna'daki çatışmaya ilişkin açıklamaları, savaşa dair farklı uluslararası bakış açılarını öne çıkarıyor.",
+   "location": "Ukrayna"
+  },
+  "930bebc2da42": {
+   "title": "Kuzeybatı Çin'de Deprem En Az 61 Kişinin Ölümüne Neden Oldu",
+   "summary": "Çin'in kuzeybatısındaki Gansu eyaletinde güçlü bir deprem meydana geldi; en az 61-62 kişi hayatını kaybetti, 120-129 kişi yaralandı. Kurtarma ekipleri, çöken binalar arasında hayatta kalanları ararken karlı ve eksi sıcaklıklarda çalışıyor.",
+   "whyItMatters": null,
+   "location": "Çin"
+  },
+  "67df714debd7": {
+   "title": "Papa Leo XIV İlk Yedi Yeni Kardinali Açıkladı",
+   "summary": "Papa Leo XIV, Pazar günü yedi yeni kardinalin atanmasını duyurdu. Atananlar arasında New York Başpiskoposu Ronald Aldon Hicks ve Paris Başpiskoposu bulunuyor. Grupta Afrika'dan iki başpiskopos yer alıyor.",
+   "whyItMatters": "Yeni kardinallerin atanması, nihayetinde onun halefini seçecek olan kilise adamları için sürecin bir parçasıdır.",
+   "location": "Vatikan"
+  },
+  "a3c4a157c27d": {
+   "title": "Kolombiya'da Gerilla Şiddeti En Az 19 Ölüme Yol Açtı",
+   "summary": "Kolombiya'da şiddet olaylarının patlak vermesi sırasında en az 19 kişi öldürüldü. Saldırılar, gerilla gruplarının Başkan Abelardo de la Espriella'nın çeşitli grupları bastırma çabalarına misilleme yapmasıyla meydana geldi.",
+   "whyItMatters": "Şiddet, Başkan de la Espriella'nın sağcı hükümetinin politikalarını dayatma girişimiyle bağlantılıdır.",
+   "location": "Kolombiya"
+  },
+  "e9a427891a18": {
+   "title": "AB, Fransız Süpermarketlerine Yönelik Siber Saldırılar Nedeniyle İran'a Yaptırım Uyguluyor",
+   "summary": "Avrupa Birliği, İran Devrim Muhafızları tarafından yönetilen bir siber birime ve üç komutana yaptırım uyguladı. Yaptırımlar, Ekim ayında Fransa genelindeki ticari buzdolaplarını ve dondurucuları hedef alan siber saldırıların ardından geldi. AB, birimin sabotaj amaçlı olarak endüstriyel kontrol sistemlerine karşı büyük ölçekli kampanyalar yürüttüğünü açıkladı.",
+   "whyItMatters": "AB, saldırıları Fransa ve diğer ülkelere karşı kötü niyetli eylemler olarak nitelendirdi.",
+   "location": "Fransa"
+  },
+  "d5971b4e1d6f": {
+   "title": "Microsoft Kesintisi, IndiGo İçin Yüzlerce Uçuşun İptaline Neden Oldu",
+   "summary": "Hindistan'ın en büyük havayolu şirketi IndiGo, operasyonlarını etkileyen küresel bir Microsoft hizmet kesintisi nedeniyle 200'den fazla uçuşu iptal etti. IndiGo, sistemlerinin yeniden sağlandığını ve operasyonların normale döndüğünü açıkladı. Microsoft ise kesintinin bir siber güvenlik ihlali nedeniyle meydana geldiğine dair bir işaret bulamadığını belirtti.",
+   "whyItMatters": null,
+   "location": "Hindistan"
+  },
+  "d7a23d082718": {
+   "title": "Batı Bengal Kömür Madenindeki Patlamadan Sonra Onlarca Kişinin Mahsur Kaldığından Endişe Ediliyor",
+   "summary": "Hindistan'ın Batı Bengal eyaletindeki bir kömür madeninde meydana gelen patlamanın ardından 50'den fazla işçinin yerin altında mahsur kaldığından endişe ediliyor. Yetkililer, karbon monoksit seviyelerinin kurtarma ekiplerinin işçilere ulaşmasını engellediğini belirtti. Bir eyalet bakanı, 57 kişinin hâlâ içeride olduğunu ifade etti.",
+   "whyItMatters": null,
+   "location": "Hindistan"
+  }
+ }
+}

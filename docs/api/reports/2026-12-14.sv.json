@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2026-12-14",
+ "overview": "Dagens globala händelser omfattar politiska utvecklingar i Israel och Ryssland, tillsammans med naturkatastrofer och internationella incidenter. Viktiga nyheter omfattar också ekonomiska störningar, inklusive ett stort driftavbrott i en Microsoft-tjänst som påverkar ett indiskt flygbolag, samt pågående våld i Colombia.",
+ "events": {
+  "530ddc8d0630": {
+   "title": "Israels nya regering godkänner utredning av attackerna den 7 oktober",
+   "summary": "Israels nya regering har godkänt en statlig utredningskommission om attackerna den 7 oktober 2023 ledda av Hamas. Utredningen kommer att granska brister som ledde till säkerhetsintrånget och kommer att innefatta en granskning av tidigare premiärminister Benjamin Netanyahus agerande.",
+   "whyItMatters": "Åtgärden ses som ett försök från den nya koalitionen att distansera sig från ledarskapet i Benjamins Netanyahus tidigare regering.",
+   "location": "Israel"
+  },
+  "73fc43e59d39": {
+   "title": "Trump håller G20-toppmöte i Florida, möte med israelisk ledare planerat",
+   "summary": "President Donald Trump tog emot G20-ledare på sin semesteranläggning i Florida. Den nye israeliske ledaren Gadi Eisenkot ska träffa Trump nästa vecka, och G20-toppmötet omfattar också diskussioner om artificiell intelligens.",
+   "whyItMatters": "Toppmötet innebär diskussioner om globala frågor och omfattar möten mellan världsledare.",
+   "location": "Florida"
+  },
+  "b64be6f2ea39": {
+   "title": "Ryssland bekräftar tre semestervapenvilar i Ukraina",
+   "summary": "Rysslands väpnade styrkor meddelade på måndagen att de kommer att iakttaga tre vapenvilor i Ukraina under jul- och nyårshelgerna. Vapenvilorna, som beordrats av den ryske presidenten Vladimir Putin, kommer att gälla under den västerländska julhelgen från den 24 december till den 26 december.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "db2bb7fb00dd": {
+   "title": "Putin vänd sig till G20 via videolänk, förnekar Ukrainas \"invasion",
+   "summary": "Den ryske presidenten Vladimir Putin talade vid G20-toppmötet via videolänk och hävdade att kriget i Ukraina handlar om \"självbestämmande\" och att Ryssland är redo att samarbeta med Ukraina, USA och Europa. Under sitt anförande kritiserade Putin också västliga sanktioner mot Ryssland. Storbritanniens premiärminister Andy Burnham lovade att \"ta upp\" Ryssland vid G20.",
+   "whyItMatters": "Uttalandena från Putin och Storbritannien om konflikten i Ukraina belyser skilda internationella perspektiv på kriget.",
+   "location": "Ukraina"
+  },
+  "930bebc2da42": {
+   "title": "Jordbävning dödar minst 61 i nordvästra Kina",
+   "summary": "Ett kraftigt jordbävning drabbade Gansu-provinsen i nordvästra Kina och dödade minst 61–62 personer samt skadade mellan 120 och 129. Räddningsteam har arbetat under snöiga och under nollgränsen låga förhållanden medan de sökt efter överlevande bland instörtna byggnader.",
+   "whyItMatters": null,
+   "location": "Kina"
+  },
+  "67df714debd7": {
+   "title": "Påve Leo XIV tillkännager de första sju nya kardinalerna",
+   "summary": "På söndagen tillkännagav påve Leo XIV utnämningen av sju nya kardinaler. Bland de utnämnda finns Ronald Aldon Hicks, New Yorks ärkebiskop, och Paris ärkebiskop. Gruppen omfattar två ärkebiskopar från Afrika.",
+   "whyItMatters": "Utnämningen av nya kardinaler är en del av processen för kyrkomän som slutligen kommer att välja hans efterträdare.",
+   "location": "Vatikanen"
+  },
+  "a3c4a157c27d": {
+   "title": "Gerillavåld leder till minst 19 dödsfall i Colombia",
+   "summary": "Minst 19 personer har dödats i Colombia under en våldsexplosion. Attackerna ägde rum när gerillagrupper svarade mot president Abelardo de la Espriellas ansträngningar att slå ner på olika grupper.",
+   "whyItMatters": "Våldet hänger samman med president de la Espriellas försök att genomdriva sin högerregerings politik.",
+   "location": "Kolumbien"
+  },
+  "e9a427891a18": {
+   "title": "EU inför sanktioner mot Iran på grund av cyberattacker mot franska livsmedelsbutiker",
+   "summary": "Europeiska unionen införde sanktioner mot en cybereenhet som drivs av Irans revolutionsgardes och tre befälhavare. Sanktionerna följde på cyberattacker som riktade sig mot kommersiella kylskåp och frysar över hela Frankrike i oktober. EU uppger att enheten genomförde storskaliga kampanjer mot industriella styrsystem i sabotageändamål.",
+   "whyItMatters": "EU hänvisade till attackerna som illvilliga handlingar mot Frankrike och andra länder.",
+   "location": "Frankrike"
+  },
+  "d5971b4e1d6f": {
+   "title": "Microsoft-avbrott orsakar hundratals flygbortfall för IndiGo",
+   "summary": "Indiens största flygbolag, IndiGo, inställde över 200 flygningar på grund av ett globalt driftsavbrott i Microsofts tjänster som påverkade dess verksamhet. IndiGo uppger att dess system hade återställts och att verksamheten återgick till det normala. Microsoft uppger att man inte har funnit indikationer på att driftsavbrottet orsakades av ett cybersäkerhetsintrång.",
+   "whyItMatters": null,
+   "location": "Indien"
+  },
+  "d7a23d082718": {
+   "title": "Dussintals fruktar att vara instängda efter explosion i kolgruva i West Bengal",
+   "summary": "Mer än 50 arbetare fruktas vara instängda under jorden efter en explosion i en kolgruva i West Bengal, Indien. Tjänstemän uppger att kolmonoxidnivåerna har hindrat räddningspersonal från att nå arbetarna. En delstatsminister nämnde att 57 personer fortfarande befann sig inne.",
+   "whyItMatters": null,
+   "location": "Indien"
+  }
+ }
+}

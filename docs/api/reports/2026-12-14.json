@@ -1,0 +1,796 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T19:20:36Z",
+ "summarizer": "local-llm",
+ "overview": "Global events this day include political developments in Israel and Russia, alongside natural disasters and international incidents. Significant news also covers economic disruptions, including a major Microsoft service outage affecting an Indian airline, and ongoing violence in Colombia.",
+ "stats": {
+  "sources": 26,
+  "articles": 540,
+  "clusters": 353
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "530ddc8d0630",
+   "rank": 1,
+   "score": 13.06,
+   "category": "politika",
+   "title": "Israel's New Government Approves Inquiry into October 7 Attacks",
+   "summary": "Israel's new government has approved a state commission of inquiry into the Hamas-led attacks of October 7, 2023. The investigation will examine failures that led to the security breach and will include examining the actions of former Prime Minister Benjamin Netanyahu.",
+   "whyItMatters": "The move is seen as an effort by the new coalition to distance itself from the leadership of Benjamin Netanyahu's previous government.",
+   "location": "Israel",
+   "sourceCount": 12,
+   "regions": [
+    "americas",
+    "europe",
+    "asia",
+    "mideast",
+    "africa"
+   ],
+   "firstSeen": "2026-12-13T17:14:44Z",
+   "lastSeen": "2026-12-14T19:07:40Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+     "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+     "publishedAt": "2026-12-14T14:07:45Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
+     "publishedAt": "2026-12-14T14:11:49Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Israel’s new prime minister announces October 7 investigation",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+     "publishedAt": "2026-12-14T16:02:31Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T16:03:02Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Israel’s new government moves quickly to repair its image abroad",
+     "url": "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
+     "publishedAt": "2026-12-14T19:04:42Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+     "publishedAt": "2026-12-14T19:07:40Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Israel’s new government launches long-awaited Oct 7 inquest",
+     "url": "https://www.straitstimes.com/world/middle-east/israels-new-government-launches-long-awaited-october-7-inquest",
+     "publishedAt": "2026-12-14T10:42:20Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+     "publishedAt": "2026-12-14T12:42:40Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Eisenkot announces Israeli inquiry into October 7 security failures",
+     "url": "https://www.thehindu.com/news/international/eisenkot-announces-israeli-inquiry-into-october-7-security-failures/article71811643.ece",
+     "publishedAt": "2026-12-13T17:14:44Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
+     "url": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
+     "publishedAt": "2026-12-14T10:56:58Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "New Israeli government takes first step toward October 7 inquiry",
+     "url": "http://www.africanews.com/2026/12/14/new-israeli-government-takes-first-step-toward-october-7-inquiry/",
+     "publishedAt": "2026-12-14T12:15:08Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israel’s new government launches inquiry into October 7 security lapses",
+     "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece",
+     "publishedAt": "2026-12-14T13:56:15Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Israel's new government approves official inquiry to Oct. 7 attack",
+     "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
+     "publishedAt": "2026-12-14T15:05:13Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
+     "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
+     "publishedAt": "2026-12-14T14:04:03Z"
+    }
+   ]
+  },
+  {
+   "id": "73fc43e59d39",
+   "rank": 2,
+   "score": 10.042,
+   "category": "politika",
+   "title": "Trump Hosts G20 Summit in Florida with Israeli Leader Meeting Scheduled",
+   "summary": "President Donald Trump hosted G20 leaders at his resort in Florida. New Israeli leader Gadi Eisenkot is set to meet Trump next week, and the G20 summit is also involving discussions on artificial intelligence.",
+   "whyItMatters": "The summit involves discussions on global issues and includes meetings between world leaders.",
+   "location": "Florida",
+   "sourceCount": 10,
+   "regions": [
+    "americas",
+    "europe",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-13T20:17:49Z",
+   "lastSeen": "2026-12-14T19:12:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week",
+     "url": "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
+     "publishedAt": "2026-12-13T20:54:29Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Trump to host new Israeli PM in Florida next week",
+     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T05:17:58Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "LIVE: G20 summit kicks off in Florida with some leaders missing",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+     "publishedAt": "2026-12-14T13:49:34Z"
+    },
+    {
+     "source": "France 24",
+     "title": "G20 Summit: Russian FM absent from family photo",
+     "url": "https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo",
+     "publishedAt": "2026-12-14T18:39:13Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
+     "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+     "publishedAt": "2026-12-14T19:08:48Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+     "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+     "publishedAt": "2026-12-14T12:02:02Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump hosts Florida G20 summit with Mar-a-Lago dinner, but key leaders stay away",
+     "url": "https://www.straitstimes.com/world/united-states/trump-hosts-florida-g20-summit-with-mar-a-lago-dinner-but-key-leaders-stay-away",
+     "publishedAt": "2026-12-14T13:08:23Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+     "url": "https://www.straitstimes.com/world/united-states/chinas-xi-calls-for-unfettered-trade-as-g20-summit-opens-under-trump-in-florida",
+     "publishedAt": "2026-12-14T19:12:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+     "url": "https://www.thehindu.com/news/international/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida/article71811827.ece",
+     "publishedAt": "2026-12-13T20:17:49Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Trump expected to meet with new Israeli prime minister, sources say",
+     "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+     "publishedAt": "2026-12-13T22:07:45Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Trump preparing to host G20 summit at his Florida golf resort",
+     "url": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/",
+     "publishedAt": "2026-12-14T01:59:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Global leaders gather in Florida for Trump-hosted G20 summit",
+     "url": "https://www.cbsnews.com/video/global-leaders-gather-in-florida-for-trump-hosted-g20-summit/",
+     "publishedAt": "2026-12-14T14:30:06Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump hosts G20 amid tensions over Russia",
+     "url": "https://www.thehindu.com/news/international/trump-hosts-g20-amid-tensions-over-russia/article71815236.ece",
+     "publishedAt": "2026-12-14T16:22:21Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "What to know as G20 summit kicks off at Trump's Doral resort",
+     "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+     "publishedAt": "2026-12-14T18:35:36Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Trump hosts G20 at his Doral club with Xi meeting in focus",
+     "url": "https://en.mercopress.com/2026/12/14/trump-hosts-g20-at-his-doral-club-with-xi-meeting-in-focus?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-14T10:57:00Z"
+    }
+   ]
+  },
+  {
+   "id": "b64be6f2ea39",
+   "rank": 3,
+   "score": 8.998,
+   "category": "konflikt",
+   "title": "Russia Confirms Three Holiday Ceasefires in Ukraine",
+   "summary": "Russia's armed forces announced on Monday that they will observe three ceasefires in Ukraine over the Christmas and New Year holidays. The ceasefires, ordered by Russian President Vladimir Putin, will be in effect during the Western Christmas holiday from December 24 to December 26.",
+   "whyItMatters": null,
+   "location": "Ukraine",
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-14T13:51:51Z",
+   "lastSeen": "2026-12-14T18:54:11Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Russia confirms three holiday ceasefires in Ukraine",
+     "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+     "publishedAt": "2026-12-14T15:12:51Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+     "publishedAt": "2026-12-14T15:31:27Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T16:23:19Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Russia announces 3 holiday ceasefires in Ukraine, warns it will respond if Kyiv fights on",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights",
+     "publishedAt": "2026-12-14T18:34:30Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+     "url": "https://www.straitstimes.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25",
+     "publishedAt": "2026-12-14T13:51:51Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
+     "publishedAt": "2026-12-14T14:15:29Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. President Trump says Vladimir Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+     "url": "https://www.thehindu.com/news/international/us-president-trump-says-vladimir-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/article71815252.ece",
+     "publishedAt": "2026-12-14T16:42:23Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Russian defence ministry confirms holiday ceasefires",
+     "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+     "publishedAt": "2026-12-14T18:11:30Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+     "publishedAt": "2026-12-14T18:54:11Z"
+    }
+   ]
+  },
+  {
+   "id": "db2bb7fb00dd",
+   "rank": 4,
+   "score": 7.917,
+   "category": "konflikt",
+   "title": "Putin addresses G20 via video link, denies Ukraine 'invasion'",
+   "summary": "Russian President Vladimir Putin spoke to the G20 summit via video link, stating that the war in Ukraine is about \"self-determination\" and that Russia is ready to work with Ukraine, the US, and Europe. During his address, Putin also criticized Western sanctions against Russia. UK Prime Minister Andy Burnham vowed to \"call out\" Russia at the G20.",
+   "whyItMatters": "The statements from Putin and the UK regarding the conflict in Ukraine highlight differing international perspectives on the war.",
+   "location": "Ukraine",
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "americas"
+   ],
+   "firstSeen": "2026-12-14T01:04:02Z",
+   "lastSeen": "2026-12-14T18:54:24Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
+     "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+     "publishedAt": "2026-12-14T17:00:49Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T18:17:42Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Putin denies Russian ‘invasion’ of Ukraine in speech to G20",
+     "url": "https://www.straitstimes.com/world/united-states/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+     "publishedAt": "2026-12-14T18:45:57Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement",
+     "url": "https://www.straitstimes.com/world/europe/putin-says-russia-is-ready-to-work-with-ukraine-us-and-europe-on-peace-settlement",
+     "publishedAt": "2026-12-14T18:54:24Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. President Donald Trump urges respect for Vladimir Putin as U.K. vows to ‘call out’ Russia at G20",
+     "url": "https://www.thehindu.com/news/international/us-president-donald-trump-urges-respect-for-vladimir-putin-as-uk-vows-to-call-out-russia-at-g20/article71812611.ece",
+     "publishedAt": "2026-12-14T01:04:02Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
+     "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
+     "publishedAt": "2026-12-14T03:41:02Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Burnham will confront Putin at G20 and risk showdown with Trump",
+     "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
+     "publishedAt": "2026-12-14T03:59:00Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Trump urges respect for Putin as UK vows to 'call out' Russia at G20",
+     "url": "http://www.africanews.com/2026/12/14/trump-urges-respect-for-putin-as-uk-vows-to-call-out-russia-at-g20/",
+     "publishedAt": "2026-12-14T11:15:08Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+     "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+     "publishedAt": "2026-12-14T02:56:14Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Trump expects 'respectful' treatment of Putin during G20 call-in",
+     "url": "https://kyivindependent.com/trump-expects-respectful-treatment-of-putin-during-g20-call-in/",
+     "publishedAt": "2026-12-14T09:42:06Z"
+    }
+   ]
+  },
+  {
+   "id": "930bebc2da42",
+   "rank": 5,
+   "score": 7.263,
+   "category": "katastrofa",
+   "title": "Earthquake Kills at Least 61 in Northwest China",
+   "summary": "A strong earthquake struck Gansu province in northwest China, killing at least 61 to 62 people and injuring between 120 and 129. Rescue teams have been operating in snowy and sub-zero conditions while searching for survivors among collapsed buildings.",
+   "whyItMatters": null,
+   "location": "China",
+   "sourceCount": 11,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-14T04:03:18Z",
+   "lastSeen": "2026-12-14T16:15:30Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Earthquake kills at least 61 in northwest China",
+     "url": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/",
+     "publishedAt": "2026-12-14T08:42:08Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Scores killed as earthquake strikes mountainous Chinese region",
+     "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T09:19:52Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
+     "url": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
+     "publishedAt": "2026-12-14T11:35:44Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+     "publishedAt": "2026-12-14T12:09:25Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Earthquake in Northwest China Kills at Least 62",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+     "publishedAt": "2026-12-14T13:28:09Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T15:03:43Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Earthquake in northwestern China kills scores",
+     "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
+     "publishedAt": "2026-12-14T16:15:30Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+     "publishedAt": "2026-12-14T06:46:24Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Powerful 5.8 magnitude earthquake kills at least 62 people in China's northwestern Gansu province",
+     "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+     "publishedAt": "2026-12-14T04:03:18Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
+     "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+     "publishedAt": "2026-12-14T05:22:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+     "url": "https://www.euronews.com/video/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province",
+     "publishedAt": "2026-12-14T08:05:48Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+     "url": "http://www.africanews.com/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province/",
+     "publishedAt": "2026-12-14T09:04:13Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+     "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+     "publishedAt": "2026-12-14T12:34:15Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "At least 62 killed in strong earthquake in China",
+     "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+     "publishedAt": "2026-12-14T14:49:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
+     "url": "https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
+     "publishedAt": "2026-12-14T15:30:22Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+     "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+     "publishedAt": "2026-12-14T10:15:09Z"
+    }
+   ]
+  },
+  {
+   "id": "67df714debd7",
+   "rank": 6,
+   "score": 6.861,
+   "category": "spolecnost",
+   "title": "Pope Leo XIV Announces First Seven New Cardinals",
+   "summary": "Pope Leo XIV announced the appointment of seven new cardinals on Sunday. Among the appointees is Ronald Aldon Hicks, the Archbishop of New York, and the archbishop of Paris. The group includes two Archbishops from Africa.",
+   "whyItMatters": "The appointment of new cardinals is part of the process for churchmen who will eventually elect his successor.",
+   "location": "Vatican",
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "asia",
+    "europe",
+    "africa"
+   ],
+   "firstSeen": "2026-12-13T14:35:23Z",
+   "lastSeen": "2026-12-14T14:03:50Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Pope Leo announces first new cardinals, including one in New York",
+     "url": "https://www.washingtonpost.com/world/2026/12/13/pope-leo-announces-first-new-cardinals-including-ronald-hicks-new-york/",
+     "publishedAt": "2026-12-13T17:15:28Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+     "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+     "publishedAt": "2026-12-13T20:17:29Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church",
+     "url": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece",
+     "publishedAt": "2026-12-13T14:35:23Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Pope Leo XIV names his first cardinals, including the archbishop of Paris",
+     "url": "https://www.rfi.fr/en/international/20261213-pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-paris",
+     "publishedAt": "2026-12-13T15:18:46Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Pope announces 7 new cardinals, including the archbishop of New York City",
+     "url": "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american/",
+     "publishedAt": "2026-12-13T19:43:15Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Pope Leo XIV announces seven new cardinals, including two from Africa",
+     "url": "http://www.africanews.com/2026/12/14/pope-leo-xiv-announces-seven-new-cardinals-including-two-from-africa/",
+     "publishedAt": "2026-12-14T14:03:50Z"
+    }
+   ]
+  },
+  {
+   "id": "a3c4a157c27d",
+   "rank": 7,
+   "score": 6.08,
+   "category": "konflikt",
+   "title": "Guerrilla Violence Leads to At Least 19 Deaths in Colombia",
+   "summary": "At least 19 people have been killed in Colombia during an eruption of violence. The attacks occurred as guerrilla groups retaliated against President Abelardo de la Espriella's efforts to clamp down on various groups.",
+   "whyItMatters": "The violence is linked to President de la Espriella's attempt to enforce his rightwing government's policies.",
+   "location": "Colombia",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-14T14:34:54Z",
+   "lastSeen": "2026-12-14T18:51:45Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+     "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+     "publishedAt": "2026-12-14T14:34:54Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Surging guerrilla violence leaves 19 dead in Colombia",
+     "url": "https://www.scmp.com/news/world/americas/article/3378059/surging-guerrilla-violence-leaves-19-dead-colombia",
+     "publishedAt": "2026-12-14T17:54:12Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
+     "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
+     "publishedAt": "2026-12-14T18:51:45Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Gunmen kill at least 13 in attack in southwestern Colombia",
+     "url": "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
+     "publishedAt": "2026-12-14T17:30:22Z"
+    }
+   ]
+  },
+  {
+   "id": "e9a427891a18",
+   "rank": 8,
+   "score": 5.359,
+   "category": "politika",
+   "title": "EU Sanctions Iran Over Cyber Attacks on French Supermarkets",
+   "summary": "The European Union imposed sanctions on a cyber unit run by Iran’s Revolutionary Guards and three commanders. The sanctions followed cyberattacks that targeted commercial refrigerators and freezers across France in October. The EU stated the unit conducted large-scale campaigns against industrial control systems for sabotage purposes.",
+   "whyItMatters": "The EU cited the attacks as malicious actions against France and other countries.",
+   "location": "France",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-14T11:32:00Z",
+   "lastSeen": "2026-12-14T18:44:48Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
+     "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+     "publishedAt": "2026-12-14T12:36:44Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "EU sanctions Iran cyber unit over France fridge sabotage",
+     "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
+     "publishedAt": "2026-12-14T13:22:11Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+     "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+     "publishedAt": "2026-12-14T18:44:48Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "EU adopts sanctions against Iran over French supermarket cyber attack",
+     "url": "https://www.straitstimes.com/world/europe/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
+     "publishedAt": "2026-12-14T11:32:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "French supermarket cyber attack: EU adopts sanctions against Iran",
+     "url": "https://www.thehindu.com/news/international/french-supermarket-cyber-attack-eu-adopts-sanctions-against-iran/article71813958.ece",
+     "publishedAt": "2026-12-14T12:44:37Z"
+    }
+   ]
+  },
+  {
+   "id": "d5971b4e1d6f",
+   "rank": 9,
+   "score": 4.993,
+   "category": "spolecnost",
+   "title": "Microsoft Outage Causes Hundreds of Flight Cancellations for IndiGo",
+   "summary": "India's largest airline, IndiGo, canceled over 200 flights due to a global Microsoft service outage affecting its operations. IndiGo stated its systems had been restored and operations were returning to normal. Microsoft stated it had not found indications that the outage was caused by a cybersecurity breach.",
+   "whyItMatters": null,
+   "location": "India",
+   "sourceCount": 5,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-14T07:54:07Z",
+   "lastSeen": "2026-12-14T12:43:44Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T07:54:07Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+     "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+     "publishedAt": "2026-12-14T11:40:20Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Microsoft outage sparks hundreds of flight cancellations",
+     "url": "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/",
+     "publishedAt": "2026-12-14T12:43:44Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+     "url": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
+     "publishedAt": "2026-12-14T08:23:14Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+     "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+     "publishedAt": "2026-12-14T08:25:21Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+     "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+     "publishedAt": "2026-12-14T08:57:27Z"
+    }
+   ]
+  },
+  {
+   "id": "d7a23d082718",
+   "rank": 10,
+   "score": 4.872,
+   "category": "katastrofa",
+   "title": "Dozens Feared Trapped After Explosion at West Bengal Coal Mine",
+   "summary": "More than 50 workers are feared trapped underground following an explosion at a coal mine in West Bengal, India. Officials stated that carbon monoxide levels have prevented rescuers from reaching the workers. A state minister mentioned that 57 people were still inside.",
+   "whyItMatters": null,
+   "location": "India",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-14T06:57:45Z",
+   "lastSeen": "2026-12-14T18:31:39Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Race to find survivors as dozens feared trapped in India coal mine",
+     "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-14T06:57:45Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
+     "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
+     "publishedAt": "2026-12-14T13:59:25Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Dozens of Miners Missing After Deadly Blast in India",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+     "publishedAt": "2026-12-14T18:31:39Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
+     "url": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+     "publishedAt": "2026-12-14T17:19:09Z"
+    }
+   ]
+  }
+ ]
+}
