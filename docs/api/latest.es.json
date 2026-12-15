@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "es",
- "date": "2026-12-14",
- "overview": "Los acontecimientos mundiales de hoy incluyen novedades políticas en Israel y Rusia, junto con desastres naturales e incidentes internacionales. Las noticias destacadas también abarcan perturbaciones económicas, como una importante interrupción de un servicio de Microsoft que afecta a una aerolínea india, y la violencia continua en Colombia.",
+ "date": "2026-12-16",
+ "overview": "Los acontecimientos globales de hoy incluyen una importante actividad diplomática en torno al conflicto de Ucrania, con intercambios de prisioneros y debates del G20. Otras noticias destacadas abarcan avances políticos internos en diversas naciones, preocupaciones medioambientales y operaciones de seguridad internacional.",
  "events": {
-  "530ddc8d0630": {
-   "title": "El nuevo gobierno de Israel aprueba una investigación sobre los ataques del 7 de octubre",
-   "summary": "El nuevo gobierno de Israel ha aprobado una comisión estatal de investigación sobre los ataques del 7 de octubre de 2023 liderados por Hamás. La investigación examinará las fallas que provocaron la brecha de seguridad e incluirá el análisis de las acciones del ex primer ministro Benjamin Netanyahu.",
-   "whyItMatters": "La medida se considera un intento de la nueva coalición por distanciarse del liderazgo del anterior gobierno de Benjamín Netanyahu.",
-   "location": "Israel"
+  "dd44b463467c": {
+   "title": "Rusia y Ucrania intercambian 500 prisioneros de guerra cada uno",
+   "summary": "Rusia y Ucrania intercambiaron al menos 500 prisioneros de guerra cada una el martes como parte de un importante canje de prisioneros. El intercambio fue mediado por Estados Unidos y los Emiratos Árabes Unidos, y la primera parte tuvo lugar en Bielorrusia.",
+   "whyItMatters": "El presidente de EE. UU., Donald Trump, declaró que cada bando intercambiaría alrededor de 1.702 prisioneros esta semana.",
+   "location": "Bielorrusia"
   },
-  "73fc43e59d39": {
-   "title": "Trump acoge la cumbre del G20 en Florida, con reunión programada con el líder israelí",
-   "summary": "El presidente Donald Trump recibió a los líderes del G20 en su complejo turístico de Florida. El nuevo líder de Israel, Gadi Eisenkot, tiene previsto reunirse con Trump la próxima semana, y la cumbre del G20 también incluye debates sobre inteligencia artificial.",
-   "whyItMatters": "La cumbre incluye debates sobre cuestiones globales y reuniones entre líderes mundiales.",
-   "location": "Florida"
-  },
-  "b64be6f2ea39": {
-   "title": "Rusia confirma tres alto el fuego festivo en Ucrania",
-   "summary": "Las fuerzas armadas de Rusia anunciaron el lunes que observarán tres ceses del fuego en Ucrania durante las fiestas de Navidad y Año Nuevo. Los ceses del fuego, ordenados por el presidente ruso Vladímir Putin, estarán en vigor durante el puente festivo occidental del 24 al 26 de diciembre.",
-   "whyItMatters": null,
+  "ff95d22c5b5c": {
+   "title": "Líderes europeos confrontan a Putin por la guerra en Ucrania en la cumbre del G20",
+   "summary": "Los líderes europeos se enfrentaron al presidente ruso, Vladímir Putin, en la cumbre del G20 en Miami, instándolo a poner fin a la guerra en Ucrania. Putin pronunció un poco habitual discurso en vídeo en la cumbre, en el que afirmó que Rusia está abierta a la paz con Ucrania, al tiempo que rechazaba las críticas occidentales a las acciones militares de Moscú.",
+   "whyItMatters": "El evento puso de relieve el desafío del líder ruso a la presión internacional en relación con el conflicto en Ucrania.",
    "location": "Ucrania"
   },
-  "db2bb7fb00dd": {
-   "title": "Putin se dirige al G20 mediante enlace de video y niega la \"invasión\" de Ucrania",
-   "summary": "El presidente ruso, Vladímir Putin, habló en la cumbre del G20 mediante enlace de video y afirmó que la guerra en Ucrania se trata de \"autodeterminación\" y que Rusia está dispuesta a trabajar con Ucrania, Estados Unidos y Europa. Durante su discurso, Putin también criticó las sanciones occidentales contra Rusia. El primer ministro del Reino Unido, Andy Burnham, prometió \"denunciar\" a Rusia en el G20.",
-   "whyItMatters": "Las declaraciones de Putin y del Reino Unido sobre el conflicto en Ucrania ponen de relieve las distintas perspectivas internacionales sobre la guerra.",
-   "location": "Ucrania"
+  "7e7416beac9b": {
+   "title": "El presidente interino de Venezuela indulta a más de 1.000 personas",
+   "summary": "La presidenta interina de Venezuela, Delcy Rodríguez, anunció el lunes un indulto presidencial, al que calificó como el más amplio de la historia del país. El decreto provocó la liberación de más de 1.000 personas, entre ellas cientos que estaban bajo custodia. Algunos informes indican que cerca de 300 de los indultados se encontraban en prisión, mientras que grupos de defensa de derechos humanos informaron de la liberación de más de 141 presos políticos.",
+   "whyItMatters": "La medida se produce mientras Washington presiona a Caracas para que libere a prisioneros políticos tras el derrocamiento de Nicolás Maduro.",
+   "location": "Venezuela"
   },
-  "930bebc2da42": {
-   "title": "Un terremoto deja al menos 61 muertos en el noroeste de China",
-   "summary": "Un fuerte terremoto azotó la provincia de Gansu, en el noroeste de China, causando al menos 61 o 62 muertos y entre 120 y 129 heridos. Los equipos de rescate han estado trabajando en condiciones de nieve y temperaturas por debajo de cero mientras buscan supervivientes entre los edificios derrumbados.",
+  "eb7f1be53bbb": {
+   "title": "El primer ministro de extrema derecha en Sajonia-Anhalt planea una oficina de \"remigración",
+   "summary": "Ulrich Siegmund, el nuevo primer ministro de extrema derecha del estado de Sajonia-Anhalt, anunció planes para crear una oficina de \"remigración\". Esta oficina tiene como objetivo acelerar la deportación de los migrantes que no tienen derecho a permanecer. Siegmund también declaró planes para introducir un \"requisito laboral obligatorio\" para los solicitantes de asilo.",
+   "whyItMatters": "El anuncio marca la primera vez que un primer ministro de extrema derecha ocupa el cargo en Alemania desde la época nazi.",
+   "location": "Alemania"
+  },
+  "0204dd98b73e": {
+   "title": "Decenas atrapadas tras una explosión mortal en una mina de carbón de India",
+   "summary": "Una explosión en una mina de carbón del este de la India ha dejado atrapados bajo tierra a al menos 50 mineros. Los esfuerzos de rescate se ven complicados por niveles peligrosamente altos de gas tóxico, incluido el monóxido de carbono.",
    "whyItMatters": null,
+   "location": "India"
+  },
+  "bba16607f4cf": {
+   "title": "El líder indígena Raoni Metuktire fallece a los 94 años",
+   "summary": "Raoni Metuktire, un líder indígena de Brasil, ha fallecido. Obtuvo reconocimiento internacional por sus décadas de activismo en la lucha contra la destrucción ambiental y la protección de las tierras indígenas.",
+   "whyItMatters": "Ayudó a que la defensa de la selva amazónica llamara la atención internacional.",
+   "location": "Brasil"
+  },
+  "c56731cdcd2f": {
+   "title": "Acusan a un agente de inmigración de asesinato de segundo grado en el caso del asesinato de Alex Pretti",
+   "summary": "Un fiscal de Minnesota acusó a Jesus Ochoa, un agente federal de inmigración de 44 años, de asesinato en segundo grado por la muerte de Alex Pretti, una enfermera de cuidados intensivos. Pretti fue asesinada durante una represión migratoria caótica en Minneapolis. Ochoa está acusado de disparar ocho veces contra Pretti, quien observaba a los agentes de inmigración.",
+   "whyItMatters": "El incidente desató protestas diarias en Minneapolis.",
+   "location": "Estados Unidos"
+  },
+  "a5b76c7e1491": {
+   "title": "Jefe de Derechos Humanos de la ONU cuestiona la actuación en Haití en operación contra pandillas que dejó casi 300 muertos",
+   "summary": "La ONU ha informado de que casi 300 personas murieron y 150 resultaron heridas durante una operación de seguridad contra bandas en Carrefour, Haití, entre el 2 y el 10 de diciembre. La operación contó con la participación de la policía haitiana y de soldados salvadoreños. El responsable de derechos humanos de la ONU declaró que el número real de muertos probablemente fuera mayor.",
+   "whyItMatters": "El máximo responsable de derechos humanos de la ONU pidió una investigación sobre las tácticas utilizadas en la operación.",
+   "location": "Haití"
+  },
+  "87e0a01ea0c5": {
+   "title": "NVIDIA suspende los envíos de chips de IA a China en medio del escrutinio estadounidense",
+   "summary": "Nvidia ha detenido los envíos de al menos cuatro modelos de chips de inteligencia artificial a clientes chinos debido al aumento de la vigilancia sobre el cumplimiento de los controles de exportación. Esta medida se produce tras la dimisión de un directivo chino a raíz de un escándalo de contrabando de chips en el que estuvo implicada Megaspeed, lo que, según se informa, provocó la dimisión temporal del consejero delegado de Nvidia, Jensen Huang.",
+   "whyItMatters": "La situación pone de relieve los esfuerzos continuos de Washington por restringir el flujo de chips de IA avanzada hacia China.",
    "location": "China"
   },
-  "67df714debd7": {
-   "title": "El papa León XIV anuncia los primeros siete nuevos cardenales",
-   "summary": "El papa León XIV anunció el domingo el nombramiento de siete nuevos cardenales. Entre los nombrados se encuentran Ronald Aldon Hicks, arzobispo de Nueva York, y el arzobispo de París. El grupo incluye a dos arzobispos de África.",
-   "whyItMatters": "El nombramiento de nuevos cardenales forma parte del proceso para los eclesiásticos que, con el tiempo, elegirán a su sucesor.",
-   "location": "Vaticano"
-  },
-  "a3c4a157c27d": {
-   "title": "Violencia guerrillera provoca al menos 19 muertes en Colombia",
-   "summary": "Al menos 19 personas han muerto en Colombia durante un estallido de violencia. Los ataques se produjeron mientras grupos guerrilleros respondían a los esfuerzos del presidente Abelardo de la Espriella por reprimir a diversos grupos.",
-   "whyItMatters": "La violencia está vinculada al intento del presidente de la Espriella de imponer las políticas de su gobierno de derechas.",
-   "location": "Colombia"
-  },
-  "e9a427891a18": {
-   "title": "La UE sanciona a Irán por ciberataques contra supermercados franceses",
-   "summary": "La Unión Europea impuso sanciones a una unidad cibernética dirigida por la Guardia Revolucionaria de Irán y a tres comandantes. Las sanciones se produjeron tras ciberataques que tuvieron como objetivo neveras y congeladores comerciales en toda Francia en octubre. La UE afirmó que la unidad llevó a cabo campañas a gran escala contra sistemas de control industrial con fines de sabotaje.",
-   "whyItMatters": "La UE calificó los ataques como acciones maliciosas contra Francia y otros países.",
-   "location": "Francia"
-  },
-  "d5971b4e1d6f": {
-   "title": "Interrupción de Microsoft provoca cientos de cancelaciones de vuelos para IndiGo",
-   "summary": "La mayor aerolínea de India, IndiGo, canceló más de 200 vuelos debido a una interrupción global del servicio de Microsoft que afectó a sus operaciones. IndiGo indicó que sus sistemas habían sido restaurados y que las operaciones estaban volviendo a la normalidad. Microsoft afirmó que no había encontrado indicios de que la interrupción se hubiera producido por una brecha de ciberseguridad.",
-   "whyItMatters": null,
-   "location": "India"
-  },
-  "d7a23d082718": {
-   "title": "Decenas de personas temen quedar atrapadas tras la explosión en una mina de carbón de Bengala Occidental",
-   "summary": "Se teme que más de 50 trabajadores estén atrapados bajo tierra tras una explosión en una mina de carbón en Bengala Occidental, India. Las autoridades indicaron que los niveles de monóxido de carbono han impedido que los rescatistas lleguen hasta los trabajadores. Un ministro estatal mencionó que 57 personas seguían dentro.",
-   "whyItMatters": null,
-   "location": "India"
+  "4884ae4445ed": {
+   "title": "Corea del Norte planea revisiones de su postura nuclear en medio de las tensiones regionales",
+   "summary": "Corea del Norte anunció planes para revisar su estrategia de defensa nuclear y dar pasos \"decisivos\" para reforzar su capacidad nuclear. Las razones aducidas para este cambio incluyen la creciente cooperación militar entre Estados Unidos, Corea del Sur y Japón, y lo que Corea del Norte describe como una creciente hostilidad por parte de Estados Unidos y sus aliados.",
+   "whyItMatters": "Corea del Norte se ha convertido en un aliado clave del Kremlin, enviando tropas para apoyar la invasión de Ucrania por parte de Rusia a cambio de beneficios económicos y tecnología militar.",
+   "location": "Corea del Norte"
   }
  }
 }

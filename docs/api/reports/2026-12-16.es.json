@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-16",
+ "overview": "Los acontecimientos globales de hoy incluyen una importante actividad diplomática en torno al conflicto de Ucrania, con intercambios de prisioneros y debates del G20. Otras noticias destacadas abarcan avances políticos internos en diversas naciones, preocupaciones medioambientales y operaciones de seguridad internacional.",
+ "events": {
+  "dd44b463467c": {
+   "title": "Rusia y Ucrania intercambian 500 prisioneros de guerra cada uno",
+   "summary": "Rusia y Ucrania intercambiaron al menos 500 prisioneros de guerra cada una el martes como parte de un importante canje de prisioneros. El intercambio fue mediado por Estados Unidos y los Emiratos Árabes Unidos, y la primera parte tuvo lugar en Bielorrusia.",
+   "whyItMatters": "El presidente de EE. UU., Donald Trump, declaró que cada bando intercambiaría alrededor de 1.702 prisioneros esta semana.",
+   "location": "Bielorrusia"
+  },
+  "ff95d22c5b5c": {
+   "title": "Líderes europeos confrontan a Putin por la guerra en Ucrania en la cumbre del G20",
+   "summary": "Los líderes europeos se enfrentaron al presidente ruso, Vladímir Putin, en la cumbre del G20 en Miami, instándolo a poner fin a la guerra en Ucrania. Putin pronunció un poco habitual discurso en vídeo en la cumbre, en el que afirmó que Rusia está abierta a la paz con Ucrania, al tiempo que rechazaba las críticas occidentales a las acciones militares de Moscú.",
+   "whyItMatters": "El evento puso de relieve el desafío del líder ruso a la presión internacional en relación con el conflicto en Ucrania.",
+   "location": "Ucrania"
+  },
+  "7e7416beac9b": {
+   "title": "El presidente interino de Venezuela indulta a más de 1.000 personas",
+   "summary": "La presidenta interina de Venezuela, Delcy Rodríguez, anunció el lunes un indulto presidencial, al que calificó como el más amplio de la historia del país. El decreto provocó la liberación de más de 1.000 personas, entre ellas cientos que estaban bajo custodia. Algunos informes indican que cerca de 300 de los indultados se encontraban en prisión, mientras que grupos de defensa de derechos humanos informaron de la liberación de más de 141 presos políticos.",
+   "whyItMatters": "La medida se produce mientras Washington presiona a Caracas para que libere a prisioneros políticos tras el derrocamiento de Nicolás Maduro.",
+   "location": "Venezuela"
+  },
+  "eb7f1be53bbb": {
+   "title": "El primer ministro de extrema derecha en Sajonia-Anhalt planea una oficina de \"remigración",
+   "summary": "Ulrich Siegmund, el nuevo primer ministro de extrema derecha del estado de Sajonia-Anhalt, anunció planes para crear una oficina de \"remigración\". Esta oficina tiene como objetivo acelerar la deportación de los migrantes que no tienen derecho a permanecer. Siegmund también declaró planes para introducir un \"requisito laboral obligatorio\" para los solicitantes de asilo.",
+   "whyItMatters": "El anuncio marca la primera vez que un primer ministro de extrema derecha ocupa el cargo en Alemania desde la época nazi.",
+   "location": "Alemania"
+  },
+  "0204dd98b73e": {
+   "title": "Decenas atrapadas tras una explosión mortal en una mina de carbón de India",
+   "summary": "Una explosión en una mina de carbón del este de la India ha dejado atrapados bajo tierra a al menos 50 mineros. Los esfuerzos de rescate se ven complicados por niveles peligrosamente altos de gas tóxico, incluido el monóxido de carbono.",
+   "whyItMatters": null,
+   "location": "India"
+  },
+  "bba16607f4cf": {
+   "title": "El líder indígena Raoni Metuktire fallece a los 94 años",
+   "summary": "Raoni Metuktire, un líder indígena de Brasil, ha fallecido. Obtuvo reconocimiento internacional por sus décadas de activismo en la lucha contra la destrucción ambiental y la protección de las tierras indígenas.",
+   "whyItMatters": "Ayudó a que la defensa de la selva amazónica llamara la atención internacional.",
+   "location": "Brasil"
+  },
+  "c56731cdcd2f": {
+   "title": "Acusan a un agente de inmigración de asesinato de segundo grado en el caso del asesinato de Alex Pretti",
+   "summary": "Un fiscal de Minnesota acusó a Jesus Ochoa, un agente federal de inmigración de 44 años, de asesinato en segundo grado por la muerte de Alex Pretti, una enfermera de cuidados intensivos. Pretti fue asesinada durante una represión migratoria caótica en Minneapolis. Ochoa está acusado de disparar ocho veces contra Pretti, quien observaba a los agentes de inmigración.",
+   "whyItMatters": "El incidente desató protestas diarias en Minneapolis.",
+   "location": "Estados Unidos"
+  },
+  "a5b76c7e1491": {
+   "title": "Jefe de Derechos Humanos de la ONU cuestiona la actuación en Haití en operación contra pandillas que dejó casi 300 muertos",
+   "summary": "La ONU ha informado de que casi 300 personas murieron y 150 resultaron heridas durante una operación de seguridad contra bandas en Carrefour, Haití, entre el 2 y el 10 de diciembre. La operación contó con la participación de la policía haitiana y de soldados salvadoreños. El responsable de derechos humanos de la ONU declaró que el número real de muertos probablemente fuera mayor.",
+   "whyItMatters": "El máximo responsable de derechos humanos de la ONU pidió una investigación sobre las tácticas utilizadas en la operación.",
+   "location": "Haití"
+  },
+  "87e0a01ea0c5": {
+   "title": "NVIDIA suspende los envíos de chips de IA a China en medio del escrutinio estadounidense",
+   "summary": "Nvidia ha detenido los envíos de al menos cuatro modelos de chips de inteligencia artificial a clientes chinos debido al aumento de la vigilancia sobre el cumplimiento de los controles de exportación. Esta medida se produce tras la dimisión de un directivo chino a raíz de un escándalo de contrabando de chips en el que estuvo implicada Megaspeed, lo que, según se informa, provocó la dimisión temporal del consejero delegado de Nvidia, Jensen Huang.",
+   "whyItMatters": "La situación pone de relieve los esfuerzos continuos de Washington por restringir el flujo de chips de IA avanzada hacia China.",
+   "location": "China"
+  },
+  "4884ae4445ed": {
+   "title": "Corea del Norte planea revisiones de su postura nuclear en medio de las tensiones regionales",
+   "summary": "Corea del Norte anunció planes para revisar su estrategia de defensa nuclear y dar pasos \"decisivos\" para reforzar su capacidad nuclear. Las razones aducidas para este cambio incluyen la creciente cooperación militar entre Estados Unidos, Corea del Sur y Japón, y lo que Corea del Norte describe como una creciente hostilidad por parte de Estados Unidos y sus aliados.",
+   "whyItMatters": "Corea del Norte se ha convertido en un aliado clave del Kremlin, enviando tropas para apoyar la invasión de Ucrania por parte de Rusia a cambio de beneficios económicos y tecnología militar.",
+   "location": "Corea del Norte"
+  }
+ }
+}

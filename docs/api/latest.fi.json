@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-14",
- "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat Israelissa ja Venäjällä tapahtuvat poliittiset kehityskulut luonnonkatastrofien ja kansainvälisten tapahtumien ohella. Merkittävät uutiset kattavat myös taloudelliset häiriöt, mukaan lukien merkittävä Microsoft-palvelun keskeytyminen, joka vaikuttaa yhteen Intian lentoyhtiöön, sekä Kolumbiassa jatkuvan väkivallan.",
+ "date": "2026-12-16",
+ "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluu merkittävää diplomaattista toimintaa Ukrainan konfliktia ympäröivästi, vankojen vaihtoja sekä G20-neuvotteluja. Muihin merkittäviin uutisiin liittyvät eri maiden sisäpoliittiset kehityskulut, ympäristöongelmat ja kansainväliset turvallisuusoperaatiot.",
  "events": {
-  "530ddc8d0630": {
-   "title": "Israelin uusi hallitus hyväksyy tutkinnan 7. lokakuun hyökkäyksistä",
-   "summary": "Israelin uusi hallitus on hyväksynyt valtion tutkintakomission 7. lokakuuta 2023 Hamasin johtamia hyökkäyksiä varten. Tutkinta tarkastelee puutteita, jotka johtivat turvallisuusloukkaukseen, ja siihen kuuluu entisen pääministerin Benjamin Netanyahun toimien tarkastelu.",
-   "whyItMatters": "Liikettä pidetään uuden koalition pyrkimyksenä etääntyä Benjamin Netanyahun edellisen hallituksen johtajuudesta.",
-   "location": "Israel"
+  "dd44b463467c": {
+   "title": "Venäjä ja Ukraina vaihtavat kukin 500 sotavankeaa",
+   "summary": "Venäjä ja Ukraina vaihtoivat tiistaina vähintään 500 sotavankia kumpikin osana laajaa vankovaihtoa. Vaihdon välittivät Yhdysvallat ja Yhdistyneet arabiemiirikunnat, ja ensimmäinen vaihe toteutettiin Valko-Venäjällä.",
+   "whyItMatters": "Yhdysvaltain presidentti Donald Trump ilmoitti, että kumpikin osapuoli vaihtaisi tällä viikolla noin 1 702 vankia.",
+   "location": "Valkovenäjä"
   },
-  "73fc43e59d39": {
-   "title": "Trump järjestää G20-huippukokouksen Floridassa; Israelin johtajan kanssa pidettävä tapaaminen on sovittu",
-   "summary": "Presidentti Donald Trump otti G20-maiden johtajat vastaan lomakotiinsa Floridassa. Uusi Israelin johtaja Gadi Eisenkot aikoo tapaa Trumpin ensi viikolla, ja G20-huippukokouksessa käydään myös keskustelua tekoälystä.",
-   "whyItMatters": "Huippukokous käsittää keskusteluja maailmanlaajuisista kysymyksistä ja sisältää tapaamisia maailman johtajien välillä.",
-   "location": "Florida"
-  },
-  "b64be6f2ea39": {
-   "title": "Venäjä vahvistaa kolme lomaviisumielta Ukrainassa",
-   "summary": "Venäjän asevoimat ilmoitti maanantaina, että ne noudattavat kolmea tulitaukoa Ukrainassa joulu- ja uudenvuodenlomien aikana. Venäjän presidentin Vladimir Putinin määräämät tulitauot ovat voimassa läntisellä joululomalla 24.–26. joulukuuta.",
-   "whyItMatters": null,
+  "ff95d22c5b5c": {
+   "title": "Euroopan johtajat kohtaavat Putinin Ukrainan sodan vuoksi G20-huippukokouksessa",
+   "summary": "Euroopan johtajat asettuivat vastakkain Venäjän presidentin Vladimir Putinin kanssa G20-huippukokouksessa Miamissa ja kehottivat tätä päättämään sodan Ukrainassa. Putin piti huippukokouksessa harvinaisen videopuheen, jossa hän sanoi Venäjän olevan avoin rauhalle Ukrainan kanssa, mutta hylkäsi Lännen kritiikin Moskovan sotilastoimista.",
+   "whyItMatters": "Tapahtuma toi esiin Venäjän johtajan vastustuksen kansainvälistä painostusta kohtaan Ukrainan konfliktia koskevissa kysymyksissä.",
    "location": "Ukraina"
   },
-  "db2bb7fb00dd": {
-   "title": "Putin puhuu G20:lle videoyhteyden kautta ja kiistää Ukrainan \"hyökkäyksen",
-   "summary": "Venäjän presidentti Vladimir Putin puhui G20-huippukokoukselle videoyhteyden kautta ja sanoi, että sota Ukrainassa koskee \"itsemääräämisoikeutta\" sekä että Venäjä on valmis työskentelemään Ukrainan, Yhdysvaltojen ja Euroopan kanssa. Puheensa aikana Putin arvosteli myös länsimaisia pakotteita Venäjää vastaan. Yhdistyneen kuningaskunnan pääministeri Andy Burnham lupasi \"tuomita\" Venäjän G20:ssa.",
-   "whyItMatters": "Putinin ja Yhdistyneen kuningaskunnan lausunnot Ukrainan konfliktista korostavat sotaan liittyviä erilaisia kansainvälisiä näkökulmia.",
-   "location": "Ukraina"
+  "7e7416beac9b": {
+   "title": "Venezuelan väliaikainen presidentti armahtaa yli 1 000 ihmistä",
+   "summary": "Venezuelan väliaikainen presidentti Delcy Rodríguez ilmoitti maanantaina presidentin armahduksesta ja kuvaili sitä maan suurimmaksi historiassa. Asetus johti yli 1 000 ihmisen vapauttamiseen, mukaan lukien satoja henkilöitä, jotka olivat vangittuina. Joitakin raportteja mukaan noin 300 armahdetuista oli vankilassa, kun taas oikeusjärjestöt raportoivat yli 141 poliittisen vangin vapauttamisesta.",
+   "whyItMatters": "Toimi tulee hetkellä, jolloin Washington painostaa Caracasia vapauttamaan poliittiset vangit Nicolas Maduron kaatamisen jälkeen.",
+   "location": "Venezuela"
   },
-  "930bebc2da42": {
-   "title": "Maanjäristys tappoi vähintään 61 ihmistä Lounais-Kiinassa",
-   "summary": "Voimakas maanjäristys iski Kiinan luoteisosassa sijaitsevaan Gansun maakuntaan; siinä kuoli vähintään 61–62 ihmistä ja loukkaantui 120–129 ihmistä. Pelastusryhmät ovat toimineet lumisissa ja alle nollan asteessa olevissa olosuhteissa etsiessään eloonjääneitä romahtaneiden rakennusten joukosta.",
+  "eb7f1be53bbb": {
+   "title": "Äärioikeistolainen Saksin-Anhaltin pääministeri suunnittelee \"remigraation\" toimistoa",
+   "summary": "Ulrich Siegmund, Saksin-Anhaltin uusi äärioikeistolainen osavaltion pääministeri, ilmoitti suunnitelmista perustaa \"remigraatio\"-toimisto. Tämän toimiston tavoitteena on nopeuttaa niiden maahanmuuttajien palauttamista, joilla ei ole oikeutta jäädä. Siegmund ilmoitti myös suunnitelmista ottaa pakolaishakijoille käyttöön \"pakollinen työvaatimus\".",
+   "whyItMatters": "Tiedote merkitsee ensimmäistä kertaa, kun äärioikeistolainen pääministeri on toiminut Saksassa natsiajan jälkeen.",
+   "location": "Saksa"
+  },
+  "0204dd98b73e": {
+   "title": "Kymmeniä loukkuun jääneitä kuolemaan johtaneen räjähdyksen jälkeen Intian hiilikaivoksessa",
+   "summary": "Räjähdys Itä-Intiassa sijaitsevassa hiilikaivoksessa on jättänyt vähintään 50 kaivostyöntekijää loukkuun maan alle. Pelastustoimet vaikeutuvat vaarallisesti korkeista myrkyllisten kaasujen, mukaan lukien hiilimonoksidin, pitoisuuksista.",
    "whyItMatters": null,
+   "location": "Intia"
+  },
+  "bba16607f4cf": {
+   "title": "Alkuperäiskansan johtaja Raoni Metuktire kuoli 94-vuotiaana",
+   "summary": "Raoni Metuktire, Brasilian alkuperäiskansan johtaja, on kuollut. Hän sai kansainvälistä tunnustusta vuosikymmenten mittaisesta aktivismistaan ympäristön tuhoutumisen torjunnassa ja alkuperäiskansojen maiden suojelussa.",
+   "whyItMatters": "Hän auttoi saamaan Amazonin sademetsän puolustuksen kansainvälisen huomion kohteeksi.",
+   "location": "Brasilia"
+  },
+  "c56731cdcd2f": {
+   "title": "Maahanmuuttovirkailija syytetty toisen asteen murhasta Alex Prettin tappamisessa",
+   "summary": "Minnesotaan syyttäjä syytti 44-vuotiasta liittovaltion maahanmuuttoviranomaista Jesus Ochoaa toisen asteen murhasta intensiivihoidon sairaanhoitaja Alex Prettin kuolemantapauksessa. Pretti tapettiin kaaoksen keskellä tapahtuneessa maahanmuuttoon kohdistuneessa kiristyskampanjassa Minneapolisissa. Ochoaa syytetään siitä, että hän ampui Prettiä kahdeksan kertaa; Pretti oli tarkkaillemassa maahanmuuttoviranomaisia.",
+   "whyItMatters": "Tapaus herätti päivittäisiä mielenosoituksia Minneapolisissa.",
+   "location": "Yhdysvallat"
+  },
+  "a5b76c7e1491": {
+   "title": "YK:n ihmisoikeusjohtaja kyseenalaistaa Haitin gangia vastaan käytetyn operaation toiminnan, jossa kuoli lähes 300 ihmistä",
+   "summary": "YK on raportoinut, että lähes 300 ihmistä kuoli ja 150 loukkaantui joukkien vastaisen turvatoimenpiteen aikana Carrefourissa Haitilla 2.–10. joulukuuta. Toimintaan osallistuivat haitilainen poliisi ja salvadorilaiset sotilaat. YK:n ihmisoikeusjohtaja totesi, että todellinen kuolleiden määrä oli todennäköisesti suurempi.",
+   "whyItMatters": "YK:n ihmisoikeusjohtaja vaati tutkintaa operaatiossa käytetyistä taktiikoista.",
+   "location": "Haiti"
+  },
+  "87e0a01ea0c5": {
+   "title": "Nvidia lopettaa tekoälypiirien toimitukset Kiinaan Yhdysvaltojen tarkastelun keskellä",
+   "summary": "Nvidia on lopettanut vähintään neljän tekoälypiirimallin toimitukset kiinalaisille asiakkaille vientivalvonnan noudattamista koskevan lisääntyneen tarkastelun vuoksi. Tämä toimenpide tulee hetkellä, jolloin yksi kiinalainen johtaja erosi Megaspeediin liittyneen piirien salakuljetuskohun jälkeen; kuten raportoidaan, tämä johti Nvidian toimitusjohtajan Jensen Huangin väliaikaiseen eroon.",
+   "whyItMatters": "Tilanne korostaa Washingtonin jatkuvia pyrkimyksiä rajoittaa edistyneiden tekoälypiirien virtausta Kiinaan.",
    "location": "Kiina"
   },
-  "67df714debd7": {
-   "title": "Paavi Leo XIV ilmoittaa ensimmäisistä seitsemästä uudesta kardinaalista",
-   "summary": "Paavi Leo XIV ilmoitti sunnuntaina seitsemän uuden kardinaalin nimityksestä. Nimitettyjen joukossa ovat New Yorkin arkkipiispa Ronald Aldon Hicks ja Pariisin arkkipiispa. Ryhmään kuuluu kaksi Afrikan arkkipiispaa.",
-   "whyItMatters": "Uusien kardinaalien nimittäminen on osa prosessia, joka koskee kirkonmiehiä, jotka lopulta valitsevat hänen seuraajansa.",
-   "location": "Vatikaani"
-  },
-  "a3c4a157c27d": {
-   "title": "Geriljaväkivalta johtaa vähintään 19 kuolemaan Kolumbiassa",
-   "summary": "Vähintään 19 ihmistä on kuollut Kolumbiassa väkivallan purkautumisen aikana. Hyökkäykset tapahtuivat, kun geriljaryhmät vastasivat presidentti Abelardo de la Espriellan pyrkimyksiin kiristää kuriaa eri ryhmiä vastaan.",
-   "whyItMatters": "Väkivalta liittyy presidentti de la Espriellan yritykseen toteuttaa oikeistohallituksensa politiikkoja.",
-   "location": "Kolumbia"
-  },
-  "e9a427891a18": {
-   "title": "EU asettaa Iranille pakotteet ranskalaisiin supermarketteihin kohdistuneiden kyberhyökkäysten vuoksi",
-   "summary": "Euroopan unioni asetti pakotteita Iranin vallankumouksellisten gardien johtamalle kyberyksikölle ja kolmelle komentajalle. Pakotteet seurasivat lokakuussa Ranskassa kaupallisia jääkaappeja ja pakastimia kohteena pitäneitä kyberhyökkäyksiä. EU ilmoitti, että yksikkö toteutti laajoja kampanjoita teollisuuden ohjausjärjestelmiä vastaan sabotointitarkoituksessa.",
-   "whyItMatters": "EU viittasi hyökkäyksiin pahantahtoisina toimina Ranskaa ja muita maita vastaan.",
-   "location": "Ranska"
-  },
-  "d5971b4e1d6f": {
-   "title": "Microsoftin häiriö aiheuttaa satoja lentoyhteyksien perumisia IndiGolle",
-   "summary": "Intian suurin lentoyhtiö IndiGo perui yli 200 lentoa maailmanlaajuisen Microsoft-palvelun keskeytyksen vuoksi, joka vaikutti sen toimintaan. IndiGo ilmoitti, että sen järjestelmät oli palautettu ja toiminta oli palaamassa normaaliksi. Microsoft ilmoitti, ettei ollut löytänyt merkkejä siitä, että keskeytyksen aiheutti tietoturvaloukkaus.",
-   "whyItMatters": null,
-   "location": "Intia"
-  },
-  "d7a23d082718": {
-   "title": "Kymmeniä pelätään jääneen loukkuun Länsi-Bengalin hiilikaivoksessa tapahtuneen räjähdyksen jälkeen",
-   "summary": "Pelätään, että yli 50 työntekijää on jäänyt loukkuun maan alle Intian Länsi-Bengalin osavaltiossa sijaitsevassa hiilikaivoksessa tapahtuneen räjähdyksen jälkeen. Viranomaiset totesivat, että hiilimonoksidipitoisuudet ovat estäneet pelastajia pääsemästä työntekijöiden luo. Osavaltion ministeri mainitsi, että 57 ihmistä oli edelleen sisällä.",
-   "whyItMatters": null,
-   "location": "Intia"
+  "4884ae4445ed": {
+   "title": "Pohjois-Korea suunnittelee ydinaseasemansa tarkistuksia alueellisen jännitteen keskellä",
+   "summary": "Pohjois-Korea ilmoitti suunnitelmistaan tarkistaa ydinpuolustusstrategiaansa ja ottaa \"ratkaisevia\" askelia ydinvoimavalmiutensa vahvistamiseksi. Tämän muutoksen ilmoitetuiksi syiksi kuuluvat Yhdysvaltojen, Etelä-Korean ja Japanin välinen kasvava sotilaallinen yhteistyö sekä se, mitä Pohjois-Korea kuvaa Yhdysvaltojen ja niiden liittolaisten kasvaviksi vihamielisyydeksi.",
+   "whyItMatters": "Pohjois-Korea on tullut Kremlin keskeiseksi liittolaiseksi lähettämällä joukkoja tukemaan Venäjän hyökkäystä Ukrainaan taloudellisten etujen ja sotilasteknologian vastineeksi.",
+   "location": "Pohjois-Korea"
   }
  }
 }

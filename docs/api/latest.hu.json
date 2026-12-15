@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-14",
- "overview": "A mai globális események közé tartoznak Izraelben és Oroszországban zajló politikai fejlemények, valamint természeti katasztrófák és nemzetközi incidensek. A jelentős hírek között szerepelnek gazdasági zavarok is, köztük egy jelentős Microsoft-szolgáltatás-leállás, amely egy indiai légitársaságot érint, valamint a folyamatos erőszak Kolumbiában.",
+ "date": "2026-12-16",
+ "overview": "A mai globális események közé tartozik az Ukrajna-vitához kapcsolódó jelentős diplomáciai tevékenység, foglyok cseréivel és a G20-tal folytatott tárgyalásokkal. További fontos hírek különböző országok belső politikai fejleményeit, környezeti aggályokat és nemzetközi biztonsági műveleteket érintik.",
  "events": {
-  "530ddc8d0630": {
-   "title": "Izrael új kormánya jóváhagyja az október 7-i támadások vizsgálatát",
-   "summary": "Izrael új kormánya jóváhagyott egy állami vizsgálóbizottságot a Hamász által vezetett, 2023. október 7-i támadások ügyében. A vizsgálat megvizsgálja azokat a hiányosságokat, amelyek a biztonsági incidenshez vezettek, és magában foglalja az előző miniszterelnök, Benjamin Netanjahu tevékenységének vizsgálatát is.",
-   "whyItMatters": "A lépést úgy értékelik, mint a új koalíció erőfeszítését, hogy távolságot tartson Benjamin Netanjahu korábbi kormányának vezetésétől.",
-   "location": "Izrael"
+  "dd44b463467c": {
+   "title": "Oroszország és Ukrajna mindegyike 500 hadifoglyat cserél",
+   "summary": "Oroszország és Ukrajna kedden legalább 500 hadifoglyat cserélt egymással egy nagyszabású fogolycsere részeként. A csere az Egyesült Államok és az Egyesült Arab Emírségek közvetítésével valósult meg, az első része pedig Belaruszban zajlott le.",
+   "whyItMatters": "Az Egyesült Államok elnöke, Donald Trump kijelentette, hogy ezen a héten minden fél körülbelül 1702 foglyat cserélne.",
+   "location": "Fehéroroszország"
   },
-  "73fc43e59d39": {
-   "title": "Trump Floridában rendez G20-csúcsot, izraeli vezetővel való találkozója tervezett",
-   "summary": "Donald Trump elnök Floridai üdülőjében fogadta a G20 vezetőit. Izrael új vezetője, Gadi Eisenkot a következő héten találkozik Trumppal, és a G20 csúcson az mesterséges intelligenciáról folytatott tárgyalások is szerepelnek.",
-   "whyItMatters": "A csúcson globális kérdésekről folytatnak tárgyalásokat, és világvezetők közötti találkozókat is tartalmaz.",
-   "location": "Flórida"
-  },
-  "b64be6f2ea39": {
-   "title": "Oroszország megerősíti három ünnepi fegyverszünetet Ukrajnában",
-   "summary": "Oroszország fegyveres erői hétfőn bejelentették, hogy a karácsonyi és újévi ünnepek alatt három tűzszünetet tartanak Ukrajnában. Az orosz elnök, Vlagyimir Putyin által elrendelt tűzszünetek december 24-től december 26-ig, a nyugati karácsonyi ünnepnapokon érvényben lesznek.",
-   "whyItMatters": null,
+  "ff95d22c5b5c": {
+   "title": "Európai vezetők szembenéznek Putyinnal az ukrajnai háború miatt a G20-csúcson",
+   "summary": "Az európai vezetők szembenéztek Oroszország elnökével, Vlagyimir Putyinnal a Miami-i G20-csúcson, és sürgették, hogy vessen véget az ukrajnai háborúnak. Putyin ritka videóbeszédet tartott a csúcson, amelyben kijelentette, Oroszország nyitott az Ukrajnával való békére, miközben elutasította Nyugat kritikáját Moszkva katonai lépéseivel kapcsolatban.",
+   "whyItMatters": "Az esemény rávilágított arra, hogy a orosz vezető nem engedelmeskedik az Ukrajnában zajló konfliktussal kapcsolatos nemzetközi nyomásnak.",
    "location": "Ukrajna"
   },
-  "db2bb7fb00dd": {
-   "title": "Putyin videókapcsolaton keresztül szól a G20-hoz, tagadja Ukrajna „megszállását",
-   "summary": "Oroszország elnöke, Vlagyimir Putyin videókapcsolaton keresztül beszélt a G20-csúcsra, és kijelentette, hogy az ukrajnai háború a „önrendelkezésről” szól, valamint hogy Oroszország kész együttműködni Ukrajnával, az Egyesült Államokkal és Európával. Beszédé során Putyin bírálta a Nyugat oroszországi szankcióit is. Nagy-Britannia miniszterelnöke, Andy Burnham azt ígérte, hogy a G20-n „szóvá teszi” Oroszországot.",
-   "whyItMatters": "Putyin és az Egyesült Királyság Ukrajnában zajló konfliktussal kapcsolatos nyilatkozatai rávilágítanak a háborúra vonatkozó eltérő nemzetközi nézőpontokra.",
-   "location": "Ukrajna"
+  "eb7f1be53bbb": {
+   "title": "A szélsőjobboldali szász-anhalti miniszterelnök „remigrációs” hivatalt tervez",
+   "summary": "Ulrich Siegmund, Szász-Anhalt új szélsőjobboldali államminisztere bejelentette, hogy tervezi egy „remigrációs” hivatal létrehozását. E hivatal célja, hogy felgyorsítsa azoknak a migránsoknak a kiutasítását, akiknek nincs joga itt maradni. Siegmund azt is bejelentette, hogy tervezi az menedékkérők számára egy „kötelező munkakövetelmény” bevezetését.",
+   "whyItMatters": "A bejelentés azt jelenti, hogy először tölthet be szélsőjobboldali kancellár tisztséget Németországban a náci korszak óta.",
+   "location": "Németország"
   },
-  "930bebc2da42": {
-   "title": "Földrengés legalább 61 halálos áldozatot követel Északnyugat-Kínában",
-   "summary": "Erős földrengés sújtotta Kína északnyugati részén található Gansu tartományt; legalább 61–62 ember halt meg, 120 és 129 közötti személy pedig megsérült. A mentőcsapatok hóban és nulla alatti hőmérsékleten dolgoznak, miközben összeomlott épületek között keresik az életben maradtakat.",
+  "0204dd98b73e": {
+   "title": "Tucatnyian rekedtek bent halálos robbanás után egy indiai szénbányában",
+   "summary": "Egy robbanás Kelet-Indiában egy szénbányában legalább 50 bányást zárt le a föld alatt. A mentési erőfeszítéseket veszélyesen magas mérgező gázszintek nehezítik, köztük a szén-monoxidé.",
    "whyItMatters": null,
+   "location": "India"
+  },
+  "bba16607f4cf": {
+   "title": "A őslakos vezető, Raoni Metuktire 94 éves korában elhunyt",
+   "summary": "Raoni Metuktire, Brazíliából származó őslakos vezető meghalt. Nemzetközi elismerést szerzett évtizedes aktivizmusaért a környezeti pusztítás elleni küzdelemben és az őslakos földek védelmében.",
+   "whyItMatters": "Segített abban, hogy az amazóniai esőerdő védelme nemzetközi figyelmet kapjon.",
+   "location": "Brazília"
+  },
+  "c56731cdcd2f": {
+   "title": "Bevándorlási tisztet másodfokú emberöléssel vádolnak Alex Pretti megölése ügyében",
+   "summary": "Egy minnesotai ügyész másodfokú emberöléssel vádolta meg Jesus Ochoát, a 44 éves szövetségi bevándorlási tisztviselőt Alex Pretti, intenzív osztályos ápoló halálával összefüggésben. Prettit egy kaotikus bevándorlási fellépés során ölték meg Minneapolisban. Ochoát vádolják azzal, hogy nyolcszor lőtt Pretti felé, aki a bevándorlási ügynököket figyelte.",
+   "whyItMatters": "A incidens napi tüntetéseket váltott ki Minneapolisban.",
+   "location": "Egyesült Államok"
+  },
+  "a5b76c7e1491": {
+   "title": "Az ENSZ emberi jogi főtitkára kérdőre vonja Haiti bűnszervezetellenes műveletének menetét, amely közel 300 embert öltött meg",
+   "summary": "Az ENSZ jelentette, hogy december 2. és 10. között közel 300 ember halt meg, és 150-en sérültek meg egy bűnbandák elleni biztonsági művelet során Carrefourban, Haiti szigetén. A műveletben haiti rendőrök és salvadori katonák vettek részt. Az ENSZ emberi jogi főtitkára azt nyilatkozta, hogy a tényleges halálos áldozatok száma valószínűleg magasabb volt.",
+   "whyItMatters": "Az ENSZ emberi jogi főtitkára vizsgálatot sürgetett az művelet során alkalmazott taktikák ügyében.",
+   "location": "Haiti"
+  },
+  "87e0a01ea0c5": {
+   "title": "Az Nvidia leállítja az AI-chipek Kínába történő szállítását az Egyesült Államok vizsgálata közepette",
+   "summary": "Az Nvidia leállította legalább négy mesterséges intelligencia-chip-modell kiszállítását kínai ügyfeleknek a kiviteli ellenőrzés betartásával kapcsolatos fokozott felügyelet miatt. Ez a lépés arra az időre esik, amikor egy kínai vezető lemondott a Megaspeeddel kapcsolatos chipcsempészési botrány után; erről szóló jelentések szerint ez ideiglenesen lemondásra kényszerítette az Nvidia vezérigazgatóját, Jenssen Huangot.",
+   "whyItMatters": "A helyzet rávilágít Washington folyamatos erőfeszítéseire, hogy korlátozza a fejlett mesterséges intelligencia-chipek Kínába irányuló áramlását.",
    "location": "Kína"
   },
-  "67df714debd7": {
-   "title": "XIV. Leó pápa bejelenti az első hét új kardinált",
-   "summary": "XIV. Leó pápa vasárnap bejelentette hét új kardinális kinevezését. A kinevezettek között van Ronald Aldon Hicks, New York érseke, valamint Párizs érseke. A csoport két afrikai érseket is tartalmaz.",
-   "whyItMatters": "Az új kardinálusok kinevezése azon egyházi személyek folyamatának része, akik végül megválasztják utódját.",
-   "location": "Vatikán"
-  },
-  "a3c4a157c27d": {
-   "title": "A gerillaharcok által okozott erőszak legalább 19 halálesethez vezet Kolumbiában",
-   "summary": "Legalább 19 ember vesztette életét Kolumbiában egy erőszakrobbanás során. A támadások akkor történtek, amikor a gerillacsoportok válaszul léptek fel Abelardo de la Espriella elnöknek azon erőfeszítéseire, hogy szigorúan megfékezze a különböző csoportokat.",
-   "whyItMatters": "A erőszak összefügg de la Espriella elnök azon kísérletével, hogy végrehajtsa jobbközép kormánya politikáit.",
-   "location": "Kolumbia"
-  },
-  "e9a427891a18": {
-   "title": "Az EU szankciókat vezet be Irán ellen a francia szupermarketek elleni kibertámadások miatt",
-   "summary": "Az Európai Unió szankciókat vezetett be az Irán Forradalmi Gárda által működtetett egyik kiberegységre és három parancsnokra. A szankciók azokat a kibertámadásokat követték, amelyek októberben Franciaország-szerte kereskedelmi hűtőszekrényeket és fagyasztókat céloztak meg. Az EU közölte, hogy az egység sabotázs céljából nagyszabású kampányokat folytatott ipari vezérlőrendszerek ellen.",
-   "whyItMatters": "Az EU a támadásokat Franciaország és más országok elleni rosszhiszemű cselekményekként említette.",
-   "location": "Franciaország"
-  },
-  "d5971b4e1d6f": {
-   "title": "A Microsoft szolgáltatási zavara százakonyi IndiGo-járatot töröl meg",
-   "summary": "India legnagyobb légitársasága, az IndiGo több mint 200 járatot törölt egy globális Microsoft-szolgáltatásleállás miatt, amely hatással volt működésére. Az IndiGo közölte, hogy rendszerei helyreálltak, és a működés visszatér a normális kerékvágásba. A Microsoft azt közölte, hogy nem talált olyan jelet, amely arra utalna, hogy a leállást kiberbiztonsági behatolás okozta volna.",
-   "whyItMatters": null,
-   "location": "India"
-  },
-  "d7a23d082718": {
-   "title": "Tucatnyian tartanak attól, hogy bányába záródtak a Nyugat-Bengáliai Szénbánya robbanása után",
-   "summary": "Félnek attól, hogy több mint 50 munkás rekedt meg a föld alatt Indiában, Nyugat-Bengália egyik szénbányájában történt robbanás után. Tisztviselők szerint a szén-monoxid-szintek miatt a mentők nem jutottak el a munkásokhoz. Egy állami miniszter megemlítette, hogy 57 ember még mindig bent volt.",
-   "whyItMatters": null,
-   "location": "India"
+  "4884ae4445ed": {
+   "title": "Észak-Korea nukleáris álláspontjának felülvizsgálatát tervezi a regionális feszültségek közepette",
+   "summary": "Észak-Korea bejelentette, hogy tervezi nukleáris védelmi stratégiájának felülvizsgálatát, és „döntő” lépéseket kíván tenni nukleáris kapacitásának megerősítésére. E változás hivatalosan megnevezett okai közé tartozik az Egyesült Államok, Dél-Korea és Japán közötti növekvő katonai együttműködés, valamint az az ellenségesség, amelyet Észak-Korea az Egyesült Államok és szövetségesei részéről növekvőnek ír le.",
+   "whyItMatters": "Észak-Korea a Kreml kulcsfontosságú szövetségesevé vált: csapatokat küld az Oroszország Ukrajnába történő inváziójának támogatására gazdasági előnyök és katonai technológia fejében.",
+   "location": "Észak-Korea"
   }
  }
 }

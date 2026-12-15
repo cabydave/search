@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-14",
- "overview": "Bugünkü küresel olaylar arasında İsrail ve Rusya'daki siyasi gelişmelerin yanı sıra doğal afetler ve uluslararası olaylar yer alıyor. Önemli haberler ayrıca, Hindistan merkezli bir havayolu şirketini etkileyen büyük bir Microsoft hizmet kesintisi ve Kolombiya'da süregelen şiddeti de içeren ekonomik aksaklıkları kapsıyor.",
+ "date": "2026-12-16",
+ "overview": "Bugünkü küresel gelişmeler arasında Ukrayna çatışması çevresindeki önemli diplomatik faaliyetler, esir takası ve G20 görüşmeleri yer alıyor. Diğer önemli haberler ise çeşitli ülkelerdeki iç siyasi gelişmeleri, çevresel endişeleri ve uluslararası güvenlik operasyonlarını kapsıyor.",
  "events": {
-  "530ddc8d0630": {
-   "title": "İsrail'in Yeni Hükümeti 7 Ekim Saldırılarına İlişkin Soruşturmayı Onayladı",
-   "summary": "İsrail'in yeni hükümeti, Hamas liderliğindeki 7 Ekim 2023 saldırılarına ilişkin bir devlet soruşturma komisyonunu onayladı. Soruşturma, güvenlik açığına yol açan eksiklikleri inceleyecek ve eski Başbakan Binyamin Netanyahu'nun eylemlerinin incelenmesini de kapsayacak.",
-   "whyItMatters": "Bu hamle, yeni koalisyonun Benjamin Netanyahu'nun önceki hükümetinin liderliğinden uzaklaşma çabası olarak görülüyor.",
-   "location": "İsrail"
+  "dd44b463467c": {
+   "title": "Rusya ve Ukrayna Her Birinden 500 Savaş Esiri Takas Ediyor",
+   "summary": "Rusya ve Ukrayna, Salı günü büyük bir esir takası kapsamında her biri en az 500 savaş esiri karşılıklı olarak değiştirdi. Takasa ABD ve Birleşik Arap Emirlikleri aracılık etti; ilk aşama Belarus'ta gerçekleşti.",
+   "whyItMatters": "ABD Başkanı Donald Trump, her iki tarafın da bu hafta yaklaşık 1.702 mahkumu takas edeceğini açıkladı.",
+   "location": "Belarus"
   },
-  "73fc43e59d39": {
-   "title": "Trump, Florida'da G20 Zirvesi'ne Ev Sahipliği Yapıyor; İsrail Lideriyle Toplantısı Planlandı",
-   "summary": "Başkan Donald Trump, Florida'daki tatil köyünde G20 liderlerini ağırladı. İsrail'in yeni lideri Gadi Eisenkot'un gelecek hafta Trump ile görüşmesi planlanıyor ve G20 zirvesinde yapay zekâ konusundaki tartışmalar da yer alıyor.",
-   "whyItMatters": "Zirve, küresel meseleler üzerine görüşmeleri kapsar ve dünya liderleri arasındaki toplantıları içerir.",
-   "location": "Florida"
-  },
-  "b64be6f2ea39": {
-   "title": "Rusya, Ukrayna'da Üç Tatil Ateşkesini Onayladı",
-   "summary": "Rusya silahlı kuvvetleri Pazartesi günü, Noel ve Yeni Yıl tatilleri boyunca Ukrayna'da üç ateşkes uygulayacaklarını duyurdu. Rusya Devlet Başkanı Vladimir Putin tarafından emredilen ateşkesler, 24 Aralık'tan 26 Aralık'a kadar sürecek olan Batı Noel tatili boyunca yürürlükte olacak.",
-   "whyItMatters": null,
+  "ff95d22c5b5c": {
+   "title": "Avrupalı Liderler, G20 Zirvesi'nde Ukrayna Savaşı Nedeniyle Putin ile Yüzleşti",
+   "summary": "Avrupalı liderler, Miami'deki G20 zirvesinde Rusya Devlet Başkanı Vladimir Putin ile yüzleşerek onu Ukrayna'daki savaşı sona erdirmeye çağırdı. Putin, zirvede nadir görülen bir video konuşma yaptı; Rusya'nın Ukrayna ile barışa açık olduğunu belirtirken Moskova'nın askeri eylemlerine yönelik Batılı eleştirileri reddetti.",
+   "whyItMatters": "Etkinlik, Rus liderin Ukrayna'daki çatışma konusunda uluslararası baskılara meydan okumasını öne çıkardı.",
    "location": "Ukrayna"
   },
-  "db2bb7fb00dd": {
-   "title": "Putin, G20'ye video bağlantısıyla hitap etti, Ukrayna'ya yönelik 'işgal'i reddetti",
-   "summary": "Rusya Devlet Başkanı Vladimir Putin, G20 zirvesiyle video bağlantısı üzerinden konuşarak Ukrayna'daki savaşın \"kendi kaderini tayin etme\" meselesi olduğunu ve Rusya'nın Ukrayna, ABD ve Avrupa ile çalışmaya hazır olduğunu belirtti. Konuşması sırasında Putin ayrıca Rusya'ya yönelik Batılı yaptırımları eleştirdi. Birleşik Krallık Başbakanı Andy Burnham, G20'de Rusya'yı \"gündeme getireceğine\" söz verdi.",
-   "whyItMatters": "Putin ve Birleşik Krallık'ın Ukrayna'daki çatışmaya ilişkin açıklamaları, savaşa dair farklı uluslararası bakış açılarını öne çıkarıyor.",
-   "location": "Ukrayna"
+  "7e7416beac9b": {
+   "title": "Venezuela'nın Geçici Cumhurbaşkanı 1.000'den Fazla Kişiyi Affetti",
+   "summary": "Venezuela'nın geçici cumhurbaşkanı Delcy Rodríguez, Pazartesi günü bir cumhurbaşkanlığı affını duyurdu ve bunu ülkenin tarihindeki en büyük af olarak nitelendirdi. Kararname, gözaltında bulunan yüzlerce kişi de dahil olmak üzere 1.000'den fazla kişinin serbest bırakılmasına yol açtı. Bazı raporlar, affedilenlerden yaklaşık 300'ünün hapiste olduğunu gösterirken, insan hakları örgütleri 141'den fazla siyasi mahkûmun serbest bırakıldığını bildirdi.",
+   "whyItMatters": "Bu hamle, Washington'ın Nicolas Maduro'nun görevden alınmasının ardından Caracas üzerinde siyasi mahkûmları serbest bırakması için baskı yapması sırasında geldi.",
+   "location": "Venezuela"
   },
-  "930bebc2da42": {
-   "title": "Kuzeybatı Çin'de Deprem En Az 61 Kişinin Ölümüne Neden Oldu",
-   "summary": "Çin'in kuzeybatısındaki Gansu eyaletinde güçlü bir deprem meydana geldi; en az 61-62 kişi hayatını kaybetti, 120-129 kişi yaralandı. Kurtarma ekipleri, çöken binalar arasında hayatta kalanları ararken karlı ve eksi sıcaklıklarda çalışıyor.",
+  "eb7f1be53bbb": {
+   "title": "Saksonya-Anhalt'taki aşırı sağcı başbakan \"geri göç\" ofisi planlıyor",
+   "summary": "Saksonya-Anhalt'ın yeni aşırı sağcı eyalet başbakanı Ulrich Siegmund, bir \"geri göç\" ofisi kurma planlarını açıkladı. Bu ofis, kalmaya hakkı olmayan göçmenlerin sınır dışı edilmesini hızlandırmayı amaçlıyor. Siegmund ayrıca sığınmacılar için \"zorunlu çalışma şartı\" getirme planlarından da söz etti.",
+   "whyItMatters": "Duyuru, Nazi döneminden bu yana Almanya'da ilk kez aşırı sağcı bir başbakanın göreve gelmesini işaret ediyor.",
+   "location": "Almanya"
+  },
+  "0204dd98b73e": {
+   "title": "Hindistan'daki Kömür Madeninde Ölümcül Patlamadan Sonra Onlarca Kişi Mahsur Kaldı",
+   "summary": "Doğu Hindistan'daki bir kömür madeninde meydana gelen patlama, en az 50 madenciyi yer altında mahsur bıraktı. Kurtarma çalışmaları, karbonmonoksit de dahil olmak üzere tehlikeli derecede yüksek toksik gaz seviyeleri nedeniyle zorlaşıyor.",
    "whyItMatters": null,
+   "location": "Hindistan"
+  },
+  "bba16607f4cf": {
+   "title": "Yerli Lider Raoni Metuktire 94 Yaşında Hayatını Kaybetti",
+   "summary": "Brezilya'dan yerli lider Raoni Metuktire hayatını kaybetti. Çevre tahribatıyla mücadele ve yerli topraklarının korunması alanındaki onlarca yıllık aktivizmiyle uluslararası alanda tanındı.",
+   "whyItMatters": "Amazon yağmur ormanlarının savunulmasının uluslararası alanda dikkat çekmesine yardımcı oldu.",
+   "location": "Brezilya"
+  },
+  "c56731cdcd2f": {
+   "title": "Alex Pretti'nin Öldürülmesiyle İlgili Göçmenlik Görevlisine İkinci Derece Cinayet Suçlaması Yöneltildi",
+   "summary": "Minnesota'da bir savcı, 44 yaşındaki federal göçmenlik memuru Jesus Ochoa'yı yoğun bakım hemşiresi Alex Pretti'nin ölümüyle ilgili olarak ikinci derece cinayetle suçladı. Pretti, Minneapolis'te yaşanan kaotik bir göçmenlik baskını sırasında öldürülmüştü. Ochoa, göçmenlik görevlilerini gözlemleyen Pretti'ye sekiz kez ateş etmekle suçlanıyor.",
+   "whyItMatters": "Olay, Minneapolis'te günlük protestolara yol açtı.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "a5b76c7e1491": {
+   "title": "BM İnsan Hakları Şefi, Yaklaşık 300 Kişinin Ölümüne Neden Olan Haiti Çete Karşıtı Operasyonun Yürütülüşünü Sorguladı",
+   "summary": "BM, 2-10 Aralık tarihleri arasında Haiti'nin Carrefour kentinde çetelere karşı düzenlenen bir güvenlik operasyonunda yaklaşık 300 kişinin öldürüldüğünü ve 150 kişinin yaralandığını bildirdi. Operasyonda Haiti polisi ve Salvador askerleri yer aldı. BM İnsan Hakları Şefi, gerçek ölü sayısının muhtemelen daha yüksek olduğunu belirtti.",
+   "whyItMatters": "BM İnsan Hakları Şefi, operasyonda kullanılan taktiklerin soruşturulması çağrısında bulundu.",
+   "location": "Haiti"
+  },
+  "87e0a01ea0c5": {
+   "title": "Nvidia, ABD'nin İncelemesi Arasında Çin'e Yönelik Yapay Zeka Çipleri Sevkiyatlarını Durdurdu",
+   "summary": "Nvidia, ihracat kontrolüne uyum konusunda artan denetimler nedeniyle en az dört yapay zeka çipi modelinin Çinli müşterilere sevkiyatını durdurdu. Bu adım, Megaspeed'in karıştığı çip kaçakçılığı skandalının ardından bir Çinli yöneticinin istifa etmesiyle geldi; habere göre bu skandal Nvidia CEO'su Jensen Huang'ın geçici olarak istifa etmesine yol açmıştı.",
+   "whyItMatters": "Durum, Washington'ın gelişmiş yapay zeka çiplerinin Çin'e akışını kısıtlamaya yönelik süregelen çabalarını öne çıkarıyor.",
    "location": "Çin"
   },
-  "67df714debd7": {
-   "title": "Papa Leo XIV İlk Yedi Yeni Kardinali Açıkladı",
-   "summary": "Papa Leo XIV, Pazar günü yedi yeni kardinalin atanmasını duyurdu. Atananlar arasında New York Başpiskoposu Ronald Aldon Hicks ve Paris Başpiskoposu bulunuyor. Grupta Afrika'dan iki başpiskopos yer alıyor.",
-   "whyItMatters": "Yeni kardinallerin atanması, nihayetinde onun halefini seçecek olan kilise adamları için sürecin bir parçasıdır.",
-   "location": "Vatikan"
-  },
-  "a3c4a157c27d": {
-   "title": "Kolombiya'da Gerilla Şiddeti En Az 19 Ölüme Yol Açtı",
-   "summary": "Kolombiya'da şiddet olaylarının patlak vermesi sırasında en az 19 kişi öldürüldü. Saldırılar, gerilla gruplarının Başkan Abelardo de la Espriella'nın çeşitli grupları bastırma çabalarına misilleme yapmasıyla meydana geldi.",
-   "whyItMatters": "Şiddet, Başkan de la Espriella'nın sağcı hükümetinin politikalarını dayatma girişimiyle bağlantılıdır.",
-   "location": "Kolombiya"
-  },
-  "e9a427891a18": {
-   "title": "AB, Fransız Süpermarketlerine Yönelik Siber Saldırılar Nedeniyle İran'a Yaptırım Uyguluyor",
-   "summary": "Avrupa Birliği, İran Devrim Muhafızları tarafından yönetilen bir siber birime ve üç komutana yaptırım uyguladı. Yaptırımlar, Ekim ayında Fransa genelindeki ticari buzdolaplarını ve dondurucuları hedef alan siber saldırıların ardından geldi. AB, birimin sabotaj amaçlı olarak endüstriyel kontrol sistemlerine karşı büyük ölçekli kampanyalar yürüttüğünü açıkladı.",
-   "whyItMatters": "AB, saldırıları Fransa ve diğer ülkelere karşı kötü niyetli eylemler olarak nitelendirdi.",
-   "location": "Fransa"
-  },
-  "d5971b4e1d6f": {
-   "title": "Microsoft Kesintisi, IndiGo İçin Yüzlerce Uçuşun İptaline Neden Oldu",
-   "summary": "Hindistan'ın en büyük havayolu şirketi IndiGo, operasyonlarını etkileyen küresel bir Microsoft hizmet kesintisi nedeniyle 200'den fazla uçuşu iptal etti. IndiGo, sistemlerinin yeniden sağlandığını ve operasyonların normale döndüğünü açıkladı. Microsoft ise kesintinin bir siber güvenlik ihlali nedeniyle meydana geldiğine dair bir işaret bulamadığını belirtti.",
-   "whyItMatters": null,
-   "location": "Hindistan"
-  },
-  "d7a23d082718": {
-   "title": "Batı Bengal Kömür Madenindeki Patlamadan Sonra Onlarca Kişinin Mahsur Kaldığından Endişe Ediliyor",
-   "summary": "Hindistan'ın Batı Bengal eyaletindeki bir kömür madeninde meydana gelen patlamanın ardından 50'den fazla işçinin yerin altında mahsur kaldığından endişe ediliyor. Yetkililer, karbon monoksit seviyelerinin kurtarma ekiplerinin işçilere ulaşmasını engellediğini belirtti. Bir eyalet bakanı, 57 kişinin hâlâ içeride olduğunu ifade etti.",
-   "whyItMatters": null,
-   "location": "Hindistan"
+  "4884ae4445ed": {
+   "title": "Kuzey Kore, Bölgesel Gerilimler Arasında Nükleer Tutum Revizyonları Planlıyor",
+   "summary": "Kuzey Kore, nükleer savunma stratejisini gözden geçirme ve nükleer kapasitesini güçlendirmek için 'kararlı' adımlar atma planlarını açıkladı. Bu değişimin belirtilen gerekçeleri arasında ABD, Güney Kore ve Japonya arasındaki artan askeri iş birliği ile Kuzey Kore'nin ABD ve müttefiklerinden kaynaklanan artan düşmanlık olarak nitelendirdiği durum yer alıyor.",
+   "whyItMatters": "Kuzey Kore, ekonomik kazançlar ve askeri teknoloji karşılığında Rusya'nın Ukrayna işgalini desteklemek üzere birlik göndererek Kremlin'in kilit müttefiki haline geldi.",
+   "location": "Kuzey Kore"
   }
  }
 }

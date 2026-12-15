@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-16",
+ "overview": "Medzi globálne udalosti dňa patrí významná diplomatická aktivita súvisiaca s konfliktom na Ukrajine, vrátane výmen väzňov a diskusií G20. Ďalšie významné správy sa týkajú domácich politických vývojov v rôznych krajinách, environmentálnych obáv a medzinárodných bezpečnostných operácií.",
+ "events": {
+  "dd44b463467c": {
+   "title": "Rusko a Ukrajina si navzájom vymenia po 500 vojnových zajatcov",
+   "summary": "Rusko a Ukrajina v utorok vymenili každé aspoň 500 vojnových zajatcov v rámci rozsiahlej výmeny zajatcov. Výmenu zprostredkovali Spojené štáty a Spojené arabské emiráty, pričom prvá časť sa uskutočnila v Bielorusku.",
+   "whyItMatters": "Americký prezident Donald Trump uviedol, že každá strana tento týždeň vymení približne 1 702 väzňov.",
+   "location": "Bielorusko"
+  },
+  "ff95d22c5b5c": {
+   "title": "Európski lídri sa na summite G20 postavia Putinovi kvôli vojne na Ukrajine",
+   "summary": "Európski lídri sa na summite G20 v Miamive postavili proti ruskému prezidentovi Vladimirovi Putinovi a vyzvali ho, aby ukončil vojnu na Ukrajine. Putin na summite pronesol zriedkavý videoprejav, v ktorom uviedol, že Rusko je otvorené mieru s Ukrajinou, pričom odmietol západnú kritiku vojenských akcií Moskvy.",
+   "whyItMatters": "Udalosť zdôraznila, že ruský vodca odmietol medzinárodný tlak týkajúci sa konfliktu na Ukrajine.",
+   "location": "Ukrajina"
+  },
+  "7e7416beac9b": {
+   "title": "Prozatímný prezident Venezuely uděľuje milosť viac ako 1 000 ľuďom",
+   "summary": "Prozatimná prezidentka Venezuely Delcy Rodríguez v pondelok oznámila prezidentskú amnestiu a označila ju za najväčšiu v histórii krajiny. Dekret viedol k prepusteniu viac ako 1 000 ľudí, vrátane stoviek osôb vo väzbe. Niektoré správy naznačujú, že približne 300 z tých, komu bola udelená amnestia, bolo vo väzení, zatiaľ čo obhajcovské skupiny informovali o prepustení viac ako 141 politických väzňov.",
+   "whyItMatters": "Tento krok prichádza v čase, keď Washington tlačí na Caracas, aby prepustil politických väzňov po svrhení Nicolása Madura.",
+   "location": "Venezuela"
+  },
+  "eb7f1be53bbb": {
+   "title": "Krajne pravicový premiér v Sasku-Anhalte plánuje úrad pre „remigráciu",
+   "summary": "Ulrich Siegmund, nový extrémne pravicový štátny premiér Saska-Anhaltska, oznámil plány na zriadenie úradu pre „remigráciu“. Cieľom tohto úradu je urýchliť deportáciu migrantov, ktorí nemajú právo zostať. Siegmund tiež uviedol plány na zavedenie „povinnej pracovnej požiadavky“ pre žiadateľov o azyl.",
+   "whyItMatters": "Toto oznámenie označuje prvý prípad, keď v Nemecku od nacistického obdobia zastával funkciu premiéra krajne pravicový politik.",
+   "location": "Nemecko"
+  },
+  "0204dd98b73e": {
+   "title": "Desiatky ľudí uväznených po smrteľnom výbuchu v indickom uhorskom dole",
+   "summary": "Výbuch v uhorskom dole vo východnej Indii uvrel aspoň 50 baníkov pod zemou. Záchranné operácie sťažujú nebezpečne vysoké koncentrácie toxického plynu, vrátane oxidu uhoľnatého.",
+   "whyItMatters": null,
+   "location": "India"
+  },
+  "bba16607f4cf": {
+   "title": "Domorodý vodca Raoni Metuktire zomrel vo veku 94 rokov",
+   "summary": "Raoni Metuktire, vodca domorodého obyvateľstva z Brazílie, zomrel. Získal medzinárodné uznanie za desaťročia aktivity v boji proti ničeniu životného prostredia a pri ochrane území domorodých obyvateľov.",
+   "whyItMatters": "Pomohol pritiahnuť medzinárodnú pozornosť k obrane amazonského dažďového pralesa.",
+   "location": "Brazília"
+  },
+  "c56731cdcd2f": {
+   "title": "Imigračný úradník obvinený z vraždy druhého stupňa pri zabití Alexa Prettiho",
+   "summary": "Prokurátor z Minnesoty obvinil Jesusa Ochou, 44-ročného federálneho imigračného úradníka, z vraždy druhého stupňa v súvislosti so smrťou Alex Pretti, sestry na jednotke intenzívnej starostlivosti. Pretti bola zabitá počas chaotického imigračného zásahu v Minneapole. Ochoa je obvinený, že na Pretti vystrelil osemkrát; Pretti pozorovala imigračných agentov.",
+   "whyItMatters": "Incident vyvolal každodenné protesty v Minneapole.",
+   "location": "Spojené štáty"
+  },
+  "a5b76c7e1491": {
+   "title": "Šéf ľudskoprávnych orgánov OSN spochybňuje priebeh haitskej operácie proti gangom, pri ktorej zahynulo takmer 300 ľudí",
+   "summary": "OSN oznámila, že počas bezpečnostnej operácie proti gangom v Carrefour na Haiti medzi 2. a 10. decembrom bolo zabitých takmer 300 ľudí a 150 bolo zranených. Operácia zahŕňala haitskú políciu a salvadorských vojakov. Hlava oddelenia OSN pre ľudské práva uviedol, že skutočný počet obetí bol pravdepodobne vyšší.",
+   "whyItMatters": "Vedúci úradu OSN pre ľudské práva vyzval na vyšetrovanie taktík použitých pri operácii.",
+   "location": "Haity"
+  },
+  "87e0a01ea0c5": {
+   "title": "Nvidia zastavuje dodávky čipov pre umeleú inteligenciu do Číny v dôsledku kontroly zo strany USA",
+   "summary": "Nvidia prerušila dodávky aspoň štyroch modelov čipov pre umeleckú inteligenciu čínskym klientom v dôsledku zvýšeného dohľadu nad dodržiavaním exportných kontrol. Tento krok prichádza v čase, keď sa jeden čínsky vedúci pracovník vzdal funkcie po skandáli s pašovaním čipov spojenom so spoločnosťou Megaspeed, ktorý podľa správ viedol k dočasnému odstúpeniu generálneho riaditeľa Nvidia Jensena Hwanga.",
+   "whyItMatters": "Situácia zdôrazňuje pokračujúce úsilie Washingtonu obmedziť tok pokročilých čipov pre umeleú inteligenciu do Číny.",
+   "location": "Čína"
+  },
+  "4884ae4445ed": {
+   "title": "Severná Kórea plánuje revízie svojej jadrovej pozície v čase regionálnych napätí",
+   "summary": "Severná Kórea oznámila plány na revíziu svojej stratégie jadrovej obrany a na podniknutie „rozhodujúcich“ krokov na posilnenie svojej jadrovej kapacity. Medzi uvedené dôvody tohto posunu patrí rastúca vojenská spolupráca medzi USA, Južnou Kóreou a Japonskom a to, čo Severná Kórea označuje za rastúcu nepriateľskosť zo strany USA a ich spojencov.",
+   "whyItMatters": "Severná Kórea sa stala kľúčovým spojencom Kremlu, keď vysielala vojská na podporu ruskej invázie na Ukrajinu výmenou za ekonomické výhody a vojenskú technológiu.",
+   "location": "Severná Kórea"
+  }
+ }
+}

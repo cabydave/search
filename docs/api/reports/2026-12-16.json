@@ -1,0 +1,694 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-15T23:10:24Z",
+ "summarizer": "local-llm",
+ "overview": "Global events this day include significant diplomatic activity surrounding the Ukraine conflict, with prisoner exchanges and G20 discussions. Other major stories involve domestic political developments in various nations, environmental concerns, and international security operations.",
+ "stats": {
+  "sources": 26,
+  "articles": 535,
+  "clusters": 394
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "dd44b463467c",
+   "rank": 1,
+   "score": 9.914,
+   "category": "konflikt",
+   "title": "Russia and Ukraine Exchange 500 Prisoners of War Each",
+   "summary": "Russia and Ukraine exchanged at least 500 prisoners of war each on Tuesday as part of a major prisoner swap. The exchange was mediated by the United States and the United Arab Emirates, with the first part taking place in Belarus.",
+   "whyItMatters": "US President Donald Trump stated that around 1,702 prisoners would be swapped by each side this week.",
+   "location": "Belarus",
+   "sourceCount": 9,
+   "regions": [
+    "asia",
+    "americas",
+    "europe",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-15T14:38:06Z",
+   "lastSeen": "2026-12-15T21:50:06Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+     "publishedAt": "2026-12-15T14:38:06Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Russia and Ukraine undertake major prisoner swap in Belarus",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
+     "publishedAt": "2026-12-15T15:07:14Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Russia and Ukraine conduct largest prisoner swap of war",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+     "publishedAt": "2026-12-15T16:18:17Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Russia and Ukraine free 1,000 prisoners of war",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+     "publishedAt": "2026-12-15T19:58:29Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-15T21:32:38Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Russia and Ukraine Swap Record Number of POWs",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+     "publishedAt": "2026-12-15T21:50:06Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "1,000 prisoners of war swopped, in first day of Ukraine-Russia exchange",
+     "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-swop-500-pows-each-in-first-day-of-major-exchange",
+     "publishedAt": "2026-12-15T19:17:28Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
+     "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
+     "publishedAt": "2026-12-15T16:18:17Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Prisoner swap begins between Russia and Ukraine",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+     "publishedAt": "2026-12-15T17:54:01Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+     "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
+     "publishedAt": "2026-12-15T21:38:34Z"
+    }
+   ]
+  },
+  {
+   "id": "ff95d22c5b5c",
+   "rank": 2,
+   "score": 9.421,
+   "category": "konflikt",
+   "title": "European Leaders Confront Putin Over Ukraine War at G20 Summit",
+   "summary": "European leaders confronted Russian President Vladimir Putin at the G20 summit in Miami, urging him to end the war in Ukraine. Putin delivered a rare video address at the summit, stating Russia is open to peace with Ukraine, while rejecting Western criticism of Moscow's military actions.",
+   "whyItMatters": "The event highlighted Russian leader's defiance of international pressure regarding the conflict in Ukraine.",
+   "location": "Ukraine",
+   "sourceCount": 10,
+   "regions": [
+    "americas",
+    "asia",
+    "europe",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-14T20:27:14Z",
+   "lastSeen": "2026-12-15T20:04:26Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "European leaders confront Putin over Ukraine war at G20 summit",
+     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+     "publishedAt": "2026-12-15T00:55:58Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+     "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+     "publishedAt": "2026-12-15T20:04:26Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+     "publishedAt": "2026-12-15T10:16:20Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Kremlin says European G20 criticism of Putin reflects refusal to narrow positions on Ukraine",
+     "url": "https://www.straitstimes.com/world/europe/kremlin-says-european-g20-criticism-of-putin-reflects-refusal-to-narrow-positions-on-ukraine",
+     "publishedAt": "2026-12-15T11:00:46Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded",
+     "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit",
+     "publishedAt": "2026-12-14T20:27:14Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Putin tells G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+     "url": "https://www.thehindu.com/news/international/putin-tells-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard/article71815561.ece",
+     "publishedAt": "2026-12-14T20:35:49Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+     "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+     "publishedAt": "2026-12-15T04:27:50Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "'How many more soldiers?': Merz confronts Lavrov over Ukraine war at G20 summit",
+     "url": "https://www.euronews.com/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit",
+     "publishedAt": "2026-12-15T05:13:31Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Putin’s defense of Ukraine war gets heavy pushback at G20",
+     "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
+     "publishedAt": "2026-12-15T05:29:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "European leaders criticize Putin at G20 over Ukraine war",
+     "url": "https://www.cbsnews.com/video/european-leaders-criticize-putin-at-g20-over-ukraine-war/",
+     "publishedAt": "2026-12-15T13:49:40Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+     "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+     "publishedAt": "2026-12-15T18:57:08Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+     "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+     "publishedAt": "2026-12-15T14:25:53Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Putin tells G20 the war in Ukraine is 'not an illegal invasion'",
+     "url": "https://en.mercopress.com/2026/12/14/putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasion?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-14T22:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": "7e7416beac9b",
+   "rank": 3,
+   "score": 7.052,
+   "category": "politika",
+   "title": "Venezuela's Interim President Pardons Over 1,000 People",
+   "summary": "Venezuela's interim president, Delcy Rodríguez, announced a presidential pardon on Monday, describing it as the country's largest in history. The decree led to the release of more than 1,000 people, including hundreds who were in custody. Some reports indicate that about 300 of those pardoned were in prison, while advocacy groups reported the release of more than 141 political prisoners.",
+   "whyItMatters": "The move comes as Washington presses Caracas to release political prisoners following the ousting of Nicolas Maduro.",
+   "location": "Venezuela",
+   "sourceCount": 10,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-15T03:05:34Z",
+   "lastSeen": "2026-12-15T22:27:49Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+     "publishedAt": "2026-12-15T03:05:34Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Venezuela’s acting president announces sweeping pardon of more than 1,000 people",
+     "url": "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/",
+     "publishedAt": "2026-12-15T03:06:49Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Venezuela pardons more than 1,000 people detained over political protests",
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-15T11:21:45Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+     "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+     "publishedAt": "2026-12-15T13:52:00Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+     "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+     "publishedAt": "2026-12-15T16:20:26Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Venezuela releases some prisoners after Rodriguez announces pardons for more than 1,000 people",
+     "url": "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece",
+     "publishedAt": "2026-12-15T06:07:54Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Venezuela's Delcy Rodríguez announces pardons for more than 1,000 people",
+     "url": "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506",
+     "publishedAt": "2026-12-15T06:18:14Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Venezuela pardons 1,200 as Kallas pushes for sanctions relief",
+     "url": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief",
+     "publishedAt": "2026-12-15T08:58:40Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
+     "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
+     "publishedAt": "2026-12-15T22:27:49Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict",
+     "url": "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-15T03:48:00Z"
+    }
+   ]
+  },
+  {
+   "id": "eb7f1be53bbb",
+   "rank": 4,
+   "score": 5.978,
+   "category": "politika",
+   "title": "Far-right premier in Saxony-Anhalt plans 'remigration' office",
+   "summary": "Ulrich Siegmund, the new far-right state premier of Saxony-Anhalt, announced plans to establish a 'remigration' office. This office aims to speed up the deportation of migrants who do not have the right to remain. Siegmund also stated plans to introduce a 'mandatory work requirement' for asylum seekers.",
+   "whyItMatters": "The announcement marks the first time a far-right premier has held office in Germany since the Nazi era.",
+   "location": "Germany",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-15T12:20:00Z",
+   "lastSeen": "2026-12-15T17:02:38Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+     "publishedAt": "2026-12-15T12:26:31Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+     "publishedAt": "2026-12-15T16:13:42Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-15T17:02:38Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "New German far-right state premier unveils plans for 'remigration' office",
+     "url": "https://www.straitstimes.com/world/europe/new-german-far-right-state-premier-to-push-anti-migrant-agenda-in-first-100-days",
+     "publishedAt": "2026-12-15T12:20:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Germany’s far-right governor lays out plans on migrants and media",
+     "url": "https://abcnews.com/International/wireStory/germanys-governor-lays-plans-migrants-media-gender-inclusive-138937322",
+     "publishedAt": "2026-12-15T13:38:30Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "German far-right state leader to establish ‘remigration’ office",
+     "url": "https://www.thehindu.com/news/international/german-far-right-state-leader-to-establish-remigration-office/article71818964.ece",
+     "publishedAt": "2026-12-15T14:53:06Z"
+    },
+    {
+     "source": "Politico Europe",
+     "title": "Far-right premier plans to deport migrants out of German state",
+     "url": "https://www.politico.eu/article/afd-ulrich-siegmund-saxony-anhalt-migrants-germany/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "publishedAt": "2026-12-15T13:10:35Z"
+    }
+   ]
+  },
+  {
+   "id": "0204dd98b73e",
+   "rank": 5,
+   "score": 5.628,
+   "category": "katastrofa",
+   "title": "Dozens Trapped After Deadly Blast in India Coal Mine",
+   "summary": "An explosion in a coal mine in eastern India has left at least 50 miners trapped underground. Rescue efforts are complicated by dangerously high levels of toxic gas, including carbon monoxide.",
+   "whyItMatters": null,
+   "location": "India",
+   "sourceCount": 5,
+   "regions": [
+    "americas",
+    "europe",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-14T17:19:09Z",
+   "lastSeen": "2026-12-15T17:10:22Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Dozens of Miners Missing After Deadly Blast in India",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+     "publishedAt": "2026-12-14T18:31:39Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+     "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+     "publishedAt": "2026-12-15T14:29:54Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+     "publishedAt": "2026-12-15T17:10:22Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+     "publishedAt": "2026-12-15T13:58:16Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
+     "url": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+     "publishedAt": "2026-12-14T17:19:09Z"
+    }
+   ]
+  },
+  {
+   "id": "bba16607f4cf",
+   "rank": 6,
+   "score": 5.2,
+   "category": "klima",
+   "title": "Indigenous Leader Raoni Metuktire Dies at 94",
+   "summary": "Raoni Metuktire, an Indigenous leader from Brazil, has died. He gained international recognition for his decades of activism in combating environmental destruction and protecting Indigenous lands.",
+   "whyItMatters": "He helped bring the defense of the Amazon rainforest to international attention.",
+   "location": "Brazil",
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-14T18:37:30Z",
+   "lastSeen": "2026-12-15T19:43:34Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+     "publishedAt": "2026-12-14T20:12:46Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
+     "url": "https://www.washingtonpost.com/world/2026/12/14/raoni-metuktire-indigenous-leader-who-campaigned-save-amazon-dies/",
+     "publishedAt": "2026-12-14T20:57:02Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-14T21:34:00Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+     "publishedAt": "2026-12-14T23:23:24Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-15T04:14:31Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+     "publishedAt": "2026-12-14T19:04:49Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+     "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
+     "publishedAt": "2026-12-14T18:37:30Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Tributes paid to Amazon rainforest defender Chief Raoni, who has died aged 94",
+     "url": "https://www.rfi.fr/en/international/20261215-world-mourns-amazon-defender-chief-raoni-ahead-of-village-burial",
+     "publishedAt": "2026-12-15T10:17:37Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "'A loss for all of Brazil': Brazilians mourn Amazon activist Chief Raoni",
+     "url": "https://www.euronews.com/2026/12/15/a-loss-for-all-of-brazil-brazilians-mourn-amazon-activist-chief-raoni",
+     "publishedAt": "2026-12-15T17:36:28Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Indigenous leader Chief Raoni’s body transported to Amazon village for traditional burial",
+     "url": "https://abcnews.com/International/wireStory/indigenous-leader-chief-raonis-body-transported-amazon-village-138945929",
+     "publishedAt": "2026-12-15T19:43:34Z"
+    }
+   ]
+  },
+  {
+   "id": "c56731cdcd2f",
+   "rank": 7,
+   "score": 4.872,
+   "category": "pravo",
+   "title": "Immigration Officer Charged with Second-Degree Murder in Alex Pretti's Killing",
+   "summary": "A Minnesota prosecutor charged Jesus Ochoa, a 44-year-old federal immigration officer, with second-degree murder in the death of Alex Pretti, an intensive care nurse. Pretti was killed during a chaotic immigration crackdown in Minneapolis. Ochoa is accused of firing eight times at Pretti, who was observing immigration agents.",
+   "whyItMatters": "The incident sparked daily protests in Minneapolis.",
+   "location": "United States",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-15T20:02:01Z",
+   "lastSeen": "2026-12-15T22:18:24Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+     "publishedAt": "2026-12-15T20:02:01Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+     "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+     "publishedAt": "2026-12-15T22:03:24Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+     "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+     "publishedAt": "2026-12-15T22:18:24Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+     "publishedAt": "2026-12-15T21:05:12Z"
+    }
+   ]
+  },
+  {
+   "id": "a5b76c7e1491",
+   "rank": 8,
+   "score": 4.76,
+   "category": "konflikt",
+   "title": "UN Rights Chief Questions Conduct of Haiti Anti-Gang Operation Killing Nearly 300",
+   "summary": "The UN has reported that nearly 300 people were killed and 150 injured during a security operation against gangs in Carrefour, Haiti, between December 2 and 10. The operation involved Haitian police and Salvadoran soldiers. The UN rights chief stated the actual death toll was likely higher.",
+   "whyItMatters": "The UN human rights chief called for an investigation into the tactics used in the operation.",
+   "location": "Haiti",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-15T13:59:12Z",
+   "lastSeen": "2026-12-15T19:43:25Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+     "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+     "publishedAt": "2026-12-15T13:59:12Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+     "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+     "publishedAt": "2026-12-15T16:54:51Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "UN decries Haiti raids that killed nearly 300 people",
+     "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-15T17:32:27Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
+     "url": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099",
+     "publishedAt": "2026-12-15T19:43:25Z"
+    }
+   ]
+  },
+  {
+   "id": "87e0a01ea0c5",
+   "rank": 9,
+   "score": 4.574,
+   "category": "politika",
+   "title": "Nvidia Halts Shipments of AI Chips to China Amid US Scrutiny",
+   "summary": "Nvidia has stopped shipments of at least four artificial intelligence chip models to Chinese clients due to increased scrutiny over export control compliance. This action comes as a Chinese executive resigned following a chip-smuggling scandal involving Megaspeed, which reportedly led to the temporary resignation of Nvidia CEO Jensen Huang.",
+   "whyItMatters": "The situation highlights ongoing efforts by Washington to restrict the flow of advanced AI chips to China.",
+   "location": "China",
+   "sourceCount": 4,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-15T10:43:00Z",
+   "lastSeen": "2026-12-15T16:17:34Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Can the US stop Nvidia's AI chips reaching China?",
+     "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-15T10:43:00Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+     "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+     "publishedAt": "2026-12-15T11:00:09Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+     "publishedAt": "2026-12-15T11:11:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Chinese executive resigns from Lettall days after U.S. Nvidia-chip indictment",
+     "url": "https://www.thehindu.com/news/international/chinese-executive-resigns-from-lettall-days-after-us-nvidia-chip-indictment/article71819017.ece",
+     "publishedAt": "2026-12-15T16:17:34Z"
+    }
+   ]
+  },
+  {
+   "id": "4884ae4445ed",
+   "rank": 10,
+   "score": 4.448,
+   "category": "politika",
+   "title": "North Korea Plans Nuclear Posture Revisions Amid Regional Tensions",
+   "summary": "North Korea announced plans to revise its nuclear defense strategy and take 'decisive' steps to strengthen its nuclear capability. The stated reasons for this shift include growing military cooperation between the US, South Korea, and Japan, and what North Korea describes as growing hostilities from the US and its allies.",
+   "whyItMatters": "North Korea has become a key ally of the Kremlin, sending troops to support Russia's invasion of Ukraine in exchange for economic benefits and military technology.",
+   "location": "North Korea",
+   "sourceCount": 6,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-14T22:25:48Z",
+   "lastSeen": "2026-12-15T10:56:03Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+     "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+     "publishedAt": "2026-12-15T00:30:51Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "North Korea’s Kim visits nuclear base, eyes weapons push",
+     "url": "https://www.thehindu.com/news/international/north-koreas-kim-visits-nuclear-base-eyes-weapons-push/article71815686.ece",
+     "publishedAt": "2026-12-14T22:25:48Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "North Korea to take 'decisive' steps toward bolstering nuclear forces at meeting",
+     "url": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631",
+     "publishedAt": "2026-12-15T06:50:19Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "North Korea to revise nuclear buildup plans, citing Japan as key target",
+     "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/",
+     "publishedAt": "2026-12-15T07:02:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "North Korea says US, South Korea, Japan threats prompt nuclear policy shift",
+     "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+     "publishedAt": "2026-12-15T10:36:43Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "North Korea vows to bolster nuclear forces",
+     "url": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
+     "publishedAt": "2026-12-15T10:56:03Z"
+    }
+   ]
+  }
+ ]
+}

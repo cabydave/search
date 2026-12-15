@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-14",
- "overview": "Mezi globální události tohoto dne patří politický vývoj v Izraeli a Rusku spolu s přírodními katastrofami a mezinárodními incidenty. Významné zprávy se také zabývají ekonomickými poruchami, včetně rozsáhlého výpadku služby Microsoft, který zasáhl indickou leteckou společnost, a pokračujícím násilím v Kolumbii.",
+ "date": "2026-12-16",
+ "overview": "Mezi globální události tohoto dne patří významná diplomatická aktivita kolem konfliktu na Ukrajině, včetně výměn vězňů a jednání G20. Další významné zprávy se týkají domácích politických vývojů v různých zemích, environmentálních otázek a mezinárodních bezpečnostních operací.",
  "events": {
-  "530ddc8d0630": {
-   "title": "Nová izraelská vláda schvaluje vyšetřování útoků z 7. října",
-   "summary": "Nová izraelská vláda schválila státní vyšetřovací komisi k útokům z 7. října 2023 vedeným Hamásem. Vyšetřování bude zkoumat selhání, která vedla k bezpečnostnímu prolomení, a bude zahrnovat posouzení jednání bývalého premiéra Benjamina Netanjahua.",
-   "whyItMatters": "Tento krok je vnímán jako snaha nové koalice distancovat se od vedení předchozí vlády Benjamina Netanjahua.",
-   "location": "Izrael"
+  "dd44b463467c": {
+   "title": "Rusko a Ukrajina si vymění každé 500 válečných zajatců",
+   "summary": "Rusko a Ukrajina v úterý vyměnily každé nejméně 500 válečných zajatců v rámci rozsáhlé výměny zajatců. Výměnu zprostředkovaly Spojené státy a Spojené arabské emiráty, přičemž první část se uskutečnila v Bělorusku.",
+   "whyItMatters": "Americký prezident Donald Trump uvedl, že každá ze stran tento týden vymění přibližně 1 702 vězňů.",
+   "location": "Bělorusko"
   },
-  "73fc43e59d39": {
-   "title": "Trump pořádá summit G20 na Floridě, schůzka s izraelským vůdcem je naplánována",
-   "summary": "Prezident Donald Trump přijal lídry G20 ve svém resortu na Floridě. Nový izraelský vůdce Gadi Eisenkot se má příští týden setkat s Trumpem a summit G20 rovněž zahrnuje diskuse o umělé inteligenci.",
-   "whyItMatters": "Summit zahrnuje diskuse o globálních otázkách a obsahuje setkání světových lídrů.",
-   "location": "Flórida"
-  },
-  "b64be6f2ea39": {
-   "title": "Rusko potvrzuje tři sváteční příměří na Ukrajině",
-   "summary": "Ruské ozbrojené síly v pondělí oznámily, že během vánočních a novoročních svátků budou na Ukrajině dodržovat tři příměří. Příměří nařízená ruským prezidentem Vladimirem Putinem budou platit během západního vánočního svátku od 24. do 26. prosince.",
-   "whyItMatters": null,
+  "ff95d22c5b5c": {
+   "title": "Evropští lídři se na summitu G20 postaví Putinovi kvůli válce na Ukrajině",
+   "summary": "Evropští lídři se na summitu G20 v Miami postavili ruskému prezidentovi Vladimiru Putinovi a vyzvali ho, aby ukončil válku na Ukrajině. Putin na summitu pronesl vzácný videoprojev, v němž uvedl, že Rusko je otevřené míru s Ukrajinou, zároveň však odmítl západní kritiku vojenských akcí Moskvy.",
+   "whyItMatters": "Tato událost zdůraznila, že ruský vůdce odmítá mezinárodní tlak ohledně konfliktu na Ukrajině.",
    "location": "Ukrajina"
   },
-  "db2bb7fb00dd": {
-   "title": "Putin oslovuje G20 prostřednictvím videolinku, popírá „invazi“ na Ukrajinu",
-   "summary": "Ruský prezident Vladimir Putin hovořil na summitu G20 prostřednictvím video spojení a uvedl, že válka na Ukrajině se týká „sebeurčení“ a že Rusko je připraveno spolupracovat s Ukrajinou, USA a Evropou. Během svého projevu Putin také kritizoval západní sankce proti Rusku. Britský premiér Andy Burnham slíbil, že na G20 „ozve se“ proti Rusku.",
-   "whyItMatters": "Prohlášení Putina a Spojeného království k konfliktu na Ukrajině zdůrazňují odlišné mezinárodní pohledy na válku.",
-   "location": "Ukrajina"
+  "7e7416beac9b": {
+   "title": "Prozatímní prezident Venezuely omilostnil více než 1 000 lidí",
+   "summary": "Prozatímní prezidentka Venezuely Delcy Rodríguezová v pondělí oznámila prezidentskou milost a označila ji za největší v historii země. Dekret vedl k propuštění více než 1 000 lidí, včetně stovek osob ve vazbě. Některé zprávy naznačují, že asi 300 z milostně požehnaných bylo ve vězení, zatímco advokační skupiny informovaly o propuštění více než 141 politických vězňů.",
+   "whyItMatters": "Tento krok přichází v době, kdy Washington tlačí na Caracas, aby propustil politické vězně po svržení Nicoláse Madura.",
+   "location": "Venezuela"
   },
-  "930bebc2da42": {
-   "title": "Zemětřesení si v severozápadní Číně vyžádalo nejméně 61 obětí",
-   "summary": "Silné zemětřesení zasáhlo provincii Gansu na severozápadě Číny, při němž zahynulo nejméně 61 až 62 lidí a bylo zraněno 120 až 129 lidí. Záchranné týmy působily ve sněhových podmínkách a pod bodem mrazu při pátrání po přeživších mezi zřícenými budovami.",
+  "eb7f1be53bbb": {
+   "title": "Krajně pravicový premiér v Sasku-Anhaltsku plánuje úřad pro „remigraci",
+   "summary": "Ulrich Siegmund, nový krajně pravicový státní premiér Sasko-Anhaltska, oznámil plány na zřízení úřadu pro „remigraci“. Cílem tohoto úřadu je urychlit deportaci migrantů, kteří nemají právo zůstat. Siegmund také uvedl plány na zavedení „povinné pracovní podmínky“ pro žadatele o azyl.",
+   "whyItMatters": "Toto oznámení znamená poprvé, co v Německu od nacistické éry zastává úřad premiér z krajní pravice.",
+   "location": "Německo"
+  },
+  "0204dd98b73e": {
+   "title": "Desítky uvězněny po smrtelném výbuchu v indické uhelné šachtě",
+   "summary": "Výbuch v uhelném dole ve východní Indii zanechal nejméně 50 horníků uvězněných pod zemí. Záchranné operace komplikují nebezpečně vysoké koncentrace toxických plynů, včetně oxidu uhelnatého.",
    "whyItMatters": null,
+   "location": "Indie"
+  },
+  "bba16607f4cf": {
+   "title": "Vůdce domorodých obyvatel Raoni Metuktire zemřel ve věku 94 let",
+   "summary": "Raoni Metuktire, vůdce domorodého obyvatelstva z Brazílie, zemřel. Získal mezinárodní uznání za desítky let aktivismu v boji proti ničení životního prostředí a na ochranu území domorodých obyvatel.",
+   "whyItMatters": "Pomohl upoutat mezinárodní pozornost na obranu amazonského deštného pralesa.",
+   "location": "Brazílie"
+  },
+  "c56731cdcd2f": {
+   "title": "Imigrační úředník obviněn z vraždy druhého stupně v případu zabití Alexe Prettiho",
+   "summary": "Minnesotský státní zástupce obvinil Jesuse Ochou, 44letého federálního imigračního úředníka, ze vraždy druhého stupně v souvislosti se smrtí Alexe Prettiho, sestry na jednotce intenzivní péče. Pretti byl zabit během chaotické imigrační razie v Minneapolisu. Ochoa je obviněn, že na Prettiho osmkrát vystřelil, přičemž Pretti pozoroval imigrační agenty.",
+   "whyItMatters": "Incident vyvolal každodenní protesty v Minneapolis.",
+   "location": "Spojené státy"
+  },
+  "a5b76c7e1491": {
+   "title": "Šéf lidskoprávní agentury OSN zpochybňuje průběh haitské operace proti gangům, při níž zahynulo téměř 300 lidí",
+   "summary": "OSN uvedla, že během bezpečnostní operace proti gangům v Carrefouru na Haiti ve dnech 2. až 10. prosince bylo zabito téměř 300 lidí a 150 jich bylo zraněno. Operace zahrnovala haitskou policii a salvadorské vojáky. Šéf lidskoprávního úřadu OSN prohlásil, že skutečný počet obětí byl pravděpodobně vyšší.",
+   "whyItMatters": "Šéf lidskoprávního úřadu OSN vyzval k vyšetření taktik použitých při operaci.",
+   "location": "Haití"
+  },
+  "87e0a01ea0c5": {
+   "title": "Nvidia pozastavuje dodávky čipů pro umělou inteligenci do Číny v době amerického dohledu",
+   "summary": "Nvidia přestala dodávat nejméně čtyři modely čipů pro umělou inteligenci čínským klientům kvůli zvýšené kontrole dodržování pravidel vývozní kontroly. Tento krok přichází v době, kdy jeden čínský vedoucí pracovník rezignoval po skandálu s pašováním čipů spojeném s Megaspeed, který údajně vedl k dočasné rezignaci generálního ředitele Nvidie Jensena Huanga.",
+   "whyItMatters": "Situace zdůrazňuje pokračující snahy Washingtonu o omezení toku pokročilých čipů pro umělou inteligenci do Číny.",
    "location": "Čína"
   },
-  "67df714debd7": {
-   "title": "Papež Lev XIV. oznamuje prvních sedm nových kardinálů",
-   "summary": "Papež Lev XIV. v neděli oznámil jmenování sedmi nových kardinálů. Mezi jmenovanými je Ronald Aldon Hicks, arcibiskup newyorský, a arcibiskup pařížský. Skupina zahrnuje dva arcibiskupy z Afriky.",
-   "whyItMatters": "Jmenování nových kardinálů je součástí procesu pro církevní hodnostáře, kteří nakonec zvolí jeho nástupce.",
-   "location": "Vatikán"
-  },
-  "a3c4a157c27d": {
-   "title": "Guerillový násilí si v Kolumbii vyžádalo nejméně 19 obětí",
-   "summary": "V Kolumbii bylo při výbuchu násilí zabito nejméně 19 lidí. Útoky se odehrály, když partyzánské skupiny reagovaly odvetou na snahy prezidenta Abelarda de la Esprielly potlačit různé skupiny.",
-   "whyItMatters": "Násilí souvisí s pokusem prezidenta de la Esprielly prosadit politiky své pravicové vlády.",
-   "location": "Kolumbie"
-  },
-  "e9a427891a18": {
-   "title": "EU uvaluje sankce na Írán kvůli kybernetickým útokům na francouzské supermarkety",
-   "summary": "Evropská unie uvalila sankce na kybernetickou jednotku řízenou Íránskými revolučními gardami a na tři velitele. Sankce následovaly po kybernetických útocích, které v říjnu zasáhly komerční chladničky a mrazničky po celé Francii. EU uvedla, že tato jednotka prováděla rozsáhlé kampaně proti průmyslovým řídicím systémům za účelem sabotáže.",
-   "whyItMatters": "EU označila útoky za zlomyslné činy namířené proti Francii a dalším zemím.",
-   "location": "Francie"
-  },
-  "d5971b4e1d6f": {
-   "title": "Výpadek Microsoftu způsobuje stovky zrušení letů u IndiGo",
-   "summary": "Největší indická letecká společnost IndiGo zrušila více než 200 letů kvůli celosvětovému výpadku služby Microsoft, který ovlivnil její provoz. IndiGo uvedla, že její systémy byly obnoveny a provoz se vrací do normálu. Microsoft uvedl, že nenašel indicie, že by výpadek způsobil bezpečnostní incident v oblasti kybernetické bezpečnosti.",
-   "whyItMatters": null,
-   "location": "Indie"
-  },
-  "d7a23d082718": {
-   "title": "Desítky lidí se obávají, že uvízli po výbuchu v uhelném dole ve Západním Bengálsku",
-   "summary": "Obává se se, že více než 50 pracovníků je uvězněno pod zemí po výbuchu v uhelném dole v Západním Bengálsku v Indii. Úředníci uvedli, že hladiny oxidu uhelnatého zabránily záchranářům v dosažení pracovníků. Státní ministr zmínil, že 57 lidí je stále uvnitř.",
-   "whyItMatters": null,
-   "location": "Indie"
+  "4884ae4445ed": {
+   "title": "Severní Korea plánuje revize jaderného postoje v době regionálních napětí",
+   "summary": "Severní Korea oznámila plány na revizi své strategie jaderné obrany a na podniknutí „rozhodných“ kroků ke posílení svých jaderných schopností. Mezi uvedené důvody tohoto posunu patří rostoucí vojenská spolupráce mezi USA, Jižní Koreou a Japonskem a to, co Severní Korea označuje za rostoucí nepřátelství ze strany USA a jejich spojenců.",
+   "whyItMatters": "Severní Korea se stala klíčovým spojencem Kremlu, posílá vojáky na podporu ruské invaze na Ukrajinu výměnou za ekonomické výhody a vojenskou technologii.",
+   "location": "Severní Korea"
   }
  }
 }

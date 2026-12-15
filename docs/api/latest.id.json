@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-14",
- "overview": "Peristiwa global hari ini mencakup perkembangan politik di Israel dan Rusia, bersama dengan bencana alam dan insiden internasional. Berita penting juga mencakup gangguan ekonomi, termasuk gangguan layanan besar Microsoft yang berdampak pada maskapai penerbangan India, serta kekerasan yang terus berlangsung di Kolombia.",
+ "date": "2026-12-16",
+ "overview": "Peristiwa global hari ini mencakup aktivitas diplomatik penting terkait konflik Ukraina, termasuk pertukaran tawanan dan pembahasan G20. Berita utama lainnya meliputi perkembangan politik domestik di berbagai negara, isu lingkungan, serta operasi keamanan internasional.",
  "events": {
-  "530ddc8d0630": {
-   "title": "Pemerintah Baru Israel Menyetujui Penyelidikan atas Serangan 7 Oktober",
-   "summary": "Pemerintah baru Israel telah menyetujui komisi penyelidikan negara terhadap serangan yang dipimpin Hamas pada 7 Oktober 2023. Penyelidikan tersebut akan mengkaji kegagalan-kegagalan yang menyebabkan pelanggaran keamanan dan akan mencakup pemeriksaan tindakan mantan Perdana Menteri Benjamin Netanyahu.",
-   "whyItMatters": "Langkah ini dipandang sebagai upaya koalisi baru untuk menjauhkan diri dari kepemimpinan pemerintahan sebelumnya yang dipimpin Benjamin Netanyahu.",
-   "location": "Israel"
+  "dd44b463467c": {
+   "title": "Rusia dan Ukraina Bertukar 500 Tawanan Perang Masing-Masing",
+   "summary": "Rusia dan Ukraina saling menukar setidaknya 500 tawanan perang masing-masing pada hari Selasa sebagai bagian dari pertukaran tawanan besar-besaran. Pertukaran tersebut dimediasi oleh Amerika Serikat dan Uni Emirat Arab, dengan tahap pertama berlangsung di Belarus.",
+   "whyItMatters": "Presiden AS Donald Trump menyatakan bahwa sekitar 1.702 narapidana akan ditukar oleh masing-masing pihak minggu ini.",
+   "location": "Belarus"
   },
-  "73fc43e59d39": {
-   "title": "Trump Menyelenggarakan KTT G20 di Florida, Pertemuan dengan Pemimpin Israel Telah Dijadwalkan",
-   "summary": "Presiden Donald Trump menjamu para pemimpin G20 di resornya di Florida. Pemimpin Israel yang baru, Gadi Eisenkot, dijadwalkan bertemu Trump minggu depan, dan KTT G20 juga mencakup pembahasan tentang kecerdasan buatan.",
-   "whyItMatters": "Pertemuan puncak mencakup pembahasan mengenai isu-isu global dan termasuk pertemuan antara para pemimpin dunia.",
-   "location": "Florida"
-  },
-  "b64be6f2ea39": {
-   "title": "Rusia Konfirmasi Tiga Gencatan Senjata Saat Libur di Ukraina",
-   "summary": "Angkatan bersenjata Rusia mengumumkan pada hari Senin bahwa mereka akan menerapkan tiga gencatan senjata di Ukraina selama liburan Natal dan Tahun Baru. Gencatan senjata yang diperintahkan oleh Presiden Rusia Vladimir Putin akan berlaku selama liburan Natal di wilayah Barat, dari 24 Desember hingga 26 Desember.",
-   "whyItMatters": null,
+  "ff95d22c5b5c": {
+   "title": "Pemimpin Eropa Menghadapi Putin Soal Perang Ukraina di KTT G20",
+   "summary": "Para pemimpin Eropa menghadapi Presiden Rusia Vladimir Putin dalam KTT G20 di Miami, mendesaknya untuk mengakhiri perang di Ukraina. Putin menyampaikan pidato video yang jarang terjadi dalam KTT tersebut, menyatakan bahwa Rusia terbuka terhadap perdamaian dengan Ukraina, sekaligus menolak kritik Barat terhadap tindakan militer Moskow.",
+   "whyItMatters": "Acara tersebut menyoroti penentangan pemimpin Rusia terhadap tekanan internasional terkait konflik di Ukraina.",
    "location": "Ukraina"
   },
-  "db2bb7fb00dd": {
-   "title": "Putin berbicara kepada G20 melalui tautan video, membantah 'invasi' Ukraina",
-   "summary": "Presiden Rusia Vladimir Putin berbicara dalam KTT G20 melalui tautan video, menyatakan bahwa perang di Ukraina berkaitan dengan \"penentuan nasib sendiri\" dan bahwa Rusia siap bekerja sama dengan Ukraina, AS, serta Eropa. Dalam pidatonya, Putin juga mengkritik sanksi Barat terhadap Rusia. Perdana Menteri Inggris Andy Burnham berjanji akan \"mengecam\" Rusia di G20.",
-   "whyItMatters": "Pernyataan dari Putin dan Inggris mengenai konflik di Ukraina menyoroti perbedaan perspektif internasional terhadap perang tersebut.",
-   "location": "Ukraina"
+  "7e7416beac9b": {
+   "title": "Presiden Sementara Venezuela Mengampuni Lebih dari 1.000 Orang",
+   "summary": "Presiden sementara Venezuela, Delcy Rodríguez, mengumumkan grasi presiden pada hari Senin, menyebutnya sebagai grasi terbesar dalam sejarah negara tersebut. Dekrit itu menyebabkan pembebasan lebih dari 1.000 orang, termasuk ratusan orang yang berada dalam tahanan. Beberapa laporan menunjukkan bahwa sekitar 300 dari mereka yang digratiskan berada di penjara, sementara kelompok advokasi melaporkan pembebasan lebih dari 141 tahanan politik.",
+   "whyItMatters": "Langkah ini muncul saat Washington mendesak Caracas untuk membebaskan tahanan politik setelah penggulingan Nicolas Maduro.",
+   "location": "Venezuela"
   },
-  "930bebc2da42": {
-   "title": "Gempa Bumi Menewaskan Setidaknya 61 Orang di Tiongkok Barat Laut",
-   "summary": "Gempa bumi kuat melanda Provinsi Gansu di barat laut Tiongkok, menewaskan setidaknya 61 hingga 62 orang dan melukai antara 120 hingga 129 orang. Tim penyelamat telah beroperasi dalam kondisi bersalju dan suhu di bawah nol saat mencari korban selamat di antara bangunan-bangunan yang runtuh.",
+  "eb7f1be53bbb": {
+   "title": "Perdana Menteri sayap kanan ekstrem di Sachsen-Anhalt merencanakan kantor \"remigrasi",
+   "summary": "Ulrich Siegmund, perdana menteri negara bagian Saxony-Anhalt yang baru dari sayap kanan ekstrem, mengumumkan rencana untuk mendirikan kantor \"remigrasi\". Kantor ini bertujuan mempercepat deportasi migran yang tidak berhak tinggal. Siegmund juga menyatakan rencana untuk memberlakukan \"persyaratan kerja wajib\" bagi pencari suaka.",
+   "whyItMatters": "Pengumuman ini menandai pertama kalinya seorang perdana menteri sayap kanan ekstrem menjabat di Jerman sejak era Nazi.",
+   "location": "Jerman"
+  },
+  "0204dd98b73e": {
+   "title": "Puluhan Orang Terperangkap Setelah Ledakan Mematikan di Tambang Batu Bara India",
+   "summary": "Ledakan di tambang batu bara di India timur telah membuat setidaknya 50 penambang terperangkap di bawah tanah. Upaya penyelamatan menjadi rumit akibat kadar gas beracun yang sangat tinggi dan berbahaya, termasuk karbon monoksida.",
    "whyItMatters": null,
+   "location": "India"
+  },
+  "bba16607f4cf": {
+   "title": "Pemimpin Pribumi Raoni Metuktire Meninggal Dunia di Usia 94 Tahun",
+   "summary": "Raoni Metuktire, seorang pemimpin masyarakat adat dari Brasil, telah meninggal dunia. Ia mendapat pengakuan internasional atas puluhan tahun aktivismenya dalam memerangi kerusakan lingkungan dan melindungi tanah masyarakat adat.",
+   "whyItMatters": "Dia membantu menarik perhatian internasional terhadap upaya perlindungan hutan hujan Amazon.",
+   "location": "Brasil"
+  },
+  "c56731cdcd2f": {
+   "title": "Petugas Imigrasi Didakwa atas Pembunuhan Derajat Dua dalam Pembunuhan Alex Pretti",
+   "summary": "Seorang jaksa Minnesota menuduh Jesus Ochoa, seorang petugas imigrasi federal berusia 44 tahun, atas pembunuhan tingkat dua terkait kematian Alex Pretti, seorang perawat unit perawatan intensif. Pretti tewas saat razia imigrasi yang kacau di Minneapolis. Ochoa dituduh menembak Pretti delapan kali, saat Pretti sedang mengamati petugas imigrasi.",
+   "whyItMatters": "Insiden tersebut memicu protes harian di Minneapolis.",
+   "location": "Amerika Serikat"
+  },
+  "a5b76c7e1491": {
+   "title": "Kepala Hak Asasi Manusia PBB Mempertanyakan Pelaksanaan Operasi Anti-Geng Haiti yang Menewaskan Hampir 300 Orang",
+   "summary": "PBB melaporkan bahwa hampir 300 orang tewas dan 150 orang terluka selama operasi keamanan terhadap geng di Carrefour, Haiti, antara 2 dan 10 Desember. Operasi tersebut melibatkan polisi Haiti dan tentara El Salvador. Kepala hak asasi manusia PBB menyatakan bahwa jumlah korban tewas yang sebenarnya kemungkinan lebih tinggi.",
+   "whyItMatters": "Kepala Hak Asasi Manusia PBB menyerukan penyelidikan terhadap taktik yang digunakan dalam operasi tersebut.",
+   "location": "Haiti"
+  },
+  "87e0a01ea0c5": {
+   "title": "Nvidia Menghentikan Pengiriman Chip AI ke Tiongkok di Tengah Pemeriksaan AS",
+   "summary": "Nvidia telah menghentikan pengiriman setidaknya empat model chip kecerdasan buatan kepada klien Tiongkok akibat meningkatnya pengawasan terhadap kepatuhan kontrol ekspor. Langkah ini muncul setelah seorang eksekutif Tiongkok mengundurkan diri menyusul skandal penyelundupan chip yang melibatkan Megaspeed, yang dilaporkan menyebabkan CEO Nvidia Jensen Huang mengundurkan diri sementara.",
+   "whyItMatters": "Situasi ini menyoroti upaya berkelanjutan Washington untuk membatasi aliran chip AI canggih ke Tiongkok.",
    "location": "Tiongkok"
   },
-  "67df714debd7": {
-   "title": "Paus Leo XIV Mengumumkan Tujuh Kardinal Baru Pertama",
-   "summary": "Paus Leo XIV mengumumkan penunjukan tujuh kardinal baru pada hari Minggu. Di antara yang ditunjuk adalah Ronald Aldon Hicks, Uskup Agung New York, dan Uskup Agung Paris. Kelompok tersebut mencakup dua Uskup Agung dari Afrika.",
-   "whyItMatters": "Pengangkatan kardinal baru merupakan bagian dari proses bagi para rohaniwan yang pada akhirnya akan memilih penerusnya.",
-   "location": "Vatikan"
-  },
-  "a3c4a157c27d": {
-   "title": "Kekerasan Gerilya Berujung pada Setidaknya 19 Kematian di Kolombia",
-   "summary": "Setidaknya 19 orang tewas di Kolombia dalam ledakan kekerasan. Serangan-serangan tersebut terjadi ketika kelompok gerilya membalas upaya Presiden Abelardo de la Espriella untuk menindak berbagai kelompok.",
-   "whyItMatters": "Kekerasan tersebut terkait dengan upaya Presiden de la Espriella untuk menegakkan kebijakan pemerintah sayap kanannya.",
-   "location": "Kolombia"
-  },
-  "e9a427891a18": {
-   "title": "Uni Eropa Mengenakan Sanksi terhadap Iran atas Serangan Siber terhadap Supermarket Prancis",
-   "summary": "Uni Eropa menjatuhkan sanksi terhadap sebuah unit siber yang dikelola oleh Garda Revolusi Iran dan tiga komandan. Sanksi tersebut menyusul serangan siber yang menargetkan kulkas dan freezer komersial di seluruh Prancis pada Oktober. Uni Eropa menyatakan bahwa unit tersebut melakukan kampanye berskala besar terhadap sistem kendali industri untuk tujuan sabotase.",
-   "whyItMatters": "UE menyebut serangan-serangan tersebut sebagai tindakan jahat terhadap Prancis dan negara-negara lain.",
-   "location": "Prancis"
-  },
-  "d5971b4e1d6f": {
-   "title": "Pemadaman Microsoft Menyebabkan Ratusan Penerbangan IndiGo Dibatalkan",
-   "summary": "Maskapai terbesar India, IndiGo, membatalkan lebih dari 200 penerbangan akibat gangguan layanan global Microsoft yang memengaruhi operasinya. IndiGo menyatakan sistemnya telah pulih dan operasinya kembali normal. Microsoft menyatakan belum menemukan indikasi bahwa gangguan tersebut disebabkan oleh pelanggaran keamanan siber.",
-   "whyItMatters": null,
-   "location": "India"
-  },
-  "d7a23d082718": {
-   "title": "Puluhan Orang Ditakutkan Terperangkap Setelah Ledakan di Tambang Batu Bara Benggala Barat",
-   "summary": "Lebih dari 50 pekerja dikhawatirkan terperangkap di bawah tanah setelah terjadi ledakan di tambang batu bara di Benggala Barat, India. Pejabat menyatakan bahwa kadar karbon monoksida telah menghalangi tim penyelamat untuk mencapai para pekerja. Seorang menteri negara bagian menyebutkan bahwa 57 orang masih berada di dalam.",
-   "whyItMatters": null,
-   "location": "India"
+  "4884ae4445ed": {
+   "title": "Korea Utara Merencanakan Revisi Postur Nuklir di Tengah Ketegangan Regional",
+   "summary": "Korea Utara mengumumkan rencana untuk merevisi strategi pertahanan nuklirnya dan mengambil langkah-langkah 'tegas' untuk memperkuat kemampuan nuklirnya. Alasan yang disebutkan untuk perubahan ini meliputi meningkatnya kerja sama militer antara AS, Korea Selatan, dan Jepang, serta apa yang digambarkan Korea Utara sebagai meningkatnya permusuhan dari AS dan sekutunya.",
+   "whyItMatters": "Korea Utara telah menjadi sekutu utama Kremlin, mengirim pasukan untuk mendukung invasi Rusia ke Ukraina sebagai imbalan atas manfaat ekonomi dan teknologi militer.",
+   "location": "Korea Utara"
   }
  }
 }
