@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-17",
+ "overview": "Mezi dnešní globální události patří vojenské incidenty v Sýrii a významné výměny vězňů mezi Ruskem a Ukrajinou. Další významné zprávy se týkají politického vývoje na Filipínách a v Izraeli spolu s obavami o zdraví v Keni a otázkami mezinárodní bezpečnosti v Kanadě.",
+ "events": {
+  "96cc86a760df": {
+   "title": "Izraelský úder zabil čtyři mírové síly OSN v jižní Sýrii",
+   "summary": "Izraelská armáda údajně zasáhla dělostřelectvem stanoviště OSN na jihu Sýrie, což mělo za následek smrt čtyř nepálských mírových příslušníků a zranění dalších deseti pracovníků OSN. Izraelská armáda uvedla, že úder byl neúmyslný, zatímco syrská vláda incident odsoudila jako „očividný útok“ na zařízení OSN.",
+   "whyItMatters": "Incident přiměl nového izraelského premiéra nařídit vyšetřování a vedl k tomu, že Nepál požadoval prověření útoku.",
+   "location": "Sýrie"
+  },
+  "b6a28680fcd6": {
+   "title": "V Bělorusku proběhne největší výměna vězňů mezi Ukrajinou a Ruskem",
+   "summary": "Mezi Ruskem a Ukrajinou bylo v Bělorusku v období od úterý do středy vyměněno více než 2 000 válečných zajatců. Očekává se, že tato operace zajistí propuštění 3 404 vojáků z obou stran. Účast na výměně měli američtí vyslanci Kushner a Witkoff.",
+   "whyItMatters": "Američtí vyslanci se snaží předvést výsledky v mírových jednáních poté, co je kritizováni za to, že byli vůči Rusku příliš mírní.",
+   "location": "Bělorusko"
+  },
+  "df86d26f48ec": {
+   "title": "Filipínský senát hlasuje o impeachmentu viceprezidentky Sary Duterteové",
+   "summary": "Filipínský senát hlasuje o impeachmentu viceprezidentky Sary Duterteové na základě obvinění ze shromažďování nevysvětlitelného majetku. Očekává se, že hlasování rozhodne, zda bude zproštěna viny, nebo odsouzena, což by mohlo vést k jejímu odvolání z úřadu.",
+   "whyItMatters": "Odsouzení by ji odvolalo z úřadu a vyloučilo by ji z kandidování do budoucích veřejných funkcí.",
+   "location": "Filipíny"
+  },
+  "742acd2242d7": {
+   "title": "Trump vetuje návrh zákona požadující zveřejnění dokumentů o Jeffreym Epsteinovi",
+   "summary": "Prezident Donald Trump vetoval zákon o transparentnosti Epsteinových spisů II, který se snažil nařídit zveřejnění dalších dokumentů souvisejících s Jeffreyem Epsteinem. Sněmovna reprezentantů schválila tento návrh zákona před vetem drtivou většinou hlasů. Trump uvedl, že tato legislativa je „zjevně protiústavní“.",
+   "whyItMatters": "Návrh zákona by obětem Epsteina umožnil právo získat úplné záznamy o sobě samých, včetně zpráv FBI.",
+   "location": "Spojené státy"
+  },
+  "51d420bd69d6": {
+   "title": "Premiér Izraele odsuzuje rasistické útoky na Araby během protivládních protestů",
+   "summary": "Premiér Gadi Eisenkot odsoudil útoky na Araby během protivládních protestů v Jeruzalémě s tím, že demonstranti překročili „červenou linii“, když zaútočili na kolemjdoucí a řidiče. Eisenkot svalil vinu za násilí na „jedovaté podněcování“ a slíbil tvrdý zásah proti rasistickému násilí vůči arabským občanům.",
+   "whyItMatters": "Protesty probíhaly v době, kdy vláda Eisenkota potřebovala hlasy arabské menšiny.",
+   "location": "Izrael"
+  },
+  "55de7e2bd680": {
+   "title": "Zelenskyj obviňuje Trumpa, že se staví na stranu Ruska namísto mírové dohody",
+   "summary": "Prezident Volodymyr Zelenskyj uvedl, že komentáře Donalda Trumpa na summitu G20 v Miami naznačovaly, že Trump podporuje Rusko. Trump uvedl, že jeho",
+   "whyItMatters": "Komentáře se vztahují k probíhajícímu konfliktu mezi Ruskem a Ukrajinou.",
+   "location": "Ukrajina"
+  },
+  "e2514d4d7a7d": {
+   "title": "Pět mrtvých, 23 hospitalizovaných poté, co v Keni snědli maso hrocha nakaženého antraxem",
+   "summary": "V Keni zemřelo pět lidí a 23 bylo hospitalizováno poté, co konzumovali maso hrocha nalezeného mrtvého na břehu řeky. Úředníci uvedli, že zvíře bylo infikováno bakteriemi antraxu. Úřady vyzývají lidi, aby se vyhýbali porážení hospodářských zvířat doma, a oznámily karanténní opatření.",
+   "whyItMatters": null,
+   "location": "Keňa"
+  },
+  "955893cdb2b0": {
+   "title": "Generální ředitel Nvidia Jensen Huang přiznal Kongresu další vztahy s cizinci",
+   "summary": "Generální ředitel Nvidie Jensen Huang přiznal, že měl sexuální vztahy s více cizinci, než bylo dříve zveřejněno, během utajovaného slyšení amerického Kongresu. Zdroje naznačují, že uvedl vztahy s nejméně dvěma dalšími ženami, jednou ze Slovinska a nejméně jednou z Tchaj-wanu.",
+   "whyItMatters": "Tyto zveřejnění pravděpodobně zesílí dohled nad tím, zda je Huang vhodný vést Nvidia.",
+   "location": "Spojené státy"
+  },
+  "bf86ee860130": {
+   "title": "Kanadský šéf zpravodajství spojuje Írán s útoky na synagogy a americký konzulát v Torontu",
+   "summary": "Dan Rogers, ředitel Kanadské služby bezpečnostní zpravodajské činnosti, uvedl, že síť žoldnéřů zaměřená na synagogy a americký konzulát v Torontu je pravděpodobně spojena s íránskou vládou. Útoky následovaly po sérii střelb z aut zaměřených na židovské podniky a synagogy v Torontu.",
+   "whyItMatters": "Rogers také podrobně popsal další hrozby, jimž Kanada čelí, včetně zahraničního vměšování Číny a Ruska.",
+   "location": "Kanada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Bývalý příslušník americké námořní pěchoty vydán z Austrálie, aby čelil obviněním z pilotního výcviku pro Čínu",
+   "summary": "Bývalý pilot amerických námořních pěchotních sil Daniel Duggan byl vydán z Austrálie do Spojených států. Duggan je obviněn z nezákonného výcviku čínských vojenských pilotů během práce ve jihoafrické letecké škole.",
+   "whyItMatters": null,
+   "location": "Austrálie/Spojené státy"
+  }
+ }
+}

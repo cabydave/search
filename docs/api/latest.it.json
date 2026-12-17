@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-16",
- "overview": "Gli eventi globali di oggi includono una significativa attività diplomatica legata al conflitto in Ucraina, con scambi di prigionieri e discussioni del G20. Altre notizie importanti riguardano sviluppi politici interni in varie nazioni, questioni ambientali e operazioni di sicurezza internazionale.",
+ "date": "2026-12-17",
+ "overview": "Gli eventi globali di oggi includono incidenti militari in Siria e significativi scambi di prigionieri tra Russia e Ucraina. Altre notizie importanti riguardano sviluppi politici nelle Filippine e in Israele, insieme a allarmi sanitari in Kenya e preoccupazioni per la sicurezza internazionale in Canada.",
  "events": {
-  "dd44b463467c": {
-   "title": "Russia e Ucraina si scambiano 500 prigionieri di guerra ciascuna",
-   "summary": "Martedì Russia e Ucraina si sono scambiate almeno 500 prigionieri di guerra ciascuna nell'ambito di un importante scambio di prigionieri. Lo scambio è stato mediato dagli Stati Uniti e dagli Emirati Arabi Uniti, con la prima parte avvenuta in Bielorussia.",
-   "whyItMatters": "Il presidente degli Stati Uniti Donald Trump ha dichiarato che questa settimana ciascuna parte scambierebbe circa 1.702 prigionieri.",
+  "96cc86a760df": {
+   "title": "Attacco israeliano uccide quattro caschi blu delle Nazioni Unite nel sud della Siria",
+   "summary": "Secondo quanto riportato, l'esercito israeliano ha colpito con l'artiglieria un presidio delle Nazioni Unite nel sud della Siria, causando la morte di quattro caschi blu nepalesi e il ferimento di altri dieci membri del personale ONU. L'esercito israeliano ha affermato che il colpo è stato involontario, mentre il governo siriano ha condannato l'incidente come un \"attacco sfacciato\" contro una struttura delle Nazioni Unite.",
+   "whyItMatters": "L'incidente ha spinto il nuovo primo ministro israeliano ad ordinare un'indagine e ha indotto il Nepal a chiedere un'inchiesta sull'attacco.",
+   "location": "Siria"
+  },
+  "b6a28680fcd6": {
+   "title": "Si svolge in Bielorussia lo scambio di prigionieri tra Ucraina e Russia più numeroso",
+   "summary": "Oltre 2.000 prigionieri di guerra sono stati scambiati tra Russia e Ucraina in Bielorussia tra martedì e mercoledì. Si prevede che l'operazione assicuri la liberazione di 3.404 militari da entrambe le parti. Gli inviati statunitensi Kushner e Witkoff hanno partecipato allo scambio.",
+   "whyItMatters": "Gli inviati statunitensi cercano di ottenere risultati nei colloqui di pace, dopo le critiche per essere stati troppo concilianti con la Russia.",
    "location": "Bielorussia"
   },
-  "ff95d22c5b5c": {
-   "title": "I leader europei affrontano Putin sulla guerra in Ucraina al vertice del G20",
-   "summary": "I leader europei si sono confrontati con il presidente russo Vladimir Putin al vertice del G20 a Miami, esortandolo a porre fine alla guerra in Ucraina. Putin ha tenuto un raro discorso video al vertice, affermando che la Russia è aperta alla pace con l'Ucraina, respingendo al contempo le critiche occidentali alle azioni militari di Mosca.",
-   "whyItMatters": "L'evento ha messo in evidenza la sfida del leader russo alle pressioni internazionali riguardo al conflitto in Ucraina.",
-   "location": "Ucraina"
+  "df86d26f48ec": {
+   "title": "Il Senato delle Filippine vota sull'impeachment della vicepresidente Sara Duterte",
+   "summary": "Il Senato delle Filippine sta votando sull'impeachment della vicepresidente Sara Duterte con l'accusa di aver accumulato ricchezze non giustificate. Si prevede che il voto deciderà se sarà assolta o condannata, il che potrebbe portare alla sua rimozione dall'incarico.",
+   "whyItMatters": "Una condanna la rimuoverebbe dall'incarico e la renderebbe inidonea a candidarsi per futuri incarichi pubblici.",
+   "location": "Filippine"
   },
-  "7e7416beac9b": {
-   "title": "Il presidente ad interim del Venezuela grazia oltre 1.000 persone",
-   "summary": "La presidente ad interim del Venezuela, Delcy Rodríguez, ha annunciato lunedì un indulto presidenziale, definendolo il più ampio nella storia del Paese. Il decreto ha portato alla liberazione di oltre 1.000 persone, tra cui centinaia che si trovavano in custodia. Alcuni resoconti indicano che circa 300 dei perdonati erano in prigione, mentre gruppi di difesa dei diritti umani hanno segnalato la liberazione di oltre 141 prigionieri politici.",
-   "whyItMatters": "La mossa arriva mentre Washington esercita pressioni su Caracas affinché rilasci i prigionieri politici in seguito all'allontanamento di Nicolás Maduro.",
-   "location": "Venezuela"
-  },
-  "eb7f1be53bbb": {
-   "title": "Primo ministro di estrema destra in Sassonia-Anhalt programma un ufficio per la \"rimigrazione",
-   "summary": "Ulrich Siegmund, il nuovo primo ministro di estrema destra dello Stato della Sassonia-Anhalt, ha annunciato piani per istituire un ufficio per la \"remigrazione\". Questo ufficio mira ad accelerare la deportazione dei migranti che non hanno il diritto di rimanere. Siegmund ha inoltre dichiarato piani per introdurre un \"obbligo lavorativo\" per i richiedenti asilo.",
-   "whyItMatters": "L'annuncio segna la prima volta che un primo ministro di estrema destra ricopre una carica in Germania dall'epoca nazista.",
-   "location": "Germania"
-  },
-  "0204dd98b73e": {
-   "title": "Decine intrappolate dopo l'esplosione mortale in una miniera di carbone in India",
-   "summary": "Un'esplosione in una miniera di carbone nell'India orientale ha lasciato almeno 50 minatori intrappolati sottoterra. Gli sforzi di soccorso sono complicati da livelli pericolosamente elevati di gas tossici, tra cui il monossido di carbonio.",
-   "whyItMatters": null,
-   "location": "India"
-  },
-  "bba16607f4cf": {
-   "title": "Muore a 94 anni il leader indigeno Raoni Metuktire",
-   "summary": "Raoni Metuktire, un leader indigeno del Brasile, è morto. Ha ottenuto riconoscimenti internazionali per i suoi decenni di attivismo nella lotta contro la distruzione ambientale e nella difesa delle terre indigene.",
-   "whyItMatters": "Ha contribuito a portare la difesa della foresta pluviale amazzonica all'attenzione internazionale.",
-   "location": "Brasile"
-  },
-  "c56731cdcd2f": {
-   "title": "Funzionario dell'immigrazione accusato di omicidio di secondo grado per l'uccisione di Alex Pretti",
-   "summary": "Un procuratore del Minnesota ha accusato Jesus Ochoa, un funzionario federale dell'immigrazione di 44 anni, di omicidio di secondo grado per la morte di Alex Pretti, infermiere in terapia intensiva. Pretti è stato ucciso durante una repressiva operazione sull'immigrazione avvenuta in modo caotico a Minneapolis. Ochoa è accusato di aver sparato otto volte a Pretti, che stava osservando gli agenti dell'immigrazione.",
-   "whyItMatters": "L'incidente ha scatenato proteste quotidiane a Minneapolis.",
+  "742acd2242d7": {
+   "title": "Trump veto alla legge che richiede la pubblicazione dei documenti su Jeffrey Epstein",
+   "summary": "Il presidente Donald Trump ha opposto il veto al Disegno di legge sulla trasparenza dei documenti Epstein II, che mirava a imporre la divulgazione di ulteriori documenti relativi a Jeffrey Epstein. Il disegno di legge era stato approvato all'unanimità quasi assoluta dal Congresso prima del veto. Trump ha affermato che la normativa era \"palesemente incostituzionale\".",
+   "whyItMatters": "Il disegno di legge avrebbe concesso alle vittime di Epstein il diritto di ottenere tutti i documenti che li riguardano, compresi i rapporti dell'FBI.",
    "location": "Stati Uniti"
   },
-  "a5b76c7e1491": {
-   "title": "Il capo dei diritti umani dell'ONU mette in discussione l'operazione anti-gang ad Haiti che ha causato quasi 300 morti",
-   "summary": "Le Nazioni Unite hanno riferito che quasi 300 persone sono state uccise e 150 ferite durante un'operazione di sicurezza contro le bande a Carrefour, Haiti, tra il 2 e il 10 dicembre. All'operazione hanno partecipato la polizia haitiana e soldati salvadoregni. Il capo per i diritti umani delle Nazioni Unite ha dichiarato che il numero effettivo di morti era probabilmente superiore.",
-   "whyItMatters": "Il capo per i diritti umani dell'ONU ha chiesto un'indagine sulle tattiche utilizzate nell'operazione.",
-   "location": "Haiti"
+  "51d420bd69d6": {
+   "title": "Il Primo Ministro israeliano condanna gli attacchi razzisti contro gli arabi durante le proteste antigovernative",
+   "summary": "Il Primo Ministro Gadi Eisenkot ha condannato gli attacchi contro gli arabi durante le proteste antigovernative a Gerusalemme, affermando che i manifestanti hanno superato una \"linea rossa\" attaccando passanti e automobilisti. Eisenkot ha attribuito la violenza all'\"istigazione velenosa\" e si è impegnato a reprimere con fermezza la violenza razzista contro i cittadini arabi.",
+   "whyItMatters": "Le proteste si sono verificate mentre il governo di Eisenkot aveva bisogno dei voti della minoranza araba.",
+   "location": "Israele"
   },
-  "87e0a01ea0c5": {
-   "title": "Nvidia sospende le spedizioni di chip per l'IA in Cina nel contesto dell'attenzione degli Stati Uniti",
-   "summary": "Nvidia ha interrotto le spedizioni di almeno quattro modelli di chip per intelligenza artificiale a clienti cinesi a causa di un maggiore controllo sul rispetto delle norme sui controlli alle esportazioni. Questa misura arriva mentre un dirigente cinese si è dimesso in seguito a uno scandalo di contrabbando di chip che coinvolgeva Megaspeed, il quale avrebbe portato alla temporanea dimissione dell'amministratore delegato di Nvidia, Jensen Huang.",
-   "whyItMatters": "La situazione evidenzia gli sforzi in corso di Washington per limitare il flusso di chip per l'IA avanzata verso la Cina.",
-   "location": "Cina"
+  "55de7e2bd680": {
+   "title": "Zelensky accusa Trump di schierarsi dalla parte della Russia contro l'accordo di pace",
+   "summary": "Il presidente Volodymyr Zelensky ha affermato che i commenti di Donald Trump al vertice del G20 a Miami suggerivano che Trump sostenesse la Russia. Trump ha affermato che il suo",
+   "whyItMatters": "I commenti riguardano il conflitto in corso tra Russia e Ucraina.",
+   "location": "Ucraina"
   },
-  "4884ae4445ed": {
-   "title": "La Corea del Nord pianifica revisioni della propria postura nucleare tra tensioni regionali",
-   "summary": "La Corea del Nord ha annunciato piani per rivedere la propria strategia di difesa nucleare e intraprendere passi \"decisivi\" per rafforzare la propria capacità nucleare. Le ragioni addotte per questo cambiamento includono la crescente cooperazione militare tra Stati Uniti, Corea del Sud e Giappone, nonché quanto la Corea del Nord definisce crescenti ostilità da parte degli Stati Uniti e dei loro alleati.",
-   "whyItMatters": "La Corea del Nord è diventata un alleato chiave del Cremlino, inviando truppe per sostenere l'invasione dell'Ucraina da parte della Russia in cambio di benefici economici e tecnologia militare.",
-   "location": "Corea del Nord"
+  "e2514d4d7a7d": {
+   "title": "Cinque morti, 23 ricoverati dopo aver mangiato carne di ippopotamo infetta da antrace in Kenya",
+   "summary": "Cinque persone sono morte e 23 sono state ricoverate in ospedale in Kenya dopo aver consumato carne proveniente da un ippopotamo trovato morto sulla riva di un fiume. Le autorità hanno dichiarato che l'animale era infetto dal batterio dell'antrace. Le autorità esortano la popolazione a evitare di macellare il bestiame in casa e hanno annunciato misure di quarantena.",
+   "whyItMatters": null,
+   "location": "Kenia"
+  },
+  "955893cdb2b0": {
+   "title": "Il CEO di Nvidia, Jensen Huang, ha riconosciuto al Congresso ulteriori rapporti con cittadini stranieri",
+   "summary": "Il CEO di Nvidia, Jensen Huang, ha ammesso di aver avuto relazioni sessuali con più cittadini stranieri di quanto precedentemente rivelato durante un'udienza riservata del Congresso statunitense. Fonti indicano che abbia reso noto rapporti con almeno altre due donne, una dalla Slovenia e almeno una da Taiwan.",
+   "whyItMatters": "Le divulgazioni probabilmente intensificheranno l'esame della idoneità di Huang a guidare Nvidia.",
+   "location": "Stati Uniti"
+  },
+  "bf86ee860130": {
+   "title": "Il capo dei servizi segreti canadesi collega l'Iran agli attacchi a sinagoghe e al consolato statunitense a Toronto",
+   "summary": "Dan Rogers, direttore del Servizio canadese di intelligence per la sicurezza, ha dichiarato che una rete di mercenari armati che prende di mira sinagoghe e il consolato statunitense a Toronto è probabilmente collegata al governo iraniano. Gli attacchi sono avvenuti in seguito a una serie di sparatorie a distanza contro attività ebraiche e sinagoghe a Toronto.",
+   "whyItMatters": "Rogers ha inoltre illustrato altre minacce che incombono sul Canada, tra cui l'ingerenza straniera da parte della Cina e della Russia.",
+   "location": "Canada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Ex marine statunitense estradato dall'Australia per affrontare accuse di addestramento di piloti cinesi",
+   "summary": "L'ex pilota dei Marine statunitensi Daniel Duggan è stato estradato dall'Australia negli Stati Uniti. Duggan è accusato di aver addestrato illegalmente piloti militari cinesi mentre lavorava per una scuola di volo sudafricana.",
+   "whyItMatters": null,
+   "location": "Australia/Stati Uniti"
   }
  }
 }

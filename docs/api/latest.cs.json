@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-16",
- "overview": "Mezi globální události tohoto dne patří významná diplomatická aktivita kolem konfliktu na Ukrajině, včetně výměn vězňů a jednání G20. Další významné zprávy se týkají domácích politických vývojů v různých zemích, environmentálních otázek a mezinárodních bezpečnostních operací.",
+ "date": "2026-12-17",
+ "overview": "Mezi dnešní globální události patří vojenské incidenty v Sýrii a významné výměny vězňů mezi Ruskem a Ukrajinou. Další významné zprávy se týkají politického vývoje na Filipínách a v Izraeli spolu s obavami o zdraví v Keni a otázkami mezinárodní bezpečnosti v Kanadě.",
  "events": {
-  "dd44b463467c": {
-   "title": "Rusko a Ukrajina si vymění každé 500 válečných zajatců",
-   "summary": "Rusko a Ukrajina v úterý vyměnily každé nejméně 500 válečných zajatců v rámci rozsáhlé výměny zajatců. Výměnu zprostředkovaly Spojené státy a Spojené arabské emiráty, přičemž první část se uskutečnila v Bělorusku.",
-   "whyItMatters": "Americký prezident Donald Trump uvedl, že každá ze stran tento týden vymění přibližně 1 702 vězňů.",
+  "96cc86a760df": {
+   "title": "Izraelský úder zabil čtyři mírové síly OSN v jižní Sýrii",
+   "summary": "Izraelská armáda údajně zasáhla dělostřelectvem stanoviště OSN na jihu Sýrie, což mělo za následek smrt čtyř nepálských mírových příslušníků a zranění dalších deseti pracovníků OSN. Izraelská armáda uvedla, že úder byl neúmyslný, zatímco syrská vláda incident odsoudila jako „očividný útok“ na zařízení OSN.",
+   "whyItMatters": "Incident přiměl nového izraelského premiéra nařídit vyšetřování a vedl k tomu, že Nepál požadoval prověření útoku.",
+   "location": "Sýrie"
+  },
+  "b6a28680fcd6": {
+   "title": "V Bělorusku proběhne největší výměna vězňů mezi Ukrajinou a Ruskem",
+   "summary": "Mezi Ruskem a Ukrajinou bylo v Bělorusku v období od úterý do středy vyměněno více než 2 000 válečných zajatců. Očekává se, že tato operace zajistí propuštění 3 404 vojáků z obou stran. Účast na výměně měli američtí vyslanci Kushner a Witkoff.",
+   "whyItMatters": "Američtí vyslanci se snaží předvést výsledky v mírových jednáních poté, co je kritizováni za to, že byli vůči Rusku příliš mírní.",
    "location": "Bělorusko"
   },
-  "ff95d22c5b5c": {
-   "title": "Evropští lídři se na summitu G20 postaví Putinovi kvůli válce na Ukrajině",
-   "summary": "Evropští lídři se na summitu G20 v Miami postavili ruskému prezidentovi Vladimiru Putinovi a vyzvali ho, aby ukončil válku na Ukrajině. Putin na summitu pronesl vzácný videoprojev, v němž uvedl, že Rusko je otevřené míru s Ukrajinou, zároveň však odmítl západní kritiku vojenských akcí Moskvy.",
-   "whyItMatters": "Tato událost zdůraznila, že ruský vůdce odmítá mezinárodní tlak ohledně konfliktu na Ukrajině.",
-   "location": "Ukrajina"
+  "df86d26f48ec": {
+   "title": "Filipínský senát hlasuje o impeachmentu viceprezidentky Sary Duterteové",
+   "summary": "Filipínský senát hlasuje o impeachmentu viceprezidentky Sary Duterteové na základě obvinění ze shromažďování nevysvětlitelného majetku. Očekává se, že hlasování rozhodne, zda bude zproštěna viny, nebo odsouzena, což by mohlo vést k jejímu odvolání z úřadu.",
+   "whyItMatters": "Odsouzení by ji odvolalo z úřadu a vyloučilo by ji z kandidování do budoucích veřejných funkcí.",
+   "location": "Filipíny"
   },
-  "7e7416beac9b": {
-   "title": "Prozatímní prezident Venezuely omilostnil více než 1 000 lidí",
-   "summary": "Prozatímní prezidentka Venezuely Delcy Rodríguezová v pondělí oznámila prezidentskou milost a označila ji za největší v historii země. Dekret vedl k propuštění více než 1 000 lidí, včetně stovek osob ve vazbě. Některé zprávy naznačují, že asi 300 z milostně požehnaných bylo ve vězení, zatímco advokační skupiny informovaly o propuštění více než 141 politických vězňů.",
-   "whyItMatters": "Tento krok přichází v době, kdy Washington tlačí na Caracas, aby propustil politické vězně po svržení Nicoláse Madura.",
-   "location": "Venezuela"
-  },
-  "eb7f1be53bbb": {
-   "title": "Krajně pravicový premiér v Sasku-Anhaltsku plánuje úřad pro „remigraci",
-   "summary": "Ulrich Siegmund, nový krajně pravicový státní premiér Sasko-Anhaltska, oznámil plány na zřízení úřadu pro „remigraci“. Cílem tohoto úřadu je urychlit deportaci migrantů, kteří nemají právo zůstat. Siegmund také uvedl plány na zavedení „povinné pracovní podmínky“ pro žadatele o azyl.",
-   "whyItMatters": "Toto oznámení znamená poprvé, co v Německu od nacistické éry zastává úřad premiér z krajní pravice.",
-   "location": "Německo"
-  },
-  "0204dd98b73e": {
-   "title": "Desítky uvězněny po smrtelném výbuchu v indické uhelné šachtě",
-   "summary": "Výbuch v uhelném dole ve východní Indii zanechal nejméně 50 horníků uvězněných pod zemí. Záchranné operace komplikují nebezpečně vysoké koncentrace toxických plynů, včetně oxidu uhelnatého.",
-   "whyItMatters": null,
-   "location": "Indie"
-  },
-  "bba16607f4cf": {
-   "title": "Vůdce domorodých obyvatel Raoni Metuktire zemřel ve věku 94 let",
-   "summary": "Raoni Metuktire, vůdce domorodého obyvatelstva z Brazílie, zemřel. Získal mezinárodní uznání za desítky let aktivismu v boji proti ničení životního prostředí a na ochranu území domorodých obyvatel.",
-   "whyItMatters": "Pomohl upoutat mezinárodní pozornost na obranu amazonského deštného pralesa.",
-   "location": "Brazílie"
-  },
-  "c56731cdcd2f": {
-   "title": "Imigrační úředník obviněn z vraždy druhého stupně v případu zabití Alexe Prettiho",
-   "summary": "Minnesotský státní zástupce obvinil Jesuse Ochou, 44letého federálního imigračního úředníka, ze vraždy druhého stupně v souvislosti se smrtí Alexe Prettiho, sestry na jednotce intenzivní péče. Pretti byl zabit během chaotické imigrační razie v Minneapolisu. Ochoa je obviněn, že na Prettiho osmkrát vystřelil, přičemž Pretti pozoroval imigrační agenty.",
-   "whyItMatters": "Incident vyvolal každodenní protesty v Minneapolis.",
+  "742acd2242d7": {
+   "title": "Trump vetuje návrh zákona požadující zveřejnění dokumentů o Jeffreym Epsteinovi",
+   "summary": "Prezident Donald Trump vetoval zákon o transparentnosti Epsteinových spisů II, který se snažil nařídit zveřejnění dalších dokumentů souvisejících s Jeffreyem Epsteinem. Sněmovna reprezentantů schválila tento návrh zákona před vetem drtivou většinou hlasů. Trump uvedl, že tato legislativa je „zjevně protiústavní“.",
+   "whyItMatters": "Návrh zákona by obětem Epsteina umožnil právo získat úplné záznamy o sobě samých, včetně zpráv FBI.",
    "location": "Spojené státy"
   },
-  "a5b76c7e1491": {
-   "title": "Šéf lidskoprávní agentury OSN zpochybňuje průběh haitské operace proti gangům, při níž zahynulo téměř 300 lidí",
-   "summary": "OSN uvedla, že během bezpečnostní operace proti gangům v Carrefouru na Haiti ve dnech 2. až 10. prosince bylo zabito téměř 300 lidí a 150 jich bylo zraněno. Operace zahrnovala haitskou policii a salvadorské vojáky. Šéf lidskoprávního úřadu OSN prohlásil, že skutečný počet obětí byl pravděpodobně vyšší.",
-   "whyItMatters": "Šéf lidskoprávního úřadu OSN vyzval k vyšetření taktik použitých při operaci.",
-   "location": "Haití"
+  "51d420bd69d6": {
+   "title": "Premiér Izraele odsuzuje rasistické útoky na Araby během protivládních protestů",
+   "summary": "Premiér Gadi Eisenkot odsoudil útoky na Araby během protivládních protestů v Jeruzalémě s tím, že demonstranti překročili „červenou linii“, když zaútočili na kolemjdoucí a řidiče. Eisenkot svalil vinu za násilí na „jedovaté podněcování“ a slíbil tvrdý zásah proti rasistickému násilí vůči arabským občanům.",
+   "whyItMatters": "Protesty probíhaly v době, kdy vláda Eisenkota potřebovala hlasy arabské menšiny.",
+   "location": "Izrael"
   },
-  "87e0a01ea0c5": {
-   "title": "Nvidia pozastavuje dodávky čipů pro umělou inteligenci do Číny v době amerického dohledu",
-   "summary": "Nvidia přestala dodávat nejméně čtyři modely čipů pro umělou inteligenci čínským klientům kvůli zvýšené kontrole dodržování pravidel vývozní kontroly. Tento krok přichází v době, kdy jeden čínský vedoucí pracovník rezignoval po skandálu s pašováním čipů spojeném s Megaspeed, který údajně vedl k dočasné rezignaci generálního ředitele Nvidie Jensena Huanga.",
-   "whyItMatters": "Situace zdůrazňuje pokračující snahy Washingtonu o omezení toku pokročilých čipů pro umělou inteligenci do Číny.",
-   "location": "Čína"
+  "55de7e2bd680": {
+   "title": "Zelenskyj obviňuje Trumpa, že se staví na stranu Ruska namísto mírové dohody",
+   "summary": "Prezident Volodymyr Zelenskyj uvedl, že komentáře Donalda Trumpa na summitu G20 v Miami naznačovaly, že Trump podporuje Rusko. Trump uvedl, že jeho",
+   "whyItMatters": "Komentáře se vztahují k probíhajícímu konfliktu mezi Ruskem a Ukrajinou.",
+   "location": "Ukrajina"
   },
-  "4884ae4445ed": {
-   "title": "Severní Korea plánuje revize jaderného postoje v době regionálních napětí",
-   "summary": "Severní Korea oznámila plány na revizi své strategie jaderné obrany a na podniknutí „rozhodných“ kroků ke posílení svých jaderných schopností. Mezi uvedené důvody tohoto posunu patří rostoucí vojenská spolupráce mezi USA, Jižní Koreou a Japonskem a to, co Severní Korea označuje za rostoucí nepřátelství ze strany USA a jejich spojenců.",
-   "whyItMatters": "Severní Korea se stala klíčovým spojencem Kremlu, posílá vojáky na podporu ruské invaze na Ukrajinu výměnou za ekonomické výhody a vojenskou technologii.",
-   "location": "Severní Korea"
+  "e2514d4d7a7d": {
+   "title": "Pět mrtvých, 23 hospitalizovaných poté, co v Keni snědli maso hrocha nakaženého antraxem",
+   "summary": "V Keni zemřelo pět lidí a 23 bylo hospitalizováno poté, co konzumovali maso hrocha nalezeného mrtvého na břehu řeky. Úředníci uvedli, že zvíře bylo infikováno bakteriemi antraxu. Úřady vyzývají lidi, aby se vyhýbali porážení hospodářských zvířat doma, a oznámily karanténní opatření.",
+   "whyItMatters": null,
+   "location": "Keňa"
+  },
+  "955893cdb2b0": {
+   "title": "Generální ředitel Nvidia Jensen Huang přiznal Kongresu další vztahy s cizinci",
+   "summary": "Generální ředitel Nvidie Jensen Huang přiznal, že měl sexuální vztahy s více cizinci, než bylo dříve zveřejněno, během utajovaného slyšení amerického Kongresu. Zdroje naznačují, že uvedl vztahy s nejméně dvěma dalšími ženami, jednou ze Slovinska a nejméně jednou z Tchaj-wanu.",
+   "whyItMatters": "Tyto zveřejnění pravděpodobně zesílí dohled nad tím, zda je Huang vhodný vést Nvidia.",
+   "location": "Spojené státy"
+  },
+  "bf86ee860130": {
+   "title": "Kanadský šéf zpravodajství spojuje Írán s útoky na synagogy a americký konzulát v Torontu",
+   "summary": "Dan Rogers, ředitel Kanadské služby bezpečnostní zpravodajské činnosti, uvedl, že síť žoldnéřů zaměřená na synagogy a americký konzulát v Torontu je pravděpodobně spojena s íránskou vládou. Útoky následovaly po sérii střelb z aut zaměřených na židovské podniky a synagogy v Torontu.",
+   "whyItMatters": "Rogers také podrobně popsal další hrozby, jimž Kanada čelí, včetně zahraničního vměšování Číny a Ruska.",
+   "location": "Kanada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Bývalý příslušník americké námořní pěchoty vydán z Austrálie, aby čelil obviněním z pilotního výcviku pro Čínu",
+   "summary": "Bývalý pilot amerických námořních pěchotních sil Daniel Duggan byl vydán z Austrálie do Spojených států. Duggan je obviněn z nezákonného výcviku čínských vojenských pilotů během práce ve jihoafrické letecké škole.",
+   "whyItMatters": null,
+   "location": "Austrálie/Spojené státy"
   }
  }
 }

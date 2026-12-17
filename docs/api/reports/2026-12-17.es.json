@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-17",
+ "overview": "Los acontecimientos globales de hoy incluyen incidentes militares en Siria e importantes intercambios de prisioneros entre Rusia y Ucrania. Otras noticias destacadas abarcan avances políticos en Filipinas e Israel, junto con alertas sanitarias en Kenia y preocupaciones por la seguridad internacional en Canadá.",
+ "events": {
+  "96cc86a760df": {
+   "title": "Ataque israelí mata a cuatro cascos azules en el sur de Siria",
+   "summary": "Según informes, el ejército israelí atacó con artillería un puesto de las Naciones Unidas en el sur de Siria, lo que provocó la muerte de cuatro cascos azules nepalíes y heridas a otros diez miembros del personal de la ONU. El ejército israelí afirmó que el ataque fue accidental, mientras que el Gobierno sirio condenó el incidente como un \"ataque flagrante\" contra un emplazamiento de las Naciones Unidas.",
+   "whyItMatters": "El incidente llevó al nuevo primer ministro de Israel a ordenar una investigación y provocó que Nepal exigiera una indagación sobre el ataque.",
+   "location": "Siria"
+  },
+  "b6a28680fcd6": {
+   "title": "Tiene lugar en Bielorrusia el mayor intercambio de prisioneros entre Ucrania y Rusia",
+   "summary": "Más de 2.000 prisioneros de guerra fueron intercambiados entre Rusia y Ucrania en Bielorrusia entre el martes y el miércoles. Se espera que la operación garantice la liberación de 3.404 militares de ambos bandos. Los enviados estadounidenses Kushner y Witkoff asistieron al intercambio.",
+   "whyItMatters": "Los enviados estadounidenses buscan mostrar resultados en las conversaciones de paz tras las críticas de que han sido demasiado blandos con Rusia.",
+   "location": "Bielorrusia"
+  },
+  "df86d26f48ec": {
+   "title": "El Senado de Filipinas vota sobre el juicio político contra la vicepresidenta Sara Duterte",
+   "summary": "El Senado de Filipinas está votando la destitución de la vicepresidenta Sara Duterte por cargos de acumulación de riqueza sin explicación. Se espera que la votación determine si será absuelta o condenada, lo que podría llevar a su destitución del cargo.",
+   "whyItMatters": "Una condena la apartaría del cargo y la inhabilitaría para presentarse a cargos públicos en el futuro.",
+   "location": "Filipinas"
+  },
+  "742acd2242d7": {
+   "title": "Trump vetó el proyecto de ley que exigía la publicación de los archivos de Jeffrey Epstein",
+   "summary": "El presidente Donald Trump vetó la Ley de Transparencia sobre los Archivos Epstein II, que buscaba obligar a la publicación de más documentos relacionados con Jeffrey Epstein. El proyecto de ley fue aprobado por abrumadora mayoría en el Congreso antes del veto. Trump afirmó que la legislación era \"patentemente inconstitucional\".",
+   "whyItMatters": "El proyecto de ley habría permitido a las víctimas de Epstein el derecho a obtener todos sus registros personales, incluidos los informes del FBI.",
+   "location": "Estados Unidos"
+  },
+  "51d420bd69d6": {
+   "title": "El primer ministro de Israel condena los ataques racistas contra árabes durante las protestas antigubernamentales",
+   "summary": "El primer ministro Gadi Eisenkot condenó los ataques contra árabes durante las protestas antigubernamentales en Jerusalén, y afirmó que los manifestantes habían traspasado una \"línea roja\" al atacar a transeúntes y conductores. Eisenkot atribuyó la violencia a la \"incitación venenosa\" y prometió reprimir con firmeza la violencia racista contra ciudadanos árabes.",
+   "whyItMatters": "Las protestas se produjeron mientras el gobierno de Eisenkot necesitaba los votos de la minoría árabe.",
+   "location": "Israel"
+  },
+  "55de7e2bd680": {
+   "title": "Zelenski acusa a Trump de tomar el lado de Rusia en lugar del acuerdo de paz",
+   "summary": "El presidente Volodímir Zelenski afirmó que los comentarios de Donald Trump en la cumbre del G20 en Miami sugerían que Trump apoyaba a Rusia. Trump declaró que su",
+   "whyItMatters": "Los comentarios se refieren al conflicto en curso entre Rusia y Ucrania.",
+   "location": "Ucrania"
+  },
+  "e2514d4d7a7d": {
+   "title": "Cinco muertos y 23 hospitalizados tras consumir carne de hipopótamo infectada con ántrax en Kenia",
+   "summary": "Cinco personas han muerto y 23 han sido hospitalizadas en Kenia tras consumir carne de un hipopótamo encontrado sin vida en la orilla de un río. Las autoridades indicaron que el animal estaba infectado con bacterias del ántrax. Las autoridades instan a la población a evitar el sacrificio de ganado en casa y han anunciado medidas de cuarentena.",
+   "whyItMatters": null,
+   "location": "Kenia"
+  },
+  "955893cdb2b0": {
+   "title": "El director ejecutivo de Nvidia, Jensen Huang, reconoció ante el Congreso más relaciones con ciudadanos extranjeros",
+   "summary": "El director ejecutivo de Nvidia, Jensen Huang, reconoció haber mantenido relaciones sexuales con más nacionales extranjeros de los que había revelado anteriormente durante una audiencia clasificada del Congreso de EE. UU. Fuentes indican que reveló relaciones con al menos dos mujeres más, una de Eslovenia y al menos una de Taiwán.",
+   "whyItMatters": "Es probable que las revelaciones intensifiquen el escrutinio sobre la idoneidad de Huang para dirigir Nvidia.",
+   "location": "Estados Unidos"
+  },
+  "bf86ee860130": {
+   "title": "El jefe de espionaje de Canadá vincula a Irán con los ataques contra sinagogas y el consulado de EE. UU. en Toronto",
+   "summary": "Dan Rogers, director del Servicio Canadiense de Inteligencia de Seguridad, declaró que una red de mercenarios que ataca sinagogas y el Consulado de Estados Unidos en Toronto probablemente esté vinculada al gobierno iraní. Los ataques se produjeron tras una serie de tiroteos a bocajarro contra negocios judíos y sinagogas en Toronto.",
+   "whyItMatters": "Rogers también detalló otras amenazas que enfrenta Canadá, incluida la interferencia extranjera de China y Rusia.",
+   "location": "Canadá"
+  },
+  "fc9b9c2746d2": {
+   "title": "Exmarinero estadounidense extraditado desde Australia para enfrentar cargos por entrenamiento de pilotos en China",
+   "summary": "El ex piloto de los Marines de EE. UU., Daniel Duggan, ha sido extraditado desde Australia a Estados Unidos. Duggan está acusado de entrenar ilegalmente a pilotos militares chinos mientras trabajaba para una escuela de vuelo sudafricana.",
+   "whyItMatters": null,
+   "location": "Australia/Estados Unidos"
+  }
+ }
+}

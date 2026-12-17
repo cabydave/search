@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-16",
- "overview": "Peristiwa global hari ini mencakup aktivitas diplomatik penting terkait konflik Ukraina, termasuk pertukaran tawanan dan pembahasan G20. Berita utama lainnya meliputi perkembangan politik domestik di berbagai negara, isu lingkungan, serta operasi keamanan internasional.",
+ "date": "2026-12-17",
+ "overview": "Peristiwa global hari ini mencakup insiden militer di Suriah dan pertukaran tawanan yang signifikan antara Rusia dan Ukraina. Berita utama lainnya melibatkan perkembangan politik di Filipina dan Israel, disertai kekhawatiran kesehatan di Kenya serta isu keamanan internasional di Kanada.",
  "events": {
-  "dd44b463467c": {
-   "title": "Rusia dan Ukraina Bertukar 500 Tawanan Perang Masing-Masing",
-   "summary": "Rusia dan Ukraina saling menukar setidaknya 500 tawanan perang masing-masing pada hari Selasa sebagai bagian dari pertukaran tawanan besar-besaran. Pertukaran tersebut dimediasi oleh Amerika Serikat dan Uni Emirat Arab, dengan tahap pertama berlangsung di Belarus.",
-   "whyItMatters": "Presiden AS Donald Trump menyatakan bahwa sekitar 1.702 narapidana akan ditukar oleh masing-masing pihak minggu ini.",
+  "96cc86a760df": {
+   "title": "Serangan Israel Menewaskan Empat Pasukan Pemelihara Perdamaian PBB di Suriah Selatan",
+   "summary": "Militer Israel dilaporkan menyerang pos PBB di Suriah selatan dengan artileri, menyebabkan tewasnya empat pasukan penjaga perdamaian Nepal dan luka-luka pada sepuluh staf PBB lainnya. Militer Israel menyatakan serangan tersebut tidak disengaja, sementara pemerintah Suriah mengutuk insiden itu sebagai 'serangan terang-terangan' terhadap lokasi PBB.",
+   "whyItMatters": "Insiden tersebut mendorong perdana menteri Israel yang baru untuk memerintahkan penyelidikan, dan membuat Nepal menuntut dilakukannya penyelidikan atas serangan itu.",
+   "location": "Suriah"
+  },
+  "b6a28680fcd6": {
+   "title": "Pertukaran Tawanan Terbesar Ukraina-Rusia Terjadi di Belarus",
+   "summary": "Lebih dari 2.000 tawanan perang ditukar antara Rusia dan Ukraina di Belarus pada Selasa hingga Rabu. Operasi ini diperkirakan akan memastikan pembebasan 3.404 personel militer dari kedua pihak. Utusan AS Kushner dan Witkoff menghadiri proses pertukaran tersebut.",
+   "whyItMatters": "Utusan AS berupaya menunjukkan hasil dalam perundingan perdamaian setelah mendapat kritik bahwa mereka terlalu lunak terhadap Rusia.",
    "location": "Belarus"
   },
-  "ff95d22c5b5c": {
-   "title": "Pemimpin Eropa Menghadapi Putin Soal Perang Ukraina di KTT G20",
-   "summary": "Para pemimpin Eropa menghadapi Presiden Rusia Vladimir Putin dalam KTT G20 di Miami, mendesaknya untuk mengakhiri perang di Ukraina. Putin menyampaikan pidato video yang jarang terjadi dalam KTT tersebut, menyatakan bahwa Rusia terbuka terhadap perdamaian dengan Ukraina, sekaligus menolak kritik Barat terhadap tindakan militer Moskow.",
-   "whyItMatters": "Acara tersebut menyoroti penentangan pemimpin Rusia terhadap tekanan internasional terkait konflik di Ukraina.",
-   "location": "Ukraina"
+  "df86d26f48ec": {
+   "title": "Senat Filipina Memutuskan Pemakzulan Wakil Presiden Sara Duterte",
+   "summary": "Senat Filipina sedang memungut suara mengenai pemakzulan Wakil Presiden Sara Duterte atas tuduhan mengumpulkan kekayaan yang tidak dapat dijelaskan asal-usulnya. Hasil pemungutan suara diperkirakan akan menentukan apakah ia dibebaskan atau dinyatakan bersalah, yang berpotensi menyebabkan ia dicopot dari jabatannya.",
+   "whyItMatters": "Jika terbukti bersalah, dia akan dicopot dari jabatannya dan tidak berhak mencalonkan diri untuk jabatan publik di masa depan.",
+   "location": "Filipina"
   },
-  "7e7416beac9b": {
-   "title": "Presiden Sementara Venezuela Mengampuni Lebih dari 1.000 Orang",
-   "summary": "Presiden sementara Venezuela, Delcy Rodríguez, mengumumkan grasi presiden pada hari Senin, menyebutnya sebagai grasi terbesar dalam sejarah negara tersebut. Dekrit itu menyebabkan pembebasan lebih dari 1.000 orang, termasuk ratusan orang yang berada dalam tahanan. Beberapa laporan menunjukkan bahwa sekitar 300 dari mereka yang digratiskan berada di penjara, sementara kelompok advokasi melaporkan pembebasan lebih dari 141 tahanan politik.",
-   "whyItMatters": "Langkah ini muncul saat Washington mendesak Caracas untuk membebaskan tahanan politik setelah penggulingan Nicolas Maduro.",
-   "location": "Venezuela"
-  },
-  "eb7f1be53bbb": {
-   "title": "Perdana Menteri sayap kanan ekstrem di Sachsen-Anhalt merencanakan kantor \"remigrasi",
-   "summary": "Ulrich Siegmund, perdana menteri negara bagian Saxony-Anhalt yang baru dari sayap kanan ekstrem, mengumumkan rencana untuk mendirikan kantor \"remigrasi\". Kantor ini bertujuan mempercepat deportasi migran yang tidak berhak tinggal. Siegmund juga menyatakan rencana untuk memberlakukan \"persyaratan kerja wajib\" bagi pencari suaka.",
-   "whyItMatters": "Pengumuman ini menandai pertama kalinya seorang perdana menteri sayap kanan ekstrem menjabat di Jerman sejak era Nazi.",
-   "location": "Jerman"
-  },
-  "0204dd98b73e": {
-   "title": "Puluhan Orang Terperangkap Setelah Ledakan Mematikan di Tambang Batu Bara India",
-   "summary": "Ledakan di tambang batu bara di India timur telah membuat setidaknya 50 penambang terperangkap di bawah tanah. Upaya penyelamatan menjadi rumit akibat kadar gas beracun yang sangat tinggi dan berbahaya, termasuk karbon monoksida.",
-   "whyItMatters": null,
-   "location": "India"
-  },
-  "bba16607f4cf": {
-   "title": "Pemimpin Pribumi Raoni Metuktire Meninggal Dunia di Usia 94 Tahun",
-   "summary": "Raoni Metuktire, seorang pemimpin masyarakat adat dari Brasil, telah meninggal dunia. Ia mendapat pengakuan internasional atas puluhan tahun aktivismenya dalam memerangi kerusakan lingkungan dan melindungi tanah masyarakat adat.",
-   "whyItMatters": "Dia membantu menarik perhatian internasional terhadap upaya perlindungan hutan hujan Amazon.",
-   "location": "Brasil"
-  },
-  "c56731cdcd2f": {
-   "title": "Petugas Imigrasi Didakwa atas Pembunuhan Derajat Dua dalam Pembunuhan Alex Pretti",
-   "summary": "Seorang jaksa Minnesota menuduh Jesus Ochoa, seorang petugas imigrasi federal berusia 44 tahun, atas pembunuhan tingkat dua terkait kematian Alex Pretti, seorang perawat unit perawatan intensif. Pretti tewas saat razia imigrasi yang kacau di Minneapolis. Ochoa dituduh menembak Pretti delapan kali, saat Pretti sedang mengamati petugas imigrasi.",
-   "whyItMatters": "Insiden tersebut memicu protes harian di Minneapolis.",
+  "742acd2242d7": {
+   "title": "Trump Veto RUU yang Mengharuskan Pembebasan Berkas Jeffrey Epstein",
+   "summary": "Presiden Donald Trump memveto Undang-Undang Transparansi Berkas Epstein II, yang bertujuan mewajibkan rilisnya lebih banyak dokumen terkait Jeffrey Epstein. Rancangan undang-undang tersebut disetujui secara bulat oleh Kongres sebelum veto. Trump menyatakan bahwa undang-undang tersebut \"jelas inkonstitusional\".",
+   "whyItMatters": "Rancangan undang-undang tersebut akan memberikan hak kepada para korban Epstein untuk memperoleh catatan lengkap tentang diri mereka sendiri, termasuk laporan-laporan FBI.",
    "location": "Amerika Serikat"
   },
-  "a5b76c7e1491": {
-   "title": "Kepala Hak Asasi Manusia PBB Mempertanyakan Pelaksanaan Operasi Anti-Geng Haiti yang Menewaskan Hampir 300 Orang",
-   "summary": "PBB melaporkan bahwa hampir 300 orang tewas dan 150 orang terluka selama operasi keamanan terhadap geng di Carrefour, Haiti, antara 2 dan 10 Desember. Operasi tersebut melibatkan polisi Haiti dan tentara El Salvador. Kepala hak asasi manusia PBB menyatakan bahwa jumlah korban tewas yang sebenarnya kemungkinan lebih tinggi.",
-   "whyItMatters": "Kepala Hak Asasi Manusia PBB menyerukan penyelidikan terhadap taktik yang digunakan dalam operasi tersebut.",
-   "location": "Haiti"
+  "51d420bd69d6": {
+   "title": "Perdana Menteri Israel Mengutuk Serangan Rasialis terhadap Orang Arab Selama Aksi Protes Anti-Pemerintah",
+   "summary": "Perdana Menteri Gadi Eisenkot mengutuk serangan terhadap orang-orang Arab selama protes anti-pemerintah di Yerusalem, dengan menyatakan bahwa para demonstran telah melampaui \"garis merah\" dengan menyerang pejalan kaki dan pengemudi. Eisenkot menyalahkan kekerasan tersebut pada \"hasutan beracun\" dan bersumpah akan menindak tegas kekerasan rasis terhadap warga Arab.",
+   "whyItMatters": "Protes-protes itu terjadi saat pemerintahan Eisenkot membutuhkan suara dari minoritas Arab.",
+   "location": "Israel"
   },
-  "87e0a01ea0c5": {
-   "title": "Nvidia Menghentikan Pengiriman Chip AI ke Tiongkok di Tengah Pemeriksaan AS",
-   "summary": "Nvidia telah menghentikan pengiriman setidaknya empat model chip kecerdasan buatan kepada klien Tiongkok akibat meningkatnya pengawasan terhadap kepatuhan kontrol ekspor. Langkah ini muncul setelah seorang eksekutif Tiongkok mengundurkan diri menyusul skandal penyelundupan chip yang melibatkan Megaspeed, yang dilaporkan menyebabkan CEO Nvidia Jensen Huang mengundurkan diri sementara.",
-   "whyItMatters": "Situasi ini menyoroti upaya berkelanjutan Washington untuk membatasi aliran chip AI canggih ke Tiongkok.",
-   "location": "Tiongkok"
+  "55de7e2bd680": {
+   "title": "Zelensky Menuduh Trump Berpihak pada Rusia Daripada Kesepakatan Perdamaian",
+   "summary": "Presiden Volodymyr Zelensky menyatakan bahwa komentar Donald Trump di KTT G20 di Miami menunjukkan bahwa Trump mendukung Rusia. Trump menyatakan bahwa",
+   "whyItMatters": "Komentar-komentar tersebut berkaitan dengan konflik yang sedang berlangsung antara Rusia dan Ukraina.",
+   "location": "Ukraina"
   },
-  "4884ae4445ed": {
-   "title": "Korea Utara Merencanakan Revisi Postur Nuklir di Tengah Ketegangan Regional",
-   "summary": "Korea Utara mengumumkan rencana untuk merevisi strategi pertahanan nuklirnya dan mengambil langkah-langkah 'tegas' untuk memperkuat kemampuan nuklirnya. Alasan yang disebutkan untuk perubahan ini meliputi meningkatnya kerja sama militer antara AS, Korea Selatan, dan Jepang, serta apa yang digambarkan Korea Utara sebagai meningkatnya permusuhan dari AS dan sekutunya.",
-   "whyItMatters": "Korea Utara telah menjadi sekutu utama Kremlin, mengirim pasukan untuk mendukung invasi Rusia ke Ukraina sebagai imbalan atas manfaat ekonomi dan teknologi militer.",
-   "location": "Korea Utara"
+  "e2514d4d7a7d": {
+   "title": "Lima Orang Meninggal, 23 Orang Dirawat di Rumah Sakit Setelah Memakan Daging Kuda Nil yang Terinfeksi Antraks di Kenya",
+   "summary": "Lima orang meninggal dan 23 orang dirawat di rumah sakit di Kenya setelah mengonsumsi daging seekor kuda nil yang ditemukan mati di tepi sungai. Pihak berwenang menyatakan hewan tersebut terinfeksi bakteri antraks. Otoritas mendesak masyarakat untuk tidak menyembelih ternak di rumah dan telah mengumumkan langkah-langkah karantina.",
+   "whyItMatters": null,
+   "location": "Kenya"
+  },
+  "955893cdb2b0": {
+   "title": "CEO Nvidia Jensen Huang Mengakui Lebih Banyak Hubungan dengan Warga Asing kepada Kongres",
+   "summary": "CEO Nvidia Jensen Huang mengakui pernah menjalin hubungan seksual dengan lebih banyak warga negara asing daripada yang sebelumnya diungkapkan dalam sidang rahasia Kongres AS. Sumber-sumber menyebutkan bahwa ia mengungkapkan hubungannya dengan setidaknya dua wanita lagi, satu dari Slovenia dan setidaknya satu dari Taiwan.",
+   "whyItMatters": "Pengungkapan tersebut kemungkinan akan memperkuat pengawasan terhadap kesesuaian Huang untuk memimpin Nvidia.",
+   "location": "Amerika Serikat"
+  },
+  "bf86ee860130": {
+   "title": "Kepala Mata-mata Kanada Hubungkan Iran dengan Serangan di Sinagoga dan Konsulat AS di Toronto",
+   "summary": "Dan Rogers, direktur Canadian Security Intelligence Service, menyatakan bahwa jaringan pembunuh bayaran yang menargetkan sinagoga dan Konsulat AS di Toronto kemungkinan terkait dengan pemerintah Iran. Serangan-serangan tersebut menyusul serangkaian penembakan dari kendaraan bergerak yang menargetkan usaha-usaha Yahudi dan sinagoga di Toronto.",
+   "whyItMatters": "Rogers juga menjelaskan secara rinci ancaman lain yang dihadapi Kanada, termasuk campur tangan asing dari Tiongkok dan Rusia.",
+   "location": "Kanada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Mantan Marinir AS Dideportasi dari Australia untuk Menghadapi Tuduhan Pelatihan Pilot Tiongkok",
+   "summary": "Mantan pilot Marinir AS Daniel Duggan telah diekstradisi dari Australia ke Amerika Serikat. Duggan dituduh melatih pilot militer Tiongkok secara ilegal saat bekerja untuk sekolah penerbangan Afrika Selatan.",
+   "whyItMatters": null,
+   "location": "Australia/Amerika Serikat"
   }
  }
 }

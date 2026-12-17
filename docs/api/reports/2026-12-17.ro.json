@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "ro",
+ "date": "2026-12-17",
+ "overview": "Evenimentele globale de astăzi includ incidente militare în Siria și schimburi semnificative de prizonieri între Rusia și Ucraina. Alte știri importante privesc evoluții politice din Filipine și Israel, alături de îngrijorări legate de sănătate în Kenya și de probleme de securitate internațională în Canada.",
+ "events": {
+  "96cc86a760df": {
+   "title": "Atacul israelian ucide patru soldați ai forțelor de menținere a păcii ONU în sudul Siriei",
+   "summary": "Se relatează că armata israeliană a lovit cu artilerie o postare a ONU din sudul Siriei, ceea ce a dus la moartea a patru pacificatori nepalezi și la rănirea altor zece membri ai personalului ONU. Armata israeliană a declarat că lovitura a fost neintenționată, în timp ce guvernul sirian a condamnat incidentul drept un „atac flagrant” asupra unei instalații ONU.",
+   "whyItMatters": "Incidentul l-a determinat pe noul prim-ministru israelian să ordoneze o anchetă și a determinat Nepal să ceară o investigație asupra atacului.",
+   "location": "Siria"
+  },
+  "b6a28680fcd6": {
+   "title": "Cea mai mare schimbare de prizonieri Ucraina-Rusia are loc în Belarus",
+   "summary": "Peste 2.000 de prizonieri de război au fost schimbați între Rusia și Ucraina în Belarus, marți și miercuri. Se estimează că operațiunea va asigura eliberarea a 3.404 de militari din ambele părți. Emisarii SUA Kushner și Witkoff au participat la schimb.",
+   "whyItMatters": "Emisarii SUA încearcă să arate rezultate în discuțiile de pace, după critici că au fost prea indulgenți față de Rusia.",
+   "location": "Belarus"
+  },
+  "df86d26f48ec": {
+   "title": "Senatul Filipinelor votează privind destituirea vicepreședintelui Sara Duterte",
+   "summary": "Senatul Filipinelor votează privind destituirea vicepreședintelui Sara Duterte, pe baza acuzațiilor de acumulare de averi neexplicate. Se așteaptă ca votul să determine dacă va fi achitată sau condamnată, ceea ce ar putea duce la înlăturarea ei din funcție.",
+   "whyItMatters": "O condamnare ar o înlătura din funcție și ar o descalifica să candideze pentru funcții publice viitoare.",
+   "location": "Filipine"
+  },
+  "742acd2242d7": {
+   "title": "Trump vetează proiectul de lege care prevede punerea la dispoziție publică a dosarelor lui Jeffrey Epstein",
+   "summary": "Președintele Donald Trump a pus veto pe Legea privind transparența dosarelor Epstein II, care urmărea să impună publicarea unor documente suplimentare legate de Jeffrey Epstein. Proiectul de lege a fost aprobat în mod covârșitor de Congres înainte de veto. Trump a declarat că legislația era „în mod flagrant neconstituțională”.",
+   "whyItMatters": "Proiectul de lege ar fi permis victimelor lui Epstein dreptul de a obține dosare complete despre ele însele, inclusiv rapoarte ale FBI.",
+   "location": "Statele Unite"
+  },
+  "51d420bd69d6": {
+   "title": "Prim-ministrul Israelului condamnă atacurile rasiste împotriva arabilor în timpul protestelor anti-guvernamentale",
+   "summary": "Prim-ministrul Gadi Eisenkot a condamnat atacurile asupra arabilor în timpul protestelor anti-guvernamentale din Ierusalim, afirmând că demonstranții au depășit o „linie roșie” prin atacarea trecătorilor și a șoferilor. Eisenkot a atribuit violența „incitării otrăvitoare” și a promis o acțiune fermă împotriva violenței rasiste îndreptate împotriva cetățenilor arabi.",
+   "whyItMatters": "Protestele au avut loc în timp ce guvernul lui Eisenkot avea nevoie de voturile minorității arabe.",
+   "location": "Israel"
+  },
+  "55de7e2bd680": {
+   "title": "Zelenski îl acuză pe Trump că se aliază cu Rusia în detrimentul acordului de pace",
+   "summary": "Președintele Volodimir Zelenski a declarat că comentariile lui Donald Trump la summitul G20 din Miami sugerau că Trump susținea Rusia. Trump a declarat că al său",
+   "whyItMatters": "Comentariile se referă la conflictul în curs dintre Rusia și Ucraina.",
+   "location": "Ucraina"
+  },
+  "e2514d4d7a7d": {
+   "title": "Cinci morți, 23 spitalizați după ce au mâncat carne de hipopotam infectată cu antrax în Kenya",
+   "summary": "Cinci persoane au murit și 23 au fost spitalizate în Kenya după ce au consumat carne provenită de la un hipopotam găsit mort pe malul unui râu. Oficialii au declarat că animalul era infectat cu bacterii de antrax. Autoritățile îndeamnă oamenii să evite sacrificarea animalelor domestice acasă și au anunțat măsuri de carantină.",
+   "whyItMatters": null,
+   "location": "Kenia"
+  },
+  "955893cdb2b0": {
+   "title": "Directorul executiv al Nvidia, Jensen Huang, a recunoscut în fața Congresului existența unor relații suplimentare cu cetățeni străini",
+   "summary": "Directorul executiv al Nvidia, Jensen Huang, a recunoscut că a avut relații sexuale cu mai mulți cetățeni străini decât fusese dezvăluit anterior, în timpul unei audieri clasificate ale Congresului SUA. Sursele indică faptul că el a dezvăluit relații cu cel puțin încă două femei, una din Slovenia și cel puțin una din Taiwan.",
+   "whyItMatters": "Divulgările sunt susceptibile să intensifice verificarea adecvării lui Huang pentru a conduce Nvidia.",
+   "location": "Statele Unite"
+  },
+  "bf86ee860130": {
+   "title": "Șeful serviciilor secrete din Canada leagă Iranul de atacurile asupra sinagogilor și ale consulatului SUA din Toronto",
+   "summary": "Dan Rogers, directorul Serviciului Canadian de Informații pentru Securitate, a declarat că o rețea de mercenari cu arme care vizează sinagogile și Consulatul SUA din Toronto este probabil legată de guvernul iranian. Atacurile au urmat unei serii de împușcături din mers care vizeau afaceri evreiești și sinagogi din Toronto.",
+   "whyItMatters": "Rogers a detaliat, de asemenea, alte amenințări cu care se confruntă Canada, inclusiv interferența străină din partea Chinei și a Rusiei.",
+   "location": "Canada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Fost marin al SUA extrădat din Australia pentru a fi judecat pentru acuzații legate de instruirea piloților în China",
+   "summary": "Fostul pilot al Marinei SUA Daniel Duggan a fost extrădat din Australia în Statele Unite. Duggan este acuzat că a antrenat ilegal piloți militari chinezi în timp ce lucra pentru o școală de zbor sud-africană.",
+   "whyItMatters": null,
+   "location": "Australia/Statele Unite"
+  }
+ }
+}

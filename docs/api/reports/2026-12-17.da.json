@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-17",
+ "overview": "Verdensbegivenheder i dag omfatter militære hændelser i Syrien og betydelige udvekslinger af fanger mellem Rusland og Ukraine. Andre store nyheder handler om politiske udviklinger på Filippinerne og i Israel, sammen med sundhedsskræmmerier i Kenya og internationale sikkerhedsmæssige bekymringer i Canada.",
+ "events": {
+  "96cc86a760df": {
+   "title": "Israelsk angreb dræber fire FN-fredsbevarende soldater i sydlige Syrien",
+   "summary": "Ifølge rapporter angreb den israelske hær en FN-post i sydlig Syrien med artilleri, hvilket resulterede i døden for fire nepalesiske fredsbevarende soldater og skader på ti andre FN-medarbejdere. Den israelske hær erklærede, at angrebet var uforset, mens den syriske regering fordømte hændelsen som et \"åbenlyst angreb\" på en FN-indsats.",
+   "whyItMatters": "Hændelsen fik den nye israelske premierminister til at pålægge en undersøgelse og fik Nepal til at kræve en efterforskning af angrebet.",
+   "location": "Syrien"
+  },
+  "df86d26f48ec": {
+   "title": "Filippinsk senat stemmer om afsettelse af vicepræsident Sara Duterte",
+   "summary": "Filippinernes Senat stemmer om afsetning af vicepræsident Sara Duterte på grund af beskyldninger om at have opbygget uforklarlig formue. Afstemningen forventes at afgøre, om hun frifindes eller dømmes, hvilket kan føre til, at hun fjernes fra embedet.",
+   "whyItMatters": "En domfældelse ville fjerne hende fra embedet og gøre det umuligt for hende at kandiderere til fremtidige offentlige embeder.",
+   "location": "Filippinerne"
+  },
+  "742acd2242d7": {
+   "title": "Trump vetoer lovforslag, der kræver offentliggørelse af Jeffrey Epsteins dokumenter",
+   "summary": "Præsident Donald Trump satte veto mod Epstein Files Transparency Act II, som søgte at pålægge offentliggørelse af flere dokumenter relateret til Jeffrey Epstein. Lovforslaget blev med overvældende flertal godkendt i Kongressen før vetoet. Trump udtalte, at lovgivningen var \"åbenlyst forfatningsstridig\".",
+   "whyItMatters": "Lovforslaget ville have givet Epsteins ofre ret til at få fuldstændige oplysninger om sig selv, herunder FBI-rapporter.",
+   "location": "Forenede Stater"
+  },
+  "51d420bd69d6": {
+   "title": "Israels premierminister fordømmer racistiske angreb på araber under regeringsmodstande protester",
+   "summary": "Statsminister Gadi Eisenkot fordømte angreb på araber under regeringsmodstande protester i Jerusalem og udtalte, at demonstranterne havde overskredet en \"rød linje\" ved at angribe forbigående personer og bilister. Eisenkot skyldte volden \"giftig opskræmmelse\" og lovede en hård hånd mod den racistiske vold mod arabiske borgere.",
+   "whyItMatters": "Protesterne fandt sted, mens Eisenkots regering havde brug for stemmerne fra den arabiske minoritet.",
+   "location": "Israel"
+  },
+  "55de7e2bd680": {
+   "title": "Zelensky beskylder Trump for at tage Ruslands side fremfor fredsaftalen",
+   "summary": "Præsident Volodymyr Zelensky udtalte, at Donald Trumps kommentarer på G20-topmødet i Miami tydede på, at Trump støttede Rusland. Trump udtalte, at hans",
+   "whyItMatters": "Kommentarerne vedrører den pågående konflikt mellem Rusland og Ukraine.",
+   "location": "Ukraine"
+  },
+  "e2514d4d7a7d": {
+   "title": "Fem døde, 23 indlagt efter at have spist sumpbæverkød inficeret med antraks i Kenya",
+   "summary": "Fem personer er døde, og 23 er blevet indlagt på hospitalet i Kenya efter at have spist kød fra en flodhest, der blev fundet død ved en flodbred. Myndighederne udtalte, at dyret var inficeret med antraksbakterier. Myndighederne opfordrer folk til at undgå at slakte husdyr hjemme og har meddelt karantæneforanstaltninger.",
+   "whyItMatters": null,
+   "location": "Kenya"
+  },
+  "955893cdb2b0": {
+   "title": "Nvidias CEO Jensen Huang anerkendte over for Kongressen flere forbindelser med udenlandske statsborgere",
+   "summary": "Nvidias CEO Jensen Huang indrømmede under en fortrolig høring i det amerikanske kongres under et hemmeligholdelsesforbud at have haft seksuelle forhold til flere udenlandske statsborgere, end der tidligere var offentliggjort. Kilder indikerer, at han oplyste om forhold til mindst to yderligere kvinder, én fra Slovenien og mindst én fra Taiwan.",
+   "whyItMatters": "Afhjuligelserne vil sandsynligvis intensivere gransknelsen af Huangs egnethed til at lede Nvidia.",
+   "location": "Forenede Stater"
+  },
+  "bf86ee860130": {
+   "title": "Canadas efterretningsoverhoved knytter Iran til angrebene på synagoger og det amerikanske konsulat i Toronto",
+   "summary": "Dan Rogers, direktør for den canadiske sikkerhedstjeneste, udtalte, at et netværk af lejet skytter, der retter sig mod synagoger og det amerikanske konsulat i Toronto, sandsynligvis er forbundet med den iranske regering. Angrebene fulgte efter en række drive-by-skud, der rettede sig mod jødiske virksomheder og synagoger i Toronto.",
+   "whyItMatters": "Rogers gav også detaljer om andre trusler mod Canada, herunder udenlandsk indblanding fra Kina og Rusland.",
+   "location": "Canada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Tidligere amerikansk marinefold udleveret fra Australien for at stå til rette for anklager om pilottræning i Kina",
+   "summary": "Den tidligere amerikanske marinepilot Daniel Duggan er blevet udleveret fra Australien til USA. Duggan beskyldes for ulovligt at uddanne kinesiske militærpiloter, mens han arbejdede for en sydafrikansk flyskole.",
+   "whyItMatters": null,
+   "location": "Australien/Forenede Stater"
+  }
+ }
+}

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sv",
- "date": "2026-12-16",
- "overview": "Dagens globala händelser inkluderar betydande diplomatisk aktivitet kring konflikten i Ukraina, med fångutbyten och diskussioner inom G20. Andra stora nyheter handlar om inrikespolitiska utvecklingar i olika länder, miljöfrågor och internationella säkerhetsoperationer.",
+ "date": "2026-12-17",
+ "overview": "Dagens globala händelser inkluderar militära incidenter i Syrien och betydande utbyten av fångar mellan Ryssland och Ukraina. Andra stora nyheter handlar om politiska utvecklingar på Filippinerna och i Israel, tillsammans med hälsorisker i Kenya och internationella säkerhetsfrågor i Kanada.",
  "events": {
-  "dd44b463467c": {
-   "title": "Ryssland och Ukraina utbyter 500 krigsfångar vardera",
-   "summary": "Ryssland och Ukraina utbytte på tisdagen minst 500 krigsfångar vardera som en del av ett stort fångeutbyte. Utbytet medlades av USA och Förenade arabemiraten, varvid den första delen ägde rum i Belarus.",
-   "whyItMatters": "USA:s president Donald Trump uppger att varje sida denna vecka skulle byta ut cirka 1 702 fångar.",
+  "96cc86a760df": {
+   "title": "Israelisk attack dödar fyra FN-fredssoldater i södra Syrien",
+   "summary": "Enligt uppgifter slog den israeliska militären med artilleri mot en FN-post i södra Syrien, vilket ledde till att fyra nepalesiska fredsbevarare omkom och att tio andra FN-anställda skadades. Den israeliska militären uppger att attacken var oavsiktlig, medan den syriska regeringen fördömde händelsen som ett \"uppenbart angrepp\" mot en FN-anläggning.",
+   "whyItMatters": "Händelsen fick den nye israeliske premiärministern att beordra en utredning och ledde till att Nepal krävde en utredning av attacken.",
+   "location": "Syrien"
+  },
+  "b6a28680fcd6": {
+   "title": "Största utväxlingen av fångar mellan Ukraina och Ryssland äger rum i Belarus",
+   "summary": "Över 2 000 krigsfångar utväxlades mellan Ryssland och Ukraina i Belarus mellan tisdag och onsdag. Operationen förväntas säkerställa frigivningen av 3 404 militärer från båda sidor. De amerikanska sändebuden Kushner och Witkoff deltog i utväxlingen.",
+   "whyItMatters": "De amerikanska sändebuden försöker visa resultat i fredsförhandlingarna efter kritik för att de har varit för milda mot Ryssland.",
    "location": "Vitryssland"
   },
-  "ff95d22c5b5c": {
-   "title": "Europiska ledare konfronterar Putin om kriget i Ukraina vid G20-toppmötet",
-   "summary": "Europas ledare konfronterade den ryske presidenten Vladimir Putin vid G20-toppmötet i Miami och uppmanade honom att avsluta kriget i Ukraina. Putin höll ett sällsynt videouppträdande vid toppmötet och sade att Ryssland är öppet för fred med Ukraina, samtidigt som han avvisade västlig kritik mot Moskvas militära åtgärder.",
-   "whyItMatters": "Evenemanget belyste den ryske ledarens trots mot internationellt tryck i fråga om konflikten i Ukraina.",
-   "location": "Ukraina"
+  "df86d26f48ec": {
+   "title": "Filippinsk senat röstar om åtal mot vicepresident Sara Duterte",
+   "summary": "Filippinernas senat röstar om avsättningen av vicepresident Sara Duterte på grund av anklagelser om att ha ansamlat oförklarad förmögenhet. Röstningen förväntas avgöra om hon frikänns eller döms, vilket kan leda till att hon avsätts från sin post.",
+   "whyItMatters": "En fällande dom skulle avsätta henne från ämbetet och göra det omöjligt för henne att ställa upp till framtida offentliga ämbeten.",
+   "location": "Filippinerna"
   },
-  "7e7416beac9b": {
-   "title": "Venezuelas mellanliggande president benådar över 1 000 personer",
-   "summary": "Venezuelas tillförordnade president Delcy Rodríguez tillkännagav en presidentbarmhärtighet på måndagen och beskrev den som landets största någonsin. Dekretet ledde till frigivning av mer än 1 000 personer, däribland hundratals som var i häkte. Vissa rapporter tyder på att cirka 300 av de som beviljades barmhärtighet satt i fängelse, medan företrädarorganisationer rapporterade frigivning av mer än 141 politiska fångar.",
-   "whyItMatters": "Åtgärden kommer samtidigt som Washington pressar Caracas att frige politiska fångar efter att Nicolas Maduro har störtats.",
-   "location": "Venezuela"
-  },
-  "eb7f1be53bbb": {
-   "title": "Högerextrem premiärminister i Sachsen-Anhalt planerar ett \"remigrations\"kontor",
-   "summary": "Ulrich Siegmund, den nya högerextrema statsministern i Sachsen-Anhalt, tillkännagav planer på att inrätta ett \"remigrationskontor\". Detta kontor syftar till att påskynda utvisningen av migranter som inte har rätt att stanna kvar. Siegmund uppgav också planer på att införa ett \"obligatoriskt arbetskrav\" för asylsökande.",
-   "whyItMatters": "Meddelandet markerar första gången som en högerextrem premiärminister innehaft ett ämbete i Tyskland sedan nazitiden.",
-   "location": "Tyskland"
-  },
-  "0204dd98b73e": {
-   "title": "Dussintals instängda efter dödlig explosion i indisk kolgruva",
-   "summary": "En explosion i en kolgruva i östra Indien har lämnat minst 50 gruvarbetare instängda under jord. Räddningsinsatserna försvåras av farligt höga halter av giftiga gaser, inklusive kolmonoxid.",
-   "whyItMatters": null,
-   "location": "Indien"
-  },
-  "bba16607f4cf": {
-   "title": "Indigenledaren Raoni Metuktire avlider vid 94 års ålder",
-   "summary": "Raoni Metuktire, en urfolksledare från Brasilien, har avlidit. Han fick internationellt erkännande för sina decennier långa aktiviteter i kampen mot miljöförstörelse och för att skydda urfolkens mark.",
-   "whyItMatters": "Han bidrog till att föra försvarandet av Amazonas regnskog till internationell uppmärksamhet.",
-   "location": "Brasilien"
-  },
-  "c56731cdcd2f": {
-   "title": "Invandringstjänsteman åtalad för mord i andra grad i Alex Prettis dödande",
-   "summary": "En åklagare i Minnesota har åtalat Jesus Ochoa, en 44-årig federal invandringstjänsteman, för mord i andra grad i samband med dödsfallet för Alex Pretti, en intensivvårdsjuksköterska. Pretti dödades under en kaotisk invandringskampanj i Minneapolis. Ochoa anklagas för att ha avfyrat åtta skott mot Pretti, som iakttog invandringsmyndighetspersoner.",
-   "whyItMatters": "Händelsen utlöste dagliga protester i Minneapolis.",
+  "742acd2242d7": {
+   "title": "Trump vetotar lagförslag som kräver att Jeffrey Epsteins dokument offentliggörs",
+   "summary": "President Donald Trump använde sitt veto mot Epstein Files Transparency Act II, som syftade till att föreskriva att fler dokument relaterade till Jeffrey Epstein skulle offentliggöras. Lagförslaget godkändes överväldigande av kongressen innan vetot. Trump hävdade att lagstiftningen var \"uppenbart grundlagsstridig\".",
+   "whyItMatters": "Lagförslaget skulle ha gett Epsteins offer rätten att få fullständiga uppgifter om sig själva, inklusive FBI-rapporter.",
    "location": "Förenta staterna"
   },
-  "a5b76c7e1491": {
-   "title": "FN:s rättighetschef ifrågasätter genomförandet av Haitis gängbekämpningsoperation som dödade nästan 300",
-   "summary": "FN har rapporterat att nästan 300 personer dödades och 150 skadades under en säkerhetsoperation mot gäng i Carrefour, Haiti, mellan den 2 och 10 december. Operationen involverade haitisk polis och salvadoranska soldater. FN:s chef för mänskliga rättigheter sade att det faktiska dödssiffran troligen var högre.",
-   "whyItMatters": "FN:s chef för mänskliga rättigheter uppmanade till en utredning av de taktiker som användes i operationen.",
-   "location": "Haiti"
+  "51d420bd69d6": {
+   "title": "Israels premiärminister fördömer rasistiska attacker mot araber under regeringskritiska protester",
+   "summary": "Premiärminister Gadi Eisenkot fördömde attacker mot araber under regeringskritiska protester i Jerusalem och hävdade att demonstranterna hade överskridit en \"röd linje\" genom att attackera förbipasserande och bilister. Eisenkot skyllde våldet på \"förgiftande uppvigling\" och lovade en hårdare insats mot det rasistiska våldet mot arabiska medborgare.",
+   "whyItMatters": "Protesterna ägde rum medan Eisenkots regering behövde arabminoritetens röster.",
+   "location": "Israel"
   },
-  "87e0a01ea0c5": {
-   "title": "Nvidia avbryter leveranser av AI-chip till Kina mitt under amerikansk granskning",
-   "summary": "Nvidia har stoppat leveranser av minst fyra chipmodeller för artificiell intelligens till kinesiska kunder på grund av ökad granskning av efterlevnaden av exportkontrollen. Detta drag sker samtidigt som en kinesisk tjänsteman avgick efter en skandal kring chipsmuggling som involverade Megaspeed, vilket enligt uppgift ledde till att Nvidias VD Jensen Huang tillfälligt avgick.",
-   "whyItMatters": "Situationen belyser de pågående ansträngningarna från Washington att begränsa flödet av avancerade AI-chip till Kina.",
-   "location": "Kina"
+  "55de7e2bd680": {
+   "title": "Zelensky anklagar Trump för att ta Rysslands sida framför fredsavtalet",
+   "summary": "President Volodymyr Zelensky sade att Donald Trumps kommentarer vid G20-toppmötet i Miami tydde på att Trump stödde Ryssland. Trump sade att hans",
+   "whyItMatters": "Kommentarerna avser det pågående konflikten mellan Ryssland och Ukraina.",
+   "location": "Ukraina"
   },
-  "4884ae4445ed": {
-   "title": "Nordkorea planerar revideringar av sin kärnvapeninställning mitt i regionala spänningar",
-   "summary": "Nordkorea tillkännagav planer på att revidera sin kärnvapenförsvarspolicy och vidta \"avgörande\" steg för att stärka sin kärnvapenkapacitet. De angivna skälen till denna omställning inkluderar ökande militär samverkan mellan USA, Sydkorea och Japan samt det som Nordkorea beskriver som ökande fientlighet från USA och dess allierade.",
-   "whyItMatters": "Nordkorea har blivit en nyckelallierad till Kreml och skickar trupper för att stödja Rysslands invasion av Ukraina i utbyte mot ekonomiska fördelar och militär teknik.",
-   "location": "Nordkorea"
+  "e2514d4d7a7d": {
+   "title": "Fem döda, 23 sjukhusinlagda efter att ha ätit hjärtbjörnskött infekterat med antrax i Kenya",
+   "summary": "Fem personer har dött och 23 har vårdats på sjukhus i Kenya efter att ha konsumerat kött från en flodhäst som hittades död vid en flodbank. Myndigheterna uppger att djuret var infekterat med antraxbakterier. Myndigheterna uppmanar människor att undvika att slakta boskap hemma och har tillkännagivit karantänåtgärder.",
+   "whyItMatters": null,
+   "location": "Kenya"
+  },
+  "955893cdb2b0": {
+   "title": "Nvidias VD Jensen Huang erkände inför kongressen att det fanns fler kontakter med utländska medborgare",
+   "summary": "Nvidias VD Jensen Huang erkände under en hemlighållen utfrågning i den amerikanska kongressen att han hade haft sexuella förbindelser med fler utländska medborgare än vad som tidigare hade offentliggjorts. Källor tyder på att han avslöjade förbindelser med minst två fler kvinnor, en från Slovenien och minst en från Taiwan.",
+   "whyItMatters": "Offentliggörandena kommer sannolikt att intensifiera granskningen av Huangs lämplighet att leda Nvidia.",
+   "location": "Förenta staterna"
+  },
+  "bf86ee860130": {
+   "title": "Kanadas spetschef kopplar Iran till attackerna mot synagogor och det amerikanska konsulatet i Toronto",
+   "summary": "Dan Rogers, chef för den kanadensiska säkerhetsspionagetjänsten, uppger att ett nätverk för hyrvapen som riktar in sig på synagogor och det amerikanska konsulatet i Toronto sannolikt är kopplat till den iranska regeringen. Attackerna följde på en rad drive-by-skottlossningar som riktade sig mot judiska företag och synagogor i Toronto.",
+   "whyItMatters": "Rogers redogjorde också för andra hot som Kanada står inför, inklusive utländsk inblandning från Kina och Ryssland.",
+   "location": "Kanada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Tidigare amerikansk marinman utlämnad från Australien för att ställas inför anklagelser om pilotutbildning i Kina",
+   "summary": "Den tidigare amerikanske marinpiloten Daniel Duggan har utlämnats från Australien till USA. Duggan anklagas för att olagligen ha tränat kinesiska militärpiloter medan han arbetade för en sydafrikansk flygskola.",
+   "whyItMatters": null,
+   "location": "Australien/Förenta staterna"
   }
  }
 }

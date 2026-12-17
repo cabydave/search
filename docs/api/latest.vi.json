@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-16",
- "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm các hoạt động ngoại giao quan trọng xoay quanh xung đột Ukraine, với việc trao đổi tù nhân và các cuộc thảo luận G20. Các tin tức lớn khác liên quan đến diễn biến chính trị trong nước tại nhiều quốc gia, các vấn đề môi trường và các hoạt động an ninh quốc tế.",
+ "date": "2026-12-17",
+ "overview": "Các sự kiện toàn cầu hôm nay bao gồm các vụ việc quân sự tại Syria và các cuộc trao đổi tù nhân quan trọng giữa Nga và Ukraine. Các tin tức lớn khác liên quan đến diễn biến chính trị tại Philippines và Israel, cùng với những mối lo ngại về sức khỏe tại Kenya và các vấn đề an ninh quốc tế tại Canada.",
  "events": {
-  "dd44b463467c": {
-   "title": "Nga và Ukraine trao đổi 500 tù binh mỗi bên",
-   "summary": "Nga và Ukraine đã trao đổi ít nhất 500 tù binh mỗi bên vào thứ Ba, trong khuôn khổ một cuộc trao đổi tù binh quy mô lớn. Cuộc trao đổi được Mỹ và Các Tiểu vương quốc Ả Rập Thống nhất làm trung gian, với phần đầu tiên diễn ra tại Belarus.",
-   "whyItMatters": "Tổng thống Mỹ Donald Trump tuyên bố rằng mỗi bên sẽ trao đổi khoảng 1.702 tù nhân trong tuần này.",
+  "96cc86a760df": {
+   "title": "Cuộc không kích của Israel khiến bốn nhân viên gìn giữ hòa bình Liên Hợp Quốc thiệt mạng ở miền nam Syria",
+   "summary": "Theo báo cáo, quân đội Israel đã dùng pháo binh tấn công một trạm của Liên Hợp Quốc ở miền nam Syria, khiến bốn nhân viên gìn giữ hòa bình Nepal thiệt mạng và mười nhân viên Liên Hợp Quốc khác bị thương. Quân đội Israel cho biết cuộc tấn công là vô tình, trong khi chính phủ Syria lên án sự việc là một \"cuộc tấn công trắng trợn\" vào cơ sở của Liên Hợp Quốc.",
+   "whyItMatters": "Sự việc đã khiến thủ tướng mới của Israel ra lệnh điều tra và khiến Nepal yêu cầu điều tra vụ tấn công.",
+   "location": "Syria"
+  },
+  "b6a28680fcd6": {
+   "title": "Cuộc trao đổi tù nhân Ukraine-Nga lớn nhất diễn ra tại Belarus",
+   "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi giữa Nga và Ukraine tại Belarus trong khoảng thời gian từ thứ Ba đến thứ Tư. Thông qua hoạt động này, dự kiến sẽ bảo đảm việc thả 3.404 quân nhân của cả hai bên. Các đặc phái viên Mỹ Kushner và Witkoff đã tham dự cuộc trao đổi.",
+   "whyItMatters": "Các sứ giả Mỹ đang tìm cách thể hiện kết quả trong các cuộc đàm phán hòa bình sau những lời chỉ trích rằng họ đã quá nhượng bộ với Nga.",
    "location": "Belarus"
   },
-  "ff95d22c5b5c": {
-   "title": "Các nhà lãnh đạo châu Âu đối đầu với Putin về cuộc chiến Ukraine tại Hội nghị thượng đỉnh G20",
-   "summary": "Các nhà lãnh đạo châu Âu đã đối đầu với Tổng thống Nga Vladimir Putin tại hội nghị thượng đỉnh G20 ở Miami, kêu gọi ông chấm dứt chiến tranh ở Ukraine. Putin đã có bài phát biểu qua video hiếm hoi tại hội nghị thượng đỉnh, nói rằng Nga sẵn sàng hòa bình với Ukraine, đồng thời bác bỏ những chỉ trích từ phương Tây về các hành động quân sự của Moskva.",
-   "whyItMatters": "Sự kiện đã làm nổi bật việc nhà lãnh đạo Nga phớt lờ áp lực quốc tế liên quan đến xung đột ở Ukraine.",
-   "location": "Ukraina"
+  "df86d26f48ec": {
+   "title": "Thượng viện Philippines bỏ phiếu về việc luận tội Phó Tổng thống Sara Duterte",
+   "summary": "Thượng viện Philippines đang bỏ phiếu về việc luận tội Phó Tổng thống Sara Duterte với cáo buộc tích lũy tài sản không giải trình được. Kết quả bỏ phiếu dự kiến sẽ xác định liệu bà có được minh oan hay bị kết tội, điều này có thể dẫn đến việc bà bị cách chức.",
+   "whyItMatters": "Một bản án kết tội sẽ khiến bà mất chức vụ và khiến bà không đủ điều kiện ứng cử vào các chức vụ công trong tương lai.",
+   "location": "Philippines"
   },
-  "7e7416beac9b": {
-   "title": "Tổng thống lâm thời Venezuela ân xá hơn 1.000 người",
-   "summary": "Tổng thống lâm thời Venezuela, Delcy Rodríguez, hôm thứ Hai đã công bố một sắc lệnh ân xá tổng thống, mô tả đây là sắc lệnh ân xá lớn nhất trong lịch sử nước này. Sắc lệnh này đã dẫn đến việc trả tự do cho hơn 1.000 người, bao gồm hàng trăm người đang bị giam giữ. Một số báo cáo cho thấy khoảng 300 trong số những người được ân xá đang ở trong tù, trong khi các nhóm vận động báo cáo việc trả tự do cho hơn 141 tù nhân chính trị.",
-   "whyItMatters": "Động thái này diễn ra trong bối cảnh Washington gây sức ép lên Caracas yêu cầu trả tự do cho các tù nhân chính trị sau khi Nicolas Maduro bị lật đổ.",
-   "location": "Venezuela"
-  },
-  "eb7f1be53bbb": {
-   "title": "Thủ hiến cánh hữu cực đoan ở Sachsen-Anhalt lên kế hoạch thành lập văn phòng \"hồi hương",
-   "summary": "Ulrich Siegmund, thủ hiến bang Saxony-Anhalt mới thuộc phe cực hữu, đã công bố kế hoạch thành lập một văn phòng \"hồi hương\". Văn phòng này nhằm đẩy nhanh việc trục xuất những người di cư không có quyền ở lại. Siegmund cũng tuyên bố kế hoạch áp đặt \"yêu cầu lao động bắt buộc\" đối với những người xin tị nạn.",
-   "whyItMatters": "Thông báo này đánh dấu lần đầu tiên một thủ tướng cực hữu nắm quyền ở Đức kể từ thời kỳ Quốc xã.",
-   "location": "Đức"
-  },
-  "0204dd98b73e": {
-   "title": "Hàng chục người bị mắc kẹt sau vụ nổ chết người tại mỏ than Ấn Độ",
-   "summary": "Một vụ nổ tại một mỏ than ở miền đông Ấn Độ đã khiến ít nhất 50 thợ mỏ bị mắc kẹt dưới lòng đất. Các nỗ lực cứu hộ gặp khó khăn do nồng độ khí độc cao nguy hiểm, bao gồm cả carbon monoxide.",
-   "whyItMatters": null,
-   "location": "Ấn Độ"
-  },
-  "bba16607f4cf": {
-   "title": "Nhà lãnh đạo bộ tộc Raoni Metuktire qua đời ở tuổi 94",
-   "summary": "Raoni Metuktire, một nhà lãnh đạo người bản địa đến từ Brazil, đã qua đời. Ông đã được quốc tế công nhận nhờ hàng thập kỷ hoạt động vì việc chống lại sự tàn phá môi trường và bảo vệ đất đai của người bản địa.",
-   "whyItMatters": "Ông đã góp phần đưa việc bảo vệ rừng mưa Amazon thu hút sự chú ý của cộng đồng quốc tế.",
-   "location": "Brazil"
-  },
-  "c56731cdcd2f": {
-   "title": "Cán bộ nhập cư bị buộc tội giết người cấp độ hai trong vụ sát hại Alex Pretti",
-   "summary": "Một công tố viên Minnesota đã buộc tội Jesus Ochoa, một viên chức di trú liên bang 44 tuổi, tội giết người cấp độ hai trong cái chết của Alex Pretti, một y tá khoa chăm sóc tích cực. Pretti bị sát hại trong một chiến dịch trấn áp di trú hỗn loạn tại Minneapolis. Ochoa bị cáo buộc đã bắn Pretti tám phát, khi Pretti đang theo dõi các nhân viên di trú.",
-   "whyItMatters": "Sự việc đã khơi mào các cuộc biểu tình hằng ngày tại Minneapolis.",
+  "742acd2242d7": {
+   "title": "Trump phủ quyết dự luật yêu cầu công bố hồ sơ của Jeffrey Epstein",
+   "summary": "Tổng thống Donald Trump đã phủ quyết Đạo luật Minh bạch Hồ sơ Epstein II, vốn nhằm buộc phải công bố thêm tài liệu liên quan đến Jeffrey Epstein. Dự luật đã được Quốc hội thông qua với tỷ lệ áp đảo trước khi bị phủ quyết. Trump tuyên bố đạo luật này \"rõ ràng vi hiến\".",
+   "whyItMatters": "Dự luật này lẽ ra sẽ trao cho các nạn nhân của Epstein quyền được tiếp cận toàn bộ hồ sơ liên quan đến bản thân, bao gồm các báo cáo của FBI.",
    "location": "Hoa Kỳ"
   },
-  "a5b76c7e1491": {
-   "title": "Người đứng đầu cơ quan Nhân quyền Liên Hợp Quốc đặt câu hỏi về cách tiến hành chiến dịch chống băng đảng ở Haiti khiến gần 300 người thiệt mạng",
-   "summary": "Liên Hợp Quốc đã báo cáo rằng gần 300 người thiệt mạng và 150 người bị thương trong một chiến dịch an ninh nhằm vào các băng nhóm tại Carrefour, Haiti, từ ngày 2 đến ngày 10 tháng 12. Chiến dịch này có sự tham gia của cảnh sát Haiti và binh sĩ El Salvador. Người đứng đầu bộ phận nhân quyền của Liên Hợp Quốc cho biết số người thiệt mạng thực tế có khả năng cao hơn.",
-   "whyItMatters": "Người đứng đầu lĩnh vực nhân quyền của Liên Hợp Quốc kêu gọi điều tra các chiến thuật được sử dụng trong chiến dịch.",
-   "location": "Haiti"
+  "51d420bd69d6": {
+   "title": "Thủ tướng Israel lên án các vụ tấn công phân biệt chủng tộc nhằm vào người Ả Rập trong các cuộc biểu tình chống chính phủ",
+   "summary": "Thủ tướng Gadi Eisenkot lên án các vụ tấn công người Ả Rập trong các cuộc biểu tình chống chính phủ tại Jerusalem, cho rằng những người biểu tình đã vượt qua \"giới hạn đỏ\" khi tấn công người đi đường và người lái xe. Eisenkot quy trách nhiệm về bạo lực này cho \"sự kích độc hại\" và cam kết trấn áp bạo lực phân biệt chủng tộc nhằm vào công dân Ả Rập.",
+   "whyItMatters": "Các cuộc biểu tình diễn ra trong lúc chính phủ Eisenkot cần phiếu bầu của nhóm thiểu số Ả Rập.",
+   "location": "Israel"
   },
-  "87e0a01ea0c5": {
-   "title": "Nvidia tạm dừng việc giao chip AI sang Trung Quốc giữa lúc Mỹ giám sát chặt chẽ",
-   "summary": "Nvidia đã ngừng giao ít nhất bốn mẫu chip trí tuệ nhân tạo cho các khách hàng Trung Quốc do sự giám sát gia tăng đối với việc tuân thủ kiểm soát xuất khẩu. Động thái này diễn ra sau khi một lãnh đạo Trung Quốc từ chức trong bối cảnh vụ bê bối buôn lậu chip liên quan đến Megaspeed, theo thông tin được đưa ra đã khiến CEO Nvidia Jensen Huang tạm thời từ chức.",
-   "whyItMatters": "Tình hình này làm nổi bật những nỗ lực đang diễn ra của Washington nhằm hạn chế dòng chip AI tiên tiến chảy vào Trung Quốc.",
-   "location": "Trung Quốc"
+  "55de7e2bd680": {
+   "title": "Zelensky cáo buộc Trump đứng về phía Nga thay vì thỏa thuận hòa bình",
+   "summary": "Tổng thống Volodymyr Zelensky tuyên bố rằng những phát biểu của Donald Trump tại hội nghị thượng đỉnh G20 ở Miami cho thấy Trump đang ủng hộ Nga. Trump tuyên bố rằng ông",
+   "whyItMatters": "Các bình luận liên quan đến cuộc xung đột đang diễn ra giữa Nga và Ukraine.",
+   "location": "Ukraine"
   },
-  "4884ae4445ed": {
-   "title": "Triều Tiên lên kế hoạch sửa đổi lập trường hạt nhân giữa bối cảnh căng thẳng khu vực",
-   "summary": "Triều Tiên đã công bố kế hoạch sửa đổi chiến lược phòng thủ hạt nhân của mình và thực hiện các bước \"quyết đoán\" nhằm tăng cường năng lực hạt nhân. Những lý do được nêu cho sự chuyển hướng này bao gồm sự hợp tác quân sự ngày càng gia tăng giữa Mỹ, Hàn Quốc và Nhật Bản, cùng với điều mà Triều Tiên mô tả là sự thù địch ngày càng gia tăng từ phía Mỹ và các đồng minh của nước này.",
-   "whyItMatters": "Triều Tiên đã trở thành đồng minh then chốt của Điện Kremlin, gửi quân hỗ trợ Nga xâm lược Ukraine để đổi lấy lợi ích kinh tế và công nghệ quân sự.",
-   "location": "Triều Tiên"
+  "e2514d4d7a7d": {
+   "title": "Năm người tử vong, 23 người nhập viện sau khi ăn thịt hà mã nhiễm bệnh than tại Kenya",
+   "summary": "Năm người đã tử vong và 23 người phải nhập viện tại Kenya sau khi tiêu thụ thịt của một con hà mã được phát hiện chết trên bờ sông. Các quan chức cho biết con vật này nhiễm vi khuẩn than. Nhà chức trách đang kêu gọi người dân tránh giết mổ gia súc tại nhà và đã công bố các biện pháp cách ly.",
+   "whyItMatters": null,
+   "location": "Kenya"
+  },
+  "955893cdb2b0": {
+   "title": "Giám đốc điều hành Nvidia Jensen Huang thừa nhận với Quốc hội rằng có thêm các mối quan hệ với công dân nước ngoài",
+   "summary": "Giám đốc điều hành Nvidia Jensen Huang thừa nhận đã có quan hệ tình dục với nhiều công dân nước ngoài hơn so với thông tin từng được tiết lộ trước đó trong một phiên điều trần bí mật của Quốc hội Mỹ. Các nguồn tin cho biết ông đã tiết lộ quan hệ với ít nhất thêm hai phụ nữ, một người đến từ Slovenia và ít nhất một người đến từ Đài Loan.",
+   "whyItMatters": "Các thông tin được công bố có khả năng làm gia tăng sự giám sát đối với việc Huang có phù hợp để lãnh đạo Nvidia hay không.",
+   "location": "Hoa Kỳ"
+  },
+  "bf86ee860130": {
+   "title": "Người đứng đầu cơ quan tình báo Canada liên hệ Iran với các vụ tấn công vào các giáo đường Do Thái và Lãnh sự quán Mỹ ở Toronto",
+   "summary": "Dan Rogers, giám đốc Cơ quan Tình báo An ninh Canada, tuyên bố rằng một mạng lưới thuê súng nhắm vào các giáo đường Do Thái và Lãnh sự quán Hoa Kỳ tại Toronto có khả năng liên quan đến chính phủ Iran. Các vụ tấn công diễn ra sau một loạt vụ nổ súng từ xa nhắm vào các cơ sở kinh doanh của người Do Thái và các giáo đường Do Thái tại Toronto.",
+   "whyItMatters": "Rogers cũng đã trình bày chi tiết các mối đe dọa khác mà Canada đang phải đối mặt, bao gồm sự can thiệp từ nước ngoài của Trung Quốc và Nga.",
+   "location": "Canada"
+  },
+  "fc9b9c2746d2": {
+   "title": "Cựu lính Thủy quân Lục chiến Mỹ bị dẫn độ từ Úc để đối mặt các cáo buộc huấn luyện phi công cho Trung Quốc",
+   "summary": "Cựu phi công Thủy quân Lục chiến Mỹ Daniel Duggan đã bị dẫn độ từ Úc sang Hoa Kỳ. Duggan bị cáo buộc đã huấn luyện trái phép các phi công quân sự Trung Quốc trong khi làm việc tại một trường bay Nam Phi.",
+   "whyItMatters": null,
+   "location": "Úc/Hoa Kỳ"
   }
  }
 }

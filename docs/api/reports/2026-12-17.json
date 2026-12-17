@@ -1,0 +1,747 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T09:53:49Z",
+ "summarizer": "local-llm",
+ "overview": "Global events today include military incidents in Syria and significant prisoner exchanges between Russia and Ukraine. Other major stories involve political developments in the Philippines and Israel, alongside health scares in Kenya and international security concerns in Canada.",
+ "stats": {
+  "sources": 26,
+  "articles": 552,
+  "clusters": 394
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "96cc86a760df",
+   "rank": 1,
+   "score": 10.184,
+   "category": "konflikt",
+   "title": "Israeli Strike Kills Four UN Peacekeepers in Southern Syria",
+   "summary": "The Israeli military reportedly struck a UN post in southern Syria with artillery, resulting in the deaths of four Nepalese peacekeepers and injuries to ten other UN staff. The Israeli military stated the strike was inadvertent, while the Syrian government condemned the incident as a 'blatant attack' on a UN site.",
+   "whyItMatters": "The incident prompted the new Israeli prime minister to order an investigation and led Nepal to demand a probe into the attack.",
+   "location": "Syria",
+   "sourceCount": 10,
+   "regions": [
+    "europe",
+    "americas",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-16T18:54:54Z",
+   "lastSeen": "2026-12-17T08:35:06Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+     "publishedAt": "2026-12-16T20:13:49Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+     "publishedAt": "2026-12-16T20:19:39Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+     "publishedAt": "2026-12-16T21:15:51Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Four peacekeepers killed by Israeli strike on U.N. facility in Syria",
+     "url": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
+     "publishedAt": "2026-12-16T23:11:00Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-17T04:43:02Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+     "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+     "publishedAt": "2026-12-17T08:35:06Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Israel kills 4 UN peacekeepers in Syria, voices regret",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-kills-4-un-peacekeepers-in-syria-voices-regret",
+     "publishedAt": "2026-12-17T00:03:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
+     "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+     "publishedAt": "2026-12-16T18:54:54Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+     "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+     "publishedAt": "2026-12-17T02:27:17Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+     "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+     "publishedAt": "2026-12-16T22:36:49Z"
+    }
+   ]
+  },
+  {
+   "id": "b6a28680fcd6",
+   "rank": 2,
+   "score": 8.909,
+   "category": "konflikt",
+   "title": "Largest Ukraine-Russia Prisoner Swap Occurs in Belarus",
+   "summary": "Over 2,000 prisoners of war were exchanged between Russia and Ukraine in Belarus between Tuesday and Wednesday. The operation is expected to secure the release of 3,404 servicemen from both sides. US envoys Kushner and Witkoff attended the exchange.",
+   "whyItMatters": "The US envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
+   "location": "Belarus",
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "americas",
+    "asia",
+    "africa"
+   ],
+   "firstSeen": "2026-12-16T06:48:18Z",
+   "lastSeen": "2026-12-17T04:27:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-16T14:22:58Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+     "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+     "publishedAt": "2026-12-16T23:18:04Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Russia and Ukraine Swap Record Number of POWs",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+     "publishedAt": "2026-12-17T02:52:25Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+     "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+     "publishedAt": "2026-12-17T03:04:41Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "publishedAt": "2026-12-16T06:48:18Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+     "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
+     "publishedAt": "2026-12-16T08:34:08Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
+     "url": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned",
+     "publishedAt": "2026-12-16T11:18:54Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
+     "url": "http://www.africanews.com/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned/",
+     "publishedAt": "2026-12-16T11:19:09Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Emotional return home for Ukrainian soldiers after prisoner swap with Russia",
+     "url": "https://www.cbsnews.com/video/emotional-return-home-for-ukrainian-soldiers-after-prisoner-swap-with-russia/",
+     "publishedAt": "2026-12-16T14:10:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Prisoner swap begins between Russia and Ukraine",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+     "publishedAt": "2026-12-16T15:41:27Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia hits Ukraine with deadly strikes despite start of prisoner swap",
+     "url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
+     "publishedAt": "2026-12-16T17:54:01Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Russia and Ukraine exchange 1,000 prisoners in largest swap of nearly five-year war",
+     "url": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/",
+     "publishedAt": "2026-12-16T18:15:53Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Inside largest Ukraine-Russia prisoner swap since war began",
+     "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/",
+     "publishedAt": "2026-12-17T00:32:31Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+     "publishedAt": "2026-12-17T00:37:15Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Hundreds freed in second part of major Russia-Ukraine POW swap",
+     "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
+     "publishedAt": "2026-12-17T04:27:00Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
+     "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
+     "publishedAt": "2026-12-16T13:35:52Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war",
+     "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
+     "publishedAt": "2026-12-16T18:53:50Z"
+    }
+   ]
+  },
+  {
+   "id": "df86d26f48ec",
+   "rank": 3,
+   "score": 8.397,
+   "category": "politika",
+   "title": "Philippine Senate Votes on Impeachment of Vice President Sara Duterte",
+   "summary": "The Philippine Senate is voting on the impeachment of Vice President Sara Duterte on charges of accumulating unexplained wealth. The vote is expected to determine whether she will be acquitted or convicted, which could lead to her removal from office.",
+   "whyItMatters": "A conviction would remove her from office and disqualify her from running for future public office.",
+   "location": "Philippines",
+   "sourceCount": 7,
+   "regions": [
+    "asia",
+    "americas",
+    "mideast",
+    "europe"
+   ],
+   "firstSeen": "2026-12-17T02:00:12Z",
+   "lastSeen": "2026-12-17T09:49:20Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Will Philippines’ impeachment voting on Sara Duterte see last-minute drama?",
+     "url": "https://www.scmp.com/week-asia/politics/article/3378370/will-philippines-impeachment-voting-sara-duterte-see-last-minute-drama",
+     "publishedAt": "2026-12-17T02:00:12Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+     "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+     "publishedAt": "2026-12-17T05:01:57Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Philippine Senate ousts VP Sara Duterte as impeachment trial ends",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+     "publishedAt": "2026-12-17T07:49:32Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+     "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+     "publishedAt": "2026-12-17T09:04:16Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+     "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+     "publishedAt": "2026-12-17T09:29:10Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Philippines votes to impeach Vice President Sara Duterte",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+     "publishedAt": "2026-12-17T09:35:43Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "publishedAt": "2026-12-17T09:44:20Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Philippine Senate convenes for ruling in Sara Duterte impeachment trial",
+     "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/",
+     "publishedAt": "2026-12-17T06:17:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Vote by Philippine senators to oust or acquit VP Duterte will have impact",
+     "url": "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226",
+     "publishedAt": "2026-12-17T07:06:18Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Philippine Senate convicts V-P Sara Duterte, disqualifies her from future office",
+     "url": "https://www.thehindu.com/news/international/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/article71826541.ece",
+     "publishedAt": "2026-12-17T09:49:20Z"
+    }
+   ]
+  },
+  {
+   "id": "742acd2242d7",
+   "rank": 4,
+   "score": 8.255,
+   "category": "pravo",
+   "title": "Trump Vetoes Bill Requiring Release of Jeffrey Epstein Files",
+   "summary": "President Donald Trump vetoed the Epstein Files Transparency Act II, which sought to mandate the release of more documents related to Jeffrey Epstein. The bill was overwhelmingly approved by Congress before the veto. Trump stated the legislation was \"patently unconstitutional.\"",
+   "whyItMatters": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+   "location": "United States",
+   "sourceCount": 8,
+   "regions": [
+    "asia",
+    "europe",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-17T04:26:27Z",
+   "lastSeen": "2026-12-17T09:31:08Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Trump vetoes Epstein bill minutes before midnight deadline",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+     "publishedAt": "2026-12-17T05:09:15Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Trump vetoes Epstein files bill minutes before deadline",
+     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+     "publishedAt": "2026-12-17T05:45:15Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Trump vetoes bill to release Epstein files: ‘old, yesterday’s news’",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378427/trump-vetoes-bill-release-epstein-files-old-yesterdays-news",
+     "publishedAt": "2026-12-17T05:50:35Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump defends decision to veto Epstein bill",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+     "publishedAt": "2026-12-17T08:37:10Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump vetoes Epstein files bill: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+     "publishedAt": "2026-12-17T09:22:55Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Trump vetoes Epstein files bill minutes before deadline",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-17T09:31:08Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump vetoes Epstein bill requiring release of more files",
+     "url": "https://www.straitstimes.com/world/united-states/trump-vetoes-new-bill-requiring-release-of-epstein-files",
+     "publishedAt": "2026-12-17T05:11:15Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+     "url": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
+     "publishedAt": "2026-12-17T07:25:26Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump vetoes bill forcing release of more Epstein files",
+     "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
+     "publishedAt": "2026-12-17T07:27:09Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Trump weighs last-minute veto of Epstein files bill ahead of midnight deadline: Report",
+     "url": "https://timesofindia.indiatimes.com/world/us/trump-weighs-last-minute-veto-of-epstein-files-bill-ahead-of-midnight-deadline-report/articleshow/136809242.cms",
+     "publishedAt": "2026-12-17T04:26:27Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "'Terrible for Republican': Trump vetoes Epstein files Bill minutes before deadline, House to challenge it",
+     "url": "https://timesofindia.indiatimes.com/world/us/terrible-for-republicans-trump-vetoes-epstein-files-bill-minutes-before-deadline-house-to-challenge-it/articleshow/136809816.cms",
+     "publishedAt": "2026-12-17T04:58:38Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+     "publishedAt": "2026-12-17T07:29:23Z"
+    }
+   ]
+  },
+  {
+   "id": "51d420bd69d6",
+   "rank": 5,
+   "score": 6.848,
+   "category": "spolecnost",
+   "title": "Israel PM Condemns Racist Attacks on Arabs During Anti-Government Protests",
+   "summary": "Prime Minister Gadi Eisenkot condemned attacks on Arabs during anti-government protests in Jerusalem, stating demonstrators crossed a \"red line\" by attacking passers-by and motorists. Eisenkot blamed the violence on \"poisonous incitement\" and vowed a crackdown on the racist violence against Arab citizens.",
+   "whyItMatters": "The protests occurred while Eisenkot's government needed the votes of the Arab minority.",
+   "location": "Israel",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "americas",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2026-12-16T08:01:20Z",
+   "lastSeen": "2026-12-17T04:17:18Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+     "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-16T16:02:12Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+     "publishedAt": "2026-12-17T03:24:27Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Arabs bear the brunt of anti-govt protests in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+     "publishedAt": "2026-12-17T04:17:18Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Israel's PM Gadi Eisenkot vows crackdown on 'racist' violence against Arab citizens",
+     "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
+     "publishedAt": "2026-12-16T08:01:20Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israel PM vows crackdown after 'racist' anti-Arab riot",
+     "url": "https://www.thehindu.com/news/international/israel-pm-vows-crackdown-after-racist-anti-arab-riot/article71824219.ece",
+     "publishedAt": "2026-12-16T17:08:21Z"
+    }
+   ]
+  },
+  {
+   "id": "55de7e2bd680",
+   "rank": 6,
+   "score": 5.76,
+   "category": "konflikt",
+   "title": "Zelensky Accuses Trump of Taking Russia's Side Over Peace Deal",
+   "summary": "President Volodymyr Zelensky stated that Donald Trump's comments at the G20 summit in Miami suggested Trump was supporting Russia. Trump stated that his",
+   "whyItMatters": "The comments relate to the ongoing conflict between Russia and Ukraine.",
+   "location": "Ukraine",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "africa",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-16T07:26:47Z",
+   "lastSeen": "2026-12-17T08:02:24Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-17T05:13:55Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Ukraine: Trump says Zelenskyy doesn't want deal to end war with Russia",
+     "url": "http://www.africanews.com/2026/12/16/ukraine-trump-says-zelenskyy-doesnt-want-deal-to-end-war-with-russia/",
+     "publishedAt": "2026-12-16T10:31:59Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Pix of the Day; 16 December, 2026- Trump: Zelenskyy doesn’t want peace deal",
+     "url": "http://www.africanews.com/2026/12/16/pix-of-the-day-16-december-2026-trump-zelenskyy-doesnt-want-peace-deal/",
+     "publishedAt": "2026-12-16T13:41:03Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump ‘taking Russia’s side’: Zelenskyy",
+     "url": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
+     "publishedAt": "2026-12-17T08:02:24Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+     "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+     "publishedAt": "2026-12-16T07:26:47Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace",
+     "url": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/",
+     "publishedAt": "2026-12-17T03:17:45Z"
+    }
+   ]
+  },
+  {
+   "id": "e2514d4d7a7d",
+   "rank": 7,
+   "score": 5.466,
+   "category": "zdravi",
+   "title": "Five Dead, 23 Hospitalized After Eating Anthrax-Infected Hippo Meat in Kenya",
+   "summary": "Five people have died and 23 have been hospitalized in Kenya after consuming meat from a hippo found dead on a river bank. Officials stated the animal was infected with anthrax bacteria. Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+   "whyItMatters": null,
+   "location": "Kenya",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-16T05:41:11Z",
+   "lastSeen": "2026-12-16T23:56:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+     "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-16T05:41:11Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+     "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-16T11:11:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Five die, 23 hospitalised in Kenya after eating anthrax-infected hippo meat",
+     "url": "https://www.straitstimes.com/world/five-die-23-hospitalised-in-kenya-after-eating-anthrax-infected-hippo-meat",
+     "publishedAt": "2026-12-16T23:56:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+     "url": "https://abcnews.com/International/wireStory/anthrax-infected-hippo-meat-kills-5-people-sends-138965933",
+     "publishedAt": "2026-12-16T07:30:16Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
+     "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
+     "publishedAt": "2026-12-16T09:26:46Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Anthrax-infected hippo meat kills 5 people, sends 23 others to hospital in Kenya",
+     "url": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
+     "publishedAt": "2026-12-16T09:41:49Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
+     "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
+     "publishedAt": "2026-12-16T11:56:16Z"
+    }
+   ]
+  },
+  {
+   "id": "955893cdb2b0",
+   "rank": 8,
+   "score": 4.732,
+   "category": "spolecnost",
+   "title": "Nvidia CEO Jensen Huang Acknowledged More Relationships With Foreign Nationals to Congress",
+   "summary": "Nvidia CEO Jensen Huang acknowledged having had sexual relationships with more foreign nationals than previously disclosed during a classified US congressional hearing. Sources indicate he disclosed relationships with at least two more women, one from Slovenia and at least one from Taiwan.",
+   "whyItMatters": "The disclosures are likely to intensify scrutiny of Huang's suitability to lead Nvidia.",
+   "location": "United States",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "americas",
+    "europe"
+   ],
+   "firstSeen": "2026-12-16T09:02:14Z",
+   "lastSeen": "2026-12-17T05:39:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-17T00:18:13Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners, sources say",
+     "url": "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-sources-say",
+     "publishedAt": "2026-12-16T19:37:23Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
+     "publishedAt": "2026-12-16T09:02:14Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+     "publishedAt": "2026-12-16T12:55:28Z"
+    },
+    {
+     "source": "MercoPress",
+     "title": "Huang told Congress of more relationships with foreigners than previously disclosed",
+     "url": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "publishedAt": "2026-12-17T05:39:00Z"
+    }
+   ]
+  },
+  {
+   "id": "bf86ee860130",
+   "rank": 9,
+   "score": 4.157,
+   "category": "spolecnost",
+   "title": "Canada's Spy Chief Links Iran to Toronto Attacks on Synagogues and US Consulate",
+   "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, stated that a gun-for-hire network targeting synagogues and the U.S. Consulate in Toronto is probably linked to the Iranian government. The attacks followed a series of drive-by shootings targeting Jewish businesses and synagogues in Toronto.",
+   "whyItMatters": "Rogers also detailed other threats facing Canada, including foreign interference from China and Russia.",
+   "location": "Canada",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-16T19:17:03Z",
+   "lastSeen": "2026-12-16T23:37:44Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+     "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+     "publishedAt": "2026-12-16T20:48:09Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+     "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+     "publishedAt": "2026-12-16T22:23:28Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+     "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+     "publishedAt": "2026-12-16T23:03:40Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Canada’s spy agency says shooting at US consulate in Toronto bears ‘hallmarks’ of Iran",
+     "url": "https://www.straitstimes.com/world/europe/canadas-spy-agency-says-shooting-at-us-consulate-in-toronto-bears-hallmarks-of-iran",
+     "publishedAt": "2026-12-16T19:17:03Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+     "url": "https://www.straitstimes.com/world/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india",
+     "publishedAt": "2026-12-16T22:36:18Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+     "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+     "publishedAt": "2026-12-16T23:37:44Z"
+    }
+   ]
+  },
+  {
+   "id": "fc9b9c2746d2",
+   "rank": 10,
+   "score": 3.92,
+   "category": "pravo",
+   "title": "Ex-US Marine Extradited from Australia to Face China Pilot Training Charges",
+   "summary": "Former US Marine pilot Daniel Duggan has been extradited from Australia to the United States. Duggan is accused of illegally training Chinese military pilots while working for a South African flight school.",
+   "whyItMatters": null,
+   "location": "Australia/United States",
+   "sourceCount": 3,
+   "regions": [
+    "mideast",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-17T02:24:00Z",
+   "lastSeen": "2026-12-17T07:37:42Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Former marine extradited to US over China pilot training allegations",
+     "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+     "publishedAt": "2026-12-17T04:47:38Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Ex-US Marine Duggan extradited from Australia to face Chinese training charges",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges",
+     "publishedAt": "2026-12-17T07:37:42Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
+     "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
+     "publishedAt": "2026-12-17T02:24:00Z"
+    }
+   ]
+  }
+ ]
+}

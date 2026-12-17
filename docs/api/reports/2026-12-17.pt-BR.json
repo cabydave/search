@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-17",
+ "overview": "Os eventos globais de hoje incluem incidentes militares na Síria e importantes trocas de prisioneiros entre a Rússia e a Ucrânia. Outras notícias importantes envolvem desdobramentos políticos nas Filipinas e em Israel, além de alertas de saúde no Quênia e preocupações com a segurança internacional no Canadá.",
+ "events": {
+  "96cc86a760df": {
+   "title": "Ataque israelense mata quatro forças de paz da ONU no sul da Síria",
+   "summary": "Segundo relatos, as forças israelenses atingiram um posto da ONU no sul da Síria com artilharia, resultando na morte de quatro efetivos nepaleses da força de paz e em ferimentos em outros dez funcionários da ONU. As forças israelenses afirmaram que o ataque foi acidental, enquanto o governo sírio condenou o incidente como um \"ataque flagrante\" a uma instalação da ONU.",
+   "whyItMatters": "O incidente levou o novo primeiro-ministro de Israel a ordenar uma investigação e fez o Nepal exigir uma apuração sobre o ataque.",
+   "location": "Síria"
+  },
+  "b6a28680fcd6": {
+   "title": "Maior troca de prisioneiros entre Ucrânia e Rússia ocorre na Bielorrússia",
+   "summary": "Mais de 2.000 prisioneiros de guerra foram trocados entre a Rússia e a Ucrânia na Bielorrússia entre terça e quarta-feira. Espera-se que a operação assegure a libertação de 3.404 militares de ambos os lados. Os enviados dos EUA, Kushner e Witkoff, participaram da troca.",
+   "whyItMatters": "Os enviados dos EUA buscam mostrar resultados nas negociações de paz após críticas de que têm sido muito brandos com a Rússia.",
+   "location": "Bielorrússia"
+  },
+  "df86d26f48ec": {
+   "title": "Senado das Filipinas Vota sobre Impeachment da Vice-Presidente Sara Duterte",
+   "summary": "O Senado das Filipinas está votando o impeachment da vice-presidente Sara Duterte sob a acusação de acumular riqueza inexplicável. Espera-se que a votação determine se ela será absolvida ou condenada, o que poderá levar à sua destituição do cargo.",
+   "whyItMatters": "Uma condenação a afastaria do cargo e a desqualificaria para concorrer a cargos públicos no futuro.",
+   "location": "Filipinas"
+  },
+  "742acd2242d7": {
+   "title": "Trump veta projeto que exige divulgação dos arquivos de Jeffrey Epstein",
+   "summary": "O presidente Donald Trump vetou o Ato de Transparência dos Arquivos Epstein II, que buscava determinar a divulgação de mais documentos relacionados a Jeffrey Epstein. O projeto de lei foi aprovado por esmagadora maioria no Congresso antes do veto. Trump afirmou que a legislação era \"claramente inconstitucional\".",
+   "whyItMatters": "O projeto de lei teria permitido que as vítimas de Epstein tivessem o direito de obter registros completos sobre si mesmas, incluindo relatórios do FBI.",
+   "location": "Estados Unidos"
+  },
+  "51d420bd69d6": {
+   "title": "Primeiro-ministro de Israel condena ataques racistas contra árabes durante protestos antigovernamentais",
+   "summary": "O primeiro-ministro Gadi Eisenkot condenou os ataques contra árabes durante protestos antigovernamentais em Jerusalém, afirmando que os manifestantes cruzaram uma \"linha vermelha\" ao atacar transeuntes e motoristas. Eisenkot atribuiu a violência ao \"incitamento venenoso\" e prometeu reprimir a violência racista contra cidadãos árabes.",
+   "whyItMatters": "Os protestos ocorreram enquanto o governo de Eisenkot precisava dos votos da minoria árabe.",
+   "location": "Israel"
+  },
+  "55de7e2bd680": {
+   "title": "Zelensky acusa Trump de ficar do lado da Rússia em vez de um acordo de paz",
+   "summary": "O presidente Volodymyr Zelensky afirmou que os comentários de Donald Trump na cúpula do G20 em Miami sugeriam que Trump estava apoiando a Rússia. Trump declarou que seu",
+   "whyItMatters": "Os comentários referem-se ao conflito em curso entre a Rússia e a Ucrânia.",
+   "location": "Ucrânia"
+  },
+  "e2514d4d7a7d": {
+   "title": "Cinco mortos, 23 hospitalizados após comerem carne de hipopótamo infectada com antraz no Quênia",
+   "summary": "Cinco pessoas morreram e 23 foram hospitalizadas no Quênia após consumirem carne de um hipopótamo encontrado morto na margem de um rio. Autoridades declararam que o animal estava infectado com bactérias do antraz. As autoridades estão pedindo às pessoas que evitem abater gado em casa e anunciaram medidas de quarentena.",
+   "whyItMatters": null,
+   "location": "Quênia"
+  },
+  "955893cdb2b0": {
+   "title": "CEO da Nvidia, Jensen Huang, reconhece mais relações com cidadãos estrangeiros ao Congresso",
+   "summary": "O CEO da Nvidia, Jensen Huang, reconheceu ter tido relações sexuais com mais cidadãos estrangeiros do que havia divulgado anteriormente durante uma audiência confidencial no Congresso dos EUA. Fontes indicam que ele revelou relações com pelo menos mais duas mulheres, uma da Eslovênia e pelo menos uma de Taiwan.",
+   "whyItMatters": "As divulgações provavelmente intensificarão a análise sobre a idoneidade de Huang para liderar a Nvidia.",
+   "location": "Estados Unidos"
+  },
+  "bf86ee860130": {
+   "title": "Chefe da Inteligência do Canadá liga Irã aos ataques a sinagogas e ao consulado dos EUA em Toronto",
+   "summary": "Dan Rogers, diretor do Serviço Canadense de Inteligência de Segurança, afirmou que uma rede de mercenários armados que ataca sinagogas e o Consulado dos EUA em Toronto provavelmente está ligada ao governo iraniano. Os ataques ocorreram após uma série de tiroteios a distância contra estabelecimentos judaicos e sinagogas em Toronto.",
+   "whyItMatters": "Rogers também detalhou outras ameaças que o Canadá enfrenta, incluindo interferência estrangeira da China e da Rússia.",
+   "location": "Canadá"
+  },
+  "fc9b9c2746d2": {
+   "title": "Ex-fuzileiro naval dos EUA extraditado da Austrália para responder a acusações de treinamento de pilotos na China",
+   "summary": "O ex-piloto fuzileiro naval dos EUA Daniel Duggan foi extraditado da Austrália para os Estados Unidos. Duggan é acusado de treinar ilegalmente pilotos militares chineses enquanto trabalhava em uma escola de voo da África do Sul.",
+   "whyItMatters": null,
+   "location": "Austrália/Estados Unidos"
+  }
+ }
+}
