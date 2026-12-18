@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2026-12-18",
+ "overview": "A mai globális hírek jelentős politikai fejleményeket tartalmaznak, többek között azt, hogy az Egyesült Államok Kongresszusa felülírta a vétót Jeffrey Epstein anyagaira vonatkozóan, valamint azt, hogy a filippínó Szenátus bűnösnek találta a alelnököt magyarázatlan vagyon miatt. A nemzetközi események közé tartozik továbbá az EU TikTok ellen kiszabott bírsága, valamint egy izraeli támadás, amelyben szíriában nepáli békefenntartók vesztették életüket.",
+ "events": {
+  "f313dae264ef": {
+   "title": "Az Egyesült Államok Kongresszusa felülírja Trump vétóját a Jeffrey Epstein-ügyekről szóló törvényjavaslaton",
+   "summary": "Az Egyesült Államok Háza és Szenátusa úgy szavazott, hogy kikerülje Donald Trump elnök azt a vétóját egy olyan törvényjavaslatra, amely a elítélt szexuális bűnöző, Jeffrey Epstein iratainak közzétételével, valamint az áldozatok jogainak megerősítésével foglalkozik. Ez a lépés Trump vétóját követte, amelyről azt nyilatkozta, hogy az az áldozatok magánéletének védelmét és a tisztviselők elleni jogi támadások megakadályozását szolgálja.",
+   "whyItMatters": "A felülírás kétpárti megszidást jelentett Trump elnök ellen, és jelezte csökkent befolyását Washingtonban.",
+   "location": "Egyesült Államok"
+  },
+  "e832d6e119cc": {
+   "title": "A filippínó Szenátus bűnösnek találta Sara Duterte alelnököt magyarázat nélküli vagyon miatt",
+   "summary": "A filippínó szenátorok bűnösnek találták Sara Duterte alelnököt abban, hogy impeachment-per során magyarázat nélküli vagyonra tett szert. A ítélet eltávolítja tisztségéből, és életre szóló tilalmat rendel el a közszolgálati tisztségekre való felvételre.",
+   "whyItMatters": "A bűnös ítélet kizárja abból, hogy 2028-ban elnökjelöltként indulhasson.",
+   "location": "Filippínák"
+  },
+  "f9df835fe3a7": {
+   "title": "Trump Béke Tanácsa és Egyiptom megállapodott a Gázai Rendőrség kiképzéséről",
+   "summary": "Donald Trump Béke Tanácsa és Egyiptom megállapodást írt alá arról, hogy új polgári rendőrséget képeznek Gázában. A megállapodás értelmében Egyiptom mintegy 3000 palesztinot képez. Ez az kezdeményezés a területen a Hamász uralmát helyettesítő biztonsági rendszabályokra vonatkozó terv része.",
+   "whyItMatters": "Az új polgári rendőrséget egy lépésnek tekintik a területen a Hamász uralmának helyettesítését célzó biztonsági intézkedések kialakítása felé.",
+   "location": "Gázai övezet"
+  },
+  "d749b15b5097": {
+   "title": "Az ausztrál vizsgálat nem talált hírszerzési kudarcot a Bondiban történt lőszersorozatban",
+   "summary": "Az ausztrál királyi bizottság azon vizsgálata, amely a Bondiban történt, 15 ember halálát okozó lőtámadásokat tárgyalta, nem talált biztonsági és jogvédelmi szervek hírszerzési hiányosságát. A jelentés azonban megállapította, hogy egy hibás eljárás lehetővé tette, hogy az egyik lövöldöző lőfegyver-engedélyt szerezzen.",
+   "whyItMatters": "A vizsgálat átfogó intézkedéseket javasolt az antiszemitizmus elleni küzdelemre, beleértve a fegyverlicencelés, az üldöző bűncselekmények bejelentése és az oktatás területén végrehajtandó reformokat.",
+   "location": "Ausztrália"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelenszkij azt vádolja Trumpot, hogy az ukrajnai háború kapcsán Oroszország oldalára áll",
+   "summary": "Volodimir Zelenszkij ukrán elnök azt vádolta Donald Trump amerikai elnökkel, hogy Oroszország oldalára állt, miután Trump arra utalt, hogy Ukrajna nem akarja befejezni a háborút. Zelenszkij kijelentette, hogy Oroszország nem kész valódi feszültségcsökkentésre vagy tartós fegyverszünetre. Ez a vezetők közötti nyilvános összetűzés után történt.",
+   "whyItMatters": "A cserepont kiemeli az Ukrajnában zajló konfliktus befejezésének lehetőségéről és időzítéséről fennálló eltérő nézeteket.",
+   "location": "Ukrajna"
+  },
+  "1fb89027d2d9": {
+   "title": "Az Egyesült Államok kereskedelmi minisztere, Lutnick az Alice Huang elleni vádemelést jósolja",
+   "summary": "Az Egyesült Államok kereskedelmi minisztere, Howard Lutnick egy szenátusi meghallgatáson azt nyilatkozta, hogy a Justícia Minisztérium „még nagyon hamar” vádat emel Alice Huang ellen, egy kínai üzletasszony ellen. Lutnick védelmezte az amerikai chipexport-kontrollokat, miközben a Nvidia-skandálushoz kapcsolódva beszélt.",
+   "whyItMatters": "A meghallgatáson Lutnickot kihallgatták arról, hogyan kezelte osztálya a mesterséges intelligencia fejlesztéséhez kulcsfontosságú fejlett chipek értékesítését.",
+   "location": "Egyesült Államok"
+  },
+  "bd47965bbbc2": {
+   "title": "Négy nepáli békefenntartó halt meg izraeli támadásban Szíriában",
+   "summary": "Egy izraeli tüzérségi támadás négy nepáli állampolgárt ölt meg, akik a ENSZ Elválasztó Megfigyelő Erők (UNDOF) részeként szolgáltak Dél-Szíriában. A incidens után nepáliak tiltakoztak az izraeli nagykövetség előtt Katmanduban, és az ENSZ küldöttei felelősségre vonást követeltek.",
+   "whyItMatters": "Az esemény arra késztette Nepál és az ENSZ küldötteit, hogy válaszokat és felelősségre vonást követeljenek Izraeltől.",
+   "location": "Szíria"
+  },
+  "a382a8b5c202": {
+   "title": "Luigi Mangione-t elítélik az UnitedHealthcare vezérigazgatójának megölése miatt",
+   "summary": "Luigi Mangione várhatóan a manhattani szövetségi bíróságon fog megjelenni ítélethirdetés céljából, miután beismerő vallomást tett arra, hogy 2024-ben halálosan lelőtte az UnitedHealthcare vezérigazgatóját, Brian Thompsonot. A szövetségi ügyészek életfogytig tartó börtönbüntetést kértek Mangione számára.",
+   "whyItMatters": null,
+   "location": "Egyesült Államok"
+  },
+  "df9b76a404fc": {
+   "title": "Az EU 1,9 milliárd eurós bírságot szabott ki a TikTokra a függőséget keltő tervezési funkciók miatt",
+   "summary": "Az Európai Unió digitális szabályozói rekordösszegű, 1,9 milliárd eurós (2 milliárd dolláros) bírságot szabtak ki a TikTokra. A bírságot a platform tervezési jellemzői miatt szabták ki, például a végtelen görgés és az automatikus lejátszás miatt, amelyekről a szabályozók azt állították, hogy károsak a felhasználókra. Az EU emellett elrendelte a platform tervezésének módosítását is.",
+   "whyItMatters": "Az Európai Bizottság azt vádolta a TikTokot, hogy figyelmen kívül hagyta addiktív tervezésének felhasználók jóllétére gyakorolt káros hatását.",
+   "location": "Európai Unió"
+  }
+ }
+}

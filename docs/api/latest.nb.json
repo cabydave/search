@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-17",
- "overview": "Verdenshendingar i dag omfattar militære hendingar i Syria og betydelege utvekslingar av fanger mellom Russland og Ukraina. Andre viktige saker gjeld politiske utviklingstrekk på Filippinene og i Israel, saman med helsealarmer i Kenya og internasjonale sikkerhetsutfordringar i Canada.",
+ "date": "2026-12-18",
+ "overview": "Dagens globale nyhende omfattar viktige politiske utviklingstrekk, mellom anna at USAs Kongress har overstyrt eit veto mot Jeffrey Epsteins dokumenter, og at Senatet på Filippinene har funne ein visepresident skyldig i uforklart formue. Internasjonale hendingar omfattar òg ei EU-bøte mot TikTok og ein israelsk angrep som drepte nepalesiske fredsbevarande styrker i Syria.",
  "events": {
-  "96cc86a760df": {
-   "title": "Israelsk angrep dreper fire FN-fredsbevararar i sørlege Syria",
-   "summary": "Den israelske militærmakta skal ha treft ein FN-post i sør-Syria med artilleri, noko som førte til at fire nepalesiske fredsbevararar døydde og at ti andre FN-ansatte vart skadde. Den israelske militærmakta hevda at angrepet var utilsiktet, medan den syriske regjeringa fordømte hendelsen som eit «åpenbart angrep» på ein FN-anlegg.",
-   "whyItMatters": "Hendinga fekk den nye israelske statsministeren til å be om ei gransking, og førte til at Nepal krevde ei gransking av angrepet.",
-   "location": "Syria"
+  "f313dae264ef": {
+   "title": "USAs Kongress overskrider Trumps veto mot lovforslaget om Jeffrey Epsteins dokumenter",
+   "summary": "Representantanettet og Senatet i USA røysta for å overkjøre president Donald Trumps veto mot lovgjeving som gjeld frigiving av dokument om den dømde seksualforbrytaren Jeffrey Epstein og styrking av ofrenes rettar. Denne handlinga kom etter Trumps veto, som han sa var meint å verne offrenes personvern og hindre juridiske angrep på tjenestemenn.",
+   "whyItMatters": "Overridinga representerte ei topartisk irettesettelse av president Trump og signaliserte den svekka innverknaden hans i Washington.",
+   "location": "USA"
   },
-  "b6a28680fcd6": {
-   "title": "Den største utvekslinga av fangar mellom Ukraina og Russland finn stad i Belarus",
-   "summary": "Meir enn 2 000 krigsfanger vart utveksla mellom Russland og Ukraina i Belarus mellom tysdag og onsdag. Operasjonen ventast å sikre frigivinga av 3 404 militærmenn på begge sider. Dei amerikanske sendemannane Kushner og Witkoff deltok i utvekslinga.",
-   "whyItMatters": "De amerikanske sendemennene søkjer å vise resultat i fredsforhandlingane etter kritikk for at dei har vore for milde overfor Russland.",
-   "location": "Belarus"
-  },
-  "df86d26f48ec": {
-   "title": "Filippinsk senat røystar om avsetjinga av visepresident Sara Duterte",
-   "summary": "Filippinsk senat røystar om avsetjinga av visepresident Sara Duterte på grunnlag av tiltale for å ha samla opp uforklart formue. Det er venta at avstemninga vil avgjere om ho blir frikjend eller dømd, noko som kan føre til at ho blir fjerna frå embetet.",
-   "whyItMatters": "Ein domfellelse ville fjerne henne frå embetet og gjere henne udyktig til å stille til framtidige offentlege verv.",
+  "e832d6e119cc": {
+   "title": "Filippinsk senat finner visepresident Sara Duterte skyldig i uforklart formue",
+   "summary": "Filippinske senatorar fann visepresident Sara Duterte skyldig i å ha samla opp uforklart formue under ein avsetjingsprosess. Dommen vil fjerne henne frå embetet og pålegge ei varig forbod mot offentlige verv.",
+   "whyItMatters": "Domfellinga utelukkar henne frå å kandidere til presidentvalget i 2028.",
    "location": "Filippinane"
   },
-  "742acd2242d7": {
-   "title": "Trump vetoer lovforslaget som krev frigiving av Jeffrey Epsteins dokumenter",
-   "summary": "President Donald Trump brukte veto mot Epstein Files Transparency Act II, som søkte å pålegge offentliggjering av fleire dokument knytta til Jeffrey Epstein. Lovforslaget vart med overveldande fleirtal godkjent av Kongressen før vetoet. Trump uttalte at lovgjevinga var «openbert grunnlovsstridig».",
-   "whyItMatters": "Lovforslaget ville ha gitt Epstein-offer rett til å få fullstendige opplysningar om seg sjøl, inkludert FBI-rapportar.",
-   "location": "USA"
+  "f9df835fe3a7": {
+   "title": "Trumps Fredsråd og Egypta blir enige om å trene Gazapolitistyrken",
+   "summary": "Fredsstyret til Donald Trump og Egypt har signert ein avtale om å utdanne ei ny sivil politistyrke i Gaza. Avtalen går ut på at Egypt utdanner om lag 3 000 palestinarar. Denne initiativet er ein del av planar for sikkerhetsordningar som skal erstatte Hamas-styret i territoriet.",
+   "whyItMatters": "Den nye sivile politistyrken blir sett på som eit steg mot å etablere tryggleikstiltak for å erstatte Hamas styre i territoriet.",
+   "location": "Gaza"
   },
-  "51d420bd69d6": {
-   "title": "Israels statsminister fordømer rasistiske angrep på araber under regjeringskritiske demonstrasjonar",
-   "summary": "Statsminister Gadi Eisenkot fordømde angrep på araber under regjeringskritiske demonstrasjonar i Jerusalem og sa at demonstrantane hadde krysset ei «raud linje» ved å angripe forbigåande og bilistar. Eisenkot la skylda for valdet på «følgjande oppfordringar» og lova ein hardhendt handling mot det rasistiske valdet mot arabiske borgarar.",
-   "whyItMatters": "Protestane fann stad medan Eisenkots regjering trengde stemmene til den arabiske minoriteten.",
-   "location": "Israel"
+  "d749b15b5097": {
+   "title": "Australsk gransking finn ingen etterretningsfeil i skuddslinga i Bondi",
+   "summary": "Ein australsk kongeleg kommisjonsgransking av skotepågangane i Bondi, der 15 personar vart drepte, fann ikkje nokon etterretningsfeil frå tryggleiksa og rettshandhevingsorgana. Rapporten fann likevel at ein mangelfull prosess gjorde det mogleg for ein av skyttarane å få løyve til skytevåpen.",
+   "whyItMatters": "Undersøkinga tilrådde omfattande tiltak for å bekjempe antisemittisme, inkludert reformer av våpenlisensiering, rapportering av hatkriminalitet og utdanning.",
+   "location": "Australia"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky beskylder Trump for å ta Russlands side framfor fredsavtalen",
-   "summary": "President Volodymyr Zelensky sa at kommentarane til Donald Trump på G20-toppmøtet i Miami tydde på at Trump støtta Russland. Trump sa at hans",
-   "whyItMatters": "Kommentarane gjeld den pågåande konflikten mellom Russland og Ukraina.",
+  "ae182dc7eb64": {
+   "title": "Zelensky beskylder Trump for å stå på Russlands side i Ukraina-krigen",
+   "summary": "Den ukrainske presidenten Volodymyr Zelensky beskyldde den amerikanske presidenten Donald Trump for å ta Russlands side etter at Trump antyda at Ukraina ikkje ville avslutte krigen. Zelensky sa at Russland ikkje er klart for verkeleg deeskalering eller ein varig våpenhvile. Dette skjedde etter eit offentleg oppgjer mellom leiarane.",
+   "whyItMatters": "Utvekslinga framhevar ulike syn på moglegheita og tidspunktet for å avslutte konflikten i Ukraina.",
    "location": "Ukraina"
   },
-  "e2514d4d7a7d": {
-   "title": "Fem døde, 23 innlagde etter å ha ete krokodillkjøtt smitta av antraks i Kenya",
-   "summary": "Fem personar har døydd og 23 er blitt innlagde på sjukehus i Kenya etter å ha konsumert kjøt frå ein hippos som vart funnen død ved ei elvebredd. Tilsynsmyndigheiter oppgav at dyret var smitta av antraksbakteriar. Myndigheitene oppmodar folk til å unngå å slakte husdyr heime og har kunngjort karantänetiltak.",
-   "whyItMatters": null,
-   "location": "Kenya"
-  },
-  "955893cdb2b0": {
-   "title": "Nvidias CEO Jensen Huang innrømma overfor Kongressen at det var fleire relasjoner til utlendingar",
-   "summary": "Nvidias administrerende direktør Jensen Huang innrømma under ein fortrolig høyring i den amerikanske kongressen at han hadde hatt seksuelle forhold til fleire utlendingar enn tidlegare opplyst. Kjelder indikerer at han opplyste om forhold til minst to kvinner til, éin frå Slovenia og minst éin frå Taiwan.",
-   "whyItMatters": "Opplysningane vil truleg intensivere granskinga av om Huang er eigna til å leie Nvidia.",
+  "1fb89027d2d9": {
+   "title": "USAs handelsminister Lutnick spår åtale mot Alice Huang",
+   "summary": "USAs handelsminister Howard Lutnick sa under ei høyring i Senatet at Justisdepartementet vil reise sak mot Alice Huang, ein kinesisk forretningskvinne, «svært svært snart». Lutnick forsvarte amerikanske eksportkontrollar for chipar medan han tok til orde om Nvidia-skandalen.",
+   "whyItMatters": "Høyringa innebar at Lutnick vart spurt om korleis departementet hans handterte salget av avanserte chipar som er avgjerande for utviklinga av KI.",
    "location": "USA"
   },
-  "bf86ee860130": {
-   "title": "Kanadas etterretningssjef knyter Iran til angrep i Toronto på synagoger og det amerikanske konsulatet",
-   "summary": "Dan Rogers, direktør for den kanadiske sikkerheits etterretningstenesta, uttalte at eit nettverk for leid skyting som rettar seg mot synagogar og det amerikanske konsulatet i Toronto, truleg er knytt til den iranske regjeringa. Angrepene kom etter ei rekkje drive-by-skottingar som retta seg mot jødiske verksemder og synagogar i Toronto.",
-   "whyItMatters": "Rogers gav òg detaljar om andre truslar Canada står overfor, inkludert utanlandsk innblanding frå Kina og Russland.",
-   "location": "Canada"
+  "bd47965bbbc2": {
+   "title": "Fire nepalesiske fredsbevararar drepte i israelsk angrep i Syria",
+   "summary": "Ein israelsk artilleriåtak drepte fire nepalesiske statsborgarar som tenesta i Dei sameinte nasjonane sine observatørstyrkar for avskjerming (UNDOF) i sør-Syria. Etter hendinga protesterte nepalesarar utanfor den israelske ambassaden i Kathmandu, og sendemenn frå FN har krevd ansvarlighet.",
+   "whyItMatters": "Hendinga førte til krav frå Nepal og sendemenn fra FN om svar og ansvarlighet frå Israel.",
+   "location": "Syria"
   },
-  "fc9b9c2746d2": {
-   "title": "Tidlegare amerikansk marineutøvar utlevert frå Australia for å møte anklagar om pilotopplæring i Kina",
-   "summary": "Den tidlegare amerikanske marinepiloten Daniel Duggan er utlevert frå Australia til USA. Duggan er beskyldt for ulovleg å trene kinesiske militærpilotar medan han arbeidde for ein sørafrikansk flyskule.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione skal dømmast for å ha drepe sjefen for UnitedHealthcare",
+   "summary": "Luigi Mangione er planlagd til å møte i den føderale domstolen i Manhattan for straffutmåling etter at han har erkjent seg skyldig i å ha skutt UnitedHealthcare-sjefen Brian Thompson til døde i 2024. De føderale påtalemaktene har bedt om livsvarig fengsel for Mangione.",
    "whyItMatters": null,
-   "location": "Australia/USA"
+   "location": "USA"
+  },
+  "df9b76a404fc": {
+   "title": "EU ileggar TikTok 1,9 milliardar euro i bøter for avhengigjande designfunksjonar",
+   "summary": "Digitale tilsynsmyndigheiter i Den europeiske unionen påla TikTok ei rekordbot på 1,9 milliardar euro (2 milliardar dollar). Bota vart pålagd på grunn av plattformens designfunksjonar, som uendeleg rulling og automatisk avspeling, som tilsynsmyndigheitene hevda var skadelege for brukarane. EU ba òg om endringar i plattformens design.",
+   "whyItMatters": "Den europeiske kommisjonen beskyldte TikTok for å ha forsømt den skadelege verknaden av det avhengighetsskapande designet sitt på brukarvelferda.",
+   "location": "Den europeiske unionen"
   }
  }
 }

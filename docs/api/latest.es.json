@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "es",
- "date": "2026-12-17",
- "overview": "Los acontecimientos globales de hoy incluyen incidentes militares en Siria e importantes intercambios de prisioneros entre Rusia y Ucrania. Otras noticias destacadas abarcan avances políticos en Filipinas e Israel, junto con alertas sanitarias en Kenia y preocupaciones por la seguridad internacional en Canadá.",
+ "date": "2026-12-18",
+ "overview": "Las noticias internacionales de hoy destacan importantes acontecimientos políticos, entre ellos que el Congreso de EE. UU. anule un veto sobre los archivos de Jeffrey Epstein y que el Senado filipino declare culpable de riqueza inexplicable a un vicepresidente. Entre los acontecimientos internacionales también se incluyen una multa de la UE contra TikTok y un ataque israelí que causó la muerte de efectivos de mantenimiento de la paz nepalíes en Siria.",
  "events": {
-  "96cc86a760df": {
-   "title": "Ataque israelí mata a cuatro cascos azules en el sur de Siria",
-   "summary": "Según informes, el ejército israelí atacó con artillería un puesto de las Naciones Unidas en el sur de Siria, lo que provocó la muerte de cuatro cascos azules nepalíes y heridas a otros diez miembros del personal de la ONU. El ejército israelí afirmó que el ataque fue accidental, mientras que el Gobierno sirio condenó el incidente como un \"ataque flagrante\" contra un emplazamiento de las Naciones Unidas.",
-   "whyItMatters": "El incidente llevó al nuevo primer ministro de Israel a ordenar una investigación y provocó que Nepal exigiera una indagación sobre el ataque.",
-   "location": "Siria"
+  "f313dae264ef": {
+   "title": "El Congreso de EE. UU. anula el veto de Trump al proyecto de ley sobre los archivos de Jeffrey Epstein",
+   "summary": "La Cámara de Representantes y el Senado de EE. UU. votaron para anular el veto del presidente Donald Trump a una legislación relativa a la publicación de archivos sobre el delincuente sexual condenado Jeffrey Epstein y al fortalecimiento de los derechos de las víctimas. Esta acción se produjo tras el veto de Trump, que afirmó que tenía como objetivo proteger la privacidad de las víctimas y evitar ataques legales contra funcionarios.",
+   "whyItMatters": "La anulación supuso una reprimenda bipartidista al presidente Trump y señaló su disminuida influencia en Washington.",
+   "location": "Estados Unidos"
   },
-  "b6a28680fcd6": {
-   "title": "Tiene lugar en Bielorrusia el mayor intercambio de prisioneros entre Ucrania y Rusia",
-   "summary": "Más de 2.000 prisioneros de guerra fueron intercambiados entre Rusia y Ucrania en Bielorrusia entre el martes y el miércoles. Se espera que la operación garantice la liberación de 3.404 militares de ambos bandos. Los enviados estadounidenses Kushner y Witkoff asistieron al intercambio.",
-   "whyItMatters": "Los enviados estadounidenses buscan mostrar resultados en las conversaciones de paz tras las críticas de que han sido demasiado blandos con Rusia.",
-   "location": "Bielorrusia"
-  },
-  "df86d26f48ec": {
-   "title": "El Senado de Filipinas vota sobre el juicio político contra la vicepresidenta Sara Duterte",
-   "summary": "El Senado de Filipinas está votando la destitución de la vicepresidenta Sara Duterte por cargos de acumulación de riqueza sin explicación. Se espera que la votación determine si será absuelta o condenada, lo que podría llevar a su destitución del cargo.",
-   "whyItMatters": "Una condena la apartaría del cargo y la inhabilitaría para presentarse a cargos públicos en el futuro.",
+  "e832d6e119cc": {
+   "title": "El Senado filipino declara culpable a la vicepresidenta Sara Duterte por riqueza inexplicable",
+   "summary": "Senadores filipinos declararon culpable a la vicepresidenta Sara Duterte de haber acumulado riqueza sin explicación durante un juicio político. El veredicto la destituirá del cargo e impondrá una prohibición permanente para ocupar cargos públicos.",
+   "whyItMatters": "La condena la inhabilita para presentarse a la presidencia en 2028.",
    "location": "Filipinas"
   },
-  "742acd2242d7": {
-   "title": "Trump vetó el proyecto de ley que exigía la publicación de los archivos de Jeffrey Epstein",
-   "summary": "El presidente Donald Trump vetó la Ley de Transparencia sobre los Archivos Epstein II, que buscaba obligar a la publicación de más documentos relacionados con Jeffrey Epstein. El proyecto de ley fue aprobado por abrumadora mayoría en el Congreso antes del veto. Trump afirmó que la legislación era \"patentemente inconstitucional\".",
-   "whyItMatters": "El proyecto de ley habría permitido a las víctimas de Epstein el derecho a obtener todos sus registros personales, incluidos los informes del FBI.",
-   "location": "Estados Unidos"
+  "c701d78dae3f": {
+   "title": "La primera ministra del Reino Unido, Burnham, propone sustituir la Cámara de los Lores por un Senado elegido",
+   "summary": "El primer ministro británico, Andy Burnham, anunció el jueves un plan de 10 años para sustituir la Cámara de los Lores, la cámara alta no electa del Parlamento, por un Senado elegido. La propuesta tiene como objetivo poner fin a los 700 años de historia de esta institución, que actualmente está compuesta por miembros designados. Burnham señaló que la nueva cámara alta tendría unos 400 miembros.",
+   "whyItMatters": "El plan representa un cambio profundo en el órgano legislativo del Reino Unido.",
+   "location": "Reino Unido"
   },
-  "51d420bd69d6": {
-   "title": "El primer ministro de Israel condena los ataques racistas contra árabes durante las protestas antigubernamentales",
-   "summary": "El primer ministro Gadi Eisenkot condenó los ataques contra árabes durante las protestas antigubernamentales en Jerusalén, y afirmó que los manifestantes habían traspasado una \"línea roja\" al atacar a transeúntes y conductores. Eisenkot atribuyó la violencia a la \"incitación venenosa\" y prometió reprimir con firmeza la violencia racista contra ciudadanos árabes.",
-   "whyItMatters": "Las protestas se produjeron mientras el gobierno de Eisenkot necesitaba los votos de la minoría árabe.",
-   "location": "Israel"
+  "f9df835fe3a7": {
+   "title": "El Consejo de Paz de Trump y Egipto acuerdan entrenar a la fuerza policial de Gaza",
+   "summary": "El Consejo de Paz de Donald Trump y Egipto han firmado un acuerdo para entrenar una nueva fuerza policial civil en Gaza. El acuerdo implica que Egipto entrene a aproximadamente 3.000 palestinos. Esta iniciativa forma parte de los planes de arreglos de seguridad para sustituir el gobierno de Hamás en el territorio.",
+   "whyItMatters": "La nueva fuerza de policía civil se considera un paso hacia el establecimiento de medidas de seguridad para sustituir el régimen de Hamás en el territorio.",
+   "location": "Gaza"
   },
-  "55de7e2bd680": {
-   "title": "Zelenski acusa a Trump de tomar el lado de Rusia en lugar del acuerdo de paz",
-   "summary": "El presidente Volodímir Zelenski afirmó que los comentarios de Donald Trump en la cumbre del G20 en Miami sugerían que Trump apoyaba a Rusia. Trump declaró que su",
-   "whyItMatters": "Los comentarios se refieren al conflicto en curso entre Rusia y Ucrania.",
+  "d749b15b5097": {
+   "title": "Investigación australiana concluye que no hubo fallo en la inteligencia en el tiroteo de Bondi",
+   "summary": "Una investigación de una comisión real australiana sobre los tiroteos de Bondi, en los que murieron 15 personas, no encontró fallos de inteligencia por parte de los organismos de seguridad y de aplicación de la ley. Sin embargo, el informe sí detectó un proceso defectuoso que permitió a uno de los tiradores obtener una licencia de armas de fuego.",
+   "whyItMatters": "La investigación recomendó medidas amplias para combatir el antisemitismo, incluidas reformas en la concesión de licencias de armas, la denuncia de delitos de odio y la educación.",
+   "location": "Australia"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelenski acusa a Trump de alinearse con Rusia en la guerra de Ucrania",
+   "summary": "El presidente ucraniano, Volodímir Zelenski, acusó al presidente estadounidense, Donald Trump, de tomar el lado de Rusia después de que Trump sugiriera que Ucrania no quería poner fin a la guerra. Zelenski afirmó que Rusia no está preparada para una verdadera desescalada ni para un alto el fuego duradero. Esto ocurrió tras un enfrentamiento público entre los líderes.",
+   "whyItMatters": "El intercambio pone de relieve las diferencias de opinión sobre la posibilidad y el momento de poner fin al conflicto en Ucrania.",
    "location": "Ucrania"
   },
-  "e2514d4d7a7d": {
-   "title": "Cinco muertos y 23 hospitalizados tras consumir carne de hipopótamo infectada con ántrax en Kenia",
-   "summary": "Cinco personas han muerto y 23 han sido hospitalizadas en Kenia tras consumir carne de un hipopótamo encontrado sin vida en la orilla de un río. Las autoridades indicaron que el animal estaba infectado con bacterias del ántrax. Las autoridades instan a la población a evitar el sacrificio de ganado en casa y han anunciado medidas de cuarentena.",
-   "whyItMatters": null,
-   "location": "Kenia"
-  },
-  "955893cdb2b0": {
-   "title": "El director ejecutivo de Nvidia, Jensen Huang, reconoció ante el Congreso más relaciones con ciudadanos extranjeros",
-   "summary": "El director ejecutivo de Nvidia, Jensen Huang, reconoció haber mantenido relaciones sexuales con más nacionales extranjeros de los que había revelado anteriormente durante una audiencia clasificada del Congreso de EE. UU. Fuentes indican que reveló relaciones con al menos dos mujeres más, una de Eslovenia y al menos una de Taiwán.",
-   "whyItMatters": "Es probable que las revelaciones intensifiquen el escrutinio sobre la idoneidad de Huang para dirigir Nvidia.",
+  "1fb89027d2d9": {
+   "title": "El secretario de Comercio de EE. UU., Lutnick, prevé un cargo contra Alice Huang",
+   "summary": "El secretario de Comercio de EE. UU., Howard Lutnick, declaró durante una audiencia en el Senado que el Departamento de Justicia acusará formalmente a Alice Huang, una empresaria china, \"muy, muy pronto\". Lutnick defendió los controles estadounidenses sobre las exportaciones de chips al abordar el escándalo de Nvidia.",
+   "whyItMatters": "La audiencia consistió en interrogar a Lutnick sobre cómo su departamento gestionó la venta de chips avanzados clave para el desarrollo de la IA.",
    "location": "Estados Unidos"
   },
-  "bf86ee860130": {
-   "title": "El jefe de espionaje de Canadá vincula a Irán con los ataques contra sinagogas y el consulado de EE. UU. en Toronto",
-   "summary": "Dan Rogers, director del Servicio Canadiense de Inteligencia de Seguridad, declaró que una red de mercenarios que ataca sinagogas y el Consulado de Estados Unidos en Toronto probablemente esté vinculada al gobierno iraní. Los ataques se produjeron tras una serie de tiroteos a bocajarro contra negocios judíos y sinagogas en Toronto.",
-   "whyItMatters": "Rogers también detalló otras amenazas que enfrenta Canadá, incluida la interferencia extranjera de China y Rusia.",
-   "location": "Canadá"
+  "bd47965bbbc2": {
+   "title": "Cuatro cascos azules nepalíes muertos en un ataque israelí en Siria",
+   "summary": "Un ataque de artillería israelí mató a cuatro ciudadanos nepalíes que prestaban servicio como parte de las Fuerzas de Observación de la Separación de las Naciones Unidas (FOSDN) en el sur de Siria. Tras el incidente, los nepalíes protestaron frente a la embajada israelí en Katmandú, y los enviados de la ONU han exigido rendición de cuentas.",
+   "whyItMatters": "El incidente provocó que Nepal y los enviados de la ONU exigieran respuestas e rendición de cuentas por parte de Israel.",
+   "location": "Siria"
   },
-  "fc9b9c2746d2": {
-   "title": "Exmarinero estadounidense extraditado desde Australia para enfrentar cargos por entrenamiento de pilotos en China",
-   "summary": "El ex piloto de los Marines de EE. UU., Daniel Duggan, ha sido extraditado desde Australia a Estados Unidos. Duggan está acusado de entrenar ilegalmente a pilotos militares chinos mientras trabajaba para una escuela de vuelo sudafricana.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione será condenado por el asesinato del director ejecutivo de UnitedHealthcare",
+   "summary": "Está previsto que Luigi Mangione comparezca en el tribunal federal de Manhattan para la sentencia, tras declararse culpable de disparar mortalmente al director ejecutivo de UnitedHealthcare, Brian Thompson, en 2024. Los fiscales federales han solicitado una condena de cadena perpetua para Mangione.",
    "whyItMatters": null,
-   "location": "Australia/Estados Unidos"
+   "location": "Estados Unidos"
   }
  }
 }

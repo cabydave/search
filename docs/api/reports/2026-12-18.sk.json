@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-18",
+ "overview": "Dnešné globálne správy prinášajú významné politické udalosti, vrátane toho, že americký Kongres prekoná veto voči spisom Jeffreyho Epsteina, a toho, že filipínsky Senát uznał viceprezidenta vinným z nevysvetliteľného bohatstva. Medzi medzinárodné udalosti patrí aj pokuta EÚ voči TikToku a izraelský úder, pri ktorom v Sýrii zahynuli nepálští mierotvorci.",
+ "events": {
+  "f313dae264ef": {
+   "title": "Kongres USA prekoná Trumpovo veto voči návrhu zákona o spisoch Jeffreyho Epsteina",
+   "summary": "Snemovňa reprezentantov a Senát USA hlasovali za prekonanie vetu prezidenta Donalda Trumpa voči legislatíve týkajúcej sa zverejnenia spisov o odsúdenom sexuálnom delikventovi Jeffreyovi Epsteinovi a posilnenia práv obetí. Tento krok nasledoval po Trumpovom vete, ktoré podľa jeho vyhlásenia malo chrániť súkromie obetí a zabrániť právnym útokom na úradníkov.",
+   "whyItMatters": "Prekročenie predstavovalo bipartizánsku kritiku prezidenta Trumpa a signalizovalo znížený vplyv Trumpa vo Washingtone.",
+   "location": "Spojené štáty"
+  },
+  "e832d6e119cc": {
+   "title": "Filipínsky senát uznał viceprezidentku Saru Duterte vinnou z nevysvetliteľného majetku",
+   "summary": "Filipínski senátori uznali viceprezidentku Saru Duterte vinnou z nahromadenia nevysvetliteľného majetku počas procesu o impeachment. Rozsudok ju zbaví funkcie a uloží jej trvalý zákaz zastávať verejné funkcie.",
+   "whyItMatters": "Odsúdenie ju diskvalifikuje z kandidovania na prezidentku v roku 2028.",
+   "location": "Filipíny"
+  },
+  "f9df835fe3a7": {
+   "title": "Trampov Rada pre mier a Egypt sa dohodli na výcviku palestínskej polície v Gaze",
+   "summary": "Rada pre mier Donalda Trumpa a Egypt podpísali dohodu o výcviku novej civilnej polície v Gaze. Dohoda predpokladá, že Egypt vyškolí približne 3 000 Palestínčanov. Táto iniciatíva je súčasťou plánov na bezpečnostné opatrenia, ktoré majú nahradiť vládu Hamásu na území.",
+   "whyItMatters": "Nové civilné polície sú vnímané ako krok k zavedeniu bezpečnostných opatrení na nahradenie vlády Hamásu na území.",
+   "location": "Gaza"
+  },
+  "d749b15b5097": {
+   "title": "Austrálske vyšetrovanie nezistilo žiadny zlyhanie spravodajských služieb pri streľbe v Bondy",
+   "summary": "Austrálske kráľovské komisiálne vyšetrovanie streľby v Bondy, pri ktorej zahynulo 15 ľudí, nezistilo žiadny nedostatok v spravodajských informáciách zo strany bezpečnostných a orgánov činných v trestnom konaní. Správa však skutočne zistila chybný postup, ktorý umožnil jednému zo streľcov získať licenciu na strelné zbrane.",
+   "whyItMatters": "Vyšetrovanie odporučilo rozsiahle opatrenia na boj proti antisemitizmu, vrátane reforiem v oblasti vydávania zbrojných licencií, hlásenia trestných činov z nenávisti a vzdelávania.",
+   "location": "Austrália"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelensky obviňuje Trumpa, že v otázke vojny na Ukrajine stojí na strane Ruska",
+   "summary": "Ukrajinský prezident Volodymyr Zelensky obvinil amerického prezidenta Donalda Trumpa, že sa postavil na stranu Ruska, potom čo Trump naznačil, že Ukrajina nechce ukončiť vojnu. Zelensky uviedol, že Rusko nie je pripravené na skutočné deeskaláciu ani na trvalé prímierie. K tomu došlo po verejnom konflikte medzi vodcami.",
+   "whyItMatters": "Výmena názorov zdôrazňuje odlišné pohľady na možnosť a načasovanie ukončenia konfliktu na Ukrajine.",
+   "location": "Ukrajina"
+  },
+  "1fb89027d2d9": {
+   "title": "Americký minister obchodu Lutnick predpovedá obvinenie pre Alice Huang",
+   "summary": "Minister obchodu USA Howard Lutnick počas vypočutia v Senáte uviedol, že Ministerstvo spravodlivosti vznesie obvinenie proti Alice Huangovej, čínskej podnikateľke, „veľmi veľmi skoro“. Lutnick obhajoval americké kontroly vývozu čipov pri reakcii na skandál okolo Nvidia.",
+   "whyItMatters": "Počas pojednávania bol Lutnick vypočúvaný o tom, ako jeho rezort riadil predaj pokročilých čipov, ktoré sú kľúčové pre vývoj umelej inteligencie.",
+   "location": "Spojené štáty"
+  },
+  "bd47965bbbc2": {
+   "title": "Štyria nepálski mierotvorcovia zahynuli pri izraelskom útoku v Sýrii",
+   "summary": "Izraelský delostrelecký úder zabil štyroch nepálskych štátnych príslušníkov, ktorí pôsobili v rámci Síl OSN na pozorovanie odstupu (UNDOF) v južnej Sýrii. Po tomto incidente Nepálčania protestovali pred izraelskou ambasádou v Káthmándú a vyslanci OSN požadovali zodpovednosť.",
+   "whyItMatters": "Táto udalosť viedla k požiadavkám Nepálu a vyslancov OSN na odpovede a zodpovednosť zo strany Izraela.",
+   "location": "Sýria"
+  },
+  "a382a8b5c202": {
+   "title": "Luigi Mangione bude odsúdený za zabitie generálneho riaditeľa UnitedHealthcare",
+   "summary": "Luigi Mangione sa má dostaviť pred federálny súd na Manhattane na vynesenie trestu potom, čo sa priznal k tomu, že v roku 2024 smrteľne postrelil generálneho riaditeľa UnitedHealthcare Briana Thompsona. Federálni prokurátori požadovali pre Mangione doživotný trest.",
+   "whyItMatters": null,
+   "location": "Spojené štáty"
+  },
+  "df9b76a404fc": {
+   "title": "EÚ uložila TikToku pokutu 1,9 miliardy eur za návykové dizajnové prvky",
+   "summary": "Digitálni regulační orgány Európskej únie uložili TikToku rekordnú pokutu vo výške 1,9 miliardy eur (2 miliardy dolárov). Pokuta bola uložená kvôli dizajnovým prvkom platformy, ako je nekonečné posúvanie a automatické prehrávanie, ktoré podľa regulačných orgánov sú škodlivé pre používateľov. EÚ tiež nařídila zmeny v dizajne platformy.",
+   "whyItMatters": "Európska komisia obvinila TikTok, že zanedbáva škodlivý vplyv jeho návykového dizajnu na blahobyt používateľov.",
+   "location": "Európska únia"
+  }
+ }
+}

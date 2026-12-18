@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "nb",
+ "date": "2026-12-18",
+ "overview": "Dagens globale nyhende omfattar viktige politiske utviklingstrekk, mellom anna at USAs Kongress har overstyrt eit veto mot Jeffrey Epsteins dokumenter, og at Senatet på Filippinene har funne ein visepresident skyldig i uforklart formue. Internasjonale hendingar omfattar òg ei EU-bøte mot TikTok og ein israelsk angrep som drepte nepalesiske fredsbevarande styrker i Syria.",
+ "events": {
+  "f313dae264ef": {
+   "title": "USAs Kongress overskrider Trumps veto mot lovforslaget om Jeffrey Epsteins dokumenter",
+   "summary": "Representantanettet og Senatet i USA røysta for å overkjøre president Donald Trumps veto mot lovgjeving som gjeld frigiving av dokument om den dømde seksualforbrytaren Jeffrey Epstein og styrking av ofrenes rettar. Denne handlinga kom etter Trumps veto, som han sa var meint å verne offrenes personvern og hindre juridiske angrep på tjenestemenn.",
+   "whyItMatters": "Overridinga representerte ei topartisk irettesettelse av president Trump og signaliserte den svekka innverknaden hans i Washington.",
+   "location": "USA"
+  },
+  "e832d6e119cc": {
+   "title": "Filippinsk senat finner visepresident Sara Duterte skyldig i uforklart formue",
+   "summary": "Filippinske senatorar fann visepresident Sara Duterte skyldig i å ha samla opp uforklart formue under ein avsetjingsprosess. Dommen vil fjerne henne frå embetet og pålegge ei varig forbod mot offentlige verv.",
+   "whyItMatters": "Domfellinga utelukkar henne frå å kandidere til presidentvalget i 2028.",
+   "location": "Filippinane"
+  },
+  "f9df835fe3a7": {
+   "title": "Trumps Fredsråd og Egypta blir enige om å trene Gazapolitistyrken",
+   "summary": "Fredsstyret til Donald Trump og Egypt har signert ein avtale om å utdanne ei ny sivil politistyrke i Gaza. Avtalen går ut på at Egypt utdanner om lag 3 000 palestinarar. Denne initiativet er ein del av planar for sikkerhetsordningar som skal erstatte Hamas-styret i territoriet.",
+   "whyItMatters": "Den nye sivile politistyrken blir sett på som eit steg mot å etablere tryggleikstiltak for å erstatte Hamas styre i territoriet.",
+   "location": "Gaza"
+  },
+  "d749b15b5097": {
+   "title": "Australsk gransking finn ingen etterretningsfeil i skuddslinga i Bondi",
+   "summary": "Ein australsk kongeleg kommisjonsgransking av skotepågangane i Bondi, der 15 personar vart drepte, fann ikkje nokon etterretningsfeil frå tryggleiksa og rettshandhevingsorgana. Rapporten fann likevel at ein mangelfull prosess gjorde det mogleg for ein av skyttarane å få løyve til skytevåpen.",
+   "whyItMatters": "Undersøkinga tilrådde omfattande tiltak for å bekjempe antisemittisme, inkludert reformer av våpenlisensiering, rapportering av hatkriminalitet og utdanning.",
+   "location": "Australia"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelensky beskylder Trump for å stå på Russlands side i Ukraina-krigen",
+   "summary": "Den ukrainske presidenten Volodymyr Zelensky beskyldde den amerikanske presidenten Donald Trump for å ta Russlands side etter at Trump antyda at Ukraina ikkje ville avslutte krigen. Zelensky sa at Russland ikkje er klart for verkeleg deeskalering eller ein varig våpenhvile. Dette skjedde etter eit offentleg oppgjer mellom leiarane.",
+   "whyItMatters": "Utvekslinga framhevar ulike syn på moglegheita og tidspunktet for å avslutte konflikten i Ukraina.",
+   "location": "Ukraina"
+  },
+  "1fb89027d2d9": {
+   "title": "USAs handelsminister Lutnick spår åtale mot Alice Huang",
+   "summary": "USAs handelsminister Howard Lutnick sa under ei høyring i Senatet at Justisdepartementet vil reise sak mot Alice Huang, ein kinesisk forretningskvinne, «svært svært snart». Lutnick forsvarte amerikanske eksportkontrollar for chipar medan han tok til orde om Nvidia-skandalen.",
+   "whyItMatters": "Høyringa innebar at Lutnick vart spurt om korleis departementet hans handterte salget av avanserte chipar som er avgjerande for utviklinga av KI.",
+   "location": "USA"
+  },
+  "bd47965bbbc2": {
+   "title": "Fire nepalesiske fredsbevararar drepte i israelsk angrep i Syria",
+   "summary": "Ein israelsk artilleriåtak drepte fire nepalesiske statsborgarar som tenesta i Dei sameinte nasjonane sine observatørstyrkar for avskjerming (UNDOF) i sør-Syria. Etter hendinga protesterte nepalesarar utanfor den israelske ambassaden i Kathmandu, og sendemenn frå FN har krevd ansvarlighet.",
+   "whyItMatters": "Hendinga førte til krav frå Nepal og sendemenn fra FN om svar og ansvarlighet frå Israel.",
+   "location": "Syria"
+  },
+  "a382a8b5c202": {
+   "title": "Luigi Mangione skal dømmast for å ha drepe sjefen for UnitedHealthcare",
+   "summary": "Luigi Mangione er planlagd til å møte i den føderale domstolen i Manhattan for straffutmåling etter at han har erkjent seg skyldig i å ha skutt UnitedHealthcare-sjefen Brian Thompson til døde i 2024. De føderale påtalemaktene har bedt om livsvarig fengsel for Mangione.",
+   "whyItMatters": null,
+   "location": "USA"
+  },
+  "df9b76a404fc": {
+   "title": "EU ileggar TikTok 1,9 milliardar euro i bøter for avhengigjande designfunksjonar",
+   "summary": "Digitale tilsynsmyndigheiter i Den europeiske unionen påla TikTok ei rekordbot på 1,9 milliardar euro (2 milliardar dollar). Bota vart pålagd på grunn av plattformens designfunksjonar, som uendeleg rulling og automatisk avspeling, som tilsynsmyndigheitene hevda var skadelege for brukarane. EU ba òg om endringar i plattformens design.",
+   "whyItMatters": "Den europeiske kommisjonen beskyldte TikTok for å ha forsømt den skadelege verknaden av det avhengighetsskapande designet sitt på brukarvelferda.",
+   "location": "Den europeiske unionen"
+  }
+ }
+}

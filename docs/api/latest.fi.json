@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-17",
- "overview": "Tänään maailmanlaajuisiin tapahtumiin kuuluvat sotilaalliset tapahtumat Syyriassa sekä merkittävät vanginvaihdot Venäjän ja Ukrainan välillä. Muihin tärkeisiin uutisiin kuuluvat poliittiset kehityskulut Filippiineillä ja Israelissa, lisäksi terveyshuolestuttavat tapaukset Keniassa ja kansainväliset turvallisuushuolet Kanadassa.",
+ "date": "2026-12-18",
+ "overview": "Tänään globaaleissa uutisissa korostuvat merkittävät poliittiset kehityskulut, mukaan lukien Yhdysvaltain kongressin ohittaessa veto-oikeuden Jeffrey Epsteinin asiakirjoihin liittyen sekä Filippiinien senaatin todetessa varapresidentin syylliseksi selittämättömään varallisuuteen. Kansainvälisiin tapahtumiin kuuluvat myös EU:n seuraamusmaksu TikTokille ja israelilainen isku, jossa Syyriassa kuoli nepalilaisia rauhanturvaajia.",
  "events": {
-  "96cc86a760df": {
-   "title": "Israelin isku tappoi neljä YK:n rauhanturvajoukkojen jäsentä Syyrian eteläosassa",
-   "summary": "Israelin puolustusvoimien kerrotaan iskeneen tykistöllä YK:n tukikohdalle Syyrian eteläosassa, minkä seurauksena neljä nepalilaista rauhanturvajoukkojen jäsentä kuoli ja kymmenen muuta YK:n henkilöstön jäsentä loukkaantui. Israelin puolustusvoimat ilmoitti, että isku oli tahaton, kun taas Syyrian hallitus tuomitsi tapahtuman \"ilmeiseksi hyökkäykseksi\" YK:n alueelle.",
-   "whyItMatters": "Tapaus sai Israelin uuden pääministerin määräämään tutkinnan ja sai Nepalin vaatimaan hyökkäykseen liittyvää selvitystä.",
-   "location": "Syyria"
+  "f313dae264ef": {
+   "title": "Yhdysvaltain kongressi kumoaa Trumpin veto-oikeuden käytön Jeffrey Epsteinin asiakirjoihin liittyvässä lakiesityksessä",
+   "summary": "Yhdysvaltain edustajainhuone ja senaatti äänestivät presidentti Donald Trumpin kiellon kumoamiseksi lainsäädännöstä, joka koskee tuomittua seksuaalrikollista Jeffrey Epsteinia koskevien asiakirjojen julkistamista ja uhrien oikeuksien vahvistamista. Tämä toimenpide seurasi Trumpin kieltöä, jonka hän ilmoitti olevan tarkoitettu suojaamaan uhrien yksityisyyttä ja estämään oikeudellisia hyökkäyksiä virkamiehiä vastaan.",
+   "whyItMatters": "Kumoaminen merkitsi kahden puolueen yhteistä moitintaa presidentti Trumpia kohtaan ja viestitti hänen vähentyneestä vaikutusvallastaan Washingtonissa.",
+   "location": "Yhdysvallat"
   },
-  "b6a28680fcd6": {
-   "title": "Suurin Ukrainan ja Venäjän vankojenvaihto tapahtuu Valko-Venäjällä",
-   "summary": "Yli 2 000 sotavankia vaihdettiin Venäjän ja Ukrainan välillä Valko-Venäjällä tiistain ja keskiviikon aikana. Toimenpiteen odotetaan varmistavan 3 404 sotilasta molemmilta puolilta koskevan vapauttamisen. Yhdysvaltain erikoislähettiläät Kushner ja Witkoff osallistuivat vaihtoon.",
-   "whyItMatters": "Yhdysvaltain lähettiläät pyrkivät osoittamaan tuloksia rauhanneuvotteluissa kritiikin jälkeen siitä, että he ovat olleet liian pehmeitä Venäjää kohtaan.",
-   "location": "Valkovenäjä"
-  },
-  "df86d26f48ec": {
-   "title": "Filippiinien senaatti äänestää varapresidentti Sara Duterten ampumisesta virasta",
-   "summary": "Filippiinien senaatti äänestää varapresidentti Sara Duterten vastaisesta ampumisesta syyttein selittämättömän varallisuuden kertyttämisestä. Odotetaan, että äänestyksellä ratkaistaan, vapautetaanko hän syytteistä vai tuomitaanko hänet, mikä voisi johtaa hänen virastaan poistamiseensa.",
-   "whyItMatters": "Tuomio poistaisi hänet virastaan ja estäisi häntä ehdokkaaksi asettumasta tuleviin julkisiin tehtäviin.",
+  "e832d6e119cc": {
+   "title": "Filippiinien senaatti katsoo varapresidentti Saran Duterteen syylliseksi selittämättömään varallisuuteen",
+   "summary": "Filippiinien senaattorit katsoivat varapresidentti Sara Duterten syylliseksi selittämättömän varallisuuden kertyttämiseen vastaiskuntotuomioistuinkäsittelyssä. Tuomio poistaa hänet virastaan ja asettaa pysyvän kiellon julkisista tehtävistä.",
+   "whyItMatters": "Tuomio estää häntä ehdokkaaksi asettumasta presidentinvaaleissa vuonna 2028.",
    "location": "Filippiinit"
   },
-  "742acd2242d7": {
-   "title": "Trump vetoaa lakiesityksestä, joka edellyttää Jeffrey Epsteinin asiakirjojen julkistamista",
-   "summary": "Presidentti Donald Trump käytti veto-oikeuttaan Epstein Files Transparency Act II -lakiesitykseen, jolla pyrittiin velvoittamaan julkistamaan enemmän Jeffrey Epsteiniin liittyviä asiakirjoja. Lakiesitys hyväksyttiin yksimielisesti lähes täysin Kongressissa ennen vetoa. Trump totesi, että lainsäädäntö oli \"ilmeisen perustuslain vastaista\".",
-   "whyItMatters": "Lakiesitys olisi antanut Epsteinin uhreille oikeuden saada täydelliset tiedot itsestään, mukaan lukien FBI:n raportit.",
-   "location": "Yhdysvallat"
+  "f9df835fe3a7": {
+   "title": "Trumpin rauhaneuvosto ja Egypti sopivat Gazan poliisivoimien kouluttamisesta",
+   "summary": "Donald Trumpin rauhaneuvosto ja Egypti ovat allekirjoittaneet sopimuksen uuden siviilipoliisivoiman kouluttamisesta Gazassa. Sopimus edellyttää, että Egypti kouluttaa noin 3 000 palestiinalaista. Tämä aloite on osa suunnitelmia turvajärjestelyistä, joilla korvataan Hamasin hallinta alueella.",
+   "whyItMatters": "Uusi siviilipoliisivoima nähdään askeleena kohti turvajärjestelyjen luomista, joilla korvattaisiin Hamasin hallinto alueella.",
+   "location": "Gaza"
   },
-  "51d420bd69d6": {
-   "title": "Israelin pääministeri tuomitsee arabeja kohtaan kohdistetut rasistiset hyökkäykset hallitusta vastaisissa mielenosoituksissa",
-   "summary": "Pääministeri Gadi Eisenkot tuomitsi arabien vastaiset hyökkäykset hallituksenvastaisissa mielenosoituksissa Jerusalemissa ja totesi, että mielenosoittajat ylittivät \"punaisen rajan\" hyökkäämällä ohikulkijoita ja autoilijoita vastaan. Eisenkot syytti väkivaltaa \"myrkyllisestä lietsonnasta\" ja lupasi kiristää toimia rotuväkivallan torjumiseksi arabikansalaisia vastaan.",
-   "whyItMatters": "Mielenosoitukset tapahtuivat silloin, kun Eisenkotin hallituksen tarvitsi arabivähemmistön äänet.",
-   "location": "Israel"
+  "d749b15b5097": {
+   "title": "Australian tutkinta ei havainnut tiedusteluvirhettä Bondin ammuskelussa",
+   "summary": "Australian kuninkaallisen komission tutkinta Bondin ampumisissa, joissa kuoli 15 ihmistä, ei havainnut turvallisuus- ja lainvalvontaviranomaisten virheellistä tiedustelutoimintaa. Raportti totesi kuitenkin, että puutteellinen menettely mahdollisti yhden ampujista hankkia ampuma-aseluvan.",
+   "whyItMatters": "Tutkinta suositti kattavia toimenpiteitä antisemitismin torjumiseksi, mukaan lukien uudistukset aseluvan myöntämiseen, viharrikosten ilmoittamiseen ja koulutukseen.",
+   "location": "Australia"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky syyttää Trumpia siitä, että tämä on ottanut Venäjän puolen rauhansopimuksen sijaan",
-   "summary": "Presidentti Volodymyr Zelensky totesi, että Donald Trumpin kommentit Miamissa pidetyssä G20-huippukokouksessa viittasivat siihen, että Trump tuki Venäjää. Trump totesi, että hänen",
-   "whyItMatters": "Kommentit liittyvät Venäjän ja Ukrainan väliseen jatkuvaan konfliktiin.",
+  "ae182dc7eb64": {
+   "title": "Zelensky syyttää Trumpia siitä, että tämä on Venäjän puolella Ukrainan sodassa",
+   "summary": "Ukrainan presidentti Volodymyr Zelensky syytti Yhdysvaltain presidenttiä Donald Trumpia siitä, että tämä on ottanut Venäjän puolen, kun Trump vihjasi, ettei Ukraina halua päättää sodan. Zelensky totesi, että Venäjä ei ole valmis todelliseen eskalaation lieventämiseen tai kestävään aselepoon. Tämä tapahtui johtajien välisen julkisen törmäyksen jälkeen.",
+   "whyItMatters": "Vaihto korostaa erilaisia näkemyksiä Ukrainan konfliktin päättämisen mahdollisuudesta ja ajankohdasta.",
    "location": "Ukraina"
   },
-  "e2514d4d7a7d": {
-   "title": "Viisi kuollutta, 23 sairaalaan otettua Keniassa antraksilla tartunnan saaneen hippohirven lihaa syötyään",
-   "summary": "Viisi ihmistä on kuollut ja 23 on saanut sairaalahoitoa Keniassa sen jälkeen, kun he ovat syöneet lihaa joesta rantamillaan kuolleena löydetystä hipposta. Viranomaiset ilmoittivat, että eläin oli tarttunut antraksibakteereihin. Viranomaiset kehottavat ihmisiä välttämään karjan teurastamista kotona ja ovat ilmoittaneet karanteenitoimenpiteistä.",
-   "whyItMatters": null,
-   "location": "Kenia"
-  },
-  "955893cdb2b0": {
-   "title": "Nvidian toimitusjohtaja Jensen Huang vahvisti kongressille useampia suhteita ulkomaalaisiin kansalaisiin",
-   "summary": "Nvidian toimitusjohtaja Jensen Huang myönsi salassa pidetyssä Yhdysvaltain kongressin kuulemisessa olleensa seksuaalisissa suhteissa useampien ulkomaalaisten kanssa kuin aiemmin oli ilmoitettu. Lähteiden mukaan hän ilmoitti suhteistaan vähintään kahteen muuhun naiseen, yhteen Sloveniasta ja vähintään yhteen Taiwanista.",
-   "whyItMatters": "Tiedotukset todennäköisesti voimistavat tarkastelua siitä, soveltuuko Huang johtamaan Nvidiaa.",
+  "1fb89027d2d9": {
+   "title": "Yhdysvaltain kauppaministeri Lutnick ennustaa syytteiden nostamista Alice Huangia vastaan",
+   "summary": "Yhdysvaltain kauppaministeri Howard Lutnick ilmoitti senaatin kuulemisessa, että oikeusministeriö nostaa syytteet kiinalaisen liikemiehen Alice Huangin kimppuun \"erittäin erittäin pian\". Lutnick puolusti amerikkalaisia piirien vientivalvontoja puhuessaan Nvidian skandaalista.",
+   "whyItMatters": "Kuulemisessa kysyttiin Lutnickilta, miten hänen osastonsa hoiti edistyneiden piirien myynnin, joka on keskeistä tekoälyn kehittämisessä.",
    "location": "Yhdysvallat"
   },
-  "bf86ee860130": {
-   "title": "Kanadan tiedustelupäällikkö yhdistää Iranin Toronton synagoogahyökkäyksiin ja Yhdysvaltain konsulaattiin",
-   "summary": "Dan Rogers, Kanadan turvallisuus- ja tiedustelupalvelun johtaja, ilmoitti, että synagoogeja ja Yhdysvaltain konsulaattia Torontossa kohteleva palkkatyöläisaseverkosto liittyy todennäköisesti Iranin hallitukseen. Hyökkäykset seurasivat sarjaa ohituksessa tehtyjä ammuskeluita, joissa kohteiksi otettiin juutalaisyrityksiä ja synagoogeja Torontossa.",
-   "whyItMatters": "Rogers kertasi myös yksityiskohtaisesti muita Kanadan kohtaamia uhkia, mukaan lukien ulkomainen puuttuminen Kiinan ja Venäjän taholta.",
-   "location": "Kanada"
+  "bd47965bbbc2": {
+   "title": "Neljä nepalilaista rauhanturvaajaa kuoli Israelin iskussa Syyriassa",
+   "summary": "Israelilainen tykistöisku tappoi neljä nepalilaista kansalaista, jotka palvelivat YK:n erottautumisen tarkkailujoukoissa (UNDOF) Syyrian eteläosassa. Tapahtuman jälkeen nepalilaiset protestoivat Israelin suurlähetystön ulkopuolella Kathmandussa, ja YK:n erikoislähettiläät ovat vaatineet vastuunottoa.",
+   "whyItMatters": "Tapahtuma sai Nepalin ja YK:n lähettiläät vaatimaan vastauksia ja vastuullisuutta Israililta.",
+   "location": "Syyria"
   },
-  "fc9b9c2746d2": {
-   "title": "Entinen Yhdysvaltain merijalkaväen sotilas luovutettiin Australiasta, jotta hän voisi vastata Kiinan pilottikoulutusta koskeviin syytteisiin",
-   "summary": "Entinen Yhdysvaltain merijalkaväen lentäjä Daniel Duggan on luovutettu Australiasta Yhdysvaltoihin. Duggania syytetään kiinalaisten sotilaslentäjien laittomasta kouluttamisesta, kun hän työskenteli Etelä-Afrikan lentokoulussa.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione tuomitaan UnitedHealthcaren toimitusjohtajan tappamisesta",
+   "summary": "Luigi Mangione on määrä saapua Manhattanin liittovaltion oikeuteen tuomion antamista varten sen jälkeen, kun hän on myöntänyt syyllisyytensä siihen, että hän ampui tappavasti UnitedHealthcaren toimitusjohtajan Brian Thompsonin vuonna 2024. Liittovaltion syyttäjät ovat vaatineet elinkautista vankeutta Mangioneille.",
    "whyItMatters": null,
-   "location": "Australia/Yhdysvallat"
+   "location": "Yhdysvallat"
+  },
+  "df9b76a404fc": {
+   "title": "EU määräsi TikTokuille 1,9 miljardin euron sakon riippuvuutta lisäävistä suunnitteluelementeistä",
+   "summary": "Euroopan unionin digitaalisen alan sääntelyviranomaiset määräsivät TikTokille ennätyksellisen 1,9 miljardin euron (2 miljardia dollaria) suuruisen sakon. Sakko määrättiin alustan suunnittelun piirteiden vuoksi, kuten loputtoman vierityksen ja automaattisen toiston, jotka sääntelyviranomaiset katsoivat olevan haitallisia käyttäjille. EU myös määräsi muutoksia alustan suunnitteluun.",
+   "whyItMatters": "Euroopan komissio syytti TikTokia siitä, että se oli laiminlyönyt sen riippuvuutta aiheuttavan suunnittelun haitalliset vaikutukset käyttäjien hyvinvointiin.",
+   "location": "Euroopan unioni"
   }
  }
 }

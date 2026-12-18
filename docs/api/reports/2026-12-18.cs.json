@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-18",
+ "overview": "Dnešní globální zprávy přinášejí významné politické události, včetně toho, že americký Kongres přehlasoval veto ohledně spisů Jeffreyho Epsteina, a toho, že filipínský senát shledal viceprezidenta vinným z nevysvětlitelného majetku. Mezi mezinárodní události patří také pokuta EU uložená TikToku a izraelský úder, při němž zahynuli nepálští míroví příslušníci v Sýrii.",
+ "events": {
+  "f313dae264ef": {
+   "title": "Kongres USA přehlasuje Trumpovo veto k návrhu zákona o spisech Jeffreyho Epsteina",
+   "summary": "Představitelé Sněmovny reprezentantů a Senátu USA hlasovali pro překonání veta prezidenta Donalda Trumpa proti legislativě týkající se zveřejnění spisů o odsouzeném sexuálním delikventovi Jeffreym Epsteinovi a posílení práv obětí. Tento krok následoval po Trumpově vetu, které podle jeho slov mělo chránit soukromí obětí a zabránit právním útokům na úředníky.",
+   "whyItMatters": "Toto přehodnocení představovalo bipartisanskou kritiku prezidenta Trumpa a naznačovalo jeho oslabený vliv ve Washingtonu.",
+   "location": "Spojené státy"
+  },
+  "e832d6e119cc": {
+   "title": "Filipínský senát shledal viceprezidentku Saru Duterte vinnou z nevysvětlitelného majetku",
+   "summary": "Filipínští senátoři shledali viceprezidentku Saru Duterte vinnou z hromadění nevysvětlitelného majetku během procesu o impeachmentu. Rozsudek ji zbaví úřadu a uloží jí trvalý zákaz zastávat veřejné funkce.",
+   "whyItMatters": "Odsouzení ji diskvalifikuje z kandidatury na prezidenta v roce 2028.",
+   "location": "Filipíny"
+  },
+  "f9df835fe3a7": {
+   "title": "Trumpova rada pro mír a Egypt se dohodly na výcviku policejních sil v Gaze",
+   "summary": "Rada pro mír Donalda Trumpa a Egypt podepsaly dohodu o výcviku nových civilních policejních sil v Gaze. Dohoda zahrnuje, že Egypt vyškolí přibližně 3 000 Palestinců. Tato iniciativa je součástí plánů na bezpečnostní opatření, která mají nahradit vládu Hamásu na území.",
+   "whyItMatters": "Nové civilní policejní síly jsou vnímány jako krok k zavedení bezpečnostních opatření, která mají nahradit vládu Hamásu na území.",
+   "location": "Gaza"
+  },
+  "d749b15b5097": {
+   "title": "Australské vyšetřování neshledalo selhání zpravodajských služeb při střelbě v Bondi",
+   "summary": "Australské vyšetřování královské komise k střelbě v Bondi, při níž zahynulo 15 lidí, neshledalo žádnou selhání zpravodajských služeb ani bezpečnostních a donucovacích orgánů. Zpráva však zjistila, že chybný postup umožnil jednomu ze střelců získat licenci k držení střelné zbraně.",
+   "whyItMatters": "Vyšetřování doporučilo razantní opatření k boji proti antisemitismu, včetně reforem v oblasti udělování zbrojních průkazů, hlášení zločinů z nenávisti a vzdělávání.",
+   "location": "Austrálie"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelenskyj obviňuje Trumpa, že v otázce války na Ukrajině stojí na straně Ruska",
+   "summary": "Ukrajinský prezident Volodymyr Zelenskyj obvinil amerického prezidenta Donalda Trumpa, že se postavil na stranu Ruska, poté co Trump naznačil, že Ukrajina nechce ukončit válku. Zelenskyj uvedl, že Rusko není připraveno na skutečné deeskalaci ani na trvalé příměří. K tomu došlo po veřejném střetu mezi oběma lídry.",
+   "whyItMatters": "Výměna názorů zdůrazňuje odlišné pohledy na možnost a načasování ukončení konfliktu na Ukrajině.",
+   "location": "Ukrajina"
+  },
+  "1fb89027d2d9": {
+   "title": "Americký ministr obchodu Lutnick předpovídá obžalobu Alice Huang",
+   "summary": "Ministr obchodu USA Howard Lutnick během slyšení v Senátu uvedl, že ministerstvo spravedlnosti obviní Alice Huangovou, čínskou podnikatelku, „velmi velmi brzy“. Lutnick hájil americké kontroly vývozu čipů při zmínce o skandálu kolem Nvidia.",
+   "whyItMatters": "Při slyšení byl Lutnick vyslýchán ohledně toho, jak jeho úřad řídil prodej pokročilých čipů, které jsou klíčové pro vývoj umělé inteligence.",
+   "location": "Spojené státy"
+  },
+  "bd47965bbbc2": {
+   "title": "Čtyři nepálští míroví příslušníci zabiti při izraelském útoku v Sýrii",
+   "summary": "Izraelský dělostřelecký úder zabil čtyři nepálské státní příslušníky, kteří působili v rámci Pozorovacích sil OSN pro stažení (UNDOF) na jihu Sýrie. Po incidentu Nepálci protestovali před izraelskou ambasádou v Káthmándú a vyslanci OSN požadovali odpovědnost.",
+   "whyItMatters": "Tato událost vyvolala požadavky Nepálu a vyslanců OSN na odpovědi a odpovědnost ze strany Izraele.",
+   "location": "Sýrie"
+  },
+  "a382a8b5c202": {
+   "title": "Luigi Mangione bude odsouzen za zabití generálního ředitele UnitedHealthcare",
+   "summary": "Luigi Mangione se má dostavit k vynesení trestu k federálnímu soudu na Manhattanu poté, co se v roce 2024 přiznal k tomu, že smrtelně postřelil generálního ředitele UnitedHealthcare Briana Thompsona. Federální prokurátoři požadovali pro Mangione doživotní trest.",
+   "whyItMatters": null,
+   "location": "Spojené státy"
+  },
+  "df9b76a404fc": {
+   "title": "EU uložila TikToku pokutu 1,9 miliardy eur za návykové designové prvky",
+   "summary": "Digitální regulační orgány Evropské unie uložily TikToku rekordní pokutu ve výši 1,9 miliardy eur (2 miliardy dolarů). Pokuta byla uložena kvůli designovým prvkům platformy, jako je nekonečné posouvání a automatické přehrávání, které podle regulačních orgánů škodí uživatelům. EU také nařídila změny v designu platformy.",
+   "whyItMatters": "Evropská komise obvinila TikTok, že zanedbává škodlivý dopad svého návykového designu na blaho uživatelů.",
+   "location": "Evropská unie"
+  }
+ }
+}

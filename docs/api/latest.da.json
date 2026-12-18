@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "da",
- "date": "2026-12-17",
- "overview": "Verdensbegivenheder i dag omfatter militære hændelser i Syrien og betydelige udvekslinger af fanger mellem Rusland og Ukraine. Andre store nyheder handler om politiske udviklinger på Filippinerne og i Israel, sammen med sundhedsskræmmerier i Kenya og internationale sikkerhedsmæssige bekymringer i Canada.",
+ "date": "2026-12-18",
+ "overview": "Dagens globale nyheder indeholder betydelige politiske udviklinger, herunder at det amerikanske kongres har overstemt et veto mod Jeffrey Epsteins sager og at Filippinernes senat har fundet en vicepræsident skyldig i uforklarlig formue. De internationale begivenheder omfatter også en EU-bøde mod TikTok og et israelsk angreb, som dræbte nepalesiske fredsbevarende styrker i Syrien.",
  "events": {
-  "96cc86a760df": {
-   "title": "Israelsk angreb dræber fire FN-fredsbevarende soldater i sydlige Syrien",
-   "summary": "Ifølge rapporter angreb den israelske hær en FN-post i sydlig Syrien med artilleri, hvilket resulterede i døden for fire nepalesiske fredsbevarende soldater og skader på ti andre FN-medarbejdere. Den israelske hær erklærede, at angrebet var uforset, mens den syriske regering fordømte hændelsen som et \"åbenlyst angreb\" på en FN-indsats.",
-   "whyItMatters": "Hændelsen fik den nye israelske premierminister til at pålægge en undersøgelse og fik Nepal til at kræve en efterforskning af angrebet.",
-   "location": "Syrien"
+  "f313dae264ef": {
+   "title": "Den amerikanske kongres ophæver Trumps veto mod lovforslaget om Jeffrey Epsteins dokumenter",
+   "summary": "Repræsentanternes Hus og Senatet i USA stemte for at ophæve præsident Donald Trumps veto mod lovgivning om offentliggørelse af dokumenter vedrørende den dømte seksualforbryder Jeffrey Epstein og om styrkelse af ofrenes rettigheder. Denne handling fulgte efter Trumps veto, som han angav var ment til at beskytte ofrenes privatliv og forhindre juridiske angreb på embedsmænd.",
+   "whyItMatters": "Overtagelsen udgjorde en bipartisk afvisning af præsident Trump og signalerede hans reducerede indflydelse i Washington.",
+   "location": "Forenede Stater"
   },
-  "df86d26f48ec": {
-   "title": "Filippinsk senat stemmer om afsettelse af vicepræsident Sara Duterte",
-   "summary": "Filippinernes Senat stemmer om afsetning af vicepræsident Sara Duterte på grund af beskyldninger om at have opbygget uforklarlig formue. Afstemningen forventes at afgøre, om hun frifindes eller dømmes, hvilket kan føre til, at hun fjernes fra embedet.",
-   "whyItMatters": "En domfældelse ville fjerne hende fra embedet og gøre det umuligt for hende at kandiderere til fremtidige offentlige embeder.",
+  "e832d6e119cc": {
+   "title": "Filippinsk senat finder vicepræsident Sara Duterte skyldig i uforklarlig formue",
+   "summary": "Filippinske senatorer fandt vicepræsident Sara Duterte skyldig i at have opbygget uforklarlig formue under en afsetelsessag. Dommen vil fjerne hende fra embedet og pålægge hende et permanent forbud mod offentlige embeder.",
+   "whyItMatters": "Domfældelsen udelukker hende fra at kandiderere til præsidentvalget i 2028.",
    "location": "Filippinerne"
   },
-  "742acd2242d7": {
-   "title": "Trump vetoer lovforslag, der kræver offentliggørelse af Jeffrey Epsteins dokumenter",
-   "summary": "Præsident Donald Trump satte veto mod Epstein Files Transparency Act II, som søgte at pålægge offentliggørelse af flere dokumenter relateret til Jeffrey Epstein. Lovforslaget blev med overvældende flertal godkendt i Kongressen før vetoet. Trump udtalte, at lovgivningen var \"åbenlyst forfatningsstridig\".",
-   "whyItMatters": "Lovforslaget ville have givet Epsteins ofre ret til at få fuldstændige oplysninger om sig selv, herunder FBI-rapporter.",
-   "location": "Forenede Stater"
+  "c701d78dae3f": {
+   "title": "Storbritanniens premierminister Burnham foreslår at erstatte House of Lords med et valgt senat",
+   "summary": "Den britiske premierminister Andy Burnham annoncerede på torsdag en 10-årig plan om at erstatte House of Lords, det ikke-valgte øvre kammer i Parlamentet, med et valgt Senat. Forslaget har til formål at afslutte institutionens 700-årige historie, som for tiden består af udpegede medlemmer. Burnham udtalte, at det nye øvre kammer ville have omkring 400 medlemmer.",
+   "whyItMatters": "Planen repræsenterer en dybtgående forskydning i Storbritanniens lovgivende organ.",
+   "location": "Storbritannien"
   },
-  "51d420bd69d6": {
-   "title": "Israels premierminister fordømmer racistiske angreb på araber under regeringsmodstande protester",
-   "summary": "Statsminister Gadi Eisenkot fordømte angreb på araber under regeringsmodstande protester i Jerusalem og udtalte, at demonstranterne havde overskredet en \"rød linje\" ved at angribe forbigående personer og bilister. Eisenkot skyldte volden \"giftig opskræmmelse\" og lovede en hård hånd mod den racistiske vold mod arabiske borgere.",
-   "whyItMatters": "Protesterne fandt sted, mens Eisenkots regering havde brug for stemmerne fra den arabiske minoritet.",
-   "location": "Israel"
+  "f9df835fe3a7": {
+   "title": "Trumps Fredsråd og Egypten er enige om at uddanne Gazas politistyrke",
+   "summary": "Donald Trumps Fredsråd og Egypten har underskrevet en aftale om at uddanne en ny civil politistyrke i Gaza. Aftalen indebærer, at Egypten uddanner cirka 3.000 palæstinensere. Dette initiativ er en del af planer for sikkerhedsarrangementer, der skal erstatte Hamas' styre på territoriet.",
+   "whyItMatters": "Den nye civile politistyrke betragtes som et skridt mod at etablere sikkerhedsarrangementer, der skal erstatte Hamas' styre i området.",
+   "location": "Gaza"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky beskylder Trump for at tage Ruslands side fremfor fredsaftalen",
-   "summary": "Præsident Volodymyr Zelensky udtalte, at Donald Trumps kommentarer på G20-topmødet i Miami tydede på, at Trump støttede Rusland. Trump udtalte, at hans",
-   "whyItMatters": "Kommentarerne vedrører den pågående konflikt mellem Rusland og Ukraine.",
+  "d749b15b5097": {
+   "title": "Australisk undersøgelse konkluderer, at der ikke var nogen efterretningsfejl ved skyderiet i Bondi",
+   "summary": "En australsk kongelig kommissionsundersøgelse af skyderierne i Bondi, hvor 15 personer blev dræbt, fandt ikke noget svigt i efterretningerne fra sikkerheds- og retshåndhævelsesmyndighederne. Rapporten fandt dog, at en mangelfuld proces gjorde det muligt for en af skyderne at opnå en våbenlicens.",
+   "whyItMatters": "Undersøgelsen anbefalede omfattende foranstaltninger til bekæmpelse af antisemitisme, herunder reformer af våbenlicenseringen, rapportering af hadforbrydelser og uddannelse.",
+   "location": "Australien"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelensky beskylder Trump for at stille sig på Ruslands side i Ukraine-krigen",
+   "summary": "Den ukrainske præsident Volodymyr Zelensky beskyldte USA's præsident Donald Trump for at tage Ruslands side, efter Trump antydede, at Ukraine ikke ønskede at afslutte krigen. Zelensky udtalte, at Rusland ikke er klar til en ægte deeskalering eller en varig våbenhvile. Dette skete efter et offentligt sammenstød mellem lederne.",
+   "whyItMatters": "Udvekslingen fremhæver forskellige syn på muligheden for og tidspunktet for at afslutte konflikten i Ukraine.",
    "location": "Ukraine"
   },
-  "e2514d4d7a7d": {
-   "title": "Fem døde, 23 indlagt efter at have spist sumpbæverkød inficeret med antraks i Kenya",
-   "summary": "Fem personer er døde, og 23 er blevet indlagt på hospitalet i Kenya efter at have spist kød fra en flodhest, der blev fundet død ved en flodbred. Myndighederne udtalte, at dyret var inficeret med antraksbakterier. Myndighederne opfordrer folk til at undgå at slakte husdyr hjemme og har meddelt karantæneforanstaltninger.",
-   "whyItMatters": null,
-   "location": "Kenya"
-  },
-  "955893cdb2b0": {
-   "title": "Nvidias CEO Jensen Huang anerkendte over for Kongressen flere forbindelser med udenlandske statsborgere",
-   "summary": "Nvidias CEO Jensen Huang indrømmede under en fortrolig høring i det amerikanske kongres under et hemmeligholdelsesforbud at have haft seksuelle forhold til flere udenlandske statsborgere, end der tidligere var offentliggjort. Kilder indikerer, at han oplyste om forhold til mindst to yderligere kvinder, én fra Slovenien og mindst én fra Taiwan.",
-   "whyItMatters": "Afhjuligelserne vil sandsynligvis intensivere gransknelsen af Huangs egnethed til at lede Nvidia.",
+  "1fb89027d2d9": {
+   "title": "USAs handelsminister Lutnick forudsiger anklage mod Alice Huang",
+   "summary": "USAs handelsminister Howard Lutnick udtalte under en høring i Senatet, at Justitsministeriet vil anklage Alice Huang, en kinesisk forretningskvinde, \"meget meget snart\". Lutnick forsvarrede amerikanske eksportkontroller for chippe, mens han talte om Nvidia-skandalen.",
+   "whyItMatters": "Mødet omfattede at forhøre Lutnick om, hvordan hans departement håndterede salget af avancerede chip, som er afgørende for udviklingen af AI.",
    "location": "Forenede Stater"
   },
-  "bf86ee860130": {
-   "title": "Canadas efterretningsoverhoved knytter Iran til angrebene på synagoger og det amerikanske konsulat i Toronto",
-   "summary": "Dan Rogers, direktør for den canadiske sikkerhedstjeneste, udtalte, at et netværk af lejet skytter, der retter sig mod synagoger og det amerikanske konsulat i Toronto, sandsynligvis er forbundet med den iranske regering. Angrebene fulgte efter en række drive-by-skud, der rettede sig mod jødiske virksomheder og synagoger i Toronto.",
-   "whyItMatters": "Rogers gav også detaljer om andre trusler mod Canada, herunder udenlandsk indblanding fra Kina og Rusland.",
-   "location": "Canada"
+  "bd47965bbbc2": {
+   "title": "Fire nepalesiske fredsbevarende styrker dræbt i israelsk angreb i Syrien",
+   "summary": "Et israelsk artilleriangreb dræbte fire nepalesiske statsborgere, som tjente som led i FN's Observationsstyrker for afvikling (UNDOF) i sydlige Syrien. Efter hændelsen protesterede nepalesere uden for den israelske ambassade i Kathmandu, og FN-udsendte har krævet ansvarlighed.",
+   "whyItMatters": "Hændelsen førte til krav fra Nepal og FN-udsendte om svar og ansvarlighed fra Israel.",
+   "location": "Syrien"
   },
-  "fc9b9c2746d2": {
-   "title": "Tidligere amerikansk marinefold udleveret fra Australien for at stå til rette for anklager om pilottræning i Kina",
-   "summary": "Den tidligere amerikanske marinepilot Daniel Duggan er blevet udleveret fra Australien til USA. Duggan beskyldes for ulovligt at uddanne kinesiske militærpiloter, mens han arbejdede for en sydafrikansk flyskole.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione skal idømmes straf for drabet på UnitedHealthcare's CEO",
+   "summary": "Luigi Mangione er planlagt til at møde op i den føderale domstol i Manhattan til domfældelse, efter at han har erkendt sig skyldig i at have skudt UnitedHealthcare-chefen Brian Thompson ihjel i 2024. De føderale anklagere har krævet livsvarigt fængsel for Mangione.",
    "whyItMatters": null,
-   "location": "Australien/Forenede Stater"
+   "location": "Forenede Stater"
+  },
+  "df9b76a404fc": {
+   "title": "EU pålægger TikTok bøde på 1,9 milliarder euro for afhængighedsfremkaldende designfunktioner",
+   "summary": "Europæiske digitale tilsynsmyndigheder pålagde TikTok en rekordbøde på 1,9 milliarder euro (2 milliarder amerikanske dollars). Bøden blev pålagt på grund af platformens designfunktioner, såsom uendelig scroll og automatisk afspilning, som tilsynsmyndighederne angav er skadelige for brugerne. EU krævede også ændringer af platformens design.",
+   "whyItMatters": "Den Europæiske Kommission beskyldte TikTok for at have forsømt den skadelige indvirkning, som dets afhængighedsskabende design har på brugernes velbefindende.",
+   "location": "Den Europæiske Union"
   }
  }
 }

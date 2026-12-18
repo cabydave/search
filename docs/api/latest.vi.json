@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-17",
- "overview": "Các sự kiện toàn cầu hôm nay bao gồm các vụ việc quân sự tại Syria và các cuộc trao đổi tù nhân quan trọng giữa Nga và Ukraine. Các tin tức lớn khác liên quan đến diễn biến chính trị tại Philippines và Israel, cùng với những mối lo ngại về sức khỏe tại Kenya và các vấn đề an ninh quốc tế tại Canada.",
+ "date": "2026-12-18",
+ "overview": "Tin tức toàn cầu hôm nay đưa tin về những diễn biến chính trị quan trọng, bao gồm việc Quốc hội Mỹ vượt qua lệnh phủ quyết đối với các hồ sơ Jeffrey Epstein và việc Thượng viện Philippines kết luận một phó tổng thống có tội vì tài sản không giải trình được nguồn gốc. Các sự kiện quốc tế cũng bao gồm khoản phạt của EU đối với TikTok và một cuộc không kích của Israel khiến các lực lượng gìn giữ hòa bình Nepal thiệt mạng ở Syria.",
  "events": {
-  "96cc86a760df": {
-   "title": "Cuộc không kích của Israel khiến bốn nhân viên gìn giữ hòa bình Liên Hợp Quốc thiệt mạng ở miền nam Syria",
-   "summary": "Theo báo cáo, quân đội Israel đã dùng pháo binh tấn công một trạm của Liên Hợp Quốc ở miền nam Syria, khiến bốn nhân viên gìn giữ hòa bình Nepal thiệt mạng và mười nhân viên Liên Hợp Quốc khác bị thương. Quân đội Israel cho biết cuộc tấn công là vô tình, trong khi chính phủ Syria lên án sự việc là một \"cuộc tấn công trắng trợn\" vào cơ sở của Liên Hợp Quốc.",
-   "whyItMatters": "Sự việc đã khiến thủ tướng mới của Israel ra lệnh điều tra và khiến Nepal yêu cầu điều tra vụ tấn công.",
-   "location": "Syria"
+  "f313dae264ef": {
+   "title": "Quốc hội Mỹ vượt qua quyền phủ quyết của Trump đối với dự luật về các tài liệu liên quan Jeffrey Epstein",
+   "summary": "Hạ viện và Thượng viện Hoa Kỳ đã bỏ phiếu vượt qua quyền phủ quyết của Tổng thống Donald Trump đối với dự luật liên quan đến việc công bố hồ sơ về Jeffrey Epstein - kẻ phạm tội tình dục đã bị kết án - và việc tăng cường quyền lợi của các nạn nhân. Hành động này diễn ra sau khi Trump phủ quyết, mà ông cho biết là nhằm bảo vệ quyền riêng tư của các nạn nhân và ngăn chặn các cuộc tấn công pháp lý nhằm vào các quan chức.",
+   "whyItMatters": "Việc vượt qua quyết định đó là lời khiển trách từ cả hai đảng nhắm vào Tổng thống Trump và báo hiệu ảnh hưởng của ông tại Washington đã suy giảm.",
+   "location": "Hoa Kỳ"
   },
-  "b6a28680fcd6": {
-   "title": "Cuộc trao đổi tù nhân Ukraine-Nga lớn nhất diễn ra tại Belarus",
-   "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi giữa Nga và Ukraine tại Belarus trong khoảng thời gian từ thứ Ba đến thứ Tư. Thông qua hoạt động này, dự kiến sẽ bảo đảm việc thả 3.404 quân nhân của cả hai bên. Các đặc phái viên Mỹ Kushner và Witkoff đã tham dự cuộc trao đổi.",
-   "whyItMatters": "Các sứ giả Mỹ đang tìm cách thể hiện kết quả trong các cuộc đàm phán hòa bình sau những lời chỉ trích rằng họ đã quá nhượng bộ với Nga.",
-   "location": "Belarus"
-  },
-  "df86d26f48ec": {
-   "title": "Thượng viện Philippines bỏ phiếu về việc luận tội Phó Tổng thống Sara Duterte",
-   "summary": "Thượng viện Philippines đang bỏ phiếu về việc luận tội Phó Tổng thống Sara Duterte với cáo buộc tích lũy tài sản không giải trình được. Kết quả bỏ phiếu dự kiến sẽ xác định liệu bà có được minh oan hay bị kết tội, điều này có thể dẫn đến việc bà bị cách chức.",
-   "whyItMatters": "Một bản án kết tội sẽ khiến bà mất chức vụ và khiến bà không đủ điều kiện ứng cử vào các chức vụ công trong tương lai.",
+  "e832d6e119cc": {
+   "title": "Thượng viện Philippines kết luận Phó Tổng thống Sara Duterte phạm tội có tài sản không giải trình được",
+   "summary": "Các thượng nghị sĩ Philippines đã kết luận Phó Tổng thống Sara Duterte có tội tích lũy tài sản không giải trình được trong phiên xét xử luận tội. Bản án này sẽ khiến bà mất chức và áp đặt lệnh cấm vĩnh viễn đảm nhiệm chức vụ công.",
+   "whyItMatters": "Bản án kết tội khiến bà không đủ điều kiện tranh cử tổng thống vào năm 2028.",
    "location": "Philippines"
   },
-  "742acd2242d7": {
-   "title": "Trump phủ quyết dự luật yêu cầu công bố hồ sơ của Jeffrey Epstein",
-   "summary": "Tổng thống Donald Trump đã phủ quyết Đạo luật Minh bạch Hồ sơ Epstein II, vốn nhằm buộc phải công bố thêm tài liệu liên quan đến Jeffrey Epstein. Dự luật đã được Quốc hội thông qua với tỷ lệ áp đảo trước khi bị phủ quyết. Trump tuyên bố đạo luật này \"rõ ràng vi hiến\".",
-   "whyItMatters": "Dự luật này lẽ ra sẽ trao cho các nạn nhân của Epstein quyền được tiếp cận toàn bộ hồ sơ liên quan đến bản thân, bao gồm các báo cáo của FBI.",
+  "c701d78dae3f": {
+   "title": "Thủ tướng Anh Burnham đề xuất thay Thượng viện bằng Thượng viện do bầu cử",
+   "summary": "Thủ tướng Anh Andy Burnham hôm thứ Năm đã công bố một kế hoạch 10 năm nhằm thay thế Hạ viện Quý tộc, cơ quan thượng viện không do bầu cử của Nghị viện, bằng một Thượng viện do bầu cử. Đề xuất này nhằm chấm dứt lịch sử 700 năm của thể chế này, hiện gồm các thành viên được bổ nhiệm. Burnham cho biết cơ quan thượng viện mới sẽ có khoảng 400 thành viên.",
+   "whyItMatters": "Kế hoạch này đại diện cho một bước chuyển biến sâu sắc trong cơ quan lập pháp của Vương quốc Anh.",
+   "location": "Vương quốc Anh"
+  },
+  "f9df835fe3a7": {
+   "title": "Hội đồng Hòa bình của Trump và Ai Cập đồng ý huấn luyện lực lượng cảnh sát Gaza",
+   "summary": "Hội đồng Hòa bình của Donald Trump và Ai Cập đã ký thỏa thuận đào tạo một lực lượng cảnh sát dân sự mới tại Gaza. Thỏa thuận này bao gồm việc Ai Cập đào tạo khoảng 3.000 người Palestine. Sáng kiến này là một phần trong các kế hoạch về các biện pháp an ninh nhằm thay thế sự cai trị của Hamas tại khu vực.",
+   "whyItMatters": "Lực lượng cảnh sát dân sự mới được xem là một bước hướng tới việc thiết lập các biện pháp an ninh nhằm thay thế sự cai trị của Hamas tại khu vực này.",
+   "location": "Dải Gaza"
+  },
+  "d749b15b5097": {
+   "title": "Cuộc điều tra của Úc kết luận không có sự cố gắng tình báo trong vụ nổ súng ở Bondi",
+   "summary": "Cuộc điều tra của một ủy ban hoàng gia Úc về vụ xả súng ở Bondi, khiến 15 người thiệt mạng, đã không phát hiện sai sót trong công tác tình báo từ các cơ quan an ninh và thực thi pháp luật. Tuy nhiên, báo cáo đã xác định có một quy trình có khiếm khuyết khiến một trong những kẻ nổ súng có thể được cấp giấy phép sử dụng vũ khí.",
+   "whyItMatters": "Cuộc điều tra đã đề xuất các biện pháp toàn diện nhằm chống chủ nghĩa bài Do Thái, bao gồm cải cách việc cấp giấy phép sở hữu súng, báo cáo tội ác thù hận và giáo dục.",
+   "location": "Úc"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelensky cáo buộc Trump đứng về phía Nga trong cuộc chiến Ukraine",
+   "summary": "Tổng thống Ukraine Volodymyr Zelensky cáo buộc Tổng thống Mỹ Donald Trump đứng về phía Nga sau khi Trump ám chỉ Ukraine không muốn chấm dứt chiến tranh. Zelensky tuyên bố rằng Nga chưa sẵn sàng cho việc giảm căng thẳng thực chất hay một lệnh ngừng bắn lâu dài. Điều này diễn ra sau cuộc đối đầu công khai giữa hai nhà lãnh đạo.",
+   "whyItMatters": "Cuộc trao đổi làm nổi bật những quan điểm khác nhau về khả năng và thời điểm chấm dứt xung đột ở Ukraine.",
+   "location": "Ukraina"
+  },
+  "1fb89027d2d9": {
+   "title": "Bộ trưởng Thương mại Mỹ Lutnick dự đoán việc truy tố Alice Huang",
+   "summary": "Bộ trưởng Thương mại Hoa Kỳ Howard Lutnick tuyên bố trong phiên điều trần tại Thượng viện rằng Bộ Tư pháp sẽ truy tố Alice Huang, một nữ doanh nhân Trung Quốc, \"rất rất sớm\". Lutnick bảo vệ các biện pháp kiểm soát xuất khẩu chip của Mỹ khi đề cập đến vụ bê bối Nvidia.",
+   "whyItMatters": "Phiên điều trần bao gồm việc chất vấn Lutnick về cách bộ của ông quản lý việc bán các con chip tiên tiến - yếu tố then chốt để phát triển trí tuệ nhân tạo.",
    "location": "Hoa Kỳ"
   },
-  "51d420bd69d6": {
-   "title": "Thủ tướng Israel lên án các vụ tấn công phân biệt chủng tộc nhằm vào người Ả Rập trong các cuộc biểu tình chống chính phủ",
-   "summary": "Thủ tướng Gadi Eisenkot lên án các vụ tấn công người Ả Rập trong các cuộc biểu tình chống chính phủ tại Jerusalem, cho rằng những người biểu tình đã vượt qua \"giới hạn đỏ\" khi tấn công người đi đường và người lái xe. Eisenkot quy trách nhiệm về bạo lực này cho \"sự kích độc hại\" và cam kết trấn áp bạo lực phân biệt chủng tộc nhằm vào công dân Ả Rập.",
-   "whyItMatters": "Các cuộc biểu tình diễn ra trong lúc chính phủ Eisenkot cần phiếu bầu của nhóm thiểu số Ả Rập.",
-   "location": "Israel"
+  "bd47965bbbc2": {
+   "title": "Bốn nhân viên gìn giữ hòa bình Nepal thiệt mạng trong cuộc không kích của Israel tại Syria",
+   "summary": "Một cuộc tấn công pháo binh của Israel đã giết chết bốn công dân Nepal đang phục vụ trong Lực lượng Giám sát Rút quân của Liên Hợp Quốc (UNDOF) ở miền nam Syria. Sau vụ việc, người Nepal đã biểu tình bên ngoài đại sứ quán Israel tại Kathmandu, và các đặc phái viên Liên Hợp Quốc đã yêu cầu phải chịu trách nhiệm.",
+   "whyItMatters": "Sự kiện này đã khiến Nepal và các đặc phái viên Liên Hợp Quốc yêu cầu Israel đưa ra câu trả lời và chịu trách nhiệm giải trình.",
+   "location": "Syria"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky cáo buộc Trump đứng về phía Nga thay vì thỏa thuận hòa bình",
-   "summary": "Tổng thống Volodymyr Zelensky tuyên bố rằng những phát biểu của Donald Trump tại hội nghị thượng đỉnh G20 ở Miami cho thấy Trump đang ủng hộ Nga. Trump tuyên bố rằng ông",
-   "whyItMatters": "Các bình luận liên quan đến cuộc xung đột đang diễn ra giữa Nga và Ukraine.",
-   "location": "Ukraine"
-  },
-  "e2514d4d7a7d": {
-   "title": "Năm người tử vong, 23 người nhập viện sau khi ăn thịt hà mã nhiễm bệnh than tại Kenya",
-   "summary": "Năm người đã tử vong và 23 người phải nhập viện tại Kenya sau khi tiêu thụ thịt của một con hà mã được phát hiện chết trên bờ sông. Các quan chức cho biết con vật này nhiễm vi khuẩn than. Nhà chức trách đang kêu gọi người dân tránh giết mổ gia súc tại nhà và đã công bố các biện pháp cách ly.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione sẽ bị tuyên án vì tội giết CEO UnitedHealthcare",
+   "summary": "Luigi Mangione dự kiến sẽ ra hầu tòa liên bang ở Manhattan để nhận bản án, sau khi thừa nhận tội đã bắn chết Giám đốc điều hành UnitedHealthcare Brian Thompson vào năm 2024. Các công tố viên liên bang đã yêu cầu tuyên án chung thân cho Mangione.",
    "whyItMatters": null,
-   "location": "Kenya"
-  },
-  "955893cdb2b0": {
-   "title": "Giám đốc điều hành Nvidia Jensen Huang thừa nhận với Quốc hội rằng có thêm các mối quan hệ với công dân nước ngoài",
-   "summary": "Giám đốc điều hành Nvidia Jensen Huang thừa nhận đã có quan hệ tình dục với nhiều công dân nước ngoài hơn so với thông tin từng được tiết lộ trước đó trong một phiên điều trần bí mật của Quốc hội Mỹ. Các nguồn tin cho biết ông đã tiết lộ quan hệ với ít nhất thêm hai phụ nữ, một người đến từ Slovenia và ít nhất một người đến từ Đài Loan.",
-   "whyItMatters": "Các thông tin được công bố có khả năng làm gia tăng sự giám sát đối với việc Huang có phù hợp để lãnh đạo Nvidia hay không.",
    "location": "Hoa Kỳ"
   },
-  "bf86ee860130": {
-   "title": "Người đứng đầu cơ quan tình báo Canada liên hệ Iran với các vụ tấn công vào các giáo đường Do Thái và Lãnh sự quán Mỹ ở Toronto",
-   "summary": "Dan Rogers, giám đốc Cơ quan Tình báo An ninh Canada, tuyên bố rằng một mạng lưới thuê súng nhắm vào các giáo đường Do Thái và Lãnh sự quán Hoa Kỳ tại Toronto có khả năng liên quan đến chính phủ Iran. Các vụ tấn công diễn ra sau một loạt vụ nổ súng từ xa nhắm vào các cơ sở kinh doanh của người Do Thái và các giáo đường Do Thái tại Toronto.",
-   "whyItMatters": "Rogers cũng đã trình bày chi tiết các mối đe dọa khác mà Canada đang phải đối mặt, bao gồm sự can thiệp từ nước ngoài của Trung Quốc và Nga.",
-   "location": "Canada"
-  },
-  "fc9b9c2746d2": {
-   "title": "Cựu lính Thủy quân Lục chiến Mỹ bị dẫn độ từ Úc để đối mặt các cáo buộc huấn luyện phi công cho Trung Quốc",
-   "summary": "Cựu phi công Thủy quân Lục chiến Mỹ Daniel Duggan đã bị dẫn độ từ Úc sang Hoa Kỳ. Duggan bị cáo buộc đã huấn luyện trái phép các phi công quân sự Trung Quốc trong khi làm việc tại một trường bay Nam Phi.",
-   "whyItMatters": null,
-   "location": "Úc/Hoa Kỳ"
+  "df9b76a404fc": {
+   "title": "Liên minh châu Âu phạt TikTok 1,9 tỷ euro vì các tính năng thiết kế gây nghiện",
+   "summary": "Các cơ quan quản lý số của Liên minh châu Âu đã áp đặt mức phạt kỷ lục 1,9 tỷ euro (2 tỷ USD) đối với TikTok. Mức phạt được áp dụng do các tính năng thiết kế của nền tảng, như cuộn vô hạn và tự phát, mà các cơ quan quản lý cho rằng gây hại cho người dùng. EU cũng yêu cầu thay đổi thiết kế của nền tảng.",
+   "whyItMatters": "Ủy ban châu Âu cáo buộc TikTok đã xem nhẹ tác động có hại của thiết kế gây nghiện của mình đối với sức khỏe tinh thần của người dùng.",
+   "location": "Liên minh châu Âu"
   }
  }
 }

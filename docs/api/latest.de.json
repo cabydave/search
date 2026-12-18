@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-17",
- "overview": "Zu den globalen Ereignissen des Tages zählen militärische Vorfälle in Syrien sowie bedeutende Gefangenenaustausche zwischen Russland und der Ukraine. Weitere wichtige Meldungen betreffen politische Entwicklungen auf den Philippinen und in Israel, ergänzt durch Gesundheitsbedenken in Kenia und internationale Sicherheitsbedenken in Kanada.",
+ "date": "2026-12-18",
+ "overview": "Die heutigen globalen Nachrichten berichten über bedeutende politische Entwicklungen, darunter dass der US-Kongress ein Veto gegen die Jeffrey-Epstein-Unterlagen außer Kraft setzt und dass der philippinische Senat einen Vizepräsidenten wegen unerklärlichen Reichtums für schuldig befindet. Zu den internationalen Ereignissen zählen außerdem eine Geldstrafe der EU gegen TikTok sowie ein israelischer Angriff, bei dem nepalesische Friedenstruppen in Syrien getötet wurden.",
  "events": {
-  "96cc86a760df": {
-   "title": "Israelischer Angriff tötet vier UN-Friedenstruppen im Süden Syriens",
-   "summary": "Berichten zufolge hat das israelische Militär einen UN-Stützpunkt im Süden Syriens mit Artillerie angegriffen, wodurch vier nepalesische Friedenstruppenangehörige getötet und zehn weitere UN-Mitarbeiter verletzt wurden. Das israelische Militär erklärte, der Angriff sei unbeabsichtigt gewesen, während die syrische Regierung den Vorfall als „offenen Angriff“ auf eine UN-Einrichtung verurteilte.",
-   "whyItMatters": "Der Vorfall veranlasste den neuen israelischen Premierminister, eine Untersuchung anzuordnen, und führte dazu, dass Nepal eine Aufklärung des Angriffs forderte.",
-   "location": "Syrien"
+  "f313dae264ef": {
+   "title": "US-Kongress setzt Trumps Veto gegen den Gesetzentwurf zu den Jeffrey-Epstein-Unterlagen außer Kraft",
+   "summary": "Das Repräsentantenhaus und der Senat der USA stimmten dafür, das Veto von Präsident Donald Trump gegen ein Gesetz zur Freigabe von Unterlagen über den verurteilten Sexualstraftäter Jeffrey Epstein sowie zur Stärkung der Rechte von Opfern zu überstimmen. Diese Maßnahme erfolgte nach Trumps Veto, das er damit begründete, die Privatsphäre der Opfer schützen und rechtliche Angriffe auf Amtsträger verhindern zu wollen.",
+   "whyItMatters": "Der Override stellte eine parteiübergreifende Rüge gegen Präsident Trump dar und signalisierte seinen geschwächten Einfluss in Washington.",
+   "location": "Vereinigte Staaten"
   },
-  "b6a28680fcd6": {
-   "title": "Größter Gefangenenaustausch zwischen Ukraine und Russland findet in Belarus statt",
-   "summary": "Zwischen Dienstag und Mittwoch wurden in Belarus mehr als 2.000 Kriegsgefangene zwischen Russland und der Ukraine ausgetauscht. Mit der Operation soll die Freilassung von 3.404 Soldaten beider Seiten sichergestellt werden. Die US-Gesandten Kushner und Witkoff nahmen am Austausch teil.",
-   "whyItMatters": "Die US-Delegierten versuchen, bei den Friedensgesprächen Ergebnisse vorzuweisen, nachdem Kritik laut geworden ist, sie seien gegenüber Russland zu nachsichtig gewesen.",
-   "location": "Weißrussland"
-  },
-  "df86d26f48ec": {
-   "title": "Philippinischer Senat stimmt über die Amtsenthebung von Vizepräsidentin Sara Duterte ab",
-   "summary": "Der philippinische Senat stimmt über die Amtsenthebung von Vizepräsidentin Sara Duterte wegen des Vorwurfs ab, unerklärlichen Reichtum angehäuft zu haben. Mit der Abstimmung soll entschieden werden, ob sie freigesprochen oder verurteilt wird, was zu ihrer Absetzung aus dem Amt führen könnte.",
-   "whyItMatters": "Eine Verurteilung würde sie aus ihrem Amt entfernen und sie für die Kandidatur für zukünftige öffentliche Ämter disqualifizieren.",
+  "e832d6e119cc": {
+   "title": "Philippinischer Senat spricht Vizepräsidentin Sara Duterte der unerklärlichen Vermögensanhäufung schuldig",
+   "summary": "Philippinische Senatoren haben Vizepräsidentin Sara Duterte in einem Amtsenthebungsverfahren für schuldig befunden, unerklärliches Vermögen angehäuft zu haben. Das Urteil wird sie aus ihrem Amt entfernen und eine dauerhafte Sperrung von öffentlichen Ämtern verhängen.",
+   "whyItMatters": "Die Verurteilung schließt sie davon aus, 2028 für das Präsidentenamt zu kandidieren.",
    "location": "Philippinen"
   },
-  "742acd2242d7": {
-   "title": "Trump vetiert Gesetz, das die Freigabe der Jeffrey-Epstein-Unterlagen vorschreibt",
-   "summary": "Präsident Donald Trump hat den Epstein-Files-Transparenzgesetz II mit Veto belegt; dieses Gesetz sollte die Freigabe weiterer Dokumente im Zusammenhang mit Jeffrey Epstein vorschreiben. Der Gesetzentwurf war vor dem Veto von beiden Kammern des Kongresses überwältigend gebilligt worden. Trump erklärte, die Gesetzgebung sei „offensichtlich verfassungswidrig“.",
-   "whyItMatters": "Der Gesetzentwurf hätte den Opfern Epsteins das Recht eingeräumt, vollständige Unterlagen über sich selbst zu erhalten, einschließlich FBI-Berichten.",
-   "location": "Vereinigte Staaten"
+  "f9df835fe3a7": {
+   "title": "Trumps Friedensrat und Ägypten einigen sich auf die Ausbildung der Polizeikräfte in Gaza",
+   "summary": "Der Friedensrat von Donald Trump und Ägypten haben eine Vereinbarung unterzeichnet, um in Gaza eine neue zivile Polizeitruppe auszubilden. Der Deal sieht vor, dass Ägypten etwa 3.000 Palästinenser ausbildet. Diese Initiative ist Teil von Plänen für Sicherheitsarrangements, die die Herrschaft der Hamas im Gebiet ersetzen sollen.",
+   "whyItMatters": "Die neue zivile Polizeitruppe wird als Schritt zur Etablierung von Sicherheitsmaßnahmen angesehen, die die Herrschaft der Hamas auf dem Gebiet ersetzen sollen.",
+   "location": "Gaza"
   },
-  "51d420bd69d6": {
-   "title": "Israels Ministerpräsident verurteilt rassistische Angriffe auf Araber während Regierungsgegnerprotesten",
-   "summary": "Premierminister Gadi Eisenkot verurteilte Angriffe auf Araber während regierungsfeindlicher Proteste in Jerusalem und erklärte, die Demonstranten hätten eine „rote Linie“ überschritten, indem sie Passanten und Autofahrer angegriffen hätten. Eisenkot machte die Gewalt für „giftige Aufstachelung“ verantwortlich und kündigte eine härtere Durchsetzung der Gesetze gegen die rassistische Gewalt gegen arabische Bürger an.",
-   "whyItMatters": "Die Proteste fanden statt, während Eisenkots Regierung die Stimmen der arabischen Minderheit benötigte.",
-   "location": "Israel"
+  "d749b15b5097": {
+   "title": "Australisches Untersuchungsgremium stellt kein Versagen beim Geheimdienst bei der Schießerei in Bondi fest",
+   "summary": "Eine australische königliche Untersuchungskommission zu den Schießereien in Bondi, bei denen 15 Menschen getötet wurden, stellte keine Versäumnisse der Sicherheits- und Strafverfolgungsbehörden fest. Der Bericht ergab jedoch, dass ein fehlerhafter Prozess es einem der Schützen ermöglichte, eine Waffenerlaubnis zu erhalten.",
+   "whyItMatters": "Die Untersuchung empfahl umfassende Maßnahmen zur Bekämpfung des Antisemitismus, darunter Reformen bei der Waffenerlaubnisvergabe, der Meldung von Hassverbrechen und der Bildung.",
+   "location": "Australien"
   },
-  "55de7e2bd680": {
-   "title": "Selenskyj wirft Trump vor, sich statt für einen Friedensvertrag auf die Seite Russlands zu stellen",
-   "summary": "Präsident Wolodymyr Selenskyj erklärte, dass Donald Trumps Äußerungen auf dem G20-Gipfel in Miami darauf hindeuteten, dass Trump Russland unterstütze. Trump erklärte, dass seine",
-   "whyItMatters": "Die Kommentare beziehen sich auf den anhaltenden Konflikt zwischen Russland und der Ukraine.",
+  "ae182dc7eb64": {
+   "title": "Selenskyj wirft Trump vor, sich im Ukraine-Krieg auf die Seite Russlands zu stellen",
+   "summary": "Der ukrainische Präsident Wolodymyr Selenskyj beschuldigte den US-Präsidenten Donald Trump, sich auf die Seite Russlands zu stellen, nachdem Trump angedeutet hatte, die Ukraine wolle den Krieg nicht beenden. Selenskyj erklärte, Russland sei nicht bereit für eine echte Entspannung oder einen dauerhaften Waffenstillstand. Dies geschah nach einem öffentlichen Streit zwischen den Staatschefs.",
+   "whyItMatters": "Der Austausch unterstreicht unterschiedliche Auffassungen zur Möglichkeit und zum Zeitpunkt des Beendens des Konflikts in der Ukraine.",
    "location": "Ukraine"
   },
-  "e2514d4d7a7d": {
-   "title": "Fünf Tote, 23 Ins Krankenhaus Gebrachte nach dem Verzehr von mit Anthrax kontaminiertem Flusspferdefleisch in Kenia",
-   "summary": "Fünf Menschen sind in Kenia gestorben und 23 wurden ins Krankenhaus eingeliefert, nachdem sie Fleisch von einem Flussufer tot aufgefundenen Nilpferd verzehrt hatten. Behörden gaben an, das Tier sei mit Milzbrandbakterien infiziert gewesen. Die Behörden rufen die Bevölkerung dazu auf, zu Hause keine Nutztiere zu schlachten, und haben Quarantänemaßnahmen angekündigt.",
-   "whyItMatters": null,
-   "location": "Kenia"
-  },
-  "955893cdb2b0": {
-   "title": "Nvidias CEO Jensen Huang bestätigte vor dem Kongress weitere Verbindungen zu Ausländern",
-   "summary": "Der Nvidia-CEO Jensen Huang räumte während einer geheimen Anhörung des US-Kongresses ein, sexuelle Beziehungen zu mehr ausländischen Staatsangehörigen gehabt zu haben, als zuvor offengelegt worden war. Quellen deuten darauf hin, dass er Beziehungen zu mindestens zwei weiteren Frauen offenlegte, einer aus Slowenien und mindestens einer aus Taiwan.",
-   "whyItMatters": "Die Offenlegungen dürften die Prüfung der Eignung von Huang für die Leitung von Nvidia verschärfen.",
+  "1fb89027d2d9": {
+   "title": "US-Handelsminister Lutnick prognostiziert Anklage gegen Alice Huang",
+   "summary": "Der US-Handelsminister Howard Lutnick erklärte während einer Anhörung im Senat, das Justizministerium werde die chinesische Geschäftsfrau Alice Huang „sehr, sehr bald“ anklagen. Lutnick verteidigte die amerikanischen Chipexportkontrollen, als er sich mit dem Nvidia-Skandal befasste.",
+   "whyItMatters": "Bei der Anhörung wurde Lutnick befragt, wie seine Abteilung den Verkauf fortschrittlicher Chips verwaltet hat, die für die Entwicklung von KI entscheidend sind.",
    "location": "Vereinigte Staaten"
   },
-  "bf86ee860130": {
-   "title": "Kanadas Geheimdienstchef verknüpft Iran mit Anschlägen auf Synagogen und US-Konsulat in Toronto",
-   "summary": "Dan Rogers, Direktor des kanadischen Sicherheitsgeheimdienstes, erklärte, dass ein Söldnernetzwerk, das Synagogen und das US-Konsulat in Toronto ins Visier nimmt, wahrscheinlich mit der iranischen Regierung verbunden sei. Die Anschläge folgten auf eine Reihe von Drive-by-Schüssen, die jüdische Geschäfte und Synagogen in Toronto trafen.",
-   "whyItMatters": "Rogers erläuterte außerdem weitere Bedrohungen für Kanada, darunter ausländische Einmischung durch China und Russland.",
-   "location": "Kanada"
+  "bd47965bbbc2": {
+   "title": "Vier nepalesische Friedenstruppen getötet bei israelischem Angriff in Syrien",
+   "summary": "Ein israelischer Artillerieangriff tötete vier nepalesische Staatsangehörige, die im Rahmen der UN-Beobachtertruppe für die Trennung der Streitkräfte (UNDOF) im Süden Syriens dienten. Nach dem Vorfall protestierten Nepalesen vor der israelischen Botschaft in Kathmandu, und UN-Gesandte haben Rechenschaft gefordert.",
+   "whyItMatters": "Das Ereignis führte dazu, dass Nepal und UN-Gesandte von Israel Antworten sowie Rechenschaft verlangten.",
+   "location": "Syrien"
   },
-  "fc9b9c2746d2": {
-   "title": "Ehemaliger US-Marine aus Australien ausgeliefert, um sich wegen Vorwürfen zum Pilotentraining in China zu verantworten",
-   "summary": "Der ehemalige US-Marinepilot Daniel Duggan wurde aus Australien in die Vereinigten Staaten ausgeliefert. Duggan wird beschuldigt, während seiner Tätigkeit an einer südafrikanischen Flugschule chinesische Militärpiloten illegal ausgebildet zu haben.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione soll wegen des Mordes an dem CEO von UnitedHealthcare verurteilt werden",
+   "summary": "Luigi Mangione soll nach seiner Schuldbekenntnis, im Jahr 2024 den CEO von UnitedHealthcare, Brian Thompson, tödlich erschossen zu haben, vor dem Bundesgericht in Manhattan zur Strafzumessung erscheinen. Die Bundesstaatsanwaltschaft hat eine lebenslange Haftstrafe für Mangione beantragt.",
    "whyItMatters": null,
-   "location": "Australien/Vereinigte Staaten"
+   "location": "Vereinigte Staaten"
+  },
+  "df9b76a404fc": {
+   "title": "EU verhängt gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro wegen suchterzeugender Gestaltungselemente",
+   "summary": "Die digitalen Aufsichtsbehörden der Europäischen Union haben gegen TikTok eine Rekordstrafe in Höhe von 1,9 Milliarden Euro (2 Milliarden US-Dollar) verhängt. Die Strafe wurde wegen der Gestaltungselemente der Plattform verhängt, wie endlosem Scrollen und automatischem Abspielen, die laut den Aufsichtsbehörden schädlich für Nutzer seien. Die EU ordnete zudem Änderungen an der Gestaltung der Plattform an.",
+   "whyItMatters": "Die Europäische Kommission beschuldigte TikTok, die schädlichen Auswirkungen seines süchtig machenden Designs auf das Wohlbefinden der Nutzer zu vernachlässigen.",
+   "location": "Europäische Union"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-17",
- "overview": "Dzisiejsze wydarzenia globalne obejmują incydenty wojskowe w Syrii oraz znaczące wymiany jeńców między Rosją a Ukrainą. Inne ważne doniesienia dotyczą rozwoju sytuacji politycznej na Filipinach i w Izraelu, obok zagrożeń zdrowotnych w Kenii oraz kwestii bezpieczeństwa międzynarodowego w Kanadzie.",
+ "date": "2026-12-18",
+ "overview": "Dzisiejsze wiadomości światowe zawierają istotne wydarzenia polityczne, w tym to, że Kongres USA odrzucił veto w sprawie akt Jeffrey'ego Epsteina, oraz ustalenie przez Senat Filipin, że wiceprezydent jest winny nieuzasadnionego wzbogacenia się. Wydarzenia międzynarodowe obejmują także grzywnę UE nałożoną na TikTok oraz izraelski atak, w którym zginęli nepalscy żołnierze pokojowi w Syrii.",
  "events": {
-  "96cc86a760df": {
-   "title": "Izraelski atak zabija czterech żołnierzy pokojowych ONZ w południowej Syrii",
-   "summary": "Według doniesień siły izraelskie zaatakowały artylerią posterunek ONZ w południowej Syrii, w wyniku czego zginęło czterech nepalskich żołnierzy pokojowych, a dziesięciu innych pracowników ONZ zostało rannych. Siły izraelskie oświadczyły, że atak był nieumyślny, natomiast rząd Syrii potępił incydent jako „jawny atak” na obiekt ONZ.",
-   "whyItMatters": "Incydent skłonił nowego premiera Izraela do nakazania przeprowadzenia śledztwa, a Nepal doprowadził do żądania zbadania ataku.",
-   "location": "Syria"
+  "f313dae264ef": {
+   "title": "Kongres USA odrzuca veto Trumpa w sprawie ustawy dotyczącej akt Jeffrey'ego Epsteina",
+   "summary": "Izba Reprezentantów i Senat USA zagłosowały za odrzuceniem weta prezydenta Donalda Trumpa wobec ustawy dotyczącej udostępnienia akt sprawy skazanego przestępcy seksualnego Jeffreya Epsteina oraz wzmocnienia praw ofiar. Działanie to nastąpiło po wetcie Trumpa, który oświadczył, że ma ono na celu ochronę prywatności ofiar i zapobieżenie atakom prawnym na urzędników.",
+   "whyItMatters": "To przejęcie władzy stanowiło dwupartyjną naganę skierowaną do prezydenta Trumpa i sygnalizowało zmniejszony wpływ, jaki miał on w Waszyngtonie.",
+   "location": "Stany Zjednoczone"
   },
-  "b6a28680fcd6": {
-   "title": "W Białorusi odbywa się największa wymiana jeńców między Ukrainą a Rosją",
-   "summary": "Ponad 2000 jeńców wojennych zostało wymienionych między Rosją a Ukrainą na Białorusi w okresie od wtorku do środy. Oczekuje się, że operacja zapewni uwolnienie 3404 żołnierzy po obu stronach. W wymianie wzięli udział amerykańscy wysłannicy Kushner i Witkoff.",
-   "whyItMatters": "Amerykańscy wysłannicy starają się pokazać rezultaty w rozmowach pokojowych po krytyce, że byli zbyt łagodni wobec Rosji.",
-   "location": "Białoruś"
-  },
-  "df86d26f48ec": {
-   "title": "Senat Filipin głosuje nad impeachmentem wiceprezydent Sarę Duterte",
-   "summary": "Senat Filipin głosuje nad impeachmentem wiceprezydent Sarę Duterte pod zarzutem gromadzenia nieujawnionego majątku. Oczekuje się, że wynik głosowania zadecyduje, czy zostanie uniewinniona, czy skazana, co mogłoby doprowadzić do jej usunięcia ze stanowiska.",
-   "whyItMatters": "Wyrok skazujący pozbawiłby ją urzędu i uniemożliwił kandydowanie w przyszłości na stanowisko publiczne.",
+  "e832d6e119cc": {
+   "title": "Senat Filipin uznaje wiceprezydent Sarę Duterte za winną nieuzasadnionego bogactwa",
+   "summary": "Senatorzy filipińscy uznali wiceprezydent Sarę Duterte za winną gromadzenia nieuzasadnionego majątku podczas procesu o impeachment. Wyrok pozbawi ją urzędu i nałoży trwały zakaz sprawowania funkcji publicznych.",
+   "whyItMatters": "Wyrok skazujący wyklucza ją z kandydowania na prezydenta w 2028 roku.",
    "location": "Filipiny"
   },
-  "742acd2242d7": {
-   "title": "Trump vetuje ustawę wymagającą udostępnienia dokumentów Jeffreya Epsteina",
-   "summary": "Prezydent Donald Trump zawetował Ustawę o przejrzystości akt Epstein II, która miała na celu nakazanie upublicznienia większej liczby dokumentów związanych z Jeffreyem Epsteinem. Projekt ustawy został przyjęty przez Kongres zdecydowaną większością głosów przed vetem. Trump stwierdził, że ustawa jest „jawnie niezgodna z konstytucją”.",
-   "whyItMatters": "Projekt ustawy miałby przyznać ofiarom Epsteina prawo do uzyskania pełnych dokumentów dotyczących ich samych, w tym raportów FBI.",
-   "location": "Stany Zjednoczone"
+  "c701d78dae3f": {
+   "title": "Premier Wielkiej Brytanii Burnham proponuje zastąpienie Izby Lordów wybieranym Senatem",
+   "summary": "Premier Wielkiej Brytanii Andy Burnham ogłosił w czwartek plan na 10 lat, zakładający zastąpienie Izby Lordów – niewybieralnej izby wyższej Parlamentu – wybieranym Senatem. Propozycja ma na celu położenie kresu 700-letniej historii tej instytucji, która obecnie składa się z członków mianowanych. Burnham oświadczył, że nowa izba wyższa będzie liczyć około 400 członków.",
+   "whyItMatters": "Plan stanowi głęboką zmianę w organie ustawodawczym Wielkiej Brytanii.",
+   "location": "Zjednoczone Królestwo"
   },
-  "51d420bd69d6": {
-   "title": "Premier Izraela potępia rasistowskie ataki na Arabów podczas protestów antyrządowych",
-   "summary": "Premier Gadi Eisenkot potępił ataki na Arabów podczas protestów antyrządowych w Jerozolimie, stwierdzając, że demonstranci przekroczyli „czerwoną linię”, atakując przechodniów i kierowców. Eisenkot obarczył odpowiedzialnością za przemoc „trujące podżeganie” i zapowiedział zdecydowane działania przeciwko rasistowskiej przemocy wobec obywateli arabskich.",
-   "whyItMatters": "Protesty miały miejsce, gdy rząd Eisenkota potrzebował głosów mniejszości arabskiej.",
-   "location": "Izrael"
+  "f9df835fe3a7": {
+   "title": "Rada Pokoju Trumpa i Egipt zgadzają się szkolić siły policyjne Gazy",
+   "summary": "Rada Pokoju Donalda Trumpa i Egipt podpisały porozumienie w sprawie szkolenia nowych sił policji cywilnej w Gazie. Umowa zakłada, że Egipt przeszkoli około 3000 Palestyńczyków. Inicjatywa ta jest częścią planów dotyczących ustaleń bezpieczeństwa mających zastąpić rządy Hamasu na tym terytorium.",
+   "whyItMatters": "Nowe siły policji cywilnej postrzegane są jako krok w kierunku ustanowienia rozwiązań bezpieczeństwa, które miałyby zastąpić rządy Hamasu na tym terytorium.",
+   "location": "Gaza"
   },
-  "55de7e2bd680": {
-   "title": "Zełenski oskarża Trumpa o opowiedzenie się po stronie Rosji kosztem porozumienia pokojowego",
-   "summary": "Prezydent Wołodymyr Zełenski oświadczył, że uwagi Donalda Trumpa na szczycie G20 w Miami sugerowały, iż Trump popiera Rosję. Trump stwierdził, że jego",
-   "whyItMatters": "Komentarze odnoszą się do trwającego konfliktu między Rosją a Ukrainą.",
+  "d749b15b5097": {
+   "title": "Australijskie śledztwo nie stwierdza błędu wywiadowczego w strzelaninie w Bondi",
+   "summary": "Australijskie dochodzenie komisji królewskiej w sprawie strzelaniny w Bondi, w której zginęło 15 osób, nie wykazało żadnego zaniedbania wywiadowczego ze strony służb bezpieczeństwa i organów ścigania. Raport stwierdził jednak, że wadliwy proces pozwolił jednemu z strzelców uzyskać pozwolenie na broń palną.",
+   "whyItMatters": "Zalecenie zalecało szeroko zakrojone działania mające na celu zwalczanie antysemityzmu, w tym reformy dotyczące wydawania pozwoleń na broń, zgłaszania przestępstw motywowanych nienawiści oraz edukacji.",
+   "location": "Australia"
+  },
+  "ae182dc7eb64": {
+   "title": "Zełenski oskarża Trumpa o popieranie Rosji w sprawie wojny na Ukrainie",
+   "summary": "Prezydent Ukrainy Wołodymyr Zełenski oskarżył prezydenta USA Donalda Trumpa o opowiedzenie się po stronie Rosji po tym, jak Trump zasugerował, że Ukraina nie chce zakończyć wojny. Zełenski stwierdził, że Rosja nie jest gotowa na prawdziwe złagodzenie napięcia ani na trwałe zawieszenie broni. Stało się to po publicznym starciu między przywódcami.",
+   "whyItMatters": "Ta wymiana uwag podkreśla różne poglądy na temat możliwości i terminu zakończenia konfliktu na Ukrainie.",
    "location": "Ukraina"
   },
-  "e2514d4d7a7d": {
-   "title": "Pięć osób zmarło, 23 hospitalizowano po zjedzeniu mięsa hipopotama zakażonego wąglikiem w Kenii",
-   "summary": "Pięć osób zmarło, a 23 trafiły do szpitala w Kenii po spożyciu mięsa hipopotama znalezionego martwego na brzegu rzeki. Urzędnicy poinformowali, że zwierzę było zakażone bakteriami dżumy. Władze apelują do ludzi, aby unikali uboju zwierząt gospodarskich w domu, i ogłosiły środki kwarantanny.",
-   "whyItMatters": null,
-   "location": "Kenia"
-  },
-  "955893cdb2b0": {
-   "title": "Dyrektor generalny Nvidii Jensen Huang przyznał przed Kongresem do większej liczby kontaktów z obywatelami zagranicznymi",
-   "summary": "Dyrektor generalny Nvidii Jensen Huang przyznał podczas tajnego przesłuchania w Kongresie USA, że miał relacje seksualne z większą liczbą obcokrajowców, niż ujawnił wcześniej. Źródła wskazują, że ujawnił relacje z co najmniej dwiema kolejnymi kobietami – jedną ze Słowenii i co najmniej jedną z Tajwanu.",
-   "whyItMatters": "Ujawnienia prawdopodobnie zwiększą kontrolę nad tym, czy Huang nadaje się do kierowania Nvidią.",
+  "1fb89027d2d9": {
+   "title": "Sekretarz handlu USA Lutnick przewiduje postawienie zarzutów Alice Huang",
+   "summary": "Sekretarz Handlu USA Howard Lutnick oświadczył podczas wysłuchania w Senacie, że Departament Sprawiedliwości wniesie oskarżenie przeciwko Alice Huang, chińskiej bizneswoman, „bardzo, bardzo wkrótce”. Lutnick bronił amerykańskich kontroli eksportu chipów, odnosząc się do skandalu związanego z Nvidią.",
+   "whyItMatters": "Na przesłuchaniu pytano Lutnicka o to, w jaki sposób jego departament zarządzał sprzedażą zaawansowanych chipów kluczowych dla rozwoju sztucznej inteligencji.",
    "location": "Stany Zjednoczone"
   },
-  "bf86ee860130": {
-   "title": "Szef kanadyjskiej wywiadu łączy Iran z atakami na synagogi i konsulat USA w Toronto",
-   "summary": "Dan Rogers, dyrektor Kanadyjskiej Służby Wywiadu Bezpieczeństwa, oświadczył, że sieć najemnych strzelców wymierzona w synagogi i Konsulat USA w Toronto prawdopodobnie jest powiązana z rządem Iranu. Ataki nastąpiły po serii strzelanin z pojazdu wymierzonych w żydowskie przedsiębiorstwa i synagogi w Toronto.",
-   "whyItMatters": "Rogers szczegółowo opisał także inne zagrożenia dla Kanady, w tym ingerencję obcych państw ze strony Chin i Rosji.",
-   "location": "Kanada"
+  "bd47965bbbc2": {
+   "title": "Czterech nepalskich żołnierzy pokojowych zabitych w izraelskim ataku w Syrii",
+   "summary": "Izraelski atak artyleryjski zabił czterech obywateli Nepalu, którzy pełnili służbę w ramach Sił Obserwacyjnych ds. Rozdzielenia (UNDOF) ONZ w południowej Syrii. Po tym incydencie Nepalczycy protestowali przed ambasadą Izraela w Katmandu, a wysłannicy ONZ zażądali pociągnięcia do odpowiedzialności.",
+   "whyItMatters": "Wydarzenie skłoniło Nepal oraz wysłanników ONZ do żądania od Izraela odpowiedzi i pociągnięcia go do odpowiedzialności.",
+   "location": "Syria"
   },
-  "fc9b9c2746d2": {
-   "title": "Były amerykański marines wydany z Australii, by stanąć przed oskarżeniami o szkolenie pilotów w Chinach",
-   "summary": "Były pilot amerykańskich Marines Daniel Duggan został ekstradowany z Australii do Stanów Zjednoczonych. Duggan jest oskarżany o nielegalne szkolenie chińskich pilotów wojskowych podczas pracy w południowoafrykańskiej szkole lotniczej.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione zostanie skazany za zabójstwo dyrektora generalnego UnitedHealthcare",
+   "summary": "Luigi Mangione ma stawić się w federalnym sądzie na Manhattanie w celu ogłoszenia wyroku po tym, jak przyznał się do winy za śmiertelne postrzelenie dyrektora generalnego UnitedHealthcare Briana Thompsona w 2024 roku. Prokuratorzy federalni domagają się dla Mangione kary dożywotniego pozbawienia wolności.",
    "whyItMatters": null,
-   "location": "Australia/Stany Zjednoczone"
+   "location": "Stany Zjednoczone"
+  },
+  "df9b76a404fc": {
+   "title": "UE nakłada na TikToka karę w wysokości 1,9 mld euro za uzależniające elementy projektu",
+   "summary": "Europejscy regulatorzy cyfrowi nałożyli na TikToka rekordową karę w wysokości 1,9 mld euro (2 mld dolarów). Kara została nałożona z powodu cech konstrukcyjnych platformy, takich jak nieograniczona przewijalność i odtwarzanie automatyczne, które według regulatorów są szkodliwe dla użytkowników. UE nakazała również zmiany w konstrukcji platformy.",
+   "whyItMatters": "Komisja Europejska oskarżyła TikToka o zaniedbywanie szkodliwego wpływu jego uzależniającego projektu na dobrostan użytkowników.",
+   "location": "Unia Europejska"
   }
  }
 }

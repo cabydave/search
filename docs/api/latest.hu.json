@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-17",
- "overview": "A mai globális események közé tartoznak a szíriai katonai incidensek, valamint jelentős fogolycsereakciók Oroszország és Ukrajna között. További fontos hírek a Fülöp-szigeteken és Izraelben zajló politikai fejleményekről szólnak, mellettük pedig a kenyai egészségügyi aggodalmakról és a kanadai nemzetközi biztonsági aggályokról.",
+ "date": "2026-12-18",
+ "overview": "A mai globális hírek jelentős politikai fejleményeket tartalmaznak, többek között azt, hogy az Egyesült Államok Kongresszusa felülírta a vétót Jeffrey Epstein anyagaira vonatkozóan, valamint azt, hogy a filippínó Szenátus bűnösnek találta a alelnököt magyarázatlan vagyon miatt. A nemzetközi események közé tartozik továbbá az EU TikTok ellen kiszabott bírsága, valamint egy izraeli támadás, amelyben szíriában nepáli békefenntartók vesztették életüket.",
  "events": {
-  "96cc86a760df": {
-   "title": "Izraeli támadás négy ENSZ-békefenntartót ölt meg Szíria déli részén",
-   "summary": "A jelentések szerint az izraeli hadsereg tüzérséggel támadta meg az ENSZ egyik állomását Dél-Szíriában, aminek következtében négy nepáli békefenntartó vesztette életét, és további tíz ENSZ-munkatárs sérült meg. Az izraeli hadsereg azt állította, hogy a támadás véletlen volt, míg a szíriai kormány elítélte az eseményt mint az ENSZ egyik létesítményére irányuló „nyílt támadást”.",
-   "whyItMatters": "Az esemény arra késztette Izrael új miniszterelnökét, hogy vizsgálatot rendeljen el, és ahhoz vezetett, hogy Nepál az támadás vizsgálatát követelje.",
-   "location": "Szaúd-Arábia"
+  "f313dae264ef": {
+   "title": "Az Egyesült Államok Kongresszusa felülírja Trump vétóját a Jeffrey Epstein-ügyekről szóló törvényjavaslaton",
+   "summary": "Az Egyesült Államok Háza és Szenátusa úgy szavazott, hogy kikerülje Donald Trump elnök azt a vétóját egy olyan törvényjavaslatra, amely a elítélt szexuális bűnöző, Jeffrey Epstein iratainak közzétételével, valamint az áldozatok jogainak megerősítésével foglalkozik. Ez a lépés Trump vétóját követte, amelyről azt nyilatkozta, hogy az az áldozatok magánéletének védelmét és a tisztviselők elleni jogi támadások megakadályozását szolgálja.",
+   "whyItMatters": "A felülírás kétpárti megszidást jelentett Trump elnök ellen, és jelezte csökkent befolyását Washingtonban.",
+   "location": "Egyesült Államok"
   },
-  "b6a28680fcd6": {
-   "title": "Létrejött Ukrajna és Oroszország legnagyobb fogolycsere-akciója Belaruszban",
-   "summary": "Keddtől szerdáig Belaruszban több mint 2000 hadifoglyat cseréltek Oroszország és Ukrajna között. Az akcióval várhatóan biztosítják mindkét fél 3404 katonájának szabadon bocsátását. Az amerikai küldöttek, Kushner és Witkoff részt vettek a csereben.",
-   "whyItMatters": "Az amerikai küldöttek eredményeket kívánnak bemutatni a béketárgyalásokon azután, hogy bírálat érte őket amiatt, hogy túl engedékenyek Oroszországgal szemben.",
-   "location": "Fehéroroszország"
-  },
-  "df86d26f48ec": {
-   "title": "A filippínó Szenátus szavaz a alelnök, Sara Duterte impeachmentjéről",
-   "summary": "A filippínó Szenátus szavaz a Sara Duterte alelnök impeachmentjéről, indokolatlan vagyon felhalmozásának vádjával. A szavazásról várhatóan eldől, hogy mentesíteni vagy elítélni fogják-e, ami a tisztségéből való eltávolításához vezethet.",
-   "whyItMatters": "Egy elítélés eltávolítaná tisztségéből, és megfosztaná attól, hogy jövőben közügyi tisztségre jelölje magát.",
+  "e832d6e119cc": {
+   "title": "A filippínó Szenátus bűnösnek találta Sara Duterte alelnököt magyarázat nélküli vagyon miatt",
+   "summary": "A filippínó szenátorok bűnösnek találták Sara Duterte alelnököt abban, hogy impeachment-per során magyarázat nélküli vagyonra tett szert. A ítélet eltávolítja tisztségéből, és életre szóló tilalmat rendel el a közszolgálati tisztségekre való felvételre.",
+   "whyItMatters": "A bűnös ítélet kizárja abból, hogy 2028-ban elnökjelöltként indulhasson.",
    "location": "Filippínák"
   },
-  "742acd2242d7": {
-   "title": "Trump vétózza azt a törvényjavaslatot, amely Jeffrey Epstein iratainak közzétételét írja elő",
-   "summary": "Donald Trump elnök vétózta az Epstein-fájlok átláthatósági törvényéről szóló II. törvényt, amely arra törekedett, hogy kötelezővé tegye Jeffrey Epsteinhez kapcsolódó további dokumentumok közzétételét. A törvényjavaslatot a vétó előtt túlnyomó többséggel jóváhagyta a Kongresszus. Trump azt nyilatkozta, hogy a jogszabály „nyilvánvalóan alkotmányellenes”.",
-   "whyItMatters": "A törvényjavaslat lehetővé tette volna az Epstein-ügy áldozatai számára, hogy teljes dokumentációt szerezzenek önmagukról, beleértve az FBI jelentéseit is.",
-   "location": "Egyesült Államok"
+  "f9df835fe3a7": {
+   "title": "Trump Béke Tanácsa és Egyiptom megállapodott a Gázai Rendőrség kiképzéséről",
+   "summary": "Donald Trump Béke Tanácsa és Egyiptom megállapodást írt alá arról, hogy új polgári rendőrséget képeznek Gázában. A megállapodás értelmében Egyiptom mintegy 3000 palesztinot képez. Ez az kezdeményezés a területen a Hamász uralmát helyettesítő biztonsági rendszabályokra vonatkozó terv része.",
+   "whyItMatters": "Az új polgári rendőrséget egy lépésnek tekintik a területen a Hamász uralmának helyettesítését célzó biztonsági intézkedések kialakítása felé.",
+   "location": "Gázai övezet"
   },
-  "51d420bd69d6": {
-   "title": "Izrael miniszterelnöke elítéli az arabok elleni rasszista támadásokat a kormányellenes tüntetések során",
-   "summary": "Gadi Eisenkot miniszterelnök elítélte az arabok elleni támadásokat Jeruzsálemben a kormányellenes tüntetések során, mondván, hogy a tüntetők „vörös vonalat” léptek át azzal, hogy támadták az arra járókat és a gépjárművezetőket. Eisenkot a erőszakért a „mérgező uszítást” okolta, és esküdött arra, hogy keményen fellép a arab állampolgárok elleni rasszista erőszak ellen.",
-   "whyItMatters": "A tiltakozások akkor zajlottak, amikor Eisenkot kormányának szüksége volt az arab kisebbség szavazataira.",
-   "location": "Izrael"
+  "d749b15b5097": {
+   "title": "Az ausztrál vizsgálat nem talált hírszerzési kudarcot a Bondiban történt lőszersorozatban",
+   "summary": "Az ausztrál királyi bizottság azon vizsgálata, amely a Bondiban történt, 15 ember halálát okozó lőtámadásokat tárgyalta, nem talált biztonsági és jogvédelmi szervek hírszerzési hiányosságát. A jelentés azonban megállapította, hogy egy hibás eljárás lehetővé tette, hogy az egyik lövöldöző lőfegyver-engedélyt szerezzen.",
+   "whyItMatters": "A vizsgálat átfogó intézkedéseket javasolt az antiszemitizmus elleni küzdelemre, beleértve a fegyverlicencelés, az üldöző bűncselekmények bejelentése és az oktatás területén végrehajtandó reformokat.",
+   "location": "Ausztrália"
   },
-  "55de7e2bd680": {
-   "title": "Zelenszkij azt vádolja Trumpot, hogy a békemegállapodás helyett Oroszország oldalára állt",
-   "summary": "Volodimir Zelenszkij elnök kijelentette, hogy Donald Trump kommentárjai a Miami-i G20-csúcson arra utaltak, hogy Trump támogatja Oroszországot. Trump kijelentette, hogy a maga",
-   "whyItMatters": "A kommentek Oroszország és Ukrajna közötti folyamatban lévő konfliktushoz kapcsolódnak.",
+  "ae182dc7eb64": {
+   "title": "Zelenszkij azt vádolja Trumpot, hogy az ukrajnai háború kapcsán Oroszország oldalára áll",
+   "summary": "Volodimir Zelenszkij ukrán elnök azt vádolta Donald Trump amerikai elnökkel, hogy Oroszország oldalára állt, miután Trump arra utalt, hogy Ukrajna nem akarja befejezni a háborút. Zelenszkij kijelentette, hogy Oroszország nem kész valódi feszültségcsökkentésre vagy tartós fegyverszünetre. Ez a vezetők közötti nyilvános összetűzés után történt.",
+   "whyItMatters": "A cserepont kiemeli az Ukrajnában zajló konfliktus befejezésének lehetőségéről és időzítéséről fennálló eltérő nézeteket.",
    "location": "Ukrajna"
   },
-  "e2514d4d7a7d": {
-   "title": "Öt halott, 23 kórházba szállított Kenyában antraxszal fertőzött bivalyhúst evés után",
-   "summary": "Öt ember halt meg, és 23-an kórházba kerültek Kenyában miután fogyasztottak olyan bivalyhúst, amelyet halottnak találtak egy folyóparton. Tisztviselők közölték, hogy az állat szarvasmarhapestisbaktériummal volt fertőzött. A hatóságok arra sürgetik az embereket, hogy kerüljék a háziállatok otthoni levágását, és karanténintézkedéseket jelentettek be.",
-   "whyItMatters": null,
-   "location": "Kéna"
-  },
-  "955893cdb2b0": {
-   "title": "Nvidiá vezérigazgatója, Jensen Huang elismerte a külföldi állampolgárokkal való több kapcsolatot a Kongresszus előtt",
-   "summary": "Az Nvidia vezérigazgatója, Jensen Huang elismerte, hogy titkosított amerikai kongresszusi meghallgatáson korábban nyilvánosságra hozottnál több külföldi állampolgárral folytatott szexuális kapcsolatot. Források szerint nyilatkozott legalább két további nővel folytatott kapcsolatairól, akik közül egy szlovén, és legalább egy Tajvanról származik.",
-   "whyItMatters": "A közzétételek valószínűleg fokozzák az ellenőrzést Huang Nvidia vezetésére való alkalmasságát illetően.",
+  "1fb89027d2d9": {
+   "title": "Az Egyesült Államok kereskedelmi minisztere, Lutnick az Alice Huang elleni vádemelést jósolja",
+   "summary": "Az Egyesült Államok kereskedelmi minisztere, Howard Lutnick egy szenátusi meghallgatáson azt nyilatkozta, hogy a Justícia Minisztérium „még nagyon hamar” vádat emel Alice Huang ellen, egy kínai üzletasszony ellen. Lutnick védelmezte az amerikai chipexport-kontrollokat, miközben a Nvidia-skandálushoz kapcsolódva beszélt.",
+   "whyItMatters": "A meghallgatáson Lutnickot kihallgatták arról, hogyan kezelte osztálya a mesterséges intelligencia fejlesztéséhez kulcsfontosságú fejlett chipek értékesítését.",
    "location": "Egyesült Államok"
   },
-  "bf86ee860130": {
-   "title": "Kanada hírszerzési vezetője összekapcsolja Iránt Torontó zsinagógáira és az Egyesült Államok konzulátumára elkövetett támadásokkal",
-   "summary": "Dan Rogers, a Kanadai Biztonsági Hírszerzési Szolgálat igazgatója kijelentette, hogy a zsinagógákat és az Egyesült Államok konzulátusát Torontóban célzó bérfegyveres hálózat valószínűleg összefügg az iráni kormánnyal. A támadások egy sor autóból végrehajtott lőcsapást követtek, amelyek zsidó üzleteket és zsinagógákat céloztak Torontóban.",
-   "whyItMatters": "Rogers továbbá részletesen ismertette Kanada más fenyegetéseit is, beleértve Kína és Oroszország külföldi beavatkozását.",
-   "location": "Kanada"
+  "bd47965bbbc2": {
+   "title": "Négy nepáli békefenntartó halt meg izraeli támadásban Szíriában",
+   "summary": "Egy izraeli tüzérségi támadás négy nepáli állampolgárt ölt meg, akik a ENSZ Elválasztó Megfigyelő Erők (UNDOF) részeként szolgáltak Dél-Szíriában. A incidens után nepáliak tiltakoztak az izraeli nagykövetség előtt Katmanduban, és az ENSZ küldöttei felelősségre vonást követeltek.",
+   "whyItMatters": "Az esemény arra késztette Nepál és az ENSZ küldötteit, hogy válaszokat és felelősségre vonást követeljenek Izraeltől.",
+   "location": "Szíria"
   },
-  "fc9b9c2746d2": {
-   "title": "Egykori amerikai tengerészgyalogos Ausztráliából kiadatott, hogy Kínában a pilótaképzéssel kapcsolatos vádakkal szembesüljön",
-   "summary": "Daniel Duggan, az Egyesült Államok korábbi tengerészgyalogos-pilótáját Ausztráliából az Egyesült Államokba adták ki. Duggant arra vádolják, hogy jogellenesen kínai katonai pilótákat képezett ki, miközben dél-afrikai repülőiskolánál dolgozott.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione-t elítélik az UnitedHealthcare vezérigazgatójának megölése miatt",
+   "summary": "Luigi Mangione várhatóan a manhattani szövetségi bíróságon fog megjelenni ítélethirdetés céljából, miután beismerő vallomást tett arra, hogy 2024-ben halálosan lelőtte az UnitedHealthcare vezérigazgatóját, Brian Thompsonot. A szövetségi ügyészek életfogytig tartó börtönbüntetést kértek Mangione számára.",
    "whyItMatters": null,
-   "location": "Ausztrália/Egyesült Államok"
+   "location": "Egyesült Államok"
+  },
+  "df9b76a404fc": {
+   "title": "Az EU 1,9 milliárd eurós bírságot szabott ki a TikTokra a függőséget keltő tervezési funkciók miatt",
+   "summary": "Az Európai Unió digitális szabályozói rekordösszegű, 1,9 milliárd eurós (2 milliárd dolláros) bírságot szabtak ki a TikTokra. A bírságot a platform tervezési jellemzői miatt szabták ki, például a végtelen görgés és az automatikus lejátszás miatt, amelyekről a szabályozók azt állították, hogy károsak a felhasználókra. Az EU emellett elrendelte a platform tervezésének módosítását is.",
+   "whyItMatters": "Az Európai Bizottság azt vádolta a TikTokot, hogy figyelmen kívül hagyta addiktív tervezésének felhasználók jóllétére gyakorolt káros hatását.",
+   "location": "Európai Unió"
   }
  }
 }

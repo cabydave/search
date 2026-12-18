@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2026-12-18",
+ "overview": "Les informations mondiales d'aujourd'hui mettent en avant des développements politiques majeurs, notamment le fait que le Congrès américain ait contourné un veto sur les documents concernant Jeffrey Epstein et que le Sénat philippin ait reconnu coupable de richesse inexplicable un vice-président. Parmi les événements internationaux figurent également une amende de l'UE contre TikTok et une frappe israélienne qui a tué des casques bleus népalais en Syrie.",
+ "events": {
+  "f313dae264ef": {
+   "title": "Le Congrès américain outrepasse le veto de Trump sur le projet de loi sur les dossiers Jeffrey Epstein",
+   "summary": "La Chambre des représentants et le Sénat américains ont voté pour contourner le veto du président Donald Trump sur une législation relative à la divulgation de documents concernant Jeffrey Epstein, condamné pour agressions sexuelles, et au renforcement des droits des victimes. Cette décision a suivi le veto de Trump, qu'il avait justifié par la volonté de protéger la vie privée des victimes et d'empêcher des actions en justice contre des responsables publics.",
+   "whyItMatters": "Cette action de contournement a constitué une réprimande bipartisane envers le président Trump et a signalé la diminution de son influence à Washington.",
+   "location": "États-Unis"
+  },
+  "e832d6e119cc": {
+   "title": "Le Sénat philippin déclare la vice-présidente Sara Duterte coupable de richesse inexplicable",
+   "summary": "Des sénateurs philippins ont déclaré la vice-présidente Sara Duterte coupable d'avoir accumulé une fortune inexplicable lors d'un procès en destitution. Le verdict la démettra de ses fonctions et lui imposera une interdiction permanente d'exercer des fonctions publiques.",
+   "whyItMatters": "La condamnation l'empêche de se présenter à la présidence en 2028.",
+   "location": "Philippines"
+  },
+  "f9df835fe3a7": {
+   "title": "Le Conseil de la paix de Trump et l'Égypte s'accordent pour former la force de police de Gaza",
+   "summary": "Le Conseil de la paix de Donald Trump et l'Égypte ont signé un accord visant à former une nouvelle force de police civile à Gaza. L'accord prévoit que l'Égypte forme environ 3 000 Palestiniens. Cette initiative s'inscrit dans le cadre de plans d'arrangements sécuritaires destinés à remplacer le régime du Hamas sur le territoire.",
+   "whyItMatters": "La nouvelle force de police civile est perçue comme une étape vers l'établissement de dispositifs de sécurité visant à remplacer le régime du Hamas sur le territoire.",
+   "location": "Gaza"
+  },
+  "d749b15b5097": {
+   "title": "Une enquête australienne conclut à l'absence de défaillance du renseignement dans la fusillade de Bondi",
+   "summary": "Une enquête d'une commission royale australienne sur les fusillades de Bondi, qui ont fait 15 morts, n'a relevé aucune défaillance des services de sécurité et des forces de l'ordre en matière de renseignement. Toutefois, le rapport a constaté qu'un processus défaillant avait permis à l'un des tireurs d'obtenir un permis de port d'armes à feu.",
+   "whyItMatters": "L'enquête a recommandé des mesures radicales pour lutter contre l'antisémitisme, notamment des réformes concernant l'autorisation de port d'armes, la déclaration des crimes haineux et l'éducation.",
+   "location": "Australie"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelensky accuse Trump de prendre parti pour la Russie dans le conflit en Ukraine",
+   "summary": "Le président ukrainien Volodymyr Zelensky a accusé le président américain Donald Trump de prendre le parti de la Russie, après que Trump a suggéré que l'Ukraine ne voulait pas mettre fin à la guerre. Zelensky a déclaré que la Russie n'était pas prête à une véritable désescalade ni à un cessez-le-feu durable. Cela s'est produit à la suite d'une confrontation publique entre les dirigeants.",
+   "whyItMatters": "Cet échange met en lumière des points de vue divergents sur la possibilité et le calendrier de la fin du conflit en Ukraine.",
+   "location": "Ukraine"
+  },
+  "1fb89027d2d9": {
+   "title": "Le secrétaire au Commerce des États-Unis, Lutnick, prévoit un acte d'accusation contre Alice Huang",
+   "summary": "Le secrétaire au Commerce des États-Unis, Howard Lutnick, a déclaré lors d'une audition au Sénat que le ministère de la Justice inculperait Alice Huang, une femme d'affaires chinoise, \"très très bientôt\". Lutnick a défendu les contrôles américains sur les exportations de puces tout en évoquant le scandale Nvidia.",
+   "whyItMatters": "L'audience a consisté à interroger Lutnick sur la manière dont son département gérait la vente de puces avancées essentielles au développement de l'IA.",
+   "location": "États-Unis"
+  },
+  "bd47965bbbc2": {
+   "title": "Quatre casques bleus népalais tués dans une frappe israélienne en Syrie",
+   "summary": "Une frappe d'artillerie israélienne a tué quatre ressortissants népalais qui servaient au sein des Forces d'observation du désengagement des Nations unies (FODNU) dans le sud de la Syrie. À la suite de cet incident, des Népalais ont manifesté devant l'ambassade d'Israël à Katmandou, et les envoyés de l'ONU ont exigé que des responsabilités soient engagées.",
+   "whyItMatters": "Cet événement a conduit le Népal et les envoyés de l'ONU à exiger d'Israël des réponses ainsi que la prise de responsabilités.",
+   "location": "Syrie"
+  },
+  "a382a8b5c202": {
+   "title": "Luigi Mangione sera condamné pour le meurtre du PDG d'UnitedHealthcare",
+   "summary": "Luigi Mangione doit comparaître devant le tribunal fédéral de Manhattan pour la prononciation de sa peine, après s'être reconnu coupable d'avoir abattu mortellement le PDG d'UnitedHealthcare, Brian Thompson, en 2024. Les procureurs fédéraux ont demandé une peine de prison à vie pour Mangione.",
+   "whyItMatters": null,
+   "location": "États-Unis"
+  },
+  "df9b76a404fc": {
+   "title": "L'UE inflige une amende de 1,9 milliard d'euros à TikTok pour des fonctionnalités de conception addictives",
+   "summary": "Les régulateurs numériques de l'Union européenne ont infligé à TikTok une amende record de 1,9 milliard d'euros (2 milliards de dollars). Cette amende a été imposée en raison des caractéristiques de conception de la plateforme, telles que le défilement infini et la lecture automatique, que les régulateurs ont qualifiées de préjudiciables pour les utilisateurs. L'UE a également ordonné des modifications à la conception de la plateforme.",
+   "whyItMatters": "La Commission européenne a accusé TikTok de négliger l'impact néfaste de sa conception addictive sur le bien-être des utilisateurs.",
+   "location": "Union européenne"
+  }
+ }
+}

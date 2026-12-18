@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "date": "2026-12-18",
+ "overview": "Die heutigen globalen Nachrichten berichten über bedeutende politische Entwicklungen, darunter dass der US-Kongress ein Veto gegen die Jeffrey-Epstein-Unterlagen außer Kraft setzt und dass der philippinische Senat einen Vizepräsidenten wegen unerklärlichen Reichtums für schuldig befindet. Zu den internationalen Ereignissen zählen außerdem eine Geldstrafe der EU gegen TikTok sowie ein israelischer Angriff, bei dem nepalesische Friedenstruppen in Syrien getötet wurden.",
+ "events": {
+  "f313dae264ef": {
+   "title": "US-Kongress setzt Trumps Veto gegen den Gesetzentwurf zu den Jeffrey-Epstein-Unterlagen außer Kraft",
+   "summary": "Das Repräsentantenhaus und der Senat der USA stimmten dafür, das Veto von Präsident Donald Trump gegen ein Gesetz zur Freigabe von Unterlagen über den verurteilten Sexualstraftäter Jeffrey Epstein sowie zur Stärkung der Rechte von Opfern zu überstimmen. Diese Maßnahme erfolgte nach Trumps Veto, das er damit begründete, die Privatsphäre der Opfer schützen und rechtliche Angriffe auf Amtsträger verhindern zu wollen.",
+   "whyItMatters": "Der Override stellte eine parteiübergreifende Rüge gegen Präsident Trump dar und signalisierte seinen geschwächten Einfluss in Washington.",
+   "location": "Vereinigte Staaten"
+  },
+  "e832d6e119cc": {
+   "title": "Philippinischer Senat spricht Vizepräsidentin Sara Duterte der unerklärlichen Vermögensanhäufung schuldig",
+   "summary": "Philippinische Senatoren haben Vizepräsidentin Sara Duterte in einem Amtsenthebungsverfahren für schuldig befunden, unerklärliches Vermögen angehäuft zu haben. Das Urteil wird sie aus ihrem Amt entfernen und eine dauerhafte Sperrung von öffentlichen Ämtern verhängen.",
+   "whyItMatters": "Die Verurteilung schließt sie davon aus, 2028 für das Präsidentenamt zu kandidieren.",
+   "location": "Philippinen"
+  },
+  "f9df835fe3a7": {
+   "title": "Trumps Friedensrat und Ägypten einigen sich auf die Ausbildung der Polizeikräfte in Gaza",
+   "summary": "Der Friedensrat von Donald Trump und Ägypten haben eine Vereinbarung unterzeichnet, um in Gaza eine neue zivile Polizeitruppe auszubilden. Der Deal sieht vor, dass Ägypten etwa 3.000 Palästinenser ausbildet. Diese Initiative ist Teil von Plänen für Sicherheitsarrangements, die die Herrschaft der Hamas im Gebiet ersetzen sollen.",
+   "whyItMatters": "Die neue zivile Polizeitruppe wird als Schritt zur Etablierung von Sicherheitsmaßnahmen angesehen, die die Herrschaft der Hamas auf dem Gebiet ersetzen sollen.",
+   "location": "Gaza"
+  },
+  "d749b15b5097": {
+   "title": "Australisches Untersuchungsgremium stellt kein Versagen beim Geheimdienst bei der Schießerei in Bondi fest",
+   "summary": "Eine australische königliche Untersuchungskommission zu den Schießereien in Bondi, bei denen 15 Menschen getötet wurden, stellte keine Versäumnisse der Sicherheits- und Strafverfolgungsbehörden fest. Der Bericht ergab jedoch, dass ein fehlerhafter Prozess es einem der Schützen ermöglichte, eine Waffenerlaubnis zu erhalten.",
+   "whyItMatters": "Die Untersuchung empfahl umfassende Maßnahmen zur Bekämpfung des Antisemitismus, darunter Reformen bei der Waffenerlaubnisvergabe, der Meldung von Hassverbrechen und der Bildung.",
+   "location": "Australien"
+  },
+  "ae182dc7eb64": {
+   "title": "Selenskyj wirft Trump vor, sich im Ukraine-Krieg auf die Seite Russlands zu stellen",
+   "summary": "Der ukrainische Präsident Wolodymyr Selenskyj beschuldigte den US-Präsidenten Donald Trump, sich auf die Seite Russlands zu stellen, nachdem Trump angedeutet hatte, die Ukraine wolle den Krieg nicht beenden. Selenskyj erklärte, Russland sei nicht bereit für eine echte Entspannung oder einen dauerhaften Waffenstillstand. Dies geschah nach einem öffentlichen Streit zwischen den Staatschefs.",
+   "whyItMatters": "Der Austausch unterstreicht unterschiedliche Auffassungen zur Möglichkeit und zum Zeitpunkt des Beendens des Konflikts in der Ukraine.",
+   "location": "Ukraine"
+  },
+  "1fb89027d2d9": {
+   "title": "US-Handelsminister Lutnick prognostiziert Anklage gegen Alice Huang",
+   "summary": "Der US-Handelsminister Howard Lutnick erklärte während einer Anhörung im Senat, das Justizministerium werde die chinesische Geschäftsfrau Alice Huang „sehr, sehr bald“ anklagen. Lutnick verteidigte die amerikanischen Chipexportkontrollen, als er sich mit dem Nvidia-Skandal befasste.",
+   "whyItMatters": "Bei der Anhörung wurde Lutnick befragt, wie seine Abteilung den Verkauf fortschrittlicher Chips verwaltet hat, die für die Entwicklung von KI entscheidend sind.",
+   "location": "Vereinigte Staaten"
+  },
+  "bd47965bbbc2": {
+   "title": "Vier nepalesische Friedenstruppen getötet bei israelischem Angriff in Syrien",
+   "summary": "Ein israelischer Artillerieangriff tötete vier nepalesische Staatsangehörige, die im Rahmen der UN-Beobachtertruppe für die Trennung der Streitkräfte (UNDOF) im Süden Syriens dienten. Nach dem Vorfall protestierten Nepalesen vor der israelischen Botschaft in Kathmandu, und UN-Gesandte haben Rechenschaft gefordert.",
+   "whyItMatters": "Das Ereignis führte dazu, dass Nepal und UN-Gesandte von Israel Antworten sowie Rechenschaft verlangten.",
+   "location": "Syrien"
+  },
+  "a382a8b5c202": {
+   "title": "Luigi Mangione soll wegen des Mordes an dem CEO von UnitedHealthcare verurteilt werden",
+   "summary": "Luigi Mangione soll nach seiner Schuldbekenntnis, im Jahr 2024 den CEO von UnitedHealthcare, Brian Thompson, tödlich erschossen zu haben, vor dem Bundesgericht in Manhattan zur Strafzumessung erscheinen. Die Bundesstaatsanwaltschaft hat eine lebenslange Haftstrafe für Mangione beantragt.",
+   "whyItMatters": null,
+   "location": "Vereinigte Staaten"
+  },
+  "df9b76a404fc": {
+   "title": "EU verhängt gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro wegen suchterzeugender Gestaltungselemente",
+   "summary": "Die digitalen Aufsichtsbehörden der Europäischen Union haben gegen TikTok eine Rekordstrafe in Höhe von 1,9 Milliarden Euro (2 Milliarden US-Dollar) verhängt. Die Strafe wurde wegen der Gestaltungselemente der Plattform verhängt, wie endlosem Scrollen und automatischem Abspielen, die laut den Aufsichtsbehörden schädlich für Nutzer seien. Die EU ordnete zudem Änderungen an der Gestaltung der Plattform an.",
+   "whyItMatters": "Die Europäische Kommission beschuldigte TikTok, die schädlichen Auswirkungen seines süchtig machenden Designs auf das Wohlbefinden der Nutzer zu vernachlässigen.",
+   "location": "Europäische Union"
+  }
+ }
+}

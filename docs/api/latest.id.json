@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-17",
- "overview": "Peristiwa global hari ini mencakup insiden militer di Suriah dan pertukaran tawanan yang signifikan antara Rusia dan Ukraina. Berita utama lainnya melibatkan perkembangan politik di Filipina dan Israel, disertai kekhawatiran kesehatan di Kenya serta isu keamanan internasional di Kanada.",
+ "date": "2026-12-18",
+ "overview": "Berita global hari ini menyoroti perkembangan politik penting, termasuk Kongres AS yang mengesampingkan veto terhadap berkas Jeffrey Epstein dan Senat Filipina yang menyatakan seorang wakil presiden bersalah atas kekayaan yang tidak dapat dijelaskan. Peristiwa internasional juga mencakup denda Uni Eropa terhadap TikTok dan serangan Israel yang menewaskan pasukan penjaga perdamaian Nepal di Suriah.",
  "events": {
-  "96cc86a760df": {
-   "title": "Serangan Israel Menewaskan Empat Pasukan Pemelihara Perdamaian PBB di Suriah Selatan",
-   "summary": "Militer Israel dilaporkan menyerang pos PBB di Suriah selatan dengan artileri, menyebabkan tewasnya empat pasukan penjaga perdamaian Nepal dan luka-luka pada sepuluh staf PBB lainnya. Militer Israel menyatakan serangan tersebut tidak disengaja, sementara pemerintah Suriah mengutuk insiden itu sebagai 'serangan terang-terangan' terhadap lokasi PBB.",
-   "whyItMatters": "Insiden tersebut mendorong perdana menteri Israel yang baru untuk memerintahkan penyelidikan, dan membuat Nepal menuntut dilakukannya penyelidikan atas serangan itu.",
-   "location": "Suriah"
+  "f313dae264ef": {
+   "title": "Kongres AS Mengabaikan Veto Trump terhadap Rancangan Undang-Undang Berkas Jeffrey Epstein",
+   "summary": "Dewan Perwakilan Rakyat dan Senat AS memutuskan untuk menolak veto Presiden Donald Trump terhadap undang-undang yang berkaitan dengan pelepasan berkas mengenai pelaku kejahatan seksual yang telah dihukum, Jeffrey Epstein, serta penguatan hak-hak korban. Tindakan ini menyusul veto Trump, yang ia sebutkan bertujuan untuk melindungi privasi para korban dan mencegah serangan hukum terhadap pejabat.",
+   "whyItMatters": "Tindakan pengesampingan tersebut merupakan kecaman dari kedua partai terhadap Presiden Trump dan menandakan menurunnya pengaruhnya di Washington.",
+   "location": "Amerika Serikat"
   },
-  "b6a28680fcd6": {
-   "title": "Pertukaran Tawanan Terbesar Ukraina-Rusia Terjadi di Belarus",
-   "summary": "Lebih dari 2.000 tawanan perang ditukar antara Rusia dan Ukraina di Belarus pada Selasa hingga Rabu. Operasi ini diperkirakan akan memastikan pembebasan 3.404 personel militer dari kedua pihak. Utusan AS Kushner dan Witkoff menghadiri proses pertukaran tersebut.",
-   "whyItMatters": "Utusan AS berupaya menunjukkan hasil dalam perundingan perdamaian setelah mendapat kritik bahwa mereka terlalu lunak terhadap Rusia.",
-   "location": "Belarus"
-  },
-  "df86d26f48ec": {
-   "title": "Senat Filipina Memutuskan Pemakzulan Wakil Presiden Sara Duterte",
-   "summary": "Senat Filipina sedang memungut suara mengenai pemakzulan Wakil Presiden Sara Duterte atas tuduhan mengumpulkan kekayaan yang tidak dapat dijelaskan asal-usulnya. Hasil pemungutan suara diperkirakan akan menentukan apakah ia dibebaskan atau dinyatakan bersalah, yang berpotensi menyebabkan ia dicopot dari jabatannya.",
-   "whyItMatters": "Jika terbukti bersalah, dia akan dicopot dari jabatannya dan tidak berhak mencalonkan diri untuk jabatan publik di masa depan.",
+  "e832d6e119cc": {
+   "title": "Senat Filipina Menyatakan Wakil Presiden Sara Duterte Bersalah atas Kekayaan yang Tidak Terjelaskan",
+   "summary": "Para senator Filipina menyatakan Wakil Presiden Sara Duterte bersalah karena mengumpulkan kekayaan yang tidak dapat dijelaskan selama persidangan pemakzulan. Putusan tersebut akan mencabutnya dari jabatan dan memberlakukan larangan permanen untuk menjabat dalam jabatan publik.",
+   "whyItMatters": "Putusan bersalah itu membuatnya tidak memenuhi syarat untuk mencalonkan diri sebagai presiden pada tahun 2028.",
    "location": "Filipina"
   },
-  "742acd2242d7": {
-   "title": "Trump Veto RUU yang Mengharuskan Pembebasan Berkas Jeffrey Epstein",
-   "summary": "Presiden Donald Trump memveto Undang-Undang Transparansi Berkas Epstein II, yang bertujuan mewajibkan rilisnya lebih banyak dokumen terkait Jeffrey Epstein. Rancangan undang-undang tersebut disetujui secara bulat oleh Kongres sebelum veto. Trump menyatakan bahwa undang-undang tersebut \"jelas inkonstitusional\".",
-   "whyItMatters": "Rancangan undang-undang tersebut akan memberikan hak kepada para korban Epstein untuk memperoleh catatan lengkap tentang diri mereka sendiri, termasuk laporan-laporan FBI.",
-   "location": "Amerika Serikat"
+  "f9df835fe3a7": {
+   "title": "Dewan Perdamaian Trump dan Mesir Setuju Melatih Pasukan Kepolisian Gaza",
+   "summary": "Dewan Perdamaian Donald Trump dan Mesir telah menandatangani perjanjian untuk melatih pasukan polisi sipil baru di Gaza. Kesepakatan tersebut mencakup pelatihan sekitar 3.000 warga Palestina oleh Mesir. Inisiatif ini merupakan bagian dari rencana pengaturan keamanan untuk menggantikan pemerintahan Hamas di wilayah tersebut.",
+   "whyItMatters": "Pasukan polisi sipil baru dipandang sebagai langkah menuju pembentukan pengaturan keamanan untuk menggantikan pemerintahan Hamas di wilayah tersebut.",
+   "location": "Gaza"
   },
-  "51d420bd69d6": {
-   "title": "Perdana Menteri Israel Mengutuk Serangan Rasialis terhadap Orang Arab Selama Aksi Protes Anti-Pemerintah",
-   "summary": "Perdana Menteri Gadi Eisenkot mengutuk serangan terhadap orang-orang Arab selama protes anti-pemerintah di Yerusalem, dengan menyatakan bahwa para demonstran telah melampaui \"garis merah\" dengan menyerang pejalan kaki dan pengemudi. Eisenkot menyalahkan kekerasan tersebut pada \"hasutan beracun\" dan bersumpah akan menindak tegas kekerasan rasis terhadap warga Arab.",
-   "whyItMatters": "Protes-protes itu terjadi saat pemerintahan Eisenkot membutuhkan suara dari minoritas Arab.",
-   "location": "Israel"
+  "d749b15b5097": {
+   "title": "Penyelidikan Australia Menemukan Tidak Ada Kegagalan Intelijen dalam Penembakan di Bondi",
+   "summary": "Penyelidikan komisi kerajaan Australia terhadap penembakan di Bondi, yang menewaskan 15 orang, tidak menemukan kegagalan intelijen oleh lembaga keamanan dan penegak hukum. Namun, laporan tersebut menemukan adanya proses yang bermasalah yang memungkinkan salah satu pelaku penembakan memperoleh lisensi senjata api.",
+   "whyItMatters": "Penyelidikan tersebut merekomendasikan langkah-langkah menyeluruh untuk memerangi antisemitisme, termasuk reformasi terhadap perizinan senjata api, pelaporan kejahatan kebencian, dan pendidikan.",
+   "location": "Australia"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky Menuduh Trump Berpihak pada Rusia Daripada Kesepakatan Perdamaian",
-   "summary": "Presiden Volodymyr Zelensky menyatakan bahwa komentar Donald Trump di KTT G20 di Miami menunjukkan bahwa Trump mendukung Rusia. Trump menyatakan bahwa",
-   "whyItMatters": "Komentar-komentar tersebut berkaitan dengan konflik yang sedang berlangsung antara Rusia dan Ukraina.",
+  "ae182dc7eb64": {
+   "title": "Zelensky Menuduh Trump Berpihak pada Rusia dalam Perang Ukraina",
+   "summary": "Presiden Ukraina Volodymyr Zelensky menuduh Presiden AS Donald Trump berpihak pada Rusia setelah Trump menyiratkan bahwa Ukraina tidak ingin mengakhiri perang. Zelensky menyatakan bahwa Rusia belum siap untuk pelonggaran ketegangan yang nyata atau gencatan senjata yang berkelanjutan. Hal ini terjadi setelah bentrokan publik antara kedua pemimpin tersebut.",
+   "whyItMatters": "Pertukaran tersebut menyoroti pandangan yang berbeda mengenai kemungkinan dan waktu penghentian konflik di Ukraina.",
    "location": "Ukraina"
   },
-  "e2514d4d7a7d": {
-   "title": "Lima Orang Meninggal, 23 Orang Dirawat di Rumah Sakit Setelah Memakan Daging Kuda Nil yang Terinfeksi Antraks di Kenya",
-   "summary": "Lima orang meninggal dan 23 orang dirawat di rumah sakit di Kenya setelah mengonsumsi daging seekor kuda nil yang ditemukan mati di tepi sungai. Pihak berwenang menyatakan hewan tersebut terinfeksi bakteri antraks. Otoritas mendesak masyarakat untuk tidak menyembelih ternak di rumah dan telah mengumumkan langkah-langkah karantina.",
-   "whyItMatters": null,
-   "location": "Kenya"
-  },
-  "955893cdb2b0": {
-   "title": "CEO Nvidia Jensen Huang Mengakui Lebih Banyak Hubungan dengan Warga Asing kepada Kongres",
-   "summary": "CEO Nvidia Jensen Huang mengakui pernah menjalin hubungan seksual dengan lebih banyak warga negara asing daripada yang sebelumnya diungkapkan dalam sidang rahasia Kongres AS. Sumber-sumber menyebutkan bahwa ia mengungkapkan hubungannya dengan setidaknya dua wanita lagi, satu dari Slovenia dan setidaknya satu dari Taiwan.",
-   "whyItMatters": "Pengungkapan tersebut kemungkinan akan memperkuat pengawasan terhadap kesesuaian Huang untuk memimpin Nvidia.",
+  "1fb89027d2d9": {
+   "title": "Menteri Perdagangan AS Lutnick Memperkirakan Dakwaan terhadap Alice Huang",
+   "summary": "Menteri Perdagangan AS Howard Lutnick menyatakan dalam sidang Senat bahwa Departemen Kehakiman akan mendakwa Alice Huang, seorang pengusaha wanita Tiongkok, \"sangat sangat segera\". Lutnick membela pembatasan ekspor chip Amerika Serikat saat menanggapi skandal Nvidia.",
+   "whyItMatters": "Sidang tersebut mencakup pemeriksaan terhadap Lutnick mengenai bagaimana departemennya mengelola penjualan chip canggih yang menjadi kunci pengembangan AI.",
    "location": "Amerika Serikat"
   },
-  "bf86ee860130": {
-   "title": "Kepala Mata-mata Kanada Hubungkan Iran dengan Serangan di Sinagoga dan Konsulat AS di Toronto",
-   "summary": "Dan Rogers, direktur Canadian Security Intelligence Service, menyatakan bahwa jaringan pembunuh bayaran yang menargetkan sinagoga dan Konsulat AS di Toronto kemungkinan terkait dengan pemerintah Iran. Serangan-serangan tersebut menyusul serangkaian penembakan dari kendaraan bergerak yang menargetkan usaha-usaha Yahudi dan sinagoga di Toronto.",
-   "whyItMatters": "Rogers juga menjelaskan secara rinci ancaman lain yang dihadapi Kanada, termasuk campur tangan asing dari Tiongkok dan Rusia.",
-   "location": "Kanada"
+  "bd47965bbbc2": {
+   "title": "Empat Pasukan Pemelihara Perdamaian Nepal Tewas dalam Serangan Israel di Suriah",
+   "summary": "Serangan artileri Israel menewaskan empat warga Nepal yang bertugas sebagai bagian dari Pasukan Pengamat Penarikan Diri PBB (UNDOF) di Suriah selatan. Setelah insiden tersebut, warga Nepal melakukan protes di luar kedutaan Israel di Kathmandu, dan utusan PBB menuntut pertanggungjawaban.",
+   "whyItMatters": "Acara tersebut memicu tuntutan dari Nepal dan utusan PBB agar Israel memberikan jawaban serta pertanggungjawaban.",
+   "location": "Suriah"
   },
-  "fc9b9c2746d2": {
-   "title": "Mantan Marinir AS Dideportasi dari Australia untuk Menghadapi Tuduhan Pelatihan Pilot Tiongkok",
-   "summary": "Mantan pilot Marinir AS Daniel Duggan telah diekstradisi dari Australia ke Amerika Serikat. Duggan dituduh melatih pilot militer Tiongkok secara ilegal saat bekerja untuk sekolah penerbangan Afrika Selatan.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione Akan Dijatuhi Hukuman karena Membunuh CEO UnitedHealthcare",
+   "summary": "Luigi Mangione dijadwalkan hadir di pengadilan federal Manhattan untuk menjalani putusan setelah mengaku bersalah atas penembakan fatal terhadap CEO UnitedHealthcare, Brian Thompson, pada 2024. Jaksa federal telah meminta hukuman seumur hidup bagi Mangione.",
    "whyItMatters": null,
-   "location": "Australia/Amerika Serikat"
+   "location": "Amerika Serikat"
+  },
+  "df9b76a404fc": {
+   "title": "Uni Eropa Denda TikTok €1,9 Miliar Karena Fitur Desain yang Bikin Ketagihan",
+   "summary": "Regulator digital Uni Eropa menjatuhkan denda rekor sebesar €1,9 miliar ($2 miliar) kepada TikTok. Denda tersebut dijatuhkan karena fitur desain platform, seperti gulir tak terbatas dan putar otomatis, yang menurut regulator merugikan pengguna. Uni Eropa juga memerintahkan perubahan pada desain platform.",
+   "whyItMatters": "Komisi Eropa menuduh TikTok mengabaikan dampak berbahaya dari desainnya yang membuat ketagihan terhadap kesejahteraan pengguna.",
+   "location": "Uni Eropa"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-17",
- "overview": "Os eventos globais de hoje incluem incidentes militares na Síria e importantes trocas de prisioneiros entre a Rússia e a Ucrânia. Outras notícias importantes envolvem desdobramentos políticos nas Filipinas e em Israel, além de alertas de saúde no Quênia e preocupações com a segurança internacional no Canadá.",
+ "date": "2026-12-18",
+ "overview": "As notícias globais de hoje trazem desenvolvimentos políticos significativos, incluindo o Congresso dos EUA derrubando um veto aos arquivos de Jeffrey Epstein e o Senado das Filipinas considerar um vice-presidente culpado por riqueza inexplicada. Os eventos internacionais também incluem uma multa da UE contra o TikTok e um ataque israelense que matou forças de paz nepalesas na Síria.",
  "events": {
-  "96cc86a760df": {
-   "title": "Ataque israelense mata quatro forças de paz da ONU no sul da Síria",
-   "summary": "Segundo relatos, as forças israelenses atingiram um posto da ONU no sul da Síria com artilharia, resultando na morte de quatro efetivos nepaleses da força de paz e em ferimentos em outros dez funcionários da ONU. As forças israelenses afirmaram que o ataque foi acidental, enquanto o governo sírio condenou o incidente como um \"ataque flagrante\" a uma instalação da ONU.",
-   "whyItMatters": "O incidente levou o novo primeiro-ministro de Israel a ordenar uma investigação e fez o Nepal exigir uma apuração sobre o ataque.",
-   "location": "Síria"
+  "f313dae264ef": {
+   "title": "Congresso dos EUA derruba veto de Trump a projeto de lei sobre arquivos de Jeffrey Epstein",
+   "summary": "A Câmara e o Senado dos EUA votaram para derrubar o veto do presidente Donald Trump a uma legislação sobre a divulgação de documentos relacionados ao condenado por crimes sexuais Jeffrey Epstein e ao fortalecimento dos direitos das vítimas. Essa ação ocorreu após o veto de Trump, que ele afirmou ter sido para proteger a privacidade das vítimas e impedir ataques legais contra autoridades.",
+   "whyItMatters": "A anulação representou uma repreensão bipartidária ao presidente Trump e sinalizou sua influência diminuída em Washington.",
+   "location": "Estados Unidos"
   },
-  "b6a28680fcd6": {
-   "title": "Maior troca de prisioneiros entre Ucrânia e Rússia ocorre na Bielorrússia",
-   "summary": "Mais de 2.000 prisioneiros de guerra foram trocados entre a Rússia e a Ucrânia na Bielorrússia entre terça e quarta-feira. Espera-se que a operação assegure a libertação de 3.404 militares de ambos os lados. Os enviados dos EUA, Kushner e Witkoff, participaram da troca.",
-   "whyItMatters": "Os enviados dos EUA buscam mostrar resultados nas negociações de paz após críticas de que têm sido muito brandos com a Rússia.",
-   "location": "Bielorrússia"
-  },
-  "df86d26f48ec": {
-   "title": "Senado das Filipinas Vota sobre Impeachment da Vice-Presidente Sara Duterte",
-   "summary": "O Senado das Filipinas está votando o impeachment da vice-presidente Sara Duterte sob a acusação de acumular riqueza inexplicável. Espera-se que a votação determine se ela será absolvida ou condenada, o que poderá levar à sua destituição do cargo.",
-   "whyItMatters": "Uma condenação a afastaria do cargo e a desqualificaria para concorrer a cargos públicos no futuro.",
+  "e832d6e119cc": {
+   "title": "Senado das Filipinas declara vice-presidente Sara Duterte culpada por riqueza inexplicável",
+   "summary": "Senadores filipinos consideraram a vice-presidente Sara Duterte culpada por acumular riqueza inexplicável durante um julgamento de impeachment. O veredito a afastará do cargo e imporá uma proibição permanente de ocupar cargos públicos.",
+   "whyItMatters": "A condenação a desqualifica para concorrer à presidência em 2028.",
    "location": "Filipinas"
   },
-  "742acd2242d7": {
-   "title": "Trump veta projeto que exige divulgação dos arquivos de Jeffrey Epstein",
-   "summary": "O presidente Donald Trump vetou o Ato de Transparência dos Arquivos Epstein II, que buscava determinar a divulgação de mais documentos relacionados a Jeffrey Epstein. O projeto de lei foi aprovado por esmagadora maioria no Congresso antes do veto. Trump afirmou que a legislação era \"claramente inconstitucional\".",
-   "whyItMatters": "O projeto de lei teria permitido que as vítimas de Epstein tivessem o direito de obter registros completos sobre si mesmas, incluindo relatórios do FBI.",
-   "location": "Estados Unidos"
+  "c701d78dae3f": {
+   "title": "Primeira-ministra do Reino Unido, Burnham, propõe substituir a Câmara dos Lordes por um Senado eleito",
+   "summary": "O primeiro-ministro britânico, Andy Burnham, anunciou na quinta-feira um plano de 10 anos para substituir a Câmara dos Lordes, a câmara alta não eleita do Parlamento, por um Senado eleito. A proposta visa encerrar os 700 anos de história da instituição, que atualmente é composta por membros nomeados. Burnham afirmou que a nova câmara alta teria cerca de 400 membros.",
+   "whyItMatters": "O plano representa uma mudança profunda no órgão legislativo do Reino Unido.",
+   "location": "Reino Unido"
   },
-  "51d420bd69d6": {
-   "title": "Primeiro-ministro de Israel condena ataques racistas contra árabes durante protestos antigovernamentais",
-   "summary": "O primeiro-ministro Gadi Eisenkot condenou os ataques contra árabes durante protestos antigovernamentais em Jerusalém, afirmando que os manifestantes cruzaram uma \"linha vermelha\" ao atacar transeuntes e motoristas. Eisenkot atribuiu a violência ao \"incitamento venenoso\" e prometeu reprimir a violência racista contra cidadãos árabes.",
-   "whyItMatters": "Os protestos ocorreram enquanto o governo de Eisenkot precisava dos votos da minoria árabe.",
-   "location": "Israel"
+  "f9df835fe3a7": {
+   "title": "Conselho de Paz de Trump e Egito concordam em treinar força policial de Gaza",
+   "summary": "O Conselho de Paz de Donald Trump e o Egito assinaram um acordo para treinar uma nova força policial civil em Gaza. O acordo prevê que o Egito treine aproximadamente 3.000 palestinos. Essa iniciativa faz parte dos planos para arranjos de segurança que substituirão o domínio do Hamas no território.",
+   "whyItMatters": "A nova força policial civil é vista como um passo para estabelecer arranjos de segurança que substituam o domínio do Hamas no território.",
+   "location": "Gaza"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky acusa Trump de ficar do lado da Rússia em vez de um acordo de paz",
-   "summary": "O presidente Volodymyr Zelensky afirmou que os comentários de Donald Trump na cúpula do G20 em Miami sugeriam que Trump estava apoiando a Rússia. Trump declarou que seu",
-   "whyItMatters": "Os comentários referem-se ao conflito em curso entre a Rússia e a Ucrânia.",
+  "d749b15b5097": {
+   "title": "Investigação australiana não constata falha de inteligência no tiroteio em Bondi",
+   "summary": "Uma investigação da comissão real australiana sobre os tiroteios em Bondi, que mataram 15 pessoas, não constatou falha de inteligência por parte das agências de segurança e de aplicação da lei. No entanto, o relatório constatou que um processo defeituoso permitiu que um dos atiradores obtivesse uma licença de arma de fogo.",
+   "whyItMatters": "O relatório recomendou medidas abrangentes para combater o antissemitismo, incluindo reformas na emissão de licenças de armas, no registro de crimes de ódio e na educação.",
+   "location": "Austrália"
+  },
+  "ae182dc7eb64": {
+   "title": "Zelensky acusa Trump de ficar ao lado da Rússia na guerra da Ucrânia",
+   "summary": "O presidente ucraniano, Volodymyr Zelensky, acusou o presidente dos EUA, Donald Trump, de tomar o lado da Rússia após Trump sugerir que a Ucrânia não queria encerrar a guerra. Zelensky afirmou que a Rússia não está pronta para uma verdadeira desescalada nem para um cessar-fogo duradouro. Isso ocorreu após um confronto público entre os líderes.",
+   "whyItMatters": "A troca destaca visões divergentes sobre a possibilidade e o momento de encerrar o conflito na Ucrânia.",
    "location": "Ucrânia"
   },
-  "e2514d4d7a7d": {
-   "title": "Cinco mortos, 23 hospitalizados após comerem carne de hipopótamo infectada com antraz no Quênia",
-   "summary": "Cinco pessoas morreram e 23 foram hospitalizadas no Quênia após consumirem carne de um hipopótamo encontrado morto na margem de um rio. Autoridades declararam que o animal estava infectado com bactérias do antraz. As autoridades estão pedindo às pessoas que evitem abater gado em casa e anunciaram medidas de quarentena.",
-   "whyItMatters": null,
-   "location": "Quênia"
-  },
-  "955893cdb2b0": {
-   "title": "CEO da Nvidia, Jensen Huang, reconhece mais relações com cidadãos estrangeiros ao Congresso",
-   "summary": "O CEO da Nvidia, Jensen Huang, reconheceu ter tido relações sexuais com mais cidadãos estrangeiros do que havia divulgado anteriormente durante uma audiência confidencial no Congresso dos EUA. Fontes indicam que ele revelou relações com pelo menos mais duas mulheres, uma da Eslovênia e pelo menos uma de Taiwan.",
-   "whyItMatters": "As divulgações provavelmente intensificarão a análise sobre a idoneidade de Huang para liderar a Nvidia.",
+  "1fb89027d2d9": {
+   "title": "Secretário de Comércio dos EUA, Lutnick, prevê denúncia contra Alice Huang",
+   "summary": "O secretário de Comércio dos EUA, Howard Lutnick, declarou durante uma audiência no Senado que o Departamento de Justiça apresentará acusação contra Alice Huang, uma empresária chinesa, \"muito, muito em breve\". Lutnick defendeu os controles americanos de exportação de chips ao abordar o escândalo da Nvidia.",
+   "whyItMatters": "A audiência envolveu o interrogatório de Lutnick sobre como seu departamento gerenciou a venda de chips avançados essenciais para o desenvolvimento da IA.",
    "location": "Estados Unidos"
   },
-  "bf86ee860130": {
-   "title": "Chefe da Inteligência do Canadá liga Irã aos ataques a sinagogas e ao consulado dos EUA em Toronto",
-   "summary": "Dan Rogers, diretor do Serviço Canadense de Inteligência de Segurança, afirmou que uma rede de mercenários armados que ataca sinagogas e o Consulado dos EUA em Toronto provavelmente está ligada ao governo iraniano. Os ataques ocorreram após uma série de tiroteios a distância contra estabelecimentos judaicos e sinagogas em Toronto.",
-   "whyItMatters": "Rogers também detalhou outras ameaças que o Canadá enfrenta, incluindo interferência estrangeira da China e da Rússia.",
-   "location": "Canadá"
+  "bd47965bbbc2": {
+   "title": "Quatro Casacos Azuis nepaleses mortos em ataque israelense na Síria",
+   "summary": "Um ataque de artilharia israelense matou quatro cidadãos nepaleses que atuavam como parte das Forças de Observação do Desengajamento da ONU (UNDOF) no sul da Síria. Após o incidente, nepaleses protestaram em frente à embaixada israelense em Katmandu, e enviados da ONU exigiram prestação de contas.",
+   "whyItMatters": "O evento levou ao pedido, por parte do Nepal e dos enviados da ONU, de respostas e prestação de contas por parte de Israel.",
+   "location": "Síria"
   },
-  "fc9b9c2746d2": {
-   "title": "Ex-fuzileiro naval dos EUA extraditado da Austrália para responder a acusações de treinamento de pilotos na China",
-   "summary": "O ex-piloto fuzileiro naval dos EUA Daniel Duggan foi extraditado da Austrália para os Estados Unidos. Duggan é acusado de treinar ilegalmente pilotos militares chineses enquanto trabalhava em uma escola de voo da África do Sul.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione será condenado por matar o CEO da UnitedHealthcare",
+   "summary": "Luigi Mangione está agendado para comparecer ao tribunal federal de Manhattan para a sentença, após se declarar culpado por atirar fatalmente no CEO da UnitedHealthcare, Brian Thompson, em 2024. Os promotores federais solicitaram uma pena de prisão perpétua para Mangione.",
    "whyItMatters": null,
-   "location": "Austrália/Estados Unidos"
+   "location": "Estados Unidos"
+  },
+  "df9b76a404fc": {
+   "title": "UE multa o TikTok em 1,9 bilhão de euros por recursos de design viciantes",
+   "summary": "Os reguladores digitais da União Europeia aplicaram uma multa recorde de 1,9 bilhão de euros (2 bilhões de dólares) ao TikTok. A multa foi imposta devido às características de design da plataforma, como rolagem infinita e reprodução automática, que, segundo os reguladores, são prejudiciais aos usuários. A UE também determinou mudanças no design da plataforma.",
+   "whyItMatters": "A Comissão Europeia acusou o TikTok de negligenciar o impacto prejudicial de seu design viciante no bem-estar dos usuários.",
+   "location": "União Europeia"
   }
  }
 }

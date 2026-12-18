@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-17",
- "overview": "Gli eventi globali di oggi includono incidenti militari in Siria e significativi scambi di prigionieri tra Russia e Ucraina. Altre notizie importanti riguardano sviluppi politici nelle Filippine e in Israele, insieme a allarmi sanitari in Kenya e preoccupazioni per la sicurezza internazionale in Canada.",
+ "date": "2026-12-18",
+ "overview": "Le notizie internazionali di oggi riportano sviluppi politici significativi, tra cui il Congresso statunitense che ha annullato un veto sui documenti su Jeffrey Epstein e il Senato filippino che ha dichiarato colpevole di ricchezza non giustificata un vicepresidente. Gli eventi internazionali includono inoltre una multa dell'UE contro TikTok e un attacco israeliano che ha ucciso caschi blu nepalesi in Siria.",
  "events": {
-  "96cc86a760df": {
-   "title": "Attacco israeliano uccide quattro caschi blu delle Nazioni Unite nel sud della Siria",
-   "summary": "Secondo quanto riportato, l'esercito israeliano ha colpito con l'artiglieria un presidio delle Nazioni Unite nel sud della Siria, causando la morte di quattro caschi blu nepalesi e il ferimento di altri dieci membri del personale ONU. L'esercito israeliano ha affermato che il colpo è stato involontario, mentre il governo siriano ha condannato l'incidente come un \"attacco sfacciato\" contro una struttura delle Nazioni Unite.",
-   "whyItMatters": "L'incidente ha spinto il nuovo primo ministro israeliano ad ordinare un'indagine e ha indotto il Nepal a chiedere un'inchiesta sull'attacco.",
-   "location": "Siria"
+  "f313dae264ef": {
+   "title": "Il Congresso statunitense annulla il veto di Trump sul disegno di legge sui documenti di Jeffrey Epstein",
+   "summary": "La Camera e il Senato degli Stati Uniti hanno votato per annullare il veto del presidente Donald Trump su una legge riguardante la divulgazione dei documenti sul condannato per reati sessuali Jeffrey Epstein e il rafforzamento dei diritti delle vittime. Questa azione è seguita al veto di Trump, che ha dichiarato mirasse a proteggere la riservatezza delle vittime e a impedire attacchi legali contro funzionari pubblici.",
+   "whyItMatters": "La sovrascrittura ha rappresentato una condanna bipartisan del presidente Trump e ha segnalato la sua influenza ridotta a Washington.",
+   "location": "Stati Uniti"
   },
-  "b6a28680fcd6": {
-   "title": "Si svolge in Bielorussia lo scambio di prigionieri tra Ucraina e Russia più numeroso",
-   "summary": "Oltre 2.000 prigionieri di guerra sono stati scambiati tra Russia e Ucraina in Bielorussia tra martedì e mercoledì. Si prevede che l'operazione assicuri la liberazione di 3.404 militari da entrambe le parti. Gli inviati statunitensi Kushner e Witkoff hanno partecipato allo scambio.",
-   "whyItMatters": "Gli inviati statunitensi cercano di ottenere risultati nei colloqui di pace, dopo le critiche per essere stati troppo concilianti con la Russia.",
-   "location": "Bielorussia"
-  },
-  "df86d26f48ec": {
-   "title": "Il Senato delle Filippine vota sull'impeachment della vicepresidente Sara Duterte",
-   "summary": "Il Senato delle Filippine sta votando sull'impeachment della vicepresidente Sara Duterte con l'accusa di aver accumulato ricchezze non giustificate. Si prevede che il voto deciderà se sarà assolta o condannata, il che potrebbe portare alla sua rimozione dall'incarico.",
-   "whyItMatters": "Una condanna la rimuoverebbe dall'incarico e la renderebbe inidonea a candidarsi per futuri incarichi pubblici.",
+  "e832d6e119cc": {
+   "title": "Il Senato filippino dichiara colpevole la vicepresidente Sara Duterte di ricchezza non giustificata",
+   "summary": "I senatori filippini hanno dichiarato colpevole la vicepresidente Sara Duterte per l'accumulo di ricchezze non giustificate durante un processo di impeachment. La sentenza la destituirà dall'incarico e le comminerà un divieto permanente da qualsiasi carica pubblica.",
+   "whyItMatters": "La condanna la rende ineleggibile per la presidenza nel 2028.",
    "location": "Filippine"
   },
-  "742acd2242d7": {
-   "title": "Trump veto alla legge che richiede la pubblicazione dei documenti su Jeffrey Epstein",
-   "summary": "Il presidente Donald Trump ha opposto il veto al Disegno di legge sulla trasparenza dei documenti Epstein II, che mirava a imporre la divulgazione di ulteriori documenti relativi a Jeffrey Epstein. Il disegno di legge era stato approvato all'unanimità quasi assoluta dal Congresso prima del veto. Trump ha affermato che la normativa era \"palesemente incostituzionale\".",
-   "whyItMatters": "Il disegno di legge avrebbe concesso alle vittime di Epstein il diritto di ottenere tutti i documenti che li riguardano, compresi i rapporti dell'FBI.",
-   "location": "Stati Uniti"
+  "f9df835fe3a7": {
+   "title": "Il Consiglio per la Pace di Trump e l'Egitto concordano di addestrare le forze di polizia di Gaza",
+   "summary": "Il Consiglio per la Pace di Donald Trump e l'Egitto hanno firmato un accordo per addestrare una nuova forza di polizia civile a Gaza. L'intesa prevede che l'Egitto addestri circa 3.000 palestinesi. Questa iniziativa rientra nei piani per disposizioni di sicurezza volte a sostituire il dominio di Hamas nel territorio.",
+   "whyItMatters": "La nuova forza di polizia civile è considerata un passo verso l'istituzione di misure di sicurezza per sostituire il dominio di Hamas nel territorio.",
+   "location": "Gaza"
   },
-  "51d420bd69d6": {
-   "title": "Il Primo Ministro israeliano condanna gli attacchi razzisti contro gli arabi durante le proteste antigovernative",
-   "summary": "Il Primo Ministro Gadi Eisenkot ha condannato gli attacchi contro gli arabi durante le proteste antigovernative a Gerusalemme, affermando che i manifestanti hanno superato una \"linea rossa\" attaccando passanti e automobilisti. Eisenkot ha attribuito la violenza all'\"istigazione velenosa\" e si è impegnato a reprimere con fermezza la violenza razzista contro i cittadini arabi.",
-   "whyItMatters": "Le proteste si sono verificate mentre il governo di Eisenkot aveva bisogno dei voti della minoranza araba.",
-   "location": "Israele"
+  "d749b15b5097": {
+   "title": "Indagine australiana non riscontra alcun fallimento delle informazioni sull'attacco a Bondi",
+   "summary": "Un'indagine della commissione reale australiana sugli spari di Bondi, che hanno ucciso 15 persone, non ha riscontrato alcun fallimento informativo da parte delle agenzie di sicurezza e dell'applicazione della legge. Tuttavia, il rapporto ha rilevato un procedimento difettoso che ha consentito a uno degli sparatori di ottenere una licenza per armi da fuoco.",
+   "whyItMatters": "L'inchiesta ha raccomandato misure radicali per combattere l'antisemitismo, tra cui riforme della licenza di porto d'armi, della segnalazione dei reati d'odio e dell'istruzione.",
+   "location": "Australia"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky accusa Trump di schierarsi dalla parte della Russia contro l'accordo di pace",
-   "summary": "Il presidente Volodymyr Zelensky ha affermato che i commenti di Donald Trump al vertice del G20 a Miami suggerivano che Trump sostenesse la Russia. Trump ha affermato che il suo",
-   "whyItMatters": "I commenti riguardano il conflitto in corso tra Russia e Ucraina.",
+  "ae182dc7eb64": {
+   "title": "Zelensky accusa Trump di schierarsi con la Russia sulla guerra in Ucraina",
+   "summary": "Il presidente ucraino Volodymyr Zelensky ha accusato il presidente statunitense Donald Trump di schierarsi dalla parte della Russia, dopo che Trump aveva suggerito che l'Ucraina non volesse porre fine alla guerra. Zelensky ha affermato che la Russia non è pronta a una vera discesa a compromessi né a un cessate il fuoco duraturo. Ciò è avvenuto in seguito a uno scontro pubblico tra i due leader.",
+   "whyItMatters": "Lo scambio mette in luce opinioni divergenti sulla possibilità e sui tempi per porre fine al conflitto in Ucraina.",
    "location": "Ucraina"
   },
-  "e2514d4d7a7d": {
-   "title": "Cinque morti, 23 ricoverati dopo aver mangiato carne di ippopotamo infetta da antrace in Kenya",
-   "summary": "Cinque persone sono morte e 23 sono state ricoverate in ospedale in Kenya dopo aver consumato carne proveniente da un ippopotamo trovato morto sulla riva di un fiume. Le autorità hanno dichiarato che l'animale era infetto dal batterio dell'antrace. Le autorità esortano la popolazione a evitare di macellare il bestiame in casa e hanno annunciato misure di quarantena.",
-   "whyItMatters": null,
-   "location": "Kenia"
-  },
-  "955893cdb2b0": {
-   "title": "Il CEO di Nvidia, Jensen Huang, ha riconosciuto al Congresso ulteriori rapporti con cittadini stranieri",
-   "summary": "Il CEO di Nvidia, Jensen Huang, ha ammesso di aver avuto relazioni sessuali con più cittadini stranieri di quanto precedentemente rivelato durante un'udienza riservata del Congresso statunitense. Fonti indicano che abbia reso noto rapporti con almeno altre due donne, una dalla Slovenia e almeno una da Taiwan.",
-   "whyItMatters": "Le divulgazioni probabilmente intensificheranno l'esame della idoneità di Huang a guidare Nvidia.",
+  "1fb89027d2d9": {
+   "title": "Il segretario al Commercio degli Stati Uniti Lutnick prevede un'incriminazione per Alice Huang",
+   "summary": "Il segretario al Commercio degli Stati Uniti Howard Lutnick ha dichiarato durante un'audizione al Senato che il Dipartimento di Giustizia incriminerà Alice Huang, imprenditrice cinese, \"molto molto presto\". Lutnick ha difeso i controlli statunitensi sulle esportazioni di chip mentre affrontava lo scandalo Nvidia.",
+   "whyItMatters": "L'udienza ha previsto l'interrogatorio di Lutnick sul modo in cui il suo dipartimento ha gestito la vendita di chip avanzati fondamentali per lo sviluppo dell'IA.",
    "location": "Stati Uniti"
   },
-  "bf86ee860130": {
-   "title": "Il capo dei servizi segreti canadesi collega l'Iran agli attacchi a sinagoghe e al consolato statunitense a Toronto",
-   "summary": "Dan Rogers, direttore del Servizio canadese di intelligence per la sicurezza, ha dichiarato che una rete di mercenari armati che prende di mira sinagoghe e il consolato statunitense a Toronto è probabilmente collegata al governo iraniano. Gli attacchi sono avvenuti in seguito a una serie di sparatorie a distanza contro attività ebraiche e sinagoghe a Toronto.",
-   "whyItMatters": "Rogers ha inoltre illustrato altre minacce che incombono sul Canada, tra cui l'ingerenza straniera da parte della Cina e della Russia.",
-   "location": "Canada"
+  "bd47965bbbc2": {
+   "title": "Quattro caschi blu nepalesi uccisi in un attacco israeliano in Siria",
+   "summary": "Un attacco d'artiglieria israeliano ha ucciso quattro cittadini nepalesi che prestavano servizio presso le Forze di osservazione per il distacco delle Nazioni Unite (UNDOF) nel sud della Siria. In seguito all'incidente, i nepalesi hanno protestato davanti all'ambasciata israeliana a Kathmandu, e gli inviati delle Nazioni Unite hanno chiesto che venga fatta piena luce sulla vicenda.",
+   "whyItMatters": "L'evento ha spinto il Nepal e gli inviati delle Nazioni Unite a chiedere risposte e responsabilità a Israele.",
+   "location": "Siria"
   },
-  "fc9b9c2746d2": {
-   "title": "Ex marine statunitense estradato dall'Australia per affrontare accuse di addestramento di piloti cinesi",
-   "summary": "L'ex pilota dei Marine statunitensi Daniel Duggan è stato estradato dall'Australia negli Stati Uniti. Duggan è accusato di aver addestrato illegalmente piloti militari cinesi mentre lavorava per una scuola di volo sudafricana.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione sarà condannato per l'omicidio dell'amministratore delegato di UnitedHealthcare",
+   "summary": "Luigi Mangione dovrà comparire presso il tribunale federale di Manhattan per la sentenza, dopo essersi dichiarato colpevole di aver ucciso a colpi d'arma da fuoco il CEO di UnitedHealthcare Brian Thompson nel 2024. I pubblici ministeri federali hanno chiesto l'ergastolo per Mangione.",
    "whyItMatters": null,
-   "location": "Australia/Stati Uniti"
+   "location": "Stati Uniti"
+  },
+  "df9b76a404fc": {
+   "title": "L'UE multa TikTok per 1,9 miliardi di euro a causa di funzionalità di progettazione dipendenti",
+   "summary": "I regolatori digitali dell'Unione europea hanno inflitto a TikTok una multa record di 1,9 miliardi di euro (2 miliardi di dollari). La multa è stata imposta a causa delle caratteristiche di progettazione della piattaforma, come lo scorrimento infinito e l'autoplay, che secondo i regolatori sono dannosi per gli utenti. L'UE ha inoltre ordinato modifiche alla progettazione della piattaforma.",
+   "whyItMatters": "La Commissione europea ha accusato TikTok di aver trascurato l'impatto dannoso del suo design dipendente sul benessere degli utenti.",
+   "location": "Unione europea"
   }
  }
 }

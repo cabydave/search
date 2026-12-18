@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-17",
- "overview": "Les événements mondiaux du jour comprennent des incidents militaires en Syrie et d'importants échanges de prisonniers entre la Russie et l'Ukraine. D'autres sujets majeurs portent sur l'évolution politique aux Philippines et en Israël, ainsi que sur des alertes sanitaires au Kenya et des préoccupations en matière de sécurité internationale au Canada.",
+ "date": "2026-12-18",
+ "overview": "Les informations mondiales d'aujourd'hui mettent en avant des développements politiques majeurs, notamment le fait que le Congrès américain ait contourné un veto sur les documents concernant Jeffrey Epstein et que le Sénat philippin ait reconnu coupable de richesse inexplicable un vice-président. Parmi les événements internationaux figurent également une amende de l'UE contre TikTok et une frappe israélienne qui a tué des casques bleus népalais en Syrie.",
  "events": {
-  "96cc86a760df": {
-   "title": "Une frappe israélienne tue quatre casques bleus de l'ONU dans le sud de la Syrie",
-   "summary": "Selon les informations, l'armée israélienne aurait frappé un poste des Nations unies dans le sud de la Syrie avec de l'artillerie, entraînant la mort de quatre casques bleus népalais et en blessant dix autres membres du personnel des Nations unies. L'armée israélienne a affirmé que ce tir avait été involontaire, tandis que le gouvernement syrien a condamné l'incident comme une « attaque flagrante » contre un site des Nations unies.",
-   "whyItMatters": "L'incident a poussé le nouveau Premier ministre israélien à ordonner une enquête et a conduit le Népal à exiger une enquête sur l'attaque.",
-   "location": "Syrie"
+  "f313dae264ef": {
+   "title": "Le Congrès américain outrepasse le veto de Trump sur le projet de loi sur les dossiers Jeffrey Epstein",
+   "summary": "La Chambre des représentants et le Sénat américains ont voté pour contourner le veto du président Donald Trump sur une législation relative à la divulgation de documents concernant Jeffrey Epstein, condamné pour agressions sexuelles, et au renforcement des droits des victimes. Cette décision a suivi le veto de Trump, qu'il avait justifié par la volonté de protéger la vie privée des victimes et d'empêcher des actions en justice contre des responsables publics.",
+   "whyItMatters": "Cette action de contournement a constitué une réprimande bipartisane envers le président Trump et a signalé la diminution de son influence à Washington.",
+   "location": "États-Unis"
   },
-  "b6a28680fcd6": {
-   "title": "Le plus grand échange de prisonniers entre l’Ukraine et la Russie a lieu en Biélorussie",
-   "summary": "Plus de 2 000 prisonniers de guerre ont été échangés entre la Russie et l'Ukraine en Biélorussie entre mardi et mercredi. Cette opération devrait permettre la libération de 3 404 militaires des deux camps. Les envoyés américains Kushner et Witkoff ont assisté à l'échange.",
-   "whyItMatters": "Les envoyés américains cherchent à obtenir des résultats dans les pourparlers de paix, après des critiques selon lesquelles ils auraient été trop conciliants envers la Russie.",
-   "location": "Biélorussie"
-  },
-  "df86d26f48ec": {
-   "title": "Le Sénat philippin vote sur la mise en accusation de la vice-présidente Sara Duterte",
-   "summary": "Le Sénat philippin vote sur la mise en accusation de la vice-présidente Sara Duterte pour accumulation de richesses non expliquées. Ce vote devrait déterminer si elle sera acquittée ou condamnée, ce qui pourrait entraîner sa destitution de ses fonctions.",
-   "whyItMatters": "Une condamnation l'écarterait de ses fonctions et la priverait du droit de se présenter à des fonctions publiques futures.",
+  "e832d6e119cc": {
+   "title": "Le Sénat philippin déclare la vice-présidente Sara Duterte coupable de richesse inexplicable",
+   "summary": "Des sénateurs philippins ont déclaré la vice-présidente Sara Duterte coupable d'avoir accumulé une fortune inexplicable lors d'un procès en destitution. Le verdict la démettra de ses fonctions et lui imposera une interdiction permanente d'exercer des fonctions publiques.",
+   "whyItMatters": "La condamnation l'empêche de se présenter à la présidence en 2028.",
    "location": "Philippines"
   },
-  "742acd2242d7": {
-   "title": "Trump vète un projet de loi exigeant la divulgation des documents sur Jeffrey Epstein",
-   "summary": "Le président Donald Trump a opposé son veto à la loi sur la transparence relative aux dossiers Epstein II, qui visait à imposer la divulgation de davantage de documents liés à Jeffrey Epstein. Le projet de loi avait été approuvé à une écrasante majorité par le Congrès avant le veto. Trump a déclaré que cette législation était « manifestement inconstitutionnelle ».",
-   "whyItMatters": "Le projet de loi aurait accordé aux victimes d'Epstein le droit d'obtenir l'intégralité des documents les concernant, y compris les rapports du FBI.",
-   "location": "États-Unis"
+  "f9df835fe3a7": {
+   "title": "Le Conseil de la paix de Trump et l'Égypte s'accordent pour former la force de police de Gaza",
+   "summary": "Le Conseil de la paix de Donald Trump et l'Égypte ont signé un accord visant à former une nouvelle force de police civile à Gaza. L'accord prévoit que l'Égypte forme environ 3 000 Palestiniens. Cette initiative s'inscrit dans le cadre de plans d'arrangements sécuritaires destinés à remplacer le régime du Hamas sur le territoire.",
+   "whyItMatters": "La nouvelle force de police civile est perçue comme une étape vers l'établissement de dispositifs de sécurité visant à remplacer le régime du Hamas sur le territoire.",
+   "location": "Gaza"
   },
-  "51d420bd69d6": {
-   "title": "Le Premier ministre israélien condamne les attaques racistes contre des Arabes lors de manifestations antigouvernementales",
-   "summary": "Le Premier ministre Gadi Eisenkot a condamné les attaques contre des Arabes lors de manifestations antigouvernementales à Jérusalem, affirmant que les manifestants avaient franchi une « ligne rouge » en s'en prenant à des passants et à des automobilistes. Eisenkot a imputé la violence à une « incitation toxique » et a promis de réprimer la violence raciste contre les citoyens arabes.",
-   "whyItMatters": "Les manifestations ont eu lieu alors que le gouvernement d'Eisenkot avait besoin des voix de la minorité arabe.",
-   "location": "Israël"
+  "d749b15b5097": {
+   "title": "Une enquête australienne conclut à l'absence de défaillance du renseignement dans la fusillade de Bondi",
+   "summary": "Une enquête d'une commission royale australienne sur les fusillades de Bondi, qui ont fait 15 morts, n'a relevé aucune défaillance des services de sécurité et des forces de l'ordre en matière de renseignement. Toutefois, le rapport a constaté qu'un processus défaillant avait permis à l'un des tireurs d'obtenir un permis de port d'armes à feu.",
+   "whyItMatters": "L'enquête a recommandé des mesures radicales pour lutter contre l'antisémitisme, notamment des réformes concernant l'autorisation de port d'armes, la déclaration des crimes haineux et l'éducation.",
+   "location": "Australie"
   },
-  "55de7e2bd680": {
-   "title": "Zelensky accuse Trump de prendre le parti de la Russie plutôt que celui d'un accord de paix",
-   "summary": "Le président Volodymyr Zelensky a déclaré que les propos de Donald Trump au sommet du G20 à Miami laissaient entendre que Trump soutenait la Russie. Trump a déclaré que son",
-   "whyItMatters": "Les commentaires portent sur le conflit en cours entre la Russie et l'Ukraine.",
+  "ae182dc7eb64": {
+   "title": "Zelensky accuse Trump de prendre parti pour la Russie dans le conflit en Ukraine",
+   "summary": "Le président ukrainien Volodymyr Zelensky a accusé le président américain Donald Trump de prendre le parti de la Russie, après que Trump a suggéré que l'Ukraine ne voulait pas mettre fin à la guerre. Zelensky a déclaré que la Russie n'était pas prête à une véritable désescalade ni à un cessez-le-feu durable. Cela s'est produit à la suite d'une confrontation publique entre les dirigeants.",
+   "whyItMatters": "Cet échange met en lumière des points de vue divergents sur la possibilité et le calendrier de la fin du conflit en Ukraine.",
    "location": "Ukraine"
   },
-  "e2514d4d7a7d": {
-   "title": "Cinq morts, 23 hospitalisés après avoir consommé de la viande d'hippopotame contaminée à l'anthrax au Kenya",
-   "summary": "Cinq personnes sont mortes et 23 ont été hospitalisées au Kenya après avoir consommé de la viande provenant d'un hippopotame retrouvé mort sur une rive de rivière. Les autorités ont indiqué que l'animal était infecté par des bactéries du charbon. Les autorités exhortent les gens à éviter d'abattre du bétail chez eux et ont annoncé des mesures de quarantaine.",
-   "whyItMatters": null,
-   "location": "Kenya"
-  },
-  "955893cdb2b0": {
-   "title": "Le PDG de Nvidia, Jensen Huang, a reconnu devant le Congrès avoir eu davantage de relations avec des ressortissants étrangers",
-   "summary": "Le PDG de Nvidia, Jensen Huang, a reconnu avoir eu des relations sexuelles avec davantage de ressortissants étrangers qu'il ne l'avait précédemment divulgué lors d'une audition confidentielle du Congrès américain. Des sources indiquent qu'il a révélé des relations avec au moins deux autres femmes, l'une originaire de Slovénie et au moins une originaire de Taïwan.",
-   "whyItMatters": "Ces divulgations devraient intensifier l’examen de l’aptitude de Huang à diriger Nvidia.",
+  "1fb89027d2d9": {
+   "title": "Le secrétaire au Commerce des États-Unis, Lutnick, prévoit un acte d'accusation contre Alice Huang",
+   "summary": "Le secrétaire au Commerce des États-Unis, Howard Lutnick, a déclaré lors d'une audition au Sénat que le ministère de la Justice inculperait Alice Huang, une femme d'affaires chinoise, \"très très bientôt\". Lutnick a défendu les contrôles américains sur les exportations de puces tout en évoquant le scandale Nvidia.",
+   "whyItMatters": "L'audience a consisté à interroger Lutnick sur la manière dont son département gérait la vente de puces avancées essentielles au développement de l'IA.",
    "location": "États-Unis"
   },
-  "bf86ee860130": {
-   "title": "Le chef des services secrets canadiens relie l'Iran aux attaques contre des synagogues et le consulat américain à Toronto",
-   "summary": "Dan Rogers, directeur du Service canadien du renseignement de sécurité, a déclaré qu'un réseau de tueurs à gages ciblant des synagogues et le consulat américain à Toronto était probablement lié au gouvernement iranien. Ces attaques ont suivi une série de tirs en roulant visant des commerces juifs et des synagogues à Toronto.",
-   "whyItMatters": "Rogers a également détaillé d'autres menaces pesant sur le Canada, notamment les ingérences étrangères de la Chine et de la Russie.",
-   "location": "Canada"
+  "bd47965bbbc2": {
+   "title": "Quatre casques bleus népalais tués dans une frappe israélienne en Syrie",
+   "summary": "Une frappe d'artillerie israélienne a tué quatre ressortissants népalais qui servaient au sein des Forces d'observation du désengagement des Nations unies (FODNU) dans le sud de la Syrie. À la suite de cet incident, des Népalais ont manifesté devant l'ambassade d'Israël à Katmandou, et les envoyés de l'ONU ont exigé que des responsabilités soient engagées.",
+   "whyItMatters": "Cet événement a conduit le Népal et les envoyés de l'ONU à exiger d'Israël des réponses ainsi que la prise de responsabilités.",
+   "location": "Syrie"
   },
-  "fc9b9c2746d2": {
-   "title": "Ancien marine américain extradé d'Australie pour faire face à des accusations de formation de pilotes pour la Chine",
-   "summary": "L'ancien pilote de marine américain Daniel Duggan a été extradé d'Australie vers les États-Unis. Duggan est accusé d'avoir formé illégalement des pilotes militaires chinois alors qu'il travaillait pour une école de pilotage sud-africaine.",
+  "a382a8b5c202": {
+   "title": "Luigi Mangione sera condamné pour le meurtre du PDG d'UnitedHealthcare",
+   "summary": "Luigi Mangione doit comparaître devant le tribunal fédéral de Manhattan pour la prononciation de sa peine, après s'être reconnu coupable d'avoir abattu mortellement le PDG d'UnitedHealthcare, Brian Thompson, en 2024. Les procureurs fédéraux ont demandé une peine de prison à vie pour Mangione.",
    "whyItMatters": null,
-   "location": "Australie/États-Unis"
+   "location": "États-Unis"
+  },
+  "df9b76a404fc": {
+   "title": "L'UE inflige une amende de 1,9 milliard d'euros à TikTok pour des fonctionnalités de conception addictives",
+   "summary": "Les régulateurs numériques de l'Union européenne ont infligé à TikTok une amende record de 1,9 milliard d'euros (2 milliards de dollars). Cette amende a été imposée en raison des caractéristiques de conception de la plateforme, telles que le défilement infini et la lecture automatique, que les régulateurs ont qualifiées de préjudiciables pour les utilisateurs. L'UE a également ordonné des modifications à la conception de la plateforme.",
+   "whyItMatters": "La Commission européenne a accusé TikTok de négliger l'impact néfaste de sa conception addictive sur le bien-être des utilisateurs.",
+   "location": "Union européenne"
   }
  }
 }
