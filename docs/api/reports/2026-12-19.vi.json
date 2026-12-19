@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "vi",
+ "date": "2026-12-19",
+ "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm những diễn biến chính trị quan trọng tại Hoa Kỳ, chẳng hạn như Quốc hội vượt qua quyền phủ quyết của tổng thống, cùng căng thẳng quốc tế liên quan đến thương mại và sự hiện diện quân sự. Các tin tức lớn khác đề cập đến thiên tai tại Nhật Bản, các thủ tục pháp lý tại nhiều quốc gia, và các cuộc thảo luận ngoại giao giữa các nhà lãnh đạo thế giới.",
+ "events": {
+  "f28dbc4897c2": {
+   "title": "Quốc hội Mỹ vượt qua quyền phủ quyết của Trump đối với dự luật về hồ sơ Epstein",
+   "summary": "Các nhà lập pháp Mỹ tại Quốc hội hôm thứ Năm đã vượt qua quyền phủ quyết của Tổng thống Donald Trump đối với Đạo luật Minh bạch Hồ sơ Epstein II. Dự luật nhằm yêu cầu công bố thêm các hồ sơ liên quan đến Jeffrey Epstein hiện đã có hiệu lực. Chính quyền Trump đang xem xét việc khởi kiện pháp lý đối với luật mới này.",
+   "whyItMatters": "Một số người mô tả cuộc bỏ phiếu là một chiến thắng lớn và là một lời khiển trách nặng nề từ Quốc hội.",
+   "location": "Hoa Kỳ"
+  },
+  "8bf3cf506b75": {
+   "title": "Người đàn ông bị kết án hơn 35 năm tù vì giết Giám đốc điều hành công ty bảo hiểm y tế Mỹ",
+   "summary": "Luigi Mangione bị kết án hơn 35 năm tù liên bang vì vụ sát hại Giám đốc điều hành UnitedHealthcare Brian Thompson vào năm 2024. Mangione thừa nhận đã theo dõi và bắn chết vị lãnh đạo này trên vỉa hè Manhattan vào tháng 8. Bản án đã khép lại quá trình tố tụng kéo dài hai năm.",
+   "whyItMatters": "Vụ giết người đã phơi bày sự phẫn nộ sâu sắc của công chúng đối với hệ thống chăm sóc sức khỏe Hoa Kỳ.",
+   "location": "Hoa Kỳ"
+  },
+  "22474a4aa7fa": {
+   "title": "Thủ tướng Anh Burnham bảo vệ kế hoạch bãi bỏ Hạ viện Quý tộc",
+   "summary": "Thủ tướng Anh Andy Burnham đã đề xuất thay thế Thượng viện không do bầu cử bằng một Thượng viện các Quốc gia và Vùng lãnh thổ do bầu cử. Burnham phủ nhận việc tạo ra rạn nứt với Quốc vương Charles về kế hoạch này, cho biết ông sẽ xem xét những lo ngại của nhà vua. Cung điện Buckingham đã ra tuyên bố về các đề xuất.",
+   "whyItMatters": "Kế hoạch thay thế viện lập pháp cấp cao sẽ chấm dứt các tước hiệu quý tộc trọn đời do bạn bè và đồng nghiệp của những người tiền nhiệm nắm giữ.",
+   "location": "Vương quốc Anh"
+  },
+  "ac923f99ffe1": {
+   "title": "Ukraine tấn công cầu đường sắt Kerch nối Nga với Crimea",
+   "summary": "Ukraine đã tiến hành tấn công trên không nhằm vào Cầu Kerch, cây cầu nối Bán đảo Crimea với Nga. Sau cuộc tấn công, giao thông đường sắt qua cây cầu đã tạm thời bị ngừng. Chính quyền Nga cho biết việc kiểm tra không phát hiện thiệt hại nghiêm trọng nào đối với kết cấu cầu.",
+   "whyItMatters": "Cây cầu được mô tả là biểu tượng của sự chiếm đóng của Nga.",
+   "location": "Crimea"
+  },
+  "51457f71afde": {
+   "title": "Trump đe dọa rút quân Mỹ khỏi Hàn Quốc vì thâm hụt thương mại",
+   "summary": "Trong một cuộc họp tại khu nghỉ dưỡng Mar-a-Lago của ông ở Florida vào thứ Sáu, Donald Trump đã gây sức ép lên Tổng thống Hàn Quốc Lee Jae Myung về thâm hụt thương mại và chi phí đóng quân của Mỹ tại Hàn Quốc. Trump tuyên bố rằng nếu không thể đạt được thỏa thuận, Mỹ sẽ buộc phải rút đi. Hàn Quốc cho biết hai nhà lãnh đạo đã thống nhất tiếp tục các cuộc tham vấn.",
+   "whyItMatters": "Mối đe dọa này liên kết tương lai của sự hiện diện quân sự Mỹ tại Hàn Quốc với quan hệ thương mại song phương.",
+   "location": "Hàn Quốc"
+  },
+  "bd40e89e2cbe": {
+   "title": "Động đất cấp 7,2 xảy ra ngoài khơi Hokkaido; Cảnh báo động đất lớn đã được ban hành",
+   "summary": "Một trận động đất ngoài khơi mạnh có độ lớn 7,2 đã xảy ra gần đảo Hokkaido phía bắc Nhật Bản vào thứ Sáu. Sau trận động đất, Cơ quan Khí tượng Nhật Bản đã ban hành cảnh báo \"động đất siêu lớn\" đối với Hokkaido và sáu tỉnh khác ven biển đông bắc Nhật Bản. Các quan chức cũng cảnh báo rằng xác suất xảy ra trận động đất có độ lớn 8 trong vòng một tuần đã tăng từ 0,1% lên 1%.",
+   "whyItMatters": "Thông báo khuyến cáo kêu gọi cảnh giác do khả năng xảy ra thêm các hoạt động địa chấn đáng kể.",
+   "location": "Nhật Bản"
+  },
+  "babe383c9291": {
+   "title": "Binh sĩ Mỹ bị kết tội lừa đảo qua mạng trong các ván cược về việc lật đổ Maduro",
+   "summary": "Một binh sĩ Mỹ, Gannon Ken Van Dyke, đã bị kết tội lừa đảo qua điện tử liên quan đến các khoản cược đặt vào việc lật đổ nhà lãnh đạo Venezuela Nicolas Maduro. Các cáo buộc liên quan đến các khoản cược tổng cộng 400.000 USD trên Polymarket, và Van Dyke được tuyên trắng án về bốn cáo buộc khác.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Phó Tổng thống Philippines Sara Duterte bị kết tội trong cuộc bỏ phiếu luận tội",
+   "summary": "Bà Sara Duterte, Phó Tổng thống Philippines, đã bị cách chức sau khi các thượng nghị sĩ Philippines kết tội bà tích lũy tài sản không giải trình được nguồn gốc. Sau phán quyết kết tội, bà chấp nhận việc bị cách chức và yêu cầu những người ủng hộ mình không biểu tình. Duterte cũng tuyên bố rằng phiên tòa luận tội bà đã bị dàn xếp và rằng bà sẽ quyết định bước đi tiếp theo vào năm sau.",
+   "whyItMatters": "Việc luận tội Phó Tổng thống Sara Duterte đã làm đảo lộn cuộc đua tổng thống năm 2028 của đất nước.",
+   "location": "Philippines"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump nói cuộc gặp với Kim Jong Un sẽ diễn ra vào đâu đó trong năm tới",
+   "summary": "Tổng thống Mỹ Donald Trump tuyên bố rằng một cuộc gặp với nhà lãnh đạo Triều Tiên Kim Jong Un sẽ được lên lịch vào một thời điểm nào đó trong năm sau. Trong cuộc gặp với Tổng thống Hàn Quốc Lee Jae Myung, Trump cũng đề cập đến kế hoạch gặp Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Hàn Quốc"
+  },
+  "0d98a2bfd224": {
+   "title": "Bộ Ngoại giao Mỹ nhắm vào người tị nạn Somalia để trục xuất",
+   "summary": "Bộ Ngoại giao Hoa Kỳ, thông qua Ngoại trưởng Marco Rubio, đã xác định rằng hàng nghìn người tị nạn Somalia được chấp nhận theo tư cách nhân đạo đặc biệt có thể đối mặt với việc bị trục xuất. Bộ này cho biết những người tị nạn này tiềm ẩn mối đe dọa đối với an ninh quốc gia và gây ra \"những hậu quả nghiêm trọng bất lợi đối với chính sách đối ngoại\".",
+   "whyItMatters": "Bộ Ngoại giao Hoa Kỳ tuyên bố rằng những người tị nạn Somalia đặt ra một \"mối đe dọa khủng bố dai dẳng\" đối với Hoa Kỳ.",
+   "location": "Hoa Kỳ"
+  }
+ }
+}

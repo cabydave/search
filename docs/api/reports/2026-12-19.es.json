@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-19",
+ "overview": "Los acontecimientos mundiales de hoy incluyen avances políticos significativos en Estados Unidos, como que el Congreso anule un veto presidencial, y tensiones internacionales relacionadas con el comercio y la presencia militar. Otras noticias importantes abordan desastres naturales en Japón, procesos judiciales en diversos países y conversaciones diplomáticas entre líderes mundiales.",
+ "events": {
+  "f28dbc4897c2": {
+   "title": "El Congreso de EE. UU. anula el veto de Trump al proyecto de ley sobre los archivos de Epstein",
+   "summary": "Los legisladores estadounidenses del Congreso anularon el jueves el veto del presidente Donald Trump al Proyecto de Ley de Transparencia sobre los Archivos Epstein II. La ley, que busca la publicación de más documentos relacionados con Jeffrey Epstein, ya ha entrado en vigor. La administración Trump está considerando impugnar legalmente la nueva ley.",
+   "whyItMatters": "Algunos describieron la votación como una gran victoria y un contundente reproche por parte del Congreso.",
+   "location": "Estados Unidos"
+  },
+  "8bf3cf506b75": {
+   "title": "Hombre condenado a más de 35 años por asesinar al director ejecutivo de un seguro médico estadounidense",
+   "summary": "Luigi Mangione fue condenado a más de 35 años de prisión federal por el asesinato en 2024 del director ejecutivo de UnitedHealthcare, Brian Thompson. Mangione admitió acosar y disparar mortalmente al directivo en la acera de Manhattan en agosto. La sentencia puso fin a un proceso judicial de dos años.",
+   "whyItMatters": "El asesinato expuso una profunda indignación pública hacia el sistema sanitario estadounidense.",
+   "location": "Estados Unidos"
+  },
+  "22474a4aa7fa": {
+   "title": "La primera ministra del Reino Unido, Burnham, defiende el plan para abolir la Cámara de los Lores",
+   "summary": "El primer ministro británico, Andy Burnham, ha propuesto sustituir la Cámara de los Lores, no elegida, por un Senado de las Naciones y las Regiones elegido. Burnham negó haber creado una fricción con el rey Carlos por el plan, y afirmó que tendría en cuenta las preocupaciones del monarca. El Palacio de Buckingham emitió un comunicado sobre las propuestas.",
+   "whyItMatters": "El plan para sustituir la cámara legislativa superior pondría fin a los títulos nobiliarios de por vida que ostentan amigos y colegas de predecesores.",
+   "location": "Reino Unido"
+  },
+  "ac923f99ffe1": {
+   "title": "Ucrania ataca el puente ferroviario de Kerch que conecta Rusia con Crimea",
+   "summary": "Ucrania llevó a cabo un ataque aéreo contra el puente de Kerch que conecta la península de Crimea con Rusia. Tras el ataque, el tráfico ferroviario se suspendió temporalmente sobre el paso. Las autoridades rusas declararon que una inspección no encontró daños críticos en la estructura.",
+   "whyItMatters": "El puente se describe como un símbolo de la ocupación rusa.",
+   "location": "Crimea"
+  },
+  "51457f71afde": {
+   "title": "Trump amenaza con retirar las tropas estadounidenses de Corea del Sur por el déficit comercial",
+   "summary": "Durante una reunión en su complejo turístico Mar-a-Lago, en Florida, el viernes, Donald Trump ejerció presión sobre el presidente surcoreano, Lee Jae Myung, en relación con el desequilibrio comercial y el costo de estacionar tropas estadounidenses en Corea del Sur. Trump afirmó que, si no se podía alcanzar un acuerdo, Estados Unidos tendría que marcharse. Corea del Sur indicó que ambos líderes acordaron continuar las consultas.",
+   "whyItMatters": "La amenaza vincula el futuro de la presencia militar estadounidense en Corea del Sur con la relación comercial bilateral.",
+   "location": "Corea del Sur"
+  },
+  "bd40e89e2cbe": {
+   "title": "Terremoto de magnitud 7,2 sacude las costas de Hokkaido; se emite alerta por megaterremoto",
+   "summary": "Un potente terremoto marino de magnitud 7,2 sacudió el viernes cerca de la isla septentrional japonesa de Hokkaido. Tras el seísmo, la Agencia Meteorológica de Japón emitió una alerta de \"megaterremoto\" para Hokkaido y otras seis prefecturas de la costa noreste de Japón. Las autoridades también advirtieron de que la probabilidad de que se produjera un terremoto de magnitud 8 en el plazo de una semana había aumentado del 0,1 % al 1 %.",
+   "whyItMatters": "La advertencia instó a la vigilancia debido a la posibilidad de una mayor actividad sísmica significativa.",
+   "location": "Japón"
+  },
+  "babe383c9291": {
+   "title": "Soldado estadounidense condenado por fraude telefónico en apuestas sobre la destitución de Maduro",
+   "summary": "Un soldado estadounidense, Gannon Ken Van Dyke, fue declarado culpable de fraude telefónico relacionado con apuestas realizadas sobre la destitución del líder venezolano Nicolás Maduro. Los cargos incluían apuestas por un total de 400.000 dólares en Polymarket, y Van Dyke fue absuelto de otros cuatro cargos.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "La vicepresidenta filipina Sara Duterte condenada en la votación de juicio político",
+   "summary": "Sara Duterte, vicepresidenta de Filipinas, fue destituida de su cargo tras ser condenada por senadores filipinos por haber acumulado riqueza sin explicación. Tras la condena, aceptó su destitución y pidió a sus seguidores que no protestaran. Duterte también afirmó que su juicio político estaba amañado y que decidirá qué pasos dará el próximo año.",
+   "whyItMatters": "El juicio político contra la vicepresidenta Sara Duterte ha trastocado la contienda presidencial de 2028 en el país.",
+   "location": "Filipinas"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump dice que se reunirá con Kim Jong Un en algún momento del próximo año",
+   "summary": "El presidente de Estados Unidos, Donald Trump, declaró que una reunión con el líder norcoreano Kim Jong Un se programaría para algún momento del próximo año. Durante una reunión con el presidente surcoreano Lee Jae Myung, Trump también mencionó planes para reunirse con Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Corea del Sur"
+  },
+  "0d98a2bfd224": {
+   "title": "El Departamento de Estado de EE. UU. apunta a refugiados somalíes para su deportación",
+   "summary": "El Departamento de Estado de EE. UU., a través del secretario de Estado Marco Rubio, determinó que miles de refugiados somalíes admitidos bajo estatus humanitario especial podrían enfrentar deportación. El departamento señaló que estos refugiados representan una amenaza potencial para la seguridad nacional y conllevan \"serias consecuencias adversas para la política exterior\".",
+   "whyItMatters": "El Departamento de Estado de EE. UU. afirma que los refugiados somalíes representan una \"amenaza terrorista persistente\" para EE. UU.",
+   "location": "Estados Unidos"
+  }
+ }
+}

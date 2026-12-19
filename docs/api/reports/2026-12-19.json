@@ -1,0 +1,645 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T09:15:34Z",
+ "summarizer": "local-llm",
+ "overview": "Global events this day include significant political developments in the United States, such as Congress overriding a presidential veto, and international tensions involving trade and military presence. Other major news covers natural disasters in Japan, legal proceedings in various countries, and diplomatic discussions between world leaders.",
+ "stats": {
+  "sources": 26,
+  "articles": 477,
+  "clusters": 342
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "f28dbc4897c2",
+   "rank": 1,
+   "score": 8.264,
+   "category": "pravo",
+   "title": "US Congress Overrides Trump Veto on Epstein Records Bill",
+   "summary": "U.S. lawmakers in Congress overrode President Donald Trump's veto of the Epstein Files Transparency Act II on Thursday. The bill, which seeks the release of more records relating to Jeffrey Epstein, has now gone into effect. The Trump administration is considering a legal challenge to the new law.",
+   "whyItMatters": "The vote was described by some as a major victory and a stunning rebuke from Congress.",
+   "location": "United States",
+   "sourceCount": 9,
+   "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "americas"
+   ],
+   "firstSeen": "2026-12-18T04:22:59Z",
+   "lastSeen": "2026-12-19T03:33:24Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Congress overrides Trump's veto of the Epstein bill - what happens now?",
+     "url": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
+     "publishedAt": "2026-12-18T15:00:51Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
+     "publishedAt": "2026-12-18T15:42:49Z"
+    },
+    {
+     "source": "France 24",
+     "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+     "publishedAt": "2026-12-18T15:48:57Z"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-18T19:17:00Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-19T03:33:24Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+     "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
+     "publishedAt": "2026-12-18T04:22:59Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "US Congress almost unanimously overrides Trump's presidential veto to block release of remaining Epstein files",
+     "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
+     "publishedAt": "2026-12-18T04:51:53Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+     "publishedAt": "2026-12-18T05:01:08Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Epstein records bill becomes law as Congress overrides Trump’s veto",
+     "url": "http://www.africanews.com/2026/12/18/epstein-records-bill-becomes-law-as-congress-overrides-trumps-veto/",
+     "publishedAt": "2026-12-18T11:08:10Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump’s grip on Republicans weakened by Epstein veto",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
+     "publishedAt": "2026-12-19T02:38:00Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
+     "url": "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war",
+     "publishedAt": "2026-12-18T23:45:44Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "‘Need transparency’: Republican-led Oklahoma sues Trump administration over Epstein files",
+     "url": "https://timesofindia.indiatimes.com/world/us/need-transparency-republican-led-oklahoma-first-to-sue-trump-administration-over-epstein-files/articleshow/136867541.cms",
+     "publishedAt": "2026-12-19T03:06:23Z"
+    }
+   ]
+  },
+  {
+   "id": "8bf3cf506b75",
+   "rank": 2,
+   "score": 6.665,
+   "category": "pravo",
+   "title": "Man Sentenced to Over 35 Years for Killing US Health Insurance CEO",
+   "summary": "Luigi Mangione was sentenced to over 35 years in federal prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson. Mangione admitted to stalking and fatally shooting the executive on a Manhattan pavement in August. The sentencing concluded a two-year legal process.",
+   "whyItMatters": "The killing exposed deep public anger over the US healthcare system.",
+   "location": "United States",
+   "sourceCount": 8,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-18T07:18:22Z",
+   "lastSeen": "2026-12-19T06:45:39Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+     "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+     "publishedAt": "2026-12-18T21:37:37Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+     "publishedAt": "2026-12-18T21:45:52Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-18T23:54:54Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+     "publishedAt": "2026-12-19T00:05:56Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-19T00:16:22Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+     "url": "https://www.straitstimes.com/world/united-states/luigi-mangiones-lawyer-urges-judge-to-spare-him-life-sentence-for-insurance-ceo-killing",
+     "publishedAt": "2026-12-18T20:51:48Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+     "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+     "publishedAt": "2026-12-18T07:18:22Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "12/18: The Takeout with Major Garrett",
+     "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
+     "publishedAt": "2026-12-18T22:00:00Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
+     "publishedAt": "2026-12-19T02:22:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson",
+     "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
+     "publishedAt": "2026-12-19T04:48:31Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+     "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+     "publishedAt": "2026-12-19T06:45:39Z"
+    }
+   ]
+  },
+  {
+   "id": "22474a4aa7fa",
+   "rank": 3,
+   "score": 5.834,
+   "category": "politika",
+   "title": "UK Prime Minister Burnham Defends Plan to Abolish House of Lords",
+   "summary": "British Prime Minister Andy Burnham has proposed replacing the unelected House of Lords with an elected Senate of the Nations and Regions. Burnham denied creating a rift with King Charles over the plan, stating he would consider the monarch's concerns. Buckingham Palace issued a statement regarding the proposals.",
+   "whyItMatters": "The plan to replace the upper legislative chamber would end the lifelong peerages held by predecessors' friends and colleagues.",
+   "location": "United Kingdom",
+   "sourceCount": 7,
+   "regions": [
+    "americas",
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-18T09:06:24Z",
+   "lastSeen": "2026-12-18T23:00:36Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+     "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+     "publishedAt": "2026-12-18T14:46:44Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+     "publishedAt": "2026-12-18T16:34:17Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+     "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+     "publishedAt": "2026-12-18T17:47:02Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+     "publishedAt": "2026-12-18T17:56:38Z"
+    },
+    {
+     "source": "France 24",
+     "title": "UK PM wants to replace the unelected chamber with an elected Senate",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+     "publishedAt": "2026-12-18T23:00:36Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+     "publishedAt": "2026-12-18T09:06:24Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
+     "url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
+     "publishedAt": "2026-12-18T14:00:44Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.K. PM Burnham details plan to reduce House of Lords by 'at least half'",
+     "url": "https://www.thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece",
+     "publishedAt": "2026-12-18T14:38:51Z"
+    }
+   ]
+  },
+  {
+   "id": "ac923f99ffe1",
+   "rank": 4,
+   "score": 5.432,
+   "category": "konflikt",
+   "title": "Ukraine strikes Kerch rail bridge linking Russia to Crimea",
+   "summary": "Ukraine conducted an air attack on the Kerch Bridge that links the Crimean Peninsula to Russia. Following the strike, rail traffic was temporarily suspended across the span. Russian authorities stated that an inspection found no critical damage to the structure.",
+   "whyItMatters": "The bridge is described as a symbol of Russia's occupation.",
+   "location": "Crimea",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-18T13:22:23Z",
+   "lastSeen": "2026-12-19T05:13:33Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "publishedAt": "2026-12-18T13:22:23Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+     "publishedAt": "2026-12-18T17:24:50Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-19T05:13:33Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+     "publishedAt": "2026-12-18T15:09:08Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
+     "publishedAt": "2026-12-18T18:12:00Z"
+    }
+   ]
+  },
+  {
+   "id": "51457f71afde",
+   "rank": 5,
+   "score": 5.308,
+   "category": "politika",
+   "title": "Trump Threatens to Withdraw US Troops from South Korea Over Trade Deficit",
+   "summary": "During a meeting at his Mar-a-Lago resort in Florida on Friday, Donald Trump pressured South Korean President Lee Jae Myung regarding the trade imbalance and the cost of stationizing US troops in South Korea. Trump stated that if an agreement could not be reached, the US would have to leave. South Korea stated that the two leaders agreed to continue consultations.",
+   "whyItMatters": "The threat links the future of US military presence in South Korea to the bilateral trade relationship.",
+   "location": "South Korea",
+   "sourceCount": 7,
+   "regions": [
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-18T22:20:06Z",
+   "lastSeen": "2026-12-19T05:18:42Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+     "publishedAt": "2026-12-19T00:52:41Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Trump ties future of US troops in South Korea to trade deficit",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+     "publishedAt": "2026-12-19T05:18:42Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump presses South Korea on trade gap, troop costs at summit",
+     "url": "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
+     "publishedAt": "2026-12-18T22:24:21Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
+     "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+     "publishedAt": "2026-12-18T22:20:06Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+     "publishedAt": "2026-12-19T04:30:00Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "'We'll have to leave': Trump stuns South Korean prez with troop pullout threat",
+     "url": "https://timesofindia.indiatimes.com/world/us/pay-for-your-own-military-trump-threatens-south-korea-troop-pullout-says-to-meet-kim-in-2027/articleshow/136866779.cms",
+     "publishedAt": "2026-12-19T01:48:24Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+     "publishedAt": "2026-12-19T04:56:30Z"
+    }
+   ]
+  },
+  {
+   "id": "bd40e89e2cbe",
+   "rank": 6,
+   "score": 4.715,
+   "category": "katastrofa",
+   "title": "Magnitude 7.2 Earthquake Strikes Off Hokkaido; Megaquake Advisory Issued",
+   "summary": "A powerful offshore earthquake with a magnitude of 7.2 struck near Japan's northern island of Hokkaido on Friday. Following the quake, the Japan Meteorological Agency issued a \"megaquake\" advisory for Hokkaido and six other prefectures on Japan's northeastern coast. Officials also warned that the likelihood of a magnitude 8 quake occurring within one week had risen from 0.1% to 1%.",
+   "whyItMatters": "The advisory urged vigilance due to the potential for further significant seismic activity.",
+   "location": "Japan",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-18T14:50:55Z",
+   "lastSeen": "2026-12-19T03:26:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
+     "publishedAt": "2026-12-19T03:20:27Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Magnitude 7.2 earthquake strikes off northern Japan",
+     "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
+     "publishedAt": "2026-12-18T14:50:55Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Magnitude 7.2 quake shakes Japan",
+     "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+     "publishedAt": "2026-12-18T19:19:12Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+     "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
+     "publishedAt": "2026-12-18T20:28:57Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Huge quake advisory issued after Hokkaido temblor",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+     "publishedAt": "2026-12-19T03:26:00Z"
+    }
+   ]
+  },
+  {
+   "id": "babe383c9291",
+   "rank": 7,
+   "score": 4.312,
+   "category": "pravo",
+   "title": "US Soldier Convicted of Wire Fraud in Bets on Maduro's Ouster",
+   "summary": "A US soldier, Gannon Ken Van Dyke, was found guilty of wire fraud related to bets placed on the ouster of Venezuelan leader Nicolas Maduro. The charges involved bets totaling $400,000 on Polymarket, and Van Dyke was acquitted on four other charges.",
+   "whyItMatters": null,
+   "location": "Venezuela",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-18T23:50:00Z",
+   "lastSeen": "2026-12-19T04:28:46Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-19T00:12:39Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US soldier convicted of wire fraud in case involving bets on Maduro’s ouster in Venezuela",
+     "url": "https://www.straitstimes.com/world/united-states/us-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+     "publishedAt": "2026-12-18T23:50:00Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+     "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+     "publishedAt": "2026-12-19T01:51:00Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+     "publishedAt": "2026-12-19T04:28:46Z"
+    }
+   ]
+  },
+  {
+   "id": "9f05d0bf6fa4",
+   "rank": 8,
+   "score": 4.2,
+   "category": "politika",
+   "title": "Philippine Vice President Sara Duterte Convicted in Impeachment Vote",
+   "summary": "Sara Duterte, the Philippine Vice President, was removed from office after Philippine senators convicted her of amassing unexplained wealth. Following the conviction, she accepted the removal and asked her followers not to protest. Duterte also stated that her impeachment trial was rigged and that she will decide on her next steps next year.",
+   "whyItMatters": "The impeachment of Vice President Sara Duterte has upended the nation's 2028 presidential race.",
+   "location": "Philippines",
+   "sourceCount": 3,
+   "regions": [
+    "europe",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-18T13:35:00Z",
+   "lastSeen": "2026-12-19T07:46:10Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "title": "What Sara Duterte's ouster means for Philippine politics",
+     "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-18T13:35:00Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+     "publishedAt": "2026-12-19T02:44:29Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "publishedAt": "2026-12-19T07:46:10Z"
+    }
+   ]
+  },
+  {
+   "id": "d6a36407c7c0",
+   "rank": 9,
+   "score": 4.177,
+   "category": "politika",
+   "title": "Trump Says Meeting with Kim Jong Un Will Occur Sometime Next Year",
+   "summary": "US President Donald Trump stated that a meeting with North Korean leader Kim Jong Un would be scheduled sometime next year. During a meeting with South Korean president Lee Jae Myung, Trump also mentioned plans to meet with Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "South Korea",
+   "sourceCount": 6,
+   "regions": [
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-18T21:52:27Z",
+   "lastSeen": "2026-12-19T08:00:36Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+     "publishedAt": "2026-12-18T22:22:20Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+     "publishedAt": "2026-12-19T01:17:07Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump says a meeting with North Korean leader Kim Jong Un will be arranged in 2027",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year",
+     "publishedAt": "2026-12-18T21:52:27Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+     "publishedAt": "2026-12-19T04:55:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
+     "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
+     "publishedAt": "2026-12-19T07:25:58Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
+     "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
+     "publishedAt": "2026-12-19T08:00:36Z"
+    }
+   ]
+  },
+  {
+   "id": "0d98a2bfd224",
+   "rank": 10,
+   "score": 4.06,
+   "category": "politika",
+   "title": "US State Department Targets Somali Refugees for Deportation",
+   "summary": "The US State Department, through Secretary of State Marco Rubio, determined that thousands of Somali refugees admitted under special humanitarian status could face deportation. The department stated that these refugees pose a potential threat to national security and present \"serious adverse foreign policy consequences.\"",
+   "whyItMatters": "The US State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "location": "United States",
+   "sourceCount": 3,
+   "regions": [
+    "mideast",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-19T03:49:18Z",
+   "lastSeen": "2026-12-19T08:27:11Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Rubio clears way to deport Somali refugees without permanent residence",
+     "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+     "publishedAt": "2026-12-19T04:57:37Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "US says thousands of Somali refugees could be deported",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-19T07:27:23Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Somali refugees in the US face deportation under new plans",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+     "publishedAt": "2026-12-19T08:27:11Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Rubio lays groundwork to deport Somali refugees from US",
+     "url": "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+     "publishedAt": "2026-12-19T03:49:18Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-18",
- "overview": "As notícias globais de hoje trazem desenvolvimentos políticos significativos, incluindo o Congresso dos EUA derrubando um veto aos arquivos de Jeffrey Epstein e o Senado das Filipinas considerar um vice-presidente culpado por riqueza inexplicada. Os eventos internacionais também incluem uma multa da UE contra o TikTok e um ataque israelense que matou forças de paz nepalesas na Síria.",
+ "date": "2026-12-19",
+ "overview": "Os eventos globais de hoje incluem avanços políticos significativos nos Estados Unidos, como o Congresso derrubando um veto presidencial, e tensões internacionais envolvendo comércio e presença militar. Outras notícias importantes abordam desastres naturais no Japão, processos judiciais em vários países e discussões diplomáticas entre líderes mundiais.",
  "events": {
-  "f313dae264ef": {
-   "title": "Congresso dos EUA derruba veto de Trump a projeto de lei sobre arquivos de Jeffrey Epstein",
-   "summary": "A Câmara e o Senado dos EUA votaram para derrubar o veto do presidente Donald Trump a uma legislação sobre a divulgação de documentos relacionados ao condenado por crimes sexuais Jeffrey Epstein e ao fortalecimento dos direitos das vítimas. Essa ação ocorreu após o veto de Trump, que ele afirmou ter sido para proteger a privacidade das vítimas e impedir ataques legais contra autoridades.",
-   "whyItMatters": "A anulação representou uma repreensão bipartidária ao presidente Trump e sinalizou sua influência diminuída em Washington.",
+  "f28dbc4897c2": {
+   "title": "Congresso dos EUA derruba veto de Trump a projeto de lei sobre registros de Epstein",
+   "summary": "Na quinta-feira, legisladores dos EUA no Congresso derrubaram o veto do presidente Donald Trump ao Ato de Transparência dos Arquivos Epstein II. O projeto de lei, que busca a divulgação de mais registros relacionados a Jeffrey Epstein, entrou em vigor. A administração Trump está considerando contestar judicialmente a nova lei.",
+   "whyItMatters": "Alguns descreveram o voto como uma grande vitória e uma repreensão surpreendente do Congresso.",
    "location": "Estados Unidos"
   },
-  "e832d6e119cc": {
-   "title": "Senado das Filipinas declara vice-presidente Sara Duterte culpada por riqueza inexplicável",
-   "summary": "Senadores filipinos consideraram a vice-presidente Sara Duterte culpada por acumular riqueza inexplicável durante um julgamento de impeachment. O veredito a afastará do cargo e imporá uma proibição permanente de ocupar cargos públicos.",
-   "whyItMatters": "A condenação a desqualifica para concorrer à presidência em 2028.",
-   "location": "Filipinas"
+  "8bf3cf506b75": {
+   "title": "Homem condenado a mais de 35 anos por matar CEO de Seguro de Saúde dos EUA",
+   "summary": "Luigi Mangione foi condenado a mais de 35 anos de prisão federal pelo assassinato, em 2024, do CEO da UnitedHealthcare, Brian Thompson. Mangione admitiu perseguir e atirar fatalmente no executivo em uma calçada de Manhattan em agosto. A sentença encerrou um processo judicial de dois anos.",
+   "whyItMatters": "O assassinato expôs uma profunda indignação pública em relação ao sistema de saúde dos EUA.",
+   "location": "Estados Unidos"
   },
-  "c701d78dae3f": {
-   "title": "Primeira-ministra do Reino Unido, Burnham, propõe substituir a Câmara dos Lordes por um Senado eleito",
-   "summary": "O primeiro-ministro britânico, Andy Burnham, anunciou na quinta-feira um plano de 10 anos para substituir a Câmara dos Lordes, a câmara alta não eleita do Parlamento, por um Senado eleito. A proposta visa encerrar os 700 anos de história da instituição, que atualmente é composta por membros nomeados. Burnham afirmou que a nova câmara alta teria cerca de 400 membros.",
-   "whyItMatters": "O plano representa uma mudança profunda no órgão legislativo do Reino Unido.",
+  "22474a4aa7fa": {
+   "title": "Primeira-ministra do Reino Unido, Burnham, defende plano para abolir a Câmara dos Lordes",
+   "summary": "O primeiro-ministro britânico, Andy Burnham, propôs substituir a Câmara dos Lordes, não eleita, por um Senado das Nações e Regiões eleito. Burnham negou ter criado uma divergência com o rei Charles em relação ao plano, afirmando que levaria em consideração as preocupações do monarca. O Palácio de Buckingham divulgou uma declaração sobre as propostas.",
+   "whyItMatters": "O plano de substituir a câmara legislativa superior encerraria os títulos de nobreza vitalícios detidos por amigos e colegas dos antecessores.",
    "location": "Reino Unido"
   },
-  "f9df835fe3a7": {
-   "title": "Conselho de Paz de Trump e Egito concordam em treinar força policial de Gaza",
-   "summary": "O Conselho de Paz de Donald Trump e o Egito assinaram um acordo para treinar uma nova força policial civil em Gaza. O acordo prevê que o Egito treine aproximadamente 3.000 palestinos. Essa iniciativa faz parte dos planos para arranjos de segurança que substituirão o domínio do Hamas no território.",
-   "whyItMatters": "A nova força policial civil é vista como um passo para estabelecer arranjos de segurança que substituam o domínio do Hamas no território.",
-   "location": "Gaza"
+  "ac923f99ffe1": {
+   "title": "Ucrânia ataca ponte ferroviária de Kerch que liga Rússia à Crimeia",
+   "summary": "A Ucrânia realizou um ataque aéreo à Ponte de Kerch, que liga a Península da Crimeia à Rússia. Após o ataque, o tráfego ferroviário foi temporariamente suspenso sobre a ponte. As autoridades russas declararam que uma inspeção não constatou danos críticos à estrutura.",
+   "whyItMatters": "A ponte é descrita como um símbolo da ocupação russa.",
+   "location": "Crimeia"
   },
-  "d749b15b5097": {
-   "title": "Investigação australiana não constata falha de inteligência no tiroteio em Bondi",
-   "summary": "Uma investigação da comissão real australiana sobre os tiroteios em Bondi, que mataram 15 pessoas, não constatou falha de inteligência por parte das agências de segurança e de aplicação da lei. No entanto, o relatório constatou que um processo defeituoso permitiu que um dos atiradores obtivesse uma licença de arma de fogo.",
-   "whyItMatters": "O relatório recomendou medidas abrangentes para combater o antissemitismo, incluindo reformas na emissão de licenças de armas, no registro de crimes de ódio e na educação.",
-   "location": "Austrália"
+  "51457f71afde": {
+   "title": "Trump Ameaça Retirar Tropas dos EUA da Coreia do Sul por Déficit Comercial",
+   "summary": "Durante uma reunião em seu resort Mar-a-Lago, na Flórida, na sexta-feira, Donald Trump pressionou o presidente sul-coreano Lee Jae Myung a respeito do desequilíbrio comercial e do custo de estacionar tropas dos EUA na Coreia do Sul. Trump afirmou que, se não fosse possível chegar a um acordo, os EUA teriam de sair. A Coreia do Sul informou que os dois líderes concordaram em continuar as consultas.",
+   "whyItMatters": "A ameaça vincula o futuro da presença militar dos EUA na Coreia do Sul à relação comercial bilateral.",
+   "location": "Coreia do Sul"
   },
-  "ae182dc7eb64": {
-   "title": "Zelensky acusa Trump de ficar ao lado da Rússia na guerra da Ucrânia",
-   "summary": "O presidente ucraniano, Volodymyr Zelensky, acusou o presidente dos EUA, Donald Trump, de tomar o lado da Rússia após Trump sugerir que a Ucrânia não queria encerrar a guerra. Zelensky afirmou que a Rússia não está pronta para uma verdadeira desescalada nem para um cessar-fogo duradouro. Isso ocorreu após um confronto público entre os líderes.",
-   "whyItMatters": "A troca destaca visões divergentes sobre a possibilidade e o momento de encerrar o conflito na Ucrânia.",
-   "location": "Ucrânia"
+  "bd40e89e2cbe": {
+   "title": "Terremoto de magnitude 7,2 atinge ao largo de Hokkaido; alerta de megaterremoto emitido",
+   "summary": "Um poderoso terremoto offshore com magnitude 7,2 atingiu perto da ilha de Hokkaido, no norte do Japão, na sexta-feira. Após o tremor, a Agência Meteorológica do Japão emitiu um alerta de \"megaterremoto\" para Hokkaido e outras seis prefeituras na costa nordeste do Japão. Autoridades também alertaram que a probabilidade de um terremoto de magnitude 8 ocorrer dentro de uma semana subiu de 0,1% para 1%.",
+   "whyItMatters": "O alerta instou à vigilância devido ao potencial para novas atividades sísmicas significativas.",
+   "location": "Japão"
   },
-  "1fb89027d2d9": {
-   "title": "Secretário de Comércio dos EUA, Lutnick, prevê denúncia contra Alice Huang",
-   "summary": "O secretário de Comércio dos EUA, Howard Lutnick, declarou durante uma audiência no Senado que o Departamento de Justiça apresentará acusação contra Alice Huang, uma empresária chinesa, \"muito, muito em breve\". Lutnick defendeu os controles americanos de exportação de chips ao abordar o escândalo da Nvidia.",
-   "whyItMatters": "A audiência envolveu o interrogatório de Lutnick sobre como seu departamento gerenciou a venda de chips avançados essenciais para o desenvolvimento da IA.",
-   "location": "Estados Unidos"
-  },
-  "bd47965bbbc2": {
-   "title": "Quatro Casacos Azuis nepaleses mortos em ataque israelense na Síria",
-   "summary": "Um ataque de artilharia israelense matou quatro cidadãos nepaleses que atuavam como parte das Forças de Observação do Desengajamento da ONU (UNDOF) no sul da Síria. Após o incidente, nepaleses protestaram em frente à embaixada israelense em Katmandu, e enviados da ONU exigiram prestação de contas.",
-   "whyItMatters": "O evento levou ao pedido, por parte do Nepal e dos enviados da ONU, de respostas e prestação de contas por parte de Israel.",
-   "location": "Síria"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione será condenado por matar o CEO da UnitedHealthcare",
-   "summary": "Luigi Mangione está agendado para comparecer ao tribunal federal de Manhattan para a sentença, após se declarar culpado por atirar fatalmente no CEO da UnitedHealthcare, Brian Thompson, em 2024. Os promotores federais solicitaram uma pena de prisão perpétua para Mangione.",
+  "babe383c9291": {
+   "title": "Soldado dos EUA condenado por fraude eletrônica em apostas sobre a derrubada de Maduro",
+   "summary": "Um soldado dos EUA, Gannon Ken Van Dyke, foi considerado culpado de fraude por meio de comunicações eletrônicas relacionada a apostas feitas sobre a deposição do líder venezuelano Nicolás Maduro. As acusações envolviam apostas no valor total de US$ 400.000 no Polymarket, e Van Dyke foi absolvido em outras quatro acusações.",
    "whyItMatters": null,
-   "location": "Estados Unidos"
+   "location": "Venezuela"
   },
-  "df9b76a404fc": {
-   "title": "UE multa o TikTok em 1,9 bilhão de euros por recursos de design viciantes",
-   "summary": "Os reguladores digitais da União Europeia aplicaram uma multa recorde de 1,9 bilhão de euros (2 bilhões de dólares) ao TikTok. A multa foi imposta devido às características de design da plataforma, como rolagem infinita e reprodução automática, que, segundo os reguladores, são prejudiciais aos usuários. A UE também determinou mudanças no design da plataforma.",
-   "whyItMatters": "A Comissão Europeia acusou o TikTok de negligenciar o impacto prejudicial de seu design viciante no bem-estar dos usuários.",
-   "location": "União Europeia"
+  "9f05d0bf6fa4": {
+   "title": "Vice-Presidente das Filipinas, Sara Duterte, condenada em votação de impeachment",
+   "summary": "Sara Duterte, vice-presidente das Filipinas, foi afastada do cargo após senadores filipinos a condenarem por acumular riqueza inexplicável. Após a condenação, ela aceitou o afastamento e pediu aos seus seguidores que não protestassem. Duterte também afirmou que seu julgamento de impeachment foi fraudulento e que decidirá sobre seus próximos passos no próximo ano.",
+   "whyItMatters": "O impeachment da vice-presidente Sara Duterte abalou a disputa presidencial de 2028 do país.",
+   "location": "Filipinas"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump diz que encontro com Kim Jong Un ocorrerá em algum momento no próximo ano",
+   "summary": "O presidente dos EUA, Donald Trump, declarou que uma reunião com o líder norte-coreano Kim Jong Un seria agendada para algum momento no próximo ano. Durante um encontro com o presidente sul-coreano Lee Jae Myung, Trump também mencionou planos de se encontrar com Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Coreia do Sul"
+  },
+  "0d98a2bfd224": {
+   "title": "Departamento de Estado dos EUA visa refugiados somalis para deportação",
+   "summary": "O Departamento de Estado dos EUA, por meio do Secretário de Estado Marco Rubio, determinou que milhares de refugiados somalis admitidos sob status humanitário especial podem enfrentar deportação. O departamento afirmou que esses refugiados representam uma ameaça potencial à segurança nacional e acarretam \"consequências graves e adversas para a política externa\".",
+   "whyItMatters": "O Departamento de Estado dos EUA afirma que refugiados somalis representam uma \"ameaça terrorista persistente\" aos EUA.",
+   "location": "Estados Unidos"
   }
  }
 }

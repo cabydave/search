@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-18",
- "overview": "Bugünkü küresel haberler, ABD Kongresi'nin Jeffrey Epstein dosyalarına ilişkin veto kararını geçersiz kılması ve Filipinler Senatosu'nun bir başkan yardımcısını açıklanamayan servetten dolayı suçlu bulması da dahil olmak üzere önemli siyasi gelişmeleri içeriyor. Uluslararası olaylar arasında ayrıca TikTok'a yönelik AB para cezası ve Suriye'de Nepal barış gücü personelini öldüren İsrail saldırısı yer alıyor.",
+ "date": "2026-12-19",
+ "overview": "Bugünkü küresel gelişmeler arasında Kongre'nin başkanlık vetosunu geçersiz kılması gibi Amerika Birleşik Devletleri'ndeki önemli siyasi gelişmeler ile ticaret ve askeri varlıkla ilgili uluslararası gerilimler yer alıyor. Diğer önemli haberler arasında Japonya'daki doğal afetler, çeşitli ülkelerdeki yargı süreçleri ve dünya liderleri arasındaki diplomatik görüşmeler bulunuyor.",
  "events": {
-  "f313dae264ef": {
-   "title": "ABD Kongresi, Jeffrey Epstein Dosyaları Yasa Tasarısı'na İlişkin Trump'ın Veto'sunu Geçersiz Kıldı",
-   "summary": "ABD Temsilciler Meclisi ve Senatosu, mahkûm cinsel suçlu Jeffrey Epstein hakkındaki dosyaların açıklanmasına ve mağdurların haklarının güçlendirilmesine ilişkin yasa tasarısına Başkan Donald Trump'ın vetosunu geçersiz kılmak için oy kullandı. Bu adım, Trump'ın mağdurların mahremiyetini korumak ve yetkililere yönelik hukuki saldırıları önlemek amacıyla yaptığını belirttiği veto sonrasında geldi.",
-   "whyItMatters": "Bu müdahale, Başkan Trump'a iki partili bir kınama anlamına geliyordu ve onun Washington'daki etkisinin azaldığını gösteriyordu.",
+  "f28dbc4897c2": {
+   "title": "ABD Kongresi, Epstein Kayıtları Yasası'na İlişkin Trump'ın Veto'sunu Geçersiz Kıldı",
+   "summary": "Kongre'deki ABD'li milletvekilleri, Perşembe günü Başkan Donald Trump'ın Epstein Dosyaları Şeffaflık Yasası II'ye ilişkin veto kararını geçersiz kıldı. Jeffrey Epstein ile ilgili daha fazla belgenin açıklanmasını öngören yasa tasarısı artık yürürlüğe girdi. Trump yönetimi, yeni yasaya karşı hukuki itiraz değerlendiriyor.",
+   "whyItMatters": "Oylama, bazıları tarafından büyük bir zafer ve Kongre'den gelen sarsıcı bir kınama olarak nitelendirildi.",
    "location": "Amerika Birleşik Devletleri"
   },
-  "e832d6e119cc": {
-   "title": "Filipinler Senatosu, Başkan Yardımcısı Sara Duterte'yi Açıklanamayan Servetten Suçlu Buldu",
-   "summary": "Filipinli senatörler, Başkan Yardımcısı Sara Duterte'yi görevden alma davası sırasında açıklanamayan servet biriktirmekten suçlu buldu. Karar, onu görevinden alacak ve kamu görevlerinden kalıcı olarak men edecek.",
-   "whyItMatters": "Mahkûmiyet, onun 2028'de cumhurbaşkanlığına aday olmasını engelliyor.",
-   "location": "Filipinler"
+  "8bf3cf506b75": {
+   "title": "ABD Sağlık Sigortası CEO'sunu Öldürdüğü İçin Adam 35 Yıldan Fazla Hapis Cezasına Çarptırıldı",
+   "summary": "Luigi Mangione, 2024 yılında UnitedHealthcare CEO'su Brian Thompson'ın öldürülmesi nedeniyle federal hapishanede 35 yıldan fazla hapis cezasına çarptırıldı. Mangione, Ağustos ayında Manhattan'daki bir kaldırımda yöneticiyi takip ettiğini ve ölümcül şekilde vurduğunu itiraf etti. Cezanın açıklanmasıyla iki yıllık hukuki süreç sona erdi.",
+   "whyItMatters": "Cinayet, ABD sağlık sistemi konusunda toplumda derin bir öfkenin olduğunu ortaya çıkardı.",
+   "location": "Amerika Birleşik Devletleri"
   },
-  "c701d78dae3f": {
-   "title": "İngiltere Başbakanı Burnham, Lordlar Kamarası'nın Seçilmiş Bir Senato ile Değiştirilmesini Öneriyor",
-   "summary": "İngiltere Başbakanı Andy Burnham, Perşembe günü Parlamento'nun seçilmeyen üst kanadı Lordlar Kamarası'nın yerine seçilmiş bir Senato getirmeyi öngören 10 yıllık bir plan açıkladı. Önerinin amacı, şu anda atanmış üyelerden oluşan bu kurumun 700 yıllık tarihine son vermek. Burnham, yeni üst kanadın yaklaşık 400 üyesi olacağını belirtti.",
-   "whyItMatters": "Plan, Birleşik Krallık'ın yasama organında derin bir değişimi temsil etmektedir.",
+  "22474a4aa7fa": {
+   "title": "İngiltere Başbakanı Burnham, Lordlar Kamarası'nı Kaldırma Planını Savundu",
+   "summary": "İngiltere Başbakanı Andy Burnham, seçilmeyen Lordlar Kamarası'nın yerine Uluslar ve Bölgeler Senatosu adlı seçilmiş bir meclis getirilmesini önerdi. Burnham, plan nedeniyle Kral Charles ile arasında bir ayrılık oluştuğunu reddederek monarşinin endişelerini dikkate alacağını belirtti. Buckingham Sarayı, önerilerle ilgili bir açıklama yaptı.",
+   "whyItMatters": "Üst yasama meclisinin değiştirilmesi planı, seleflerin dostları ve meslektaşlarının elinde bulunan ömür boyu süren soyluluk unvanlarını sona erdirecektir.",
    "location": "Birleşik Krallık"
   },
-  "f9df835fe3a7": {
-   "title": "Trump'ın Barış Konseyi ve Mısır, Gazze Polis Gücü'nü Eğitmeyi Kabul Etti",
-   "summary": "Donald Trump'ın Barış Konseyi ve Mısır, Gazze'de yeni bir sivil polis gücü eğitmek üzere anlaşma imzaladı. Anlaşma kapsamında Mısır, yaklaşık 3.000 Filistinliyi eğitecek. Bu girişim, bölgede Hamas yönetiminin yerine geçecek güvenlik düzenlemelerine ilişkin planların bir parçasıdır.",
-   "whyItMatters": "Yeni sivil polis gücü, bölgede Hamas yönetiminin yerini alacak güvenlik düzenlemeleri oluşturulmasına doğru atılmış bir adım olarak görülüyor.",
-   "location": "Gazze"
+  "ac923f99ffe1": {
+   "title": "Ukrayna, Rusya'yı Kırım'a bağlayan Kerç demiryolu köprüsüne saldırıyor",
+   "summary": "Ukrayna, Kırım Yarımadası'nı Rusya'ya bağlayan Kerç Köprüsü'ne hava saldırısı düzenledi. Saldırının ardından köprünün üzerindeki demiryolu trafiği geçici olarak durduruldu. Rus yetkililer, yapılan incelemenin yapıda kritik bir hasar tespit etmediğini açıkladı.",
+   "whyItMatters": "Köprü, Rusya'nın işgalinin bir simgesi olarak tanımlanmaktadır.",
+   "location": "Kırım"
   },
-  "d749b15b5097": {
-   "title": "Avustralya Soruşturması, Bondi Silahlı Saldırısında İstihbarat Başarısızlığına Rastlamadı",
-   "summary": "15 kişinin ölümüne yol açan Bondi silahlı saldırılarına ilişkin Avustralya kraliyet komisyonu soruşturması, güvenlik ve kolluk kuvvetleri kurumlarında bir istihbarat başarısızlığı tespit etmedi. Ancak rapor, silahlı saldırganlardan birinin ateşli silah ruhsatı almasına olanak tanıyan kusurlu bir süreç buldu.",
-   "whyItMatters": "Soruşturma, silah ruhsatlandırması, nefret suçu bildirimi ve eğitimde reformlar da dahil olmak üzere antisemitizmle mücadele için kapsamlı önlemler önerdi.",
-   "location": "Avustralya"
+  "51457f71afde": {
+   "title": "Trump, Ticaret Açığı Nedeniyle ABD Askerlerini Güney Kore'den Çekme Tehdidi Yaptı",
+   "summary": "Cuma günü Florida'daki Mar-a-Lago tatil köyünde yapılan bir görüşme sırasında Donald Trump, Güney Kore Cumhurbaşkanı Lee Jae Myung'a ticaret dengesizliği ve ABD askerlerinin Güney Kore'de konuşlandırılmasının maliyeti konusunda baskı yaptı. Trump, anlaşmaya varılamazsa ABD'nin ayrılmak zorunda kalacağını belirtti. Güney Kore, iki liderin istişareleri sürdürme konusunda anlaştığını açıkladı.",
+   "whyItMatters": "Tehdit, ABD'nin Güney Kore'deki askeri varlığının geleceğini ikili ticaret ilişkisine bağlamaktadır.",
+   "location": "Güney Kore"
   },
-  "ae182dc7eb64": {
-   "title": "Zelenskiy, Trump'ı Ukrayna savaşı konusunda Rusya'nın yanında yer almakla suçluyor",
-   "summary": "Ukrayna Devlet Başkanı Volodimir Zelenski, Trump'ın Ukrayna'nın savaşı sona erdirmek istemediğini öne sürmesinin ardından ABD Başkanı Donald Trump'ı Rusya'nın tarafını tutmakla suçladı. Zelenski, Rusya'nın gerçek anlamda gerilimi azaltmaya veya kalıcı bir ateşkes yapmaya hazır olmadığını belirtti. Bu gelişme, liderler arasındaki kamuya açık çatışmanın ardından yaşandı.",
-   "whyItMatters": "Bu değiş tokuş, Ukrayna'daki çatışmanın sona erdirilmesinin olasılığı ve zamanlaması konusundaki farklı görüşleri öne çıkarıyor.",
-   "location": "Ukrayna"
-  },
-  "1fb89027d2d9": {
-   "title": "ABD Ticaret Bakanı Lutnick, Alice Huang için iddianame çıkacağını öngörüyor",
-   "summary": "ABD Ticaret Bakanı Howard Lutnick, Senato'da düzenlenen bir duruşma sırasında Adalet Bakanlığı'nın Çinli iş kadını Alice Huang hakkında \"çok çok yakında\" iddianame düzeceğini açıkladı. Lutnick, Nvidia skandalına değinirken Amerikan çip ihracat kontrollerini savundu.",
-   "whyItMatters": "Duruşma, Lutnick'e departmanının yapay zekâ geliştirmesi için kilit önem taşıyan gelişmiş çiplerin satışını nasıl yönettiğine dair sorular sormayı içeriyordu.",
-   "location": "Amerika Birleşik Devletleri"
-  },
-  "bd47965bbbc2": {
-   "title": "Suriye'de İsrail Saldırısında Dört Nepal Barış Gücü Görevlisi Öldürüldü",
-   "summary": "Bir İsrail topçu saldırısı, Suriye'nin güneyinde Birleşmiş Milletler Ayrılık Gözlem Gücü (UNDOF) bünyesinde görev yapan dört Nepalli vatandaşın hayatını kaybetmesine neden oldu. Olayın ardından Nepalliler, Katmandu'daki İsrail büyükelçiliğinin önünde protesto düzenledi ve BM elçileri hesap verilmesini talep etti.",
-   "whyItMatters": "Etkinlik, Nepal ve BM elçilerinin İsrail'den yanıt ve hesap verebilirlik talep etmesine yol açtı.",
-   "location": "Suriye"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione, UnitedHealthcare CEO'sunu öldürdüğü için cezalandırılacak",
-   "summary": "Luigi Mangione, 2024'te UnitedHealthcare CEO'su Brian Thompson'ı ölümcül şekilde vurduğunu kabul ettikten sonra ceza tayini için Manhattan federal mahkemesinde hazır bulunacak. Federal savcılar, Mangione için müebbet hapis cezası talep etti.",
+  "babe383c9291": {
+   "title": "ABD Askeri, Maduro'nun Devrilmesine Dair Bahislerde İnternet Dolandırıcılığından Mahkûm Edildi",
+   "summary": "ABD'li asker Gannon Ken Van Dyke, Venezuela lideri Nicolas Maduro'nun devrilmesine ilişkin oynanan bahislerle bağlantılı elektronik dolandırıcılıktan suçlu bulundu. Suçlamalar, Polymarket'te toplam 400.000 dolarlık bahisleri kapsıyordu ve Van Dyke diğer dört suçlamadan beraat etti.",
    "whyItMatters": null,
-   "location": "Amerika Birleşik Devletleri"
+   "location": "Venezuela"
   },
-  "df9b76a404fc": {
-   "title": "AB, TikTok'u Bağımlılık Yaratan Tasarım Özellikleri Nedeniyle 1,9 Milyar Euro Para Cezasına Çarptırdı",
-   "summary": "Avrupa Birliği dijital düzenleyicileri, TikTok'a 1,9 milyar euro (2 milyar dolar) tutarında rekor bir para cezası verdi. Cezaya, düzenleyicilerin kullanıcılara zararlı olduğunu belirttiği sonsuz kaydırma ve otomatik oynatma gibi platformun tasarım özellikleri nedeniyle hükmedildi. AB ayrıca platformun tasarımında değişiklik yapılmasını emretti.",
-   "whyItMatters": "Avrupa Komisyonu, TikTok'u bağımlılık yaratan tasarımının kullanıcı refahı üzerindeki zararlı etkisini göz ardı etmekle suçladı.",
-   "location": "Avrupa Birliği"
+  "9f05d0bf6fa4": {
+   "title": "Filipinler Başkan Yardımcısı Sara Duterte, Görevden Alma Oylamasında Mahkûm Edildi",
+   "summary": "Filipinler Başkan Yardımcısı Sara Duterte, Filipinli senatörler tarafından açıklanamayan servet biriktirdiği gerekçesiyle mahkûm edilmesinin ardından görevinden alındı. Mahkûmiyetin ardından görevden alınmayı kabul etti ve destekçilerinden protesto etmemelerini istedi. Duterte ayrıca azil davasının tahrif edildiğini ve gelecek yıl atacağı sonraki adımları belirleyeceğini söyledi.",
+   "whyItMatters": "Başkan Yardımcısı Sara Duterte'nin görevden alınması, ülkenin 2028 başkanlık yarışını altüst etti.",
+   "location": "Filipinler"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump, Kim Jong Un ile görüşmenin gelecek yıl bir ara gerçekleşeceğini söyledi",
+   "summary": "ABD Başkanı Donald Trump, Kuzey Kore lideri Kim Jong Un ile bir görüşmenin gelecek yılın bir döneminde planlanacağını belirtti. Güney Kore Cumhurbaşkanı Lee Jae Myung ile gerçekleştirdiği görüşmede Trump, Kim Jong Un ile görüşme planlarından da söz etti.",
+   "whyItMatters": null,
+   "location": "Güney Kore"
+  },
+  "0d98a2bfd224": {
+   "title": "ABD Dışişleri Bakanlığı Somali mültecilerini sınır dışı etmeyi hedefliyor",
+   "summary": "ABD Dışişleri Bakanlığı, Dışişleri Bakanı Marco Rubio aracılığıyla, özel insani statü kapsamında kabul edilen binlerce Somalili mültecinin sınır dışı edilme riskiyle karşı karşıya olabileceğine hükmetti. Bakanlık, bu mültecilerin ulusal güvenliğe potansiyel bir tehdit oluşturduğunu ve \"ciddi olumsuz dış politika sonuçları\" doğurduğunu belirtti.",
+   "whyItMatters": "ABD Dışişleri Bakanlığı, Somali mültecilerinin ABD için \"süregelen bir terör tehdidi\" oluşturduğunu iddia ediyor.",
+   "location": "Amerika Birleşik Devletleri"
   }
  }
 }

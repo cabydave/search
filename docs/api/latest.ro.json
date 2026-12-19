@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-18",
- "overview": "Știrile globale de astăzi includ evoluții politice semnificative, printre care depășirea de către Congresul SUA a unui veto asupra dosarelor lui Jeffrey Epstein și constatarea de către Senatul Filipinelor a vinovăției unui vicepreședinte pentru avere neexplicată. Evenimentele internaționale includ, de asemenea, o amendă a UE împotriva TikTok și un atac israelian care a ucis forțe de menținere a păcii nepaleze în Siria.",
+ "date": "2026-12-19",
+ "overview": "Evenimentele globale din această zi includ evoluții politice semnificative în Statele Unite, cum ar fi anularea de către Congres a unui veto prezidențial, precum și tensiuni internaționale legate de comerț și prezență militară. Alte știri importante acoperă dezastre naturale în Japonia, proceduri judiciare în diverse țări și discuții diplomatice între liderii mondiali.",
  "events": {
-  "f313dae264ef": {
-   "title": "Congresul SUA anulează veto-ul lui Trump asupra proiectului de lege privind dosarele lui Jeffrey Epstein",
-   "summary": "Camera Reprezentanților și Senatul SUA au votat pentru a anula veto-ul președintelui Donald Trump asupra unei legislații privind eliberarea dosarelor despre infractorul sexual condamnat Jeffrey Epstein și consolidarea drepturilor victimelor. Această acțiune a urmat veto-ului lui Trump, pe care acesta a declarat că avea ca scop protejarea intimității victimelor și prevenirea atacurilor juridice împotriva oficialilor.",
-   "whyItMatters": "Anularea reprezenta o mustrare bipartizană la adresa președintelui Trump și semnala influența sa diminuată în Washington.",
+  "f28dbc4897c2": {
+   "title": "Congresul SUA anulează veto-ul lui Trump asupra proiectului de lege privind înregistrările lui Epstein",
+   "summary": "Legislatorii americani din Congres au anulat joi veto-ul președintelui Donald Trump asupra Legii privind transparența dosarelor Epstein II. Proiectul de lege, care urmărește punerea la dispoziție a unor documente suplimentare referitoare la Jeffrey Epstein, a intrat acum în vigoare. Administrația Trump ia în considerare o contestație juridică împotriva noii legi.",
+   "whyItMatters": "Unele persoane au descris votul drept o victorie majoră și o mustrare uluitoare din partea Congresului.",
    "location": "Statele Unite"
   },
-  "e832d6e119cc": {
-   "title": "Senatul Filipinelor o declară vinovată de avere neexplicată pe vicepreședinta Sara Duterte",
-   "summary": "Senatorii filipinezi au găsit-o pe vicepreședinta Sara Duterte vinovată de acumularea unei averi neexplicate în timpul unui proces de destituire. Verdictul o va înlătura din funcție și va impune o interdicție permanentă de a ocupa funcții publice.",
-   "whyItMatters": "Condamnarea o înlătură din dreptul de a se candida la președinție în 2028.",
-   "location": "Filipine"
+  "8bf3cf506b75": {
+   "title": "Bărbat condamnat la peste 35 de ani pentru uciderea directorului executiv al unei companii americane de asigurări de sănătate",
+   "summary": "Luigi Mangione a fost condamnat la peste 35 de ani de închisoare federală pentru uciderea din 2024 a directorului executiv al UnitedHealthcare, Brian Thompson. Mangione a recunoscut că l-a hărțuit și l-a împușcat mortal pe executiv pe un trotuar din Manhattan în luna august. Sentința a pus capăt unui proces juridic de doi ani.",
+   "whyItMatters": "Uciderea a scos la iveală o furie publică profundă față de sistemul american de asistență medicală.",
+   "location": "Statele Unite"
   },
-  "c701d78dae3f": {
-   "title": "Prim-ministrul Regatului Unit, Burnham, propune înlocuirea Camerei Lorzilor cu un Senat ales",
-   "summary": "Prim-ministrul britanic Andy Burnham a anunțat joi un plan pe 10 ani de a înlocui Camera Lorzilor, camera superioară nealesă a Parlamentului, cu un Senat ales. Propunerea urmărește să pună capăt istoriei de 700 de ani a instituției, care în prezent este alcătuită din membri numiți. Burnham a declarat că noua cameră superioară ar avea aproximativ 400 de membri.",
-   "whyItMatters": "Planul reprezintă o schimbare profundă în organismul legislativ al Regatului Unit.",
+  "22474a4aa7fa": {
+   "title": "Prim-ministrul Regatului Unit, Burnham, își apără planul de abrogare a Camerei Lorzilor",
+   "summary": "Prim-ministrul britanic Andy Burnham a propus înlocuirea nealesei Camere a Lorzilor cu un Senat al Națiunilor și Regiunilor ales. Burnham a negat că ar crea o ruptură cu regele Charles din cauza planului, declarând că va lua în considerare îngrijorările monarhului. Palatul Buckingham a emis o declarație referitoare la propuneri.",
+   "whyItMatters": "Planul de înlocuire a camerei superioare legislative ar pune capăt titlurilor de nobilime pe viață deținute de prietenii și colegii predecesorilor.",
    "location": "Regatul Unit"
   },
-  "f9df835fe3a7": {
-   "title": "Consiliul pentru Pace al lui Trump și Egiptul convin să instruiască forța de poliție din Gaza",
-   "summary": "Consiliul pentru Pace al lui Donald Trump și Egiptul au semnat un acord pentru instruirea unei noi forțe de poliție civilă în Gaza. Acordul prevede ca Egiptul să instruiască aproximativ 3.000 de palestinieni. Această inițiativă face parte din planurile privind măsurile de securitate menite să înlocuiască guvernarea Hamasului în teritoriu.",
-   "whyItMatters": "Noua forță de poliție civilă este privită ca un pas spre stabilirea unor măsuri de securitate menite să înlocuiască guvernarea Hamasului în teritoriu.",
-   "location": "Gaza"
+  "ac923f99ffe1": {
+   "title": "Ucraina atacă podul feroviar din Kerch care leagă Rusia de Crimeea",
+   "summary": "Ucraina a efectuat un atac aerian asupra Podului din Kerch care leagă Peninsula Crimeea de Rusia. În urma atacului, traficul feroviar a fost suspendat temporar pe întreaga lungime a podului. Autoritățile ruse au declarat că o inspecție nu a constatat daune critice la structură.",
+   "whyItMatters": "Podul este descris ca un simbol al ocupației Rusiei.",
+   "location": "Crimeea"
   },
-  "d749b15b5097": {
-   "title": "Investigația australiană constată că nu a existat nicio eșec în activitatea de informații în cazul împușcăturilor din Bondi",
-   "summary": "O anchetă a unei comisii regale australiene privind atacurile din Bondi, în urma cărora au fost ucise 15 persoane, nu a constatat nicio deficiență în activitatea de informații din partea agențiilor de securitate și ale forțelor de aplicare a legii. Totuși, raportul a constatat că un proces defectuos a permis unuia dintre atacatori să obțină o licență de armă de foc.",
-   "whyItMatters": "Investigația a recomandat măsuri ample pentru combaterea antisemitismului, inclusiv reforme privind eliberarea licențelor de armă, raportarea infracțiunilor motivate de ură și educația.",
-   "location": "Australia"
+  "51457f71afde": {
+   "title": "Trump amenință să retragă trupele americane din Coreea de Sud din cauza deficitului comercial",
+   "summary": "În timpul unei întâlniri la stațiunea sa Mar-a-Lago din Florida, vineri, Donald Trump a exercitat presiuni asupra președintelui Coreei de Sud, Lee Jae Myung, în legătură cu dezechilibrul comercial și costul staționării trupelor americane în Coreea de Sud. Trump a declarat că, dacă nu s-ar putea ajunge la un acord, SUA ar trebui să plece. Coreea de Sud a declarat că cei doi lideri au convenit să continue consultările.",
+   "whyItMatters": "Amenințarea leagă viitorul prezenței militare americane în Coreea de Sud de relația comercială bilaterală.",
+   "location": "Coreea de Sud"
   },
-  "ae182dc7eb64": {
-   "title": "Zelenski îl acuză pe Trump că se aliază cu Rusia în privința războiului din Ucraina",
-   "summary": "Președintele Ucrainei, Volodimir Zelenski, l-a acuzat pe președintele SUA, Donald Trump, că a luat partea Rusiei, după ce Trump a sugerat că Ucraina nu dorește să pună capăt războiului. Zelenski a declarat că Rusia nu este pregătită pentru o deescaladare autentică sau pentru un încetarea focului durabilă. Acest lucru a avut loc în urma unei confruntări publice între lideri.",
-   "whyItMatters": "Schimbul evidențiază perspective diferite cu privire la posibilitatea și momentul în care poate fi pus capăt conflictului din Ucraina.",
-   "location": "Ucraina"
+  "bd40e89e2cbe": {
+   "title": "Cutremur de magnitudine 7,2 lovește în largul Hokkaido; a fost emis un avertisment privind un mega-cutremur",
+   "summary": "Vineri, un cutremur puternic în largul coastelor, cu magnitudinea de 7,2, a lovit în apropierea insulei Hokkaido, din nordul Japoniei. În urma cutremurului, Agenția Meteorologică a Japoniei a emis un avertisment privind un „mega-cutremur” pentru Hokkaido și alte șase prefecturi de pe coasta nord-estică a Japoniei. Oficialii au avertizat, de asemenea, că probabilitatea producerii unui cutremur cu magnitudinea 8 în decurs de o săptămână a crescut de la 0,1% la 1%.",
+   "whyItMatters": "Avertismentul a cerut vigilență din cauza posibilității unei noi activități seismice semnificative.",
+   "location": "Japonia"
   },
-  "1fb89027d2d9": {
-   "title": "Secretarul Comerțului al SUA, Lutnick, preconizează o acuzație penală împotriva lui Alice Huang",
-   "summary": "Secretarul Comerțului al SUA, Howard Lutnick, a declarat în timpul unei audieri la Senat că Departamentul de Justiție va formula acuzații împotriva Alice Huang, o femeie de afaceri chineză, „foarte, foarte curând“. Lutnick și-a apărat controalele americane asupra exporturilor de cipuri în contextul scandalului Nvidia.",
-   "whyItMatters": "Audierea a presupus interogarea lui Lutnick cu privire la modul în care departamentul său a gestionat vânzarea de cipuri avansate esențiale pentru dezvoltarea inteligenței artificiale.",
-   "location": "Statele Unite"
-  },
-  "bd47965bbbc2": {
-   "title": "Patru soldați nepalezi ai forțelor de menținere a păcii uciși într-un atac israelian în Siria",
-   "summary": "Un atac cu artilerie israelian a ucis patru cetățeni nepalezi care serveau ca parte a Forțelor ONU de Observare pentru Dizangajare (UNDOF) în sudul Siriei. În urma incidentului, nepalezii au protestat în fața ambasadei Israelului din Kathmandu, iar emisarii ONU au cerut răspundere.",
-   "whyItMatters": "Evenimentul a determinat cereri din partea Nepalului și a emisarilor ONU pentru răspunsuri și răspundere din partea Israelului.",
-   "location": "Siria"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione va fi condamnat pentru uciderea directorului executiv al UnitedHealthcare",
-   "summary": "Luigi Mangione urmează să se prezinte la tribunalul federal din Manhattan pentru pronunțarea sentinței, după ce s-a declarat vinovat pentru împușcarea mortală a directorului executiv al UnitedHealthcare, Brian Thompson, în 2024. Procurorii federali au solicitat o pedeapsă pe viață pentru Mangione.",
+  "babe383c9291": {
+   "title": "Soldat american condamnat pentru fraudă prin mijloace electronice în pariuri pe înlăturarea lui Maduro",
+   "summary": "Un soldat american, Gannon Ken Van Dyke, a fost găsit vinovat de fraudă prin mijloace electronice legată de pariuri plasate pe înlăturarea liderului venezuelean Nicolas Maduro. Acuzațiile au vizat pariuri în valoare totală de 400.000 USD pe Polymarket, iar Van Dyke a fost achitat de alte patru acuzații.",
    "whyItMatters": null,
-   "location": "Statele Unite"
+   "location": "Venezuela"
   },
-  "df9b76a404fc": {
-   "title": "UE aplică TikTok o amendă de 1,9 miliarde de euro pentru caracteristici de design adictive",
-   "summary": "Regulatorii digitali ai Uniunii Europene au aplicat TikTok unei amenzi record de 1,9 miliarde de euro (2 miliarde de dolari). Amenda a fost impusă din cauza caracteristicilor de design ale platformei, cum ar fi derularea infinită și redarea automată, pe care regulatorii au declarat că sunt dăunătoare utilizatorilor. UE a ordonat, de asemenea, modificări ale designului platformei.",
-   "whyItMatters": "Comisia Europeană a acuzat TikTok că a neglijat impactul dăunător al designului său adictiv asupra bunăstării utilizatorilor.",
-   "location": "Uniunea Europeană"
+  "9f05d0bf6fa4": {
+   "title": "Vicepreședinta Filipinelor, Sara Duterte, condamnată în votul de destituire",
+   "summary": "Sara Duterte, vicepreședinta Filipinelor, a fost înlăturată din funcție după ce senatorii filipinezi au găsit-o vinovată de acumularea unei averi neexplicate. În urma condamnării, ea a acceptat înlăturarea și i-a cerut susținătorilor săi să nu protesteze. Duterte a declarat, de asemenea, că procesul ei de impeachment a fost falsificat și că va decide asupra următorilor pași anul viitor.",
+   "whyItMatters": "Impeachment-ul vicepreședintelui Sara Duterte a răsturnat cursa prezidențială din 2028 a țării.",
+   "location": "Filipine"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump spune că întâlnirea cu Kim Jong Un va avea loc undeva anul viitor",
+   "summary": "Președintele SUA, Donald Trump, a declarat că o întâlnire cu liderul Coreei de Nord, Kim Jong Un, ar fi programată undeva în anul viitor. În timpul unei întâlniri cu președintele Coreei de Sud, Lee Jae Myung, Trump a menționat de asemenea planurile de a se întâlni cu Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Coreea de Sud"
+  },
+  "0d98a2bfd224": {
+   "title": "Departamentul de Stat al SUA își țintește refugiații somalezi pentru deportare",
+   "summary": "Departamentul de Stat al SUA, prin secretarul de stat Marco Rubio, a stabilit că mii de refugiați somalezi admiși în temeiul unui statut umanitar special ar putea fi supuși deportării. Departamentul a declarat că acești refugiați reprezintă o amenințare potențială la adresa securității naționale și au „consecințe grave adverse pentru politica externă“.",
+   "whyItMatters": "Departamentul de Stat al SUA susține că refugiații somalezi reprezintă o „amenințare teroristă persistentă” pentru SUA.",
+   "location": "Statele Unite"
   }
  }
 }

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-19",
+ "overview": "Os eventos globais de hoje incluem avanços políticos significativos nos Estados Unidos, como o Congresso derrubando um veto presidencial, e tensões internacionais envolvendo comércio e presença militar. Outras notícias importantes abordam desastres naturais no Japão, processos judiciais em vários países e discussões diplomáticas entre líderes mundiais.",
+ "events": {
+  "f28dbc4897c2": {
+   "title": "Congresso dos EUA derruba veto de Trump a projeto de lei sobre registros de Epstein",
+   "summary": "Na quinta-feira, legisladores dos EUA no Congresso derrubaram o veto do presidente Donald Trump ao Ato de Transparência dos Arquivos Epstein II. O projeto de lei, que busca a divulgação de mais registros relacionados a Jeffrey Epstein, entrou em vigor. A administração Trump está considerando contestar judicialmente a nova lei.",
+   "whyItMatters": "Alguns descreveram o voto como uma grande vitória e uma repreensão surpreendente do Congresso.",
+   "location": "Estados Unidos"
+  },
+  "8bf3cf506b75": {
+   "title": "Homem condenado a mais de 35 anos por matar CEO de Seguro de Saúde dos EUA",
+   "summary": "Luigi Mangione foi condenado a mais de 35 anos de prisão federal pelo assassinato, em 2024, do CEO da UnitedHealthcare, Brian Thompson. Mangione admitiu perseguir e atirar fatalmente no executivo em uma calçada de Manhattan em agosto. A sentença encerrou um processo judicial de dois anos.",
+   "whyItMatters": "O assassinato expôs uma profunda indignação pública em relação ao sistema de saúde dos EUA.",
+   "location": "Estados Unidos"
+  },
+  "22474a4aa7fa": {
+   "title": "Primeira-ministra do Reino Unido, Burnham, defende plano para abolir a Câmara dos Lordes",
+   "summary": "O primeiro-ministro britânico, Andy Burnham, propôs substituir a Câmara dos Lordes, não eleita, por um Senado das Nações e Regiões eleito. Burnham negou ter criado uma divergência com o rei Charles em relação ao plano, afirmando que levaria em consideração as preocupações do monarca. O Palácio de Buckingham divulgou uma declaração sobre as propostas.",
+   "whyItMatters": "O plano de substituir a câmara legislativa superior encerraria os títulos de nobreza vitalícios detidos por amigos e colegas dos antecessores.",
+   "location": "Reino Unido"
+  },
+  "ac923f99ffe1": {
+   "title": "Ucrânia ataca ponte ferroviária de Kerch que liga Rússia à Crimeia",
+   "summary": "A Ucrânia realizou um ataque aéreo à Ponte de Kerch, que liga a Península da Crimeia à Rússia. Após o ataque, o tráfego ferroviário foi temporariamente suspenso sobre a ponte. As autoridades russas declararam que uma inspeção não constatou danos críticos à estrutura.",
+   "whyItMatters": "A ponte é descrita como um símbolo da ocupação russa.",
+   "location": "Crimeia"
+  },
+  "51457f71afde": {
+   "title": "Trump Ameaça Retirar Tropas dos EUA da Coreia do Sul por Déficit Comercial",
+   "summary": "Durante uma reunião em seu resort Mar-a-Lago, na Flórida, na sexta-feira, Donald Trump pressionou o presidente sul-coreano Lee Jae Myung a respeito do desequilíbrio comercial e do custo de estacionar tropas dos EUA na Coreia do Sul. Trump afirmou que, se não fosse possível chegar a um acordo, os EUA teriam de sair. A Coreia do Sul informou que os dois líderes concordaram em continuar as consultas.",
+   "whyItMatters": "A ameaça vincula o futuro da presença militar dos EUA na Coreia do Sul à relação comercial bilateral.",
+   "location": "Coreia do Sul"
+  },
+  "bd40e89e2cbe": {
+   "title": "Terremoto de magnitude 7,2 atinge ao largo de Hokkaido; alerta de megaterremoto emitido",
+   "summary": "Um poderoso terremoto offshore com magnitude 7,2 atingiu perto da ilha de Hokkaido, no norte do Japão, na sexta-feira. Após o tremor, a Agência Meteorológica do Japão emitiu um alerta de \"megaterremoto\" para Hokkaido e outras seis prefeituras na costa nordeste do Japão. Autoridades também alertaram que a probabilidade de um terremoto de magnitude 8 ocorrer dentro de uma semana subiu de 0,1% para 1%.",
+   "whyItMatters": "O alerta instou à vigilância devido ao potencial para novas atividades sísmicas significativas.",
+   "location": "Japão"
+  },
+  "babe383c9291": {
+   "title": "Soldado dos EUA condenado por fraude eletrônica em apostas sobre a derrubada de Maduro",
+   "summary": "Um soldado dos EUA, Gannon Ken Van Dyke, foi considerado culpado de fraude por meio de comunicações eletrônicas relacionada a apostas feitas sobre a deposição do líder venezuelano Nicolás Maduro. As acusações envolviam apostas no valor total de US$ 400.000 no Polymarket, e Van Dyke foi absolvido em outras quatro acusações.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Vice-Presidente das Filipinas, Sara Duterte, condenada em votação de impeachment",
+   "summary": "Sara Duterte, vice-presidente das Filipinas, foi afastada do cargo após senadores filipinos a condenarem por acumular riqueza inexplicável. Após a condenação, ela aceitou o afastamento e pediu aos seus seguidores que não protestassem. Duterte também afirmou que seu julgamento de impeachment foi fraudulento e que decidirá sobre seus próximos passos no próximo ano.",
+   "whyItMatters": "O impeachment da vice-presidente Sara Duterte abalou a disputa presidencial de 2028 do país.",
+   "location": "Filipinas"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump diz que encontro com Kim Jong Un ocorrerá em algum momento no próximo ano",
+   "summary": "O presidente dos EUA, Donald Trump, declarou que uma reunião com o líder norte-coreano Kim Jong Un seria agendada para algum momento no próximo ano. Durante um encontro com o presidente sul-coreano Lee Jae Myung, Trump também mencionou planos de se encontrar com Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Coreia do Sul"
+  },
+  "0d98a2bfd224": {
+   "title": "Departamento de Estado dos EUA visa refugiados somalis para deportação",
+   "summary": "O Departamento de Estado dos EUA, por meio do Secretário de Estado Marco Rubio, determinou que milhares de refugiados somalis admitidos sob status humanitário especial podem enfrentar deportação. O departamento afirmou que esses refugiados representam uma ameaça potencial à segurança nacional e acarretam \"consequências graves e adversas para a política externa\".",
+   "whyItMatters": "O Departamento de Estado dos EUA afirma que refugiados somalis representam uma \"ameaça terrorista persistente\" aos EUA.",
+   "location": "Estados Unidos"
+  }
+ }
+}

@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-18",
- "overview": "Tänään globaaleissa uutisissa korostuvat merkittävät poliittiset kehityskulut, mukaan lukien Yhdysvaltain kongressin ohittaessa veto-oikeuden Jeffrey Epsteinin asiakirjoihin liittyen sekä Filippiinien senaatin todetessa varapresidentin syylliseksi selittämättömään varallisuuteen. Kansainvälisiin tapahtumiin kuuluvat myös EU:n seuraamusmaksu TikTokille ja israelilainen isku, jossa Syyriassa kuoli nepalilaisia rauhanturvaajia.",
+ "date": "2026-12-19",
+ "overview": "Tänään tapahtuvat maailmanlaajuiset tapahtumat sisältävät merkittäviä poliittisia kehityskulkuja Yhdysvalloissa, kuten sen, että kongressi ohittaa presidentin veto-oikeuden, sekä kansainvälisiä jännitteitä, jotka koskevat kauppaa ja sotilaallista läsnäoloa. Muita tärkeitä uutisia ovat luonnonkatastrofit Japanissa, oikeusmenettelyt eri maissa sekä diplomaattiset keskustelut maailman johtajien välillä.",
  "events": {
-  "f313dae264ef": {
-   "title": "Yhdysvaltain kongressi kumoaa Trumpin veto-oikeuden käytön Jeffrey Epsteinin asiakirjoihin liittyvässä lakiesityksessä",
-   "summary": "Yhdysvaltain edustajainhuone ja senaatti äänestivät presidentti Donald Trumpin kiellon kumoamiseksi lainsäädännöstä, joka koskee tuomittua seksuaalrikollista Jeffrey Epsteinia koskevien asiakirjojen julkistamista ja uhrien oikeuksien vahvistamista. Tämä toimenpide seurasi Trumpin kieltöä, jonka hän ilmoitti olevan tarkoitettu suojaamaan uhrien yksityisyyttä ja estämään oikeudellisia hyökkäyksiä virkamiehiä vastaan.",
-   "whyItMatters": "Kumoaminen merkitsi kahden puolueen yhteistä moitintaa presidentti Trumpia kohtaan ja viestitti hänen vähentyneestä vaikutusvallastaan Washingtonissa.",
+  "f28dbc4897c2": {
+   "title": "Yhdysvaltain kongressi kumoaa Trumpin veto-oikeuden käytön Epsteinin asiakirjalaiksiin liittyvässä lakiesityksessä",
+   "summary": "Yhdysvaltain kongressin lainsäätäjät kumosivat torstaina presidentti Donald Trumpin veto-oikeudenkäytön Epstein Files Transparency Act II -laitokselle. Lakiesitys, jonka tavoitteena on saada julki lisää Jeffrey Epsteiniin liittyviä asiakirjoja, on nyt tullut voimaan. Trumpin hallinto harkitsee oikeudellista haastetta uutta lakia vastaan.",
+   "whyItMatters": "Jotkut kuvasivat äänestyksen merkittäväksi voitoksi ja hämmästyttäväksi moitteeksi Kongressilta.",
    "location": "Yhdysvallat"
   },
-  "e832d6e119cc": {
-   "title": "Filippiinien senaatti katsoo varapresidentti Saran Duterteen syylliseksi selittämättömään varallisuuteen",
-   "summary": "Filippiinien senaattorit katsoivat varapresidentti Sara Duterten syylliseksi selittämättömän varallisuuden kertyttämiseen vastaiskuntotuomioistuinkäsittelyssä. Tuomio poistaa hänet virastaan ja asettaa pysyvän kiellon julkisista tehtävistä.",
-   "whyItMatters": "Tuomio estää häntä ehdokkaaksi asettumasta presidentinvaaleissa vuonna 2028.",
+  "8bf3cf506b75": {
+   "title": "Mies tuomittiin yli 35 vuodeksi vankeuteen Yhdysvaltojen terveydenhuollon vakuutusyhtiön toimitusjohtajan tappamisesta",
+   "summary": "Luigi Mangione tuomittiin yli 35 vuoden liittovaltion vankilaan UnitedHealthcaren toimitusjohtajan Brian Thompsonin vuonna 2024 tapaamisesta. Mangione myönsi seuranneensa ja ampuneen johtajan kuolemaan Manhattanin jalkakäytävällä elokuussa. Tuomio päätti kahden vuoden kestäneen oikeusprosessin.",
+   "whyItMatters": "Tappaminen paljasti syvän yleisön vihan Yhdysvaltojen terveydenhuoltojärjestelmää kohtaan.",
+   "location": "Yhdysvallat"
+  },
+  "22474a4aa7fa": {
+   "title": "Yhdistyneen kuningaskunnan pääministeri Burnham puolustaa suunnitelmaa Lordien huoneen poistamisesta",
+   "summary": "Britannian pääministeri Andy Burnham on ehdottanut, että valitsematon Lordienhuone korvattaisiin valituilla Kansojen ja alueiden senaateilla. Burnham kielsi luoneensa erimielisyyttä kuningas Charlesin kanssa suunnitelman vuoksi ja sanoi harkitsevansa monarkin huolenaiheita. Buckinghamin palatsi julkaisi lausuman ehdotuksista.",
+   "whyItMatters": "Ylemmän lainsäädäntöhuoneen korvaamissuunnitelma päättäisi edeltäjien ystävien ja kollegoiden hallitsemat elinikäiset paronitukset.",
+   "location": "Yhdistynyt kuningaskunta"
+  },
+  "ac923f99ffe1": {
+   "title": "Ukraina iskee Kerchin rautatiesiltaan, joka yhdistää Venäjän Krimiin",
+   "summary": "Ukraina toteutti ilmahyökkäyksen Kerchin sillalle, joka yhdistää Krimin niemimaan Venäjään. Hyökkäyksen jälkeen rautatieliikenne keskeytettiin tilapäisesti sillan yli. Venäjän viranomaiset ilmoittivat, että tarkastuksessa ei havaittu rakenteelle kriittisiä vaurioita.",
+   "whyItMatters": "Siltaa kuvataan Venäjän miehityksen symboliksi.",
+   "location": "Krim"
+  },
+  "51457f71afde": {
+   "title": "Trump uhkaa vetää Yhdysvaltain joukot Etelä-Koreasta kauppavajeen vuoksi",
+   "summary": "Perjantaina Floridassa sijaitsevassa Mar-a-Lagon lomakohdeasemassaan pidetyssä tapaamisessa Donald Trump painosti Etelä-Korean presidenttiä Lee Jae Myungiä kauppatase-epätasapainon ja Yhdysvaltain joukkojen sijoittamisen kustannusten osalta Etelä-Koreaan. Trump ilmoitti, että jos sopimukseen ei päästäisi, Yhdysvallat joutuisi poistumaan. Etelä-Korea ilmoitti, että molemmat johtajat sopivat jatkavansa neuvotteluja.",
+   "whyItMatters": "Uhat yhdistävät Yhdysvaltojen sotilaallisen läsnäolon tulevaisuuden Etelä-Koreassa kahdenväliseen kauppasuhteeseen.",
+   "location": "Etelä-Korea"
+  },
+  "bd40e89e2cbe": {
+   "title": "Magnitude 7,2 maanjäristys iskee Hokkaidon ulkopuolella; megamaanjäristysvaroitus julkaistu",
+   "summary": "Voimakas merellinen maanjäristys magnitudilla 7,2 iski perjantaina Japanin pohjoisella Hokkaidon saarella lähellä. Maanjäristyksen jälkeen Japanin meteorologinen virasto antoi \"megamaanjäristys\"-varoituksen Hokkaidolle ja kuudelle muulle prefektuurille Japanin koillisrannikolla. Viranomaiset varoittivat myös, että todennäköisyys sille, että magnitudilla 8 oleva maanjäristys tapahtuisi yhden viikon kuluessa, oli noussut 0,1 %:sta 1 %:iin.",
+   "whyItMatters": "Neuvonta kehotti varovaisuuteen mahdollisen lisäisen merkittävän maanjäristystoiminnan vuoksi.",
+   "location": "Japani"
+  },
+  "babe383c9291": {
+   "title": "Yhdysvaltalainen sotilas tuomittu sähköisestä petoksesta Maduron kaatamiseen liittyvissä vedoissa",
+   "summary": "Yhdysvaltain sotilas Gannon Ken Van Dyke tuomittiin syylliseksi sähköisestä petoksesta, joka liittyi vedonlyöntiin Venezuelan johtajan Nicolás Maduron kaatamisesta. Syytteet koskivat Polymarketissa tehtyjä yhteensä 400 000 dollarin arvoisia vedonlyöntejä, ja Van Dyke vapautettiin neljästä muusta syytteestä.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Filippiinien varapresidentti Sara Duterte tuomittu ampumisesta virasta -äänestyksessä",
+   "summary": "Filippiinien varapresidentti Sara Duterte erotettiin tehtävästään sen jälkeen, kun filippiiniläiset senaattorit tuomitsivat hänet selittämättömän varallisuuden keräämisestä. Tuomion jälkeen hän hyväksyi erottamisensa ja kehotti seuraajiaan olemaan protestoimatta. Duterte ilmoitti myös, että hänen vasta-asettamisensa oikeudenkäyntinsä oli väärennetty, ja että hän päättää seuraavista askeleistaan ensi vuonna.",
+   "whyItMatters": "Varapresidentti Sara Duterten vastaan nostettu luottamusmenetyskanteen on kaatanut maan presidentinvaalikilpailun vuodelle 2028.",
    "location": "Filippiinit"
   },
-  "f9df835fe3a7": {
-   "title": "Trumpin rauhaneuvosto ja Egypti sopivat Gazan poliisivoimien kouluttamisesta",
-   "summary": "Donald Trumpin rauhaneuvosto ja Egypti ovat allekirjoittaneet sopimuksen uuden siviilipoliisivoiman kouluttamisesta Gazassa. Sopimus edellyttää, että Egypti kouluttaa noin 3 000 palestiinalaista. Tämä aloite on osa suunnitelmia turvajärjestelyistä, joilla korvataan Hamasin hallinta alueella.",
-   "whyItMatters": "Uusi siviilipoliisivoima nähdään askeleena kohti turvajärjestelyjen luomista, joilla korvattaisiin Hamasin hallinto alueella.",
-   "location": "Gaza"
-  },
-  "d749b15b5097": {
-   "title": "Australian tutkinta ei havainnut tiedusteluvirhettä Bondin ammuskelussa",
-   "summary": "Australian kuninkaallisen komission tutkinta Bondin ampumisissa, joissa kuoli 15 ihmistä, ei havainnut turvallisuus- ja lainvalvontaviranomaisten virheellistä tiedustelutoimintaa. Raportti totesi kuitenkin, että puutteellinen menettely mahdollisti yhden ampujista hankkia ampuma-aseluvan.",
-   "whyItMatters": "Tutkinta suositti kattavia toimenpiteitä antisemitismin torjumiseksi, mukaan lukien uudistukset aseluvan myöntämiseen, viharrikosten ilmoittamiseen ja koulutukseen.",
-   "location": "Australia"
-  },
-  "ae182dc7eb64": {
-   "title": "Zelensky syyttää Trumpia siitä, että tämä on Venäjän puolella Ukrainan sodassa",
-   "summary": "Ukrainan presidentti Volodymyr Zelensky syytti Yhdysvaltain presidenttiä Donald Trumpia siitä, että tämä on ottanut Venäjän puolen, kun Trump vihjasi, ettei Ukraina halua päättää sodan. Zelensky totesi, että Venäjä ei ole valmis todelliseen eskalaation lieventämiseen tai kestävään aselepoon. Tämä tapahtui johtajien välisen julkisen törmäyksen jälkeen.",
-   "whyItMatters": "Vaihto korostaa erilaisia näkemyksiä Ukrainan konfliktin päättämisen mahdollisuudesta ja ajankohdasta.",
-   "location": "Ukraina"
-  },
-  "1fb89027d2d9": {
-   "title": "Yhdysvaltain kauppaministeri Lutnick ennustaa syytteiden nostamista Alice Huangia vastaan",
-   "summary": "Yhdysvaltain kauppaministeri Howard Lutnick ilmoitti senaatin kuulemisessa, että oikeusministeriö nostaa syytteet kiinalaisen liikemiehen Alice Huangin kimppuun \"erittäin erittäin pian\". Lutnick puolusti amerikkalaisia piirien vientivalvontoja puhuessaan Nvidian skandaalista.",
-   "whyItMatters": "Kuulemisessa kysyttiin Lutnickilta, miten hänen osastonsa hoiti edistyneiden piirien myynnin, joka on keskeistä tekoälyn kehittämisessä.",
-   "location": "Yhdysvallat"
-  },
-  "bd47965bbbc2": {
-   "title": "Neljä nepalilaista rauhanturvaajaa kuoli Israelin iskussa Syyriassa",
-   "summary": "Israelilainen tykistöisku tappoi neljä nepalilaista kansalaista, jotka palvelivat YK:n erottautumisen tarkkailujoukoissa (UNDOF) Syyrian eteläosassa. Tapahtuman jälkeen nepalilaiset protestoivat Israelin suurlähetystön ulkopuolella Kathmandussa, ja YK:n erikoislähettiläät ovat vaatineet vastuunottoa.",
-   "whyItMatters": "Tapahtuma sai Nepalin ja YK:n lähettiläät vaatimaan vastauksia ja vastuullisuutta Israililta.",
-   "location": "Syyria"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione tuomitaan UnitedHealthcaren toimitusjohtajan tappamisesta",
-   "summary": "Luigi Mangione on määrä saapua Manhattanin liittovaltion oikeuteen tuomion antamista varten sen jälkeen, kun hän on myöntänyt syyllisyytensä siihen, että hän ampui tappavasti UnitedHealthcaren toimitusjohtajan Brian Thompsonin vuonna 2024. Liittovaltion syyttäjät ovat vaatineet elinkautista vankeutta Mangioneille.",
+  "d6a36407c7c0": {
+   "title": "Trumpin mukaan tapaaminen Kim Jong Unin kanssa toteutuu jossakin ajankohtana ensi vuonna",
+   "summary": "Yhdysvaltojen presidentti Donald Trump ilmoitti, että tapaaminen Pohjois-Korean johtaja Kim Jong Unin kanssa ajoitettaisiin jossakin kuluvan vuoden aikana. Etelä-Korean presidentin Lee Jae Myungin kanssa pidetyssä tapaamisessa Trump mainitsi myös suunnitelmat tapaamiseksi Kim Jong Unin kanssa.",
    "whyItMatters": null,
-   "location": "Yhdysvallat"
+   "location": "Etelä-Korea"
   },
-  "df9b76a404fc": {
-   "title": "EU määräsi TikTokuille 1,9 miljardin euron sakon riippuvuutta lisäävistä suunnitteluelementeistä",
-   "summary": "Euroopan unionin digitaalisen alan sääntelyviranomaiset määräsivät TikTokille ennätyksellisen 1,9 miljardin euron (2 miljardia dollaria) suuruisen sakon. Sakko määrättiin alustan suunnittelun piirteiden vuoksi, kuten loputtoman vierityksen ja automaattisen toiston, jotka sääntelyviranomaiset katsoivat olevan haitallisia käyttäjille. EU myös määräsi muutoksia alustan suunnitteluun.",
-   "whyItMatters": "Euroopan komissio syytti TikTokia siitä, että se oli laiminlyönyt sen riippuvuutta aiheuttavan suunnittelun haitalliset vaikutukset käyttäjien hyvinvointiin.",
-   "location": "Euroopan unioni"
+  "0d98a2bfd224": {
+   "title": "Yhdysvaltain ulkoministeriö kohdistaa somalialaispakolaiset maasta poistamiseen",
+   "summary": "Yhdysvaltain ulkoministeriö päätti ulkoministeri Marco Rubion kautta, että tuhannet erityisen humanitaarisen aseman nojalla hyväksytyt somalialaispakolaiset voivat joutua maasta karkotetuiksi. Ministeriö ilmoitti, että nämä pakolaiset muodostavat mahdollisen uhan kansalliseen turvallisuuteen ja aiheuttavat \"vakavia haitallisia ulkopolitiikan seurauksia\".",
+   "whyItMatters": "Yhdysvaltojen ulkoministeriö väittää, että somalialaiset pakolaiset muodostavat Yhdysvalloille \"pysyvän terrorismin uhkan\".",
+   "location": "Yhdysvallat"
   }
  }
 }

@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-18",
- "overview": "Die heutigen globalen Nachrichten berichten über bedeutende politische Entwicklungen, darunter dass der US-Kongress ein Veto gegen die Jeffrey-Epstein-Unterlagen außer Kraft setzt und dass der philippinische Senat einen Vizepräsidenten wegen unerklärlichen Reichtums für schuldig befindet. Zu den internationalen Ereignissen zählen außerdem eine Geldstrafe der EU gegen TikTok sowie ein israelischer Angriff, bei dem nepalesische Friedenstruppen in Syrien getötet wurden.",
+ "date": "2026-12-19",
+ "overview": "Zu den globalen Ereignissen an diesem Tag gehören bedeutende politische Entwicklungen in den Vereinigten Staaten, etwa wenn der Kongress ein Präsidentenveto überstimmt, sowie internationale Spannungen im Zusammenhang mit Handel und militärischer Präsenz. Weitere wichtige Nachrichten beziehen sich auf Naturkatastrophen in Japan, Gerichtsverfahren in verschiedenen Ländern und diplomatische Gespräche zwischen Weltführern.",
  "events": {
-  "f313dae264ef": {
-   "title": "US-Kongress setzt Trumps Veto gegen den Gesetzentwurf zu den Jeffrey-Epstein-Unterlagen außer Kraft",
-   "summary": "Das Repräsentantenhaus und der Senat der USA stimmten dafür, das Veto von Präsident Donald Trump gegen ein Gesetz zur Freigabe von Unterlagen über den verurteilten Sexualstraftäter Jeffrey Epstein sowie zur Stärkung der Rechte von Opfern zu überstimmen. Diese Maßnahme erfolgte nach Trumps Veto, das er damit begründete, die Privatsphäre der Opfer schützen und rechtliche Angriffe auf Amtsträger verhindern zu wollen.",
-   "whyItMatters": "Der Override stellte eine parteiübergreifende Rüge gegen Präsident Trump dar und signalisierte seinen geschwächten Einfluss in Washington.",
+  "f28dbc4897c2": {
+   "title": "US-Kongress setzt Trumps Veto gegen den Epstein-Unterlagen-Gesetzentwurf außer Kraft",
+   "summary": "US-Gesetzgeber im Kongress setzten am Donnerstag das Veto von Präsident Donald Trump gegen den Epstein-Files-Transparenzgesetz II durch. Der Gesetzentwurf, der die Freigabe weiterer Unterlagen im Zusammenhang mit Jeffrey Epstein anstrebt, ist nun in Kraft getreten. Die Trump-Regierung erwägt eine rechtliche Anfechtung des neuen Gesetzes.",
+   "whyItMatters": "Einige bezeichneten die Abstimmung als großen Sieg und eine verblüffende Rüge seitens des Kongresses.",
    "location": "Vereinigte Staaten"
   },
-  "e832d6e119cc": {
-   "title": "Philippinischer Senat spricht Vizepräsidentin Sara Duterte der unerklärlichen Vermögensanhäufung schuldig",
-   "summary": "Philippinische Senatoren haben Vizepräsidentin Sara Duterte in einem Amtsenthebungsverfahren für schuldig befunden, unerklärliches Vermögen angehäuft zu haben. Das Urteil wird sie aus ihrem Amt entfernen und eine dauerhafte Sperrung von öffentlichen Ämtern verhängen.",
-   "whyItMatters": "Die Verurteilung schließt sie davon aus, 2028 für das Präsidentenamt zu kandidieren.",
+  "8bf3cf506b75": {
+   "title": "Mann zu über 35 Jahren Haft wegen Tötung des CEO einer US-Gesundheitsversicherung verurteilt",
+   "summary": "Luigi Mangione wurde zu mehr als 35 Jahren Bundesgefängnis verurteilt wegen der Tötung des UnitedHealthcare-CEO Brian Thompson im Jahr 2024. Mangione gab zu, den Manager im August auf einem Bürgersteig in Manhattan gestalkt und tödlich erschossen zu haben. Die Verurteilung beendete ein zweijähriges Gerichtsverfahren.",
+   "whyItMatters": "Die Tötung legte einen tiefen öffentlichen Zorn auf das US-Gesundheitssystem offen.",
+   "location": "Vereinigte Staaten"
+  },
+  "22474a4aa7fa": {
+   "title": "Britische Premierministerin Burnham verteidigt Plan zur Abschaffung des House of Lords",
+   "summary": "Der britische Premierminister Andy Burnham hat vorgeschlagen, das nicht gewählte House of Lords durch einen gewählten Senat der Nationen und Regionen zu ersetzen. Burnham bestritt, wegen des Plans eine Spannung mit König Charles geschaffen zu haben, und erklärte, er werde die Bedenken des Monarchen berücksichtigen. Der Buckingham Palace gab eine Stellungnahme zu den Vorschlägen ab.",
+   "whyItMatters": "Der Plan, die obere Legislative zu ersetzen, würde die lebenslangen Adelstitel beenden, die von Freunden und Kollegen der Vorgänger gehalten werden.",
+   "location": "Vereinigtes Königreich"
+  },
+  "ac923f99ffe1": {
+   "title": "Ukraine greift die Eisenbahnbrücke von Kertsch an, die Russland mit der Krim verbindet",
+   "summary": "Die Ukraine führte einen Luftangriff auf die Kertsch-Brücke durch, die die Halbinsel Krim mit Russland verbindet. Nach dem Angriff wurde der Schienenverkehr über die Brücke vorübergehend eingestellt. Die russischen Behörden erklärten, eine Inspektion habe keine kritischen Schäden an der Konstruktion festgestellt.",
+   "whyItMatters": "Die Brücke wird als Symbol der russischen Besatzung beschrieben.",
+   "location": "Krim"
+  },
+  "51457f71afde": {
+   "title": "Trump droht mit dem Abzug der US-Truppen aus Südkorea wegen Handelsdefizit",
+   "summary": "Während eines Treffens in seinem Resort Mar-a-Lago in Florida am Freitag übte Donald Trump Druck auf den südkoreanischen Präsidenten Lee Jae Myung hinsichtlich des Handelsungleichgewichts und der Kosten für die Stationierung US-amerikanischer Truppen in Südkorea aus. Trump erklärte, dass die USA abziehen müssten, falls keine Einigung erzielt werden könne. Südkorea teilte mit, die beiden Staatschefs hätten vereinbart, die Konsultationen fortzusetzen.",
+   "whyItMatters": "Die Drohung verknüpft die Zukunft der US-Militärpräsenz in Südkorea mit der bilateralen Handelsbeziehung.",
+   "location": "Südkorea"
+  },
+  "bd40e89e2cbe": {
+   "title": "Erdbeben der Stärke 7,2 vor Hokkaido – Warnung vor Megabeben herausgegeben",
+   "summary": "Am Freitag ereignete sich in der Nähe der nördlichen japanischen Insel Hokkaido ein starkes Erdbeben vor der Küste mit einer Magnitude von 7,2. Nach dem Beben gab die Japanische Wetteragentur eine Warnung vor einem „Megabeben“ für Hokkaido und sechs weitere Präfekturen an der nordöstlichen Küste Japans heraus. Behörden warnten zudem, dass die Wahrscheinlichkeit eines Erdbebens der Stärke 8 innerhalb einer Woche von 0,1 % auf 1 % gestiegen sei.",
+   "whyItMatters": "Der Rat drängte auf Wachsamkeit aufgrund der Möglichkeit weiterer erheblicher seismischer Aktivität.",
+   "location": "Japan"
+  },
+  "babe383c9291": {
+   "title": "US-Soldat wegen Betrugs bei Wetten auf Maduros Sturz verurteilt",
+   "summary": "Ein US-Soldat, Gannon Ken Van Dyke, wurde wegen Betrugs per Telekommunikation für schuldig befunden, der mit Wetten auf die Absetzung des venezolanischen Staatschefs Nicolás Maduro zusammenhing. Die Anklage betraf Wetten in Gesamthöhe von 400.000 US-Dollar auf Polymarket; Van Dyke wurde in vier weiteren Anklagepunkten freigesprochen.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Philippinische Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren verurteilt",
+   "summary": "Sara Duterte, die Vizepräsidentin der Philippinen, wurde aus ihrem Amt entfernt, nachdem philippinische Senatoren sie wegen des Anhäufens unerklärlichen Vermögens für schuldig befunden hatten. Nach der Verurteilung akzeptierte sie ihre Absetzung und bat ihre Anhänger, nicht zu protestieren. Duterte erklärte zudem, ihr Amtsenthebungsverfahren sei manipuliert gewesen, und dass sie im nächsten Jahr über ihre nächsten Schritte entscheiden werde.",
+   "whyItMatters": "Die Amtsenthebung der Vizepräsidentin Sara Duterte hat den Präsidentschaftswahlkampf des Landes für 2028 auf den Kopf gestellt.",
    "location": "Philippinen"
   },
-  "f9df835fe3a7": {
-   "title": "Trumps Friedensrat und Ägypten einigen sich auf die Ausbildung der Polizeikräfte in Gaza",
-   "summary": "Der Friedensrat von Donald Trump und Ägypten haben eine Vereinbarung unterzeichnet, um in Gaza eine neue zivile Polizeitruppe auszubilden. Der Deal sieht vor, dass Ägypten etwa 3.000 Palästinenser ausbildet. Diese Initiative ist Teil von Plänen für Sicherheitsarrangements, die die Herrschaft der Hamas im Gebiet ersetzen sollen.",
-   "whyItMatters": "Die neue zivile Polizeitruppe wird als Schritt zur Etablierung von Sicherheitsmaßnahmen angesehen, die die Herrschaft der Hamas auf dem Gebiet ersetzen sollen.",
-   "location": "Gaza"
-  },
-  "d749b15b5097": {
-   "title": "Australisches Untersuchungsgremium stellt kein Versagen beim Geheimdienst bei der Schießerei in Bondi fest",
-   "summary": "Eine australische königliche Untersuchungskommission zu den Schießereien in Bondi, bei denen 15 Menschen getötet wurden, stellte keine Versäumnisse der Sicherheits- und Strafverfolgungsbehörden fest. Der Bericht ergab jedoch, dass ein fehlerhafter Prozess es einem der Schützen ermöglichte, eine Waffenerlaubnis zu erhalten.",
-   "whyItMatters": "Die Untersuchung empfahl umfassende Maßnahmen zur Bekämpfung des Antisemitismus, darunter Reformen bei der Waffenerlaubnisvergabe, der Meldung von Hassverbrechen und der Bildung.",
-   "location": "Australien"
-  },
-  "ae182dc7eb64": {
-   "title": "Selenskyj wirft Trump vor, sich im Ukraine-Krieg auf die Seite Russlands zu stellen",
-   "summary": "Der ukrainische Präsident Wolodymyr Selenskyj beschuldigte den US-Präsidenten Donald Trump, sich auf die Seite Russlands zu stellen, nachdem Trump angedeutet hatte, die Ukraine wolle den Krieg nicht beenden. Selenskyj erklärte, Russland sei nicht bereit für eine echte Entspannung oder einen dauerhaften Waffenstillstand. Dies geschah nach einem öffentlichen Streit zwischen den Staatschefs.",
-   "whyItMatters": "Der Austausch unterstreicht unterschiedliche Auffassungen zur Möglichkeit und zum Zeitpunkt des Beendens des Konflikts in der Ukraine.",
-   "location": "Ukraine"
-  },
-  "1fb89027d2d9": {
-   "title": "US-Handelsminister Lutnick prognostiziert Anklage gegen Alice Huang",
-   "summary": "Der US-Handelsminister Howard Lutnick erklärte während einer Anhörung im Senat, das Justizministerium werde die chinesische Geschäftsfrau Alice Huang „sehr, sehr bald“ anklagen. Lutnick verteidigte die amerikanischen Chipexportkontrollen, als er sich mit dem Nvidia-Skandal befasste.",
-   "whyItMatters": "Bei der Anhörung wurde Lutnick befragt, wie seine Abteilung den Verkauf fortschrittlicher Chips verwaltet hat, die für die Entwicklung von KI entscheidend sind.",
-   "location": "Vereinigte Staaten"
-  },
-  "bd47965bbbc2": {
-   "title": "Vier nepalesische Friedenstruppen getötet bei israelischem Angriff in Syrien",
-   "summary": "Ein israelischer Artillerieangriff tötete vier nepalesische Staatsangehörige, die im Rahmen der UN-Beobachtertruppe für die Trennung der Streitkräfte (UNDOF) im Süden Syriens dienten. Nach dem Vorfall protestierten Nepalesen vor der israelischen Botschaft in Kathmandu, und UN-Gesandte haben Rechenschaft gefordert.",
-   "whyItMatters": "Das Ereignis führte dazu, dass Nepal und UN-Gesandte von Israel Antworten sowie Rechenschaft verlangten.",
-   "location": "Syrien"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione soll wegen des Mordes an dem CEO von UnitedHealthcare verurteilt werden",
-   "summary": "Luigi Mangione soll nach seiner Schuldbekenntnis, im Jahr 2024 den CEO von UnitedHealthcare, Brian Thompson, tödlich erschossen zu haben, vor dem Bundesgericht in Manhattan zur Strafzumessung erscheinen. Die Bundesstaatsanwaltschaft hat eine lebenslange Haftstrafe für Mangione beantragt.",
+  "d6a36407c7c0": {
+   "title": "Trump sagt, ein Treffen mit Kim Jong Un werde irgendwann nächstes Jahr stattfinden",
+   "summary": "Der US-Präsident Donald Trump erklärte, ein Treffen mit dem nordkoreanischen Führer Kim Jong Un werde irgendwann im nächsten Jahr angesetzt. Bei einem Treffen mit dem südkoreanischen Präsidenten Lee Jae Myung erwähnte Trump zudem Pläne für ein Treffen mit Kim Jong Un.",
    "whyItMatters": null,
-   "location": "Vereinigte Staaten"
+   "location": "Südkorea"
   },
-  "df9b76a404fc": {
-   "title": "EU verhängt gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro wegen suchterzeugender Gestaltungselemente",
-   "summary": "Die digitalen Aufsichtsbehörden der Europäischen Union haben gegen TikTok eine Rekordstrafe in Höhe von 1,9 Milliarden Euro (2 Milliarden US-Dollar) verhängt. Die Strafe wurde wegen der Gestaltungselemente der Plattform verhängt, wie endlosem Scrollen und automatischem Abspielen, die laut den Aufsichtsbehörden schädlich für Nutzer seien. Die EU ordnete zudem Änderungen an der Gestaltung der Plattform an.",
-   "whyItMatters": "Die Europäische Kommission beschuldigte TikTok, die schädlichen Auswirkungen seines süchtig machenden Designs auf das Wohlbefinden der Nutzer zu vernachlässigen.",
-   "location": "Europäische Union"
+  "0d98a2bfd224": {
+   "title": "US-Außenministerium nimmt somalische Flüchtlinge ins Visier für Abschiebung",
+   "summary": "Das US-Außenministerium hat unter dem Außenminister Marco Rubio festgestellt, dass Tausende somalische Flüchtlinge, die unter besonderem humanitärem Status aufgenommen wurden, einer Abschiebung ausgesetzt sein könnten. Das Ministerium erklärte, diese Flüchtlinge stellten eine potenzielle Bedrohung für die nationale Sicherheit dar und hätten „ernste negative außenpolitische Folgen“.",
+   "whyItMatters": "Das US-Außenministerium behauptet, somalische Flüchtlinge stellten eine „anhaltende terroristische Bedrohung“ für die USA dar.",
+   "location": "Vereinigte Staaten"
   }
  }
 }

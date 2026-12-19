@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-18",
- "overview": "Dagens globale nyhende omfattar viktige politiske utviklingstrekk, mellom anna at USAs Kongress har overstyrt eit veto mot Jeffrey Epsteins dokumenter, og at Senatet på Filippinene har funne ein visepresident skyldig i uforklart formue. Internasjonale hendingar omfattar òg ei EU-bøte mot TikTok og ein israelsk angrep som drepte nepalesiske fredsbevarande styrker i Syria.",
+ "date": "2026-12-19",
+ "overview": "Verdenshendingar i dag omfattar viktige politiske utviklingstrekk i USA, som at Kongressen går forbi ein presidentveto, og internasjonale spenningar knytte til handel og militær tilstedeværelse. Andre viktige nyheitsstoff omfattar naturkatastrofar i Japan, rettsprosessar i ulike land og diplomatiske drøftingar mellom verdensledere.",
  "events": {
-  "f313dae264ef": {
-   "title": "USAs Kongress overskrider Trumps veto mot lovforslaget om Jeffrey Epsteins dokumenter",
-   "summary": "Representantanettet og Senatet i USA røysta for å overkjøre president Donald Trumps veto mot lovgjeving som gjeld frigiving av dokument om den dømde seksualforbrytaren Jeffrey Epstein og styrking av ofrenes rettar. Denne handlinga kom etter Trumps veto, som han sa var meint å verne offrenes personvern og hindre juridiske angrep på tjenestemenn.",
-   "whyItMatters": "Overridinga representerte ei topartisk irettesettelse av president Trump og signaliserte den svekka innverknaden hans i Washington.",
+  "f28dbc4897c2": {
+   "title": "Den amerikanske kongressen overstyrrer Trumps veto mot lovforslaget om Epstein-opptak",
+   "summary": "USAs lovgjevarar i Kongressen avviste torsdag president Donald Trumps veto mot Epstein Files Transparency Act II. Lovforslaget, som går ut på å gjere meir dokumentasjon knytt til Jeffrey Epstein offentleg tilgjengeleg, er no trådt i kraft. Trump-administrasjonen vurderer å bringe den nye lova inn for domstolane.",
+   "whyItMatters": "Avstemninga vart av nokre omtala som ein stor seier og ei sjokkerande irettesettelse frå Kongressen.",
    "location": "USA"
   },
-  "e832d6e119cc": {
-   "title": "Filippinsk senat finner visepresident Sara Duterte skyldig i uforklart formue",
-   "summary": "Filippinske senatorar fann visepresident Sara Duterte skyldig i å ha samla opp uforklart formue under ein avsetjingsprosess. Dommen vil fjerne henne frå embetet og pålegge ei varig forbod mot offentlige verv.",
-   "whyItMatters": "Domfellinga utelukkar henne frå å kandidere til presidentvalget i 2028.",
-   "location": "Filippinane"
-  },
-  "f9df835fe3a7": {
-   "title": "Trumps Fredsråd og Egypta blir enige om å trene Gazapolitistyrken",
-   "summary": "Fredsstyret til Donald Trump og Egypt har signert ein avtale om å utdanne ei ny sivil politistyrke i Gaza. Avtalen går ut på at Egypt utdanner om lag 3 000 palestinarar. Denne initiativet er ein del av planar for sikkerhetsordningar som skal erstatte Hamas-styret i territoriet.",
-   "whyItMatters": "Den nye sivile politistyrken blir sett på som eit steg mot å etablere tryggleikstiltak for å erstatte Hamas styre i territoriet.",
-   "location": "Gaza"
-  },
-  "d749b15b5097": {
-   "title": "Australsk gransking finn ingen etterretningsfeil i skuddslinga i Bondi",
-   "summary": "Ein australsk kongeleg kommisjonsgransking av skotepågangane i Bondi, der 15 personar vart drepte, fann ikkje nokon etterretningsfeil frå tryggleiksa og rettshandhevingsorgana. Rapporten fann likevel at ein mangelfull prosess gjorde det mogleg for ein av skyttarane å få løyve til skytevåpen.",
-   "whyItMatters": "Undersøkinga tilrådde omfattande tiltak for å bekjempe antisemittisme, inkludert reformer av våpenlisensiering, rapportering av hatkriminalitet og utdanning.",
-   "location": "Australia"
-  },
-  "ae182dc7eb64": {
-   "title": "Zelensky beskylder Trump for å stå på Russlands side i Ukraina-krigen",
-   "summary": "Den ukrainske presidenten Volodymyr Zelensky beskyldde den amerikanske presidenten Donald Trump for å ta Russlands side etter at Trump antyda at Ukraina ikkje ville avslutte krigen. Zelensky sa at Russland ikkje er klart for verkeleg deeskalering eller ein varig våpenhvile. Dette skjedde etter eit offentleg oppgjer mellom leiarane.",
-   "whyItMatters": "Utvekslinga framhevar ulike syn på moglegheita og tidspunktet for å avslutte konflikten i Ukraina.",
-   "location": "Ukraina"
-  },
-  "1fb89027d2d9": {
-   "title": "USAs handelsminister Lutnick spår åtale mot Alice Huang",
-   "summary": "USAs handelsminister Howard Lutnick sa under ei høyring i Senatet at Justisdepartementet vil reise sak mot Alice Huang, ein kinesisk forretningskvinne, «svært svært snart». Lutnick forsvarte amerikanske eksportkontrollar for chipar medan han tok til orde om Nvidia-skandalen.",
-   "whyItMatters": "Høyringa innebar at Lutnick vart spurt om korleis departementet hans handterte salget av avanserte chipar som er avgjerande for utviklinga av KI.",
+  "8bf3cf506b75": {
+   "title": "Mann dømd til over 35 år for å ha drept sjefen for USAs helseforsikring",
+   "summary": "Luigi Mangione vart dømd til meir enn 35 år i føderal fengsel for drapet på UnitedHealthcare-sjefen Brian Thompson i 2024. Mangione innrømde å ha stalka og dødelig skote toppsjefen på ein fortau i Manhattan i august. Domfellinga avslutta ein toårig rettsprosess.",
+   "whyItMatters": "Drapet avdekte djup offentleg sinne over det amerikanske helsevesenet.",
    "location": "USA"
   },
-  "bd47965bbbc2": {
-   "title": "Fire nepalesiske fredsbevararar drepte i israelsk angrep i Syria",
-   "summary": "Ein israelsk artilleriåtak drepte fire nepalesiske statsborgarar som tenesta i Dei sameinte nasjonane sine observatørstyrkar for avskjerming (UNDOF) i sør-Syria. Etter hendinga protesterte nepalesarar utanfor den israelske ambassaden i Kathmandu, og sendemenn frå FN har krevd ansvarlighet.",
-   "whyItMatters": "Hendinga førte til krav frå Nepal og sendemenn fra FN om svar og ansvarlighet frå Israel.",
-   "location": "Syria"
+  "22474a4aa7fa": {
+   "title": "Den britiske statsministeren Burnham forsvarer planen om å avskaffe Lordhuset",
+   "summary": "Den britiske statsministeren Andy Burnham har foreslått å erstatte det ikkje-valde Lordhuset med ein vald Senat for nasjonar og regionar. Burnham avviste at han skapte ei splittelse med kong Charles om planen, og sa at han ville vurdere monarkens bekymringar. Buckingham Palace gav ut ei fråsegn om føreslaga.",
+   "whyItMatters": "Planen om å erstatte den øvre lovgivende kamma ville avslutte livslange adelsstillinger som tilhøyrer venner og kolleger til forgjengarane.",
+   "location": "Storbritannia"
   },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione skal dømmast for å ha drepe sjefen for UnitedHealthcare",
-   "summary": "Luigi Mangione er planlagd til å møte i den føderale domstolen i Manhattan for straffutmåling etter at han har erkjent seg skyldig i å ha skutt UnitedHealthcare-sjefen Brian Thompson til døde i 2024. De føderale påtalemaktene har bedt om livsvarig fengsel for Mangione.",
+  "ac923f99ffe1": {
+   "title": "Ukraina slår til mot jernbanebrua over Kertsj som knyter Russland til Krim",
+   "summary": "Ukraina gjennomførte ein luftangrep på Kerch-brua som knyter Krimhalvøya til Russland. Etter angrepet vart jernbanetrafikken midlertidig stanset over brua. Dei russiske myndigheitene oppgav at ei inspeksjon ikkje fann kritisk skade på konstruksjonen.",
+   "whyItMatters": "Broen blir skildra som eit symbol på Russlands okkupasjon.",
+   "location": "Krim"
+  },
+  "51457f71afde": {
+   "title": "Trump truar med å trekke tilbake amerikanske troppar frå Sør-Korea på grunn av handelsunderskot",
+   "summary": "Under eit møte på feriestedet sitt Mar-a-Lago i Florida på fredag pressa Donald Trump den sørkoreanske presidenten Lee Jae Myung knytt til handelsubalansen og kostnaden ved å ha amerikanske tropper stasjonerte i Sør-Korea. Trump sa at dersom ein ikkje kunne nå eit avtale, måtte USA trekke seg. Sør-Korea sa at dei to leiarane var samde om å halde fram med konsultasjonar.",
+   "whyItMatters": "Trusselen knyter framtida for den amerikanske militære tilstedeværelsen i Sør-Korea til det bilaterale handelsforholdet.",
+   "location": "Sør-Korea"
+  },
+  "bd40e89e2cbe": {
+   "title": "Jordskjelv på styrke 7,2 treffer utenfor Hokkaido; varsel om megajordskjelv er gitt",
+   "summary": "Ein kraftig havjordskjelv med magnitud 7,2 ramma nær Japans nordlege øy Hokkaido på fredag. Etter jordskjelvet gav Det japanske meteorologiske byrået ei «mega-jordskjelv»-varsel for Hokkaido og seks andre prefekturar langs Japans nordaustlege kyst. Tilsynsmenn advarte også om at sannsynet for eit jordskjelv med magnitud 8 innan éi veke hadde auka frå 0,1 % til 1 %.",
+   "whyItMatters": "Rådet oppmoda til årvakenheit på grunn av moglegheita for ytterlegare betydeleg seismisk aktivitet.",
+   "location": "Japan"
+  },
+  "babe383c9291": {
+   "title": "US-soldat dømd for elektronisk svindel i spill om fjerninga av Maduro",
+   "summary": "Ein amerikansk soldat, Gannon Ken Van Dyke, vart funnen skyldig i elektronisk svindel knytt til tips som vart lagt på avsetjinga av den venezuelanske lederen Nicolás Maduro. Anklagene gjaldt tips til samanlagt 400 000 dollar på Polymarket, og Van Dyke vart frikjend for fire andre anklager.",
    "whyItMatters": null,
-   "location": "USA"
+   "location": "Venezuela"
   },
-  "df9b76a404fc": {
-   "title": "EU ileggar TikTok 1,9 milliardar euro i bøter for avhengigjande designfunksjonar",
-   "summary": "Digitale tilsynsmyndigheiter i Den europeiske unionen påla TikTok ei rekordbot på 1,9 milliardar euro (2 milliardar dollar). Bota vart pålagd på grunn av plattformens designfunksjonar, som uendeleg rulling og automatisk avspeling, som tilsynsmyndigheitene hevda var skadelege for brukarane. EU ba òg om endringar i plattformens design.",
-   "whyItMatters": "Den europeiske kommisjonen beskyldte TikTok for å ha forsømt den skadelege verknaden av det avhengighetsskapande designet sitt på brukarvelferda.",
-   "location": "Den europeiske unionen"
+  "9f05d0bf6fa4": {
+   "title": "Filippinsk visepresident Sara Duterte dømd i avsetjelsesavstemninga",
+   "summary": "Sara Duterte, visepresidenten i Filippinene, vart fjerna frå embetet etter at filippinske senatorar dømde henne for å ha samla opp uforklart formue. Etter domfellinga godtok ho fjerninga og ba tilhengjarane sine om ikkje å protestere. Duterte sa òg at impeachment-prosessen mot henne var manipulert, og at ho vil avgjere kva neste steg blir, i år.",
+   "whyItMatters": "Impeachmenten av visepresident Sara Duterte har snudd presidentvalgkampen i landet i 2028 på hodet.",
+   "location": "Filippinene"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump seier at møtet med Kim Jong Un vil finne stad ein gong i neste år",
+   "summary": "USA-presidenten Donald Trump sa at eit møte med Nord-Koreas leiar Kim Jong Un ville bli planlagt ein gong i løpet av neste år. Under eit møte med Sør-Koreas president Lee Jae Myung nemnde Trump òg planar om å møte Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Sør-Korea"
+  },
+  "0d98a2bfd224": {
+   "title": "USAs utrikesdepartement rettar seg mot somaliske flyktningar for deportasjon",
+   "summary": "USAs utenriksdepartement fastslo gjennom utrikesminister Marco Rubio at tusenvis av somaliske flyktningar som er innvilga spesiell humanitær status, kan bli utvist. Departementet hevda at desse flyktningane utgjer ein potensiell trussel mot nasjonal tryggleik og medfører «alvorlege negative følgjer for utanrikspolitikken».",
+   "whyItMatters": "USAs utenriksdepartement hevdar at somaliske flyktningar utgjer ein «vedvarande terrortrussel» mot USA.",
+   "location": "USA"
   }
  }
 }

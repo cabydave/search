@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "date": "2026-12-19",
+ "overview": "Zu den globalen Ereignissen an diesem Tag gehören bedeutende politische Entwicklungen in den Vereinigten Staaten, etwa wenn der Kongress ein Präsidentenveto überstimmt, sowie internationale Spannungen im Zusammenhang mit Handel und militärischer Präsenz. Weitere wichtige Nachrichten beziehen sich auf Naturkatastrophen in Japan, Gerichtsverfahren in verschiedenen Ländern und diplomatische Gespräche zwischen Weltführern.",
+ "events": {
+  "f28dbc4897c2": {
+   "title": "US-Kongress setzt Trumps Veto gegen den Epstein-Unterlagen-Gesetzentwurf außer Kraft",
+   "summary": "US-Gesetzgeber im Kongress setzten am Donnerstag das Veto von Präsident Donald Trump gegen den Epstein-Files-Transparenzgesetz II durch. Der Gesetzentwurf, der die Freigabe weiterer Unterlagen im Zusammenhang mit Jeffrey Epstein anstrebt, ist nun in Kraft getreten. Die Trump-Regierung erwägt eine rechtliche Anfechtung des neuen Gesetzes.",
+   "whyItMatters": "Einige bezeichneten die Abstimmung als großen Sieg und eine verblüffende Rüge seitens des Kongresses.",
+   "location": "Vereinigte Staaten"
+  },
+  "8bf3cf506b75": {
+   "title": "Mann zu über 35 Jahren Haft wegen Tötung des CEO einer US-Gesundheitsversicherung verurteilt",
+   "summary": "Luigi Mangione wurde zu mehr als 35 Jahren Bundesgefängnis verurteilt wegen der Tötung des UnitedHealthcare-CEO Brian Thompson im Jahr 2024. Mangione gab zu, den Manager im August auf einem Bürgersteig in Manhattan gestalkt und tödlich erschossen zu haben. Die Verurteilung beendete ein zweijähriges Gerichtsverfahren.",
+   "whyItMatters": "Die Tötung legte einen tiefen öffentlichen Zorn auf das US-Gesundheitssystem offen.",
+   "location": "Vereinigte Staaten"
+  },
+  "22474a4aa7fa": {
+   "title": "Britische Premierministerin Burnham verteidigt Plan zur Abschaffung des House of Lords",
+   "summary": "Der britische Premierminister Andy Burnham hat vorgeschlagen, das nicht gewählte House of Lords durch einen gewählten Senat der Nationen und Regionen zu ersetzen. Burnham bestritt, wegen des Plans eine Spannung mit König Charles geschaffen zu haben, und erklärte, er werde die Bedenken des Monarchen berücksichtigen. Der Buckingham Palace gab eine Stellungnahme zu den Vorschlägen ab.",
+   "whyItMatters": "Der Plan, die obere Legislative zu ersetzen, würde die lebenslangen Adelstitel beenden, die von Freunden und Kollegen der Vorgänger gehalten werden.",
+   "location": "Vereinigtes Königreich"
+  },
+  "ac923f99ffe1": {
+   "title": "Ukraine greift die Eisenbahnbrücke von Kertsch an, die Russland mit der Krim verbindet",
+   "summary": "Die Ukraine führte einen Luftangriff auf die Kertsch-Brücke durch, die die Halbinsel Krim mit Russland verbindet. Nach dem Angriff wurde der Schienenverkehr über die Brücke vorübergehend eingestellt. Die russischen Behörden erklärten, eine Inspektion habe keine kritischen Schäden an der Konstruktion festgestellt.",
+   "whyItMatters": "Die Brücke wird als Symbol der russischen Besatzung beschrieben.",
+   "location": "Krim"
+  },
+  "51457f71afde": {
+   "title": "Trump droht mit dem Abzug der US-Truppen aus Südkorea wegen Handelsdefizit",
+   "summary": "Während eines Treffens in seinem Resort Mar-a-Lago in Florida am Freitag übte Donald Trump Druck auf den südkoreanischen Präsidenten Lee Jae Myung hinsichtlich des Handelsungleichgewichts und der Kosten für die Stationierung US-amerikanischer Truppen in Südkorea aus. Trump erklärte, dass die USA abziehen müssten, falls keine Einigung erzielt werden könne. Südkorea teilte mit, die beiden Staatschefs hätten vereinbart, die Konsultationen fortzusetzen.",
+   "whyItMatters": "Die Drohung verknüpft die Zukunft der US-Militärpräsenz in Südkorea mit der bilateralen Handelsbeziehung.",
+   "location": "Südkorea"
+  },
+  "bd40e89e2cbe": {
+   "title": "Erdbeben der Stärke 7,2 vor Hokkaido – Warnung vor Megabeben herausgegeben",
+   "summary": "Am Freitag ereignete sich in der Nähe der nördlichen japanischen Insel Hokkaido ein starkes Erdbeben vor der Küste mit einer Magnitude von 7,2. Nach dem Beben gab die Japanische Wetteragentur eine Warnung vor einem „Megabeben“ für Hokkaido und sechs weitere Präfekturen an der nordöstlichen Küste Japans heraus. Behörden warnten zudem, dass die Wahrscheinlichkeit eines Erdbebens der Stärke 8 innerhalb einer Woche von 0,1 % auf 1 % gestiegen sei.",
+   "whyItMatters": "Der Rat drängte auf Wachsamkeit aufgrund der Möglichkeit weiterer erheblicher seismischer Aktivität.",
+   "location": "Japan"
+  },
+  "babe383c9291": {
+   "title": "US-Soldat wegen Betrugs bei Wetten auf Maduros Sturz verurteilt",
+   "summary": "Ein US-Soldat, Gannon Ken Van Dyke, wurde wegen Betrugs per Telekommunikation für schuldig befunden, der mit Wetten auf die Absetzung des venezolanischen Staatschefs Nicolás Maduro zusammenhing. Die Anklage betraf Wetten in Gesamthöhe von 400.000 US-Dollar auf Polymarket; Van Dyke wurde in vier weiteren Anklagepunkten freigesprochen.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Philippinische Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren verurteilt",
+   "summary": "Sara Duterte, die Vizepräsidentin der Philippinen, wurde aus ihrem Amt entfernt, nachdem philippinische Senatoren sie wegen des Anhäufens unerklärlichen Vermögens für schuldig befunden hatten. Nach der Verurteilung akzeptierte sie ihre Absetzung und bat ihre Anhänger, nicht zu protestieren. Duterte erklärte zudem, ihr Amtsenthebungsverfahren sei manipuliert gewesen, und dass sie im nächsten Jahr über ihre nächsten Schritte entscheiden werde.",
+   "whyItMatters": "Die Amtsenthebung der Vizepräsidentin Sara Duterte hat den Präsidentschaftswahlkampf des Landes für 2028 auf den Kopf gestellt.",
+   "location": "Philippinen"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump sagt, ein Treffen mit Kim Jong Un werde irgendwann nächstes Jahr stattfinden",
+   "summary": "Der US-Präsident Donald Trump erklärte, ein Treffen mit dem nordkoreanischen Führer Kim Jong Un werde irgendwann im nächsten Jahr angesetzt. Bei einem Treffen mit dem südkoreanischen Präsidenten Lee Jae Myung erwähnte Trump zudem Pläne für ein Treffen mit Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Südkorea"
+  },
+  "0d98a2bfd224": {
+   "title": "US-Außenministerium nimmt somalische Flüchtlinge ins Visier für Abschiebung",
+   "summary": "Das US-Außenministerium hat unter dem Außenminister Marco Rubio festgestellt, dass Tausende somalische Flüchtlinge, die unter besonderem humanitärem Status aufgenommen wurden, einer Abschiebung ausgesetzt sein könnten. Das Ministerium erklärte, diese Flüchtlinge stellten eine potenzielle Bedrohung für die nationale Sicherheit dar und hätten „ernste negative außenpolitische Folgen“.",
+   "whyItMatters": "Das US-Außenministerium behauptet, somalische Flüchtlinge stellten eine „anhaltende terroristische Bedrohung“ für die USA dar.",
+   "location": "Vereinigte Staaten"
+  }
+ }
+}

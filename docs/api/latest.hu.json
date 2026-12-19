@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-18",
- "overview": "A mai globális hírek jelentős politikai fejleményeket tartalmaznak, többek között azt, hogy az Egyesült Államok Kongresszusa felülírta a vétót Jeffrey Epstein anyagaira vonatkozóan, valamint azt, hogy a filippínó Szenátus bűnösnek találta a alelnököt magyarázatlan vagyon miatt. A nemzetközi események közé tartozik továbbá az EU TikTok ellen kiszabott bírsága, valamint egy izraeli támadás, amelyben szíriában nepáli békefenntartók vesztették életüket.",
+ "date": "2026-12-19",
+ "overview": "A mai globális események közé tartoznak az Egyesült Államokban bekövetkezett jelentős politikai fejlemények, például hogy a Kongresszus felülírta a elnöki vétót, valamint a kereskedelemmel és a katonai jelenléttel kapcsolatos nemzetközi feszültségek. A többi fontos hír között szerepelnek a természeti katasztrófák Japánban, a különböző országokban zajló jogi eljárások, valamint a világ vezetői közötti diplomáciai tárgyalások.",
  "events": {
-  "f313dae264ef": {
-   "title": "Az Egyesült Államok Kongresszusa felülírja Trump vétóját a Jeffrey Epstein-ügyekről szóló törvényjavaslaton",
-   "summary": "Az Egyesült Államok Háza és Szenátusa úgy szavazott, hogy kikerülje Donald Trump elnök azt a vétóját egy olyan törvényjavaslatra, amely a elítélt szexuális bűnöző, Jeffrey Epstein iratainak közzétételével, valamint az áldozatok jogainak megerősítésével foglalkozik. Ez a lépés Trump vétóját követte, amelyről azt nyilatkozta, hogy az az áldozatok magánéletének védelmét és a tisztviselők elleni jogi támadások megakadályozását szolgálja.",
-   "whyItMatters": "A felülírás kétpárti megszidást jelentett Trump elnök ellen, és jelezte csökkent befolyását Washingtonban.",
+  "f28dbc4897c2": {
+   "title": "Az amerikai Kongresszus felülírja Trump vétóját az Epstein-anyagokról szóló törvényjavaslaton",
+   "summary": "A Kongresszusban lévő amerikai törvényhozók csütörtökön felülírták Donald Trump elnök vétóját az Epstein-fájlok átláthatósági törvényéről II. című törvényjavaslaton. A Jeffrey Epsteinhez kapcsolódó további iratok közzétételét célzó törvényjavaslat most hatályba lépett. A Trump-adminisztráció jogi kihívást fontolgat a új törvény ellen.",
+   "whyItMatters": "Egyesek jelentős győzelmeként és a Kongresszus megrázó megtorlásaként írták le a szavazást.",
    "location": "Egyesült Államok"
   },
-  "e832d6e119cc": {
-   "title": "A filippínó Szenátus bűnösnek találta Sara Duterte alelnököt magyarázat nélküli vagyon miatt",
-   "summary": "A filippínó szenátorok bűnösnek találták Sara Duterte alelnököt abban, hogy impeachment-per során magyarázat nélküli vagyonra tett szert. A ítélet eltávolítja tisztségéből, és életre szóló tilalmat rendel el a közszolgálati tisztségekre való felvételre.",
-   "whyItMatters": "A bűnös ítélet kizárja abból, hogy 2028-ban elnökjelöltként indulhasson.",
+  "8bf3cf506b75": {
+   "title": "Férfit több mint 35 évre ítéltek az Egyesült Államok egészségbiztosítási vállalatának vezérigazgatójának megölése miatt",
+   "summary": "Luigi Mangionét több mint 35 évre szövetségi börtönre ítélték az UnitedHealthcare vezérigazgatójának, Brian Thompsonnak 2024-es megölése miatt. Mangione elismerte, hogy augusztusban Manhattanon egy járdán üldözte és halálosan lelőtte a vezetőt. Az ítélethirdetéssel zárult le a két éves jogi eljárás.",
+   "whyItMatters": "A gyilkosság feltárta a közvélemény mély haragját az USA egészségügyi rendszere miatt.",
+   "location": "Egyesült Államok"
+  },
+  "22474a4aa7fa": {
+   "title": "A brit miniszterelnök, Burnham védi a Lordok Házának felszámolására irányuló tervet",
+   "summary": "Andy Burnham brit miniszterelnök javasolta, hogy az el nem választott Lordok Házát az Nemzetek és Régiók választott Szenátusa váltsa fel. Burnham tagadta, hogy a terv miatt szakadék alakult volna ki köztte és III. Károly király között, és kijelentette, hogy figyelembe veszi a monarcha aggályait. A Buckingham-palota nyilatkozatot adott ki a javaslatokról.",
+   "whyItMatters": "A felső törvényhozó kamara helyettesítésére irányuló terv véget vetne az elődök barátainak és munkatársainak életen át tartó pártsági címének.",
+   "location": "Egyesült Királyság"
+  },
+  "ac923f99ffe1": {
+   "title": "Ukrajna támadja a Krímhez összekötő Kercsi vasúti hidat Oroszországgal",
+   "summary": "Ukrajna légi támadást hajtott végre a Krím-félszigetet Oroszországhoz kötő Kercsi hídon. A támadás után a híd teljes hossza mentén ideiglenesen felfüggesztették a vasúti közlekedést. Az orosz hatóságok közölték, hogy egy ellenőrzés nem talált súlyos károsodást a szerkezeten.",
+   "whyItMatters": "A hidat Oroszország megszállásának szimbólumaként írják le.",
+   "location": "Krím"
+  },
+  "51457f71afde": {
+   "title": "Trump fenyegetéssel él, hogy kivonja az amerikai csapatokat Dél-Koreából a kereskedelmi deficit miatt",
+   "summary": "Pénteken Floridában, a Mar-a-Lago nyaralójában tartott találkozón Donald Trump nyomást gyakorolt Dél-Korea elnökére, Lee Jae Myungra a kereskedelmi egyensúlyhiány és az Egyesült Államok csapatainak Dél-Koreában történő tartózkodásának költsége tekintetében. Trump azt nyilatkozta, hogy ha nem sikerül megállapodásra jutni, az Egyesült Államoknak el kell távoznia. Dél-Korea közölte, hogy a két vezető egyetértett abban, hogy folytatják a konzultációkat.",
+   "whyItMatters": "A fenyegetés az Egyesült Államok dél-koreai katonai jelenlétének jövőjét a kétoldalú kereskedelmi kapcsolathoz köti.",
+   "location": "Dél-Korea"
+  },
+  "bd40e89e2cbe": {
+   "title": "7,2-es erősségű földrengés rázta meg Hokkaidó környékét; megaföldrengésre vonatkozó figyelmeztetést adtak ki",
+   "summary": "Pénteken erős tengerentúli földrengés, 7,2-es magnitúdóval sújtotta Japán északi Hokkaido szigete közelében. A földrengés után a Japán Meteorológiai Ügynökség „megafoldrengés” figyelmeztetést adott ki Hokkaidóra és Japán északkeleti partvidékén található hat további prefektúrára. Tisztviselők arra is figyelmeztettek, hogy egy héten belül 8-as magnitúdójú földrengés bekövetkezésének valószínűsége 0,1%-ról 1%-ra nőtt.",
+   "whyItMatters": "Az ajánlás fokozott éberségre szólított fel a további jelentős szeizmikus aktivitás lehetősége miatt.",
+   "location": "Japán"
+  },
+  "babe383c9291": {
+   "title": "USA-i katonát ítéltek el elektronikus csalás miatt Maduro eltávolítására tett fogadásokban",
+   "summary": "Egy amerikai katonát, Gannon Ken Van Dyket bűnösnek találtak a venezuelai vezető, Nicolás Maduro eltávolítására tett fogadásokhoz kapcsolódó elektronikus csalásban. A vádak 400 000 dollár összegű, Polymarketen tett fogadásokat érintettek, Van Dyket pedig négy további vádban felmentették.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Filippínó alelnök, Sara Duterte elítélt a megvesztegetés miatti impeachment-szavazáson",
+   "summary": "Sara Duterte, a Fülöp-szigetek alelnöke hivatalából eltávolították, miután a fülöp-szigeti szenátorok elítélték azt, hogy magyarázat nélküli vagyonra tett szert. Az ítélet után elfogadta az eltávolítását, és arra kérte követőit, hogy ne tiltakozzanak. Duterte azt is megjegyezte, hogy az impeachment-perét megcsinálták, és hogy jövő évben dönt a további lépéseiről.",
+   "whyItMatters": "Sara Duterte alelnök impeachmentje felborította az ország 2028-as elnöki versenyét.",
    "location": "Filippínák"
   },
-  "f9df835fe3a7": {
-   "title": "Trump Béke Tanácsa és Egyiptom megállapodott a Gázai Rendőrség kiképzéséről",
-   "summary": "Donald Trump Béke Tanácsa és Egyiptom megállapodást írt alá arról, hogy új polgári rendőrséget képeznek Gázában. A megállapodás értelmében Egyiptom mintegy 3000 palesztinot képez. Ez az kezdeményezés a területen a Hamász uralmát helyettesítő biztonsági rendszabályokra vonatkozó terv része.",
-   "whyItMatters": "Az új polgári rendőrséget egy lépésnek tekintik a területen a Hamász uralmának helyettesítését célzó biztonsági intézkedések kialakítása felé.",
-   "location": "Gázai övezet"
-  },
-  "d749b15b5097": {
-   "title": "Az ausztrál vizsgálat nem talált hírszerzési kudarcot a Bondiban történt lőszersorozatban",
-   "summary": "Az ausztrál királyi bizottság azon vizsgálata, amely a Bondiban történt, 15 ember halálát okozó lőtámadásokat tárgyalta, nem talált biztonsági és jogvédelmi szervek hírszerzési hiányosságát. A jelentés azonban megállapította, hogy egy hibás eljárás lehetővé tette, hogy az egyik lövöldöző lőfegyver-engedélyt szerezzen.",
-   "whyItMatters": "A vizsgálat átfogó intézkedéseket javasolt az antiszemitizmus elleni küzdelemre, beleértve a fegyverlicencelés, az üldöző bűncselekmények bejelentése és az oktatás területén végrehajtandó reformokat.",
-   "location": "Ausztrália"
-  },
-  "ae182dc7eb64": {
-   "title": "Zelenszkij azt vádolja Trumpot, hogy az ukrajnai háború kapcsán Oroszország oldalára áll",
-   "summary": "Volodimir Zelenszkij ukrán elnök azt vádolta Donald Trump amerikai elnökkel, hogy Oroszország oldalára állt, miután Trump arra utalt, hogy Ukrajna nem akarja befejezni a háborút. Zelenszkij kijelentette, hogy Oroszország nem kész valódi feszültségcsökkentésre vagy tartós fegyverszünetre. Ez a vezetők közötti nyilvános összetűzés után történt.",
-   "whyItMatters": "A cserepont kiemeli az Ukrajnában zajló konfliktus befejezésének lehetőségéről és időzítéséről fennálló eltérő nézeteket.",
-   "location": "Ukrajna"
-  },
-  "1fb89027d2d9": {
-   "title": "Az Egyesült Államok kereskedelmi minisztere, Lutnick az Alice Huang elleni vádemelést jósolja",
-   "summary": "Az Egyesült Államok kereskedelmi minisztere, Howard Lutnick egy szenátusi meghallgatáson azt nyilatkozta, hogy a Justícia Minisztérium „még nagyon hamar” vádat emel Alice Huang ellen, egy kínai üzletasszony ellen. Lutnick védelmezte az amerikai chipexport-kontrollokat, miközben a Nvidia-skandálushoz kapcsolódva beszélt.",
-   "whyItMatters": "A meghallgatáson Lutnickot kihallgatták arról, hogyan kezelte osztálya a mesterséges intelligencia fejlesztéséhez kulcsfontosságú fejlett chipek értékesítését.",
-   "location": "Egyesült Államok"
-  },
-  "bd47965bbbc2": {
-   "title": "Négy nepáli békefenntartó halt meg izraeli támadásban Szíriában",
-   "summary": "Egy izraeli tüzérségi támadás négy nepáli állampolgárt ölt meg, akik a ENSZ Elválasztó Megfigyelő Erők (UNDOF) részeként szolgáltak Dél-Szíriában. A incidens után nepáliak tiltakoztak az izraeli nagykövetség előtt Katmanduban, és az ENSZ küldöttei felelősségre vonást követeltek.",
-   "whyItMatters": "Az esemény arra késztette Nepál és az ENSZ küldötteit, hogy válaszokat és felelősségre vonást követeljenek Izraeltől.",
-   "location": "Szíria"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione-t elítélik az UnitedHealthcare vezérigazgatójának megölése miatt",
-   "summary": "Luigi Mangione várhatóan a manhattani szövetségi bíróságon fog megjelenni ítélethirdetés céljából, miután beismerő vallomást tett arra, hogy 2024-ben halálosan lelőtte az UnitedHealthcare vezérigazgatóját, Brian Thompsonot. A szövetségi ügyészek életfogytig tartó börtönbüntetést kértek Mangione számára.",
+  "d6a36407c7c0": {
+   "title": "Trump szerint találkozója Kim Dzsong Unnal valamikor jövő évben lesz",
+   "summary": "Az Egyesült Államok elnöke, Donald Trump azt nyilatkozta, hogy találkozót tartanak Észak-Korea vezetőjével, Kim Dzsong Unnal valamikor jövő évben. Dél-Korea elnökével, Lee Jae Myunggal folytatott találkozó során Trump említette Kim Dzsong Unnal való találkozás terveit is.",
    "whyItMatters": null,
-   "location": "Egyesült Államok"
+   "location": "Dél-Korea"
   },
-  "df9b76a404fc": {
-   "title": "Az EU 1,9 milliárd eurós bírságot szabott ki a TikTokra a függőséget keltő tervezési funkciók miatt",
-   "summary": "Az Európai Unió digitális szabályozói rekordösszegű, 1,9 milliárd eurós (2 milliárd dolláros) bírságot szabtak ki a TikTokra. A bírságot a platform tervezési jellemzői miatt szabták ki, például a végtelen görgés és az automatikus lejátszás miatt, amelyekről a szabályozók azt állították, hogy károsak a felhasználókra. Az EU emellett elrendelte a platform tervezésének módosítását is.",
-   "whyItMatters": "Az Európai Bizottság azt vádolta a TikTokot, hogy figyelmen kívül hagyta addiktív tervezésének felhasználók jóllétére gyakorolt káros hatását.",
-   "location": "Európai Unió"
+  "0d98a2bfd224": {
+   "title": "Az Egyesült Államok Külügyminisztériuma kiutasításra célozza a szomáliai menekülteket",
+   "summary": "Az Egyesült Államok Külügyminisztériuma Marco Rubio külügyminiszter útján megállapította, hogy az egyedi humanitárius státusz alapján befogadott ezrek számára fennállhat a kiutasítás veszélye. A minisztérium közölte, hogy ezek a menekültek potenciális fenyegetést jelentenek a nemzeti biztonságra, és „súlyos kedvezőtlen külpolitikai következményekkel” járnak.",
+   "whyItMatters": "Az Egyesült Államok Külügyminisztériuma azt állítja, hogy a szomáliai menekültek „folyamatos terrorista fenyegetést” jelentenek az Egyesült Államokra.",
+   "location": "Egyesült Államok"
   }
  }
 }

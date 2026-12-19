@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-18",
- "overview": "Dnešné globálne správy prinášajú významné politické udalosti, vrátane toho, že americký Kongres prekoná veto voči spisom Jeffreyho Epsteina, a toho, že filipínsky Senát uznał viceprezidenta vinným z nevysvetliteľného bohatstva. Medzi medzinárodné udalosti patrí aj pokuta EÚ voči TikToku a izraelský úder, pri ktorom v Sýrii zahynuli nepálští mierotvorci.",
+ "date": "2026-12-19",
+ "overview": "Medzi globálne udalosti dňa patria významné politické vývoje vo Spojených štátoch, ako napríklad to, že Kongres prekoná prezidentské veto, a medzinárodné napätie týkajúce sa obchodu a vojenskej prítomnosti. Ďalšie významné správy sa zaoberajú prírodnými katastrofami v Japonsku, súdnymi konaniami v rôznych krajinách a diplomatickými rokovaniami medzi svetovými lídrami.",
  "events": {
-  "f313dae264ef": {
-   "title": "Kongres USA prekoná Trumpovo veto voči návrhu zákona o spisoch Jeffreyho Epsteina",
-   "summary": "Snemovňa reprezentantov a Senát USA hlasovali za prekonanie vetu prezidenta Donalda Trumpa voči legislatíve týkajúcej sa zverejnenia spisov o odsúdenom sexuálnom delikventovi Jeffreyovi Epsteinovi a posilnenia práv obetí. Tento krok nasledoval po Trumpovom vete, ktoré podľa jeho vyhlásenia malo chrániť súkromie obetí a zabrániť právnym útokom na úradníkov.",
-   "whyItMatters": "Prekročenie predstavovalo bipartizánsku kritiku prezidenta Trumpa a signalizovalo znížený vplyv Trumpa vo Washingtone.",
+  "f28dbc4897c2": {
+   "title": "Kongres USA prekoná veto Trumpa voči návrhu zákona o Epsteinových záznamoch",
+   "summary": "Americkí zákonodarci v Kongrese vo štvrtok prekonali veto prezidenta Donalda Trumpa voči Zákonu o transparentnosti Epsteinových spisov II. Návrh zákona, ktorý usiluje o zverejnenie ďalších dokumentov súvisiacich s Jeffreym Epsteinom, nadobudol teraz účinnosť. Trumpova administratíva zvažuje právny spor proti novému zákonu.",
+   "whyItMatters": "Hlasovanie niektorí opísali ako veľké víťazstvo a šokujúcu pokárku zo strany Kongresu.",
    "location": "Spojené štáty"
   },
-  "e832d6e119cc": {
-   "title": "Filipínsky senát uznał viceprezidentku Saru Duterte vinnou z nevysvetliteľného majetku",
-   "summary": "Filipínski senátori uznali viceprezidentku Saru Duterte vinnou z nahromadenia nevysvetliteľného majetku počas procesu o impeachment. Rozsudok ju zbaví funkcie a uloží jej trvalý zákaz zastávať verejné funkcie.",
-   "whyItMatters": "Odsúdenie ju diskvalifikuje z kandidovania na prezidentku v roku 2028.",
+  "8bf3cf506b75": {
+   "title": "Muž odsúdený na viac ako 35 rokov za zabitie generálneho riaditeľa amerického zdravotného poistenia",
+   "summary": "Luigi Mangione bol odsúdený na viac ako 35 rokov vo federálnom väzení za vraždu generálneho riaditeľa UnitedHealthcare Briana Thompsona v roku 2024. Mangione priznal, že v auguste sledoval a smrteľne postrelil tohto výkonného pracovníka na chodníku na Manhattane. Vynesením trestu sa uzavrel dvojročný právny proces.",
+   "whyItMatters": "Toto zabitie odhalilo hlboký verejný hnev voči americkému systému zdravotnej starostlivosti.",
+   "location": "Spojené štáty"
+  },
+  "22474a4aa7fa": {
+   "title": "Britská premiérka Burnhamová obhajuje plán zrušiť Snem lordov",
+   "summary": "Britský premiér Andy Burnham navrhol nahradiť nevolený Snem lordov voľeným Senátom národov a regiónov. Burnham poprel, že by kvôli tomuto plánu vytvoril rozkol s kráľom Karolom, a uviedol, že zváži obavy panovníka. Buckinghamský palác vydal vyhlásenie k týmto návrhom.",
+   "whyItMatters": "Plán nahradiť hornú zákonodarnú komoru by ukončil doživotné šľachtické tituly, ktoré držia priatelia a kolegovia predchodcov.",
+   "location": "Spojené kráľovstvo"
+  },
+  "ac923f99ffe1": {
+   "title": "Ukrajina zaútočila na železničný most cez Kerč, ktorý spája Rusko s Krymom",
+   "summary": "Ukrajina uskutočnila letecký útok na Kerčský most, ktorý spája Krymský polostrov s Ruskom. Po útoku bol železničný prevádzok na celom mostnom objekte dočasne pozastavený. Ruské orgány uviedli, že pri kontrole neboli zistené žiadne kritické poškodenia konštrukcie.",
+   "whyItMatters": "Most je opísaný ako symbol ruskej okupácie.",
+   "location": "Krym"
+  },
+  "51457f71afde": {
+   "title": "Trump hrozí stiahnutím amerických vojsk z Južnej Kórey kvôli obchodnému deficitu",
+   "summary": "Počas stretnutia vo svojom rezorte Mar-a-Lago na Floride v piatok vyvíjal Donald Trump tlak na juhokórejského prezidenta Lee Jae Myunga ohľadom obchodnej nerovnováhy a nákladov na umiestnenie amerických vojsk v Južnej Kórei. Trump uviedol, že ak by nedošlo k dohode, USA by museli odísť. Južná Kórea uviedla, že obaja lídri sa dohodli pokračovať v konzultáciách.",
+   "whyItMatters": "Táto hrozba spája budúcnosť vojenskej prítomnosti USA v Južnej Kórei s bilaterálnym obchodným vzťahom.",
+   "location": "Južná Kórea"
+  },
+  "bd40e89e2cbe": {
+   "title": "Zemetrasenie o magnitúde 7,2 zasiahlo v blízkosti Hokkaida; vydané upozornenie na megazemetrasenie",
+   "summary": "V piatok zasiahlo blízko severnej japonskej ostrova Hokkaido silné morské zemetrasenie s magnitúdou 7,2. Po zemetrasení vydala Japonská meteorologická agentúra upozornenie na „megazemetrasenie“ pre Hokkaido a ďalšie šesť prefektúr na severovýchodnom pobreží Japonska. Úradníci tiež varovali, že pravdepodobnosť výskytu zemetrasenia s magnitúdou 8 do jedného týždňa vzrástla z 0,1 % na 1 %.",
+   "whyItMatters": "Odporúčanie vyzývalo k ostražitosti vzhľadom na možnosť ďalšej významnej seizmickej aktivity.",
+   "location": "Japonsko"
+  },
+  "babe383c9291": {
+   "title": "Americký vojak odsúdený za podvod prostredníctvom telekomunikačných prostriedkov pri sázkach na svrhenie Madura",
+   "summary": "Americký vojak Gannon Ken Van Dyke bol uznávaný vinným z podvodu prostredníctvom telekomunikačných prostriedkov súvisiaceho s sázkami uzavretými na svrhenie venezuelského vodcu Nicolása Madura. Obvinenia sa týkali sázok v celkovej hodnote 400 000 USD na Polymarket a Van Dyke bol zprostenený viny voči ďalším štyrom obvineniam.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Filipínska viceprezidentka Sara Duterte odsúdená pri hlasovaní o impeachmente",
+   "summary": "Sara Duterteová, viceprezidentka Filipín, bola odvolaná z funkcie potom, čo ju filipínski senátori uznesením odsúdili za nahromadenie nevysvetliteľného majetku. Po odsúdení prijala odvolanie a požiadala svojich prívržencov, aby neprotestovali. Duterteová tiež uviedla, že jej proces impeachmentu bol zmanipulovaný, a že sa rozhodne o ďalších krokoch budúci rok.",
+   "whyItMatters": "Impeachment viceprezidentky Sary Duterte obrátil prezidentskú súťaž v krajine v roku 2028 naruby.",
    "location": "Filipíny"
   },
-  "f9df835fe3a7": {
-   "title": "Trampov Rada pre mier a Egypt sa dohodli na výcviku palestínskej polície v Gaze",
-   "summary": "Rada pre mier Donalda Trumpa a Egypt podpísali dohodu o výcviku novej civilnej polície v Gaze. Dohoda predpokladá, že Egypt vyškolí približne 3 000 Palestínčanov. Táto iniciatíva je súčasťou plánov na bezpečnostné opatrenia, ktoré majú nahradiť vládu Hamásu na území.",
-   "whyItMatters": "Nové civilné polície sú vnímané ako krok k zavedeniu bezpečnostných opatrení na nahradenie vlády Hamásu na území.",
-   "location": "Gaza"
-  },
-  "d749b15b5097": {
-   "title": "Austrálske vyšetrovanie nezistilo žiadny zlyhanie spravodajských služieb pri streľbe v Bondy",
-   "summary": "Austrálske kráľovské komisiálne vyšetrovanie streľby v Bondy, pri ktorej zahynulo 15 ľudí, nezistilo žiadny nedostatok v spravodajských informáciách zo strany bezpečnostných a orgánov činných v trestnom konaní. Správa však skutočne zistila chybný postup, ktorý umožnil jednému zo streľcov získať licenciu na strelné zbrane.",
-   "whyItMatters": "Vyšetrovanie odporučilo rozsiahle opatrenia na boj proti antisemitizmu, vrátane reforiem v oblasti vydávania zbrojných licencií, hlásenia trestných činov z nenávisti a vzdelávania.",
-   "location": "Austrália"
-  },
-  "ae182dc7eb64": {
-   "title": "Zelensky obviňuje Trumpa, že v otázke vojny na Ukrajine stojí na strane Ruska",
-   "summary": "Ukrajinský prezident Volodymyr Zelensky obvinil amerického prezidenta Donalda Trumpa, že sa postavil na stranu Ruska, potom čo Trump naznačil, že Ukrajina nechce ukončiť vojnu. Zelensky uviedol, že Rusko nie je pripravené na skutočné deeskaláciu ani na trvalé prímierie. K tomu došlo po verejnom konflikte medzi vodcami.",
-   "whyItMatters": "Výmena názorov zdôrazňuje odlišné pohľady na možnosť a načasovanie ukončenia konfliktu na Ukrajine.",
-   "location": "Ukrajina"
-  },
-  "1fb89027d2d9": {
-   "title": "Americký minister obchodu Lutnick predpovedá obvinenie pre Alice Huang",
-   "summary": "Minister obchodu USA Howard Lutnick počas vypočutia v Senáte uviedol, že Ministerstvo spravodlivosti vznesie obvinenie proti Alice Huangovej, čínskej podnikateľke, „veľmi veľmi skoro“. Lutnick obhajoval americké kontroly vývozu čipov pri reakcii na skandál okolo Nvidia.",
-   "whyItMatters": "Počas pojednávania bol Lutnick vypočúvaný o tom, ako jeho rezort riadil predaj pokročilých čipov, ktoré sú kľúčové pre vývoj umelej inteligencie.",
-   "location": "Spojené štáty"
-  },
-  "bd47965bbbc2": {
-   "title": "Štyria nepálski mierotvorcovia zahynuli pri izraelskom útoku v Sýrii",
-   "summary": "Izraelský delostrelecký úder zabil štyroch nepálskych štátnych príslušníkov, ktorí pôsobili v rámci Síl OSN na pozorovanie odstupu (UNDOF) v južnej Sýrii. Po tomto incidente Nepálčania protestovali pred izraelskou ambasádou v Káthmándú a vyslanci OSN požadovali zodpovednosť.",
-   "whyItMatters": "Táto udalosť viedla k požiadavkám Nepálu a vyslancov OSN na odpovede a zodpovednosť zo strany Izraela.",
-   "location": "Sýria"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione bude odsúdený za zabitie generálneho riaditeľa UnitedHealthcare",
-   "summary": "Luigi Mangione sa má dostaviť pred federálny súd na Manhattane na vynesenie trestu potom, čo sa priznal k tomu, že v roku 2024 smrteľne postrelil generálneho riaditeľa UnitedHealthcare Briana Thompsona. Federálni prokurátori požadovali pre Mangione doživotný trest.",
+  "d6a36407c7c0": {
+   "title": "Trump uvádza, že stretnutie s Kim Čong-unom sa uskutoční niekedy budúci rok",
+   "summary": "Americký prezident Donald Trump uviedol, že stretnutie s severokórejským vodcom Kim Čong-unom bude naplánované niekedy budúci rok. Počas stretnutia s juhokórejským prezidentom Lee Jae Myungom Trump tiež spomenul plány na stretnutie s Kim Čong-unom.",
    "whyItMatters": null,
-   "location": "Spojené štáty"
+   "location": "Južná Kórea"
   },
-  "df9b76a404fc": {
-   "title": "EÚ uložila TikToku pokutu 1,9 miliardy eur za návykové dizajnové prvky",
-   "summary": "Digitálni regulační orgány Európskej únie uložili TikToku rekordnú pokutu vo výške 1,9 miliardy eur (2 miliardy dolárov). Pokuta bola uložená kvôli dizajnovým prvkom platformy, ako je nekonečné posúvanie a automatické prehrávanie, ktoré podľa regulačných orgánov sú škodlivé pre používateľov. EÚ tiež nařídila zmeny v dizajne platformy.",
-   "whyItMatters": "Európska komisia obvinila TikTok, že zanedbáva škodlivý vplyv jeho návykového dizajnu na blahobyt používateľov.",
-   "location": "Európska únia"
+  "0d98a2bfd224": {
+   "title": "Ministerstvo zahraničných vecí USA cieli na somálskych utečencov s cieľom ich deportovať",
+   "summary": "Ministerstvo zahraničných vecí USA prostredníctvom ministra zahraničných vecí Marca Rubia určilo, že tisíce somálskych utečencov prijatých podľa osobitného humanitárneho statusu môžu čeliť deportácii. Ministerstvo uviedlo, že tieto utečenci predstavujú potenciálnu hrozbu pre národnú bezpečnosť a majú „vážne nepriaznivé dôsledky pre zahraničnú politiku“.",
+   "whyItMatters": "Ministerstvo zahraničných vecí USA tvrdí, že somálski utečenci predstavujú pre USA „trvalú teroristickú hrozbu“.",
+   "location": "Spojené štáty"
   }
  }
 }

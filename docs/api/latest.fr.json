@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-18",
- "overview": "Les informations mondiales d'aujourd'hui mettent en avant des développements politiques majeurs, notamment le fait que le Congrès américain ait contourné un veto sur les documents concernant Jeffrey Epstein et que le Sénat philippin ait reconnu coupable de richesse inexplicable un vice-président. Parmi les événements internationaux figurent également une amende de l'UE contre TikTok et une frappe israélienne qui a tué des casques bleus népalais en Syrie.",
+ "date": "2026-12-19",
+ "overview": "Parmi les événements mondiaux de la journée figurent des développements politiques majeurs aux États-Unis, tels que le Congrès contournant un veto présidentiel, ainsi que des tensions internationales liées au commerce et à la présence militaire. D'autres informations importantes portent sur des catastrophes naturelles au Japon, des procédures judiciaires dans divers pays et des discussions diplomatiques entre dirigeants mondiaux.",
  "events": {
-  "f313dae264ef": {
-   "title": "Le Congrès américain outrepasse le veto de Trump sur le projet de loi sur les dossiers Jeffrey Epstein",
-   "summary": "La Chambre des représentants et le Sénat américains ont voté pour contourner le veto du président Donald Trump sur une législation relative à la divulgation de documents concernant Jeffrey Epstein, condamné pour agressions sexuelles, et au renforcement des droits des victimes. Cette décision a suivi le veto de Trump, qu'il avait justifié par la volonté de protéger la vie privée des victimes et d'empêcher des actions en justice contre des responsables publics.",
-   "whyItMatters": "Cette action de contournement a constitué une réprimande bipartisane envers le président Trump et a signalé la diminution de son influence à Washington.",
+  "f28dbc4897c2": {
+   "title": "Le Congrès américain outrepasse le veto de Trump sur le projet de loi sur les documents Epstein",
+   "summary": "Les parlementaires américains du Congrès ont contourné jeudi le veto du président Donald Trump sur la loi sur la transparence relative aux dossiers Epstein II. Le projet de loi, qui vise à rendre publics davantage de documents liés à Jeffrey Epstein, est désormais entré en vigueur. L'administration Trump envisage de contester juridiquement la nouvelle loi.",
+   "whyItMatters": "Certains ont qualifié ce vote de grande victoire et de réprimande cinglante du Congrès.",
    "location": "États-Unis"
   },
-  "e832d6e119cc": {
-   "title": "Le Sénat philippin déclare la vice-présidente Sara Duterte coupable de richesse inexplicable",
-   "summary": "Des sénateurs philippins ont déclaré la vice-présidente Sara Duterte coupable d'avoir accumulé une fortune inexplicable lors d'un procès en destitution. Le verdict la démettra de ses fonctions et lui imposera une interdiction permanente d'exercer des fonctions publiques.",
-   "whyItMatters": "La condamnation l'empêche de se présenter à la présidence en 2028.",
+  "8bf3cf506b75": {
+   "title": "Un homme condamné à plus de 35 ans de prison pour le meurtre du PDG d'une compagnie d'assurance santé américaine",
+   "summary": "Luigi Mangione a été condamné à plus de 35 ans de prison fédérale pour le meurtre, en 2024, du PDG d'UnitedHealthcare, Brian Thompson. Mangione a admis avoir harcelé et abattu cet dirigeant jusqu'à la mort sur un trottoir de Manhattan en août. La condamnation a mis fin à une procédure judiciaire de deux ans.",
+   "whyItMatters": "Ce meurtre a mis au jour une profonde colère du public envers le système de santé américain.",
+   "location": "États-Unis"
+  },
+  "22474a4aa7fa": {
+   "title": "La Première ministre britannique Burnham défend le plan d'abolition de la Chambre des lords",
+   "summary": "Le Premier ministre britannique Andy Burnham a proposé de remplacer la Chambre des lords, non élue, par un Sénat des nations et des régions élu. Burnham a nié créer une rupture avec le roi Charles au sujet de ce plan, déclarant qu'il prendrait en compte les préoccupations du monarque. Buckingham Palace a publié un communiqué concernant ces propositions.",
+   "whyItMatters": "Le projet de remplacer la chambre législative supérieure mettrait fin aux pairies à vie détenues par les amis et collègues des prédécesseurs.",
+   "location": "Royaume-Uni"
+  },
+  "ac923f99ffe1": {
+   "title": "L'Ukraine frappe le pont ferroviaire de Kertch reliant la Russie à la Crimée",
+   "summary": "L'Ukraine a mené une attaque aérienne sur le pont de Crimée qui relie la péninsule de Crimée à la Russie. À la suite de l'attaque, la circulation ferroviaire a été temporairement suspendue sur l'ouvrage. Les autorités russes ont indiqué qu'une inspection n'avait révélé aucun dommage critique à la structure.",
+   "whyItMatters": "Le pont est décrit comme un symbole de l'occupation russe.",
+   "location": "Crimée"
+  },
+  "51457f71afde": {
+   "title": "Trump menace de retirer les troupes américaines de Corée du Sud en raison du déficit commercial",
+   "summary": "Lors d'une réunion vendredi à son complexe hôtelier Mar-a-Lago en Floride, Donald Trump a fait pression sur le président sud-coréen Lee Jae Myung au sujet du déséquilibre commercial et du coût du stationnement de troupes américaines en Corée du Sud. Trump a déclaré que si un accord ne pouvait être trouvé, les États-Unis devraient partir. La Corée du Sud a indiqué que les deux dirigeants étaient convenus de poursuivre les consultations.",
+   "whyItMatters": "La menace lie l’avenir de la présence militaire américaine en Corée du Sud aux relations commerciales bilatérales.",
+   "location": "Corée du Sud"
+  },
+  "bd40e89e2cbe": {
+   "title": "Un séisme de magnitude 7,2 frappe au large d'Hokkaido ; un avis de méga-séisme a été émis",
+   "summary": "Un puissant séisme en mer, d'une magnitude de 7,2, a frappé vendredi près de l'île du Hokkaido, au nord du Japon. À la suite du séisme, l'Agence météorologique japonaise a émis un avis de « mégaséisme » pour le Hokkaido et six autres préfectures situées sur la côte nord-est du Japon. Les autorités ont également averti que la probabilité qu'un séisme de magnitude 8 se produise dans un délai d'une semaine était passée de 0,1 % à 1 %.",
+   "whyItMatters": "L'avis a exhorté à la vigilance en raison du risque d'une nouvelle activité sismique importante.",
+   "location": "Japon"
+  },
+  "babe383c9291": {
+   "title": "Soldat américain condamné pour fraude par télécommunication dans des paris sur le renversement de Maduro",
+   "summary": "Un soldat américain, Gannon Ken Van Dyke, a été reconnu coupable de fraude par télécommunication liée à des paris placés sur le renversement du dirigeant vénézuélien Nicolas Maduro. Les accusations portaient sur des paris totalisant 400 000 dollars sur Polymarket, et Van Dyke a été acquitté de quatre autres chefs d'accusation.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "La vice-présidente philippine Sara Duterte condamnée lors du vote de destitution",
+   "summary": "Sara Duterte, vice-présidente des Philippines, a été destituée de ses fonctions après que des sénateurs philippins l'ont reconnue coupable d'avoir accumulé une fortune inexplicable. Suite à cette condamnation, elle a accepté sa destitution et a demandé à ses partisans de ne pas manifester. Duterte a également déclaré que son procès en destitution avait été truqué et qu'elle déciderait de ses prochaines étapes l'année prochaine.",
+   "whyItMatters": "La mise en accusation de la vice-présidente Sara Duterte a bouleversé la course présidentielle de 2028 dans le pays.",
    "location": "Philippines"
   },
-  "f9df835fe3a7": {
-   "title": "Le Conseil de la paix de Trump et l'Égypte s'accordent pour former la force de police de Gaza",
-   "summary": "Le Conseil de la paix de Donald Trump et l'Égypte ont signé un accord visant à former une nouvelle force de police civile à Gaza. L'accord prévoit que l'Égypte forme environ 3 000 Palestiniens. Cette initiative s'inscrit dans le cadre de plans d'arrangements sécuritaires destinés à remplacer le régime du Hamas sur le territoire.",
-   "whyItMatters": "La nouvelle force de police civile est perçue comme une étape vers l'établissement de dispositifs de sécurité visant à remplacer le régime du Hamas sur le territoire.",
-   "location": "Gaza"
-  },
-  "d749b15b5097": {
-   "title": "Une enquête australienne conclut à l'absence de défaillance du renseignement dans la fusillade de Bondi",
-   "summary": "Une enquête d'une commission royale australienne sur les fusillades de Bondi, qui ont fait 15 morts, n'a relevé aucune défaillance des services de sécurité et des forces de l'ordre en matière de renseignement. Toutefois, le rapport a constaté qu'un processus défaillant avait permis à l'un des tireurs d'obtenir un permis de port d'armes à feu.",
-   "whyItMatters": "L'enquête a recommandé des mesures radicales pour lutter contre l'antisémitisme, notamment des réformes concernant l'autorisation de port d'armes, la déclaration des crimes haineux et l'éducation.",
-   "location": "Australie"
-  },
-  "ae182dc7eb64": {
-   "title": "Zelensky accuse Trump de prendre parti pour la Russie dans le conflit en Ukraine",
-   "summary": "Le président ukrainien Volodymyr Zelensky a accusé le président américain Donald Trump de prendre le parti de la Russie, après que Trump a suggéré que l'Ukraine ne voulait pas mettre fin à la guerre. Zelensky a déclaré que la Russie n'était pas prête à une véritable désescalade ni à un cessez-le-feu durable. Cela s'est produit à la suite d'une confrontation publique entre les dirigeants.",
-   "whyItMatters": "Cet échange met en lumière des points de vue divergents sur la possibilité et le calendrier de la fin du conflit en Ukraine.",
-   "location": "Ukraine"
-  },
-  "1fb89027d2d9": {
-   "title": "Le secrétaire au Commerce des États-Unis, Lutnick, prévoit un acte d'accusation contre Alice Huang",
-   "summary": "Le secrétaire au Commerce des États-Unis, Howard Lutnick, a déclaré lors d'une audition au Sénat que le ministère de la Justice inculperait Alice Huang, une femme d'affaires chinoise, \"très très bientôt\". Lutnick a défendu les contrôles américains sur les exportations de puces tout en évoquant le scandale Nvidia.",
-   "whyItMatters": "L'audience a consisté à interroger Lutnick sur la manière dont son département gérait la vente de puces avancées essentielles au développement de l'IA.",
-   "location": "États-Unis"
-  },
-  "bd47965bbbc2": {
-   "title": "Quatre casques bleus népalais tués dans une frappe israélienne en Syrie",
-   "summary": "Une frappe d'artillerie israélienne a tué quatre ressortissants népalais qui servaient au sein des Forces d'observation du désengagement des Nations unies (FODNU) dans le sud de la Syrie. À la suite de cet incident, des Népalais ont manifesté devant l'ambassade d'Israël à Katmandou, et les envoyés de l'ONU ont exigé que des responsabilités soient engagées.",
-   "whyItMatters": "Cet événement a conduit le Népal et les envoyés de l'ONU à exiger d'Israël des réponses ainsi que la prise de responsabilités.",
-   "location": "Syrie"
-  },
-  "a382a8b5c202": {
-   "title": "Luigi Mangione sera condamné pour le meurtre du PDG d'UnitedHealthcare",
-   "summary": "Luigi Mangione doit comparaître devant le tribunal fédéral de Manhattan pour la prononciation de sa peine, après s'être reconnu coupable d'avoir abattu mortellement le PDG d'UnitedHealthcare, Brian Thompson, en 2024. Les procureurs fédéraux ont demandé une peine de prison à vie pour Mangione.",
+  "d6a36407c7c0": {
+   "title": "Trump affirme qu'une rencontre avec Kim Jong Un aura lieu d'ici la fin de l'année prochaine",
+   "summary": "Le président américain Donald Trump a déclaré qu'une rencontre avec le dirigeant nord-coréen Kim Jong Un serait programmée à une date ultérieure de l'année prochaine. Lors d'une rencontre avec le président sud-coréen Lee Jae Myung, Trump a également évoqué des projets de rencontre avec Kim Jong Un.",
    "whyItMatters": null,
-   "location": "États-Unis"
+   "location": "Corée du Sud"
   },
-  "df9b76a404fc": {
-   "title": "L'UE inflige une amende de 1,9 milliard d'euros à TikTok pour des fonctionnalités de conception addictives",
-   "summary": "Les régulateurs numériques de l'Union européenne ont infligé à TikTok une amende record de 1,9 milliard d'euros (2 milliards de dollars). Cette amende a été imposée en raison des caractéristiques de conception de la plateforme, telles que le défilement infini et la lecture automatique, que les régulateurs ont qualifiées de préjudiciables pour les utilisateurs. L'UE a également ordonné des modifications à la conception de la plateforme.",
-   "whyItMatters": "La Commission européenne a accusé TikTok de négliger l'impact néfaste de sa conception addictive sur le bien-être des utilisateurs.",
-   "location": "Union européenne"
+  "0d98a2bfd224": {
+   "title": "Le département d'État américain cible les réfugiés somaliens en vue de leur expulsion",
+   "summary": "Le département d'État américain, par l'intermédiaire du secrétaire d'État Marco Rubio, a déterminé que des milliers de réfugiés somaliens admis au titre d'un statut humanitaire spécial pourraient faire l'objet d'une déportation. Le département a indiqué que ces réfugiés représentaient une menace potentielle pour la sécurité nationale et entraînaient des « conséquences néfastes graves pour la politique étrangère ».",
+   "whyItMatters": "Le département d'État américain affirme que les réfugiés somaliens représentent une « menace terroriste persistante » pour les États-Unis.",
+   "location": "États-Unis"
   }
  }
 }

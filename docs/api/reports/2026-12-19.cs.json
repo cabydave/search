@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-19",
+ "overview": "Mezi globální události tohoto dne patří významné politické vývoje ve Spojených státech, jako je přehlasování prezidentského veta Kongresem, a mezinárodní napětí týkající se obchodu a vojenské přítomnosti. Další významné zprávy se zabývají přírodními katastrofami v Japonsku, soudními řízeními v různých zemích a diplomatickými diskusemi mezi světovými lídry.",
+ "events": {
+  "f28dbc4897c2": {
+   "title": "Americký Kongres přehlasuje Trumpovo veto k návrhu zákona o Epsteinových záznamech",
+   "summary": "Američtí zákonodárci v Kongresu ve čtvrtek přehlasovali veto prezidenta Donalda Trumpa proti zákonu o transparentnosti Epsteinových spisů II. Návrh zákona, který usiluje o zveřejnění dalších dokumentů týkajících se Jeffreyho Epsteina, nyní vstoupil v platnost. Trumpova administrativa zvažuje právní napadení nového zákona.",
+   "whyItMatters": "Hlasování někteří označili za velké vítězství a šokující pokárání ze strany Kongresu.",
+   "location": "Spojené státy"
+  },
+  "8bf3cf506b75": {
+   "title": "Muž odsouzen k více než 35 letům za zabití generálního ředitele americké zdravotní pojišťovny",
+   "summary": "Luigi Mangione byl odsouzen k více než 35 letům ve federálním vězení za vraždu generálního ředitele UnitedHealthcare Briana Thompsona v roce 2024. Mangione se přiznal ke stalkingu a smrtelnému postřelení tohoto výkonného pracovníka na chodníku na Manhattanu v srpnu. Vynesením trestu skončil dvouletý právní proces.",
+   "whyItMatters": "Tato vražda odhalila hluboký veřejný hněv vůči americkému zdravotnickému systému.",
+   "location": "Spojené státy"
+  },
+  "22474a4aa7fa": {
+   "title": "Britská premiérka Burnhamová obhajuje plán na zrušení Sněmovny lordů",
+   "summary": "Britský premiér Andy Burnham navrhl nahradit nevolený Sněmovnu lordů voleným Senátem národů a regionů. Burnham popřel, že by kvůli tomuto plánu vytvořil rozkol s králem Charlesem, a uvedl, že zváží obavy panovníka. Buckinghamský palác vydal prohlášení k těmto návrhům.",
+   "whyItMatters": "Plán na nahrazení horní zákonodárné komory by ukončil doživotní šlechtické tituly, které drželi přátelé a kolegové předchůdců.",
+   "location": "Spojené království"
+  },
+  "ac923f99ffe1": {
+   "title": "Ukrajina zasáhla železniční most v Kerči spojující Rusko s Krymem",
+   "summary": "Ukrajina provedla letecký úder na Kerčský most, který spojuje Krymský poloostrov s Ruskem. Po útoku byl železniční provoz přes mostní objekt dočasně pozastaven. Ruské úřady uvedly, že kontrola nezjistila žádná kritická poškození konstrukce.",
+   "whyItMatters": "Most je popisován jako symbol ruské okupace.",
+   "location": "Krym"
+  },
+  "51457f71afde": {
+   "title": "Trump hrozí stažením amerických vojsk z Jižní Koreje kvůli obchodnímu deficitu",
+   "summary": "Během pátečního jednání ve svém resortu Mar-a-Lago na Floridě vyvíjel Donald Trump tlak na jihokorejského prezidenta Lee Jae Myunga ohledně obchodní nerovnováhy a nákladů na rozmístění amerických vojsk v Jižní Koreji. Trump uvedl, že pokud by nedošlo k dohodě, USA by musely odejít. Jižní Korea uvedla, že oba lídři souhlasili s pokračováním konzultací.",
+   "whyItMatters": "Tato hrozba spojuje budoucnost vojenské přítomnosti USA v Jižní Koreji s bilaterálním obchodním vztahem.",
+   "location": "Jižní Korea"
+  },
+  "bd40e89e2cbe": {
+   "title": "Zemětřesení o magnitudu 7,2 zasáhlo pobřeží Hokkaida; bylo vydáno varování před megazemětřesením",
+   "summary": "V pátek zasáhl poblíž severní japonské ostrovy Hokkaidó silný pobřežní zemětřesení o magnitudu 7,2. Po zemětřesení vydala Japonská meteorologická agentura varování před „megazemětřesením“ pro Hokkaidó a šest dalších prefektur na severovýchodním pobřeží Japonska. Úřady také varovaly, že pravděpodobnost výskytu zemětřesení o magnitudu 8 během jednoho týdne vzrostla z 0,1 % na 1 %.",
+   "whyItMatters": "Doporučení vyzývalo k ostražitosti kvůli možnosti další významné seismické aktivity.",
+   "location": "Japonsko"
+  },
+  "babe383c9291": {
+   "title": "Americký voják odsouzen za podvod prostřednictvím elektronických komunikací při sázkách na svržení Madura",
+   "summary": "Americký voják Gannon Ken Van Dyke byl shledán vinným z podvodu prostřednictvím elektronických komunikací souvisejícího s sázkami uzavřenými na svržení venezuelského vůdce Nicolase Madura. Obvinění se týkala sázek v celkové výši 400 000 dolarů na Polymarketu a Van Dyke byl zproštěn viny ve čtyřech dalších obviněních.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "Filipínská viceprezidentka Sara Duterte odsouzena v hlasování o impeachmentu",
+   "summary": "Sara Duterteová, viceprezidentka Filipín, byla odvolána z úřadu poté, co ji filipínští senátoři usvědčili z nahromadění nevysvětlitelného majetku. Po odsouzení přijala své odvolání a požádala své stoupence, aby neprotestovali. Duterteová také uvedla, že její impeachmentový proces byl zmanipulovaný, a že se o svých dalších krocích rozhodne příští rok.",
+   "whyItMatters": "Impeachment viceprezidentky Sary Duterte převrátil prezidentskou kampaň v zemi pro rok 2028 vzhůru nohama.",
+   "location": "Filipíny"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump říká, že setkání s Kim Čong-unem se uskuteční někdy příští rok",
+   "summary": "Americký prezident Donald Trump uvedl, že schůzka s severokorejským vůdcem Kim Čong-unem bude naplánována někdy příští rok. Během setkání s jihokorejským prezidentem Lee Jae Myungem Trump také zmínil plány na setkání s Kim Čong-unem.",
+   "whyItMatters": null,
+   "location": "Jižní Korea"
+  },
+  "0d98a2bfd224": {
+   "title": "Americké ministerstvo zahraničí si vytyčilo za cíl deportovat somálské uprchlíky",
+   "summary": "Americké ministerstvo zahraničí prostřednictvím ministra zahraničí Marca Rubia určilo, že tisíce somálských uprchlíků přijatých na základě zvláštního humanitárního statusu mohou čelit deportaci. Ministerstvo uvedlo, že tito uprchlíci představují potenciální hrozbu pro národní bezpečnost a mají „vážné nepříznivé důsledky pro zahraniční politiku“.",
+   "whyItMatters": "Americké ministerstvo zahraničí tvrdí, že somálští uprchlíci představují pro USA „trvající teroristickou hrozbu“.",
+   "location": "Spojené státy"
+  }
+ }
+}

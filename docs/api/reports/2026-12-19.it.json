@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-19",
+ "overview": "Gli eventi globali di oggi includono sviluppi politici significativi negli Stati Uniti, come il Congresso che annulla un veto presidenziale, e tensioni internazionali riguardanti commercio e presenza militare. Altre notizie importanti riguardano disastri naturali in Giappone, procedimenti legali in vari paesi e discussioni diplomatiche tra i leader mondiali.",
+ "events": {
+  "f28dbc4897c2": {
+   "title": "Il Congresso degli Stati Uniti annulla il veto di Trump sul disegno di legge sui documenti Epstein",
+   "summary": "Giovedì i legislatori statunitensi al Congresso hanno annullato il veto del presidente Donald Trump sul Disegno di legge sulla trasparenza dei documenti Epstein II. Il disegno di legge, che mira alla pubblicazione di ulteriori documenti relativi a Jeffrey Epstein, è ora entrato in vigore. L'amministrazione Trump sta valutando un ricorso legale contro la nuova legge.",
+   "whyItMatters": "Alcuni hanno definito il voto una grande vittoria e un severo rimprovero da parte del Congresso.",
+   "location": "Stati Uniti"
+  },
+  "8bf3cf506b75": {
+   "title": "Uomo condannato a oltre 35 anni per l'omicidio dell'amministratore delegato di una compagnia assicurativa sanitaria statunitense",
+   "summary": "Luigi Mangione è stato condannato a oltre 35 anni di carcere federale per l'omicidio del 2024 del CEO di UnitedHealthcare Brian Thompson. Mangione ha ammesso di aver perseguitato e colpito mortalmente l'esecutivo con un'arma da fuoco su un marciapiede di Manhattan nell'agosto scorso. La condanna ha concluso un processo legale durato due anni.",
+   "whyItMatters": "L'omicidio ha messo in luce un profondo risentimento pubblico nei confronti del sistema sanitario statunitense.",
+   "location": "Stati Uniti"
+  },
+  "22474a4aa7fa": {
+   "title": "La prima ministra britannica Burnham difende il piano per abolire la Camera dei Lord",
+   "summary": "Il primo ministro britannico Andy Burnham ha proposto di sostituire la Camera dei Lord non eletta con un Senato delle Nazioni e delle Regioni eletto. Burnham ha negato di aver creato una frattura con il re Carlo a causa del piano, affermando che avrebbe preso in considerazione le preoccupazioni del monarca. Il Palazzo di Buckingham ha diffuso una dichiarazione sulle proposte.",
+   "whyItMatters": "Il piano di sostituire la camera legislativa superiore porrebbe fine ai titoli nobiliari vitalizi detenuti da amici e colleghi dei predecessori.",
+   "location": "Regno Unito"
+  },
+  "ac923f99ffe1": {
+   "title": "L'Ucraina colpisce il ponte ferroviario di Kerch che collega la Russia alla Crimea",
+   "summary": "L'Ucraina ha effettuato un attacco aereo sul Ponte di Kerč che collega la penisola di Crimea alla Russia. In seguito all'attacco, il traffico ferroviario è stato temporaneamente sospeso sull'intero tratto. Le autorità russe hanno dichiarato che un'ispezione non ha rilevato danni critici alla struttura.",
+   "whyItMatters": "Il ponte è descritto come un simbolo dell'occupazione russa.",
+   "location": "Crimea"
+  },
+  "51457f71afde": {
+   "title": "Trump minaccia di ritirare le truppe statunitensi dalla Corea del Sud a causa del deficit commerciale",
+   "summary": "Durante un incontro presso il suo resort Mar-a-Lago in Florida venerdì, Donald Trump ha esercitato pressioni sul presidente sudcoreano Lee Jae Myung riguardo al disavanzo commerciale e al costo dello stazionamento delle truppe statunitensi in Corea del Sud. Trump ha affermato che, se non si fosse potuto raggiungere un accordo, gli Stati Uniti avrebbero dovuto andarsene. La Corea del Sud ha dichiarato che i due leader hanno concordato di proseguire le consultazioni.",
+   "whyItMatters": "La minaccia lega il futuro della presenza militare statunitense in Corea del Sud al rapporto commerciale bilaterale.",
+   "location": "Corea del Sud"
+  },
+  "bd40e89e2cbe": {
+   "title": "Terremoto di magnitudo 7,2 colpisce al largo di Hokkaido; emesso avviso di mega terremoto",
+   "summary": "Venerdì un potente terremoto offshore di magnitudo 7,2 ha colpito vicino all'isola settentrionale giapponese di Hokkaido. In seguito al sisma, l'Agenzia meteorologica giapponese ha emesso un avviso di \"mega-sisma\" per Hokkaido e altre sei prefetture sulla costa nord-orientale del Giappone. Le autorità hanno inoltre avvertito che la probabilità che entro una settimana si verifichi un terremoto di magnitudo 8 era salita dall'0,1% all'1%.",
+   "whyItMatters": "L'avviso esortava alla vigilanza a causa della possibilità di ulteriore significativa attività sismica.",
+   "location": "Giappone"
+  },
+  "babe383c9291": {
+   "title": "Soldato statunitense condannato per frode informatica nelle scommesse sulla deposizione di Maduro",
+   "summary": "Un soldato statunitense, Gannon Ken Van Dyke, è stato dichiarato colpevole di frode tramite comunicazioni elettroniche legata a scommesse effettuate sulla destituzione del leader venezuelano Nicolas Maduro. Le accuse riguardavano scommesse per un totale di 400.000 dollari su Polymarket, e Van Dyke è stato assolto da altre quattro accuse.",
+   "whyItMatters": null,
+   "location": "Venezuela"
+  },
+  "9f05d0bf6fa4": {
+   "title": "La vicepresidente delle Filippine Sara Duterte condannata nel voto di impeachment",
+   "summary": "Sara Duterte, vicepresidente delle Filippine, è stata rimossa dall'incarico dopo che i senatori filippini l'hanno dichiarata colpevole di aver accumulato ricchezze inspiegabili. In seguito alla condanna, ha accettato la rimozione e ha chiesto ai propri sostenitori di non protestare. Duterte ha inoltre affermato che il suo processo per impeachment era truccato e che deciderà sulle proprie prossime mosse l'anno prossimo.",
+   "whyItMatters": "L'impeachment della vicepresidente Sara Duterte ha sconvolto la corsa presidenziale del 2028 del Paese.",
+   "location": "Filippine"
+  },
+  "d6a36407c7c0": {
+   "title": "Trump afferma che l'incontro con Kim Jong Un avrà luogo entro la fine del prossimo anno",
+   "summary": "Il presidente degli Stati Uniti Donald Trump ha dichiarato che un incontro con il leader nordcoreano Kim Jong Un sarebbe stato programmato entro la fine del prossimo anno. Durante un incontro con il presidente sudcoreano Lee Jae Myung, Trump ha inoltre menzionato i piani di incontrare Kim Jong Un.",
+   "whyItMatters": null,
+   "location": "Corea del Sud"
+  },
+  "0d98a2bfd224": {
+   "title": "Il Dipartimento di Stato degli USA prende di mira i rifugiati somali per la deportazione",
+   "summary": "Il Dipartimento di Stato degli Stati Uniti, tramite il Segretario di Stato Marco Rubio, ha stabilito che migliaia di rifugiati somali ammessi con status umanitario speciale potrebbero essere sottoposti a deportazione. Il dipartimento ha affermato che tali rifugiati costituiscono una potenziale minaccia per la sicurezza nazionale e comportano \"gravi conseguenze negative per la politica estera\".",
+   "whyItMatters": "Il Dipartimento di Stato degli Stati Uniti sostiene che i rifugiati somali rappresentino una \"minaccia terroristica persistente\" per gli Stati Uniti.",
+   "location": "Stati Uniti"
+  }
+ }
+}
