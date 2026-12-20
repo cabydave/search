@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-19",
- "overview": "Do globalnych wydarzeń tego dnia należą istotne zmiany polityczne w Stanach Zjednoczonych, takie jak przełamanie przez Kongres weta prezydenckiego, oraz napięcia międzynarodowe dotyczące handlu i obecności wojskowej. Inne ważne doniesienia dotyczą klęsk żywiołowych w Japonii, postępowań sądowych w różnych krajach oraz dyskusji dyplomatycznych między przywódcami świata.",
+ "date": "2026-12-20",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują niepokoje polityczne w Tel Awiwie i we Francji, a także działania wojskowe na Karaibach i Pacyfiku. Napięcia międzynarodowe są również wysokie – pojawiają się oskarżenia o udział Rosji w atakach w Serbii i na Morzu Czarnym – natomiast klęski żywiołowe dotykają Ekwadoru.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "Kongres USA odrzuca weta Trumpa w sprawie ustawy o aktach Epsteina",
-   "summary": "Amerykańscy ustawodawcy w Kongresie w czwartek odrzucili veto prezydenta Donalda Trumpa wobec Ustawy o przejrzystości akt Epstein II. Projekt ustawy, który ma na celu upublicznienie większej liczby dokumentów dotyczących Jeffreya Epsteina, wszedł obecnie w życie. Administracja Trumpa rozważa podjęcie działań prawnych przeciwko nowej ustawie.",
-   "whyItMatters": "Niektórzy określili to głosowanie jako wielkie zwycięstwo i zaskakującą naganę ze strony Kongresu.",
-   "location": "Stany Zjednoczone"
+  "6bd092c0716c": {
+   "title": "Protesty w Tel Awiwie przeciwko nowemu rządowi Izraela przeradzają się w przemoc",
+   "summary": "Tysiące protestujących przeciwko rządowi zgromadziło się w sobotę w Tel Awiwie przeciwko nowemu rządowi Izraela kierowanemu przez Gadi’ego Eisenkota. Były premier Benjamin Netanjahu zwrócił się do tłumu, wzywając go do kontynuowania protestów. Protesty przybrały charakter przemocowy, w wyniku czego 29 funkcjonariuszy policji zostało rannych, a co najmniej 45 osób aresztowano.",
+   "whyItMatters": "Protesty stanowią znaczącą demonstrację przeciwko nowemu rządowi po zmianie kierownictwa.",
+   "location": "Izrael"
   },
-  "8bf3cf506b75": {
-   "title": "Mężczyzna skazany na ponad 35 lat więzienia za zabójstwo dyrektora generalnego amerykańskiej firmy ubezpieczeń zdrowotnych",
-   "summary": "Luigi Mangione został skazany na ponad 35 lat więzienia w federalnym więzieniu za zabójstwo w 2024 roku dyrektora generalnego UnitedHealthcare Briana Thompsona. Mangione przyznał się do nękania i śmiertelnego postrzelenia tego menedżera na chodniku na Manhattanie w sierpniu. Wydanie wyroku zakończyło dwuletni proces sądowy.",
-   "whyItMatters": "Ta zbrodnia ujawniła głęboki gniew społeczeństwa wobec amerykańskiego systemu opieki zdrowotnej.",
-   "location": "Stany Zjednoczone"
+  "764625e9ce57": {
+   "title": "Ataki USA na domniemane łodzie narkotykowe powodują ofiary w Karaibach i na Pacyfiku",
+   "summary": "Siły zbrojne USA przeprowadziły uderzenia na jednostki rzekomo zamieszane w handel narkotykami. Jedno uderzenie na Karaibach miało zabić cztery osoby, natomiast odrębny atak we wschodnim Pacyfiku pozostawił trzy osoby, które przeżyły.",
+   "whyItMatters": "Te naloty są częścią kampanii administracji Trumpa przeciwko domniemanym handlarzom narkotykami.",
+   "location": "Karaiby i Ocean Spokojny"
   },
-  "22474a4aa7fa": {
-   "title": "Premier Wielkiej Brytanii Burnham broni planu zniesienia Izby Lordów",
-   "summary": "Brytyjski premier Andy Burnham zaproponował zastąpienie niewybieralnej Izby Lordów wybieralnym Senatem Narodów i Regionów. Burnham zaprzeczył, jakoby w związku z tym planem powstał konflikt z królem Karolem, oświadczając, że weźmie pod uwagę obawy monarchy. Pałac Buckingham wydał oświadczenie dotyczące tych propozycji.",
-   "whyItMatters": "Plan zastąpienia wyższej izby ustawodawczej położyłby kres dożywotnim tytułom szlacheckim przysługującym przyjaciołom i kolegom poprzedników.",
-   "location": "Zjednoczone Królestwo"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukraina uderza w most kolejowy w Kerczu łączący Rosję z Krymem",
-   "summary": "Ukraina przeprowadziła atak powietrzny na most kerczeński łączący Półwysep Krymski z Rosją. Po uderzeniu ruch kolejowy przez konstrukcję został tymczasowo wstrzymany. Władze rosyjskie poinformowały, że inspekcja nie wykazała poważnych uszkodzeń konstrukcji.",
-   "whyItMatters": "Most jest opisywany jako symbol okupacji Rosji.",
-   "location": "Krym"
-  },
-  "51457f71afde": {
-   "title": "Trump grozi wycofaniem wojsk USA z Korei Południowej z powodu deficytu handlowego",
-   "summary": "Podczas spotkania w swoim ośrodku Mar-a-Lago na Florydzie w piątek Donald Trump wywarł presję na prezydenta Korei Południowej Lee Jae Myunga w sprawie nierównowagi handlowej oraz kosztów stacjonowania wojsk USA w Korei Południowej. Trump oświadczył, że jeśli nie uda się osiągnąć porozumienia, USA będą musiały wycofać się. Korea Południowa poinformowała, że obaj przywódcy zgodzili się kontynuować konsultacje.",
-   "whyItMatters": "Zagrożenie wiąże przyszłość amerykańskiej obecności wojskowej w Korei Południowej z dwustronnymi stosunkami handlowymi.",
-   "location": "Korea Południowa"
-  },
-  "bd40e89e2cbe": {
-   "title": "Trzęsienie ziemi o magnitudzie 7,2 nawiedza wody u wybrzeży Hokkaido; wydano ostrzeżenie przed megatrzęsieniem ziemi",
-   "summary": "W piątek w pobliżu północnej japońskiej wyspy Hokkaido wystąpiło potężne trzęsienie ziemi na morzu o magnitudzie 7,2. Po trzęsieniu Japońska Agencja Meteorologiczna wydała ostrzeżenie o „megatrzęsieniu” dla Hokkaido i sześciu innych prefektur na północno-wschodnim wybrzeżu Japonii. Urzędnicy ostrzegli również, że prawdopodobieństwo wystąpienia trzęsienia ziemi o magnitudzie 8 w ciągu jednego tygodnia wzrosło z 0,1% do 1%.",
-   "whyItMatters": "Zalecenie wzywało do czujności ze względu na możliwość dalszej znaczącej aktywności sejsmicznej.",
-   "location": "Japonia"
-  },
-  "babe383c9291": {
-   "title": "Amerykański żołnierz skazany za oszustwo telefoniczne w zakładach dotyczących obalenia Madura",
-   "summary": "Amerykański żołnierz Gannon Ken Van Dyke został uznany za winnego oszustwa telekomunikacyjnego związanego z zakładami dotyczącymi obalenia wenezuelskiego przywódcy Nicolása Maduro. Zarzuty obejmowały zakłady o łącznej wartości 400 000 dolarów na Polymarket, a Van Dyke został uniewinniony od czterech innych zarzutów.",
+  "213d6b38fd84": {
+   "title": "Amerykańskie wywiady obwiniają rosyjskich szpiegów o śmiertelny wybuch w serbskiej fabryce",
+   "summary": "Wybuch w fabryce w zakładzie Pva Iskra w Serbii 12 grudnia zabił co najmniej 16 osób i ranił ponad 1700. Amerykańskie służby wywiadowcze podejrzewają, że za eksplozję odpowiedzialni byli rosyjscy szpiedzy wojskowi. Serbia ubiega się o pomoc międzynarodową w zbadaniu tego incydentu.",
    "whyItMatters": null,
-   "location": "Wenezuela"
+   "location": "Serbia"
   },
-  "9f05d0bf6fa4": {
-   "title": "Wiceprezydent Filipin Sara Duterte skazana w głosowaniu w sprawie impeachmentu",
-   "summary": "Sara Duterte, wiceprezydentka Filipin, została usunięta ze stanowiska po tym, jak filipińscy senatorowie skazali ją za gromadzenie nieuzasadnionego majątku. Po wyroku skazującym zaakceptowała swoje usunięcie i poprosiła swoich zwolenników o niewystępowanie z protestami. Duterte oświadczyła również, że jej proces impeachmentowy był sfałszowany oraz że w przyszłym roku zdecyduje, jakie będą jej kolejne kroki.",
-   "whyItMatters": "Impeachment wiceprezydent Sarę Duterte wywrócił do góry nogami wyścig prezydencki w kraju na 2028 rok.",
-   "location": "Filipiny"
+  "1b3c9a31abc0": {
+   "title": "Powodzie i ulewy związane z El Niño powodują śmierć osób w Ekwadorze",
+   "summary": "Intensywne powodzie i ulewy napędzane burzami El Niño dotknęły zachodnie miasta Ekwadoru, w tym San Vicente i Manta. Służby ratunkowe i ratownicy poszukują ocalałych po tym, jak zjawiska pogodowe spowodowały zniszczenia. Doniesienia wskazują, że zginęło co najmniej 11–12 osób, a inne uznaje się za zaginione.",
+   "whyItMatters": "Prezydent Daniel Noboa ogłosił stan wyjątkowy z powodu intensywnych opadów deszczu i powodzi.",
+   "location": "Ekwador"
   },
-  "d6a36407c7c0": {
-   "title": "Trump mówi, że spotkanie z Kim Dzong Unem odbędzie się w pewnym momencie w przyszłym roku",
-   "summary": "Prezydent USA Donald Trump oświadczył, że spotkanie z przywódcą Korei Północnej Kim Dzong Unem zostanie zaplanowane w jakimś momencie w przyszłym roku. Podczas spotkania z prezydentem Korei Południowej Lee Jae Myungiem Trump wspomniał również o planach spotkania z Kim Dzong Unem.",
+  "7f8f78dd2c59": {
+   "title": "Francja rozmieszcza policję w obliczu protestów z powodu kosztów utrzymania i aresztowania setek osób",
+   "summary": "Władze francuskie rozmieściły 70 000 funkcjonariuszy policji i wprowadziły ograniczenia przed protestami przeciwko kosztom utrzymania. Szacuje się, że w całym kraju wzięło w nich udział 73 000 osób; pojawiają się doniesienia o aresztowaniach w różnych miejscach, w tym 5500 w Paryżu.",
    "whyItMatters": null,
-   "location": "Korea Południowa"
+   "location": "Francja"
   },
-  "0d98a2bfd224": {
-   "title": "Departament Stanu USA wymierza w somalijskich uchodźców w celu deportacji",
-   "summary": "Departament Stanu USA, za pośrednictwem sekretarza stanu Marco Rubia, ustalił, że tysiące somalijskich uchodźców przyjętych na podstawie specjalnego statusu humanitarnego mogą zostać deportowani. Departament oświadczył, że ci uchodźcy stanowią potencjalne zagrożenie dla bezpieczeństwa narodowego i pociągają za sobą „poważne niekorzystne konsekwencje w polityce zagranicznej”.",
-   "whyItMatters": "Departament Stanu USA twierdzi, że somalijscy uchodźcy stanowią dla USA „utrzymujące się zagrożenie terrorystyczne”.",
+  "8f741687d83d": {
+   "title": "Szef UE i Rumunia obwiniają Rosję za ataki dronów na statki na Morzu Czarnym",
+   "summary": "Przewodniczący Rady Europejskiej Antonio Costa potępił ataki dronów na trzy statki handlowe na Morzu Czarnym u wybrzeży Rumunii jako lekkomyślne działania. Prezydent Rumunii Nicușor Dan oskarżył Rosję o przeprowadzenie w piątek ataków dronów, stwierdzając, że nie ma wątpliwości, iż była to rosyjska agresja.",
+   "whyItMatters": "Ataki stanowią poważne zagrożenie dla bezpieczeństwa morskiego.",
+   "location": "Rumunia"
+  },
+  "c1fec89a78a0": {
+   "title": "Ataki Huti na saudyjskie obiekty energetyczne skłaniają Arabię Saudyjską do zapowiedzi odpowiedzi",
+   "summary": "Huti z Jemenu twierdzili, że zaatakowali obiekty energetyczne w całej Arabii Saudyjskiej, w tym elektrownie i rafinerie w Dżazanie i Rijadzie. Siły koalicji pod przewodnictwem Arabii Saudyjskiej odpowiedziały na atak dronem na obiekt magazynowania gazu w Dżuddzie, a rzecznik zapowiedział „zdecydowaną odpowiedź”.",
+   "whyItMatters": "Walki nasiliły się od czasu, gdy w wrześniu powstańcy sprzymierzeni z Iranem zajęli kluczowe terytorium wzdłuż wybrzeża Morza Czerwonego.",
+   "location": "Arabia Saudyjska i Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Uchodźcy somalijscy w stanach USA mogą zostać deportowani z powodu obaw o bezpieczeństwo",
+   "summary": "Departament Stanu USA oświadczył, że tysiące somalijskich uchodźców w Stanach Zjednoczonych, którzy nie mają statusu stałego rezydenta, mogą zostać deportowani. Sekretarz stanu Marco Rubio uznał, że osoby te stanowią potencjalne zagrożenie dla bezpieczeństwa narodowego. To posunięcie umożliwia Departamentowi Bezpieczeństwa Wewnętrznego rozpoczęcie postępowań o wydalenie.",
+   "whyItMatters": "Rząd USA twierdzi, że uchodźcy stanowią „utrzymujące się zagrożenie terrorystyczne” lub „poważne niekorzystne konsekwencje dla polityki zagranicznej”.",
    "location": "Stany Zjednoczone"
+  },
+  "4a79ba13b1af": {
+   "title": "Wiceprezydent USA JD Vance spotkał się z wygwizdami na Konwencji Konserwatywnej",
+   "summary": "Wiceprezydent JD Vance przemówił na wydarzeniu AmericaFest zorganizowanym przez Turning Point USA. Podczas swojego wystąpienia był wygwizdywany przez niektórych uczestników, a wśród okrzyków słychać było m.in. „Nigdy Vance” i „Zakończcie wojnę”.",
+   "whyItMatters": "Incydent uwydatnił ożywione spory wewnątrz skrzydła prawicowego, które mogłyby wpłynąć na jego szanse jako potencjalnego kandydata prezydenckiego.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Rosyjskie drony zamieniają ukraińskie miasto w strefę zabójstw",
+   "summary": "Według doniesień rosyjskie drony zamieniły miasto Kramatorsk we wschodniej Ukrainie w strefę śmierci. W centrum miasta widać wybite okna w przeważnie opuszczonych budynkach, a ulice są rzadko zaludnione – kilku mieszkańców przemieszcza niezbędne rzeczy przez śnieg.",
+   "whyItMatters": null,
+   "location": "Ukraina"
   }
  }
 }

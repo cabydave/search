@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-19",
- "overview": "Zu den globalen Ereignissen an diesem Tag gehören bedeutende politische Entwicklungen in den Vereinigten Staaten, etwa wenn der Kongress ein Präsidentenveto überstimmt, sowie internationale Spannungen im Zusammenhang mit Handel und militärischer Präsenz. Weitere wichtige Nachrichten beziehen sich auf Naturkatastrophen in Japan, Gerichtsverfahren in verschiedenen Ländern und diplomatische Gespräche zwischen Weltführern.",
+ "date": "2026-12-20",
+ "overview": "Zu den globalen Ereignissen dieses Tages gehören politische Unruhen in Tel Aviv und Frankreich sowie militärische Aktionen im Karibikraum und im Pazifik. Auch die internationalen Spannungen sind hoch: Es gibt Vorwürfe einer russischen Beteiligung an Angriffen in Serbien und am Schwarzen Meer, während Naturkatastrophen Ecuador treffen.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "US-Kongress setzt Trumps Veto gegen den Epstein-Unterlagen-Gesetzentwurf außer Kraft",
-   "summary": "US-Gesetzgeber im Kongress setzten am Donnerstag das Veto von Präsident Donald Trump gegen den Epstein-Files-Transparenzgesetz II durch. Der Gesetzentwurf, der die Freigabe weiterer Unterlagen im Zusammenhang mit Jeffrey Epstein anstrebt, ist nun in Kraft getreten. Die Trump-Regierung erwägt eine rechtliche Anfechtung des neuen Gesetzes.",
-   "whyItMatters": "Einige bezeichneten die Abstimmung als großen Sieg und eine verblüffende Rüge seitens des Kongresses.",
-   "location": "Vereinigte Staaten"
+  "6bd092c0716c": {
+   "title": "Proteste in Tel Aviv gegen die neue israelische Regierung nehmen gewaltsame Wendung",
+   "summary": "Tausende regierungsfeindliche Demonstranten versammelten sich am Samstag in Tel Aviv gegen die neue israelische Regierung unter der Führung von Gadi Eisenkot. Der ehemalige Premierminister Benjamin Netanyahu wandte sich an die Menge und forderte sie auf, mit den Protesten fortzufahren. Die Proteste wurden gewalttätig, wodurch 29 verletzte Polizeibeamte und mindestens 45 Festnahmen zu verzeichnen waren.",
+   "whyItMatters": "Die Proteste stellen eine bedeutende Demonstration gegen die neue Regierung nach dem Führungswechsel dar.",
+   "location": "Israel"
   },
-  "8bf3cf506b75": {
-   "title": "Mann zu über 35 Jahren Haft wegen Tötung des CEO einer US-Gesundheitsversicherung verurteilt",
-   "summary": "Luigi Mangione wurde zu mehr als 35 Jahren Bundesgefängnis verurteilt wegen der Tötung des UnitedHealthcare-CEO Brian Thompson im Jahr 2024. Mangione gab zu, den Manager im August auf einem Bürgersteig in Manhattan gestalkt und tödlich erschossen zu haben. Die Verurteilung beendete ein zweijähriges Gerichtsverfahren.",
-   "whyItMatters": "Die Tötung legte einen tiefen öffentlichen Zorn auf das US-Gesundheitssystem offen.",
-   "location": "Vereinigte Staaten"
+  "764625e9ce57": {
+   "title": "US-Angriffe auf mutmaßliche Drogenboote führen zu Opfern im Karibikraum und Pazifik",
+   "summary": "Die US-Streitkräfte führten Angriffe auf Schiffe durch, die mutmaßlich in den Drogenhandel verwickelt waren. Ein Angriff im Karibikraum soll vier Menschen getötet haben, während ein separater Angriff im östlichen Pazifik drei Überlebende hinterließ.",
+   "whyItMatters": "Diese Razzien sind Teil der Kampagne der Trump-Regierung gegen mutmaßliche Drogenhändler.",
+   "location": "Karibik und Pazifischer Ozean"
   },
-  "22474a4aa7fa": {
-   "title": "Britische Premierministerin Burnham verteidigt Plan zur Abschaffung des House of Lords",
-   "summary": "Der britische Premierminister Andy Burnham hat vorgeschlagen, das nicht gewählte House of Lords durch einen gewählten Senat der Nationen und Regionen zu ersetzen. Burnham bestritt, wegen des Plans eine Spannung mit König Charles geschaffen zu haben, und erklärte, er werde die Bedenken des Monarchen berücksichtigen. Der Buckingham Palace gab eine Stellungnahme zu den Vorschlägen ab.",
-   "whyItMatters": "Der Plan, die obere Legislative zu ersetzen, würde die lebenslangen Adelstitel beenden, die von Freunden und Kollegen der Vorgänger gehalten werden.",
-   "location": "Vereinigtes Königreich"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukraine greift die Eisenbahnbrücke von Kertsch an, die Russland mit der Krim verbindet",
-   "summary": "Die Ukraine führte einen Luftangriff auf die Kertsch-Brücke durch, die die Halbinsel Krim mit Russland verbindet. Nach dem Angriff wurde der Schienenverkehr über die Brücke vorübergehend eingestellt. Die russischen Behörden erklärten, eine Inspektion habe keine kritischen Schäden an der Konstruktion festgestellt.",
-   "whyItMatters": "Die Brücke wird als Symbol der russischen Besatzung beschrieben.",
-   "location": "Krim"
-  },
-  "51457f71afde": {
-   "title": "Trump droht mit dem Abzug der US-Truppen aus Südkorea wegen Handelsdefizit",
-   "summary": "Während eines Treffens in seinem Resort Mar-a-Lago in Florida am Freitag übte Donald Trump Druck auf den südkoreanischen Präsidenten Lee Jae Myung hinsichtlich des Handelsungleichgewichts und der Kosten für die Stationierung US-amerikanischer Truppen in Südkorea aus. Trump erklärte, dass die USA abziehen müssten, falls keine Einigung erzielt werden könne. Südkorea teilte mit, die beiden Staatschefs hätten vereinbart, die Konsultationen fortzusetzen.",
-   "whyItMatters": "Die Drohung verknüpft die Zukunft der US-Militärpräsenz in Südkorea mit der bilateralen Handelsbeziehung.",
-   "location": "Südkorea"
-  },
-  "bd40e89e2cbe": {
-   "title": "Erdbeben der Stärke 7,2 vor Hokkaido – Warnung vor Megabeben herausgegeben",
-   "summary": "Am Freitag ereignete sich in der Nähe der nördlichen japanischen Insel Hokkaido ein starkes Erdbeben vor der Küste mit einer Magnitude von 7,2. Nach dem Beben gab die Japanische Wetteragentur eine Warnung vor einem „Megabeben“ für Hokkaido und sechs weitere Präfekturen an der nordöstlichen Küste Japans heraus. Behörden warnten zudem, dass die Wahrscheinlichkeit eines Erdbebens der Stärke 8 innerhalb einer Woche von 0,1 % auf 1 % gestiegen sei.",
-   "whyItMatters": "Der Rat drängte auf Wachsamkeit aufgrund der Möglichkeit weiterer erheblicher seismischer Aktivität.",
-   "location": "Japan"
-  },
-  "babe383c9291": {
-   "title": "US-Soldat wegen Betrugs bei Wetten auf Maduros Sturz verurteilt",
-   "summary": "Ein US-Soldat, Gannon Ken Van Dyke, wurde wegen Betrugs per Telekommunikation für schuldig befunden, der mit Wetten auf die Absetzung des venezolanischen Staatschefs Nicolás Maduro zusammenhing. Die Anklage betraf Wetten in Gesamthöhe von 400.000 US-Dollar auf Polymarket; Van Dyke wurde in vier weiteren Anklagepunkten freigesprochen.",
+  "213d6b38fd84": {
+   "title": "US-Geheimdienst macht russische Spione für die tödliche Explosion in einer serbischen Fabrik verantwortlich",
+   "summary": "Bei einer Fabrikexplosion im Werk PVA Iskra in Serbien am 12. Dezember kamen mindestens 16 Menschen ums Leben, mehr als 1.700 wurden verletzt. US-Geheimdienste vermuten, dass russische Militärspione für die Explosion verantwortlich waren. Serbien bittet um internationale Unterstützung bei der Untersuchung des Vorfalls.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Serbien"
   },
-  "9f05d0bf6fa4": {
-   "title": "Philippinische Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren verurteilt",
-   "summary": "Sara Duterte, die Vizepräsidentin der Philippinen, wurde aus ihrem Amt entfernt, nachdem philippinische Senatoren sie wegen des Anhäufens unerklärlichen Vermögens für schuldig befunden hatten. Nach der Verurteilung akzeptierte sie ihre Absetzung und bat ihre Anhänger, nicht zu protestieren. Duterte erklärte zudem, ihr Amtsenthebungsverfahren sei manipuliert gewesen, und dass sie im nächsten Jahr über ihre nächsten Schritte entscheiden werde.",
-   "whyItMatters": "Die Amtsenthebung der Vizepräsidentin Sara Duterte hat den Präsidentschaftswahlkampf des Landes für 2028 auf den Kopf gestellt.",
-   "location": "Philippinen"
+  "1b3c9a31abc0": {
+   "title": "Überschwemmungen und starke Regenfälle im Zusammenhang mit El Niño führen in Ecuador zu Todesfällen",
+   "summary": "Starke Überschwemmungen und heftige Regenfälle, angeheizt von El-Niño-Stürmen, haben westecuadorianische Städte wie San Vicente und Manta getroffen. Rettungsdienste und Einsatzkräfte suchen nach Überlebenden, nachdem die Wetterereignisse Verwüstungen angerichtet haben. Berichten zufolge sind mindestens 11 bis 12 Menschen ums Leben gekommen, weitere werden vermisst.",
+   "whyItMatters": "Präsident Daniel Noboa erklärte wegen der starken Regenfälle und Überschwemmungen den Ausnahmezustand.",
+   "location": "Ecuador"
   },
-  "d6a36407c7c0": {
-   "title": "Trump sagt, ein Treffen mit Kim Jong Un werde irgendwann nächstes Jahr stattfinden",
-   "summary": "Der US-Präsident Donald Trump erklärte, ein Treffen mit dem nordkoreanischen Führer Kim Jong Un werde irgendwann im nächsten Jahr angesetzt. Bei einem Treffen mit dem südkoreanischen Präsidenten Lee Jae Myung erwähnte Trump zudem Pläne für ein Treffen mit Kim Jong Un.",
+  "7f8f78dd2c59": {
+   "title": "Frankreich setzt Polizei ein – angesichts von Protesten gegen die Lebenshaltungskosten und der Festnahme Hunderte",
+   "summary": "Die französischen Behörden setzten 70.000 Polizeikräfte ein und verhängten Beschränkungen vor den Protesten gegen die Lebenshaltungskosten. Schätzungsweise 73.000 Menschen beteiligten sich landesweit, wobei Berichte über Festnahmen an verschiedenen Orten vorliegen, darunter 5.500 in Paris.",
    "whyItMatters": null,
-   "location": "Südkorea"
+   "location": "Frankreich"
   },
-  "0d98a2bfd224": {
-   "title": "US-Außenministerium nimmt somalische Flüchtlinge ins Visier für Abschiebung",
-   "summary": "Das US-Außenministerium hat unter dem Außenminister Marco Rubio festgestellt, dass Tausende somalische Flüchtlinge, die unter besonderem humanitärem Status aufgenommen wurden, einer Abschiebung ausgesetzt sein könnten. Das Ministerium erklärte, diese Flüchtlinge stellten eine potenzielle Bedrohung für die nationale Sicherheit dar und hätten „ernste negative außenpolitische Folgen“.",
-   "whyItMatters": "Das US-Außenministerium behauptet, somalische Flüchtlinge stellten eine „anhaltende terroristische Bedrohung“ für die USA dar.",
+  "8f741687d83d": {
+   "title": "EU-Chef und Rumänien machen Russland für Drohnenangriffe auf Schiffe im Schwarzen Meer verantwortlich",
+   "summary": "Der Präsident des Europäischen Rates, Antonio Costa, verurteilte die Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer vor der Küste Rumäniens als rücksichtslose Handlungen. Der rumänische Präsident Nicușor Dan beschuldigte Russland, am Freitag die Drohnenangriffe gestartet zu haben, und erklärte, es bestehe kein Zweifel, dass es sich um russische Aggression handele.",
+   "whyItMatters": "Die Angriffe stellen eine ernsthafte Bedrohung für die maritime Sicherheit dar.",
+   "location": "Rumänien"
+  },
+  "c1fec89a78a0": {
+   "title": "Huthi-Angriffe auf saudische Energieanlagen führen zu saudischen Ankündigungen einer Gegenreaktion",
+   "summary": "Die Huthi-Rebellen im Jemen behaupteten, Energieanlagen in ganz Saudi-Arabien angegriffen zu haben, darunter Kraftwerke und Raffinerien in Dschizan und Riad. Die von Saudi-Arabien geführten Koalitionstruppen reagierten auf einen Drohnenangriff auf eine Gaslageranlage in Dschidda; ein Sprecher kündigte eine „entschlossene Reaktion“ an.",
+   "whyItMatters": "Die Kämpfe haben sich seitdem verschärft, als die mit dem Iran verbündeten Rebellen im September wichtiges Gebiet entlang der Küste des Roten Meeres eroberten.",
+   "location": "Saudi-Arabien und Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Somalische Flüchtlinge in US-Bundesstaaten könnten wegen Sicherheitsbedenken abgeschoben werden",
+   "summary": "Das US-Außenministerium hat erklärt, dass Tausende somalische Flüchtlinge in den Vereinigten Staaten, die keinen Status als dauerhafter Einwohner haben, abgeschoben werden könnten. Außenminister Marco Rubio stellte fest, dass diese Personen eine potenzielle Bedrohung für die nationale Sicherheit darstellen. Mit diesem Schritt kann das Ministerium für Innere Sicherheit mit Abschiebungsverfahren beginnen.",
+   "whyItMatters": "Die US-Regierung behauptet, die Flüchtlinge stellten eine „anhaltende terroristische Bedrohung“ oder „ernste nachteilige außenpolitische Folgen“ dar.",
    "location": "Vereinigte Staaten"
+  },
+  "4a79ba13b1af": {
+   "title": "US-Vizepräsident JD Vance bei Konservativer Parteikonvention ausgepfiffen",
+   "summary": "Vizepräsident JD Vance sprach bei der AmericaFest-Veranstaltung, die von Turning Point USA organisiert wurde. Während seiner Rede wurde er von einigen Teilnehmern ausgepfiffen; unter den Rufen waren „Nie Vance“ und „Beende den Krieg“.",
+   "whyItMatters": "Der Vorfall hat hitzige Auseinandersetzungen innerhalb der Rechten hervorgehoben, die seine Chancen als potenzieller Präsidentschaftskandidat beeinflussen könnten.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Russische Drohnen verwandeln ukrainische Stadt in Tötungszone",
+   "summary": "Berichten zufolge haben russische Drohnen die Stadt Kramatorsk im Osten der Ukraine in eine Tötungszone verwandelt. Im Stadtzentrum sind in überwiegend verlassenen Gebäuden Fenster zertrümmert, und die Straßen sind spärlich besiedelt; einige Bewohner schaffen lebensnotwendige Dinge durch den Schnee.",
+   "whyItMatters": null,
+   "location": "Ukraine"
   }
  }
 }

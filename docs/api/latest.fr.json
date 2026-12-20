@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-19",
- "overview": "Parmi les événements mondiaux de la journée figurent des développements politiques majeurs aux États-Unis, tels que le Congrès contournant un veto présidentiel, ainsi que des tensions internationales liées au commerce et à la présence militaire. D'autres informations importantes portent sur des catastrophes naturelles au Japon, des procédures judiciaires dans divers pays et des discussions diplomatiques entre dirigeants mondiaux.",
+ "date": "2026-12-20",
+ "overview": "Les événements mondiaux de la journée incluent des troubles politiques à Tel-Aviv et en France, ainsi que des actions militaires dans les Caraïbes et le Pacifique. Les tensions internationales sont également élevées, avec des accusations d'implication russe dans des attaques en Serbie et en mer Noire, tandis que des catastrophes naturelles frappent l'Équateur.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "Le Congrès américain outrepasse le veto de Trump sur le projet de loi sur les documents Epstein",
-   "summary": "Les parlementaires américains du Congrès ont contourné jeudi le veto du président Donald Trump sur la loi sur la transparence relative aux dossiers Epstein II. Le projet de loi, qui vise à rendre publics davantage de documents liés à Jeffrey Epstein, est désormais entré en vigueur. L'administration Trump envisage de contester juridiquement la nouvelle loi.",
-   "whyItMatters": "Certains ont qualifié ce vote de grande victoire et de réprimande cinglante du Congrès.",
-   "location": "États-Unis"
+  "6bd092c0716c": {
+   "title": "Les manifestations à Tel-Aviv contre le nouveau gouvernement israélien dégénèrent en violences",
+   "summary": "Des milliers de manifestants antigouvernementaux se sont rassemblés samedi à Tel-Aviv contre le nouveau gouvernement israélien dirigé par Gadi Eisenkot. L'ancien Premier ministre Benjamin Netanyahu s'est adressé à la foule, l'exhortant à poursuivre les manifestations. Les protestations ont tourné à la violence, faisant 29 policiers blessés et entraînant au moins 45 arrestations.",
+   "whyItMatters": "Les manifestations représentent une démonstration significative contre le nouveau gouvernement suite au changement de direction.",
+   "location": "Israël"
   },
-  "8bf3cf506b75": {
-   "title": "Un homme condamné à plus de 35 ans de prison pour le meurtre du PDG d'une compagnie d'assurance santé américaine",
-   "summary": "Luigi Mangione a été condamné à plus de 35 ans de prison fédérale pour le meurtre, en 2024, du PDG d'UnitedHealthcare, Brian Thompson. Mangione a admis avoir harcelé et abattu cet dirigeant jusqu'à la mort sur un trottoir de Manhattan en août. La condamnation a mis fin à une procédure judiciaire de deux ans.",
-   "whyItMatters": "Ce meurtre a mis au jour une profonde colère du public envers le système de santé américain.",
-   "location": "États-Unis"
+  "764625e9ce57": {
+   "title": "Des frappes américaines contre des navires présumés de trafic de drogue font des victimes dans les Caraïbes et le Pacifique",
+   "summary": "Les forces armées américaines ont mené des frappes contre des navires présumés impliqués dans le trafic de drogue. Une frappe dans les Caraïbes aurait fait quatre morts, tandis qu'une attaque distincte dans l'est du Pacifique n'aurait laissé que trois survivants.",
+   "whyItMatters": "Ces frappes font partie de la campagne de l'administration Trump contre des trafiquants de drogue présumés.",
+   "location": "Caribéen et Pacifique"
   },
-  "22474a4aa7fa": {
-   "title": "La Première ministre britannique Burnham défend le plan d'abolition de la Chambre des lords",
-   "summary": "Le Premier ministre britannique Andy Burnham a proposé de remplacer la Chambre des lords, non élue, par un Sénat des nations et des régions élu. Burnham a nié créer une rupture avec le roi Charles au sujet de ce plan, déclarant qu'il prendrait en compte les préoccupations du monarque. Buckingham Palace a publié un communiqué concernant ces propositions.",
-   "whyItMatters": "Le projet de remplacer la chambre législative supérieure mettrait fin aux pairies à vie détenues par les amis et collègues des prédécesseurs.",
-   "location": "Royaume-Uni"
-  },
-  "ac923f99ffe1": {
-   "title": "L'Ukraine frappe le pont ferroviaire de Kertch reliant la Russie à la Crimée",
-   "summary": "L'Ukraine a mené une attaque aérienne sur le pont de Crimée qui relie la péninsule de Crimée à la Russie. À la suite de l'attaque, la circulation ferroviaire a été temporairement suspendue sur l'ouvrage. Les autorités russes ont indiqué qu'une inspection n'avait révélé aucun dommage critique à la structure.",
-   "whyItMatters": "Le pont est décrit comme un symbole de l'occupation russe.",
-   "location": "Crimée"
-  },
-  "51457f71afde": {
-   "title": "Trump menace de retirer les troupes américaines de Corée du Sud en raison du déficit commercial",
-   "summary": "Lors d'une réunion vendredi à son complexe hôtelier Mar-a-Lago en Floride, Donald Trump a fait pression sur le président sud-coréen Lee Jae Myung au sujet du déséquilibre commercial et du coût du stationnement de troupes américaines en Corée du Sud. Trump a déclaré que si un accord ne pouvait être trouvé, les États-Unis devraient partir. La Corée du Sud a indiqué que les deux dirigeants étaient convenus de poursuivre les consultations.",
-   "whyItMatters": "La menace lie l’avenir de la présence militaire américaine en Corée du Sud aux relations commerciales bilatérales.",
-   "location": "Corée du Sud"
-  },
-  "bd40e89e2cbe": {
-   "title": "Un séisme de magnitude 7,2 frappe au large d'Hokkaido ; un avis de méga-séisme a été émis",
-   "summary": "Un puissant séisme en mer, d'une magnitude de 7,2, a frappé vendredi près de l'île du Hokkaido, au nord du Japon. À la suite du séisme, l'Agence météorologique japonaise a émis un avis de « mégaséisme » pour le Hokkaido et six autres préfectures situées sur la côte nord-est du Japon. Les autorités ont également averti que la probabilité qu'un séisme de magnitude 8 se produise dans un délai d'une semaine était passée de 0,1 % à 1 %.",
-   "whyItMatters": "L'avis a exhorté à la vigilance en raison du risque d'une nouvelle activité sismique importante.",
-   "location": "Japon"
-  },
-  "babe383c9291": {
-   "title": "Soldat américain condamné pour fraude par télécommunication dans des paris sur le renversement de Maduro",
-   "summary": "Un soldat américain, Gannon Ken Van Dyke, a été reconnu coupable de fraude par télécommunication liée à des paris placés sur le renversement du dirigeant vénézuélien Nicolas Maduro. Les accusations portaient sur des paris totalisant 400 000 dollars sur Polymarket, et Van Dyke a été acquitté de quatre autres chefs d'accusation.",
+  "213d6b38fd84": {
+   "title": "Les services de renseignement américains accusent des espions russes de l'explosion mortelle dans une usine serbe",
+   "summary": "Une explosion dans une usine de l'usine Pva Iskra en Serbie, le 12 décembre, a fait au moins 16 morts et plus de 1 700 blessés. Les services de renseignement américains soupçonnent des espions militaires russes d'être responsables de l'explosion. La Serbie sollicite une aide internationale pour enquêter sur l'incident.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Serbie"
   },
-  "9f05d0bf6fa4": {
-   "title": "La vice-présidente philippine Sara Duterte condamnée lors du vote de destitution",
-   "summary": "Sara Duterte, vice-présidente des Philippines, a été destituée de ses fonctions après que des sénateurs philippins l'ont reconnue coupable d'avoir accumulé une fortune inexplicable. Suite à cette condamnation, elle a accepté sa destitution et a demandé à ses partisans de ne pas manifester. Duterte a également déclaré que son procès en destitution avait été truqué et qu'elle déciderait de ses prochaines étapes l'année prochaine.",
-   "whyItMatters": "La mise en accusation de la vice-présidente Sara Duterte a bouleversé la course présidentielle de 2028 dans le pays.",
-   "location": "Philippines"
+  "1b3c9a31abc0": {
+   "title": "Inondations et fortes pluies liées à El Niño font des morts en Équateur",
+   "summary": "De fortes inondations et de lourdes pluies alimentées par les tempêtes liées à El Niño ont frappé des villes de l'ouest de l'Équateur, dont San Vicente et Manta. Les services d'urgence et les secouristes recherchent des survivants après que ces phénomènes météorologiques ont causé des destructions. Selon les rapports, au moins 11 à 12 personnes sont mortes, et d'autres sont portées disparues.",
+   "whyItMatters": "Le président Daniel Noboa a déclaré l'état d'urgence en raison des fortes pluies et des inondations.",
+   "location": "Équateur"
   },
-  "d6a36407c7c0": {
-   "title": "Trump affirme qu'une rencontre avec Kim Jong Un aura lieu d'ici la fin de l'année prochaine",
-   "summary": "Le président américain Donald Trump a déclaré qu'une rencontre avec le dirigeant nord-coréen Kim Jong Un serait programmée à une date ultérieure de l'année prochaine. Lors d'une rencontre avec le président sud-coréen Lee Jae Myung, Trump a également évoqué des projets de rencontre avec Kim Jong Un.",
+  "7f8f78dd2c59": {
+   "title": "La France déploie la police face aux manifestations contre le coût de la vie et à l'arrestation de centaines de personnes",
+   "summary": "Les autorités françaises ont déployé 70 000 policiers et imposé des restrictions en vue des manifestations contre le coût de la vie. Environ 73 000 personnes ont participé dans tout le pays, avec des informations faisant état d'arrestations à divers endroits, dont 5 500 à Paris.",
    "whyItMatters": null,
-   "location": "Corée du Sud"
+   "location": "France"
   },
-  "0d98a2bfd224": {
-   "title": "Le département d'État américain cible les réfugiés somaliens en vue de leur expulsion",
-   "summary": "Le département d'État américain, par l'intermédiaire du secrétaire d'État Marco Rubio, a déterminé que des milliers de réfugiés somaliens admis au titre d'un statut humanitaire spécial pourraient faire l'objet d'une déportation. Le département a indiqué que ces réfugiés représentaient une menace potentielle pour la sécurité nationale et entraînaient des « conséquences néfastes graves pour la politique étrangère ».",
-   "whyItMatters": "Le département d'État américain affirme que les réfugiés somaliens représentent une « menace terroriste persistante » pour les États-Unis.",
+  "8f741687d83d": {
+   "title": "Le chef de l’UE et la Roumanie accusent la Russie des attaques de drones en mer Noire contre des navires",
+   "summary": "Le président du Conseil européen, Antonio Costa, a condamné les attaques de drones contre trois navires marchands en mer Noire au large des côtes de la Roumanie comme des actes téméraires. Le président roumain Nicușor Dan a accusé la Russie d'avoir lancé ces attaques de drones vendredi, affirmant qu'il ne faisait aucun doute qu'il s'agissait d'une agression russe.",
+   "whyItMatters": "Ces attaques représentent une menace sérieuse pour la sécurité maritime.",
+   "location": "Roumanie"
+  },
+  "c1fec89a78a0": {
+   "title": "Les attaques des Houthis contre des installations énergétiques saoudiennes poussent l'Arabie saoudite à promettre une riposte",
+   "summary": "Les Houthis du Yémen ont affirmé avoir ciblé des installations énergétiques à travers l'Arabie saoudite, notamment des centrales électriques et des raffineries à Djazzan et Riyad. Les forces de la coalition dirigée par l'Arabie saoudite ont réagi à une attaque par drone contre une installation de stockage de gaz à Djeddah, un porte-parole ayant promis une \"réponse ferme\".",
+   "whyItMatters": "Les combats se sont intensifiés depuis que les rebelles alignés sur l'Iran ont capturé un territoire stratégique le long de la côte de la mer Rouge en septembre.",
+   "location": "Arabie saoudite et Yémen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Des réfugiés somaliens dans des États américains pourraient faire face à une déportation en raison de préoccupations liées à la sécurité",
+   "summary": "Le département d'État américain a déclaré que des milliers de réfugiés somaliens aux États-Unis qui ne bénéficient pas du statut de résident permanent pourraient être déportés. Le secrétaire d'État Marco Rubio a estimé que ces personnes représentaient une menace potentielle pour la sécurité nationale. Cette mesure permet au département de la Sécurité intérieure d'engager des procédures d'éloignement.",
+   "whyItMatters": "Le gouvernement américain affirme que les réfugiés représentent une « menace terroriste persistante » ou des « conséquences néfastes graves pour la politique étrangère ».",
    "location": "États-Unis"
+  },
+  "4a79ba13b1af": {
+   "title": "Le vice-président américain JD Vance s'est fait hué lors de la convention conservatrice",
+   "summary": "Le vice-président JD Vance s'est exprimé lors de l'événement AmericaFest, organisé par Turning Point USA. Au cours de son discours, il a été hué par certains participants, qui ont scandé des slogans tels que « Jamais Vance » et « Mettez fin à la guerre ».",
+   "whyItMatters": "L'incident a mis en lumière des querelles vives au sein de l'aile droite, qui pourraient affecter ses perspectives en tant que candidat potentiel à la présidence.",
+   "location": "États-Unis"
+  },
+  "e08b13de8427": {
+   "title": "Des drones russes transforment une ville ukrainienne en zone de mort",
+   "summary": "Selon les informations, des drones russes auraient transformé la ville de Kramatorsk, dans l'est de l'Ukraine, en zone mortelle. Le centre-ville présente des fenêtres explosées dans des bâtiments pour la plupart abandonnés, et les rues sont peu peuplées, quelques résidents transportant leurs besoins essentiels à travers la neige.",
+   "whyItMatters": null,
+   "location": "Ukraine"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-19",
- "overview": "A mai globális események közé tartoznak az Egyesült Államokban bekövetkezett jelentős politikai fejlemények, például hogy a Kongresszus felülírta a elnöki vétót, valamint a kereskedelemmel és a katonai jelenléttel kapcsolatos nemzetközi feszültségek. A többi fontos hír között szerepelnek a természeti katasztrófák Japánban, a különböző országokban zajló jogi eljárások, valamint a világ vezetői közötti diplomáciai tárgyalások.",
+ "date": "2026-12-20",
+ "overview": "A mai globális események között szerepel a politikai zavargás Tel-Avivban és Franciaországban, valamint katonai műveletek a Karib-térségben és a Csendes-óceánon. A nemzetközi feszültségek is magasak: vádak merülnek fel Oroszország részvételével kapcsolatban Szerbiában és a Fekete-tengeren elkövetett támadásokban, miközben természeti katasztrófák érintik Ecuadort.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "Az amerikai Kongresszus felülírja Trump vétóját az Epstein-anyagokról szóló törvényjavaslaton",
-   "summary": "A Kongresszusban lévő amerikai törvényhozók csütörtökön felülírták Donald Trump elnök vétóját az Epstein-fájlok átláthatósági törvényéről II. című törvényjavaslaton. A Jeffrey Epsteinhez kapcsolódó további iratok közzétételét célzó törvényjavaslat most hatályba lépett. A Trump-adminisztráció jogi kihívást fontolgat a új törvény ellen.",
-   "whyItMatters": "Egyesek jelentős győzelmeként és a Kongresszus megrázó megtorlásaként írták le a szavazást.",
-   "location": "Egyesült Államok"
+  "6bd092c0716c": {
+   "title": "A Tel-Avivban az új izraeli kormány elleni tiltakozások erőszakká fajulnak",
+   "summary": "Szombaton több ezer kormányellenes tüntető gyűlt össze Tel-Avivban Gadi Eisenkot vezette új izraeli kormány ellen. Benjamin Netanjahu, az előző miniszterelnök szólt a tömeghez, és arra buzdította őket, hogy folytassák a tüntetést. A tüntetések erőszakossá váltak, aminek következtében 29 rendőr sérült meg, és legalább 45 embert letartóztattak.",
+   "whyItMatters": "A tiltakozások jelentős demonstrációt jelentenek az új kormány ellen a vezetésváltás után.",
+   "location": "Izrael"
   },
-  "8bf3cf506b75": {
-   "title": "Férfit több mint 35 évre ítéltek az Egyesült Államok egészségbiztosítási vállalatának vezérigazgatójának megölése miatt",
-   "summary": "Luigi Mangionét több mint 35 évre szövetségi börtönre ítélték az UnitedHealthcare vezérigazgatójának, Brian Thompsonnak 2024-es megölése miatt. Mangione elismerte, hogy augusztusban Manhattanon egy járdán üldözte és halálosan lelőtte a vezetőt. Az ítélethirdetéssel zárult le a két éves jogi eljárás.",
-   "whyItMatters": "A gyilkosság feltárta a közvélemény mély haragját az USA egészségügyi rendszere miatt.",
-   "location": "Egyesült Államok"
+  "764625e9ce57": {
+   "title": "Az Egyesült Államok által feltételezett droghajók ellen elvégzett támadások áldozatokkal járnak a Karib-térségben és a Csendes-óceánon",
+   "summary": "Az amerikai hadsereg támadásokat hajtott végre olyan hajók ellen, amelyek állítólag drogdílerkedésben vettek részt. Egy karibi támadásról beszámolók szerint négy ember halt meg, míg egy külön támadás a csendes-óceán keleti részén három túlélőt hagyott maga után.",
+   "whyItMatters": "Ezek a támadások a Trump-adminisztráció az úgynevezett drogdílerek elleni kampányának részét képezik.",
+   "location": "Karib-tenger és Csendes-óceán"
   },
-  "22474a4aa7fa": {
-   "title": "A brit miniszterelnök, Burnham védi a Lordok Házának felszámolására irányuló tervet",
-   "summary": "Andy Burnham brit miniszterelnök javasolta, hogy az el nem választott Lordok Házát az Nemzetek és Régiók választott Szenátusa váltsa fel. Burnham tagadta, hogy a terv miatt szakadék alakult volna ki köztte és III. Károly király között, és kijelentette, hogy figyelembe veszi a monarcha aggályait. A Buckingham-palota nyilatkozatot adott ki a javaslatokról.",
-   "whyItMatters": "A felső törvényhozó kamara helyettesítésére irányuló terv véget vetne az elődök barátainak és munkatársainak életen át tartó pártsági címének.",
-   "location": "Egyesült Királyság"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukrajna támadja a Krímhez összekötő Kercsi vasúti hidat Oroszországgal",
-   "summary": "Ukrajna légi támadást hajtott végre a Krím-félszigetet Oroszországhoz kötő Kercsi hídon. A támadás után a híd teljes hossza mentén ideiglenesen felfüggesztették a vasúti közlekedést. Az orosz hatóságok közölték, hogy egy ellenőrzés nem talált súlyos károsodást a szerkezeten.",
-   "whyItMatters": "A hidat Oroszország megszállásának szimbólumaként írják le.",
-   "location": "Krím"
-  },
-  "51457f71afde": {
-   "title": "Trump fenyegetéssel él, hogy kivonja az amerikai csapatokat Dél-Koreából a kereskedelmi deficit miatt",
-   "summary": "Pénteken Floridában, a Mar-a-Lago nyaralójában tartott találkozón Donald Trump nyomást gyakorolt Dél-Korea elnökére, Lee Jae Myungra a kereskedelmi egyensúlyhiány és az Egyesült Államok csapatainak Dél-Koreában történő tartózkodásának költsége tekintetében. Trump azt nyilatkozta, hogy ha nem sikerül megállapodásra jutni, az Egyesült Államoknak el kell távoznia. Dél-Korea közölte, hogy a két vezető egyetértett abban, hogy folytatják a konzultációkat.",
-   "whyItMatters": "A fenyegetés az Egyesült Államok dél-koreai katonai jelenlétének jövőjét a kétoldalú kereskedelmi kapcsolathoz köti.",
-   "location": "Dél-Korea"
-  },
-  "bd40e89e2cbe": {
-   "title": "7,2-es erősségű földrengés rázta meg Hokkaidó környékét; megaföldrengésre vonatkozó figyelmeztetést adtak ki",
-   "summary": "Pénteken erős tengerentúli földrengés, 7,2-es magnitúdóval sújtotta Japán északi Hokkaido szigete közelében. A földrengés után a Japán Meteorológiai Ügynökség „megafoldrengés” figyelmeztetést adott ki Hokkaidóra és Japán északkeleti partvidékén található hat további prefektúrára. Tisztviselők arra is figyelmeztettek, hogy egy héten belül 8-as magnitúdójú földrengés bekövetkezésének valószínűsége 0,1%-ról 1%-ra nőtt.",
-   "whyItMatters": "Az ajánlás fokozott éberségre szólított fel a további jelentős szeizmikus aktivitás lehetősége miatt.",
-   "location": "Japán"
-  },
-  "babe383c9291": {
-   "title": "USA-i katonát ítéltek el elektronikus csalás miatt Maduro eltávolítására tett fogadásokban",
-   "summary": "Egy amerikai katonát, Gannon Ken Van Dyket bűnösnek találtak a venezuelai vezető, Nicolás Maduro eltávolítására tett fogadásokhoz kapcsolódó elektronikus csalásban. A vádak 400 000 dollár összegű, Polymarketen tett fogadásokat érintettek, Van Dyket pedig négy további vádban felmentették.",
+  "213d6b38fd84": {
+   "title": "Az amerikai hírszerzés orosz kémeket okol a szerb gyár halálos robbanásáért",
+   "summary": "A december 12-én Szerbiában, a PVA Iskra üzemben történt gyárrobbanásban legalább 16 ember halt meg, és több mint 1700-en sérültek meg. Az amerikai hírszerzés azt gyanítja, hogy orosz katonai hírszerzők voltak felelősek a robbanásért. Szerbia nemzetközi segítséget kér az eset vizsgálatához.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Szerbia"
   },
-  "9f05d0bf6fa4": {
-   "title": "Filippínó alelnök, Sara Duterte elítélt a megvesztegetés miatti impeachment-szavazáson",
-   "summary": "Sara Duterte, a Fülöp-szigetek alelnöke hivatalából eltávolították, miután a fülöp-szigeti szenátorok elítélték azt, hogy magyarázat nélküli vagyonra tett szert. Az ítélet után elfogadta az eltávolítását, és arra kérte követőit, hogy ne tiltakozzanak. Duterte azt is megjegyezte, hogy az impeachment-perét megcsinálták, és hogy jövő évben dönt a további lépéseiről.",
-   "whyItMatters": "Sara Duterte alelnök impeachmentje felborította az ország 2028-as elnöki versenyét.",
-   "location": "Filippínák"
+  "1b3c9a31abc0": {
+   "title": "Az El Niñohoz kapcsolódó árvizek és heves esőzések haláleseteket okoznak Ekvádorban",
+   "summary": "Az El Niño viharai által fokozott intenzitású árvizek és heves esőzések sújtották Ecuador nyugati városait, köztük San Vicentét és Mantát. A vészhelyzeti szolgálatok és a mentők túlélőket keresnek azután, hogy az időjárási események pusztítást okoztak. Jelentések szerint legalább 11–12 ember halt meg, továbbiak pedig eltűntek.",
+   "whyItMatters": "Daniel Noboa elnök vészhelyzetet rendelt el az intenzív esőzések és árvizek miatt.",
+   "location": "Ecuador"
   },
-  "d6a36407c7c0": {
-   "title": "Trump szerint találkozója Kim Dzsong Unnal valamikor jövő évben lesz",
-   "summary": "Az Egyesült Államok elnöke, Donald Trump azt nyilatkozta, hogy találkozót tartanak Észak-Korea vezetőjével, Kim Dzsong Unnal valamikor jövő évben. Dél-Korea elnökével, Lee Jae Myunggal folytatott találkozó során Trump említette Kim Dzsong Unnal való találkozás terveit is.",
+  "7f8f78dd2c59": {
+   "title": "Franciaország rendőrséget telepít ki az életszínvonal elleni tiltakozások és százak letartóztatása közepette",
+   "summary": "A francia hatóságok 70 000 rendőrt telepítettek ki, és korlátozásokat vezettek be az életszínvonal elleni tiltakozások előtt. Becslések szerint országosan 73 000 ember vett részt, és jelentések születtek letartóztatásokról különböző helyeken, köztük 5 500-ről Párizsban.",
    "whyItMatters": null,
-   "location": "Dél-Korea"
+   "location": "Franciaország"
   },
-  "0d98a2bfd224": {
-   "title": "Az Egyesült Államok Külügyminisztériuma kiutasításra célozza a szomáliai menekülteket",
-   "summary": "Az Egyesült Államok Külügyminisztériuma Marco Rubio külügyminiszter útján megállapította, hogy az egyedi humanitárius státusz alapján befogadott ezrek számára fennállhat a kiutasítás veszélye. A minisztérium közölte, hogy ezek a menekültek potenciális fenyegetést jelentenek a nemzeti biztonságra, és „súlyos kedvezőtlen külpolitikai következményekkel” járnak.",
-   "whyItMatters": "Az Egyesült Államok Külügyminisztériuma azt állítja, hogy a szomáliai menekültek „folyamatos terrorista fenyegetést” jelentenek az Egyesült Államokra.",
+  "8f741687d83d": {
+   "title": "Az EU vezetője és Románia Oroszországot okolja a Fekete-tengeri drón támadásokért hajók ellen",
+   "summary": "Az Európai Tanács elnöke, Antonio Costa felelőtlen lépéseknek nevezte a romániai partoktól a Fekete-tengeren három kereskedelmi hajó ellen elkövetett drón támadást. Románia elnöke, Nicusor Dan azt állította, hogy Oroszország indította meg a pénteki drón támadásokat, és hangsúlyozta, hogy nincs kétség afelől, hogy orosz agresszióról van szó.",
+   "whyItMatters": "A támadások komoly fenyegetést jelentenek a tengeri biztonságra.",
+   "location": "Románia"
+  },
+  "c1fec89a78a0": {
+   "title": "A hútita támadások Szaúd-Arábia energia létesítményei ellen Szaúd-Arábia válaszlépésre tett ígéretéhez vezetnek",
+   "summary": "Jemen hútijai azt állították, hogy célba vették az egész Szaúd-Arábiában elhelyezkedő energialétesítményeket, beleértve a Jazanban és Rijádban található erőműveket és finomítókat. A szaúdi vezette koalíciós erők válaszoltak egy drón támadásra egy gáztároló létesítmény ellen Dzsiddában, egy szóvivő pedig „határozott választ” ígért.",
+   "whyItMatters": "A harcok fokozódtak azóta, hogy az Iránnal szövetséges lázadók szeptemberben elfoglalták a Vörös-tenger partján húzódó kulcsfontosságú területeket.",
+   "location": "Szaúd-Arábia és Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Az Egyesült Államok államaiban a szomáliai menekültek biztonsági aggályok miatt kiutasításnak lehetnek kitéve",
+   "summary": "Az Egyesült Államok Külügyminisztériuma közölte, hogy az Egyesült Államokban tartózkodó, állandó lakos státusszal nem rendelkező több ezer szomáliai menekültet kiutasíthatnak. Marco Rubio külügyminiszter megállapította, hogy ezek a személyek potenciális nemzetbiztonsági fenyegetést jelentenek. Ez a lépés lehetővé teszi a Belbiztonsági Minisztérium számára, hogy elkezdje a kiutasítási eljárásokat.",
+   "whyItMatters": "Az amerikai kormány azt állítja, hogy a menekültek „folyamatos terrorista fenyegetést” vagy „súlyos kedvezőtlen külpolitikai következményeket” jelentenek.",
    "location": "Egyesült Államok"
+  },
+  "4a79ba13b1af": {
+   "title": "Az Egyesült Államok alelnöke, JD Vance gúnyolódott a konzervatív konvención",
+   "summary": "JD Vance alelnök beszédet tartott a Turning Point USA által szervezett AmericaFest eseményen. Beszéde során néhány résztvevő gúnyolódott rajta, a skandálások között szerepelt az „Soha Vance” és a „Végezz a háborúnak”.",
+   "whyItMatters": "Az esemény rávilágított a jobboldalon belüli heves vitákra, amelyek hatással lehetnek arra, hogy milyen kilátásai vannak potenciális elnökjelöltként.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Orosz drónok ukrán várost halálos zónává alakítanak",
+   "summary": "Jelentések szerint orosz drónok Ukrajna keleti részén található Kramatorszk városát halálos zónává tették. A városközpontban többnyire elhagyott épületekben szétrobbant ablakok láthatók, az utakon pedig ritkán van ember: néhány lakos hordja a nélkülözhetetlen dolgait a hóban.",
+   "whyItMatters": null,
+   "location": "Ukrajna"
   }
  }
 }

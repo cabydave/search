@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-19",
- "overview": "Peristiwa global hari ini mencakup perkembangan politik penting di Amerika Serikat, seperti Kongres yang mengesampingkan veto presiden, serta ketegangan internasional terkait perdagangan dan kehadiran militer. Berita utama lainnya membahas bencana alam di Jepang, proses hukum di berbagai negara, dan pembahasan diplomatik antarpemimpin dunia.",
+ "date": "2026-12-20",
+ "overview": "Peristiwa global hari ini mencakup kerusuhan politik di Tel Aviv dan Prancis, bersamaan dengan tindakan militer di Karibia dan Pasifik. Ketegangan internasional juga tinggi, dengan tuduhan keterlibatan Rusia dalam serangan di Serbia dan Laut Hitam, sementara bencana alam memengaruhi Ekuador.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "Kongres AS Mengabaikan Veto Trump terhadap Rancangan Undang-Undang Rekaman Epstein",
-   "summary": "Para anggota legislatif AS di Kongres pada Kamis menolak veto Presiden Donald Trump terhadap Undang-Undang Transparansi Berkas Epstein II. Rancangan undang-undang yang bertujuan untuk merilis lebih banyak catatan terkait Jeffrey Epstein kini telah berlaku. Pemerintahan Trump sedang mempertimbangkan gugatan hukum terhadap undang-undang baru tersebut.",
-   "whyItMatters": "Pemungutan suara itu digambarkan sebagian pihak sebagai kemenangan besar dan teguran telak dari Kongres.",
-   "location": "Amerika Serikat"
+  "6bd092c0716c": {
+   "title": "Protes Tel Aviv Terhadap Pemerintah Israel Baru Berubah Menjadi Kekerasan",
+   "summary": "Ribuan pengunjuk rasa anti-pemerintah berkumpul di Tel Aviv pada hari Sabtu menentang pemerintah Israel baru yang dipimpin oleh Gadi Eisenkot. Mantan Perdana Menteri Benjamin Netanyahu berpidato di hadapan kerumunan, mendesak mereka untuk terus melakukan protes. Aksi protes berubah menjadi kekerasan, mengakibatkan 29 petugas polisi terluka dan setidaknya 45 orang ditangkap.",
+   "whyItMatters": "Protes-protes tersebut merupakan demonstrasi penting terhadap pemerintah baru setelah perubahan kepemimpinan.",
+   "location": "Israel"
   },
-  "8bf3cf506b75": {
-   "title": "Pria Dijatuhi Hukuman Lebih dari 35 Tahun karena Membunuh CEO Asuransi Kesehatan AS",
-   "summary": "Luigi Mangione dijatuhi hukuman lebih dari 35 tahun penjara federal atas pembunuhan CEO UnitedHealthcare, Brian Thompson, pada 2024. Mangione mengakui telah melakukan pelecehan dan menembak mati eksekutif tersebut di trotoar Manhattan pada Agustus. Putusan hukuman itu menandai berakhirnya proses hukum selama dua tahun.",
-   "whyItMatters": "Pembunuhan tersebut mengungkap kemarahan publik yang mendalam terhadap sistem layanan kesehatan AS.",
-   "location": "Amerika Serikat"
+  "764625e9ce57": {
+   "title": "Serangan AS terhadap Kapal Narkoba yang Diduga Menyebabkan Korban Jiwa di Karibia dan Pasifik",
+   "summary": "Militer AS melakukan serangan terhadap kapal-kapal yang diduga terlibat dalam perdagangan narkoba. Satu serangan di Karibia dilaporkan menewaskan empat orang, sementara serangan terpisah di Pasifik timur menyisakan tiga orang selamat.",
+   "whyItMatters": "Serangan-serangan ini merupakan bagian dari kampanye pemerintahan Trump terhadap para tersangka pengedar narkoba.",
+   "location": "Karibia dan Samudra Pasifik"
   },
-  "22474a4aa7fa": {
-   "title": "Perdana Menteri Inggris Burnham Membela Rencana untuk Menghapus Dewan Bangsawan",
-   "summary": "Perdana Menteri Inggris Andy Burnham mengusulkan penggantian House of Lords yang tidak dipilih melalui pemilu dengan Senat Bangsa dan Wilayah yang dipilih melalui pemilu. Burnham membantah telah menimbulkan perpecahan dengan Raja Charles terkait rencana tersebut, dengan menyatakan bahwa ia akan mempertimbangkan kekhawatiran sang monark. Istana Buckingham mengeluarkan pernyataan terkait usulan-usulan tersebut.",
-   "whyItMatters": "Rencana untuk mengganti majelis legislatif tingkat atas akan mengakhiri gelar kebangsawanan seumur hidup yang dipegang oleh teman dan rekan-rekan para pendahulu.",
-   "location": "Britania Raya"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukraina menyerang jembatan kereta api Kerch yang menghubungkan Rusia dengan Krimea",
-   "summary": "Ukraina melakukan serangan udara terhadap Jembatan Kerch yang menghubungkan Semenanjung Krimea dengan Rusia. Setelah serangan tersebut, lalu lintas kereta api di seluruh jembatan ditangguhkan sementara. Otoritas Rusia menyatakan bahwa pemeriksaan tidak menemukan kerusakan kritis pada struktur jembatan.",
-   "whyItMatters": "Jembatan ini digambarkan sebagai simbol pendudukan Rusia.",
-   "location": "Krimea"
-  },
-  "51457f71afde": {
-   "title": "Trump Ancam Menarik Pasukan AS dari Korea Selatan Akibat Defisit Perdagangan",
-   "summary": "Pada pertemuan di resor Mar-a-Lago-nya di Florida pada hari Jumat, Donald Trump menekan Presiden Korea Selatan Lee Jae Myung terkait ketidakseimbangan perdagangan dan biaya penempatan pasukan AS di Korea Selatan. Trump menyatakan bahwa jika kesepakatan tidak dapat dicapai, AS harus pergi. Korea Selatan menyatakan bahwa kedua pemimpin sepakat untuk melanjutkan konsultasi.",
-   "whyItMatters": "Ancaman tersebut mengaitkan masa depan kehadiran militer AS di Korea Selatan dengan hubungan perdagangan bilateral.",
-   "location": "Korea Selatan"
-  },
-  "bd40e89e2cbe": {
-   "title": "Gempa Bumi Magnitudo 7,2 Mengguncang Lepas Pantai Hokkaido; Peringatan Gempa Besar Dikeluarkan",
-   "summary": "Gempa bumi kuat di lepas pantai dengan magnitudo 7,2 mengguncang dekat pulau Hokkaido di utara Jepang pada hari Jumat. Setelah gempa tersebut, Badan Meteorologi Jepang mengeluarkan peringatan \"mega-gempa\" untuk Hokkaido dan enam prefektur lainnya di pesisir timur laut Jepang. Para pejabat juga memperingatkan bahwa kemungkinan terjadinya gempa bermagnitudo 8 dalam waktu satu minggu telah meningkat dari 0,1% menjadi 1%.",
-   "whyItMatters": "Pesan peringatan tersebut mendesak agar waspada mengingat potensi terjadinya aktivitas seismik signifikan lebih lanjut.",
-   "location": "Jepang"
-  },
-  "babe383c9291": {
-   "title": "Prajurit AS Dinyatakan Bersalah atas Penipuan Melalui Transfer Uang dalam Taruhan Soal Penggulingan Maduro",
-   "summary": "Seorang tentara AS, Gannon Ken Van Dyke, dinyatakan bersalah atas penipuan melalui telekomunikasi terkait taruhan yang dipasang pada penggulingan pemimpin Venezuela Nicolas Maduro. Tuduhan tersebut mencakup taruhan senilai total $400.000 di Polymarket, dan Van Dyke dibebaskan dari empat tuduhan lainnya.",
+  "213d6b38fd84": {
+   "title": "Intelejen AS Menyalahkan Mata-mata Rusia atas Ledakan Mematikan di Pabrik Serbia",
+   "summary": "Ledakan pabrik di pabrik PVA Iskra di Serbia pada 12 Desember menewaskan sedikitnya 16 orang dan melukai lebih dari 1.700 orang. Intelijen AS menduga mata-mata militer Rusia bertanggung jawab atas ledakan tersebut. Serbia sedang mencari bantuan internasional untuk menyelidiki insiden itu.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Serbia"
   },
-  "9f05d0bf6fa4": {
-   "title": "Wakil Presiden Filipina Sara Duterte Dinyatakan Bersalah dalam Pemungutan Suara Pemakzulan",
-   "summary": "Sara Duterte, Wakil Presiden Filipina, dicopot dari jabatannya setelah para senator Filipina menyatakan dia bersalah karena mengumpulkan kekayaan yang tidak dapat dijelaskan asal-usulnya. Setelah putusan bersalah tersebut, dia menerima pencopotannya dan meminta para pendukungnya untuk tidak melakukan protes. Duterte juga menyatakan bahwa persidangan pemakzulan terhadapnya telah dimanipulasi dan bahwa dia akan menentukan langkah selanjutnya pada tahun depan.",
-   "whyItMatters": "Pemakzulan Wakil Presiden Sara Duterte telah mengguncang persaingan presiden tahun 2028 di negara ini.",
-   "location": "Filipina"
+  "1b3c9a31abc0": {
+   "title": "Banjir dan hujan lebat yang terkait dengan El Niño menyebabkan kematian di Ekuador",
+   "summary": "Banjir parah dan hujan lebat yang dipicu badai El Niño telah melanda kota-kota di bagian barat Ekuador, termasuk San Vicente dan Manta. Layanan darurat dan tim penyelamat sedang mencari korban selamat setelah peristiwa cuaca tersebut menyebabkan kerusakan. Laporan menunjukkan bahwa setidaknya 11 hingga 12 orang telah tewas, dengan beberapa lainnya hilang.",
+   "whyItMatters": "Presiden Daniel Noboa menyatakan keadaan darurat akibat curah hujan lebat dan banjir.",
+   "location": "Ekuador"
   },
-  "d6a36407c7c0": {
-   "title": "Trump Mengatakan Pertemuan dengan Kim Jong Un Akan Terjadi Pada Suatu Saat Tahun Depan",
-   "summary": "Presiden AS Donald Trump menyatakan bahwa pertemuan dengan pemimpin Korea Utara Kim Jong Un akan dijadwalkan pada suatu waktu tahun depan. Dalam pertemuan dengan Presiden Korea Selatan Lee Jae Myung, Trump juga menyebut rencana untuk bertemu dengan Kim Jong Un.",
+  "7f8f78dd2c59": {
+   "title": "Prancis Mengerahkan Polisi di Tengah Aksi Protes Biaya Hidup dan Penangkapan Ratusan Orang",
+   "summary": "Otoritas Prancis mengerahkan 70.000 petugas polisi dan memberlakukan pembatasan menjelang protes soal biaya hidup. Diperkirakan 73.000 orang berpartisipasi di seluruh negeri, dengan laporan penangkapan di berbagai lokasi, termasuk 5.500 orang di Paris.",
    "whyItMatters": null,
-   "location": "Korea Selatan"
+   "location": "Prancis"
   },
-  "0d98a2bfd224": {
-   "title": "Departemen Luar Negeri AS Menargetkan Pengungsi Somalia untuk Dideportasi",
-   "summary": "Departemen Luar Negeri AS, melalui Menteri Luar Negeri Marco Rubio, menetapkan bahwa ribuan pengungsi Somalia yang diterima berdasarkan status kemanusiaan khusus dapat menghadapi deportasi. Departemen tersebut menyatakan bahwa para pengungsi ini menimbulkan ancaman potensial terhadap keamanan nasional dan menimbulkan \"konsekuensi kebijakan luar negeri yang merugikan secara serius\".",
-   "whyItMatters": "Departemen Luar Negeri AS menyatakan bahwa pengungsi Somalia merupakan \"ancaman teroris yang terus berlanjut\" bagi AS.",
+  "8f741687d83d": {
+   "title": "Pemimpin Uni Eropa dan Rumania Menyalahkan Rusia atas Serangan Drone di Laut Hitam terhadap Kapal",
+   "summary": "Ketua Dewan Eropa Antonio Costa mengutuk serangan drone terhadap tiga kapal dagang di Laut Hitam lepas pantai Rumania sebagai langkah yang ceroboh. Presiden Rumania Nicusor Dan menuduh Rusia melancarkan serangan drone pada hari Jumat, dengan menyatakan tidak ada keraguan bahwa itu adalah agresi Rusia.",
+   "whyItMatters": "Serangan-serangan tersebut menimbulkan ancaman serius terhadap keamanan maritim.",
+   "location": "Rumania"
+  },
+  "c1fec89a78a0": {
+   "title": "Serangan Houthi terhadap Fasilitas Energi Arab Saudi Memicu Janji Arab Saudi untuk Bertindak Balas",
+   "summary": "Houthi Yaman mengklaim telah menargetkan fasilitas energi di seluruh Arab Saudi, termasuk pembangkit listrik dan kilang minyak di Jazan dan Riyadh. Pasukan koalisi yang dipimpin Arab Saudi merespons serangan drone terhadap fasilitas penyimpanan gas di Jeddah, dengan seorang juru bicara berjanji akan memberikan \"respons tegas\".",
+   "whyItMatters": "Pertempuran semakin memanas sejak pemberontak yang bersekutu dengan Iran merebut wilayah penting di sepanjang pesisir Laut Merah pada bulan September.",
+   "location": "Arab Saudi dan Yaman"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Para Pengungsi Somalia di Negara Bagian AS Bisa Menghadapi Deportasi Karena Kekhawatiran Keamanan",
+   "summary": "Departemen Luar Negeri AS menyatakan bahwa ribuan pengungsi Somalia di Amerika Serikat yang tidak memiliki status penduduk tetap dapat dideportasi. Menteri Luar Negeri Marco Rubio menetapkan bahwa orang-orang ini merupakan ancaman potensial terhadap keamanan nasional. Langkah ini memungkinkan Departemen Keamanan Dalam Negeri untuk memulai prosedur pengusiran.",
+   "whyItMatters": "Pemerintah AS mengklaim bahwa para pengungsi menimbulkan \"ancaman teroris yang berkelanjutan\" atau \"konsekuensi kebijakan luar negeri yang merugikan secara serius\".",
    "location": "Amerika Serikat"
+  },
+  "4a79ba13b1af": {
+   "title": "Wakil Presiden AS JD Vance Diejek di Konvensi Konservatif",
+   "summary": "Wakil Presiden JD Vance berpidato di acara AmericaFest yang diselenggarakan oleh Turning Point USA. Selama pidatonya, ia dicemooh oleh sejumlah peserta, dengan sorakan seperti \"Never Vance\" dan \"Hentikan perang\".",
+   "whyItMatters": "Insiden tersebut menyoroti perselisihan sengit di kalangan sayap kanan yang dapat memengaruhi prospeknya sebagai calon presiden potensial.",
+   "location": "AS"
+  },
+  "e08b13de8427": {
+   "title": "Drone Rusia Ubah Kota Ukraina Menjadi Zona Pembunuhan",
+   "summary": "Dilaporkan bahwa drone Rusia telah menjadikan kota Kramatorsk di Ukraina timur sebagai zona pembunuhan. Pusat kota menunjukkan jendela-jendela yang hancur di bangunan-bangunan yang sebagian besar ditinggalkan, dan jalanan jarang dihuni dengan beberapa penduduk yang membawa kebutuhan pokok melalui salju.",
+   "whyItMatters": null,
+   "location": "Ukraina"
   }
  }
 }

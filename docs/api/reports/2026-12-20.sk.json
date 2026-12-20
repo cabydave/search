@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-20",
+ "overview": "Medzi globálne udalosti dňa patria politické nepokoje v Tel Avive a vo Francúzsku spolu s vojenskými operáciami v Karibiku a Tichomorí. Medzinárodné napätie je tiež vysoké, pričom zaznievajú obvinenia z ruskej účasti na útokoch v Srbsku a na Čiernom mori, zatiaľ čo prírodné katastrofy zasahujú Ekvádor.",
+ "events": {
+  "6bd092c0716c": {
+   "title": "Protesty v Tel Avive proti novej izraelskej vláde sa zvrhli do násilia",
+   "summary": "Tisíce protivládnych protestujúcich sa v sobotu zhromaždili v Tel Avive proti novej izraelskej vláde vedenej Gadim Eisenkotom. Bývalý premiér Benjamin Netanjahu oslovil dav a vyzval ho, aby pokračoval v protestoch. Protesty prerástli do násilia, v dôsledku čoho bolo zranených 29 policajtov a aspoň 45 ľudí bolo zatknutých.",
+   "whyItMatters": "Protesty predstavujú významnú demonstráciu proti novej vláde po zmene vedenia.",
+   "location": "Izrael"
+  },
+  "764625e9ce57": {
+   "title": "Údery USA na údajné drogové lode majú za následok obete v Karibiku a Tichom oceáne",
+   "summary": "Americké ozbrojené sily uskutočnili údery na plavidlá údajne zapojené do obchodovania s drogami. Podľa správ jeden úder v Karibiku zabil štyri osoby, zatiaľ čo samostatný útok vo východnom Pacifiku zanechal troch preživších.",
+   "whyItMatters": "Tieto zásahy sú súčasťou kampane administratívy Trumpa proti údajným obchodníkom s drogami.",
+   "location": "Karibik a Tichý oceán"
+  },
+  "213d6b38fd84": {
+   "title": "Západná zpravodajská služba obviňuje ruských špionov z smrteľného výbuchu v srbskom závode",
+   "summary": "Výbuch v závode PVA Iskra v Srbsku 12. decembra si vyžiadal najmenej 16 obetí a viac ako 1 700 zranených. Americká rozviedka podozrieva, že za výbuchom stoja ruski vojenští špioni. Srbsko usiluje o medzinárodnú pomoc pri vyšetrovaní incidentu.",
+   "whyItMatters": null,
+   "location": "Srbsko"
+  },
+  "1b3c9a31abc0": {
+   "title": "Záplavy a silné dažde spojené s El Niño spôsobujú úmrtia v Ekvádore",
+   "summary": "Intenzívne povodne a silné dažde podnecované búrkami El Niño zasiahli západné ekvádorské mestá vrátane San Vicente a Manta. Záchranárske služby a záchranári hľadajú preživších potom, čo meteorologické udalosti spôsobili škody. Správy naznačujú, že zomrelo najmenej 11 až 12 ľudí, pričom ďalší sú nezvestní.",
+   "whyItMatters": "Prezident Daniel Noboa vyhlásil stav núdze v dôsledku intenzívnych zrážok a povodní.",
+   "location": "Ekvádor"
+  },
+  "7f8f78dd2c59": {
+   "title": "Francúzsko nasadzuje políciu v súvislosti s protestmi proti životným nákladom a zatknutím stoviek ľudí",
+   "summary": "Francúzske úrady nasadili 70 000 policajtov a pred protestmi proti nákladom na život zaviedli obmedzenia. Podľa odhadov sa po celej krajine zúčastnilo 73 000 ľudí, pričom sa objavili správy o zatknutiach na rôznych miestach, vrátane 5 500 v Paríži.",
+   "whyItMatters": null,
+   "location": "Francúzsko"
+  },
+  "8f741687d83d": {
+   "title": "Vedúci EÚ a Rumunsko obviňujú Rusko z útokov dronov na lode v Čiernom mori",
+   "summary": "Predseda Európskej rady Antonio Costa odsúdil útoky dronov na tri obchodné lode v Čiernom mori pred pobrežím Rumunska ako bezohľadné kroky. Rumunský prezident Nicusor Dan obvinil Rusko, že v piatok spustilo útoky dronov, a uviedol, že nie je pochýb o tom, že išlo o ruskú agresiu.",
+   "whyItMatters": "Útoky predstavujú vážnu hrozbu pre námornú bezpečnosť.",
+   "location": "Rumunsko"
+  },
+  "c1fec89a78a0": {
+   "title": "Útoky Húsíov na saudské energetické zariadenia vedú k tomu, že Saúdská Arábia sľubuje odvetu",
+   "summary": "Húsíovia z Jemenu tvrdili, že zaútočili na energetické zariadenia po celej Saudskej Arábii, vrátane elektrární a rafinérií v Džazane a Rijáde. Sily koalície vedené Saudskou Arábiou reagovali na útok dronu na zariadenie na skladovanie plynu v Džede, pričom hovorca pohrozil „rozhodnou odpoveďou“.",
+   "whyItMatters": "Boje sa zintenzívnili od septembra, keď povstalci spojení s Íránom dobyli kľúčové územie pozdĺž pobrežia Červeného mora.",
+   "location": "Saudská Arábia a Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Somálski utečenci v amerických štátoch by mohli čeliť deportácii kvôli obavám o bezpečnosť",
+   "summary": "Ministerstvo zahraničných vecí USA uviedlo, že tisíce somálskych utečencov vo Spojených štátoch, ktorí nemajú status trvalého rezidenta, by mohli byť deportovaní. Minister zahraničných vecí Marco Rubio určil, že tieto osoby predstavujú potenciálnu hrozbu pre národnú bezpečnosť. Tento krok umožňuje Ministerstvu vnútornej bezpečnosti začať konanie o vyradení z krajiny.",
+   "whyItMatters": "Americká vláda tvrdí, že utečenci predstavujú „trvalú teroristickú hrozbu“ alebo „závažné nepriaznivé dôsledky pre zahraničnú politiku“.",
+   "location": "Spojené štáty"
+  },
+  "4a79ba13b1af": {
+   "title": "Americký viceprezident JD Vance bol vysmievaný na konvencii konzervatívov",
+   "summary": "Viceprezident JD Vance hovoril na podujatí AmericaFest, ktoré organizoval Turning Point USA. Počas svojho prejavu ho niektorí účastníci vysmievali a skandovali heslá vrátane „Nikdy Vance“ a „Ukončiť vojnu“.",
+   "whyItMatters": "Tento incident zdôraznil ostré spory v rámci pravicového krídla, ktoré by mohli ovplyvniť jeho vyhliadky ako potenciálneho prezidentského kandidáta.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Ruské drony menia ukrajinské mesto na zónu zabíjania",
+   "summary": "Ruské drony údajne premenili mesto Kramatorsk na východe Ukrajiny na zónu usmrcovania. V centre mesta sú vybuchnuté okná vo väčšine opustených budov a ulice sú len ťažko osídlené, pričom niekoľko obyvateľov prenáša nevyhnutné veci cez sneh.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  }
+ }
+}

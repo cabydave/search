@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-20",
+ "overview": "Os eventos globais de hoje incluem instabilidade política em Tel Aviv e na França, além de ações militares no Caribe e no Pacífico. As tensões internacionais também estão altas, com acusações de envolvimento russo em ataques na Sérvia e no Mar Negro, enquanto desastres naturais afetam o Equador.",
+ "events": {
+  "6bd092c0716c": {
+   "title": "Protestos em Tel Aviv Contra o Novo Governo Israelense Tornam-se Violentos",
+   "summary": "Milhares de manifestantes contra o governo se reuniram em Tel Aviv no sábado contra o novo governo israelense liderado por Gadi Eisenkot. O ex-primeiro-ministro Benjamin Netanyahu discursou para a multidão, instando-os a continuar protestando. Os protestos se tornaram violentos, resultando em 29 policiais feridos e pelo menos 45 prisões.",
+   "whyItMatters": "Os protestos representam uma demonstração significativa contra o novo governo após a mudança de liderança.",
+   "location": "Israel"
+  },
+  "764625e9ce57": {
+   "title": "Ataques dos EUA contra supostos barcos de drogas resultam em vítimas no Caribe e no Pacífico",
+   "summary": "Os militares dos EUA realizaram ataques contra embarcações supostamente envolvidas no tráfico de drogas. Um ataque no Caribe teria matado quatro pessoas, enquanto um ataque separado no Pacífico Oriental deixou três sobreviventes.",
+   "whyItMatters": "Esses ataques fazem parte da campanha do governo Trump contra supostos traficantes de drogas.",
+   "location": "Caribe e Oceano Pacífico"
+  },
+  "213d6b38fd84": {
+   "title": "Inteligência dos EUA culpa espiões russos por explosão mortal em fábrica sérvia",
+   "summary": "Uma explosão em uma fábrica da Pva Iskra, na Sérvia, em 12 de dezembro, matou pelo menos 16 pessoas e feriu mais de 1.700. A inteligência dos EUA suspeita que espiões militares russos tenham sido responsáveis pela explosão. A Sérvia busca assistência internacional para investigar o incidente.",
+   "whyItMatters": null,
+   "location": "Sérvia"
+  },
+  "1b3c9a31abc0": {
+   "title": "Inundações e chuvas intensas ligadas ao El Niño causam mortes no Equador",
+   "summary": "Inundações intensas e chuvas fortes, impulsionadas por tempestades do El Niño, atingiram cidades do oeste do Equador, incluindo San Vicente e Manta. Serviços de emergência e equipes de resgate estão procurando sobreviventes após os eventos climáticos terem causado destruição. Relatos indicam que pelo menos 11 a 12 pessoas morreram, com outras desaparecidas.",
+   "whyItMatters": "O presidente Daniel Noboa declarou estado de emergência devido às chuvas intensas e às inundações.",
+   "location": "Equador"
+  },
+  "7f8f78dd2c59": {
+   "title": "França mobiliza polícia em meio a protestos contra o custo de vida e prisão de centenas",
+   "summary": "As autoridades francesas mobilizaram 70.000 policiais e impuseram restrições antes dos protestos contra o custo de vida. Estima-se que 73.000 pessoas tenham participado em todo o país, com relatos de prisões em vários locais, incluindo 5.500 em Paris.",
+   "whyItMatters": null,
+   "location": "França"
+  },
+  "8f741687d83d": {
+   "title": "Chefe da UE e Romênia culpam Rússia por ataques com drones no Mar Negro contra navios",
+   "summary": "O presidente do Conselho Europeu, Antonio Costa, condenou os ataques com drones contra três navios mercantes no Mar Negro, ao largo da costa da Romênia, como movimentos imprudentes. O presidente romeno, Nicusor Dan, acusou a Rússia de ter lançado os ataques com drones na sexta-feira, afirmando que não havia dúvida de que se tratava de agressão russa.",
+   "whyItMatters": "Os ataques representam uma ameaça grave à segurança marítima.",
+   "location": "Romênia"
+  },
+  "c1fec89a78a0": {
+   "title": "Ataques Houthis a Instalações de Energia Sauditas Levam Arábia Saudita a Prometer Represália",
+   "summary": "Os houthis do Iêmen afirmaram ter atingido instalações de energia em toda a Arábia Saudita, incluindo usinas elétricas e refinarias em Jazan e Riade. As forças da coalizão liderada pela Arábia Saudita responderam a um ataque com drone contra uma instalação de armazenamento de gás em Jeddah, com um porta-voz prometendo uma \"resposta firme\".",
+   "whyItMatters": "Os combates se intensificaram desde que os rebeldes alinhados ao Irã capturaram um território estratégico ao longo da costa do Mar Vermelho, em setembro.",
+   "location": "Arábia Saudita e Iêmen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Refugiados somalis nos EUA podem enfrentar deportação devido a preocupações com segurança",
+   "summary": "O Departamento de Estado dos EUA declarou que milhares de refugiados somalis nos Estados Unidos que não possuem status de residente permanente podem ser deportados. O Secretário de Estado, Marco Rubio, determinou que esses indivíduos representam uma potencial ameaça à segurança nacional. A medida permite que o Departamento de Segurança Interna inicie os procedimentos de remoção.",
+   "whyItMatters": "O governo dos EUA afirma que os refugiados representam uma \"ameaça terrorista persistente\" ou \"consequências graves e adversas para a política externa\".",
+   "location": "Estados Unidos"
+  },
+  "4a79ba13b1af": {
+   "title": "Vice-Presidente dos EUA, JD Vance, é vaiado na Convenção Conservadora",
+   "summary": "O vice-presidente JD Vance discursou no evento AmericaFest, organizado pelo Turning Point USA. Durante seu discurso, foi vaiado por alguns participantes, com gritos como \"Nunca Vance\" e \"Acabe a guerra\".",
+   "whyItMatters": "O incidente destacou disputas acirradas dentro da ala direita que poderiam afetar suas perspectivas como possível candidato presidencial.",
+   "location": "EUA"
+  },
+  "e08b13de8427": {
+   "title": "Drones russos transformam cidade ucraniana em zona de morte",
+   "summary": "Drones russos teriam transformado a cidade de Kramatorsk, no leste da Ucrânia, em uma zona de morte. O centro da cidade apresenta janelas estilhaçadas em edifícios em sua maioria abandonados, e as ruas têm pouca população, com alguns moradores transportando itens essenciais pela neve.",
+   "whyItMatters": null,
+   "location": "Ucrânia"
+  }
+ }
+}

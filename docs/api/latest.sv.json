@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sv",
- "date": "2026-12-19",
- "overview": "Globala händelser den här dagen inkluderar betydande politiska utvecklingar i USA, såsom att kongressen överröstar ett presidentveto, samt internationella spänningar som rör handel och militär närvaro. Andra stora nyheter handlar om naturkatastrofer i Japan, rättsliga förfaranden i olika länder och diplomatiska diskussioner mellan världsledare.",
+ "date": "2026-12-20",
+ "overview": "Dagens globala händelser omfattar politisk oro i Tel Aviv och Frankrike, tillsammans med militära insatser i Karibien och Stilla havet. De internationella spänningarna är också höga, med anklagelser om rysk inblandning i attacker i Serbien och Svarta havet, medan naturkatastrofer drabbar Ecuador.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "USA:s kongress överröstar Trumps veto mot lagförslaget om Epstein-akterna",
-   "summary": "Amerikanska lagstiftare i kongressen ogiltigförklarade på torsdagen president Donald Trumps veto mot Epstein Files Transparency Act II. Lagförslaget, som syftar till att offentliggöra fler handlingar som rör Jeffrey Epstein, har nu trätt i kraft. Trump-administrationen överväger en rättslig prövning av den nya lagen.",
-   "whyItMatters": "Omröstningen beskrevs av vissa som en stor seger och ett häpnadsväckande tillrättavisande från kongressen.",
-   "location": "Förenta staterna"
+  "6bd092c0716c": {
+   "title": "Protester i Tel Aviv mot den nya israeliska regeringen blir våldsamma",
+   "summary": "Tusentals regeringskritiska demonstranter samlades i Tel Aviv på lördagen mot den nya israeliska regeringen ledd av Gadi Eisenkot. Den tidigare premiärministern Benjamin Netanyahu vände sig till folkmassan och uppmanade dem att fortsätta protestera. Protesterna blev våldsamma, vilket resulterade i 29 skadade poliser och minst 45 gripanden.",
+   "whyItMatters": "Protesterna utgör en betydande demonstration mot den nya regeringen efter ledningsbytet.",
+   "location": "Israel"
   },
-  "8bf3cf506b75": {
-   "title": "Man dömd till över 35 år för mord på USA:s hälsoförsäkringschef",
-   "summary": "Luigi Mangione dömdes till över 35 års fängelse i federala fängelse för mordet 2024 på UnitedHealthcare-chefen Brian Thompson. Mangione erkände att han hade stalkat och dödligt skjutit chefen på en trottoar i Manhattan i augusti. Domen avslutade en tvåårig rättslig process.",
-   "whyItMatters": "Morden avslöjade en djup allmän ilska över USA:s hälso- och sjukvårdssystem.",
-   "location": "Förenta staterna"
+  "764625e9ce57": {
+   "title": "USA:s attacker mot påstådda narkotikabåtar leder till dödsoffer i Karibien och Stilla havet",
+   "summary": "Den amerikanska militären genomförde attacker mot fartyg som påstås vara inblandade i narkotikahandel. En attack i Karibien ska enligt uppgift ha dödat fyra personer, medan ett separat angrepp i östra Stilla havet lämnade tre överlevande.",
+   "whyItMatters": "Dessa attacker är en del av Trump-administrationens kampanj mot påstådda narkotikahandlare.",
+   "location": "Karibien och Stilla havet"
   },
-  "22474a4aa7fa": {
-   "title": "Storbritanniens premiärminister Burnham försvarar planen att avskaffa House of Lords",
-   "summary": "Den brittiske premiärministern Andy Burnham har föreslagit att ersätta det icke-valda House of Lords med en vald Senat för Nationerna och Regionerna. Burnham förnekade att han hade skapat ett klyft mellan sig och kung Charles kring planen och sade att han skulle beakta monarkens farhågor. Buckingham Palace utfärdade ett uttalande om förslagen.",
-   "whyItMatters": "Planen att ersätta den övre lagstiftande kammaren skulle avsluta de livslånga adelskapen som innehas av föregångares vänner och kollegor.",
-   "location": "Förenade kungariket"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukraina slår mot Kerch-järnvägsbron som förbinder Ryssland med Krim",
-   "summary": "Ukraina genomförde ett luftangrepp mot Kerchbron som förbinder Krimhalvön med Ryssland. Efter angreppet avbröts järnvägstrafiken tillfälligt över bron. Ryssiska myndigheter uppger att en inspektion inte påvisade någon kritisk skada på konstruktionen.",
-   "whyItMatters": "Bron beskrivs som ett symbol på Rysslands ockupation.",
-   "location": "Krim"
-  },
-  "51457f71afde": {
-   "title": "Trump hotar att dra tillbaka amerikanska trupper från Sydkorea på grund av handelsunderskott",
-   "summary": "Under ett möte på hans resort Mar-a-Lago i Florida på fredagen utövade Donald Trump press på Sydkoreas president Lee Jae Myung gällande handelsobalansen och kostnaden för att stationera amerikanska trupper i Sydkorea. Trump sade att om en överenskommelse inte kunde nås, skulle USA behöva dra sig ur. Sydkorea meddelade att de två ledarna kom överens om att fortsätta samrådena.",
-   "whyItMatters": "Hotet kopplar den amerikanska militära närvaron i Sydkorea till framtiden till det bilaterala handelsförhållandet.",
-   "location": "Sydkorea"
-  },
-  "bd40e89e2cbe": {
-   "title": "Jordbävning på magnitud 7,2 drabbar utanför Hokkaido; varningsmeddelande om megajordbävning utfärdat",
-   "summary": "En kraftig havsbottenjordbävning med magnitud 7,2 drabbade nära Japans norra ö Hokkaido i fredags. Efter jordbävningen utfärdade Japans meteorologiska byrå en varningsmeddelande om \"megajordbävning\" för Hokkaido och sex andra prefektureer längs Japans nordöstra kust. Tjänstemän varnade också för att sannolikheten för en jordbävning med magnitud 8 inom en vecka hade ökat från 0,1 procent till 1 procent.",
-   "whyItMatters": "Rådet uppmanade till vaksamhet på grund av risken för ytterligare betydande seismisk aktivitet.",
-   "location": "Japan"
-  },
-  "babe383c9291": {
-   "title": "USA-soldat dömd för bedrägeri via telekommunikation i insatser om Maduros störtning",
-   "summary": "En amerikansk soldat, Gannon Ken Van Dyke, dömdes för bedrägeri via telekommunikation i samband med insatser som gjorts på störtandet av den venezuelanske ledaren Nicolas Maduro. Åtalen gällde insatser uppgående till totalt 400 000 dollar på Polymarket, och Van Dyke frikändes från fyra andra åtal.",
+  "213d6b38fd84": {
+   "title": "USA:s underrättelsetjänst skyller ryska spioner för den dödliga explosionen i en serbisk fabrik",
+   "summary": "En fabriksexplosion vid PVA Iskra-anläggningen i Serbien den 12 december dödade minst 16 personer och skadade över 1 700. Amerikansk underrättelsetjänst misstänker att ryska militärspioner stod bakom explosionen. Serbien söker internationellt stöd för att utreda händelsen.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Serbien"
   },
-  "9f05d0bf6fa4": {
-   "title": "Filippinska vicepresidenten Sara Duterte dömd i avsättningsomröstningen",
-   "summary": "Sara Duterte, Filippinernas vicepresident, avsattes från sin post efter att filippinska senatorer dömt henne för att ha samlat på sig oförklarlig förmögenhet. Efter domen accepterade hon sin avsättning och bad sina anhängare att inte protestera. Duterte sade också att hennes impeachmenträttegång var manipulerad och att hon kommer att bestämma sig för sina nästa steg nästa år.",
-   "whyItMatters": "Impeachmenten av vicepresident Sara Duterte har vält upp landets presidentvalskamp 2028.",
-   "location": "Filippinerna"
+  "1b3c9a31abc0": {
+   "title": "Översvämningar och kraftiga regn kopplade till El Niño orsakar dödsfall i Ecuador",
+   "summary": "Intensiva översvämningar och kraftiga regn, drivna av El Niño-stormar, har drabbat västra ecuadorianska städer, bland annat San Vicente och Manta. Räddningstjänster och räddningspersonal letar efter överlevande efter att väderhändelserna har orsakat förstörelse. Rapporter tyder på att minst 11 till 12 personer har omkommit, medan andra saknas.",
+   "whyItMatters": "President Daniel Noboa utlyste ett undantagstillstånd på grund av de kraftiga regnfallen och översvämningarna.",
+   "location": "Ecuador"
   },
-  "d6a36407c7c0": {
-   "title": "Trump säger att mötet med Kim Jong Un kommer att äga rum någon gång nästa år",
-   "summary": "USA:s president Donald Trump sade att ett möte med Nordkoreas ledare Kim Jong Un skulle planeras någon gång nästa år. Under ett möte med Sydkoreas president Lee Jae Myung nämnde Trump också planer på att träffa Kim Jong Un.",
+  "7f8f78dd2c59": {
+   "title": "Frankrike sätter in polis i samband med protester mot levnadskostnaderna och gripanden av hundratals",
+   "summary": "Franska myndigheter placerade ut 70 000 poliser och införde restriktioner inför protester mot levnadskostnaderna. Uppskattningsvis deltog 73 000 personer landet över, med rapporter om gripanden på olika platser, däribland 5 500 i Paris.",
    "whyItMatters": null,
-   "location": "Sydkorea"
+   "location": "Frankrike"
   },
-  "0d98a2bfd224": {
-   "title": "USA:s utrikesdepartement riktar in sig på somaliska flyktingar för utvisning",
-   "summary": "USA:s utrikesdepartement konstaterade genom utrikesminister Marco Rubio att tusentals somaliska flyktingar som beviljats särskild humanitär status kan riskera utvisning. Departementet uppgav att dessa flyktingar utgör ett potentiellt hot mot nationell säkerhet och medför \"allvarliga negativa konsekvenser för utrikespolitiken\".",
-   "whyItMatters": "USA:s utrikesdepartement hävdar att somaliska flyktingar utgör ett \"pågående terroristhot\" mot USA.",
+  "8f741687d83d": {
+   "title": "EU-chefen och Rumänien skyller på Ryssland för drönarattacker mot fartyg i Svarta havet",
+   "summary": "Europeiska rådets ordförande Antonio Costa fördömde drönarangrepp mot tre handelsfartyg i Svarta havet utanför Rumäniens kust som vårdslösa handlingar. Rumäniens president Nicusor Dan anklagade Ryssland för att ha genomfört drönarangreppen på fredagen och hävdade att det inte fanns något tvivel om att det var rysk aggression.",
+   "whyItMatters": "Attackerna utgör ett allvarligt hot mot den maritima säkerheten.",
+   "location": "Rumänien"
+  },
+  "c1fec89a78a0": {
+   "title": "Houthi-angrepp mot saudiska energianläggningar leder till Saudiarabiens löfte om motåtgärder",
+   "summary": "Jemens houthier hävdade att de hade riktat attacker mot energianläggningar över hela Saudiarabien, inklusive kraftverk och raffinaderier i Jazan och Riyadh. De saudiledda koalitionsstyrkorna svarade på en drönarattack mot en gaslagringsanläggning i Jeddah, och en talesperson lovade ett \"bestämt svar\".",
+   "whyItMatters": "Striderna har intensifierats sedan de med Iran allierade rebellerna erövrade viktigt territorium längs Röda havets kust i september.",
+   "location": "Saudiarabien och Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Somaliska flyktingar i amerikanska delstater kan riskera utvisning på grund av säkerhetsbekymmer",
+   "summary": "USA:s utrikesdepartement har uppgett att tusentals somaliska flyktingar i USA som inte har status som permanent invånare kan utvisas. Utrikesminister Marco Rubio bedömde att dessa personer utgör ett potentiellt hot mot nationell säkerhet. Åtgärden gör det möjligt för Department of Homeland Security att inleda utvisningsförfaranden.",
+   "whyItMatters": "Den amerikanska regeringen hävdar att flyktingarna utgör ett \"pågående terroristhot\" eller \"allvarliga negativa konsekvenser för utrikespolitiken\".",
    "location": "Förenta staterna"
+  },
+  "4a79ba13b1af": {
+   "title": "USA:s vicepresident JD Vance hånades på den konservativa konventionen",
+   "summary": "Vicepresident JD Vance talade vid AmericaFest-evenemanget, som organiserades av Turning Point USA. Under sitt tal utstötte vissa deltagare honom med hån, och skanderingarna inkluderade \"Never Vance\" och \"Sluta kriget\".",
+   "whyItMatters": "Händelsen belyste hetta tvister inom högern som kunde påverka hans utsikter som potentiell presidentkandidat.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Ryska drönare förvandlar ukrainsk stad till dödszon",
+   "summary": "Ryska drönare har enligt uppgift förvandlat staden Kramatorsk i östra Ukraina till ett dödsområde. Stadskärnan visar utblåsta fönster i mestadels övergivna byggnader, och gatorna är sparsamt befolkade med några invånare som flyttar nödvändigheter genom snön.",
+   "whyItMatters": null,
+   "location": "Ukraina"
   }
  }
 }

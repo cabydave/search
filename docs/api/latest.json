@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-19",
- "generatedAt": "2026-12-19T09:15:34Z",
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T09:25:42Z",
  "summarizer": "local-llm",
- "overview": "Global events this day include significant political developments in the United States, such as Congress overriding a presidential veto, and international tensions involving trade and military presence. Other major news covers natural disasters in Japan, legal proceedings in various countries, and diplomatic discussions between world leaders.",
+ "overview": "Global events this day feature political unrest in Tel Aviv and France, alongside military actions in the Caribbean and Pacific. International tensions are also high, with accusations of Russian involvement in attacks in Serbia and the Black Sea, while natural disasters impact Ecuador.",
  "stats": {
   "sources": 26,
-  "articles": 477,
-  "clusters": 342
+  "articles": 384,
+  "clusters": 257
  },
  "languages": [
   "ar",
@@ -42,585 +42,540 @@
  ],
  "events": [
   {
-   "id": "f28dbc4897c2",
+   "id": "6bd092c0716c",
    "rank": 1,
-   "score": 8.264,
-   "category": "pravo",
-   "title": "US Congress Overrides Trump Veto on Epstein Records Bill",
-   "summary": "U.S. lawmakers in Congress overrode President Donald Trump's veto of the Epstein Files Transparency Act II on Thursday. The bill, which seeks the release of more records relating to Jeffrey Epstein, has now gone into effect. The Trump administration is considering a legal challenge to the new law.",
-   "whyItMatters": "The vote was described by some as a major victory and a stunning rebuke from Congress.",
-   "location": "United States",
-   "sourceCount": 9,
+   "score": 11.88,
+   "category": "politika",
+   "title": "Tel Aviv Protests Against New Israeli Government Turn Violent",
+   "summary": "Thousands of anti-government protesters gathered in Tel Aviv on Saturday against the new Israeli government led by Gadi Eisenkot. Former prime minister Benjamin Netanyahu addressed the crowd, urging them to continue protesting. Protests turned violent, resulting in 29 injured police officers and at least 45 arrests.",
+   "whyItMatters": "The protests represent a significant demonstration against the new government following the change in leadership.",
+   "location": "Israel",
+   "sourceCount": 15,
    "regions": [
     "europe",
+    "americas",
     "asia",
-    "africa",
-    "americas"
+    "mideast"
    ],
-   "firstSeen": "2026-12-18T04:22:59Z",
-   "lastSeen": "2026-12-19T03:33:24Z",
+   "firstSeen": "2026-12-19T20:02:18Z",
+   "lastSeen": "2026-12-20T09:24:29Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "France 24",
-     "title": "Congress overrides Trump's veto of the Epstein bill - what happens now?",
-     "url": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
-     "publishedAt": "2026-12-18T15:00:51Z"
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "publishedAt": "2026-12-19T20:17:34Z"
     },
     {
-     "source": "France 24",
-     "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
-     "publishedAt": "2026-12-18T15:42:49Z"
+     "source": "The Washington Post",
+     "title": "Netanyahu rallies protesters against Israel’s new government",
+     "url": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
+     "publishedAt": "2026-12-19T20:30:00Z"
     },
     {
-     "source": "France 24",
-     "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-     "publishedAt": "2026-12-18T15:48:57Z"
+     "source": "South China Morning Post",
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+     "publishedAt": "2026-12-19T22:07:15Z"
     },
     {
-     "source": "Deutsche Welle",
-     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-18T19:17:00Z"
+     "source": "The Guardian",
+     "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "publishedAt": "2026-12-19T22:46:48Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Anti-govt protests erupt in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+     "publishedAt": "2026-12-20T00:04:24Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+     "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+     "publishedAt": "2026-12-20T08:53:31Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+     "publishedAt": "2026-12-20T08:58:49Z"
     },
     {
      "source": "BBC News",
-     "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-19T03:33:24Z"
+     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-20T09:24:29Z"
     },
     {
-     "source": "The Hindu",
-     "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
-     "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
-     "publishedAt": "2026-12-18T04:22:59Z"
+     "source": "The Straits Times",
+     "title": "Netanyahu calls for toppling of Eisenkot’s government, as Tel Aviv protests again turn violent",
+     "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent",
+     "publishedAt": "2026-12-19T21:34:34Z"
     },
     {
-     "source": "Euronews",
-     "title": "US Congress almost unanimously overrides Trump's presidential veto to block release of remaining Epstein files",
-     "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
-     "publishedAt": "2026-12-18T04:51:53Z"
+     "source": "NPR",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "publishedAt": "2026-12-20T06:27:11Z"
     },
     {
-     "source": "Euronews",
-     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-     "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
-     "publishedAt": "2026-12-18T05:01:08Z"
+     "source": "The Straits Times",
+     "title": "Israel PM vows no ‘surrender’ after violent anti-government protests",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+     "publishedAt": "2026-12-20T09:12:25Z"
     },
     {
-     "source": "Africanews",
-     "title": "Epstein records bill becomes law as Congress overrides Trump’s veto",
-     "url": "http://www.africanews.com/2026/12/18/epstein-records-bill-becomes-law-as-congress-overrides-trumps-veto/",
-     "publishedAt": "2026-12-18T11:08:10Z"
+     "source": "ABC News",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "url": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
+     "publishedAt": "2026-12-19T20:02:18Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Several injured as protests against new Israeli government turn violent",
+     "url": "https://www.rfi.fr/en/international/20261219-several-injured-as-protests-against-new-israeli-government-turn-violent",
+     "publishedAt": "2026-12-19T20:17:54Z"
     },
     {
      "source": "The Japan Times",
-     "title": "Trump’s grip on Republicans weakened by Epstein veto",
-     "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
-     "publishedAt": "2026-12-19T02:38:00Z"
+     "title": "Twenty-nine police officers wounded as protests against new Israeli government turns violent",
+     "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/",
+     "publishedAt": "2026-12-19T22:57:00Z"
     },
     {
-     "source": "Los Angeles Times",
-     "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
-     "url": "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war",
-     "publishedAt": "2026-12-18T23:45:44Z"
+     "source": "CBS News",
+     "title": "Thousands of anti-government protesters rally in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "publishedAt": "2026-12-20T01:06:20Z"
     },
     {
-     "source": "The Times of India",
-     "title": "‘Need transparency’: Republican-led Oklahoma sues Trump administration over Epstein files",
-     "url": "https://timesofindia.indiatimes.com/world/us/need-transparency-republican-led-oklahoma-first-to-sue-trump-administration-over-epstein-files/articleshow/136867541.cms",
-     "publishedAt": "2026-12-19T03:06:23Z"
+     "source": "The Hindu",
+     "title": "Twenty-nine police injured as protests against new Israeli Government turns violent",
+     "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+     "publishedAt": "2026-12-20T07:05:01Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+     "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+     "publishedAt": "2026-12-20T07:53:06Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+     "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+     "publishedAt": "2026-12-20T01:56:42Z"
     }
    ]
   },
   {
-   "id": "8bf3cf506b75",
+   "id": "764625e9ce57",
    "rank": 2,
-   "score": 6.665,
-   "category": "pravo",
-   "title": "Man Sentenced to Over 35 Years for Killing US Health Insurance CEO",
-   "summary": "Luigi Mangione was sentenced to over 35 years in federal prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson. Mangione admitted to stalking and fatally shooting the executive on a Manhattan pavement in August. The sentencing concluded a two-year legal process.",
-   "whyItMatters": "The killing exposed deep public anger over the US healthcare system.",
-   "location": "United States",
+   "score": 7.091,
+   "category": "konflikt",
+   "title": "US Strikes on Alleged Drug Boats Result in Casualties in Caribbean and Pacific",
+   "summary": "The US military conducted strikes on vessels allegedly involved in drug trafficking. One strike in the Caribbean reportedly killed four people, while a separate attack in the eastern Pacific left three survivors.",
+   "whyItMatters": "These strikes are part of the Trump administration's campaign against alleged drug traffickers.",
+   "location": "Caribbean and Pacific Ocean",
+   "sourceCount": 6,
+   "regions": [
+    "asia",
+    "europe",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-19T19:26:14Z",
+   "lastSeen": "2026-12-20T06:36:39Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+     "publishedAt": "2026-12-19T22:47:05Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+     "publishedAt": "2026-12-20T04:32:33Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Three people survive strike on drug boat in Pacific, US military says",
+     "url": "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says",
+     "publishedAt": "2026-12-19T21:09:06Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+     "publishedAt": "2026-12-19T19:26:14Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+     "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+     "publishedAt": "2026-12-19T22:10:09Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "4 killed in US strike on drug boat in Caribbean; 257 dead in campaign so far",
+     "url": "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms",
+     "publishedAt": "2026-12-20T06:36:39Z"
+    }
+   ]
+  },
+  {
+   "id": "213d6b38fd84",
+   "rank": 3,
+   "score": 7.073,
+   "category": "katastrofa",
+   "title": "US Intelligence Blames Russian Spies for Deadly Serbian Factory Explosion",
+   "summary": "A factory explosion at the Pva Iskra plant in Serbia on December 12 killed at least 16 people and injured over 1,700. U.S. intelligence suspects Russian military spies were responsible for the blast. Serbia is seeking international assistance to investigate the incident.",
+   "whyItMatters": null,
+   "location": "Serbia",
+   "sourceCount": 8,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-19T17:53:53Z",
+   "lastSeen": "2026-12-20T09:15:54Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+     "publishedAt": "2026-12-19T20:04:12Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+     "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+     "publishedAt": "2026-12-19T20:19:05Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-20T02:00:53Z"
+    },
+    {
+     "source": "France 24",
+     "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+     "publishedAt": "2026-12-20T05:19:35Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US believes Russia was behind Serbia explosives factory blast: NY Times",
+     "url": "https://www.straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports",
+     "publishedAt": "2026-12-19T20:23:08Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "publishedAt": "2026-12-20T06:37:04Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "US intelligence believes Russian spies behind deadly Serbian factory blast: Report",
+     "url": "https://timesofindia.indiatimes.com/world/europe/us-intelligence-believes-russian-spies-behind-deadly-serbian-factory-blast-that-injured-over-injured-over-1800-report/articleshow/136892839.cms",
+     "publishedAt": "2026-12-20T09:15:54Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
+     "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+     "publishedAt": "2026-12-19T17:53:53Z"
+    }
+   ]
+  },
+  {
+   "id": "1b3c9a31abc0",
+   "rank": 4,
+   "score": 6.944,
+   "category": "katastrofa",
+   "title": "Flooding and heavy rains linked to El Niño cause deaths in Ecuador",
+   "summary": "Intense flooding and heavy rains fueled by El Niño storms have struck western Ecuadorian towns, including San Vicente and Manta. Emergency services and rescuers are searching for survivors after the weather events caused destruction. Reports indicate at least 11 to 12 people have died, with others missing.",
+   "whyItMatters": "President Daniel Noboa declared a state of emergency due to the intense rainfall and flooding.",
+   "location": "Ecuador",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-19T10:24:05Z",
+   "lastSeen": "2026-12-20T06:26:42Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Ecuador floods kill 11, 12 missing amid El Nino storms",
+     "url": "https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms",
+     "publishedAt": "2026-12-19T10:24:05Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+     "publishedAt": "2026-12-19T18:33:08Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Heavy rain triggers powerful mudslide in Ecuador",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+     "publishedAt": "2026-12-20T06:26:42Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Ecuador searches for the missing after heavy rains turbocharged by El Nino",
+     "url": "https://www.straitstimes.com/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino",
+     "publishedAt": "2026-12-19T18:22:21Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
+     "url": "https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389",
+     "publishedAt": "2026-12-19T18:42:31Z"
+    }
+   ]
+  },
+  {
+   "id": "7f8f78dd2c59",
+   "rank": 5,
+   "score": 5.41,
+   "category": "politika",
+   "title": "France Deploys Police Amid Cost of Living Protests and Arrest of Hundreds",
+   "summary": "French authorities deployed 70,000 police officers and imposed restrictions ahead of cost of living protests. An estimated 73,000 people participated nationwide, with reports of arrests in various locations, including 5,500 in Paris.",
+   "whyItMatters": null,
+   "location": "France",
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-19T14:08:11Z",
+   "lastSeen": "2026-12-20T01:48:46Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+     "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+     "publishedAt": "2026-12-19T14:08:11Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Smaller French crowds defy bans on cost-of-living protests amid high police presence",
+     "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+     "publishedAt": "2026-12-19T15:17:35Z"
+    },
+    {
+     "source": "France 24",
+     "title": "France deploys 70,000 police and imposes restrictions on cost of living",
+     "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
+     "publishedAt": "2026-12-19T16:37:54Z"
+    },
+    {
+     "source": "France 24",
+     "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+     "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+     "publishedAt": "2026-12-19T18:25:32Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "France deploys 70,000 police to stanch protests over high costs",
+     "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+     "publishedAt": "2026-12-19T21:45:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Police arrest hundreds as cost-of-living protests erupt across France amid Christmas rush",
+     "url": "https://www.straitstimes.com/world/europe/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush",
+     "publishedAt": "2026-12-19T19:49:50Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Hundreds arrested in French cost-of-living protests",
+     "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+     "publishedAt": "2026-12-19T18:37:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+     "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+     "publishedAt": "2026-12-20T01:10:18Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+     "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+     "publishedAt": "2026-12-20T01:48:46Z"
+    }
+   ]
+  },
+  {
+   "id": "8f741687d83d",
+   "rank": 6,
+   "score": 4.533,
+   "category": "konflikt",
+   "title": "EU Chief and Romania Blame Russia for Black Sea Drone Attacks on Ships",
+   "summary": "European Council president Antonio Costa condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as reckless moves. Romanian President Nicusor Dan accused Russia of launching the drone attacks on Friday, stating there was no doubt it was Russian aggression.",
+   "whyItMatters": "The attacks pose a serious threat to maritime security.",
+   "location": "Romania",
    "sourceCount": 8,
    "regions": [
     "europe",
     "asia",
     "americas"
    ],
-   "firstSeen": "2026-12-18T07:18:22Z",
-   "lastSeen": "2026-12-19T06:45:39Z",
+   "firstSeen": "2026-12-19T10:05:15Z",
+   "lastSeen": "2026-12-19T18:02:27Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "France 24",
-     "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-     "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
-     "publishedAt": "2026-12-18T21:37:37Z"
+     "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+     "publishedAt": "2026-12-19T13:42:54Z"
     },
     {
      "source": "South China Morning Post",
-     "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
-     "publishedAt": "2026-12-18T21:45:52Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-18T23:54:54Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
-     "publishedAt": "2026-12-19T00:05:56Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-19T00:16:22Z"
+     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+     "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+     "publishedAt": "2026-12-19T15:39:29Z"
     },
     {
      "source": "The Straits Times",
-     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-     "url": "https://www.straitstimes.com/world/united-states/luigi-mangiones-lawyer-urges-judge-to-spare-him-life-sentence-for-insurance-ceo-killing",
-     "publishedAt": "2026-12-18T20:51:48Z"
+     "title": "Romania’s president blames Russia for drone strikes on ships in the Black Sea",
+     "url": "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea",
+     "publishedAt": "2026-12-19T13:16:41Z"
     },
     {
      "source": "The Hindu",
-     "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
-     "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
-     "publishedAt": "2026-12-18T07:18:22Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "12/18: The Takeout with Major Garrett",
-     "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
-     "publishedAt": "2026-12-18T22:00:00Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-     "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
-     "publishedAt": "2026-12-19T02:22:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson",
-     "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
-     "publishedAt": "2026-12-19T04:48:31Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-     "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
-     "publishedAt": "2026-12-19T06:45:39Z"
-    }
-   ]
-  },
-  {
-   "id": "22474a4aa7fa",
-   "rank": 3,
-   "score": 5.834,
-   "category": "politika",
-   "title": "UK Prime Minister Burnham Defends Plan to Abolish House of Lords",
-   "summary": "British Prime Minister Andy Burnham has proposed replacing the unelected House of Lords with an elected Senate of the Nations and Regions. Burnham denied creating a rift with King Charles over the plan, stating he would consider the monarch's concerns. Buckingham Palace issued a statement regarding the proposals.",
-   "whyItMatters": "The plan to replace the upper legislative chamber would end the lifelong peerages held by predecessors' friends and colleagues.",
-   "location": "United Kingdom",
-   "sourceCount": 7,
-   "regions": [
-    "americas",
-    "asia",
-    "europe"
-   ],
-   "firstSeen": "2026-12-18T09:06:24Z",
-   "lastSeen": "2026-12-18T23:00:36Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
-     "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
-     "publishedAt": "2026-12-18T14:46:44Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-     "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-     "publishedAt": "2026-12-18T16:34:17Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-     "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-     "publishedAt": "2026-12-18T17:47:02Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-     "publishedAt": "2026-12-18T17:56:38Z"
-    },
-    {
-     "source": "France 24",
-     "title": "UK PM wants to replace the unelected chamber with an elected Senate",
-     "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
-     "publishedAt": "2026-12-18T23:00:36Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-     "publishedAt": "2026-12-18T09:06:24Z"
+     "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+     "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+     "publishedAt": "2026-12-19T16:52:57Z"
     },
     {
      "source": "ABC News",
-     "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
-     "url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
-     "publishedAt": "2026-12-18T14:00:44Z"
+     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "publishedAt": "2026-12-19T18:02:27Z"
     },
     {
-     "source": "The Hindu",
-     "title": "U.K. PM Burnham details plan to reduce House of Lords by 'at least half'",
-     "url": "https://www.thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece",
-     "publishedAt": "2026-12-18T14:38:51Z"
-    }
-   ]
-  },
-  {
-   "id": "ac923f99ffe1",
-   "rank": 4,
-   "score": 5.432,
-   "category": "konflikt",
-   "title": "Ukraine strikes Kerch rail bridge linking Russia to Crimea",
-   "summary": "Ukraine conducted an air attack on the Kerch Bridge that links the Crimean Peninsula to Russia. Following the strike, rail traffic was temporarily suspended across the span. Russian authorities stated that an inspection found no critical damage to the structure.",
-   "whyItMatters": "The bridge is described as a symbol of Russia's occupation.",
-   "location": "Crimea",
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "asia",
-    "americas"
-   ],
-   "firstSeen": "2026-12-18T13:22:23Z",
-   "lastSeen": "2026-12-19T05:13:33Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Guardian",
-     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-     "publishedAt": "2026-12-18T13:22:23Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
-     "publishedAt": "2026-12-18T17:24:50Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-19T05:13:33Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
-     "publishedAt": "2026-12-18T15:09:08Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-     "publishedAt": "2026-12-18T18:12:00Z"
-    }
-   ]
-  },
-  {
-   "id": "51457f71afde",
-   "rank": 5,
-   "score": 5.308,
-   "category": "politika",
-   "title": "Trump Threatens to Withdraw US Troops from South Korea Over Trade Deficit",
-   "summary": "During a meeting at his Mar-a-Lago resort in Florida on Friday, Donald Trump pressured South Korean President Lee Jae Myung regarding the trade imbalance and the cost of stationizing US troops in South Korea. Trump stated that if an agreement could not be reached, the US would have to leave. South Korea stated that the two leaders agreed to continue consultations.",
-   "whyItMatters": "The threat links the future of US military presence in South Korea to the bilateral trade relationship.",
-   "location": "South Korea",
-   "sourceCount": 7,
-   "regions": [
-    "asia",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-18T22:20:06Z",
-   "lastSeen": "2026-12-19T05:18:42Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-     "publishedAt": "2026-12-19T00:52:41Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Trump ties future of US troops in South Korea to trade deficit",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-     "publishedAt": "2026-12-19T05:18:42Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Trump presses South Korea on trade gap, troop costs at summit",
-     "url": "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
-     "publishedAt": "2026-12-18T22:24:21Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
-     "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
-     "publishedAt": "2026-12-18T22:20:06Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-     "publishedAt": "2026-12-19T04:30:00Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "'We'll have to leave': Trump stuns South Korean prez with troop pullout threat",
-     "url": "https://timesofindia.indiatimes.com/world/us/pay-for-your-own-military-trump-threatens-south-korea-troop-pullout-says-to-meet-kim-in-2027/articleshow/136866779.cms",
-     "publishedAt": "2026-12-19T01:48:24Z"
+     "source": "Politico Europe",
+     "title": "Three ships hit by drones off Romania’s Black Sea coast",
+     "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "publishedAt": "2026-12-19T10:05:15Z"
     },
     {
      "source": "Fox News",
-     "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-     "publishedAt": "2026-12-19T04:56:30Z"
+     "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+     "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+     "publishedAt": "2026-12-19T17:54:06Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Romanian F-16 pilots shoot down drone over Black Sea",
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+     "publishedAt": "2026-12-19T17:20:59Z"
     }
    ]
   },
   {
-   "id": "bd40e89e2cbe",
-   "rank": 6,
-   "score": 4.715,
-   "category": "katastrofa",
-   "title": "Magnitude 7.2 Earthquake Strikes Off Hokkaido; Megaquake Advisory Issued",
-   "summary": "A powerful offshore earthquake with a magnitude of 7.2 struck near Japan's northern island of Hokkaido on Friday. Following the quake, the Japan Meteorological Agency issued a \"megaquake\" advisory for Hokkaido and six other prefectures on Japan's northeastern coast. Officials also warned that the likelihood of a magnitude 8 quake occurring within one week had risen from 0.1% to 1%.",
-   "whyItMatters": "The advisory urged vigilance due to the potential for further significant seismic activity.",
-   "location": "Japan",
-   "sourceCount": 5,
-   "regions": [
-    "asia",
-    "europe",
-    "americas"
-   ],
-   "firstSeen": "2026-12-18T14:50:55Z",
-   "lastSeen": "2026-12-19T03:26:00Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
-     "publishedAt": "2026-12-19T03:20:27Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-     "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-     "publishedAt": "2026-12-18T14:50:55Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Magnitude 7.2 quake shakes Japan",
-     "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-     "publishedAt": "2026-12-18T19:19:12Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-     "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
-     "publishedAt": "2026-12-18T20:28:57Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Huge quake advisory issued after Hokkaido temblor",
-     "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
-     "publishedAt": "2026-12-19T03:26:00Z"
-    }
-   ]
-  },
-  {
-   "id": "babe383c9291",
+   "id": "c1fec89a78a0",
    "rank": 7,
-   "score": 4.312,
-   "category": "pravo",
-   "title": "US Soldier Convicted of Wire Fraud in Bets on Maduro's Ouster",
-   "summary": "A US soldier, Gannon Ken Van Dyke, was found guilty of wire fraud related to bets placed on the ouster of Venezuelan leader Nicolas Maduro. The charges involved bets totaling $400,000 on Polymarket, and Van Dyke was acquitted on four other charges.",
-   "whyItMatters": null,
-   "location": "Venezuela",
+   "score": 4.452,
+   "category": "konflikt",
+   "title": "Houthi Attacks on Saudi Energy Facilities Lead to Saudi Vows of Response",
+   "summary": "Yemen's Houthis claimed to have targeted energy facilities across Saudi Arabia, including power stations and refineries in Jazan and Riyadh. Saudi-led coalition forces responded to a drone attack on a gas storage facility in Jeddah, with a spokesperson vowing a \"firm response.\"",
+   "whyItMatters": "Fighting has intensified since the Iran-aligned rebels captured key territory along the Red Sea coast in September.",
+   "location": "Saudi Arabia and Yemen",
    "sourceCount": 4,
    "regions": [
-    "europe",
     "asia",
-    "americas"
-   ],
-   "firstSeen": "2026-12-18T23:50:00Z",
-   "lastSeen": "2026-12-19T04:28:46Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-19T00:12:39Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "US soldier convicted of wire fraud in case involving bets on Maduro’s ouster in Venezuela",
-     "url": "https://www.straitstimes.com/world/united-states/us-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
-     "publishedAt": "2026-12-18T23:50:00Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
-     "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
-     "publishedAt": "2026-12-19T01:51:00Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-     "publishedAt": "2026-12-19T04:28:46Z"
-    }
-   ]
-  },
-  {
-   "id": "9f05d0bf6fa4",
-   "rank": 8,
-   "score": 4.2,
-   "category": "politika",
-   "title": "Philippine Vice President Sara Duterte Convicted in Impeachment Vote",
-   "summary": "Sara Duterte, the Philippine Vice President, was removed from office after Philippine senators convicted her of amassing unexplained wealth. Following the conviction, she accepted the removal and asked her followers not to protest. Duterte also stated that her impeachment trial was rigged and that she will decide on her next steps next year.",
-   "whyItMatters": "The impeachment of Vice President Sara Duterte has upended the nation's 2028 presidential race.",
-   "location": "Philippines",
-   "sourceCount": 3,
-   "regions": [
-    "europe",
     "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-18T13:35:00Z",
-   "lastSeen": "2026-12-19T07:46:10Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Deutsche Welle",
-     "title": "What Sara Duterte's ouster means for Philippine politics",
-     "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-18T13:35:00Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-     "publishedAt": "2026-12-19T02:44:29Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-     "publishedAt": "2026-12-19T07:46:10Z"
-    }
-   ]
-  },
-  {
-   "id": "d6a36407c7c0",
-   "rank": 9,
-   "score": 4.177,
-   "category": "politika",
-   "title": "Trump Says Meeting with Kim Jong Un Will Occur Sometime Next Year",
-   "summary": "US President Donald Trump stated that a meeting with North Korean leader Kim Jong Un would be scheduled sometime next year. During a meeting with South Korean president Lee Jae Myung, Trump also mentioned plans to meet with Kim Jong Un.",
-   "whyItMatters": null,
-   "location": "South Korea",
-   "sourceCount": 6,
-   "regions": [
-    "asia",
     "europe"
    ],
-   "firstSeen": "2026-12-18T21:52:27Z",
-   "lastSeen": "2026-12-19T08:00:36Z",
+   "firstSeen": "2026-12-19T05:09:37Z",
+   "lastSeen": "2026-12-20T08:35:38Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "South China Morning Post",
-     "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
-     "publishedAt": "2026-12-18T22:22:20Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-     "publishedAt": "2026-12-19T01:17:07Z"
+     "source": "Al Jazeera",
+     "title": "Iran war live: Saudi Arabia vows ‘firm response’ after Houthi attacks",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+     "publishedAt": "2026-12-20T00:00:26Z"
     },
     {
      "source": "The Straits Times",
-     "title": "Trump says a meeting with North Korean leader Kim Jong Un will be arranged in 2027",
-     "url": "https://www.straitstimes.com/world/united-states/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year",
-     "publishedAt": "2026-12-18T21:52:27Z"
+     "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+     "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabias-jazan-region-no-saudi-confirmation",
+     "publishedAt": "2026-12-19T13:05:39Z"
     },
     {
-     "source": "The Japan Times",
-     "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
-     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
-     "publishedAt": "2026-12-19T04:55:00Z"
+     "source": "The Straits Times",
+     "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+     "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+     "publishedAt": "2026-12-19T19:52:03Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Houthi drone hits Jeddah gas firm, Saudi-led coalition says",
+     "url": "https://www.straitstimes.com/world/middle-east/houthi-drone-hits-jeddah-gas-firm-saudi-led-coalition-says",
+     "publishedAt": "2026-12-20T07:58:31Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+     "url": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+     "publishedAt": "2026-12-20T08:19:54Z"
     },
     {
      "source": "The Hindu",
-     "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
-     "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
-     "publishedAt": "2026-12-19T07:25:58Z"
+     "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece",
+     "publishedAt": "2026-12-19T05:09:37Z"
     },
     {
      "source": "Euronews",
-     "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-     "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
-     "publishedAt": "2026-12-19T08:00:36Z"
+     "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+     "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+     "publishedAt": "2026-12-20T08:35:38Z"
     }
    ]
   },
   {
-   "id": "0d98a2bfd224",
-   "rank": 10,
-   "score": 4.06,
-   "category": "politika",
-   "title": "US State Department Targets Somali Refugees for Deportation",
-   "summary": "The US State Department, through Secretary of State Marco Rubio, determined that thousands of Somali refugees admitted under special humanitarian status could face deportation. The department stated that these refugees pose a potential threat to national security and present \"serious adverse foreign policy consequences.\"",
-   "whyItMatters": "The US State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "id": "8cbc8e2bd3ad",
+   "rank": 8,
+   "score": 4.204,
+   "category": "pravo",
+   "title": "US States Somali Refugees Could Face Deportation Over Security Concerns",
+   "summary": "The US State Department has stated that thousands of Somali refugees in the United States who do not have permanent resident status could be deported. Secretary of State Marco Rubio determined that these individuals pose a potential national security threat. The move allows the Department of Homeland Security to begin removal proceedings.",
+   "whyItMatters": "The US government claims the refugees present a \"persistent terrorist threat\" or \"serious adverse foreign policy consequences.\"",
    "location": "United States",
-   "sourceCount": 3,
+   "sourceCount": 6,
    "regions": [
-    "mideast",
     "europe",
-    "asia"
+    "americas",
+    "africa"
    ],
-   "firstSeen": "2026-12-19T03:49:18Z",
-   "lastSeen": "2026-12-19T08:27:11Z",
+   "firstSeen": "2026-12-19T07:27:23Z",
+   "lastSeen": "2026-12-19T18:28:00Z",
    "aiSummary": true,
    "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Rubio clears way to deport Somali refugees without permanent residence",
-     "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-     "publishedAt": "2026-12-19T04:57:37Z"
-    },
     {
      "source": "BBC News",
      "title": "US says thousands of Somali refugees could be deported",
@@ -628,16 +583,112 @@
      "publishedAt": "2026-12-19T07:27:23Z"
     },
     {
+     "source": "The Washington Post",
+     "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/",
+     "publishedAt": "2026-12-19T13:57:12Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+     "publishedAt": "2026-12-19T16:16:45Z"
+    },
+    {
+     "source": "France 24",
+     "title": "US says Somali refugees without permanent residence can be deported",
+     "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+     "publishedAt": "2026-12-19T16:22:53Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "US moves to deport more than 4,400 Somali refugees",
+     "url": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/",
+     "publishedAt": "2026-12-19T14:30:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Rubio says Somalis without permanent residence can be deported",
+     "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+     "publishedAt": "2026-12-19T18:28:00Z"
+    }
+   ]
+  },
+  {
+   "id": "4a79ba13b1af",
+   "rank": 9,
+   "score": 4.06,
+   "category": "politika",
+   "title": "US Vice President JD Vance Jeered at Conservative Convention",
+   "summary": "Vice President JD Vance spoke at the AmericaFest event, organized by Turning Point USA. During his speech, he was jeered by some attendees, with chants including 'Never Vance' and 'End the war'.",
+   "whyItMatters": "The incident highlighted heated disputes within the right wing that could affect his prospects as a potential presidential candidate.",
+   "location": "USA",
+   "sourceCount": 3,
+   "regions": [
+    "mideast",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-19T23:15:00Z",
+   "lastSeen": "2026-12-20T04:15:07Z",
+   "aiSummary": true,
+   "articles": [
+    {
      "source": "Al Jazeera",
-     "title": "Somali refugees in the US face deportation under new plans",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-     "publishedAt": "2026-12-19T08:27:11Z"
+     "title": "US Vice President JD Vance jeered at conservative convention",
+     "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+     "publishedAt": "2026-12-20T03:47:48Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Vance calls out hecklers as he's booed at conservative conference",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-20T04:15:07Z"
     },
     {
      "source": "The Straits Times",
-     "title": "Rubio lays groundwork to deport Somali refugees from US",
-     "url": "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
-     "publishedAt": "2026-12-19T03:49:18Z"
+     "title": "US V-P Vance jeered during speech at conservative conference",
+     "url": "https://www.straitstimes.com/world/united-states/us-v-p-vance-jeered-during-speech-at-conservative-conference",
+     "publishedAt": "2026-12-19T23:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "e08b13de8427",
+   "rank": 10,
+   "score": 3.92,
+   "category": "konflikt",
+   "title": "Russian Drones Turn Ukrainian City into Kill Zone",
+   "summary": "Russian drones have reportedly turned the city of Kramatorsk in eastern Ukraine into a kill zone. The city center shows blown-out windows in mostly abandoned buildings, and streets are sparsely populated with a few residents moving necessities through the snow.",
+   "whyItMatters": null,
+   "location": "Ukraine",
+   "sourceCount": 3,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-19T09:50:15Z",
+   "lastSeen": "2026-12-20T08:11:49Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Russia drones turn Ukraine city into killing zone for last few citizens",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens",
+     "publishedAt": "2026-12-19T10:03:36Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Russian drones turn Ukrainian city into kill zone",
+     "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
+     "publishedAt": "2026-12-20T08:11:49Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russian drones have turned a Ukrainian city into a kill zone",
+     "url": "https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250",
+     "publishedAt": "2026-12-19T09:50:15Z"
     }
    ]
   }

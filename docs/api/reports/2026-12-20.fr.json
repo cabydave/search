@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2026-12-20",
+ "overview": "Les événements mondiaux de la journée incluent des troubles politiques à Tel-Aviv et en France, ainsi que des actions militaires dans les Caraïbes et le Pacifique. Les tensions internationales sont également élevées, avec des accusations d'implication russe dans des attaques en Serbie et en mer Noire, tandis que des catastrophes naturelles frappent l'Équateur.",
+ "events": {
+  "6bd092c0716c": {
+   "title": "Les manifestations à Tel-Aviv contre le nouveau gouvernement israélien dégénèrent en violences",
+   "summary": "Des milliers de manifestants antigouvernementaux se sont rassemblés samedi à Tel-Aviv contre le nouveau gouvernement israélien dirigé par Gadi Eisenkot. L'ancien Premier ministre Benjamin Netanyahu s'est adressé à la foule, l'exhortant à poursuivre les manifestations. Les protestations ont tourné à la violence, faisant 29 policiers blessés et entraînant au moins 45 arrestations.",
+   "whyItMatters": "Les manifestations représentent une démonstration significative contre le nouveau gouvernement suite au changement de direction.",
+   "location": "Israël"
+  },
+  "764625e9ce57": {
+   "title": "Des frappes américaines contre des navires présumés de trafic de drogue font des victimes dans les Caraïbes et le Pacifique",
+   "summary": "Les forces armées américaines ont mené des frappes contre des navires présumés impliqués dans le trafic de drogue. Une frappe dans les Caraïbes aurait fait quatre morts, tandis qu'une attaque distincte dans l'est du Pacifique n'aurait laissé que trois survivants.",
+   "whyItMatters": "Ces frappes font partie de la campagne de l'administration Trump contre des trafiquants de drogue présumés.",
+   "location": "Caribéen et Pacifique"
+  },
+  "213d6b38fd84": {
+   "title": "Les services de renseignement américains accusent des espions russes de l'explosion mortelle dans une usine serbe",
+   "summary": "Une explosion dans une usine de l'usine Pva Iskra en Serbie, le 12 décembre, a fait au moins 16 morts et plus de 1 700 blessés. Les services de renseignement américains soupçonnent des espions militaires russes d'être responsables de l'explosion. La Serbie sollicite une aide internationale pour enquêter sur l'incident.",
+   "whyItMatters": null,
+   "location": "Serbie"
+  },
+  "1b3c9a31abc0": {
+   "title": "Inondations et fortes pluies liées à El Niño font des morts en Équateur",
+   "summary": "De fortes inondations et de lourdes pluies alimentées par les tempêtes liées à El Niño ont frappé des villes de l'ouest de l'Équateur, dont San Vicente et Manta. Les services d'urgence et les secouristes recherchent des survivants après que ces phénomènes météorologiques ont causé des destructions. Selon les rapports, au moins 11 à 12 personnes sont mortes, et d'autres sont portées disparues.",
+   "whyItMatters": "Le président Daniel Noboa a déclaré l'état d'urgence en raison des fortes pluies et des inondations.",
+   "location": "Équateur"
+  },
+  "7f8f78dd2c59": {
+   "title": "La France déploie la police face aux manifestations contre le coût de la vie et à l'arrestation de centaines de personnes",
+   "summary": "Les autorités françaises ont déployé 70 000 policiers et imposé des restrictions en vue des manifestations contre le coût de la vie. Environ 73 000 personnes ont participé dans tout le pays, avec des informations faisant état d'arrestations à divers endroits, dont 5 500 à Paris.",
+   "whyItMatters": null,
+   "location": "France"
+  },
+  "8f741687d83d": {
+   "title": "Le chef de l’UE et la Roumanie accusent la Russie des attaques de drones en mer Noire contre des navires",
+   "summary": "Le président du Conseil européen, Antonio Costa, a condamné les attaques de drones contre trois navires marchands en mer Noire au large des côtes de la Roumanie comme des actes téméraires. Le président roumain Nicușor Dan a accusé la Russie d'avoir lancé ces attaques de drones vendredi, affirmant qu'il ne faisait aucun doute qu'il s'agissait d'une agression russe.",
+   "whyItMatters": "Ces attaques représentent une menace sérieuse pour la sécurité maritime.",
+   "location": "Roumanie"
+  },
+  "c1fec89a78a0": {
+   "title": "Les attaques des Houthis contre des installations énergétiques saoudiennes poussent l'Arabie saoudite à promettre une riposte",
+   "summary": "Les Houthis du Yémen ont affirmé avoir ciblé des installations énergétiques à travers l'Arabie saoudite, notamment des centrales électriques et des raffineries à Djazzan et Riyad. Les forces de la coalition dirigée par l'Arabie saoudite ont réagi à une attaque par drone contre une installation de stockage de gaz à Djeddah, un porte-parole ayant promis une \"réponse ferme\".",
+   "whyItMatters": "Les combats se sont intensifiés depuis que les rebelles alignés sur l'Iran ont capturé un territoire stratégique le long de la côte de la mer Rouge en septembre.",
+   "location": "Arabie saoudite et Yémen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Des réfugiés somaliens dans des États américains pourraient faire face à une déportation en raison de préoccupations liées à la sécurité",
+   "summary": "Le département d'État américain a déclaré que des milliers de réfugiés somaliens aux États-Unis qui ne bénéficient pas du statut de résident permanent pourraient être déportés. Le secrétaire d'État Marco Rubio a estimé que ces personnes représentaient une menace potentielle pour la sécurité nationale. Cette mesure permet au département de la Sécurité intérieure d'engager des procédures d'éloignement.",
+   "whyItMatters": "Le gouvernement américain affirme que les réfugiés représentent une « menace terroriste persistante » ou des « conséquences néfastes graves pour la politique étrangère ».",
+   "location": "États-Unis"
+  },
+  "4a79ba13b1af": {
+   "title": "Le vice-président américain JD Vance s'est fait hué lors de la convention conservatrice",
+   "summary": "Le vice-président JD Vance s'est exprimé lors de l'événement AmericaFest, organisé par Turning Point USA. Au cours de son discours, il a été hué par certains participants, qui ont scandé des slogans tels que « Jamais Vance » et « Mettez fin à la guerre ».",
+   "whyItMatters": "L'incident a mis en lumière des querelles vives au sein de l'aile droite, qui pourraient affecter ses perspectives en tant que candidat potentiel à la présidence.",
+   "location": "États-Unis"
+  },
+  "e08b13de8427": {
+   "title": "Des drones russes transforment une ville ukrainienne en zone de mort",
+   "summary": "Selon les informations, des drones russes auraient transformé la ville de Kramatorsk, dans l'est de l'Ukraine, en zone mortelle. Le centre-ville présente des fenêtres explosées dans des bâtiments pour la plupart abandonnés, et les rues sont peu peuplées, quelques résidents transportant leurs besoins essentiels à travers la neige.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  }
+ }
+}

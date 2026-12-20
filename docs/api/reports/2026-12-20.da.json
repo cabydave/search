@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-20",
+ "overview": "Verdensbegivenheder i dag omfatter politisk uro i Tel Aviv og Frankrig samt militære handlinger i Caribien og Stillehavet. De internationale spændinger er også høje, med anklager om russisk involvering i angreb i Serbien og Sortehavet, mens naturkatastrofer rammer Ecuador.",
+ "events": {
+  "6bd092c0716c": {
+   "title": "Protester i Tel Aviv mod den nye israelske regering bliver voldelige",
+   "summary": "Tusindvis af regeringsmodstande demonstranter samledes i Tel Aviv på lørdag mod den nye israelske regering ledet af Gadi Eisenkot. Den tidligere premierminister Benjamin Netanyahu henvendte sig til folkemængden og opfordrede dem til at fortsætte med at protestere. Protesterne blev voldelige, hvilket resulterede i 29 sårede politibetjente og mindst 45 anholdelser.",
+   "whyItMatters": "Protesterne udgør en betydelig demonstration mod den nye regering efter ledelsesskiftet.",
+   "location": "Israel"
+  },
+  "764625e9ce57": {
+   "title": "US-angreb på påståede narkobåde fører til tab i Caribien og Stillehavet",
+   "summary": "Den amerikanske hær udførte angreb på skibe, der ifølge oplysninger var involveret i narkotikahandel. Et angreb i Caribien skal ifølge rapporter have dræbt fire personer, mens et separat angreb i det østlige Stillehav efterlod tre overlevende.",
+   "whyItMatters": "Disse angreb er en del af Trump-administrationens kampagne mod påståede narkotikahandlere.",
+   "location": "Karibia og Stillehavet"
+  },
+  "213d6b38fd84": {
+   "title": "US-underrådning skylder russiske spioner for den dødelige eksplosion i en serbisk fabrik",
+   "summary": "En fabrikseksplosion ved PVA Iskra-anlægget i Serbien den 12. december kostede mindst 16 mennesker livet og førte til, at over 1.700 blev såret. USAs efterretningstjeneste mistænker russiske militære spioner for at være ansvarlige for eksplosionen. Serbien søger international bistand til at undersøge hændelsen.",
+   "whyItMatters": null,
+   "location": "Serbien"
+  },
+  "1b3c9a31abc0": {
+   "title": "Flodoversvømmelser og kraftig regn forbundet med El Niño forårsager dødsfald i Ecuador",
+   "summary": "Intense oversvømmelser og kraftige regnskyl drevet af El Niño-storme har ramt vestlige ecuadorianske byer, herunder San Vicente og Manta. Redningsberedskabet og redningsfolk søger efter overlevende, efter at vejrhændelserne har forårsaget ødelæggelse. Oplysninger tyder på, at mindst 11 til 12 personer er døde, mens andre er forsvundet.",
+   "whyItMatters": "Præsident Daniel Noboa erklærede nødstilstand på grund af den intense nedbør og oversvømmelserne.",
+   "location": "Ecuador"
+  },
+  "7f8f78dd2c59": {
+   "title": "Frankrig sender politi ud midt i protester mod leveomkostningerne og anholdelse af hundreder",
+   "summary": "De franske myndigheder satte 70.000 politibetjente ind og indførte restriktioner før protester mod leveomkostningerne. Anslået 73.000 mennesker deltog landet over, og der er rapporteret om anholdelser på forskellige steder, herunder 5.500 i Paris.",
+   "whyItMatters": null,
+   "location": "Frankrig"
+  },
+  "8f741687d83d": {
+   "title": "EU-chef og Rumænien skylder Rusland dronangreb på skibe i Sortehavet",
+   "summary": "Formanden for Det Europæiske Råd, Antonio Costa, fordømte dronangreb mod tre handelsskibe i Sortehavet ud for Rumæniens kyst som uansvarlige handlinger. Den rumænske præsident Nicusor Dan beskyldte Rusland for at have iværksat dronangrebene på fredag og udtalte, at der ikke var tvivl om, at det var russisk aggression.",
+   "whyItMatters": "Angrebene udgør en alvorlig trussel mod den maritime sikkerhed.",
+   "location": "Rumænien"
+  },
+  "c1fec89a78a0": {
+   "title": "Houthi-angreb på saudiske energianlæg fører til saudiske løfter om modtiltag",
+   "summary": "Jemens Houthier hævdede at have målrettet energianlæg over hele Saudi-Arabien, herunder kraftværker og raffinaderier i Jazan og Riyadh. Koalitionsstyrker ledet af Saudi-Arabien reagerede på et dronangreb på et gaslagringsanlæg i Jeddah, hvor en talsperson lovede en \"fast besvarelse\".",
+   "whyItMatters": "Kampene er blevet intensiverede, siden de iran-allierede oprørere i september indtog strategisk vigtigt territorium langs Rødhavskysten.",
+   "location": "Saudi-Arabien og Yemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Somaliske flygtninge i amerikanske stater kan risikere udvisning på grund af sikkerhedshensyn",
+   "summary": "Det amerikanske udenrigsministerium har erklæret, at tusindvis af somaliske flygtninge i USA, som ikke har status som permanent indvandrer, kan udvises. Udenrigsminister Marco Rubio konstaterede, at disse personer udgør en potentiel trussel mod national sikkerhed. Trinnet gør det muligt for Department of Homeland Security at påbegynde udvisningsprocedurer.",
+   "whyItMatters": "Den amerikanske regering hævder, at flygtningene udgør en \"vedvarende terrortrussel\" eller \"alvorlige negative udenrigspolitiske konsekvenser\".",
+   "location": "Forenede Stater"
+  },
+  "4a79ba13b1af": {
+   "title": "USA's vicepræsident JD Vance blev hånlet på den konservative konvention",
+   "summary": "Vicepræsident JD Vance talte ved AmericaFest-arrangementet, som blev organiseret af Turning Point USA. Under sit tal blev han hånlet af nogle af deltagerne, og råbene omfattede blandt andet \"Aldrig Vance\" og \"Ophør med krigen\".",
+   "whyItMatters": "Hændelsen satte fokus på heftige uenigheder inden for højrefløjen, som kunne påvirke hans udsigter som potentiel præsidentkandidat.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Russiske droner omdanner en ukrainsk by til dødszone",
+   "summary": "Russiske droner har ifølge rapporter omdannet byen Kramatorsk i østlige Ukraine til en dødszone. Bycentret viser udblæste vinduer i stort set forladte bygninger, og gaderne er sparsomt befolkede, med få beboere, der flytter nødvendigheder gennem sneen.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  }
+ }
+}

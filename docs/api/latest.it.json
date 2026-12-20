@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-19",
- "overview": "Gli eventi globali di oggi includono sviluppi politici significativi negli Stati Uniti, come il Congresso che annulla un veto presidenziale, e tensioni internazionali riguardanti commercio e presenza militare. Altre notizie importanti riguardano disastri naturali in Giappone, procedimenti legali in vari paesi e discussioni diplomatiche tra i leader mondiali.",
+ "date": "2026-12-20",
+ "overview": "Gli eventi globali di oggi includono disordini politici a Tel Aviv e in Francia, insieme ad azioni militari nei Caraibi e nel Pacifico. Anche le tensioni internazionali sono elevate, con accuse di coinvolgimento russo in attacchi in Serbia e nel Mar Nero, mentre i disastri naturali colpiscono l'Ecuador.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "Il Congresso degli Stati Uniti annulla il veto di Trump sul disegno di legge sui documenti Epstein",
-   "summary": "Giovedì i legislatori statunitensi al Congresso hanno annullato il veto del presidente Donald Trump sul Disegno di legge sulla trasparenza dei documenti Epstein II. Il disegno di legge, che mira alla pubblicazione di ulteriori documenti relativi a Jeffrey Epstein, è ora entrato in vigore. L'amministrazione Trump sta valutando un ricorso legale contro la nuova legge.",
-   "whyItMatters": "Alcuni hanno definito il voto una grande vittoria e un severo rimprovero da parte del Congresso.",
-   "location": "Stati Uniti"
+  "6bd092c0716c": {
+   "title": "Le proteste di Tel Aviv contro il nuovo governo israeliano degenerano in violenza",
+   "summary": "Sabato migliaia di manifestanti anti-governativi si sono radunati a Tel Aviv contro il nuovo governo israeliano guidato da Gadi Eisenkot. L'ex primo ministro Benjamin Netanyahu si è rivolto alla folla, esortandola a continuare a protestare. Le proteste sono degenerate in violenza, con 29 agenti di polizia feriti e almeno 45 arresti.",
+   "whyItMatters": "Le proteste rappresentano una significativa dimostrazione contro il nuovo governo a seguito del cambio di guida.",
+   "location": "Israele"
   },
-  "8bf3cf506b75": {
-   "title": "Uomo condannato a oltre 35 anni per l'omicidio dell'amministratore delegato di una compagnia assicurativa sanitaria statunitense",
-   "summary": "Luigi Mangione è stato condannato a oltre 35 anni di carcere federale per l'omicidio del 2024 del CEO di UnitedHealthcare Brian Thompson. Mangione ha ammesso di aver perseguitato e colpito mortalmente l'esecutivo con un'arma da fuoco su un marciapiede di Manhattan nell'agosto scorso. La condanna ha concluso un processo legale durato due anni.",
-   "whyItMatters": "L'omicidio ha messo in luce un profondo risentimento pubblico nei confronti del sistema sanitario statunitense.",
-   "location": "Stati Uniti"
+  "764625e9ce57": {
+   "title": "Gli attacchi statunitensi contro presunti natanti della droga provocano vittime nel Caribe e nel Pacifico",
+   "summary": "Le forze armate statunitensi hanno effettuato attacchi contro imbarcazioni presumibilmente coinvolte nel traffico di droga. Un attacco nei Caraibi avrebbe causato la morte di quattro persone, mentre un altro attacco separato nel Pacifico orientale ha lasciato in vita tre persone.",
+   "whyItMatters": "Questi raid fanno parte della campagna dell'amministrazione Trump contro presunti trafficanti di droga.",
+   "location": "Caribe e Oceano Pacifico"
   },
-  "22474a4aa7fa": {
-   "title": "La prima ministra britannica Burnham difende il piano per abolire la Camera dei Lord",
-   "summary": "Il primo ministro britannico Andy Burnham ha proposto di sostituire la Camera dei Lord non eletta con un Senato delle Nazioni e delle Regioni eletto. Burnham ha negato di aver creato una frattura con il re Carlo a causa del piano, affermando che avrebbe preso in considerazione le preoccupazioni del monarca. Il Palazzo di Buckingham ha diffuso una dichiarazione sulle proposte.",
-   "whyItMatters": "Il piano di sostituire la camera legislativa superiore porrebbe fine ai titoli nobiliari vitalizi detenuti da amici e colleghi dei predecessori.",
-   "location": "Regno Unito"
-  },
-  "ac923f99ffe1": {
-   "title": "L'Ucraina colpisce il ponte ferroviario di Kerch che collega la Russia alla Crimea",
-   "summary": "L'Ucraina ha effettuato un attacco aereo sul Ponte di Kerč che collega la penisola di Crimea alla Russia. In seguito all'attacco, il traffico ferroviario è stato temporaneamente sospeso sull'intero tratto. Le autorità russe hanno dichiarato che un'ispezione non ha rilevato danni critici alla struttura.",
-   "whyItMatters": "Il ponte è descritto come un simbolo dell'occupazione russa.",
-   "location": "Crimea"
-  },
-  "51457f71afde": {
-   "title": "Trump minaccia di ritirare le truppe statunitensi dalla Corea del Sud a causa del deficit commerciale",
-   "summary": "Durante un incontro presso il suo resort Mar-a-Lago in Florida venerdì, Donald Trump ha esercitato pressioni sul presidente sudcoreano Lee Jae Myung riguardo al disavanzo commerciale e al costo dello stazionamento delle truppe statunitensi in Corea del Sud. Trump ha affermato che, se non si fosse potuto raggiungere un accordo, gli Stati Uniti avrebbero dovuto andarsene. La Corea del Sud ha dichiarato che i due leader hanno concordato di proseguire le consultazioni.",
-   "whyItMatters": "La minaccia lega il futuro della presenza militare statunitense in Corea del Sud al rapporto commerciale bilaterale.",
-   "location": "Corea del Sud"
-  },
-  "bd40e89e2cbe": {
-   "title": "Terremoto di magnitudo 7,2 colpisce al largo di Hokkaido; emesso avviso di mega terremoto",
-   "summary": "Venerdì un potente terremoto offshore di magnitudo 7,2 ha colpito vicino all'isola settentrionale giapponese di Hokkaido. In seguito al sisma, l'Agenzia meteorologica giapponese ha emesso un avviso di \"mega-sisma\" per Hokkaido e altre sei prefetture sulla costa nord-orientale del Giappone. Le autorità hanno inoltre avvertito che la probabilità che entro una settimana si verifichi un terremoto di magnitudo 8 era salita dall'0,1% all'1%.",
-   "whyItMatters": "L'avviso esortava alla vigilanza a causa della possibilità di ulteriore significativa attività sismica.",
-   "location": "Giappone"
-  },
-  "babe383c9291": {
-   "title": "Soldato statunitense condannato per frode informatica nelle scommesse sulla deposizione di Maduro",
-   "summary": "Un soldato statunitense, Gannon Ken Van Dyke, è stato dichiarato colpevole di frode tramite comunicazioni elettroniche legata a scommesse effettuate sulla destituzione del leader venezuelano Nicolas Maduro. Le accuse riguardavano scommesse per un totale di 400.000 dollari su Polymarket, e Van Dyke è stato assolto da altre quattro accuse.",
+  "213d6b38fd84": {
+   "title": "I servizi segreti statunitensi incolpano gli spie russi per l'esplosione mortale in una fabbrica serba",
+   "summary": "L'esplosione in una fabbrica dello stabilimento PVA Iskra in Serbia, avvenuta il 12 dicembre, ha causato almeno 16 morti e oltre 1.700 feriti. I servizi segreti statunitensi sospettano che spie militari russe siano responsabili dell'esplosione. La Serbia sta chiedendo assistenza internazionale per indagare sull'incidente.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Serbia"
   },
-  "9f05d0bf6fa4": {
-   "title": "La vicepresidente delle Filippine Sara Duterte condannata nel voto di impeachment",
-   "summary": "Sara Duterte, vicepresidente delle Filippine, è stata rimossa dall'incarico dopo che i senatori filippini l'hanno dichiarata colpevole di aver accumulato ricchezze inspiegabili. In seguito alla condanna, ha accettato la rimozione e ha chiesto ai propri sostenitori di non protestare. Duterte ha inoltre affermato che il suo processo per impeachment era truccato e che deciderà sulle proprie prossime mosse l'anno prossimo.",
-   "whyItMatters": "L'impeachment della vicepresidente Sara Duterte ha sconvolto la corsa presidenziale del 2028 del Paese.",
-   "location": "Filippine"
+  "1b3c9a31abc0": {
+   "title": "Inondazioni e forti piogge legate a El Niño causano morti in Ecuador",
+   "summary": "Inondazioni intense e piogge torrenziali alimentate dalle tempeste di El Niño hanno colpito città dell'Ecuador occidentale, tra cui San Vicente e Manta. I servizi d'emergenza e i soccorritori stanno cercando sopravvissuti dopo che gli eventi meteorologici hanno causato distruzioni. Secondo i rapporti, almeno 11-12 persone sono morte, mentre altre risultano disperse.",
+   "whyItMatters": "Il presidente Daniel Noboa ha dichiarato lo stato di emergenza a causa delle intense piogge e delle inondazioni.",
+   "location": "Ecuador"
   },
-  "d6a36407c7c0": {
-   "title": "Trump afferma che l'incontro con Kim Jong Un avrà luogo entro la fine del prossimo anno",
-   "summary": "Il presidente degli Stati Uniti Donald Trump ha dichiarato che un incontro con il leader nordcoreano Kim Jong Un sarebbe stato programmato entro la fine del prossimo anno. Durante un incontro con il presidente sudcoreano Lee Jae Myung, Trump ha inoltre menzionato i piani di incontrare Kim Jong Un.",
+  "7f8f78dd2c59": {
+   "title": "La Francia schiera la polizia tra le proteste per il costo della vita e l'arresto di centinaia di persone",
+   "summary": "Le autorità francesi hanno schierato 70.000 agenti di polizia e imposto restrizioni in vista delle proteste contro il costo della vita. Si stima che 73.000 persone abbiano partecipato in tutto il Paese, con segnalazioni di arresti in diverse località, tra cui 5.500 a Parigi.",
    "whyItMatters": null,
-   "location": "Corea del Sud"
+   "location": "Francia"
   },
-  "0d98a2bfd224": {
-   "title": "Il Dipartimento di Stato degli USA prende di mira i rifugiati somali per la deportazione",
-   "summary": "Il Dipartimento di Stato degli Stati Uniti, tramite il Segretario di Stato Marco Rubio, ha stabilito che migliaia di rifugiati somali ammessi con status umanitario speciale potrebbero essere sottoposti a deportazione. Il dipartimento ha affermato che tali rifugiati costituiscono una potenziale minaccia per la sicurezza nazionale e comportano \"gravi conseguenze negative per la politica estera\".",
-   "whyItMatters": "Il Dipartimento di Stato degli Stati Uniti sostiene che i rifugiati somali rappresentino una \"minaccia terroristica persistente\" per gli Stati Uniti.",
+  "8f741687d83d": {
+   "title": "Il capo dell'UE e la Romania incolpano la Russia per gli attacchi con droni nel Mar Nero contro navi",
+   "summary": "Il presidente del Consiglio europeo Antonio Costa ha condannato gli attacchi con droni contro tre navi mercantili nel Mar Nero al largo delle coste della Romania definendoli mosse avventate. Il presidente rumeno Nicușor Dan ha accusato la Russia di aver lanciato gli attacchi con droni venerdì, affermando che non c'era dubbio che si trattasse di aggressione russa.",
+   "whyItMatters": "Gli attacchi costituiscono una grave minaccia per la sicurezza marittima.",
+   "location": "Romania"
+  },
+  "c1fec89a78a0": {
+   "title": "Gli attacchi degli Houthi contro le strutture energetiche saudite portano l'Arabia Saudita a promettere una risposta",
+   "summary": "Gli Houthi dello Yemen hanno dichiarato di aver preso di mira impianti energetici in tutta l'Arabia Saudita, tra cui centrali elettriche e raffinerie a Jazan e Riyadh. Le forze della coalizione guidata dall'Arabia Saudita hanno risposto a un attacco con droni contro un impianto di stoccaggio del gas a Gedda, con un portavoce che ha promesso una \"risposta ferma\".",
+   "whyItMatters": "I combattimenti si sono intensificati da quando i ribelli alleati all'Iran hanno conquistato un territorio strategico lungo la costa del Mar Rosso a settembre.",
+   "location": "Arabia Saudita e Yemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Rifugiati somali negli Stati Uniti potrebbero affrontare la deportazione per motivi di sicurezza",
+   "summary": "Il Dipartimento di Stato degli Stati Uniti ha dichiarato che migliaia di rifugiati somali negli Stati Uniti che non hanno lo status di residente permanente potrebbero essere deportati. Il Segretario di Stato Marco Rubio ha stabilito che tali individui costituiscono una potenziale minaccia per la sicurezza nazionale. La misura consente al Dipartimento della Sicurezza Interna di avviare le procedure di allontanamento.",
+   "whyItMatters": "Il governo statunitense sostiene che i rifugiati rappresentino una \"minaccia terroristica persistente\" o \"gravi conseguenze negative per la politica estera\".",
    "location": "Stati Uniti"
+  },
+  "4a79ba13b1af": {
+   "title": "Il vicepresidente degli Stati Uniti JD Vance è stato fischiato alla convention conservatrice",
+   "summary": "Il vicepresidente JD Vance è intervenuto all'evento AmericaFest, organizzato da Turning Point USA. Durante il suo discorso, è stato fischiato da alcuni partecipanti, con slogan come \"Mai Vance\" e \"Fermate la guerra\".",
+   "whyItMatters": "L'incidente ha messo in luce aspre dispute all'interno dell'ala destra che potrebbero influire sulle sue prospettive come possibile candidato presidenziale.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Droni russi trasformano una città ucraina in zona di morte",
+   "summary": "Secondo quanto riportato, i droni russi hanno trasformato la città di Kramatorsk, nell'Ucraina orientale, in una zona di uccisione. Nel centro cittadino si vedono finestre sfondate in edifici per lo più abbandonati, e le strade sono scarsamente popolate: pochi residenti spostano provviste essenziali attraverso la neve.",
+   "whyItMatters": null,
+   "location": "Ucraina"
   }
  }
 }

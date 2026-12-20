@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pl",
+ "date": "2026-12-20",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują niepokoje polityczne w Tel Awiwie i we Francji, a także działania wojskowe na Karaibach i Pacyfiku. Napięcia międzynarodowe są również wysokie – pojawiają się oskarżenia o udział Rosji w atakach w Serbii i na Morzu Czarnym – natomiast klęski żywiołowe dotykają Ekwadoru.",
+ "events": {
+  "6bd092c0716c": {
+   "title": "Protesty w Tel Awiwie przeciwko nowemu rządowi Izraela przeradzają się w przemoc",
+   "summary": "Tysiące protestujących przeciwko rządowi zgromadziło się w sobotę w Tel Awiwie przeciwko nowemu rządowi Izraela kierowanemu przez Gadi’ego Eisenkota. Były premier Benjamin Netanjahu zwrócił się do tłumu, wzywając go do kontynuowania protestów. Protesty przybrały charakter przemocowy, w wyniku czego 29 funkcjonariuszy policji zostało rannych, a co najmniej 45 osób aresztowano.",
+   "whyItMatters": "Protesty stanowią znaczącą demonstrację przeciwko nowemu rządowi po zmianie kierownictwa.",
+   "location": "Izrael"
+  },
+  "764625e9ce57": {
+   "title": "Ataki USA na domniemane łodzie narkotykowe powodują ofiary w Karaibach i na Pacyfiku",
+   "summary": "Siły zbrojne USA przeprowadziły uderzenia na jednostki rzekomo zamieszane w handel narkotykami. Jedno uderzenie na Karaibach miało zabić cztery osoby, natomiast odrębny atak we wschodnim Pacyfiku pozostawił trzy osoby, które przeżyły.",
+   "whyItMatters": "Te naloty są częścią kampanii administracji Trumpa przeciwko domniemanym handlarzom narkotykami.",
+   "location": "Karaiby i Ocean Spokojny"
+  },
+  "213d6b38fd84": {
+   "title": "Amerykańskie wywiady obwiniają rosyjskich szpiegów o śmiertelny wybuch w serbskiej fabryce",
+   "summary": "Wybuch w fabryce w zakładzie Pva Iskra w Serbii 12 grudnia zabił co najmniej 16 osób i ranił ponad 1700. Amerykańskie służby wywiadowcze podejrzewają, że za eksplozję odpowiedzialni byli rosyjscy szpiedzy wojskowi. Serbia ubiega się o pomoc międzynarodową w zbadaniu tego incydentu.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "1b3c9a31abc0": {
+   "title": "Powodzie i ulewy związane z El Niño powodują śmierć osób w Ekwadorze",
+   "summary": "Intensywne powodzie i ulewy napędzane burzami El Niño dotknęły zachodnie miasta Ekwadoru, w tym San Vicente i Manta. Służby ratunkowe i ratownicy poszukują ocalałych po tym, jak zjawiska pogodowe spowodowały zniszczenia. Doniesienia wskazują, że zginęło co najmniej 11–12 osób, a inne uznaje się za zaginione.",
+   "whyItMatters": "Prezydent Daniel Noboa ogłosił stan wyjątkowy z powodu intensywnych opadów deszczu i powodzi.",
+   "location": "Ekwador"
+  },
+  "7f8f78dd2c59": {
+   "title": "Francja rozmieszcza policję w obliczu protestów z powodu kosztów utrzymania i aresztowania setek osób",
+   "summary": "Władze francuskie rozmieściły 70 000 funkcjonariuszy policji i wprowadziły ograniczenia przed protestami przeciwko kosztom utrzymania. Szacuje się, że w całym kraju wzięło w nich udział 73 000 osób; pojawiają się doniesienia o aresztowaniach w różnych miejscach, w tym 5500 w Paryżu.",
+   "whyItMatters": null,
+   "location": "Francja"
+  },
+  "8f741687d83d": {
+   "title": "Szef UE i Rumunia obwiniają Rosję za ataki dronów na statki na Morzu Czarnym",
+   "summary": "Przewodniczący Rady Europejskiej Antonio Costa potępił ataki dronów na trzy statki handlowe na Morzu Czarnym u wybrzeży Rumunii jako lekkomyślne działania. Prezydent Rumunii Nicușor Dan oskarżył Rosję o przeprowadzenie w piątek ataków dronów, stwierdzając, że nie ma wątpliwości, iż była to rosyjska agresja.",
+   "whyItMatters": "Ataki stanowią poważne zagrożenie dla bezpieczeństwa morskiego.",
+   "location": "Rumunia"
+  },
+  "c1fec89a78a0": {
+   "title": "Ataki Huti na saudyjskie obiekty energetyczne skłaniają Arabię Saudyjską do zapowiedzi odpowiedzi",
+   "summary": "Huti z Jemenu twierdzili, że zaatakowali obiekty energetyczne w całej Arabii Saudyjskiej, w tym elektrownie i rafinerie w Dżazanie i Rijadzie. Siły koalicji pod przewodnictwem Arabii Saudyjskiej odpowiedziały na atak dronem na obiekt magazynowania gazu w Dżuddzie, a rzecznik zapowiedział „zdecydowaną odpowiedź”.",
+   "whyItMatters": "Walki nasiliły się od czasu, gdy w wrześniu powstańcy sprzymierzeni z Iranem zajęli kluczowe terytorium wzdłuż wybrzeża Morza Czerwonego.",
+   "location": "Arabia Saudyjska i Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Uchodźcy somalijscy w stanach USA mogą zostać deportowani z powodu obaw o bezpieczeństwo",
+   "summary": "Departament Stanu USA oświadczył, że tysiące somalijskich uchodźców w Stanach Zjednoczonych, którzy nie mają statusu stałego rezydenta, mogą zostać deportowani. Sekretarz stanu Marco Rubio uznał, że osoby te stanowią potencjalne zagrożenie dla bezpieczeństwa narodowego. To posunięcie umożliwia Departamentowi Bezpieczeństwa Wewnętrznego rozpoczęcie postępowań o wydalenie.",
+   "whyItMatters": "Rząd USA twierdzi, że uchodźcy stanowią „utrzymujące się zagrożenie terrorystyczne” lub „poważne niekorzystne konsekwencje dla polityki zagranicznej”.",
+   "location": "Stany Zjednoczone"
+  },
+  "4a79ba13b1af": {
+   "title": "Wiceprezydent USA JD Vance spotkał się z wygwizdami na Konwencji Konserwatywnej",
+   "summary": "Wiceprezydent JD Vance przemówił na wydarzeniu AmericaFest zorganizowanym przez Turning Point USA. Podczas swojego wystąpienia był wygwizdywany przez niektórych uczestników, a wśród okrzyków słychać było m.in. „Nigdy Vance” i „Zakończcie wojnę”.",
+   "whyItMatters": "Incydent uwydatnił ożywione spory wewnątrz skrzydła prawicowego, które mogłyby wpłynąć na jego szanse jako potencjalnego kandydata prezydenckiego.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Rosyjskie drony zamieniają ukraińskie miasto w strefę zabójstw",
+   "summary": "Według doniesień rosyjskie drony zamieniły miasto Kramatorsk we wschodniej Ukrainie w strefę śmierci. W centrum miasta widać wybite okna w przeważnie opuszczonych budynkach, a ulice są rzadko zaludnione – kilku mieszkańców przemieszcza niezbędne rzeczy przez śnieg.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  }
+ }
+}

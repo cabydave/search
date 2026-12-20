@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-20",
+ "overview": "Gli eventi globali di oggi includono disordini politici a Tel Aviv e in Francia, insieme ad azioni militari nei Caraibi e nel Pacifico. Anche le tensioni internazionali sono elevate, con accuse di coinvolgimento russo in attacchi in Serbia e nel Mar Nero, mentre i disastri naturali colpiscono l'Ecuador.",
+ "events": {
+  "6bd092c0716c": {
+   "title": "Le proteste di Tel Aviv contro il nuovo governo israeliano degenerano in violenza",
+   "summary": "Sabato migliaia di manifestanti anti-governativi si sono radunati a Tel Aviv contro il nuovo governo israeliano guidato da Gadi Eisenkot. L'ex primo ministro Benjamin Netanyahu si è rivolto alla folla, esortandola a continuare a protestare. Le proteste sono degenerate in violenza, con 29 agenti di polizia feriti e almeno 45 arresti.",
+   "whyItMatters": "Le proteste rappresentano una significativa dimostrazione contro il nuovo governo a seguito del cambio di guida.",
+   "location": "Israele"
+  },
+  "764625e9ce57": {
+   "title": "Gli attacchi statunitensi contro presunti natanti della droga provocano vittime nel Caribe e nel Pacifico",
+   "summary": "Le forze armate statunitensi hanno effettuato attacchi contro imbarcazioni presumibilmente coinvolte nel traffico di droga. Un attacco nei Caraibi avrebbe causato la morte di quattro persone, mentre un altro attacco separato nel Pacifico orientale ha lasciato in vita tre persone.",
+   "whyItMatters": "Questi raid fanno parte della campagna dell'amministrazione Trump contro presunti trafficanti di droga.",
+   "location": "Caribe e Oceano Pacifico"
+  },
+  "213d6b38fd84": {
+   "title": "I servizi segreti statunitensi incolpano gli spie russi per l'esplosione mortale in una fabbrica serba",
+   "summary": "L'esplosione in una fabbrica dello stabilimento PVA Iskra in Serbia, avvenuta il 12 dicembre, ha causato almeno 16 morti e oltre 1.700 feriti. I servizi segreti statunitensi sospettano che spie militari russe siano responsabili dell'esplosione. La Serbia sta chiedendo assistenza internazionale per indagare sull'incidente.",
+   "whyItMatters": null,
+   "location": "Serbia"
+  },
+  "1b3c9a31abc0": {
+   "title": "Inondazioni e forti piogge legate a El Niño causano morti in Ecuador",
+   "summary": "Inondazioni intense e piogge torrenziali alimentate dalle tempeste di El Niño hanno colpito città dell'Ecuador occidentale, tra cui San Vicente e Manta. I servizi d'emergenza e i soccorritori stanno cercando sopravvissuti dopo che gli eventi meteorologici hanno causato distruzioni. Secondo i rapporti, almeno 11-12 persone sono morte, mentre altre risultano disperse.",
+   "whyItMatters": "Il presidente Daniel Noboa ha dichiarato lo stato di emergenza a causa delle intense piogge e delle inondazioni.",
+   "location": "Ecuador"
+  },
+  "7f8f78dd2c59": {
+   "title": "La Francia schiera la polizia tra le proteste per il costo della vita e l'arresto di centinaia di persone",
+   "summary": "Le autorità francesi hanno schierato 70.000 agenti di polizia e imposto restrizioni in vista delle proteste contro il costo della vita. Si stima che 73.000 persone abbiano partecipato in tutto il Paese, con segnalazioni di arresti in diverse località, tra cui 5.500 a Parigi.",
+   "whyItMatters": null,
+   "location": "Francia"
+  },
+  "8f741687d83d": {
+   "title": "Il capo dell'UE e la Romania incolpano la Russia per gli attacchi con droni nel Mar Nero contro navi",
+   "summary": "Il presidente del Consiglio europeo Antonio Costa ha condannato gli attacchi con droni contro tre navi mercantili nel Mar Nero al largo delle coste della Romania definendoli mosse avventate. Il presidente rumeno Nicușor Dan ha accusato la Russia di aver lanciato gli attacchi con droni venerdì, affermando che non c'era dubbio che si trattasse di aggressione russa.",
+   "whyItMatters": "Gli attacchi costituiscono una grave minaccia per la sicurezza marittima.",
+   "location": "Romania"
+  },
+  "c1fec89a78a0": {
+   "title": "Gli attacchi degli Houthi contro le strutture energetiche saudite portano l'Arabia Saudita a promettere una risposta",
+   "summary": "Gli Houthi dello Yemen hanno dichiarato di aver preso di mira impianti energetici in tutta l'Arabia Saudita, tra cui centrali elettriche e raffinerie a Jazan e Riyadh. Le forze della coalizione guidata dall'Arabia Saudita hanno risposto a un attacco con droni contro un impianto di stoccaggio del gas a Gedda, con un portavoce che ha promesso una \"risposta ferma\".",
+   "whyItMatters": "I combattimenti si sono intensificati da quando i ribelli alleati all'Iran hanno conquistato un territorio strategico lungo la costa del Mar Rosso a settembre.",
+   "location": "Arabia Saudita e Yemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Rifugiati somali negli Stati Uniti potrebbero affrontare la deportazione per motivi di sicurezza",
+   "summary": "Il Dipartimento di Stato degli Stati Uniti ha dichiarato che migliaia di rifugiati somali negli Stati Uniti che non hanno lo status di residente permanente potrebbero essere deportati. Il Segretario di Stato Marco Rubio ha stabilito che tali individui costituiscono una potenziale minaccia per la sicurezza nazionale. La misura consente al Dipartimento della Sicurezza Interna di avviare le procedure di allontanamento.",
+   "whyItMatters": "Il governo statunitense sostiene che i rifugiati rappresentino una \"minaccia terroristica persistente\" o \"gravi conseguenze negative per la politica estera\".",
+   "location": "Stati Uniti"
+  },
+  "4a79ba13b1af": {
+   "title": "Il vicepresidente degli Stati Uniti JD Vance è stato fischiato alla convention conservatrice",
+   "summary": "Il vicepresidente JD Vance è intervenuto all'evento AmericaFest, organizzato da Turning Point USA. Durante il suo discorso, è stato fischiato da alcuni partecipanti, con slogan come \"Mai Vance\" e \"Fermate la guerra\".",
+   "whyItMatters": "L'incidente ha messo in luce aspre dispute all'interno dell'ala destra che potrebbero influire sulle sue prospettive come possibile candidato presidenziale.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Droni russi trasformano una città ucraina in zona di morte",
+   "summary": "Secondo quanto riportato, i droni russi hanno trasformato la città di Kramatorsk, nell'Ucraina orientale, in una zona di uccisione. Nel centro cittadino si vedono finestre sfondate in edifici per lo più abbandonati, e le strade sono scarsamente popolate: pochi residenti spostano provviste essenziali attraverso la neve.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  }
+ }
+}

@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-19",
- "overview": "Bugünkü küresel gelişmeler arasında Kongre'nin başkanlık vetosunu geçersiz kılması gibi Amerika Birleşik Devletleri'ndeki önemli siyasi gelişmeler ile ticaret ve askeri varlıkla ilgili uluslararası gerilimler yer alıyor. Diğer önemli haberler arasında Japonya'daki doğal afetler, çeşitli ülkelerdeki yargı süreçleri ve dünya liderleri arasındaki diplomatik görüşmeler bulunuyor.",
+ "date": "2026-12-20",
+ "overview": "Bugünkü küresel olaylar arasında Tel Aviv ve Fransa'daki siyasi huzursuzlukların yanı sıra Karayipler ve Pasifik'teki askeri harekâtlar yer alıyor. Uluslararası gerilimler de yüksek seyrediyor; Sırbistan ve Karadeniz'deki saldırılarda Rusya'nın parmağı olduğuna dair suçlamalar sürerken, doğal afetler Ekvador'u etkiliyor.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "ABD Kongresi, Epstein Kayıtları Yasası'na İlişkin Trump'ın Veto'sunu Geçersiz Kıldı",
-   "summary": "Kongre'deki ABD'li milletvekilleri, Perşembe günü Başkan Donald Trump'ın Epstein Dosyaları Şeffaflık Yasası II'ye ilişkin veto kararını geçersiz kıldı. Jeffrey Epstein ile ilgili daha fazla belgenin açıklanmasını öngören yasa tasarısı artık yürürlüğe girdi. Trump yönetimi, yeni yasaya karşı hukuki itiraz değerlendiriyor.",
-   "whyItMatters": "Oylama, bazıları tarafından büyük bir zafer ve Kongre'den gelen sarsıcı bir kınama olarak nitelendirildi.",
-   "location": "Amerika Birleşik Devletleri"
+  "6bd092c0716c": {
+   "title": "Tel Aviv'de Yeni İsrail Hükümetine Karşı Protestolar Şiddete Dönüştü",
+   "summary": "Cumartesi günü Tel Aviv'de binlerce hükümet karşıtı protestocu, Gadi Eisenkot liderliğindeki yeni İsrail hükümetine karşı toplandı. Eski başbakan Benjamin Netanyahu kalabalığa hitap ederek protestolara devam etmeleri çağrısında bulundu. Protestolar şiddete dönüştü; 29 polisin yaralanması ve en az 45 kişinin gözaltına alınmasıyla sonuçlandı.",
+   "whyItMatters": "Protestolar, liderlik değişikliğinin ardından yeni hükümete karşı önemli bir gösteriyi temsil ediyor.",
+   "location": "İsrail"
   },
-  "8bf3cf506b75": {
-   "title": "ABD Sağlık Sigortası CEO'sunu Öldürdüğü İçin Adam 35 Yıldan Fazla Hapis Cezasına Çarptırıldı",
-   "summary": "Luigi Mangione, 2024 yılında UnitedHealthcare CEO'su Brian Thompson'ın öldürülmesi nedeniyle federal hapishanede 35 yıldan fazla hapis cezasına çarptırıldı. Mangione, Ağustos ayında Manhattan'daki bir kaldırımda yöneticiyi takip ettiğini ve ölümcül şekilde vurduğunu itiraf etti. Cezanın açıklanmasıyla iki yıllık hukuki süreç sona erdi.",
-   "whyItMatters": "Cinayet, ABD sağlık sistemi konusunda toplumda derin bir öfkenin olduğunu ortaya çıkardı.",
-   "location": "Amerika Birleşik Devletleri"
+  "764625e9ce57": {
+   "title": "ABD'nin Uyuşturucu Taşıdığı İddia Edilen Teknelere Yaptığı Saldırılar Karayipler ve Pasifik'te Can Kaybına Neden Oldu",
+   "summary": "ABD ordusu, uyuşturucu kaçakçılığına karıştığı iddia edilen gemilere saldırılar düzenledi. Karayipler'de gerçekleştirilen bir saldırının dört kişinin ölümüne yol açtığı, Doğu Pasifik'te ise ayrı bir saldırının üç kişinin hayatta kalmasına neden olduğu bildirildi.",
+   "whyItMatters": "Bu baskınlar, Trump yönetiminin sözde uyuşturucu kaçakçılarına karşı yürüttüğü kampanyanın bir parçasıdır.",
+   "location": "Karayipler ve Pasifik Okyanusu"
   },
-  "22474a4aa7fa": {
-   "title": "İngiltere Başbakanı Burnham, Lordlar Kamarası'nı Kaldırma Planını Savundu",
-   "summary": "İngiltere Başbakanı Andy Burnham, seçilmeyen Lordlar Kamarası'nın yerine Uluslar ve Bölgeler Senatosu adlı seçilmiş bir meclis getirilmesini önerdi. Burnham, plan nedeniyle Kral Charles ile arasında bir ayrılık oluştuğunu reddederek monarşinin endişelerini dikkate alacağını belirtti. Buckingham Sarayı, önerilerle ilgili bir açıklama yaptı.",
-   "whyItMatters": "Üst yasama meclisinin değiştirilmesi planı, seleflerin dostları ve meslektaşlarının elinde bulunan ömür boyu süren soyluluk unvanlarını sona erdirecektir.",
-   "location": "Birleşik Krallık"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukrayna, Rusya'yı Kırım'a bağlayan Kerç demiryolu köprüsüne saldırıyor",
-   "summary": "Ukrayna, Kırım Yarımadası'nı Rusya'ya bağlayan Kerç Köprüsü'ne hava saldırısı düzenledi. Saldırının ardından köprünün üzerindeki demiryolu trafiği geçici olarak durduruldu. Rus yetkililer, yapılan incelemenin yapıda kritik bir hasar tespit etmediğini açıkladı.",
-   "whyItMatters": "Köprü, Rusya'nın işgalinin bir simgesi olarak tanımlanmaktadır.",
-   "location": "Kırım"
-  },
-  "51457f71afde": {
-   "title": "Trump, Ticaret Açığı Nedeniyle ABD Askerlerini Güney Kore'den Çekme Tehdidi Yaptı",
-   "summary": "Cuma günü Florida'daki Mar-a-Lago tatil köyünde yapılan bir görüşme sırasında Donald Trump, Güney Kore Cumhurbaşkanı Lee Jae Myung'a ticaret dengesizliği ve ABD askerlerinin Güney Kore'de konuşlandırılmasının maliyeti konusunda baskı yaptı. Trump, anlaşmaya varılamazsa ABD'nin ayrılmak zorunda kalacağını belirtti. Güney Kore, iki liderin istişareleri sürdürme konusunda anlaştığını açıkladı.",
-   "whyItMatters": "Tehdit, ABD'nin Güney Kore'deki askeri varlığının geleceğini ikili ticaret ilişkisine bağlamaktadır.",
-   "location": "Güney Kore"
-  },
-  "babe383c9291": {
-   "title": "ABD Askeri, Maduro'nun Devrilmesine Dair Bahislerde İnternet Dolandırıcılığından Mahkûm Edildi",
-   "summary": "ABD'li asker Gannon Ken Van Dyke, Venezuela lideri Nicolas Maduro'nun devrilmesine ilişkin oynanan bahislerle bağlantılı elektronik dolandırıcılıktan suçlu bulundu. Suçlamalar, Polymarket'te toplam 400.000 dolarlık bahisleri kapsıyordu ve Van Dyke diğer dört suçlamadan beraat etti.",
+  "213d6b38fd84": {
+   "title": "ABD İstihbaratı, Ölümcül Sırp Fabrika Patlamasından Rus Casuslarını Sorumlu Tutuyor",
+   "summary": "12 Aralık'ta Sırbistan'daki Pva Iskra tesisinde meydana gelen bir fabrika patlamasında en az 16 kişi hayatını kaybetti ve 1.700'den fazla kişi yaralandı. ABD istihbaratı, patlamadan Rus askeri casuslarının sorumlu olduğundan şüpheleniyor. Sırbistan, olayı araştırmak için uluslararası yardım talep ediyor.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Sırbistan"
   },
-  "9f05d0bf6fa4": {
-   "title": "Filipinler Başkan Yardımcısı Sara Duterte, Görevden Alma Oylamasında Mahkûm Edildi",
-   "summary": "Filipinler Başkan Yardımcısı Sara Duterte, Filipinli senatörler tarafından açıklanamayan servet biriktirdiği gerekçesiyle mahkûm edilmesinin ardından görevinden alındı. Mahkûmiyetin ardından görevden alınmayı kabul etti ve destekçilerinden protesto etmemelerini istedi. Duterte ayrıca azil davasının tahrif edildiğini ve gelecek yıl atacağı sonraki adımları belirleyeceğini söyledi.",
-   "whyItMatters": "Başkan Yardımcısı Sara Duterte'nin görevden alınması, ülkenin 2028 başkanlık yarışını altüst etti.",
-   "location": "Filipinler"
+  "1b3c9a31abc0": {
+   "title": "El Niño ile bağlantılı sel ve şiddetli yağışlar Ekvador'da ölümlere neden oluyor",
+   "summary": "El Niño fırtınalarının tetiklediği şiddetli seller ve yoğun yağışlar, San Vicente ve Manta dahil olmak üzere Ekvador'un batısındaki kasabalara zarar verdi. Acil durum ekipleri ve kurtarma görevlileri, hava olaylarının yıkıma yol açmasının ardından hayatta kalanları arıyor. Raporlara göre en az 11-12 kişi hayatını kaybetti, birkaç kişinin de kayıp olduğu belirtiliyor.",
+   "whyItMatters": "Başkan Daniel Noboa, şiddetli yağış ve sel nedeniyle olağanüstü hal ilan etti.",
+   "location": "Ekvador"
   },
-  "d6a36407c7c0": {
-   "title": "Trump, Kim Jong Un ile görüşmenin gelecek yıl bir ara gerçekleşeceğini söyledi",
-   "summary": "ABD Başkanı Donald Trump, Kuzey Kore lideri Kim Jong Un ile bir görüşmenin gelecek yılın bir döneminde planlanacağını belirtti. Güney Kore Cumhurbaşkanı Lee Jae Myung ile gerçekleştirdiği görüşmede Trump, Kim Jong Un ile görüşme planlarından da söz etti.",
+  "7f8f78dd2c59": {
+   "title": "Fransa, Geçim Maliyeti Protestoları ve Yüzlerce Kişinin Tutuklanması Arasında Polis Gönderiyor",
+   "summary": "Fransız makamları, yaşam maliyeti protestoları öncesinde 70.000 polis memuru konuşlandırdı ve kısıtlamalar getirdi. Ülke genelinde yaklaşık 73.000 kişinin katıldığı tahmin ediliyor; Paris'te 5.500 kişinin tutuklandığı da dahil olmak üzere çeşitli yerlerde tutuklamalar olduğu bildirildi.",
    "whyItMatters": null,
-   "location": "Güney Kore"
+   "location": "Fransa"
   },
-  "0d98a2bfd224": {
-   "title": "ABD Dışişleri Bakanlığı Somali mültecilerini sınır dışı etmeyi hedefliyor",
-   "summary": "ABD Dışişleri Bakanlığı, Dışişleri Bakanı Marco Rubio aracılığıyla, özel insani statü kapsamında kabul edilen binlerce Somalili mültecinin sınır dışı edilme riskiyle karşı karşıya olabileceğine hükmetti. Bakanlık, bu mültecilerin ulusal güvenliğe potansiyel bir tehdit oluşturduğunu ve \"ciddi olumsuz dış politika sonuçları\" doğurduğunu belirtti.",
-   "whyItMatters": "ABD Dışişleri Bakanlığı, Somali mültecilerinin ABD için \"süregelen bir terör tehdidi\" oluşturduğunu iddia ediyor.",
+  "8f741687d83d": {
+   "title": "AB Şefi ve Romanya, Karadeniz'deki Gemilere Yönelik İHA Saldırılarından Rusya'yı Sorumlu Tutuyor",
+   "summary": "Avrupa Konseyi Başkanı Antonio Costa, Romanya kıyılarının açığında Karadeniz'de üç ticaret gemisine yönelik insansız hava aracı saldırılarını pervasız hamleler olarak kınadı. Romanya Cumhurbaşkanı Nicușor Dan, Cuma günü gerçekleştirilen insansız hava aracı saldırılarını Rusya'nın başlattığını iddia ederek bunun şüphesiz Rus saldırganlığı olduğunu belirtti.",
+   "whyItMatters": "Saldırılar deniz güvenliği için ciddi bir tehdit oluşturmaktadır.",
+   "location": "Romanya"
+  },
+  "c1fec89a78a0": {
+   "title": "Husilerin Suudi Enerji Tesislerine Yönelik Saldırıları, Suudi Arabistan'ın Misilleme Sözü Vermesine Neden Oldu",
+   "summary": "Yemen'in Husileri, Suudi Arabistan genelindeki enerji tesislerini, Cezan ve Riyad'daki elektrik santralleri ve rafineriler dahil olmak üzere hedef aldıklarını iddia etti. Suudi liderliğindeki koalisyon güçleri, Cidde'deki bir gaz depolama tesisine düzenlenen insansız hava aracı saldırısına yanıt verdi; bir sözcü \"kararlı bir müdahale\" sözü verdi.",
+   "whyItMatters": "İran yanlısı isyancıların Eylül ayında Kızıldeniz kıyısı boyunca kritik toprakları ele geçirmesinden bu yana çatışmalar şiddetlendi.",
+   "location": "Suudi Arabistan ve Yemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "ABD Eyaletlerindeki Somalili Mülteciler Güvenlik Endişeleri Nedeniyle Sınır Dışı Edilmekle Karşı Karşıya Olabilir",
+   "summary": "ABD Dışişleri Bakanlığı, Amerika Birleşik Devletleri'nde daimi oturma iznine sahip olmayan binlerce Somalili mültecinin sınır dışı edilebileceğini açıkladı. Dışişleri Bakanı Marco Rubio, bu kişilerin potansiyel bir ulusal güvenlik tehdidi oluşturduğuna karar verdi. Bu adım, İç Güvenlik Bakanlığı'nın sınır dışı etme işlemlerine başlamasına olanak tanıyor.",
+   "whyItMatters": "ABD hükümeti, mültecilerin \"sürekli bir terör tehdidi\" veya \"ciddi olumsuz dış politika sonuçları\" oluşturduğunu iddia ediyor.",
    "location": "Amerika Birleşik Devletleri"
+  },
+  "4a79ba13b1af": {
+   "title": "ABD Başkan Yardımcısı JD Vance, Muhafazakâr Parti Kongresi'nde Alay Konusu Oldu",
+   "summary": "Başkan Yardımcısı JD Vance, Turning Point USA tarafından düzenlenen AmericaFest etkinliğinde konuştu. Konuşması sırasında bazı katılımcılar tarafından alay konusu oldu; \"Asla Vance\" ve \"Savaşı bitir\" gibi sloganlar atıldı.",
+   "whyItMatters": "Olay, sağ kanat içindeki ve olası bir cumhurbaşkanı adayı olarak onun gelecek beklentilerini etkileyebilecek hararetli anlaşmazlıkları gözler önüne serdi.",
+   "location": "ABD"
+  },
+  "e08b13de8427": {
+   "title": "Rus İHA'ları Ukrayna Şehrini Ölüm Bölgesine Çevirdi",
+   "summary": "Rus insansız hava araçlarının, Ukrayna'nın doğusundaki Kramatorsk şehrini bir ölüm bölgesine çevirdiği bildiriliyor. Şehir merkezinde, çoğunlukla terk edilmiş binalarda camları uçmuş pencereler görülüyor; sokaklarda ise seyrek nüfus var ve birkaç sakin karın içinden temel ihtiyaçlarını taşıyor.",
+   "whyItMatters": null,
+   "location": "Ukrayna"
   }
  }
 }

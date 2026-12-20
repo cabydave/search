@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-19",
- "overview": "Medzi globálne udalosti dňa patria významné politické vývoje vo Spojených štátoch, ako napríklad to, že Kongres prekoná prezidentské veto, a medzinárodné napätie týkajúce sa obchodu a vojenskej prítomnosti. Ďalšie významné správy sa zaoberajú prírodnými katastrofami v Japonsku, súdnymi konaniami v rôznych krajinách a diplomatickými rokovaniami medzi svetovými lídrami.",
+ "date": "2026-12-20",
+ "overview": "Medzi globálne udalosti dňa patria politické nepokoje v Tel Avive a vo Francúzsku spolu s vojenskými operáciami v Karibiku a Tichomorí. Medzinárodné napätie je tiež vysoké, pričom zaznievajú obvinenia z ruskej účasti na útokoch v Srbsku a na Čiernom mori, zatiaľ čo prírodné katastrofy zasahujú Ekvádor.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "Kongres USA prekoná veto Trumpa voči návrhu zákona o Epsteinových záznamoch",
-   "summary": "Americkí zákonodarci v Kongrese vo štvrtok prekonali veto prezidenta Donalda Trumpa voči Zákonu o transparentnosti Epsteinových spisov II. Návrh zákona, ktorý usiluje o zverejnenie ďalších dokumentov súvisiacich s Jeffreym Epsteinom, nadobudol teraz účinnosť. Trumpova administratíva zvažuje právny spor proti novému zákonu.",
-   "whyItMatters": "Hlasovanie niektorí opísali ako veľké víťazstvo a šokujúcu pokárku zo strany Kongresu.",
-   "location": "Spojené štáty"
+  "6bd092c0716c": {
+   "title": "Protesty v Tel Avive proti novej izraelskej vláde sa zvrhli do násilia",
+   "summary": "Tisíce protivládnych protestujúcich sa v sobotu zhromaždili v Tel Avive proti novej izraelskej vláde vedenej Gadim Eisenkotom. Bývalý premiér Benjamin Netanjahu oslovil dav a vyzval ho, aby pokračoval v protestoch. Protesty prerástli do násilia, v dôsledku čoho bolo zranených 29 policajtov a aspoň 45 ľudí bolo zatknutých.",
+   "whyItMatters": "Protesty predstavujú významnú demonstráciu proti novej vláde po zmene vedenia.",
+   "location": "Izrael"
   },
-  "8bf3cf506b75": {
-   "title": "Muž odsúdený na viac ako 35 rokov za zabitie generálneho riaditeľa amerického zdravotného poistenia",
-   "summary": "Luigi Mangione bol odsúdený na viac ako 35 rokov vo federálnom väzení za vraždu generálneho riaditeľa UnitedHealthcare Briana Thompsona v roku 2024. Mangione priznal, že v auguste sledoval a smrteľne postrelil tohto výkonného pracovníka na chodníku na Manhattane. Vynesením trestu sa uzavrel dvojročný právny proces.",
-   "whyItMatters": "Toto zabitie odhalilo hlboký verejný hnev voči americkému systému zdravotnej starostlivosti.",
-   "location": "Spojené štáty"
+  "764625e9ce57": {
+   "title": "Údery USA na údajné drogové lode majú za následok obete v Karibiku a Tichom oceáne",
+   "summary": "Americké ozbrojené sily uskutočnili údery na plavidlá údajne zapojené do obchodovania s drogami. Podľa správ jeden úder v Karibiku zabil štyri osoby, zatiaľ čo samostatný útok vo východnom Pacifiku zanechal troch preživších.",
+   "whyItMatters": "Tieto zásahy sú súčasťou kampane administratívy Trumpa proti údajným obchodníkom s drogami.",
+   "location": "Karibik a Tichý oceán"
   },
-  "22474a4aa7fa": {
-   "title": "Britská premiérka Burnhamová obhajuje plán zrušiť Snem lordov",
-   "summary": "Britský premiér Andy Burnham navrhol nahradiť nevolený Snem lordov voľeným Senátom národov a regiónov. Burnham poprel, že by kvôli tomuto plánu vytvoril rozkol s kráľom Karolom, a uviedol, že zváži obavy panovníka. Buckinghamský palác vydal vyhlásenie k týmto návrhom.",
-   "whyItMatters": "Plán nahradiť hornú zákonodarnú komoru by ukončil doživotné šľachtické tituly, ktoré držia priatelia a kolegovia predchodcov.",
-   "location": "Spojené kráľovstvo"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukrajina zaútočila na železničný most cez Kerč, ktorý spája Rusko s Krymom",
-   "summary": "Ukrajina uskutočnila letecký útok na Kerčský most, ktorý spája Krymský polostrov s Ruskom. Po útoku bol železničný prevádzok na celom mostnom objekte dočasne pozastavený. Ruské orgány uviedli, že pri kontrole neboli zistené žiadne kritické poškodenia konštrukcie.",
-   "whyItMatters": "Most je opísaný ako symbol ruskej okupácie.",
-   "location": "Krym"
-  },
-  "51457f71afde": {
-   "title": "Trump hrozí stiahnutím amerických vojsk z Južnej Kórey kvôli obchodnému deficitu",
-   "summary": "Počas stretnutia vo svojom rezorte Mar-a-Lago na Floride v piatok vyvíjal Donald Trump tlak na juhokórejského prezidenta Lee Jae Myunga ohľadom obchodnej nerovnováhy a nákladov na umiestnenie amerických vojsk v Južnej Kórei. Trump uviedol, že ak by nedošlo k dohode, USA by museli odísť. Južná Kórea uviedla, že obaja lídri sa dohodli pokračovať v konzultáciách.",
-   "whyItMatters": "Táto hrozba spája budúcnosť vojenskej prítomnosti USA v Južnej Kórei s bilaterálnym obchodným vzťahom.",
-   "location": "Južná Kórea"
-  },
-  "bd40e89e2cbe": {
-   "title": "Zemetrasenie o magnitúde 7,2 zasiahlo v blízkosti Hokkaida; vydané upozornenie na megazemetrasenie",
-   "summary": "V piatok zasiahlo blízko severnej japonskej ostrova Hokkaido silné morské zemetrasenie s magnitúdou 7,2. Po zemetrasení vydala Japonská meteorologická agentúra upozornenie na „megazemetrasenie“ pre Hokkaido a ďalšie šesť prefektúr na severovýchodnom pobreží Japonska. Úradníci tiež varovali, že pravdepodobnosť výskytu zemetrasenia s magnitúdou 8 do jedného týždňa vzrástla z 0,1 % na 1 %.",
-   "whyItMatters": "Odporúčanie vyzývalo k ostražitosti vzhľadom na možnosť ďalšej významnej seizmickej aktivity.",
-   "location": "Japonsko"
-  },
-  "babe383c9291": {
-   "title": "Americký vojak odsúdený za podvod prostredníctvom telekomunikačných prostriedkov pri sázkach na svrhenie Madura",
-   "summary": "Americký vojak Gannon Ken Van Dyke bol uznávaný vinným z podvodu prostredníctvom telekomunikačných prostriedkov súvisiaceho s sázkami uzavretými na svrhenie venezuelského vodcu Nicolása Madura. Obvinenia sa týkali sázok v celkovej hodnote 400 000 USD na Polymarket a Van Dyke bol zprostenený viny voči ďalším štyrom obvineniam.",
+  "213d6b38fd84": {
+   "title": "Západná zpravodajská služba obviňuje ruských špionov z smrteľného výbuchu v srbskom závode",
+   "summary": "Výbuch v závode PVA Iskra v Srbsku 12. decembra si vyžiadal najmenej 16 obetí a viac ako 1 700 zranených. Americká rozviedka podozrieva, že za výbuchom stoja ruski vojenští špioni. Srbsko usiluje o medzinárodnú pomoc pri vyšetrovaní incidentu.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Srbsko"
   },
-  "9f05d0bf6fa4": {
-   "title": "Filipínska viceprezidentka Sara Duterte odsúdená pri hlasovaní o impeachmente",
-   "summary": "Sara Duterteová, viceprezidentka Filipín, bola odvolaná z funkcie potom, čo ju filipínski senátori uznesením odsúdili za nahromadenie nevysvetliteľného majetku. Po odsúdení prijala odvolanie a požiadala svojich prívržencov, aby neprotestovali. Duterteová tiež uviedla, že jej proces impeachmentu bol zmanipulovaný, a že sa rozhodne o ďalších krokoch budúci rok.",
-   "whyItMatters": "Impeachment viceprezidentky Sary Duterte obrátil prezidentskú súťaž v krajine v roku 2028 naruby.",
-   "location": "Filipíny"
+  "1b3c9a31abc0": {
+   "title": "Záplavy a silné dažde spojené s El Niño spôsobujú úmrtia v Ekvádore",
+   "summary": "Intenzívne povodne a silné dažde podnecované búrkami El Niño zasiahli západné ekvádorské mestá vrátane San Vicente a Manta. Záchranárske služby a záchranári hľadajú preživších potom, čo meteorologické udalosti spôsobili škody. Správy naznačujú, že zomrelo najmenej 11 až 12 ľudí, pričom ďalší sú nezvestní.",
+   "whyItMatters": "Prezident Daniel Noboa vyhlásil stav núdze v dôsledku intenzívnych zrážok a povodní.",
+   "location": "Ekvádor"
   },
-  "d6a36407c7c0": {
-   "title": "Trump uvádza, že stretnutie s Kim Čong-unom sa uskutoční niekedy budúci rok",
-   "summary": "Americký prezident Donald Trump uviedol, že stretnutie s severokórejským vodcom Kim Čong-unom bude naplánované niekedy budúci rok. Počas stretnutia s juhokórejským prezidentom Lee Jae Myungom Trump tiež spomenul plány na stretnutie s Kim Čong-unom.",
+  "7f8f78dd2c59": {
+   "title": "Francúzsko nasadzuje políciu v súvislosti s protestmi proti životným nákladom a zatknutím stoviek ľudí",
+   "summary": "Francúzske úrady nasadili 70 000 policajtov a pred protestmi proti nákladom na život zaviedli obmedzenia. Podľa odhadov sa po celej krajine zúčastnilo 73 000 ľudí, pričom sa objavili správy o zatknutiach na rôznych miestach, vrátane 5 500 v Paríži.",
    "whyItMatters": null,
-   "location": "Južná Kórea"
+   "location": "Francúzsko"
   },
-  "0d98a2bfd224": {
-   "title": "Ministerstvo zahraničných vecí USA cieli na somálskych utečencov s cieľom ich deportovať",
-   "summary": "Ministerstvo zahraničných vecí USA prostredníctvom ministra zahraničných vecí Marca Rubia určilo, že tisíce somálskych utečencov prijatých podľa osobitného humanitárneho statusu môžu čeliť deportácii. Ministerstvo uviedlo, že tieto utečenci predstavujú potenciálnu hrozbu pre národnú bezpečnosť a majú „vážne nepriaznivé dôsledky pre zahraničnú politiku“.",
-   "whyItMatters": "Ministerstvo zahraničných vecí USA tvrdí, že somálski utečenci predstavujú pre USA „trvalú teroristickú hrozbu“.",
+  "8f741687d83d": {
+   "title": "Vedúci EÚ a Rumunsko obviňujú Rusko z útokov dronov na lode v Čiernom mori",
+   "summary": "Predseda Európskej rady Antonio Costa odsúdil útoky dronov na tri obchodné lode v Čiernom mori pred pobrežím Rumunska ako bezohľadné kroky. Rumunský prezident Nicusor Dan obvinil Rusko, že v piatok spustilo útoky dronov, a uviedol, že nie je pochýb o tom, že išlo o ruskú agresiu.",
+   "whyItMatters": "Útoky predstavujú vážnu hrozbu pre námornú bezpečnosť.",
+   "location": "Rumunsko"
+  },
+  "c1fec89a78a0": {
+   "title": "Útoky Húsíov na saudské energetické zariadenia vedú k tomu, že Saúdská Arábia sľubuje odvetu",
+   "summary": "Húsíovia z Jemenu tvrdili, že zaútočili na energetické zariadenia po celej Saudskej Arábii, vrátane elektrární a rafinérií v Džazane a Rijáde. Sily koalície vedené Saudskou Arábiou reagovali na útok dronu na zariadenie na skladovanie plynu v Džede, pričom hovorca pohrozil „rozhodnou odpoveďou“.",
+   "whyItMatters": "Boje sa zintenzívnili od septembra, keď povstalci spojení s Íránom dobyli kľúčové územie pozdĺž pobrežia Červeného mora.",
+   "location": "Saudská Arábia a Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Somálski utečenci v amerických štátoch by mohli čeliť deportácii kvôli obavám o bezpečnosť",
+   "summary": "Ministerstvo zahraničných vecí USA uviedlo, že tisíce somálskych utečencov vo Spojených štátoch, ktorí nemajú status trvalého rezidenta, by mohli byť deportovaní. Minister zahraničných vecí Marco Rubio určil, že tieto osoby predstavujú potenciálnu hrozbu pre národnú bezpečnosť. Tento krok umožňuje Ministerstvu vnútornej bezpečnosti začať konanie o vyradení z krajiny.",
+   "whyItMatters": "Americká vláda tvrdí, že utečenci predstavujú „trvalú teroristickú hrozbu“ alebo „závažné nepriaznivé dôsledky pre zahraničnú politiku“.",
    "location": "Spojené štáty"
+  },
+  "4a79ba13b1af": {
+   "title": "Americký viceprezident JD Vance bol vysmievaný na konvencii konzervatívov",
+   "summary": "Viceprezident JD Vance hovoril na podujatí AmericaFest, ktoré organizoval Turning Point USA. Počas svojho prejavu ho niektorí účastníci vysmievali a skandovali heslá vrátane „Nikdy Vance“ a „Ukončiť vojnu“.",
+   "whyItMatters": "Tento incident zdôraznil ostré spory v rámci pravicového krídla, ktoré by mohli ovplyvniť jeho vyhliadky ako potenciálneho prezidentského kandidáta.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Ruské drony menia ukrajinské mesto na zónu zabíjania",
+   "summary": "Ruské drony údajne premenili mesto Kramatorsk na východe Ukrajiny na zónu usmrcovania. V centre mesta sú vybuchnuté okná vo väčšine opustených budov a ulice sú len ťažko osídlené, pričom niekoľko obyvateľov prenáša nevyhnutné veci cez sneh.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
   }
  }
 }

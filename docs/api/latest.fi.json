@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-19",
- "overview": "Tänään tapahtuvat maailmanlaajuiset tapahtumat sisältävät merkittäviä poliittisia kehityskulkuja Yhdysvalloissa, kuten sen, että kongressi ohittaa presidentin veto-oikeuden, sekä kansainvälisiä jännitteitä, jotka koskevat kauppaa ja sotilaallista läsnäoloa. Muita tärkeitä uutisia ovat luonnonkatastrofit Japanissa, oikeusmenettelyt eri maissa sekä diplomaattiset keskustelut maailman johtajien välillä.",
+ "date": "2026-12-20",
+ "overview": "Tänään maailmassa tapahtuvat asiat käsittävät poliittista levottomuutta Tel Avivissa ja Ranskassa sekä sotilasoperaatioita Karibialla ja Tyynellämerellä. Myös kansainväliset jännitteet ovat korkeat, kun syytetään Venäjää osallisuudesta hyökkäyksiin Serbiassa ja Mustallamerellä, samalla kun luonnonkatastrofit vaikuttavat Ecuadoriin.",
  "events": {
-  "f28dbc4897c2": {
-   "title": "Yhdysvaltain kongressi kumoaa Trumpin veto-oikeuden käytön Epsteinin asiakirjalaiksiin liittyvässä lakiesityksessä",
-   "summary": "Yhdysvaltain kongressin lainsäätäjät kumosivat torstaina presidentti Donald Trumpin veto-oikeudenkäytön Epstein Files Transparency Act II -laitokselle. Lakiesitys, jonka tavoitteena on saada julki lisää Jeffrey Epsteiniin liittyviä asiakirjoja, on nyt tullut voimaan. Trumpin hallinto harkitsee oikeudellista haastetta uutta lakia vastaan.",
-   "whyItMatters": "Jotkut kuvasivat äänestyksen merkittäväksi voitoksi ja hämmästyttäväksi moitteeksi Kongressilta.",
-   "location": "Yhdysvallat"
+  "6bd092c0716c": {
+   "title": "Tel Avivin mielenosoitukset uutta Israelin hallitusta vastaan muuttuvat väkivaltaisiksi",
+   "summary": "Tuhannet hallituksenvastaiset mielenosoittajat kokoontuivat lauantaina Tel Avivissa Gadi Eisenkotin johtamaa uutta Israelin hallitusta vastaan. Entinen pääministeri Benjamin Netanyahu puhui joukolle ja kehotti heitä jatkamaan mielenosoituksia. Mielenosoitukset muuttuivat väkivaltaisiksi, minkä seurauksena 29 poliisia loukkaantui ja vähintään 45 henkilöä pidätettiin.",
+   "whyItMatters": "Mielenosoitukset edustavat merkittävää osoitusta uutta hallitusta vastaan johtajuuden vaihdoksen jälkeen.",
+   "location": "Israel"
   },
-  "8bf3cf506b75": {
-   "title": "Mies tuomittiin yli 35 vuodeksi vankeuteen Yhdysvaltojen terveydenhuollon vakuutusyhtiön toimitusjohtajan tappamisesta",
-   "summary": "Luigi Mangione tuomittiin yli 35 vuoden liittovaltion vankilaan UnitedHealthcaren toimitusjohtajan Brian Thompsonin vuonna 2024 tapaamisesta. Mangione myönsi seuranneensa ja ampuneen johtajan kuolemaan Manhattanin jalkakäytävällä elokuussa. Tuomio päätti kahden vuoden kestäneen oikeusprosessin.",
-   "whyItMatters": "Tappaminen paljasti syvän yleisön vihan Yhdysvaltojen terveydenhuoltojärjestelmää kohtaan.",
-   "location": "Yhdysvallat"
+  "764625e9ce57": {
+   "title": "Yhdysvaltain iskut väitettyihin huumeveneisiin johtavat uhreihin Karibialla ja Tyynellämerellä",
+   "summary": "Yhdysvaltain armeija suoritti iskuja aluksiin, joiden väitetään olleen osallisina huumekaupassa. Yhden iskun Karibialla kerrotaan tappaneen neljä ihmistä, kun taas erillinen hyökkäys itäisellä Tyynellämerellä jätti kolme selviytyjää.",
+   "whyItMatters": "Nämä iskut ovat osa Trumpin hallinnon kampanjaa väitettyjen huumeiden salakuljettajien vastaan.",
+   "location": "Karibia ja Tyynenmeri"
   },
-  "22474a4aa7fa": {
-   "title": "Yhdistyneen kuningaskunnan pääministeri Burnham puolustaa suunnitelmaa Lordien huoneen poistamisesta",
-   "summary": "Britannian pääministeri Andy Burnham on ehdottanut, että valitsematon Lordienhuone korvattaisiin valituilla Kansojen ja alueiden senaateilla. Burnham kielsi luoneensa erimielisyyttä kuningas Charlesin kanssa suunnitelman vuoksi ja sanoi harkitsevansa monarkin huolenaiheita. Buckinghamin palatsi julkaisi lausuman ehdotuksista.",
-   "whyItMatters": "Ylemmän lainsäädäntöhuoneen korvaamissuunnitelma päättäisi edeltäjien ystävien ja kollegoiden hallitsemat elinikäiset paronitukset.",
-   "location": "Yhdistynyt kuningaskunta"
-  },
-  "ac923f99ffe1": {
-   "title": "Ukraina iskee Kerchin rautatiesiltaan, joka yhdistää Venäjän Krimiin",
-   "summary": "Ukraina toteutti ilmahyökkäyksen Kerchin sillalle, joka yhdistää Krimin niemimaan Venäjään. Hyökkäyksen jälkeen rautatieliikenne keskeytettiin tilapäisesti sillan yli. Venäjän viranomaiset ilmoittivat, että tarkastuksessa ei havaittu rakenteelle kriittisiä vaurioita.",
-   "whyItMatters": "Siltaa kuvataan Venäjän miehityksen symboliksi.",
-   "location": "Krim"
-  },
-  "51457f71afde": {
-   "title": "Trump uhkaa vetää Yhdysvaltain joukot Etelä-Koreasta kauppavajeen vuoksi",
-   "summary": "Perjantaina Floridassa sijaitsevassa Mar-a-Lagon lomakohdeasemassaan pidetyssä tapaamisessa Donald Trump painosti Etelä-Korean presidenttiä Lee Jae Myungiä kauppatase-epätasapainon ja Yhdysvaltain joukkojen sijoittamisen kustannusten osalta Etelä-Koreaan. Trump ilmoitti, että jos sopimukseen ei päästäisi, Yhdysvallat joutuisi poistumaan. Etelä-Korea ilmoitti, että molemmat johtajat sopivat jatkavansa neuvotteluja.",
-   "whyItMatters": "Uhat yhdistävät Yhdysvaltojen sotilaallisen läsnäolon tulevaisuuden Etelä-Koreassa kahdenväliseen kauppasuhteeseen.",
-   "location": "Etelä-Korea"
-  },
-  "bd40e89e2cbe": {
-   "title": "Magnitude 7,2 maanjäristys iskee Hokkaidon ulkopuolella; megamaanjäristysvaroitus julkaistu",
-   "summary": "Voimakas merellinen maanjäristys magnitudilla 7,2 iski perjantaina Japanin pohjoisella Hokkaidon saarella lähellä. Maanjäristyksen jälkeen Japanin meteorologinen virasto antoi \"megamaanjäristys\"-varoituksen Hokkaidolle ja kuudelle muulle prefektuurille Japanin koillisrannikolla. Viranomaiset varoittivat myös, että todennäköisyys sille, että magnitudilla 8 oleva maanjäristys tapahtuisi yhden viikon kuluessa, oli noussut 0,1 %:sta 1 %:iin.",
-   "whyItMatters": "Neuvonta kehotti varovaisuuteen mahdollisen lisäisen merkittävän maanjäristystoiminnan vuoksi.",
-   "location": "Japani"
-  },
-  "babe383c9291": {
-   "title": "Yhdysvaltalainen sotilas tuomittu sähköisestä petoksesta Maduron kaatamiseen liittyvissä vedoissa",
-   "summary": "Yhdysvaltain sotilas Gannon Ken Van Dyke tuomittiin syylliseksi sähköisestä petoksesta, joka liittyi vedonlyöntiin Venezuelan johtajan Nicolás Maduron kaatamisesta. Syytteet koskivat Polymarketissa tehtyjä yhteensä 400 000 dollarin arvoisia vedonlyöntejä, ja Van Dyke vapautettiin neljästä muusta syytteestä.",
+  "213d6b38fd84": {
+   "title": "Yhdysvaltain tiedustelupalvelut syyttävät venäläisiä vakoilijoita Serbian tehtaan kuolemaan johtaneesta räjähdyksestä",
+   "summary": "Tehtaan räjähdys Serbian Pva Iskra-tehtaalla 12. joulukuuta tappoi vähintään 16 ihmistä ja loukkasi yli 1 700 ihmistä. Yhdysvaltojen tiedustelupalvelut epäilevät, että venäläiset sotilaspaljastajat olivat räjähdyksen takana. Serbia hakee kansainvälistä apua tapausta tutkimaan.",
    "whyItMatters": null,
-   "location": "Venezuela"
+   "location": "Serbia"
   },
-  "9f05d0bf6fa4": {
-   "title": "Filippiinien varapresidentti Sara Duterte tuomittu ampumisesta virasta -äänestyksessä",
-   "summary": "Filippiinien varapresidentti Sara Duterte erotettiin tehtävästään sen jälkeen, kun filippiiniläiset senaattorit tuomitsivat hänet selittämättömän varallisuuden keräämisestä. Tuomion jälkeen hän hyväksyi erottamisensa ja kehotti seuraajiaan olemaan protestoimatta. Duterte ilmoitti myös, että hänen vasta-asettamisensa oikeudenkäyntinsä oli väärennetty, ja että hän päättää seuraavista askeleistaan ensi vuonna.",
-   "whyItMatters": "Varapresidentti Sara Duterten vastaan nostettu luottamusmenetyskanteen on kaatanut maan presidentinvaalikilpailun vuodelle 2028.",
-   "location": "Filippiinit"
+  "1b3c9a31abc0": {
+   "title": "El Niinon kanssa liittyvät tulvat ja voimakkaat sateet aiheuttavat kuolemia Ekvadoreissa",
+   "summary": "El Niñon myrskyjen voimistamat voimakkaat tulvat ja raju sade ovat iskeneet Ecuadorin länsiosan kaupunkeihin, mukaan lukien San Vicente ja Manta. Hätäpalvelut ja pelastajat etsivät selviytyneitä sen jälkeen, kun sääilmiöt ovat aiheuttaneet tuhoa. Raporttien mukaan ainakin 11–12 ihmistä on kuollut, ja muita pidetään kadonneina.",
+   "whyItMatters": "Presidentti Daniel Noboa julisti poikkeustilan voimakkaan sateen ja tulvien vuoksi.",
+   "location": "Ecuador"
   },
-  "d6a36407c7c0": {
-   "title": "Trumpin mukaan tapaaminen Kim Jong Unin kanssa toteutuu jossakin ajankohtana ensi vuonna",
-   "summary": "Yhdysvaltojen presidentti Donald Trump ilmoitti, että tapaaminen Pohjois-Korean johtaja Kim Jong Unin kanssa ajoitettaisiin jossakin kuluvan vuoden aikana. Etelä-Korean presidentin Lee Jae Myungin kanssa pidetyssä tapaamisessa Trump mainitsi myös suunnitelmat tapaamiseksi Kim Jong Unin kanssa.",
+  "7f8f78dd2c59": {
+   "title": "Ranska lähettää poliisia elinkustannusmielenosoitusten ja satojen ihmisten pidätyksen keskellä",
+   "summary": "Ranskan viranomaiset sijoittivat 70 000 poliisia ja asettivat rajoituksia ennen elinkustannusmielenosoituksia. Arviolta 73 000 ihmistä osallistui koko maassa, ja raportoitiin pidätyksistä useissa paikoissa, mukaan lukien 5 500 Pariisissa.",
    "whyItMatters": null,
-   "location": "Etelä-Korea"
+   "location": "Ranska"
   },
-  "0d98a2bfd224": {
-   "title": "Yhdysvaltain ulkoministeriö kohdistaa somalialaispakolaiset maasta poistamiseen",
-   "summary": "Yhdysvaltain ulkoministeriö päätti ulkoministeri Marco Rubion kautta, että tuhannet erityisen humanitaarisen aseman nojalla hyväksytyt somalialaispakolaiset voivat joutua maasta karkotetuiksi. Ministeriö ilmoitti, että nämä pakolaiset muodostavat mahdollisen uhan kansalliseen turvallisuuteen ja aiheuttavat \"vakavia haitallisia ulkopolitiikan seurauksia\".",
-   "whyItMatters": "Yhdysvaltojen ulkoministeriö väittää, että somalialaiset pakolaiset muodostavat Yhdysvalloille \"pysyvän terrorismin uhkan\".",
+  "8f741687d83d": {
+   "title": "EU:n johtaja ja Romania syyttävät Venäjää Mustanmeren droonihyökkäyksistä aluksiin",
+   "summary": "Eurooppaneuvoston puheenjohtaja Antonio Costa tuomitsi droonihyökkäykset kolmea kauppalaivaa vastaan Mustallamerellä Romanian rannikolla harkitsemattomiksi toimina. Romanian presidentti Nicusor Dan syytti Venäjää droonihyökkäysten aloittamisesta perjantaina ja totesi, ettei ollut epäilystäkään siitä, että kyse oli venäläisestä aggressiosta.",
+   "whyItMatters": "Hyökkäykset muodostavat vakavan uhan merenkulun turvallisuudelle.",
+   "location": "Rumania"
+  },
+  "c1fec89a78a0": {
+   "title": "Houthien hyökkäykset Saudi-Arabian energialaitoksiin johtavat Saudi-Arabian vastatoimi-lupauksiin",
+   "summary": "Jemenin houthit väittivät olevansa iskeneet Saudi-Arabian eri puolilla sijaitseviin energialaitoksiin, mukaan lukien voimalaitokset ja raakaöljynjalostamot Jazanissa ja Riyadissa. Saudi-Arabian johtamat koalitiovoimat vastasivat droonihyökkäykseen kaasunsäilytyslaitokseen Jeddassa, ja tiedottaja lupasi \"päätöksellisen vastauksen\".",
+   "whyItMatters": "Taistelut ovat kiristyneet sen jälkeen, kun Iranin kanssa yhteistyötä tekevät kapinalliset valtasivat syyskuussa tärkeää aluetta Punaisenmeren rannikolla.",
+   "location": "Saudi-Arabia ja Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Yhdysvaltain osavaltioissa somalialaispakolaiset voivat joutua maasta karkotetuiksi turvallisuushuolten vuoksi",
+   "summary": "Yhdysvaltain ulkoministeriö on ilmoittanut, että tuhansia Yhdysvalloissa olevia somalialaispakolaisia, joilla ei ole pysyvän asukkaan asemaa, voitaisiin karkottaa. Ulkoministeri Marco Rubio päätti, että nämä henkilöt muodostavat mahdollisen kansallisen turvallisuuden uhan. Tämä toimenpide mahdollistaa sisäisen turvallisuuden ministeriön aloittamisen poistamismenettelyjä.",
+   "whyItMatters": "Yhdysvaltojen hallitus väittää, että pakolaiset muodostavat \"pysyvän terroriuhkan\" tai \"vakavat kielteiset ulkopolitiikan seuraukset\".",
    "location": "Yhdysvallat"
+  },
+  "4a79ba13b1af": {
+   "title": "Yhdysvaltain varapresidentti JD Vance pilkattiin konservatiivikonventiossa",
+   "summary": "Varapresidentti JD Vance puhui AmericaFest-tapahtumassa, jonka järjesti Turning Point USA. Puheensa aikana joitakin osallistujia naurahdutti häntä kohtaan, ja huutoihin kuului muun muassa ”Never Vance” ja ”Pysäytä sota”.",
+   "whyItMatters": "Tapaus toi esiin kiihkeitä riitoja oikeistossa, jotka voivat vaikuttaa hänen näkymiinsä mahdollisena presidenttiehdokkaana.",
+   "location": "Yhdysvallat"
+  },
+  "e08b13de8427": {
+   "title": "Venäläiset droonit muuttavat ukrainalaisen kaupungin tappoalueeksi",
+   "summary": "Venäläisten droonien kerrotaan muuttaneen Itä-Ukrainassa sijaitsevan Kramatorskin kaupungin tappoalueeksi. Kaupungin keskustassa on suurelta osin hylätyissä rakennuksissa räjähtäneitä ikkunoita, ja kadut ovat harvaan asuttuja; muutama asukas kuljettaa välttämättömiä tarpeita lumien läpi.",
+   "whyItMatters": null,
+   "location": "Ukraina"
   }
  }
 }

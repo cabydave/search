@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "date": "2026-12-20",
+ "overview": "Zu den globalen Ereignissen dieses Tages gehören politische Unruhen in Tel Aviv und Frankreich sowie militärische Aktionen im Karibikraum und im Pazifik. Auch die internationalen Spannungen sind hoch: Es gibt Vorwürfe einer russischen Beteiligung an Angriffen in Serbien und am Schwarzen Meer, während Naturkatastrophen Ecuador treffen.",
+ "events": {
+  "6bd092c0716c": {
+   "title": "Proteste in Tel Aviv gegen die neue israelische Regierung nehmen gewaltsame Wendung",
+   "summary": "Tausende regierungsfeindliche Demonstranten versammelten sich am Samstag in Tel Aviv gegen die neue israelische Regierung unter der Führung von Gadi Eisenkot. Der ehemalige Premierminister Benjamin Netanyahu wandte sich an die Menge und forderte sie auf, mit den Protesten fortzufahren. Die Proteste wurden gewalttätig, wodurch 29 verletzte Polizeibeamte und mindestens 45 Festnahmen zu verzeichnen waren.",
+   "whyItMatters": "Die Proteste stellen eine bedeutende Demonstration gegen die neue Regierung nach dem Führungswechsel dar.",
+   "location": "Israel"
+  },
+  "764625e9ce57": {
+   "title": "US-Angriffe auf mutmaßliche Drogenboote führen zu Opfern im Karibikraum und Pazifik",
+   "summary": "Die US-Streitkräfte führten Angriffe auf Schiffe durch, die mutmaßlich in den Drogenhandel verwickelt waren. Ein Angriff im Karibikraum soll vier Menschen getötet haben, während ein separater Angriff im östlichen Pazifik drei Überlebende hinterließ.",
+   "whyItMatters": "Diese Razzien sind Teil der Kampagne der Trump-Regierung gegen mutmaßliche Drogenhändler.",
+   "location": "Karibik und Pazifischer Ozean"
+  },
+  "213d6b38fd84": {
+   "title": "US-Geheimdienst macht russische Spione für die tödliche Explosion in einer serbischen Fabrik verantwortlich",
+   "summary": "Bei einer Fabrikexplosion im Werk PVA Iskra in Serbien am 12. Dezember kamen mindestens 16 Menschen ums Leben, mehr als 1.700 wurden verletzt. US-Geheimdienste vermuten, dass russische Militärspione für die Explosion verantwortlich waren. Serbien bittet um internationale Unterstützung bei der Untersuchung des Vorfalls.",
+   "whyItMatters": null,
+   "location": "Serbien"
+  },
+  "1b3c9a31abc0": {
+   "title": "Überschwemmungen und starke Regenfälle im Zusammenhang mit El Niño führen in Ecuador zu Todesfällen",
+   "summary": "Starke Überschwemmungen und heftige Regenfälle, angeheizt von El-Niño-Stürmen, haben westecuadorianische Städte wie San Vicente und Manta getroffen. Rettungsdienste und Einsatzkräfte suchen nach Überlebenden, nachdem die Wetterereignisse Verwüstungen angerichtet haben. Berichten zufolge sind mindestens 11 bis 12 Menschen ums Leben gekommen, weitere werden vermisst.",
+   "whyItMatters": "Präsident Daniel Noboa erklärte wegen der starken Regenfälle und Überschwemmungen den Ausnahmezustand.",
+   "location": "Ecuador"
+  },
+  "7f8f78dd2c59": {
+   "title": "Frankreich setzt Polizei ein – angesichts von Protesten gegen die Lebenshaltungskosten und der Festnahme Hunderte",
+   "summary": "Die französischen Behörden setzten 70.000 Polizeikräfte ein und verhängten Beschränkungen vor den Protesten gegen die Lebenshaltungskosten. Schätzungsweise 73.000 Menschen beteiligten sich landesweit, wobei Berichte über Festnahmen an verschiedenen Orten vorliegen, darunter 5.500 in Paris.",
+   "whyItMatters": null,
+   "location": "Frankreich"
+  },
+  "8f741687d83d": {
+   "title": "EU-Chef und Rumänien machen Russland für Drohnenangriffe auf Schiffe im Schwarzen Meer verantwortlich",
+   "summary": "Der Präsident des Europäischen Rates, Antonio Costa, verurteilte die Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer vor der Küste Rumäniens als rücksichtslose Handlungen. Der rumänische Präsident Nicușor Dan beschuldigte Russland, am Freitag die Drohnenangriffe gestartet zu haben, und erklärte, es bestehe kein Zweifel, dass es sich um russische Aggression handele.",
+   "whyItMatters": "Die Angriffe stellen eine ernsthafte Bedrohung für die maritime Sicherheit dar.",
+   "location": "Rumänien"
+  },
+  "c1fec89a78a0": {
+   "title": "Huthi-Angriffe auf saudische Energieanlagen führen zu saudischen Ankündigungen einer Gegenreaktion",
+   "summary": "Die Huthi-Rebellen im Jemen behaupteten, Energieanlagen in ganz Saudi-Arabien angegriffen zu haben, darunter Kraftwerke und Raffinerien in Dschizan und Riad. Die von Saudi-Arabien geführten Koalitionstruppen reagierten auf einen Drohnenangriff auf eine Gaslageranlage in Dschidda; ein Sprecher kündigte eine „entschlossene Reaktion“ an.",
+   "whyItMatters": "Die Kämpfe haben sich seitdem verschärft, als die mit dem Iran verbündeten Rebellen im September wichtiges Gebiet entlang der Küste des Roten Meeres eroberten.",
+   "location": "Saudi-Arabien und Jemen"
+  },
+  "8cbc8e2bd3ad": {
+   "title": "Somalische Flüchtlinge in US-Bundesstaaten könnten wegen Sicherheitsbedenken abgeschoben werden",
+   "summary": "Das US-Außenministerium hat erklärt, dass Tausende somalische Flüchtlinge in den Vereinigten Staaten, die keinen Status als dauerhafter Einwohner haben, abgeschoben werden könnten. Außenminister Marco Rubio stellte fest, dass diese Personen eine potenzielle Bedrohung für die nationale Sicherheit darstellen. Mit diesem Schritt kann das Ministerium für Innere Sicherheit mit Abschiebungsverfahren beginnen.",
+   "whyItMatters": "Die US-Regierung behauptet, die Flüchtlinge stellten eine „anhaltende terroristische Bedrohung“ oder „ernste nachteilige außenpolitische Folgen“ dar.",
+   "location": "Vereinigte Staaten"
+  },
+  "4a79ba13b1af": {
+   "title": "US-Vizepräsident JD Vance bei Konservativer Parteikonvention ausgepfiffen",
+   "summary": "Vizepräsident JD Vance sprach bei der AmericaFest-Veranstaltung, die von Turning Point USA organisiert wurde. Während seiner Rede wurde er von einigen Teilnehmern ausgepfiffen; unter den Rufen waren „Nie Vance“ und „Beende den Krieg“.",
+   "whyItMatters": "Der Vorfall hat hitzige Auseinandersetzungen innerhalb der Rechten hervorgehoben, die seine Chancen als potenzieller Präsidentschaftskandidat beeinflussen könnten.",
+   "location": "USA"
+  },
+  "e08b13de8427": {
+   "title": "Russische Drohnen verwandeln ukrainische Stadt in Tötungszone",
+   "summary": "Berichten zufolge haben russische Drohnen die Stadt Kramatorsk im Osten der Ukraine in eine Tötungszone verwandelt. Im Stadtzentrum sind in überwiegend verlassenen Gebäuden Fenster zertrümmert, und die Straßen sind spärlich besiedelt; einige Bewohner schaffen lebensnotwendige Dinge durch den Schnee.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  }
+ }
+}
