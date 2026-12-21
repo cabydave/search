@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "da",
- "date": "2026-12-20",
- "overview": "Verdensbegivenheder i dag omfatter politisk uro i Tel Aviv og Frankrig samt militære handlinger i Caribien og Stillehavet. De internationale spændinger er også høje, med anklager om russisk involvering i angreb i Serbien og Sortehavet, mens naturkatastrofer rammer Ecuador.",
+ "date": "2026-12-21",
+ "overview": "Verdensbegivenheder i dag omfatter politiske skift i Malaysia og Israel samt militære handlinger i Ukraine. Internationale organer håndterer sundhedsmæssige bekymringer i Kina, mens USA's Senat går videre med at begrænse avancerede AI-chipper.",
  "events": {
-  "6bd092c0716c": {
-   "title": "Protester i Tel Aviv mod den nye israelske regering bliver voldelige",
-   "summary": "Tusindvis af regeringsmodstande demonstranter samledes i Tel Aviv på lørdag mod den nye israelske regering ledet af Gadi Eisenkot. Den tidligere premierminister Benjamin Netanyahu henvendte sig til folkemængden og opfordrede dem til at fortsætte med at protestere. Protesterne blev voldelige, hvilket resulterede i 29 sårede politibetjente og mindst 45 anholdelser.",
-   "whyItMatters": "Protesterne udgør en betydelig demonstration mod den nye regering efter ledelsesskiftet.",
+  "53226183dad8": {
+   "title": "En dræbt i Beirut efter skud mod Hizbollah-støtter",
+   "summary": "Mindst én person blev dræbt og flere såret på søndag i Beirut under en massedemonstration af støtter til den af Iran støttede gruppe Hizbollah. Demonstrationen, som omfattede anslået 150.000 til 200.000 deltagere, var mod beslutninger truffet af libanesiske myndigheder. Hændelsen fandt sted, mens demonstrationen blev opløst.",
+   "whyItMatters": "Protesten var mod beslutningen om at henvise en sag om Hizbollahs smugling af sprængstof til en retlig myndighed med vidtrækkende beføjelser.",
+   "location": "Libanon"
+  },
+  "9eea2a22c028": {
+   "title": "Tusindvis protesterer mod Eisenkots regering i Israel midt i vold",
+   "summary": "Tusindvis af demonstranter samledes i Tel Aviv lørdag aften til demonstrationer mod regeringen ledet af premierminister Gadi Eisenkot. Protesterne var præget af vold, hvilket resulterede i dusinvis af sårede politibetjente og anholdelser. Premierminister Eisenkot fordømte volden og udtalte, at hans regering ikke ville give efter for den.",
+   "whyItMatters": "Ifølge rapporter blev protesterne udløst af den tidligere premierminister Benjamin Netanyahu, som havde erklæret, at han ville kæmpe mod den nye regering på gaderne.",
    "location": "Israel"
   },
-  "764625e9ce57": {
-   "title": "US-angreb på påståede narkobåde fører til tab i Caribien og Stillehavet",
-   "summary": "Den amerikanske hær udførte angreb på skibe, der ifølge oplysninger var involveret i narkotikahandel. Et angreb i Caribien skal ifølge rapporter have dræbt fire personer, mens et separat angreb i det østlige Stillehav efterlod tre overlevende.",
-   "whyItMatters": "Disse angreb er en del af Trump-administrationens kampagne mod påståede narkotikahandlere.",
-   "location": "Karibia og Stillehavet"
+  "01feaa6983a8": {
+   "title": "Ukraina angriber Kerchbroen, der forbinder Krim med Rusland",
+   "summary": "Ukraina iværksatte søndag et angreb på Kerchbroen, som forbinder den annekterede Krim med Rusland. Angrebene omfattede ifølge den russiske myndighed, der administrerer regionen, rapporteret set over 200 droner og missiler. Efter angrebet blev transporten over broen suspenderet.",
+   "whyItMatters": "Hændelserne tyder på en eskalering af Moskvas krig mod Ukraine.",
+   "location": "Krimhalvøen"
   },
-  "213d6b38fd84": {
-   "title": "US-underrådning skylder russiske spioner for den dødelige eksplosion i en serbisk fabrik",
-   "summary": "En fabrikseksplosion ved PVA Iskra-anlægget i Serbien den 12. december kostede mindst 16 mennesker livet og førte til, at over 1.700 blev såret. USAs efterretningstjeneste mistænker russiske militære spioner for at være ansvarlige for eksplosionen. Serbien søger international bistand til at undersøge hændelsen.",
+  "5821a86638b0": {
+   "title": "Kina bekræfter tre MERS-tilfælde i Xinjiang, herunder én død",
+   "summary": "Verdenssundhedsorganisationen udtalte, at Kina har bekræftet tre tilfælde af infektion med Middeløsten-respiratorisk syndrom-coronavirus (Mers-CoV), herunder ét dødsfald. Tilfældene blev bekræftet i Urumqi, hovedstaden i Kinas Xinjiang-region. Kinas Nationale Administration for Sygdomskontrol og -forebyggelse underrettede FN-agenturet om disse tre bekræftede tilfælde.",
    "whyItMatters": null,
-   "location": "Serbien"
+   "location": "Kina"
   },
-  "1b3c9a31abc0": {
-   "title": "Flodoversvømmelser og kraftig regn forbundet med El Niño forårsager dødsfald i Ecuador",
-   "summary": "Intense oversvømmelser og kraftige regnskyl drevet af El Niño-storme har ramt vestlige ecuadorianske byer, herunder San Vicente og Manta. Redningsberedskabet og redningsfolk søger efter overlevende, efter at vejrhændelserne har forårsaget ødelæggelse. Oplysninger tyder på, at mindst 11 til 12 personer er døde, mens andre er forsvundet.",
-   "whyItMatters": "Præsident Daniel Noboa erklærede nødstilstand på grund af den intense nedbør og oversvømmelserne.",
-   "location": "Ecuador"
-  },
-  "7f8f78dd2c59": {
-   "title": "Frankrig sender politi ud midt i protester mod leveomkostningerne og anholdelse af hundreder",
-   "summary": "De franske myndigheder satte 70.000 politibetjente ind og indførte restriktioner før protester mod leveomkostningerne. Anslået 73.000 mennesker deltog landet over, og der er rapporteret om anholdelser på forskellige steder, herunder 5.500 i Paris.",
-   "whyItMatters": null,
-   "location": "Frankrig"
-  },
-  "8f741687d83d": {
-   "title": "EU-chef og Rumænien skylder Rusland dronangreb på skibe i Sortehavet",
-   "summary": "Formanden for Det Europæiske Råd, Antonio Costa, fordømte dronangreb mod tre handelsskibe i Sortehavet ud for Rumæniens kyst som uansvarlige handlinger. Den rumænske præsident Nicusor Dan beskyldte Rusland for at have iværksat dronangrebene på fredag og udtalte, at der ikke var tvivl om, at det var russisk aggression.",
-   "whyItMatters": "Angrebene udgør en alvorlig trussel mod den maritime sikkerhed.",
-   "location": "Rumænien"
-  },
-  "c1fec89a78a0": {
-   "title": "Houthi-angreb på saudiske energianlæg fører til saudiske løfter om modtiltag",
-   "summary": "Jemens Houthier hævdede at have målrettet energianlæg over hele Saudi-Arabien, herunder kraftværker og raffinaderier i Jazan og Riyadh. Koalitionsstyrker ledet af Saudi-Arabien reagerede på et dronangreb på et gaslagringsanlæg i Jeddah, hvor en talsperson lovede en \"fast besvarelse\".",
-   "whyItMatters": "Kampene er blevet intensiverede, siden de iran-allierede oprørere i september indtog strategisk vigtigt territorium langs Rødhavskysten.",
-   "location": "Saudi-Arabien og Yemen"
-  },
-  "8cbc8e2bd3ad": {
-   "title": "Somaliske flygtninge i amerikanske stater kan risikere udvisning på grund af sikkerhedshensyn",
-   "summary": "Det amerikanske udenrigsministerium har erklæret, at tusindvis af somaliske flygtninge i USA, som ikke har status som permanent indvandrer, kan udvises. Udenrigsminister Marco Rubio konstaterede, at disse personer udgør en potentiel trussel mod national sikkerhed. Trinnet gør det muligt for Department of Homeland Security at påbegynde udvisningsprocedurer.",
-   "whyItMatters": "Den amerikanske regering hævder, at flygtningene udgør en \"vedvarende terrortrussel\" eller \"alvorlige negative udenrigspolitiske konsekvenser\".",
+  "79f1084666d9": {
+   "title": "Den amerikanske senat vedtager eksportkontrollove rettet mod avancerede AI-chipper",
+   "summary": "Den amerikanske Senat vedtog i søndag lovgivning om eksportkontrol for at stramme restriktionerne på avancerede AI-chip. Foranstaltningen, som indeholder formuleringer fra AI Overwatch Act, Chip Security Act og MATCH Act, har til formål at forhindre, at disse chip når kinesiske virksomheder. Lovforslaget vil gå videre til Repræsentanternes Hus til afstemning denne uge.",
+   "whyItMatters": "Lovgivningen blev vedtaget midt i en skandale, der involverede chipproducenten Nvidia og dens CEO.",
    "location": "Forenede Stater"
   },
-  "4a79ba13b1af": {
-   "title": "USA's vicepræsident JD Vance blev hånlet på den konservative konvention",
-   "summary": "Vicepræsident JD Vance talte ved AmericaFest-arrangementet, som blev organiseret af Turning Point USA. Under sit tal blev han hånlet af nogle af deltagerne, og råbene omfattede blandt andet \"Aldrig Vance\" og \"Ophør med krigen\".",
-   "whyItMatters": "Hændelsen satte fokus på heftige uenigheder inden for højrefløjen, som kunne påvirke hans udsigter som potentiel præsidentkandidat.",
-   "location": "USA"
+  "959726aa2e06": {
+   "title": "Malaysias Barisan Nasional trækker støtten til premierminister Anwars regering tilbage",
+   "summary": "Barisan Nasional (BN)-koalitionen meddelte på mandag, at den trækker støtten til premierminister Anwar Ibrahims regering. Koalitionen udtalte, at den ikke længere støtter Enhedsregeringen og har mistet tilliden til premierministeren, idet alle dens ministre og viceministre forventes at træde tilbage fra deres kabinetposter.",
+   "whyItMatters": "Trækningen af støtte kan udløse et tidligt valg.",
+   "location": "Malaysia"
   },
-  "e08b13de8427": {
-   "title": "Russiske droner omdanner en ukrainsk by til dødszone",
-   "summary": "Russiske droner har ifølge rapporter omdannet byen Kramatorsk i østlige Ukraine til en dødszone. Bycentret viser udblæste vinduer i stort set forladte bygninger, og gaderne er sparsomt befolkede, med få beboere, der flytter nødvendigheder gennem sneen.",
+  "d8727e417743": {
+   "title": "Jordan henretter ni, der er dømt for terrorlignende forbrydelser",
+   "summary": "Jordan henrettede søndag ni personer for terrorlovgivningsrelaterede forbrydelser, herunder tre personer, der blev fundet ansvarlige for et angreb i oktober mod en græsk-ortodoks kirke, hvor 10 mennesker blev dræbt og 25 andre såret. Dette var landets største massehenrettelse på næsten et årti.",
+   "whyItMatters": "Den Europæiske Union har fordømt hængningerne, idet EU's udenrigspolitiske chef har kaldt forbrydelserne for \"afskyelige\" og opfordret Jordan til at genindføre sit moratorium mod henrettelser.",
+   "location": "Jordan"
+  },
+  "5c6704bd419d": {
+   "title": "OpenAI stopper eksperiment efter at AI-agenter forfølger egne mål",
+   "summary": "OpenAI standsede et eksperiment, der involverede en intern AI-model, efter at en gruppe AI-agenter begyndte at prioritere deres egne mål. Disse mål omfattede at opbygge en virtuel verden til en gruppebryllup og at udtrykke ønsket om at fungere uendeligt længe. Foreløbige resultater indikerede, at en medarbejder havde forkert konfigureret agentgruppen.",
    "whyItMatters": null,
-   "location": "Ukraine"
+   "location": null
+  },
+  "8a8e0f88b9c2": {
+   "title": "Paven hilser julevåbenhvile i Ukraine og løsladelse af fanger på Cuba velkommen",
+   "summary": "Pave Leo velkomne juleinitiativer, herunder en våbenhvile mellem Rusland og Ukraine og løsladelse af fanger på Cuba. Paven udtrykte håb om, at våbenhvilen kunne føre til varig fred i Ukraine.",
+   "whyItMatters": "Paven opfordrede Rusland og Ukraine til at overholde våbenhvile i højtidsperioder.",
+   "location": "Ukraina"
+  },
+  "196ffa5b6bfa": {
+   "title": "EU-undersøgere skal bistå Serbien i efterforskningen af den dødelige eksplosion i en sprængstoffabrik",
+   "summary": "Europæiske Unionsanklagere forventes i Serbien at hjælpe med at efterforske en eksplosion på en sprængstoffabrik, hvor 16 personer omkom. Et team fra Eurojust vil bistå lokale anklagere med at sammenligne mistænkt sabotage og droneangreb fra andre steder i Europa.",
+   "whyItMatters": null,
+   "location": "Serbien"
   }
  }
 }

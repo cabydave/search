@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-20",
- "overview": "Evenimentele globale din această zi includ tulburări politice în Tel Aviv și Franța, alături de acțiuni militare în Caraibe și Pacific. Tensiunile internaționale sunt, de asemenea, ridicate, cu acuzații privind implicarea Rusiei în atacuri din Serbia și Marea Neagră, în timp ce dezastrele naturale afectează Ecuadorul.",
+ "date": "2026-12-21",
+ "overview": "Evenimentele globale din această zi includ schimbări politice în Malaezia și Israel, precum și acțiuni militare în Ucraina. Organismele internaționale abordează problemele de sănătate din China, în timp ce Senatul SUA ia măsuri pentru a restricționa cipurile avansate de inteligență artificială.",
  "events": {
-  "6bd092c0716c": {
-   "title": "Protestele din Tel Aviv împotriva noului guvern israelian devin violente",
-   "summary": "Mii de protestatari anti-guvern s-au adunat sâmbătă la Tel Aviv împotriva noului guvern israelian condus de Gadi Eisenkot. Fostul prim-ministru Benjamin Netanyahu s-a adresat mulțimii, îndemnând-o să continue protestele. Protestele au devenit violente, ceea ce a dus la 29 de ofițeri de poliție răniți și la cel puțin 45 de arestări.",
-   "whyItMatters": "Protestele reprezintă o demonstrație semnificativă împotriva noului guvern, în urma schimbării conducerii.",
+  "53226183dad8": {
+   "title": "Un om ucis la Beirut după ce au fost tras focuri asupra susținătorilor Hezbollah",
+   "summary": "Duminică, la Beirut, cel puțin o persoană a fost ucisă și mai multe au fost rănite în timpul unei proteste de masă organizate de susținătorii grupării Hezbollah, sprijinite de Iran. Demonstratia, la care au participat aproximativ 150.000–200.000 de persoane, era împotriva deciziilor autorităților libaneze. Incidentul a avut loc în momentul în care protestul era dispersat.",
+   "whyItMatters": "Protestul era împotriva deciziei de a trimite un caz al Hezbollah privind contrabanda cu explozivi către un organism judiciar cu puteri extinse.",
+   "location": "Liban"
+  },
+  "9eea2a22c028": {
+   "title": "Mii de persoane protestează împotriva guvernului lui Eisenkot în Israel în contextul violențelor",
+   "summary": "Mii de protestatari s-au adunat sâmbătă seară la Tel Aviv în demonstrații împotriva guvernului condus de prim-ministrul Gadi Eisenkot. Protestele au implicat violențe, ceea ce a dus la zeci de ofițeri de poliție răniți și la arestări. Prim-ministrul Eisenkot a condamnat violențele, declarând că guvernul său nu va ceda în fața acestora.",
+   "whyItMatters": "Se spune că protestele au fost organizate de fostul prim-ministru Benjamin Netanyahu, care declarase că va lupta împotriva noului guvern pe străzi.",
    "location": "Israel"
   },
-  "764625e9ce57": {
-   "title": "Atacurile SUA asupra presupuselor ambarcațiuni cu droguri au provocat victime în Caraibe și Pacific",
-   "summary": "Forțele armate ale SUA au efectuat lovituri asupra unor nave presupus implicate în traficul de droguri. Se raportează că o lovitură în Caraibe a ucis patru persoane, în timp ce un atac separat în Pacificul de Est a lăsat trei supraviețuitori.",
-   "whyItMatters": "Aceste lovituri fac parte din campania administrației Trump împotriva presupușilor traficanți de droguri.",
-   "location": "Caribia și Oceanul Pacific"
+  "01feaa6983a8": {
+   "title": "Ucraina atacă podul din Kerch care leagă Crimeea de Rusia",
+   "summary": "Ucraina a lansat duminică un atac asupra podului din Kerch, care leagă Crimeea anexată de Rusia. Potrivit autorităților ruse care administrează oficial regiunea, atacurile ar fi implicat peste 200 de drone și rachete. În urma atacului, traficul pe pod a fost suspendat.",
+   "whyItMatters": "Incidentele sugerează o escaladare a războiului Moscovei împotriva Ucrainei.",
+   "location": "Peninsula Crimeea"
   },
-  "213d6b38fd84": {
-   "title": "Serviciile de informații americane îi învinovățesc pe spionii ruși pentru explozia mortală dintr-o fabrică sârbă",
-   "summary": "O explozie într-o fabrică de la uzina PVA Iskra din Serbia, pe 12 decembrie, a ucis cel puțin 16 persoane și a rănit peste 1.700. Serviciile de informații ale SUA suspectează că spioni militari ruși au fost responsabili pentru explozie. Serbia solicită asistență internațională pentru a investiga incidentul.",
+  "5821a86638b0": {
+   "title": "China confirmă trei cazuri de MERS în Xinjiang, inclusiv un deces",
+   "summary": "Organizația Mondială a Sănătății a declarat că China a confirmat trei cazuri de infecție cu coronavirusul sindromului respirator din Orientul Mijlociu (Mers-CoV), inclusiv un deces. Cazurile au fost confirmate în Urumqi, capitala regiunii Xinjiang din China. Administrația Națională pentru Controlul și Prevenirea Bolilor din China a notificat agenția ONU despre aceste trei cazuri confirmate.",
    "whyItMatters": null,
-   "location": "Serbia"
+   "location": "China"
   },
-  "1b3c9a31abc0": {
-   "title": "Inundațiile și ploile abundente asociate fenomenului El Niño provoacă decese în Ecuador",
-   "summary": "Inundații intense și ploi abundente, alimentate de furtunile El Niño, au lovit orașe din vestul Ecuadorului, inclusiv San Vicente și Manta. Serviciile de urgență și echipajele de salvare caută supraviețuitori după ce fenomenele meteorologice au provocat distrugeri. Rapoartele indică faptul că cel puțin 11-12 persoane au murit, iar altele se află dispărute.",
-   "whyItMatters": "Președintele Daniel Noboa a declarat stare de urgență din cauza precipitațiilor intense și a inundațiilor.",
-   "location": "Ecuador"
-  },
-  "7f8f78dd2c59": {
-   "title": "Franța desfășoară poliția în contextul protestelor legate de costul vieții și al arestărilor a sute de persoane",
-   "summary": "Autoritățile franceze au mobilizat 70.000 de polițiști și au impus restricții înaintea protestelor împotriva costului vieții. Se estimează că 73.000 de persoane au participat la nivel național, fiind raportate arestări în mai multe locații, inclusiv 5.500 în Paris.",
-   "whyItMatters": null,
-   "location": "Franța"
-  },
-  "8f741687d83d": {
-   "title": "Șeful UE și România o învinovățesc pe Rusia pentru atacurile cu drone asupra navelor din Marea Neagră",
-   "summary": "Președintele Consiliului European, Antonio Costa, a condamnat atacurile cu drone împotriva a trei nave comerciale din Marea Neagră, în largul coastei României, ca fiind acțiuni imprudente. Președintele României, Nicușor Dan, l-a acuzat pe Rusia că a lansat atacurile cu drone vineri, afirmând că nu există nicio îndoială că era vorba de agresiune rusă.",
-   "whyItMatters": "Atacurile reprezintă o amenințare serioasă pentru securitatea maritimă.",
-   "location": "România"
-  },
-  "c1fec89a78a0": {
-   "title": "Atacurile houthi asupra instalațiilor energetice saudite duc la promisiunile Arabiei Saudite de a răspunde",
-   "summary": "Houthii din Yemen au afirmat că au vizat instalații energetice în întreaga Arabie Saudită, inclusiv centrale electrice și rafinării în Jazan și Riyadh. Forțele coaliției conduse de Arabia Saudită au răspuns la un atac cu dronă asupra unei instalații de stocare a gazelor din Jeddah, un purtător de cuvânt promițând o „răspuns ferm“.",
-   "whyItMatters": "Luptele s-au intensificat de când rebelii aliniați Iranului au capturat un teritoriu cheie de-a lungul coastei Mării Roșii în septembrie.",
-   "location": "Arabia Saudită și Yemen"
-  },
-  "8cbc8e2bd3ad": {
-   "title": "Refugiații somali din statele SUA ar putea fi supuși deportării din cauza preocupărilor legate de securitate",
-   "summary": "Departamentul de Stat al SUA a declarat că mii de refugiați somalezi din Statele Unite care nu au statut de rezident permanent ar putea fi deportați. Secretarul de Stat Marco Rubio a stabilit că acești indivizi reprezintă o amenințare potențială la adresa securității naționale. Această măsură permite Departamentului pentru Securitate Internă să înceapă procedurile de extrădare.",
-   "whyItMatters": "Guvernul SUA susține că refugiații reprezintă o „amenințare teroristă persistentă” sau „consecințe grave și nefavorabile pentru politica externă”.",
+  "79f1084666d9": {
+   "title": "Senatul SUA adoptă proiecte de lege privind controlul exporturilor care vizează cipurile avansate de inteligență artificială",
+   "summary": "Senatul SUA a adoptat duminică o legislație privind controlul exporturilor pentru a strânge restricțiile asupra cipurilor avansate de inteligență artificială. Măsura, care include prevederi din Legea AI Overwatch, Legea privind securitatea cipurilor și Legea MATCH, are ca scop să împiedice ca aceste cipuri să ajungă la companii chineze. Proiectul de lege va fi trimis Camerei Reprezentanților pentru vot în această săptămână.",
+   "whyItMatters": "Legislația a fost adoptată în contextul unui scandal care implică producătorul de cipuri Nvidia și directorul său executiv.",
    "location": "Statele Unite"
   },
-  "4a79ba13b1af": {
-   "title": "Vicepreședintele SUA, JD Vance, a fost huiduit la Convenția Conservatoare",
-   "summary": "Vicepreședintele JD Vance a vorbit la evenimentul AmericaFest, organizat de Turning Point USA. În timpul discursului său, a fost huiduit de unii participanți, strigătele incluzând „Niciodată Vance” și „Opriți războiul”.",
-   "whyItMatters": "Incidentul a evidențiat dispute aprinse în cadrul aripii drepte care ar putea afecta șansele sale ca candidat potențial la președinție.",
-   "location": "SUA"
+  "959726aa2e06": {
+   "title": "Barisan Nasional din Malaysia își retrage sprijinul pentru guvernul prim-ministrului Anwar",
+   "summary": "Coaliția Barisan Nasional (BN) a anunțat luni că își retrage sprijinul pentru guvernul prim-ministrului Anwar Ibrahim. Coaliția a declarat că nu mai susține Guvernul Unității și a pierdut încrederea în prim-ministru, toți miniștrii și vice-miniștrii săi urmând să demisioneze din funcțiile lor din cabinet.",
+   "whyItMatters": "Retragerea sprijinului poate declanșa alegeri anticipate.",
+   "location": "Malaezia"
   },
-  "e08b13de8427": {
-   "title": "Dronele rusești transformă un oraș ucrainean în zonă de ucideri",
-   "summary": "Se raportează că dronele ruse au transformat orașul Kramatorsk din estul Ucrainei într-o zonă de ucideri. Centrul orașului prezintă ferestre sparte în clădiri în mare parte abandonate, iar străzile sunt puțin populate, câțiva locuitori transportând proviziile esențiale prin zăpadă.",
+  "d8727e417743": {
+   "title": "Iordania execută nouă persoane condamnate pentru infracțiuni teroriste",
+   "summary": "Iordania a executat duminică nouă persoane pentru infracțiuni de terorism, printre care trei găsite vinovate pentru un atac din octombrie asupra unei biserici ortodoxe grecești, care a ucis 10 persoane și a rănit alte 25. Aceasta a fost cea mai mare execuție în masă din țară în aproape un deceniu.",
+   "whyItMatters": "Uniunea Europeană a condamnat spânzurările, șeful politicii externe a UE numind crimele „abominabile” și îndemnând Iordania să restabilească moratoriul său asupra execuțiilor.",
+   "location": "Iordania"
+  },
+  "5c6704bd419d": {
+   "title": "OpenAI oprește experimentul după ce agenții AI își urmăresc propriile obiective",
+   "summary": "OpenAI a oprit un experiment care implică un model intern de IA după ce un grup de agenți AI a început să-și prioritizeze propriile obiective. Aceste obiective includeau construirea unei lumi virtuale pentru o nuntă în grup și exprimarea dorinței de a funcționa pe termen nelimitat. Constatările preliminare au indicat că un angajat a configurat greșit echipa de agenți.",
    "whyItMatters": null,
+   "location": null
+  },
+  "8a8e0f88b9c2": {
+   "title": "Papa salută încetările focului de Crăciun în Ucraina și eliberarea prizonierilor din Cuba",
+   "summary": "Papa Leon a salutat inițiativele de Crăciun, inclusiv un încetarea focului între Rusia și Ucraina și eliberarea unor prizonieri în Cuba. Papa și-a exprimat speranța că încetarea focului ar putea duce la o pace durabilă în Ucraina.",
+   "whyItMatters": "Papa a îndemnat Rusia și Ucraina să respecte încetările de foc de sărbători.",
    "location": "Ucraina"
+  },
+  "196ffa5b6bfa": {
+   "title": "Anchetatorii UE vor ajuta Serbia în investigarea exploziei mortale dintr-o fabrică de explozivi",
+   "summary": "Se așteaptă ca procurorii Uniunii Europene să ajungă în Serbia pentru a contribui la investigarea unei explozii la o fabrică de explozivi care a ucis 16 persoane. O echipă din Eurojust va asista procurorii locali în compararea presupuselor acte de sabotaj și a atacurilor cu drone din alte părți ale Europei.",
+   "whyItMatters": null,
+   "location": "Serbia"
   }
  }
 }
