@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-22",
+ "overview": "Gli eventi globali di oggi presentano sviluppi significativi nella politica internazionale, tra cui una raccomandazione del Consiglio di sicurezza dell'ONU per un Segretario generale ad interim e incontri di alto livello programmati tra i leader mondiali. Anche le attività militari e tecnologiche sono in primo piano, con notizie di attacchi missilistici in Kuwait e del recupero riuscito di un booster di SpaceX durante un volo di prova.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "Il Consiglio di Sicurezza dell'ONU raccomanda Catherine Pollard come Segretaria generale ad interim",
+   "summary": "Il Consiglio di sicurezza delle Nazioni Unite ha raccomandato Catherine Pollard, una persona interna all'organizzazione, per ricoprire la carica di segretario generale ad interim. Questa raccomandazione arriva dopo che il Consiglio di sicurezza non è riuscito a concordare un successore del segretario generale uscente Antonio Guterres. La nomina ad interim prevede che la persona in questione supervisioni l'organizzazione per i prossimi due mesi.",
+   "whyItMatters": "La nomina di un leader custode chiude un anno impegnativo per le Nazioni Unite.",
+   "location": "Nazioni Unite"
+  },
+  "8caa00beff70": {
+   "title": "Il primo ministro israeliano Gadi Eisenkot incontrerà Donald Trump per la prima volta",
+   "summary": "Il primo ministro israeliano Gadi Eisenkot dovrebbe incontrare martedì il presidente degli Stati Uniti Donald Trump a Mar-a-Lago. L'incontro è la prima volta che Eisenkot si incontra con Trump da quando ha assunto l'incarico. Si prevede che la discussione affronti i rapporti tesi tra le due nazioni.",
+   "whyItMatters": "L'incontro è visto come un tentativo di riparare l'alleanza, compromessa dalle guerre a Gaza e in Iran e dalla violenza dei coloni nella Cisgiordania.",
+   "location": "Stati Uniti"
+  },
+  "68918175d92e": {
+   "title": "La Camera dei Rappresentanti degli Stati Uniti approva all'unanimità un disegno di legge che inasprisce le esportazioni di chip per intelligenza artificiale verso la Cina",
+   "summary": "Martedì la Camera dei Rappresentanti degli Stati Uniti ha approvato all'unanimità una legge per rafforzare i controlli sulle esportazioni di chip semiconduttori avanzati verso la Cina. Il disegno di legge, noto come Export Controls Modernisation Act, è stato inviato al presidente Donald Trump per la firma. La Cina e l'Unione europea hanno criticato il disegno di legge.",
+   "whyItMatters": "La legislazione è stata approvata in mezzo a una forte reazione negativa legata allo scandalo Nvidia e alle accuse di deviazione di chip verso la Cina.",
+   "location": "Stati Uniti"
+  },
+  "7055966dc987": {
+   "title": "Il Primo Ministro della Groenlandia afferma di essersi preparato a un'occupazione statunitense simile a quella di Maduro in Venezuela",
+   "summary": "Il Primo Ministro della Groenlandia, Jens-Frederik Nielsen, ha dichiarato che il suo governo si era preparato a una possibile cattura da parte degli Stati Uniti all'inizio di quest'anno. Le paure sono state paragonate alla cattura del leader del Venezuela, Nicolás Maduro. Nielsen ha rilasciato queste dichiarazioni in seguito alle tensioni tra il presidente degli Stati Uniti Donald Trump, la Danimarca e l'isola artica.",
+   "whyItMatters": "I commenti arrivano tra le reazioni degli alleati della NATO alla richiesta del presidente Trump di possedere la Groenlandia.",
+   "location": "Groenlandia"
+  },
+  "02c208279ac3": {
+   "title": "L'Iran rivendica un attacco con missili e droni contro il sistema Patriot statunitense in Kuwait",
+   "summary": "Il Corpo delle Guardie Rivoluzionarie Islamiche dell'Iran ha dichiarato martedì di aver preso di mira un sistema di difesa missilistica Patriot statunitense presso una base militare in Kuwait. L'esercito kuwaitiano ha riferito che le proprie difese aeree stavano rispondendo a minacce ostili di missili e droni.",
+   "whyItMatters": "L'incidente riguarda lo fatto che gli Stati del Golfo siano stati presi di mira nel mezzo di un conflitto iniziato con i raid statunitensi e israeliani sull'Iran.",
+   "location": "Kuwait"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX cattura con successo il razzo vettore Starship durante il volo di prova",
+   "summary": "Lo scorso lunedì SpaceX ha lanciato il proprio razzo Starship dal Texas e ha catturato con successo il booster Super Heavy alla piattaforma di lancio. È stata la prima volta che l'azienda ha tentato di recuperare entrambi gli stadi del veicolo. Lo stadio superiore dovrebbe tornare martedì dopo aver rilasciato 24 satelliti Starlink.",
+   "whyItMatters": "Il test fa parte di uno sforzo volto a realizzare un razzo completamente riutilizzabile.",
+   "location": "Texas"
+  },
+  "184139304c9a": {
+   "title": "Attacchi ucraini causano la sospensione del traffico ferroviario sul ponte di Crimea",
+   "summary": "L'Ucraina ha effettuato attacchi sul Ponte di Kerč, che collega la Russia continentale alla penisola di Crimea occupata. In seguito agli attacchi, il traffico ferroviario sul ponte è stato sospeso mentre i funzionari ispezionavano la struttura per verificare eventuali danni. Il capo regionale russo Volodymyr Saldo ha affermato che più di 10 droni sono stati lanciati contro il passaggio.",
+   "whyItMatters": "Il Ponte di Kerch funge da importante rotta di rifornimento per carburante e munizioni per le forze russe che combattono nel sud dell'Ucraina.",
+   "location": "Penisola di Crimea"
+  },
+  "a34b5693a936": {
+   "title": "L'Australia avverte di un aumento degli attacchi informatici da parte di reti criminali estere",
+   "summary": "I funzionari dell'intelligence australiana hanno dichiarato che gli attacchi informatici contro aziende e istituzioni pubbliche stanno aumentando in frequenza e sofisticatezza. I funzionari ritengono che tali attacchi siano condotti da reti criminali offshore ben dotate, piuttosto che da attori statali.",
+   "whyItMatters": "Il Primo Ministro Anthony Albanese ha convocato una riunione con i leader degli stati e dei territori per affrontare la minaccia crescente.",
+   "location": "Australia"
+  },
+  "424bcc74205c": {
+   "title": "La Cina conferma i primi casi di virus MERS dal 2015 a Ürümqi",
+   "summary": "L'Organizzazione Mondiale della Sanità ha riferito che la Cina ha confermato tre casi di infezione da coronavirus della sindrome respiratoria del Medio Oriente (Mers-CoV), tra cui un decesso. I casi sono stati confermati a Urumqi, capitale della regione dello Xinjiang in Cina.",
+   "whyItMatters": "L'agenzia sanitaria delle Nazioni Unite ha sconsigliato restrizioni ai viaggi verso la Cina.",
+   "location": "Cina"
+  },
+  "000a662c293d": {
+   "title": "Uomo condannato all'ergastolo per aver drogato e violentato la moglie",
+   "summary": "Philip Young, un uomo britannico di 50 anni, è stato condannato a almeno 24 anni di carcere per aver drogato e violentato la sua ex moglie, Joanne Young. I pubblici ministeri hanno descritto il caso come una campagna prolungata di violenza sessuale, durante la quale l'uomo le somministrava segretamente droghe e invitava altri uomini a aggredirla sessualmente.",
+   "whyItMatters": "Il caso è stato segnalato come simile a quello di Gisèle Pelicot in Francia.",
+   "location": "Regno Unito"
+  }
+ }
+}

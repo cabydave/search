@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-22",
+ "overview": "Dnešní globální události přinášejí významné vývoje v mezinárodní politice, včetně doporučení Rady bezpečnosti OSN ohledně prozatímního generálního tajemníka a naplánovaných setkání na vysoké úrovni mezi světovými lídry. Výrazné jsou také vojenské a technologické aktivity, přičemž se objevují zprávy o raketových útocích v Kuvajtu a o úspěšném zachycení nosné rakety SpaceX během zkušebního letu.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "Rada bezpečnosti OSN doporučuje Catherine Pollardovou jako prozatímní generální tajemnici",
+   "summary": "Rada bezpečnosti OSN doporučila Catherine Pollardovou, osobu zevnitř organizace, aby působila jako prozatímní generální tajemnice. Toto doporučení přichází poté, co se Rada bezpečnosti nedokázala dohodnout na nástupci odcházejícího generálního tajemníka Antónia Guterrese. Prozatímní jmenování má organizaci řídit po další dva měsíce.",
+   "whyItMatters": "Jmenování dočasného vůdce uzavírá náročný rok pro OSN.",
+   "location": "Organizace spojených národů"
+  },
+  "8caa00beff70": {
+   "title": "Izraelský premiér Gadi Eisenkot se poprvé setká s Donaldem Trumpem",
+   "summary": "Izraelský premiér Gadi Eisenkot se má v úterý v Mar-a-Lago setkat s americkým prezidentem Donaldem Trumpem. Jednání je prvním setkáním Eisenkota s Trumpem od nástupu do funkce. Očekává se, že diskuse se bude zabývat napjatými vztahy mezi oběma zeměmi.",
+   "whyItMatters": "Setkání je vnímáno jako pokus o obnovení aliance, kterou ovlivnily války v Gaze a Íránu a násilí osadníků na Západním břehu.",
+   "location": "Spojené státy"
+  },
+  "68918175d92e": {
+   "title": "Sněmovna reprezentantů USA jednomyslně schválila návrh zákona, který zpřísňuje vývoz čipů pro umělou inteligenci do Číny",
+   "summary": "Sněmovna reprezentantů USA v pondělí jednomyslně schválila legislativu, která má zpřísnit vývozní kontroly nad pokročilými polovodičovými čipy směrem do Číny. Návrh zákona známý jako Export Controls Modernisation Act byl zaslán prezidentovi Donaldu Trumpovi k podpisu. Čína a Evropská unie tento návrh zákona kritizovaly.",
+   "whyItMatters": "Legislativa byla přijata uprostřed odporu spojeného se skandálem kolem Nvidia a obviněními z odklánění čipů do Číny.",
+   "location": "Spojené státy"
+  },
+  "7055966dc987": {
+   "title": "Premiér Grónska říká, že se připravoval na americké převzetí podobné tomu u Madura ve Venezuele",
+   "summary": "Premiér Grónska Jens-Frederik Nielsen uvedl, že jeho vláda se již začátkem tohoto roku připravovala na možné zajetí Spojenými státy. Obavy byly přirovnány k zajetí vůdce Venezuely Nicoláse Madura. Nielsen učinil tyto komentáře po napětí mezi americkým prezidentem Donaldem Trumpem, Dánskem a arktickým ostrovem.",
+   "whyItMatters": "Komentáře přicházejí uprostřed reakcí spojenců NATO na požadavek prezidenta Trumpa vlastnit Grónsko.",
+   "location": "Grónsko"
+  },
+  "02c208279ac3": {
+   "title": "Írán tvrdí, že na americký systém Patriot v Kuvajtu zaútočil raketou a dronem",
+   "summary": "Íránské Kórejské revoluční gardy v úterý uvedly, že zasáhly americký protiraketový systém Patriot na vojenské základně v Kuvajtu. Kuvajtská armáda oznámila, že její protivzdušná obrana reaguje na nepřátelské hrozby raketami a drony.",
+   "whyItMatters": "Incident zahrnuje to, že jsou terčem státy Zálivu uprostřed konfliktu, který začal americko-izraelskými údery na Írán.",
+   "location": "Kuvajt"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX úspěšně zachytí raketový nosič Starship během zkušebního letu",
+   "summary": "SpaceX v pondělí vypustila svou raketu Starship z Texasu a úspěšně zachytila svůj nosník Super Heavy na odpalovací plošině. Bylo to poprvé, co se společnost pokusila zachytit obě stupně vozidla. Horní stupeň se má vrátit v úterý poté, co vypustí 24 satelitů Starlink.",
+   "whyItMatters": "Test je součástí snahy o dosažení zcela opakovaně použitelné rakety.",
+   "location": "Texas"
+  },
+  "184139304c9a": {
+   "title": "Ukrajinské údery způsobily pozastavení železniční dopravy na Krymském mostě",
+   "summary": "Ukrajina provedla údery na Kerčský most, který spojuje ruskou pevninu s okupovaným Krymským poloostrovem. Po útocích byl po celém mostě pozastaven železniční provoz, zatímco úředníci kontrolovali konstrukci na poškození. Ruský regionální šéf Volodymyr Saldo tvrdil, že na přejezd bylo vypuštěno více než 10 dronů.",
+   "whyItMatters": "Kerčský most slouží jako klíčová zásobovací trasa pro palivo a munici pro ruské síly bojující na jihu Ukrajiny.",
+   "location": "Krymský poloostrov"
+  },
+  "a34b5693a936": {
+   "title": "Austrálie varuje před rostoucími kybernetickými útoky z offshore kriminálních sítí",
+   "summary": "Australskí představitelé zpravodajských služeb uvedli, že kybernetické útoky na podniky a veřejné instituce jsou častější a sofistikovanější. Představitelé se domnívají, že tyto útoky provádějí dobře vybavené zahraniční kriminální sítě, nikoli státní aktéři.",
+   "whyItMatters": "Předseda vlády Anthony Albanese svolal schůzku se šéfy států a teritorií, aby se zabýval rostoucí hrozbou.",
+   "location": "Austrálie"
+  },
+  "424bcc74205c": {
+   "title": "Čína potvrzuje první případy viru MERS od roku 2015 v Urumči",
+   "summary": "Světová zdravotnická organizace oznámila, že Čína potvrdila tři případy infekce koronavirem blízkovýchodního respiračního syndromu (Mers-CoV), včetně jednoho úmrtí. Případy byly potvrzeny v Urumči, hlavním městě čínské oblasti Sin-ťiang.",
+   "whyItMatters": "Zdravotnická agentura OSN nedoporučila zavádět cestovní omezení vůči Číně.",
+   "location": "Čína"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "date": "2026-12-22",
+ "overview": "Zu den globalen Ereignissen des Tages zählen bedeutende Entwicklungen in der internationalen Politik, darunter eine Empfehlung des UN-Sicherheitsrates für einen vorläufigen Generalsekretär sowie geplante hochrangige Treffen zwischen Weltführern. Auch militärische und technologische Aktivitäten stehen im Vordergrund, unter anderem Berichte über Raketenangriffe in Kuwait und die erfolgreiche Rückholung eines SpaceX-Boosters während eines Testflugs.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "Sicherheitsrat der Vereinten Nationen empfiehlt Catherine Pollard als vorläufige Generalsekretärin",
+   "summary": "Der Sicherheitsrat der Vereinten Nationen empfahl Catherine Pollard, eine Insiderin, als vorläufige Generalsekretärin. Diese Empfehlung erfolgt, nachdem sich der Sicherheitsrat nicht auf einen Nachfolger für den scheidenden Generalsekretär Antonio Guterres einigen konnte. Die vorläufige Ernennung soll die Organisation in den nächsten zwei Monaten leiten.",
+   "whyItMatters": "Die Ernennung eines Übergangsleiters markiert den Abschluss eines schwierigen Jahres für die UN.",
+   "location": "Vereinte Nationen"
+  },
+  "8caa00beff70": {
+   "title": "Israelischer Premierminister Gadi Eisenkot trifft sich erstmals mit Donald Trump",
+   "summary": "Der israelische Premierminister Gadi Eisenkot soll sich am Dienstag in Mar-a-Lago mit dem US-Präsidenten Donald Trump treffen. Das Treffen ist das erste, bei dem Eisenkot seit seinem Amtsantritt mit Trump zusammentrifft. Bei der Besprechung dürften die angespannten Beziehungen zwischen den beiden Ländern zur Sprache kommen.",
+   "whyItMatters": "Das Treffen wird als Versuch angesehen, die Allianz zu reparieren, die von den Kriegen in Gaza und im Iran sowie von der Siedlergewalt im Westjordanland beeinträchtigt wurde.",
+   "location": "Vereinigte Staaten"
+  },
+  "68918175d92e": {
+   "title": "US-Repräsentantenhaus verabschiedet einstimmig Gesetz zur Verschärfung der Exporte von KI-Chips nach China",
+   "summary": "Das US-Repräsentantenhaus verabschiedete am Montag einstimmig Gesetzesvorhaben zur Verschärfung der Exportkontrollen für fortschrittliche Halbleiterchips nach China. Der als Export Controls Modernisation Act bekannte Gesetzentwurf wurde Präsident Donald Trump zur Unterzeichnung zugeleitet. China und die Europäische Union haben den Gesetzentwurf kritisiert.",
+   "whyItMatters": "Die Gesetzgebung wurde angesichts von Gegenreaktionen im Zusammenhang mit dem Nvidia-Skandal und Vorwürfen der Umleitung von Chips nach China verabschiedet.",
+   "location": "Vereinigte Staaten"
+  },
+  "7055966dc987": {
+   "title": "Grönlands Premierminister sagt, er habe sich auf eine US-Übernahme ähnlich der gegen Venezuelas Maduro vorbereitet",
+   "summary": "Grönlands Premierminister Jens-Frederik Nielsen erklärte, seine Regierung habe sich Anfang dieses Jahres auf eine mögliche Besetzung durch die Vereinigten Staaten vorbereitet. Die Befürchtungen wurden mit der Festnahme Venezuelas Präsidenten Nicolás Maduro verglichen. Nielsen äußerte sich so nach Spannungen zwischen US-Präsident Donald Trump, Dänemark und der arktischen Insel.",
+   "whyItMatters": "Die Kommentare kommen vor dem Hintergrund von Reaktionen von NATO-Verbündeten auf die Forderung von Präsident Trump, Grönland zu besitzen.",
+   "location": "Grönland"
+  },
+  "02c208279ac3": {
+   "title": "Iran behauptet Raketen- und Drohnenangriff auf US-Patriot-System im Kuwait",
+   "summary": "Die Islamische Revolutionsgarden des Iran erklärten am Dienstag, sie hätten ein US-amerikanisches Patriot-Raketenabwehrsystem auf einem Militärstützpunkt in Kuwait ins Visier genommen. Die kuwaitische Armee berichtete, ihre Luftverteidigung reagiere auf feindliche Raketen- und Drohnenbedrohungen.",
+   "whyItMatters": "Der Vorfall betrifft Golfstaaten, die im Zuge eines Konflikts ins Visier genommen werden, der mit US-israelischen Angriffen auf den Iran begann.",
+   "location": "Kuwait"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX fängt den Starship-Booster während des Testflugs erfolgreich ab",
+   "summary": "SpaceX startete am Montag seine Starship-Rakete aus Texas und fing ihren Super Heavy-Booster erfolgreich auf der Startrampe ab. Damit unternahm das Unternehmen erstmals den Versuch, beide Stufen des Fahrzeugs wiederzuerlangen. Die obere Stufe soll am Dienstag zurückkehren, nachdem 24 Starlink-Satelliten abgesetzt wurden.",
+   "whyItMatters": "Der Test ist Teil eines Bemühens, eine vollständig wiederverwendbare Rakete zu erreichen.",
+   "location": "Texas"
+  },
+  "184139304c9a": {
+   "title": "Ukrainische Angriffe führen zur Aussetzung des Schienenverkehrs auf der Krimbrücke",
+   "summary": "Die Ukraine führte Angriffe auf die Kertsch-Brücke durch, die das russische Festland mit der besetzten Halbinsel Krim verbindet. Nach den Angriffen wurde der Schienenverkehr über die Brücke eingestellt, während Behörden die Konstruktion auf Schäden untersuchten. Der russische Regionalchef Wolodymyr Saldo behauptete, mehr als 10 Drohnen seien auf die Brücke abgefeuert worden.",
+   "whyItMatters": "Die Kertsch-Brücke dient als wichtige Versorgungsroute für Treibstoff und Munition für russische Streitkräfte, die im Süden der Ukraine kämpfen.",
+   "location": "Krim-Halbinsel"
+  },
+  "a34b5693a936": {
+   "title": "Australien warnt vor zunehmenden Cyberangriffen ausländischer krimineller Netzwerke",
+   "summary": "Australische Geheimdienstvertreter erklärten, dass Cyberangriffe auf Unternehmen und öffentliche Einrichtungen zunehmend häufiger und ausgefeilter werden. Die Beamten gehen davon aus, dass diese Angriffe von gut finanzierten kriminellen Netzwerken im Ausland und nicht von staatlichen Akteuren durchgeführt werden.",
+   "whyItMatters": "Premierminister Anthony Albanese berief ein Treffen mit den Regierungschefs der Bundesstaaten und Territorien ein, um der wachsenden Bedrohung zu begegnen.",
+   "location": "Australien"
+  },
+  "424bcc74205c": {
+   "title": "China bestätigt erste MERS-Virusfälle seit 2015 in Ürümqi",
+   "summary": "Die Weltgesundheitsorganisation berichtete, dass China drei Fälle einer Infektion mit dem Coronavirus des Nahost-Atemwegssyndroms (MERS-CoV) bestätigt habe, darunter ein Todesfall. Die Fälle wurden in Ürümqi, der Hauptstadt der chinesischen Region Xinjiang, bestätigt.",
+   "whyItMatters": "Die Gesundheitsbehörde der Vereinten Nationen riet von Reisebeschränkungen gegenüber China ab.",
+   "location": "China"
+  },
+  "000a662c293d": {
+   "title": "Mann zu lebenslanger Haft wegen Drogenverabreichung und Vergewaltigung seiner Ehefrau verurteilt",
+   "summary": "Philip Young, ein 50-jähriger britischer Mann, wurde zu mindestens 24 Jahren Haft verurteilt, weil er seine Ex-Frau Joanne Young betäubt und vergewaltigt hatte. Die Staatsanwaltschaft bezeichnete den Fall als eine lang andauernde Kampagne sexueller Gewalt, bei der er sie heimlich betäubte und andere Männer einlud, sie sexuell anzugreifen.",
+   "whyItMatters": "Der Fall wurde als dem Fall von Gisèle Pelicot in Frankreich ähnlich vermerkt.",
+   "location": "Vereinigtes Königreich"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-22",
+ "overview": "Svetové udalosti dnes zahŕňajú významné vývoje v medzinárodnej politike, vrátane odporúčania Bezpečnostnej rady OSN na dočasného generálneho tajomníka a naplánovaných stretnutí na vysokej úrovni medzi svetovými lídrami. Výrazné sú aj vojenské a technologické aktivity, pričom sa objavujú správy o raketových útokoch v Kuvajte a o úspešnom zachytení nosnej rakety SpaceX počas skúšobného letu.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "Rada bezpečnosti OSN odporúča Catherine Pollardovú na funkciu prozatimnej generálnej tajomníčky",
+   "summary": "Rada bezpečnosti OSN odporučila Catherine Pollard, osobu z vnútra organizácie, aby pôsobila ako prozatimná generálna tajomníčka. Toto odporučenie prichádza potom, čo sa Rada bezpečnosti nedohodla na nástupcovi odchádzajúceho generálneho tajomníka Antónia Guterresa. Prozatimné poverenie má zabezpečiť riadenie organizácie počas nasledujúcich dvoch mesiacov.",
+   "whyItMatters": "Menovanie prozatímného vodcu uzatvára náročný rok pre OSN.",
+   "location": "Organizácia Spojených národov"
+  },
+  "8caa00beff70": {
+   "title": "Izraelský premiér Gadi Eisenkot sa prvýkrát stretnie s Donaldom Trumpom",
+   "summary": "Izraelský premiér Gadi Eisenkot sa má v utorok stretnúť s americkým prezidentom Donaldom Trumpom v Mar-a-Lago. Toto stretnutie je prvým, keď sa Eisenkot s Trumpom stretol od nástupu do funkcie. Očakáva sa, že diskusia sa bude zaoberať napätými vzťahmi medzi oboma krajinami.",
+   "whyItMatters": "Zasadnutie sa vníma ako pokus o obnovenie aliancie, ktorú ovplyvnili vojny v Gaze a Iráne a násilie osadníkov na Západnom brehu.",
+   "location": "Spojené štáty"
+  },
+  "68918175d92e": {
+   "title": "Snemovňa reprezentantov USA jednomyseľne schválila návrh zákona, ktorý zaostruje vývoz čipov pre umeleú inteligenciu do Číny",
+   "summary": "Snemovňa reprezentantov USA v pondelok jednomyseľne schválila legislatívu na zvýšenie prísnosti exportných kontrol nad pokročilými polovodičovými čipmi do Číny. Návrh zákona známy ako Export Controls Modernisation Act bol zaslaný prezidentovi Donaldovi Trumpovi na podpis. Čína a Európska únia návrh zákona kritizovali.",
+   "whyItMatters": "Legislatíva bola prijatá uprostred odporu súvisiaceho so skandálom Nvidia a obvineniami z presmerovania čipov do Číny.",
+   "location": "Spojené štáty"
+  },
+  "7055966dc987": {
+   "title": "Premiér Grónska hovorí, že sa pripravoval na zvrhnutie USA podobné tomu u Maduroa vo Venezuele",
+   "summary": "Premiér Grónska Jens-Frederik Nielsen uviedol, že jeho vláda sa skôr tento rok pripravovala na možné zajatie Spojenými štátmi. Obavy boli prirovnané k zajatiu vodcu Venezuely Nicolása Madura. Nielsen tieto vyjadrenia urobil po napätí medzi americkým prezidentom Donaldom Trumpom, Dánskom a arktickým ostrovom.",
+   "whyItMatters": "Komentáre prichádzajú v čase reakcií spojencov NATO na požiadavku prezidenta Trumpa vlastniť Grónsko.",
+   "location": "Grónsko"
+  },
+  "02c208279ac3": {
+   "title": "Írán tvrdí, že na americký systém Patriot v Kuvéte došlo k útoku raketou a dronom",
+   "summary": "Korpus islamskej revolučnej gardy Iránu v utorok uviedol, že zaútočil na americký protiraketový systém Patriot na vojenskej základni v Kuvéte. Armáda Kuvétu oznámila, že jej protivzdušná obrana reaguje na nepriateľské hrozby raketami a dronmi.",
+   "whyItMatters": "Incident zahŕňa to, že sa státy Zálivu stali cieľom v rámci konfliktu, ktorý začal americko-izraelskými údermi na Írán.",
+   "location": "Kuvajt"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX úspešne zachytil raketový nosič Starship počas skúšobného letu",
+   "summary": "SpaceX v pondelok vystrelilo svoju raketu Starship z Texasu a úspešne zachytilo svoj booster Super Heavy na odpalovacej plošine. Išlo o prvý prípad, keď sa spoločnosť pokúsila zachytiť obe stupne vozidla. Horný stupeň sa má vrátiť v utorok po vypustení 24 satelitov Starlink.",
+   "whyItMatters": "Test je súčasťou úsilia dosiahnuť raketu, ktorá možno plne opakovane použiť.",
+   "location": "Texas"
+  },
+  "184139304c9a": {
+   "title": "Ukrajinské údery spôsobujú pozastavenie železničnej prevádzky na Krymskom moste",
+   "summary": "Ukrajina vykonala údery na Kerčský most, ktorý spája pevninskú Rusko s okupovaným Krymským polostrovom. Po útokoch bola železničná prevádzka cez most pozastavená, keďže úradníci skúmali konštrukciu na poškodenia. Ruský regionálny šéf Volodymyr Saldo tvrdil, že na prechod bolo vypustených viac ako 10 dronov.",
+   "whyItMatters": "Kerčský most slúži ako kľúčová trasa dodávok paliva a munície pre ruské sily bojujúce na juhu Ukrajiny.",
+   "location": "Krymský polostrov"
+  },
+  "a34b5693a936": {
+   "title": "Austrália varuje pred narastajúcimi kybernetickými útokmi z mimoriadnych kriminálnych sietí",
+   "summary": "Austrálski predstavitelia zložiek spravodajskej služby uviedli, že kybernetické útoky na podniky a verejné inštitúcie sa zvyšujú čo do frekvencie aj sofistikovanosti. Predstavitelia sa domnievajú, že tieto útoky vykonávajú dobre zdrojovo vybavené offshore kriminálne siete, a nie štátne subjekty.",
+   "whyItMatters": "Premiér Anthony Albanese svolal stretnutie s vodcami štátov a teritórií, aby sa zaoberal rastúcou hrozbou.",
+   "location": "Austrália"
+  },
+  "424bcc74205c": {
+   "title": "Čína potvrdzuje prvé prípady vírusu MERS od roku 2015 v Urumči",
+   "summary": "Svetová zdravotnícka organizácia oznámila, že Čína potvrdila tri prípady infekcie koronavírusom blízkovočiarskeho respiračného syndrómu (Mers-CoV), vrátane jednej úmrtia. Prípady boli potvrdené v Urumči, hlavnom meste čínskej oblasti Sin-ťiang.",
+   "whyItMatters": "Zdravotnícka agentúra OSN odporučila nezavádzať cestovné obmedzenia voči Číne.",
+   "location": "Čína"
+  },
+  "000a662c293d": {
+   "title": "Muž odsúdený na doživotie za podávanie drog a znásilnenie manželky",
+   "summary": "Philip Young, 50-ročný Brit, bol odsúdený na minimálne 24 rokov väzenia za to, že podal drogy svojej bývalej manželke Joanne Young a znásilnil ju. Prokurátori opísali prípad ako predĺženú kampaň sexuálneho násilia, pri ktorej jej tajne podával drogy a pozýval iných mužov, aby ju sexuálne napadli.",
+   "whyItMatters": "Prípad bol označený za to, že odráža prípad Gisèle Pelicot vo Francúzsku.",
+   "location": "Spojené kráľovstvo"
+  }
+ }
+}

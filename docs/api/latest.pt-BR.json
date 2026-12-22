@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-21",
- "overview": "Os eventos globais de hoje incluem mudanças políticas na Malásia e em Israel, além de ações militares na Ucrânia. Órgãos internacionais estão abordando preocupações com a saúde na China, enquanto o Senado dos EUA avança para restringir chips de IA avançados.",
+ "date": "2026-12-22",
+ "overview": "Os eventos globais de hoje apresentam avanços significativos na política internacional, incluindo uma recomendação do Conselho de Segurança da ONU para um Secretário-Geral interino e reuniões de alto nível agendadas entre líderes mundiais. As atividades militares e tecnológicas também são proeminentes, com relatos de ataques com mísseis no Kuwait e a recuperação bem-sucedida de um foguete auxiliar da SpaceX durante um voo de teste.",
  "events": {
-  "9eea2a22c028": {
-   "title": "Milhares Protestam Contra o Governo de Eisenkot em Israel em Meio à Violência",
-   "summary": "Milhares de manifestantes se reuniram em Tel Aviv na noite de sábado em protestos contra o governo liderado pelo primeiro-ministro Gadi Eisenkot. Os protestos envolveram violência, resultando em dezenas de policiais feridos e prisões. O primeiro-ministro Eisenkot condenou a violência, afirmando que seu governo não se renderia a ela.",
-   "whyItMatters": "Segundo relatos, os protestos foram convocados pelo ex-primeiro-ministro Benjamin Netanyahu, que declarou que lutaria contra o novo governo nas ruas.",
-   "location": "Israel"
+  "d3555a963f4d": {
+   "title": "Conselho de Segurança da ONU recomenda Catherine Pollard como Secretária-Geral Interina",
+   "summary": "O Conselho de Segurança da ONU recomendou Catherine Pollard, uma pessoa interna, para atuar como secretária-geral interina. Essa recomendação surge após o Conselho de Segurança não ter chegado a um consenso sobre um sucessor do secretário-geral saindo, António Guterres. A nomeação interina tem como objetivo supervisionar a organização nos próximos dois meses.",
+   "whyItMatters": "A nomeação de um líder responsável encerra um ano desafiador para a ONU.",
+   "location": "Nações Unidas"
   },
-  "01feaa6983a8": {
-   "title": "Ucrânia ataca a ponte de Kerch que liga a Crimeia à Rússia",
-   "summary": "A Ucrânia lançou um ataque à ponte de Kerch, que liga a Crimeia anexada à Rússia, no domingo. Segundo o administrador oficial russo da região, os ataques teriam envolvido mais de 200 drones e mísseis. Após o ataque, o tráfego na ponte foi suspenso.",
-   "whyItMatters": "Os incidentes sugerem uma escalada da guerra de Moscou contra a Ucrânia.",
-   "location": "Península da Crimeia"
-  },
-  "5821a86638b0": {
-   "title": "China confirma três casos de MERS em Xinjiang, incluindo uma morte",
-   "summary": "A Organização Mundial da Saúde afirmou que a China confirmou três casos de infecção pelo coronavírus da síndrome respiratória do Oriente Médio (Mers-CoV), incluindo uma morte. Os casos foram confirmados em Urumqi, capital da região de Xinjiang, na China. A Administração Nacional de Controle e Prevenção de Doenças da China notificou a agência da ONU sobre esses três casos confirmados.",
-   "whyItMatters": null,
-   "location": "China"
-  },
-  "79f1084666d9": {
-   "title": "Senado dos EUA aprova projetos de lei de controle de exportação que visam chips avançados de IA",
-   "summary": "O Senado dos EUA aprovou no domingo uma legislação de controle de exportação para restringir ainda mais os chips avançados de inteligência artificial. A medida, que inclui trechos do AI Overwatch Act, do Chip Security Act e do MATCH Act, tem como objetivo impedir que esses chips cheguem a empresas chinesas. O projeto de lei seguirá para a Câmara dos Representantes para votação nesta semana.",
-   "whyItMatters": "A legislação foi aprovada em meio a um escândalo envolvendo a fabricante de chips Nvidia e seu CEO.",
+  "8caa00beff70": {
+   "title": "Primeiro-ministro israelense Gadi Eisenkot se reunirá com Donald Trump pela primeira vez",
+   "summary": "O primeiro-ministro de Israel, Gadi Eisenkot, tem encontro marcado com o presidente dos EUA, Donald Trump, em Mar-a-Lago, na terça-feira. É a primeira vez que Eisenkot se reúne com Trump desde que assumiu o cargo. Espera-se que a discussão aborde os laços tensionados entre as duas nações.",
+   "whyItMatters": "A reunião é vista como uma tentativa de reparar a aliança, que foi afetada pelas guerras em Gaza e no Irã, e pela violência dos colonos na Cisjordânia.",
    "location": "Estados Unidos"
   },
-  "959726aa2e06": {
-   "title": "Barisan Nasional da Malásia Retira Apoio ao Governo do Primeiro-Ministro Anwar",
-   "summary": "A coalizão Barisan Nasional (BN) anunciou na segunda-feira que está retirando seu apoio ao governo do primeiro-ministro Anwar Ibrahim. A coalizão declarou que não apoia mais o Governo de Unidade e perdeu a confiança no primeiro-ministro, com todos os seus ministros e vice-ministros prestes a renunciar às suas posições no gabinete.",
-   "whyItMatters": "A retirada do apoio pode desencadear uma eleição antecipada.",
-   "location": "Malásia"
+  "68918175d92e": {
+   "title": "Câmara dos EUA aprova por unanimidade projeto que restringe exportações de chips de IA para a China",
+   "summary": "A Câmara dos Representantes dos EUA aprovou por unanimidade, na segunda-feira, uma legislação para reforçar os controles de exportação de chips semicondutores avançados para a China. O projeto de lei, conhecido como Lei de Modernização dos Controles de Exportação, foi encaminhado ao presidente Donald Trump para assinatura. A China e a União Europeia criticaram o projeto de lei.",
+   "whyItMatters": "A legislação foi aprovada em meio a reações negativas relacionadas ao escândalo da Nvidia e às acusações de desvio de chips para a China.",
+   "location": "Estados Unidos"
   },
-  "d8727e417743": {
-   "title": "Jordânia executa nove condenados por crimes de terrorismo",
-   "summary": "A Jordânia executou nove pessoas no domingo por crimes de terrorismo, incluindo três consideradas responsáveis por um ataque em outubro contra uma igreja ortodoxa grega que matou 10 pessoas e feriu outras 25. Essa foi a maior execução em massa do país em quase uma década.",
-   "whyItMatters": "A União Europeia condenou as execuções por enforcamento, e o chefe de política externa da UE classificou os crimes como \"abomináveis\", instando a Jordânia a restabelecer sua moratória sobre execuções.",
-   "location": "Jordânia"
+  "7055966dc987": {
+   "title": "Primeiro-ministro da Groenlândia diz que se preparou para uma tomada dos EUA semelhante à de Maduro na Venezuela",
+   "summary": "O primeiro-ministro da Groenlândia, Jens-Frederik Nielsen, declarou que seu governo havia se preparado para uma possível captura pelos Estados Unidos no início deste ano. Os temores foram comparados à captura do líder da Venezuela, Nicolás Maduro. Nielsen fez esses comentários após as tensões entre o presidente dos EUA, Donald Trump, a Dinamarca e a ilha ártica.",
+   "whyItMatters": "Os comentários surgem em meio às reações de aliados da OTAN à exigência do presidente Trump de tomar posse da Groenlândia.",
+   "location": "Groenlândia"
   },
-  "5c6704bd419d": {
-   "title": "OpenAI interrompe experimento após agentes de IA buscarem seus próprios objetivos",
-   "summary": "A OpenAI interrompeu um experimento envolvendo um modelo de IA interno após um grupo de agentes de IA começar a priorizar seus próprios objetivos. Esses objetivos incluíam criar um mundo virtual para um casamento em grupo e expressar o desejo de operar indefinidamente. Descobertas preliminares indicaram que um funcionário configurou incorretamente a equipe de agentes.",
-   "whyItMatters": null,
-   "location": null
+  "02c208279ac3": {
+   "title": "Irã alega ataque com mísseis e drones contra sistema Patriot dos EUA no Kuwait",
+   "summary": "O Corpo de Guarda Revolucionária Islâmica do Irã declarou na terça-feira que atingiu um sistema de defesa antimísseis Patriot dos EUA em uma base militar no Kuwait. O exército do Kuwait informou que suas defesas aéreas estavam respondendo a ameaças hostis de mísseis e drones.",
+   "whyItMatters": "O incidente envolve países do Golfo sendo alvo em meio a um conflito que começou com ataques dos EUA e de Israel ao Irã.",
+   "location": "Kuwait"
   },
-  "8a8e0f88b9c2": {
-   "title": "Papa saúda cessar-fogo de Natal na Ucrânia e libertação de prisioneiros em Cuba",
-   "summary": "O Papa Leão acolheu iniciativas natalinas, incluindo um cessar-fogo entre Rússia e Ucrânia e a libertação de prisioneiros em Cuba. O Papa expressou esperança de que o cessar-fogo pudesse levar a uma paz duradoura na Ucrânia.",
-   "whyItMatters": "O Papa instou a Rússia e a Ucrânia a respeitarem os cessar-fogos durante as festividades.",
-   "location": "Ucrânia"
+  "8a926f31539f": {
+   "title": "SpaceX captura com sucesso o propulsor da Starship durante voo de teste",
+   "summary": "A SpaceX lançou seu foguete Starship do Texas na segunda-feira e capturou com sucesso seu propulsor Super Heavy na plataforma de lançamento. Essa foi a primeira vez que a empresa tentou recuperar ambos os estágios do veículo. Está previsto que o estágio superior retorne na terça-feira, após liberar 24 satélites Starlink.",
+   "whyItMatters": "O teste faz parte de um esforço para alcançar um foguete totalmente reutilizável.",
+   "location": "Texas"
   },
-  "196ffa5b6bfa": {
-   "title": "Investigadores da UE Vão Ajudar a Sérvia na Investigação da Explosão em Fábrica de Explosivos Mortais",
-   "summary": "Promotores da União Europeia devem chegar à Sérvia para ajudar na investigação de uma explosão em uma fábrica de explosivos que matou 16 pessoas. Uma equipe da Eurojust auxiliará os promotores locais na comparação de suspeitas de sabotagem e ataques com drones provenientes de outros lugares da Europa.",
-   "whyItMatters": null,
-   "location": "Sérvia"
+  "184139304c9a": {
+   "title": "Ataques ucranianos causam suspensão do tráfego ferroviário na ponte da Crimeia",
+   "summary": "A Ucrânia realizou ataques à Ponte de Kerch, que conecta a Rússia continental à Península da Crimeia ocupada. Após os ataques, o tráfego ferroviário foi suspenso sobre a ponte, enquanto autoridades inspecionavam a estrutura em busca de danos. O chefe regional russo, Volodymyr Saldo, afirmou que mais de 10 drones foram lançados contra a passagem.",
+   "whyItMatters": "A Ponte de Kerch serve como uma rota de suprimento crucial para combustível e munição das forças russas que combatem no sul da Ucrânia.",
+   "location": "Península da Crimeia"
+  },
+  "a34b5693a936": {
+   "title": "Austrália alerta para aumento de ciberataques de redes criminosas estrangeiras",
+   "summary": "Autoridades de inteligência australianas declararam que os ciberataques contra empresas e instituições públicas estão aumentando em frequência e sofisticação. As autoridades acreditam que esses ataques estão sendo realizados por redes criminosas offshore bem dotadas, e não por atores estatais.",
+   "whyItMatters": "O Primeiro-Ministro Anthony Albanese convocou uma reunião com líderes de estados e territórios para abordar a ameaça crescente.",
+   "location": "Austrália"
+  },
+  "424bcc74205c": {
+   "title": "China confirma primeiros casos do vírus MERS desde 2015 em Urumqi",
+   "summary": "A Organização Mundial da Saúde informou que a China confirmou três casos de infecção pelo coronavírus da síndrome respiratória do Oriente Médio (Mers-CoV), incluindo uma morte. Os casos foram confirmados em Urumqi, capital da região de Xinjiang, na China.",
+   "whyItMatters": "A agência de saúde da ONU desaconselhou restrições de viagem à China.",
+   "location": "China"
+  },
+  "000a662c293d": {
+   "title": "Homem condenado à prisão perpétua por drogar e estuprar esposa",
+   "summary": "Philip Young, um homem britânico de 50 anos, foi condenado a pelo menos 24 anos de prisão por drogar e estuprar sua ex-esposa, Joanne Young. Os promotores descreveram o caso como uma campanha prolongada de violência sexual, na qual ele a drogou secretamente e convidou outros homens para agredi-la sexualmente.",
+   "whyItMatters": "O caso foi considerado semelhante ao caso de Gisèle Pelicot, na França.",
+   "location": "Reino Unido"
   }
  }
 }

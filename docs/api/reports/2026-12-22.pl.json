@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pl",
+ "date": "2026-12-22",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują istotne zmiany w polityce międzynarodowej, w tym rekomendację Rady Bezpieczeństwa ONZ dotyczącą tymczasowego sekretarza generalnego oraz zaplanowane spotkania na wysokim szczeblu między przywódcami świata. Na pierwszym planie znajdują się również działania wojskowe i technologiczne, w tym doniesienia o atakach rakietowych w Kuwejcie oraz udanym odzyskaniu silnika nośnego SpaceX podczas lotu testowego.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "Rada Bezpieczeństwa ONZ rekomenduje Catherine Pollard na stanowisko tymczasowego sekretarza generalnego",
+   "summary": "Rada Bezpieczeństwa ONZ zarekomendowała Catherine Pollard, osobę ze środka organizacji, na stanowisko tymczasowego sekretarza generalnego. Rekomendacja ta padła po tym, jak Rada Bezpieczeństwa nie zdołała dojść do porozumienia w sprawie następcy odchodzącego sekretarza generalnego António Guterresa. Tymczasowe powołanie ma objąć nadzór nad organizacją przez najbliższe dwa miesiące.",
+   "whyItMatters": "Mianowanie przywódcy pełniącego obowiązki zamyka wymagający rok dla ONZ.",
+   "location": "Organizacja Narodów Zjednoczonych"
+  },
+  "8caa00beff70": {
+   "title": "Premier Izraela Gadi Eisenkot spotka się z Donaldem Trumpem po raz pierwszy",
+   "summary": "Premier Izraela Gadi Eisenkot ma we wtorek spotkać się z prezydentem USA Donaldem Trumpem w Mar-a-Lago. To pierwsze spotkanie Eisenkota z Trumpem od objęcia urzędu. Oczekuje się, że podczas rozmowy omówione zostaną napięte stosunki między oboma krajami.",
+   "whyItMatters": "Spotkanie postrzegane jest jako próba naprawy sojuszu, na który wpłynęły wojny w Gazie i Iranie oraz przemoc osadników na Zachodnim Brzegu.",
+   "location": "Stany Zjednoczone"
+  },
+  "68918175d92e": {
+   "title": "Izba Reprezentantów USA jednogłośnie przyjęła ustawę zaostrzającą eksport chipów AI do Chin",
+   "summary": "Izba Reprezentantów USA jednogłośnie przyjęła w poniedziałek ustawę mającą na celu zaostrzenie kontroli eksportowych dotyczących zaawansowanych chipów półprzewodnikowych do Chin. Projekt ustawy, znany jako Ustawa o modernizacji kontroli eksportu, został przekazany prezydentowi Donaldowi Trumpowi do podpisu. Chiny i Unia Europejska skrytykowały projekt ustawy.",
+   "whyItMatters": "Ustawa została przyjęta w obliczu fal krytyki związanej ze skandalem Nvidii oraz oskarżeniami o przekierowywanie chipów do Chin.",
+   "location": "Stany Zjednoczone"
+  },
+  "7055966dc987": {
+   "title": "Premier Grenlandii mówi, że przygotowywał się na przejęcie przez USA podobne do tego, jakie dokonały w przypadku Maduro w Wenezueli",
+   "summary": "Premier Grenlandii Jens-Frederik Nielsen oświadczył, że jego rząd przygotowywał się na ewentualne zajęcie przez Stany Zjednoczone wcześniej w tym roku. Obawy porównano do zajęcia przywódcy Wenezueli Nicolása Maduro. Nielsen wygłosił te uwagi po napięciach między prezydentem USA Donaldem Trumpem, Danią a wyspą arktyczną.",
+   "whyItMatters": "Komentarze pojawiają się w obliczu reakcji sojuszników NATO na żądanie prezydenta Trumpa, by objąć Grenlandię własnością.",
+   "location": "Grönland"
+  },
+  "02c208279ac3": {
+   "title": "Iran twierdzi, że przeprowadził atak rakietowy i dronem na amerykański system Patriot w Kuwejcie",
+   "summary": "Korpus Strażników Rewolucji Islamskiej Iranu poinformował we wtorek, że zaatakował amerykański system obrony przeciwradarowej Patriot na bazie wojskowej w Kuwejcie. Armia Kuwejtu podała, że jej obrona powietrzna reaguje na wrogie zagrożenia ze strony pocisków i dronów.",
+   "whyItMatters": "Do incydentu doszło, gdy państwa Zatoki Perskiej stały się celem ataków w trakcie konfliktu, który rozpoczął się od uderzeń USA i Izraela na Iran.",
+   "location": "Kuwejt"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX z powodzeniem przechwytuje silnik pomocniczy Starship podczas lotu testowego",
+   "summary": "SpaceX wystrzeliło swoją rakietę Starship z Teksasu w poniedziałek i pomyślnie przechwyciło swój silnik nośny Super Heavy na stanowisku startowym. Był to pierwszy raz, gdy firma podjęła próbę odzyskania obu stopni pojazdu. Przewiduje się, że górny stopień powróci we wtorek po wystrzeleniu 24 satelitów Starlink.",
+   "whyItMatters": "Test jest częścią działań zmierzających do stworzenia w pełni wielokrotnego użytku rakiety.",
+   "location": "Teksas"
+  },
+  "184139304c9a": {
+   "title": "Ukraińskie ataki powodują wstrzymanie ruchu kolejowego na moście krymskim",
+   "summary": "Ukraina przeprowadziła ataki na Most Kerczski, który łączy Rosję kontynentalną z okupowanym Półwyspem Krymskim. Po atakach ruch kolejowy przez most został wstrzymany, gdy urzędnicy sprawdzali konstrukcję pod kątem uszkodzeń. Szef rosyjskiego regionu Wołodymyr Saldo twierdził, że na przejście wystrzelono ponad 10 dronów.",
+   "whyItMatters": "Most kerczeński stanowi kluczową trasę zaopatrzenia w paliwo i amunicję dla sił rosyjskich walczących na południu Ukrainy.",
+   "location": "Półwysep Krymski"
+  },
+  "a34b5693a936": {
+   "title": "Australia ostrzega przed rosnącą liczbą ataków cybernetycznych ze strony zagranicznych sieci przestępczych",
+   "summary": "Australijscy urzędnicy wywiadu oświadczyli, że cyberataki na przedsiębiorstwa i instytucje publiczne stają się coraz częstsze i coraz bardziej zaawansowane. Urzędnicy uważają, że ataki te są przeprowadzane przez dobrze wyposażone zorganizowane przestępczością offshore sieci, a nie przez podmioty państwowe.",
+   "whyItMatters": "Premier Anthony Albanese zwołał spotkanie z przywódcami stanów i terytoriów, aby omówić rosnące zagrożenie.",
+   "location": "Australia"
+  },
+  "424bcc74205c": {
+   "title": "Chiny potwierdzają pierwsze przypadki wirusa MERS od 2015 roku w Urumczi",
+   "summary": "Światowa Organizacja Zdrowia poinformowała, że Chiny potwierdziły trzy przypadki zakażenia koronawirusem zespołu oddechowego Bliskiego Wschodu (MERS-CoV), w tym jedną śmierć. Przypadki potwierdzono w Urumczi, stolicy chińskiej regionu Sinciang.",
+   "whyItMatters": "Agencja zdrowotna ONZ odradziła wprowadzanie ograniczeń w podróżach dotyczących Chin.",
+   "location": "Chiny"
+  },
+  "000a662c293d": {
+   "title": "Mężczyzna skazany na dożywocie za odurzenie i zgwałcenie żony",
+   "summary": "Philip Young, 50-letni Brytyjczyk, został skazany na co najmniej 24 lata więzienia za odurzenie i zgwałcenie swojej byłe żony, Joanne Young. Prokuratorzy określili tę sprawę jako przedłużającą się kampanię przemocy seksualnej, w której potajemnie odurzał ją narkotykami i zapraszał innych mężczyzn, aby dokonali na niej przemocy seksualnej.",
+   "whyItMatters": "Sprawa została odnotowana jako nawiązująca do sprawy Gisèle Pelicot we Francji.",
+   "location": "Zjednoczone Królestwo"
+  }
+ }
+}

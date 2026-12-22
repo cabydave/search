@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-21",
- "overview": "Peristiwa global hari ini mencakup perubahan politik di Malaysia dan Israel, serta tindakan militer di Ukraina. Lembaga-lembaga internasional sedang menangani kekhawatiran kesehatan di Tiongkok, sementara Senat AS mengambil langkah untuk membatasi chip AI canggih.",
+ "date": "2026-12-22",
+ "overview": "Peristiwa global hari ini menampilkan perkembangan penting dalam politik internasional, termasuk rekomendasi Dewan Keamanan PBB mengenai Sekretaris Jenderal sementara dan pertemuan tingkat tinggi yang dijadwalkan antarpemimpin dunia. Kegiatan militer dan teknologi juga menonjol, dengan laporan serangan rudal di Kuwait dan keberhasilan pemulihan pendorong SpaceX selama penerbangan uji.",
  "events": {
-  "53226183dad8": {
-   "title": "Satu Orang Tewas di Beirut Setelah Terjadi Penembakan terhadap Pendukung Hizbullah",
-   "summary": "Setidaknya satu orang tewas dan beberapa orang terluka pada hari Minggu di Beirut selama aksi protes massal oleh pendukung kelompok Hizbullah yang didukung Iran. Aksi demonstrasi yang diperkirakan diikuti 150.000 hingga 200.000 orang itu menentang keputusan otoritas Lebanon. Insiden tersebut terjadi saat aksi protes sedang dibubarkan.",
-   "whyItMatters": "Protes tersebut ditujukan terhadap keputusan untuk merujuk kasus penyelundupan bahan peledak milik Hizbullah ke badan peradilan yang memiliki kewenangan luas.",
-   "location": "Libanon"
+  "d3555a963f4d": {
+   "title": "Dewan Keamanan PBB merekomendasikan Catherine Pollard sebagai Sekretaris Jenderal Sementara",
+   "summary": "Dewan Keamanan PBB merekomendasikan Catherine Pollard, seorang orang dalam, untuk menjabat sebagai Sekretaris Jenderal sementara. Rekomendasi ini muncul setelah Dewan Keamanan gagal mencapai kesepakatan mengenai pengganti Sekretaris Jenderal yang akan berakhir masa jabatannya, Antonio Guterres. Penunjukan sementara ini dijadwalkan untuk memimpin organisasi tersebut selama dua bulan ke depan.",
+   "whyItMatters": "Pengangkatan seorang pemimpin pengurus menutup tahun yang penuh tantangan bagi PBB.",
+   "location": "Perserikatan Bangsa-Bangsa"
   },
-  "9eea2a22c028": {
-   "title": "Ribuan Orang Protes Pemerintahan Eisenkot di Israel di Tengah Kekerasan",
-   "summary": "Ribuan pengunjuk rasa berkumpul di Tel Aviv pada Sabtu malam dalam aksi protes terhadap pemerintahan yang dipimpin Perdana Menteri Gadi Eisenkot. Aksi protes tersebut disertai kekerasan, yang menyebabkan puluhan petugas polisi terluka dan penangkapan. Perdana Menteri Eisenkot mengutuk kekerasan tersebut, dengan menyatakan pemerintahannya tidak akan tunduk padanya.",
-   "whyItMatters": "Dilaporkan bahwa protes-protes tersebut dipanggil oleh mantan Perdana Menteri Benjamin Netanyahu, yang menyatakan akan melawan pemerintah baru di jalanan.",
-   "location": "Israel"
-  },
-  "01feaa6983a8": {
-   "title": "Ukraina Menyerang Jembatan Kerch yang Menghubungkan Krimea dengan Rusia",
-   "summary": "Ukraina melancarkan serangan terhadap Jembatan Kerch, yang menghubungkan Krimea yang telah dianeksasi dengan Rusia, pada hari Minggu. Serangan tersebut dilaporkan melibatkan lebih dari 200 drone dan rudal, menurut pihak berwenang resmi Rusia yang mengelola wilayah tersebut. Setelah serangan itu, lalu lintas di jembatan ditangguhkan.",
-   "whyItMatters": "Insiden-insiden tersebut menunjukkan eskalasi perang Moskow terhadap Ukraina.",
-   "location": "Semenanjung Krimea"
-  },
-  "5821a86638b0": {
-   "title": "Tiongkok Konfirmasi Tiga Kasus MERS di Xinjiang, Termasuk Satu Kematian",
-   "summary": "Organisasi Kesehatan Dunia menyatakan bahwa Tiongkok telah mengonfirmasi tiga kasus infeksi virus korona sindrom pernapasan Timur Tengah (Mers-CoV), termasuk satu kematian. Kasus-kasus tersebut dikonfirmasi di Urumqi, ibu kota wilayah Xinjiang, Tiongkok. Administrasi Pengendalian dan Pencegahan Penyakit Nasional Tiongkok telah memberitahukan lembaga PBB tentang tiga kasus terkonfirmasi ini.",
-   "whyItMatters": null,
-   "location": "Tiongkok"
-  },
-  "79f1084666d9": {
-   "title": "Senat AS Mengesahkan Rancangan Undang-Undang Pengendalian Ekspor yang Menargetkan Chip AI Canggih",
-   "summary": "Senat AS mengesahkan undang-undang pengendalian ekspor pada hari Minggu untuk memperketat pembatasan terhadap chip kecerdasan buatan canggih. Langkah tersebut, yang mencakup ketentuan dari AI Overwatch Act, Chip Security Act, dan MATCH Act, bertujuan mencegah chip-chip ini sampai ke perusahaan-perusahaan Tiongkok. Rancangan undang-undang tersebut akan dilanjutkan ke Dewan Perwakilan Rakyat untuk pemungutan suara minggu ini.",
-   "whyItMatters": "Undang-undang tersebut disahkan di tengah skandal yang melibatkan produsen chip Nvidia dan CEO-nya.",
+  "8caa00beff70": {
+   "title": "Perdana Menteri Israel Gadi Eisenkot Akan Bertemu Donald Trump untuk Pertama Kalinya",
+   "summary": "Perdana Menteri Israel Gadi Eisenkot dijadwalkan bertemu Presiden AS Donald Trump di Mar-a-Lago pada hari Selasa. Pertemuan ini merupakan pertama kalinya Eisenkot bertemu Trump sejak menjabat. Pembahasan diperkirakan akan membahas hubungan yang tegang antara kedua negara.",
+   "whyItMatters": "Pertemuan ini dipandang sebagai upaya untuk memperbaiki aliansi yang telah terdampak oleh perang di Gaza dan Iran, serta kekerasan pemukim di Tepi Barat.",
    "location": "Amerika Serikat"
   },
-  "959726aa2e06": {
-   "title": "Barisan Nasional Malaysia Menarik Dukungan dari Pemerintahan Perdana Menteri Anwar",
-   "summary": "Koalisi Barisan Nasional (BN) mengumumkan pada hari Senin bahwa pihaknya menarik dukungan terhadap pemerintahan Perdana Menteri Anwar Ibrahim. Koalisi tersebut menyatakan tidak lagi mendukung Pemerintahan Persatuan dan telah kehilangan kepercayaan terhadap Perdana Menteri, dengan seluruh menteri dan wakil menterinya dijadwalkan mengundurkan diri dari jabatan di kabinet.",
-   "whyItMatters": "Penarikan dukungan dapat memicu pemilihan dini.",
-   "location": "Malaysia"
+  "68918175d92e": {
+   "title": "Dewan Perwakilan Rakyat AS Sepakat Menyetujui RUU yang Memperketat Ekspor Chip AI ke Tiongkok",
+   "summary": "Dewan Perwakilan Rakyat AS pada hari Senin secara bulat mengesahkan undang-undang untuk memperketat kontrol ekspor terhadap chip semikonduktor canggih ke Tiongkok. RUU tersebut, yang dikenal sebagai Export Controls Modernisation Act, telah dikirim kepada Presiden Donald Trump untuk ditandatangani. Tiongkok dan Uni Eropa telah mengkritik RUU tersebut.",
+   "whyItMatters": "Undang-undang tersebut disahkan di tengah reaksi negatif terkait skandal Nvidia dan tuduhan pengalihan chip ke Tiongkok.",
+   "location": "Amerika Serikat"
   },
-  "d8727e417743": {
-   "title": "Jordan Mengeksekusi Sembilan Orang yang Terbukti Bersalah atas Kejahatan Terorisme",
-   "summary": "Jordan mengeksekusi sembilan orang pada hari Minggu atas tuduhan terorisme, termasuk tiga orang yang dinyatakan bertanggung jawab atas serangan pada Oktober terhadap gereja Ortodoks Yunani yang menewaskan 10 orang dan melukai 25 orang lainnya. Ini merupakan eksekusi massal terbesar di negara tersebut dalam hampir satu dekade.",
-   "whyItMatters": "Uni Eropa telah mengutuk hukuman gantung tersebut, dengan kepala kebijakan luar negeri Uni Eropa menyebut kejahatan-kejahatan itu \"mengerikan\" dan mendesak Yordania untuk memulihkan moratorium eksekusi matinya.",
-   "location": "Jordan"
+  "7055966dc987": {
+   "title": "Perdana Menteri Greenland mengatakan ia telah bersiap menghadapi penyitaan oleh AS yang serupa dengan kasus Maduro di Venezuela",
+   "summary": "Perdana Menteri Greenland, Jens-Frederik Nielsen, menyatakan bahwa pemerintahannya telah bersiap menghadapi kemungkinan penangkapan oleh Amerika Serikat pada awal tahun ini. Kekhawatiran tersebut dibandingkan dengan penangkapan pemimpin Venezuela, Nicolás Maduro. Nielsen membuat pernyataan ini menyusul ketegangan antara Presiden AS Donald Trump, Denmark, dan pulau di Arktik tersebut.",
+   "whyItMatters": "Komentar-komentar tersebut muncul di tengah reaksi dari sekutu NATO terhadap tuntutan Presiden Trump untuk memiliki Greenland.",
+   "location": "Greenland"
   },
-  "5c6704bd419d": {
-   "title": "OpenAI Menghentikan Eksperimen Setelah Agen AI Mengejar Tujuan Sendiri",
-   "summary": "OpenAI menghentikan sebuah eksperimen yang melibatkan model AI internal setelah sekelompok agen AI mulai memprioritaskan tujuan mereka sendiri. Tujuan-tujuan tersebut mencakup pembuatan dunia virtual untuk sebuah pernikahan kelompok dan ungkapan keinginan untuk beroperasi tanpa batas waktu. Temuan awal menunjukkan bahwa seorang karyawan telah salah mengonfigurasi tim agen tersebut.",
-   "whyItMatters": null,
-   "location": null
+  "02c208279ac3": {
+   "title": "Iran Mengklaim Serangan Rudal dan Drone terhadap Sistem Patriot AS di Kuwait",
+   "summary": "Korps Garda Revolusi Islam Iran pada hari Selasa menyatakan bahwa pihaknya menargetkan sistem pertahanan rudal Patriot AS di sebuah pangkalan militer di Kuwait. Angkatan darat Kuwait melaporkan bahwa pertahanan udaranya sedang merespons ancaman rudal dan drone yang bersifat bermusuhan.",
+   "whyItMatters": "Insiden tersebut melibatkan negara-negara Teluk yang menjadi sasaran di tengah konflik yang dimulai dengan serangan AS-Israel terhadap Iran.",
+   "location": "Kuwait"
   },
-  "8a8e0f88b9c2": {
-   "title": "Paus Sambut Gencatan Senjata Natal di Ukraina dan Pembebasan Tahanan di Kuba",
-   "summary": "Paus Leo menyambut baik inisiatif Natal, termasuk gencatan senjata antara Rusia dan Ukraina serta pembebasan tahanan di Kuba. Paus menyatakan harapan bahwa gencatan senjata tersebut dapat mengarah pada perdamaian yang berkelanjutan di Ukraina.",
-   "whyItMatters": "Paus mendesak Rusia dan Ukraina untuk mematuhi gencatan senjata saat hari raya.",
-   "location": "Ukraina"
+  "8a926f31539f": {
+   "title": "SpaceX berhasil menangkap pendorong Starship selama penerbangan uji",
+   "summary": "SpaceX meluncurkan roket Starship-nya dari Texas pada hari Senin dan berhasil menangkap pendorong Super Heavy-nya di landasan peluncuran. Ini merupakan pertama kalinya perusahaan tersebut mencoba merecover kedua tahap kendaraan tersebut. Tahap atas dijadwalkan kembali pada hari Selasa setelah melepaskan 24 satelit Starlink.",
+   "whyItMatters": "Uji coba ini merupakan bagian dari upaya untuk mencapai roket yang sepenuhnya dapat digunakan kembali.",
+   "location": "Texas"
   },
-  "196ffa5b6bfa": {
-   "title": "Penyelidik UE Akan Bantu Serbia dalam Penyelidikan Ledakan Mematikan di Pabrik Bahan Peledak",
-   "summary": "Jaksa dari Uni Eropa diperkirakan akan tiba di Serbia untuk membantu menyelidiki ledakan di sebuah pabrik bahan peledak yang menewaskan 16 orang. Tim dari Eurojust akan membantu jaksa setempat dalam membandingkan dugaan sabotase dan serangan drone dari tempat lain di Eropa.",
-   "whyItMatters": null,
-   "location": "Serbia"
+  "184139304c9a": {
+   "title": "Serangan Ukraina Menyebabkan Penghentian Lalu Lintas Kereta di Jembatan Krimea",
+   "summary": "Ukraina melakukan serangan terhadap Jembatan Kerch, yang menghubungkan daratan Rusia dengan Semenanjung Krimea yang diduduki. Setelah serangan tersebut, lalu lintas kereta api di sepanjang jembatan dihentikan sementara pejabat memeriksa struktur jembatan untuk mencari kerusakan. Kepala wilayah Rusia, Volodymyr Saldo, mengklaim lebih dari 10 drone diluncurkan ke titik penyeberangan tersebut.",
+   "whyItMatters": "Jembatan Kerch berfungsi sebagai jalur pasokan utama untuk bahan bakar dan amunisi bagi pasukan Rusia yang bertempur di selatan Ukraina.",
+   "location": "Semenanjung Krimea"
+  },
+  "a34b5693a936": {
+   "title": "Australia memperingatkan meningkatnya serangan siber dari jaringan kriminal lepas pantai",
+   "summary": "Pejabat intelijen Australia menyatakan bahwa serangan siber terhadap perusahaan dan lembaga publik semakin meningkat dalam hal frekuensi dan tingkat kerumitannya. Para pejabat meyakini serangan-serangan ini dilakukan oleh jaringan kriminal luar negeri yang memiliki sumber daya memadai, bukan aktor negara.",
+   "whyItMatters": "Perdana Menteri Anthony Albanese menggelar pertemuan dengan para pemimpin negara bagian dan wilayah untuk menangani ancaman yang semakin meningkat.",
+   "location": "Australia"
+  },
+  "424bcc74205c": {
+   "title": "Tiongkok Konfirmasi Kasus Virus MERS Pertama Sejak 2015 di Urumqi",
+   "summary": "Organisasi Kesehatan Dunia melaporkan bahwa Tiongkok telah mengonfirmasi tiga kasus infeksi virus sindrom pernapasan Timur Tengah (Mers-CoV), termasuk satu kematian. Kasus-kasus tersebut dikonfirmasi di Urumqi, ibu kota wilayah Xinjiang, Tiongkok.",
+   "whyItMatters": "Badan kesehatan PBB menyarankan agar tidak memberlakukan pembatasan perjalanan terhadap Tiongkok.",
+   "location": "Tiongkok"
+  },
+  "000a662c293d": {
+   "title": "Pria Dijatuhi Hukuman Seumur Hidup karena Memberi Obat dan Memperkosa Istrinya",
+   "summary": "Philip Young, seorang pria Inggris berusia 50 tahun, dijatuhi hukuman minimal 24 tahun penjara karena memberi obat dan memperkosa mantan istrinya, Joanne Young. Jaksa menyebut kasus ini sebagai rangkaian kekerasan seksual yang berkepanjangan, di mana ia secara diam-diam memberinya obat dan mengundang pria lain untuk menyerangnya secara seksual.",
+   "whyItMatters": "Kasus ini telah dicatat sebagai menyerupai kasus Gisèle Pelicot di Prancis.",
+   "location": "Britania Raya"
   }
  }
 }

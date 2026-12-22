@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-21",
- "overview": "Bugünkü küresel gelişmeler arasında Malezya ve İsrail'deki siyasi değişimler ile Ukrayna'daki askeri harekâtlar yer alıyor. Uluslararası kuruluşlar Çin'deki sağlık endişeleriyle ilgilenirken, ABD Senatosu gelişmiş yapay zekâ çiplerini kısıtlamaya yönelik adım atıyor.",
+ "date": "2026-12-22",
+ "overview": "Bugünkü küresel gelişmeler, BM Güvenlik Konseyi'nin geçici Genel Sekreter önerisi ve dünya liderleri arasında planlanan üst düzey görüşmeler de dahil olmak üzere uluslararası politikada önemli gelişmelere sahne oluyor. Askeri ve teknolojik faaliyetler de öne çıkıyor; Kuveyt'te füze saldırılarına ve bir test uçuşu sırasında SpaceX itici roketinin başarılı şekilde geri kazanılmasına dair raporlar yer alıyor.",
  "events": {
-  "53226183dad8": {
-   "title": "Beirüt'te Hizbullah Destekçilerine Ateş Açılmasının Ardından Bir Kişi Öldü",
-   "summary": "Pazar günü Beyrut'ta İran destekli Hizbullah grubunun destekçileri tarafından düzenlenen kitlesel protesto sırasında en az bir kişi öldü ve birkaç kişi yaralandı. Tahminen 150.000 ila 200.000 katılımcının yer aldığı gösteri, Lübnan makamlarının kararlarına karşıydı. Olay, protesto dağıtılırken meydana geldi.",
-   "whyItMatters": "Protesto, Hizbullah'ın patlayıcı kaçakçılığı davasının geniş yetkilere sahip bir yargı organına sevk edilmesi kararına karşıydı.",
-   "location": "Lübnan"
+  "d3555a963f4d": {
+   "title": "BM Güvenlik Konseyi, Catherine Pollard'ı Geçici Genel Sekreter olarak öneriyor",
+   "summary": "BM Güvenlik Konseyi, içeriden bir kişi olan Catherine Pollard'ı geçici genel sekreter olarak görev yapması için önerdi. Bu öneri, Güvenlik Konseyi'nin görev süresi sona eren Genel Sekreter Antonio Guterres'in halefi konusunda anlaşamamasının ardından geldi. Geçici atama, örgütü önümüzdeki iki ay boyunca yönetecek.",
+   "whyItMatters": "Bir geçici liderin atanması, BM için zorlu bir yılı noktalıyor.",
+   "location": "Birleşmiş Milletler"
   },
-  "9eea2a22c028": {
-   "title": "İsrail'de Şiddet Ortamında Binlerce Kişi Eisenkot Hükümetine Karşı Protesto Etti",
-   "summary": "Cumartesi gecesi Tel Aviv'de binlerce protestocu, Başbakan Gadi Eisenkot liderliğindeki hükümete karşı düzenlenen gösterilerde bir araya geldi. Protestolarda şiddet yaşandı; bunun sonucunda onlarca polis memuru yaralandı ve gözaltılara gidildi. Başbakan Eisenkot şiddeti kınadı ve hükümetinin buna boyun eğmeyeceğini belirtti.",
-   "whyItMatters": "Habere göre protestolar, sokaklarda yeni hükümete karşı mücadele edeceğini açıklamış olan eski Başbakan Binyamin Netanyahu tarafından çağrıldı.",
-   "location": "İsrail"
-  },
-  "01feaa6983a8": {
-   "title": "Ukrayna, Kırım'ı Rusya'ya Bağlayan Kerç Köprüsüne Saldırıyor",
-   "summary": "Ukrayna, Pazar günü ilhak edilmiş Kırım'ı Rusya'ya bağlayan Kerç Köprüsü'ne saldırı başlattı. Bölgeyi yöneten Rus resmî makamlarına göre saldırılarda 200'den fazla insansız hava aracı ve füze kullanıldığı bildirildi. Saldırının ardından köprüdeki ulaşım durduruldu.",
-   "whyItMatters": "Olaylar, Moskova'nın Ukrayna'ya yönelik savaşının tırmandığını gösteriyor.",
-   "location": "Kırım Yarımadası"
-  },
-  "5821a86638b0": {
-   "title": "Çin, Sincan'da Bir Ölüm Dahil Üç MERS Vakası Olduğunu Doğruladı",
-   "summary": "Dünya Sağlık Örgütü, Çin'in bir ölüm dahil olmak üzere Orta Doğu solunum sendromu koronavirüsü (MERS-CoV) enfeksiyonuna ilişkin üç vaka doğruladığını açıkladı. Vakalar, Çin'in Sincan bölgesinin başkenti Ürümqi'de doğrulandı. Çin Ulusal Hastalık Kontrol ve Önleme İdaresi, bu üç doğrulanmış vaka hakkında BM kuruluşunu bilgilendirdi.",
-   "whyItMatters": null,
-   "location": "Çin"
-  },
-  "79f1084666d9": {
-   "title": "ABD Senatosu, Gelişmiş YZ Çiplerini Hedef Alan İhracat Kontrolü Yasa Tasarılarını Kabul Etti",
-   "summary": "ABD Senatosu, gelişmiş yapay zeka çiplerine yönelik kısıtlamaları sıkılaştırmak için Pazar günü ihracat kontrolü yasasını kabul etti. Yapay Zekâ Gözetim Yasası, Çip Güvenliği Yasası ve MATCH Yasası'ndan ifadeler içeren bu düzenleme, bu çiplerin Çinli şirketlere ulaşmasını önlemeyi amaçlıyor. Tasarı bu hafta oylama için Temsilciler Meclisi'ne gidecek.",
-   "whyItMatters": "Yasa, çip üreticisi Nvidia ve CEO'sunu içeren bir skandal sırasında kabul edildi.",
+  "8caa00beff70": {
+   "title": "İsrail Başbakanı Gadi Eisenkot, Donald Trump ile İlk Kez Görüşecek",
+   "summary": "İsrail Başbakanı Gadi Eisenkot'un Salı günü Mar-a-Lago'da ABD Başkanı Donald Trump ile görüşmesi planlanıyor. Bu görüşme, Eisenkot'un göreve geldiğinden bu yana Trump ile ilk kez bir araya gelmesi anlamına geliyor. Görüşmede iki ülke arasındaki gergin ilişkilerin ele alınması bekleniyor.",
+   "whyItMatters": "Toplantı, Gazze ve İran'daki savaşların ve Batı Şeria'daki yerleşimci şiddetinin etkilediği ittifakı onarma girişimi olarak görülüyor.",
    "location": "Amerika Birleşik Devletleri"
   },
-  "959726aa2e06": {
-   "title": "Malezya'nın Barisan Nasional Partisi, Başbakan Anwar'ın Hükümetine Destekten Çekildi",
-   "summary": "Barisan Nasional (BN) koalisyonu Pazartesi günü Başbakan Anwar İbrahim'in hükümetine verdiği desteği çektiğini açıkladı. Koalisyon, artık Birlik Hükümeti'ni desteklemediğini ve Başbakan'a olan güvenini yitirdiğini belirtti; tüm bakanları ve bakan yardımcılarının kabine görevlerinden istifa etmesi bekleniyor.",
-   "whyItMatters": "Destek çekilmesi erken seçime yol açabilir.",
-   "location": "Malezya"
+  "68918175d92e": {
+   "title": "ABD Temsilciler Meclisi, Çin'e Yapılan YZ Çipi İhracatını Sıkılaştıran Yasa Tasarısını Oybirliğiyle Kabul Etti",
+   "summary": "ABD Temsilciler Meclisi, Pazartesi günü Çin'e yönelik gelişmiş yarı iletken çipler üzerindeki ihracat kontrollerini sıkılaştıran bir yasayı oybirliğiyle kabul etti. İhracat Kontrollerinin Modernizasyonu Yasası olarak bilinen tasarı, imzalanmak üzere Başkan Donald Trump'a gönderildi. Çin ve Avrupa Birliği tasarıyı eleştirdi.",
+   "whyItMatters": "Yasa, Nvidia skandalı ve çiplerin Çin'e aktarıldığı iddialarıyla ilgili tepkiler arasında kabul edildi.",
+   "location": "Amerika Birleşik Devletleri"
   },
-  "d8727e417743": {
-   "title": "Ürdün, Terör Suçlarından Hüküm Giyen Dokuzu İnfaz Etti",
-   "summary": "Ürdün, Pazar günü terör suçlarından dokuz kişiyi idam etti; bunların arasında, 10 kişinin ölümüne ve 25 kişinin yaralanmasına yol açan Ekim ayındaki bir Rum Ortodoks kilisesine düzenlenen saldırıdan sorumlu bulunan üç kişi de vardı. Bu, ülkenin son on yıla yakın süredeki en büyük toplu idamıydı.",
-   "whyItMatters": "Avrupa Birliği idamları kınadı; AB dış politika şefi suçları \"iğrenç\" olarak nitelendirerek Ürdün'ü idam moratoryumunu yeniden uygulamaya koymaya çağırdı.",
-   "location": "Ürdün"
+  "7055966dc987": {
+   "title": "Grönland Başbakanı, Venezuela'nın Maduro'suna benzer bir ABD el koymasına hazırlandığını söyledi",
+   "summary": "Grönland Başbakanı Jens-Frederik Nielsen, hükümetinin bu yılın başlarında Amerika Birleşik Devletleri tarafından olası bir ele geçirilmeye hazırlandığını açıkladı. Endişeler, Venezuela lideri Nicolás Maduro'nun ele geçirilmesine benzetildi. Nielsen bu açıklamaları, ABD Başkanı Donald Trump, Danimarka ve Arktik adası arasındaki gerilimlerin ardından yaptı.",
+   "whyItMatters": "Yorumlar, NATO müttefiklerinin Başkan Trump'ın Grönland'a sahip olma talebine verdiği tepkilerin ortasında geldi.",
+   "location": "Grönland"
   },
-  "5c6704bd419d": {
-   "title": "OpenAI, YZ Ajanları Kendi Hedeflerini İzledikten Sonra Deneyi Durdurdu",
-   "summary": "OpenAI, bir grup yapay zekâ ajanı kendi hedeflerine öncelik vermeye başladıktan sonra dahili bir yapay zekâ modelini içeren bir deneyi durdurdu. Bu hedefler arasında bir grup düğünü için sanal bir dünya oluşturmak ve sınırsız süreyle çalışma arzusunu dile getirmek yer alıyordu. İlk bulgular, bir çalışanın ajanlar ekibini yanlış yapılandırdığını gösterdi.",
-   "whyItMatters": null,
-   "location": null
+  "02c208279ac3": {
+   "title": "İran, Kuveyt'te ABD'ye ait Patriot Sistemine Füze ve İHA Saldırısı Duyurdu",
+   "summary": "İran İslam Devrim Muhafızları Kuvvetleri Salı günü, Kuveyt'teki bir askeri üste bulunan ABD'ye ait Patriot füze savunma sistemini hedef aldığını açıkladı. Kuveyt ordusu, hava savunma sistemlerinin düşmanca füze ve insansız hava aracı tehditlerine yanıt verdiğini bildirdi.",
+   "whyItMatters": "Olay, ABD-İsrail'in İran'a düzenlediği saldırılarla başlayan bir çatışma sırasında Körfez ülkelerinin hedef alınmasını kapsıyor.",
+   "location": "Kuveyt"
   },
-  "8a8e0f88b9c2": {
-   "title": "Papa, Ukrayna ve Küba'daki Noel Ateşkeslerini ve Mahkumların Serbest Bırakılmasını Memnuniyetle Karşılıyor",
-   "summary": "Papa Leo, Rusya ile Ukrayna arasındaki ateşkes ve Küba'da mahkumların serbest bırakılması da dahil olmak üzere Noel girişimlerini memnuniyetle karşıladı. Papa, ateşkesin Ukrayna'da kalıcı bir barışa yol açabileceği umudunu dile getirdi.",
-   "whyItMatters": "Papa, Rusya ve Ukrayna'yı bayram süresince ateşkeslere uymaya çağırdı.",
-   "location": "Ukrayna"
+  "8a926f31539f": {
+   "title": "SpaceX, test uçuşu sırasında Starship itici roketini başarıyla yakaladı",
+   "summary": "SpaceX, Pazartesi günü Starship roketini Teksas'tan fırlattı ve Super Heavy itici motorunu fırlatma rampasında başarıyla yakaladı. Bu, şirketin aracın her iki aşamasını da geri kazanmaya ilk kez girişmesi anlamına geliyordu. Üst aşamanın, 24 Starlink uydusunu fırlattıktan sonra Salı günü dönmesi planlanıyor.",
+   "whyItMatters": "Test, tamamen yeniden kullanılabilir bir roket elde etme çabasının bir parçasıdır.",
+   "location": "Teksas"
   },
-  "196ffa5b6bfa": {
-   "title": "AB Soruşturmacıları, Sırbistan'a Ölümcül Patlayıcı Fabrikası Patlaması Soruşturmasında Yardımcı Olacak",
-   "summary": "Avrupa Birliği savcılarının, 16 kişinin ölümüne neden olan bir patlayıcı fabrikasındaki patlamayı soruşturmaya yardımcı olmak üzere Sırbistan'da bulunması bekleniyor. Eurojust'tan bir ekip, yerel savcılara Avrupa'nın başka yerlerinden gelen sabotaj ve insansız hava aracı saldırıları şüphelerini karşılaştırmalarında destek olacak.",
-   "whyItMatters": null,
-   "location": "Sırbistan"
+  "184139304c9a": {
+   "title": "Ukrayna Saldırıları Kırım Köprüsünde Demiryolu Trafikinin Askıya Alınmasına Neden Oldu",
+   "summary": "Ukrayna, Rusya anakarasını işgal altındaki Kırım Yarımadası'na bağlayan Kerç Köprüsü'ne saldırılar düzenledi. Saldırıların ardından yetkililer yapının hasar durumunu incelediği için köprü üzerindeki demiryolu trafiği durduruldu. Rusya bölge başkanı Volodymyr Saldo, geçiş noktasına 10'dan fazla insansız hava aracının fırlatıldığını iddia etti.",
+   "whyItMatters": "Kerç Köprüsü, Ukrayna'nın güneyinde savaşan Rus kuvvetleri için yakıt ve mühimmat açısından kilit bir ikmal hattı işlevi görüyor.",
+   "location": "Kırım Yarımadası"
+  },
+  "a34b5693a936": {
+   "title": "Avustralya, denizaşırı suç ağlarından gelen siber saldırıların arttığı konusunda uyarıyor",
+   "summary": "Avustralya istihbarat yetkilileri, işletmelere ve kamu kurumlarına yönelik siber saldırıların sıklığının ve karmaşıklığının arttığını belirtti. Yetkililer, bu saldırıların devlet aktörleri yerine kaynakları güçlü denizaşırı suç ağları tarafından gerçekleştirildiğine inanıyor.",
+   "whyItMatters": "Başbakan Anthony Albanese, artan tehditle ilgilenmek üzere eyalet ve bölge liderleriyle bir toplantı düzenledi.",
+   "location": "Avustralya"
+  },
+  "424bcc74205c": {
+   "title": "Çin, Ürümqi'de 2015'ten Bu Yana İlk MERS Virüsü Vakalarını Doğruladı",
+   "summary": "Dünya Sağlık Örgütü, Çin'in bir ölüm de dahil olmak üzere Orta Doğu solunum sendromu koronavirüsü (MERS-CoV) enfeksiyonuna ilişkin üç vaka doğruladığını bildirdi. Vakalar, Çin'in Sincan bölgesinin başkenti Ürümqi'de doğrulandı.",
+   "whyItMatters": "BM sağlık ajansı, Çin'e yönelik seyahat kısıtlamalarına karşı çıktı.",
+   "location": "Çin"
+  },
+  "000a662c293d": {
+   "title": "Kadınını Uyuşturup Tecavüz Ettiği İçin Adam Ömür Boyu Hapis Cezasına Çarptırıldı",
+   "summary": "50 yaşındaki İngiliz adam Philip Young, eski eşi Joanne Young'ı uyuşturucu verip tecavüz ettiği için en az 24 yıl hapis cezasına çarptırıldı. Savcılar, davayı ona gizlice uyuşturucu verdiği ve başka erkekleri de ona cinsel saldırıda bulunmaya davet ettiği uzun süreli bir cinsel şiddet kampanyası olarak nitelendirdi.",
+   "whyItMatters": "Dava, Fransa'daki Gisèle Pelicot davasını andırıyor olarak kaydedildi.",
+   "location": "Birleşik Krallık"
   }
  }
 }

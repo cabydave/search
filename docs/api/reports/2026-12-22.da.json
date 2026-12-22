@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-22",
+ "overview": "Dagens globale begivenheder indeholder betydelige udviklinger i den internationale politik, herunder en anbefaling fra FN's Sikkerhedsråd om en midlertidig generalsekretær og planlagte møder på højt niveau mellem verdensledere. Militære og teknologiske aktiviteter er også fremtrædende, med rapporter om missilangreb i Kuwait og en vellykket genindvinding af en SpaceX-bryder under et testflyvning.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "FN's Sikkerhedsråd anbefaler Catherine Pollard som midlertidig generalsekretær",
+   "summary": "FN's Sikkerhedsråd anbefalede Catherine Pollard, en insider, til at fungere som midlertidig generalsekretær. Denne anbefaling kommer efter, at Sikkerhedsrådet ikke har kunnet blive enige om en efterfølger til den afgående generalsekretær Antonio Guterres. Den midlertidige udpegning skal have ansvar for organisationen i de næste to måneder.",
+   "whyItMatters": "Udnævnelsen af en midlertidig leder afslutter et udfordrende år for FN.",
+   "location": "Førende Nationer"
+  },
+  "8caa00beff70": {
+   "title": "Israels statsminister Gadi Eisenkot skal mødes med Donald Trump for første gang",
+   "summary": "Den israelske premierminister Gadi Eisenkot skal ifølge planen mødes med USA's præsident Donald Trump på Mar-a-Lago tirsdag. Mødet er første gang, Eisenkot har mødt Trump siden han trådte til som premierminister. Det forventes, at drøftelsen vil tage sigte på de spændte forbindelser mellem de to lande.",
+   "whyItMatters": "Mødet betragtes som et forsøg på at reparere alliancen, som er blevet påvirket af krigerne i Gaza og Iran samt bosættervolden på Vestbredden.",
+   "location": "Forenede Stater"
+  },
+  "68918175d92e": {
+   "title": "Det amerikanske Repræsentanternes Hus vedtager enstemmigt lovforslag om at stramme eksporten af AI-chipper til Kina",
+   "summary": "Repræsentanternes Hus i USA vedtog enstemmigt lovgivning på mandag om at stramme eksportkontrollerne for avancerede halvlederchips til Kina. Lovforslaget, kendt som Export Controls Modernisation Act, blev sendt til præsident Donald Trump til underskrift. Kina og Den Europæiske Union har kritiseret lovforslaget.",
+   "whyItMatters": "Loven blev vedtaget midt i modreaktioner i forbindelse med Nvidia-skandalen og anklager om omdirigering af chips til Kina.",
+   "location": "Forenede Stater"
+  },
+  "7055966dc987": {
+   "title": "Grønlands premierminister siger, at han forberedte sig på en amerikansk beslaglæggelse lignende Venezuelas Maduro",
+   "summary": "Grønlands premierminister Jens-Frederik Nielsen udtalte, at hans regering tidligere i år havde forberedt sig på en mulig besættelse af Grønland af USA. Frygtene blev sammenlignet med besættelsen af Venezuelas leder Nicolás Maduro. Nielsen kom med disse kommentarer efter spændinger mellem USA's præsident Donald Trump, Danmark og den arktiske ø.",
+   "whyItMatters": "Kommentarerne kommer midt i reaktioner fra NATO-allierede på præsident Trumps krav om at eje Grønland.",
+   "location": "Grønland"
+  },
+  "02c208279ac3": {
+   "title": "Iran påstår missil- og droneangreb på et amerikansk Patriot-system i Kuwait",
+   "summary": "Irans Islamiske Revolutionære Garde meddelte tirsdag, at den havde målrettet et amerikansk Patriot-missilforsvarssystem på en militærbase i Kuwait. Kuwaits hær rapporterede, at luftforsvaret reagerede på fjendtlige trusler fra missiler og droner.",
+   "whyItMatters": "Hændelsen indebærer, at Golfstater bliver målt med angreb midt i en konflikt, der begyndte med amerikansk-israelske angreb på Iran.",
+   "location": "Kuwait"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX fanger Starships boosterrakette med succes under testflyvning",
+   "summary": "SpaceX lancerede sin Starship-raket fra Texas på mandag og fangede med succes sin Super Heavy-booster på lanceringsplatformen. Dette var første gang, virksomheden forsøgte at genindvinde begge trin af fartøjet. Det øverste trin er planlagt til at vende tilbage på tirsdag efter at have frigivet 24 Starlink-satellitter.",
+   "whyItMatters": "Testen er en del af et forsøg på at opnå en fuldt genanvendelig rakete.",
+   "location": "Texas"
+  },
+  "184139304c9a": {
+   "title": "Ukrainske angreb får jernbanetrafikken på Krimbroen suspenderet",
+   "summary": "Ukraine udførte angreb på Kerch-brugen, som forbinder det russiske fastland med den okkuperede Krim-halvø. Efter angrebene blev jernbanetrafikken suspenderet over broen, mens myndigheder inspicerede konstruktionen for skader. Den russiske regionale leder Volodymyr Saldo hævdede, at der blev afskudt mere end 10 droner mod overgangen.",
+   "whyItMatters": "Kerchbroen fungerer som en nøgleforsyningsrute for brændstof og ammunition til russiske styrker, der kæmper i det sydlige Ukraine.",
+   "location": "Krimhalvøen"
+  },
+  "a34b5693a936": {
+   "title": "Australien advarer om stigende cyberangreb fra kriminelle netværk uden for landets grænser",
+   "summary": "Australske efterretningsmyndighedspersoner udtalte, at cyberangreb mod virksomheder og offentlige institutioner bliver hyppigere og mere sofistikerede. Myndighedspersonerne mener, at disse angreb udføres af velressourcerede offshore-kriminelle netværk fremfor statlige aktører.",
+   "whyItMatters": "Premierminister Anthony Albanese indkaldte til et møde med ledere fra stater og territorier for at håndtere den voksende trussel.",
+   "location": "Australien"
+  },
+  "424bcc74205c": {
+   "title": "Kina bekræfter første MERS-viruscases siden 2015 i Urumqi",
+   "summary": "Verdenssundhedsorganisationen rapporterede, at Kina bekræftede tre tilfælde af infektion med Middeløsten-respiratorisk syndrom-koronavirus (Mers-CoV), herunder ét dødsfald. Tilfældene blev bekræftet i Urumqi, hovedstaden i Kinas Xinjiang-region.",
+   "whyItMatters": "FN's sundhedsagentur frarådede rejses restriktioner mod Kina.",
+   "location": "Kina"
+  },
+  "000a662c293d": {
+   "title": "Mand idømt livstid for at have drogget og voldtægt sin kone",
+   "summary": "Philip Young, en 50-årig britisk mand, blev idømt mindst 24 års fængsel for at have narkotiseret og voldtægt sin ekskone, Joanne Young. Anklagemyndigheden beskrev sagen som en langvarig kampagne af seksuel vold, hvor han hemmeligt narkotiserede hende og inviterede andre mænd til at udøve seksuel vold mod hende.",
+   "whyItMatters": "Sagen er blevet bemærket som at gengive sagen om Gisèle Pelicot i Frankrig.",
+   "location": "Storbritannien"
+  }
+ }
+}

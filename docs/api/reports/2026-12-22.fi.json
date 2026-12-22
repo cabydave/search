@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fi",
+ "date": "2026-12-22",
+ "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät merkittäviä kehityskulkuja kansainvälisessä politiikassa, mukaan lukien YK:n turvallisuusneuvoston suositus väliaikaisesta pääsihteeristä sekä suunnitellut korkean tason tapaamiset maailman johtajien välillä. Myös sotilaalliset ja teknologiset toimet ovat merkittävällä sijalla, kun on raportoitu ohjusten iskuista Kuwaitissa ja SpaceXin nosturin onnistuneesta palauttamisesta koe-lennolla.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "YK:n turvallisuusneuvosto suosittelee Catherine Pollardia väliaikaiseksi pääsihteeriksi",
+   "summary": "YK:n turvallisuusneuvosto suositti sisäpiiriläistä Catherine Pollardia väliaikaiseksi pääsihteeriksi. Tämä suositus tulee sen jälkeen, kun turvallisuusneuvosto ei onnistunut pääsemään yhteisymmärrykseen lähtevän pääsihteerin Antonio Guterresin seuraajasta. Väliaikainen nimitys on tarkoitus johtaa järjestöä seuraavat kaksi kuukautta.",
+   "whyItMatters": "Hoitajan johtajan nimitys päättelee YK:n haastavan vuoden.",
+   "location": "Yhdistyneet kansakunnat"
+  },
+  "8caa00beff70": {
+   "title": "Israelin pääministeri Gadi Eisenkot tapaa Donald Trumpin ensimmäistä kertaa",
+   "summary": "Israelin pääministeri Gadi Eisenkot on määrä tapailla Yhdysvaltain presidenttiä Donald Trumpia Mar-a-Lagossa tiistaina. Tapaaminen on ensimmäinen kerta, kun Eisenkot on tapaillut Trumpia virkaansa astumisestaan lähtien. Odotetaan, että keskustelussa käsitellään kahden maan jännittyneitä suhteita.",
+   "whyItMatters": "Kokousta pidetään yrityksenä korjata liitto, johon ovat vaikuttaneet Gazan ja Iranin sodat sekä siirtokuntien väkivalta Länsirannalla.",
+   "location": "Yhdysvallat"
+  },
+  "68918175d92e": {
+   "title": "Yhdysvaltain edustajainhuone hyväksyy yksimielisesti lakiesityksen, jolla kiristetään tekoälypiirien vientiä Kiinaan",
+   "summary": "Yhdysvaltain edustajainhuone hyväksyi maanantaina yksimielisesti lainsäädännön, jolla kiristetään edistyneiden puolijohdepiirien vientivalvontaa Kiinaan. Lakiesitys, jota kutsutaan Export Controls Modernisation Act -lakiksi, lähetettiin presidentti Donald Trumpille allekirjoittamista varten. Kiina ja Euroopan unioni ovat arvostelleet lakiesitystä.",
+   "whyItMatters": "Lainsäädäntö hyväksyttiin Nvidia-skandaaliin ja väitteisiin piirien ohjaamisesta Kiinaan liittyvän vastareaktion keskellä.",
+   "location": "Yhdysvallat"
+  },
+  "7055966dc987": {
+   "title": "Grönlannin pääministeri sanoo valmistautuneensa Yhdysvaltojen haltuunottoon, joka olisi samankaltainen kuin Venezuelan Maduron tapaus",
+   "summary": "Grönlannin pääministeri Jens-Frederik Nielsen ilmoitti, että hänen hallituksensa oli valmistautunut Yhdysvaltojen mahdolliseen vangitsemiseen tänä vuonna aiemmin. Pelkoja verrattiin Venezuelan johtajan Nicolás Maduron vangitsemiseen. Nielsen esitti nämä kommentit Yhdysvaltain presidentin Donald Trumpin, Tanskan ja arktisen saaren välisen jännityksen jälkeen.",
+   "whyItMatters": "Kommentit tulevat NATO-liittolaisten reaktioiden keskellä presidentti Trumpin vaatimukseen omistaa Grönlanti.",
+   "location": "Grönlanti"
+  },
+  "02c208279ac3": {
+   "title": "Iran väittää ohjus- ja droonihyökkäyksen Yhdysvaltojen Patriot-järjestelmään Kuweitissa",
+   "summary": "Iranin islamillisen vallankumouksen vartijajoukot ilmoitti tiistaina, että se iski Yhdysvaltojen Patriot-ohjustorjuntajärjestelmään Kuwaitissa sijaitsevalla sotilasaseman alueella. Kuwaitin armeija ilmoitti, että sen ilmatorjunta vastasi vihamielisiin ohjuksia ja drooneja koskeviin uhkiin.",
+   "whyItMatters": "Tapauksessa Persianlahden valtiot ovat kohteena konfliktin keskellä, joka alkoi Yhdysvaltojen ja Israelin iskuista Irania vastaan.",
+   "location": "Kuwait"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX saa Starshipin nosturilaukaisimen kiinni onnistuneesti testilennolla",
+   "summary": "SpaceX lähetti Starship-raketinsa Texasista maanantaina ja saavutti onnistuneesti Super Heavy -nosturinsa kiinni laukaisualustalla. Tämä oli ensimmäinen kerta, kun yhtiö yritti palauttaa aluksen molemmat vaiheet. Ylävaihe on tarkoitus palata tiistaina 24 Starlink-satelliitin vapauttamisen jälkeen.",
+   "whyItMatters": "Testi on osa pyrkimystä saavuttaa täysin uudelleenkäytettävä raketti.",
+   "location": "Texas"
+  },
+  "184139304c9a": {
+   "title": "Ukrainan iskut johtavat rautatieliikenteen keskeyttämiseen Krimin sillalla",
+   "summary": "Ukraina toteutti iskuja Kerchin sillalle, joka yhdistää Venäjän mantereen miehitettyyn Krimin niemimaahan. Iskujen jälkeen rautatieliikenne keskeytettiin sillan yli, kun viranomaiset tarkastivat rakennetta vaurioiden varalta. Venäjän aluejohtaja Volodymyr Saldo väitti, että yli 10 droonia laskettiin yli sillan.",
+   "whyItMatters": "Kertšin silta toimii keskeisenä polttoaineen ja ammusten toimitusreittinä Ukrainan eteläosassa taisteleville venäläisjoukoille.",
+   "location": "Krimin niemimaa"
+  },
+  "a34b5693a936": {
+   "title": "Australia varoittaa ulkomaisista rikollisverkoista peräisin olevien kyberhyökkäysten lisääntymisestä",
+   "summary": "Australian tiedusteluviranomaiset totesivat, että kyberhyökkäykset yrityksiin ja julkisiin laitoksiin ovat yhä useammin toistuvia ja monimutkaisempia. Viranomaiset uskovat, että nämä hyökkäykset toteuttavat resursseiltaan vahvat offshore-rikollisverkostot eivät valtion toimijat.",
+   "whyItMatters": "Pääministeri Anthony Albanese kutsui koolle kokouksen osavaltioiden ja alueiden johtajien kanssa kasvavan uhan käsittelemiseksi.",
+   "location": "Australia"
+  },
+  "424bcc74205c": {
+   "title": "Kiina vahvistaa ensimmäiset MERS-viruksen tapaukset vuoden 2015 jälkeen Urumqissa",
+   "summary": "Maailman terveysjärjestö ilmoitti, että Kiina vahvisti kolme Lähi-idän hengitystieoireyhtymän koronaviruksen (Mers-CoV) tartuntatapausta, mukaan lukien yksi kuolemantapaus. Tapaukset vahvistettiin Urumqissa, Kiinan Xinjiangin alueen pääkaupungissa.",
+   "whyItMatters": "YK:n terveysvirasto suositti, että Kiinaan ei asetettaisi matkustusrajoituksia.",
+   "location": "Kiina"
+  },
+  "000a662c293d": {
+   "title": "Mies tuomittiin elinkautiseen vankeuteen vaimonsa huumeiden antamisesta ja raiskauksesta",
+   "summary": "Philip Young, 50-vuotias brittimies, tuomittiin vähintään 24 vuodeksi vankeuteen entisen vaimonsa Joanne Youngin huumeiden vaikutuksen alaiseksi saamisesta ja raiskaamisesta. Syyttäjät kuvasivat tapauksen pitkittyneeksi seksuaalisen väkivallan kampanjaksi, jossa hän sai hänet salaa huumeiden vaikutuksen alaiseksi ja kutsui muita miehiä hyökkäämään häntä seksuaalisesti.",
+   "whyItMatters": "Tapaus on huomattu toistavan Ranskassa tapahtunutta Gisèle Pelicotin tapausta.",
+   "location": "Yhdistynyt kuningaskunta"
+  }
+ }
+}

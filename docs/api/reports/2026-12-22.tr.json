@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "tr",
+ "date": "2026-12-22",
+ "overview": "Bugünkü küresel gelişmeler, BM Güvenlik Konseyi'nin geçici Genel Sekreter önerisi ve dünya liderleri arasında planlanan üst düzey görüşmeler de dahil olmak üzere uluslararası politikada önemli gelişmelere sahne oluyor. Askeri ve teknolojik faaliyetler de öne çıkıyor; Kuveyt'te füze saldırılarına ve bir test uçuşu sırasında SpaceX itici roketinin başarılı şekilde geri kazanılmasına dair raporlar yer alıyor.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "BM Güvenlik Konseyi, Catherine Pollard'ı Geçici Genel Sekreter olarak öneriyor",
+   "summary": "BM Güvenlik Konseyi, içeriden bir kişi olan Catherine Pollard'ı geçici genel sekreter olarak görev yapması için önerdi. Bu öneri, Güvenlik Konseyi'nin görev süresi sona eren Genel Sekreter Antonio Guterres'in halefi konusunda anlaşamamasının ardından geldi. Geçici atama, örgütü önümüzdeki iki ay boyunca yönetecek.",
+   "whyItMatters": "Bir geçici liderin atanması, BM için zorlu bir yılı noktalıyor.",
+   "location": "Birleşmiş Milletler"
+  },
+  "8caa00beff70": {
+   "title": "İsrail Başbakanı Gadi Eisenkot, Donald Trump ile İlk Kez Görüşecek",
+   "summary": "İsrail Başbakanı Gadi Eisenkot'un Salı günü Mar-a-Lago'da ABD Başkanı Donald Trump ile görüşmesi planlanıyor. Bu görüşme, Eisenkot'un göreve geldiğinden bu yana Trump ile ilk kez bir araya gelmesi anlamına geliyor. Görüşmede iki ülke arasındaki gergin ilişkilerin ele alınması bekleniyor.",
+   "whyItMatters": "Toplantı, Gazze ve İran'daki savaşların ve Batı Şeria'daki yerleşimci şiddetinin etkilediği ittifakı onarma girişimi olarak görülüyor.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "68918175d92e": {
+   "title": "ABD Temsilciler Meclisi, Çin'e Yapılan YZ Çipi İhracatını Sıkılaştıran Yasa Tasarısını Oybirliğiyle Kabul Etti",
+   "summary": "ABD Temsilciler Meclisi, Pazartesi günü Çin'e yönelik gelişmiş yarı iletken çipler üzerindeki ihracat kontrollerini sıkılaştıran bir yasayı oybirliğiyle kabul etti. İhracat Kontrollerinin Modernizasyonu Yasası olarak bilinen tasarı, imzalanmak üzere Başkan Donald Trump'a gönderildi. Çin ve Avrupa Birliği tasarıyı eleştirdi.",
+   "whyItMatters": "Yasa, Nvidia skandalı ve çiplerin Çin'e aktarıldığı iddialarıyla ilgili tepkiler arasında kabul edildi.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "7055966dc987": {
+   "title": "Grönland Başbakanı, Venezuela'nın Maduro'suna benzer bir ABD el koymasına hazırlandığını söyledi",
+   "summary": "Grönland Başbakanı Jens-Frederik Nielsen, hükümetinin bu yılın başlarında Amerika Birleşik Devletleri tarafından olası bir ele geçirilmeye hazırlandığını açıkladı. Endişeler, Venezuela lideri Nicolás Maduro'nun ele geçirilmesine benzetildi. Nielsen bu açıklamaları, ABD Başkanı Donald Trump, Danimarka ve Arktik adası arasındaki gerilimlerin ardından yaptı.",
+   "whyItMatters": "Yorumlar, NATO müttefiklerinin Başkan Trump'ın Grönland'a sahip olma talebine verdiği tepkilerin ortasında geldi.",
+   "location": "Grönland"
+  },
+  "02c208279ac3": {
+   "title": "İran, Kuveyt'te ABD'ye ait Patriot Sistemine Füze ve İHA Saldırısı Duyurdu",
+   "summary": "İran İslam Devrim Muhafızları Kuvvetleri Salı günü, Kuveyt'teki bir askeri üste bulunan ABD'ye ait Patriot füze savunma sistemini hedef aldığını açıkladı. Kuveyt ordusu, hava savunma sistemlerinin düşmanca füze ve insansız hava aracı tehditlerine yanıt verdiğini bildirdi.",
+   "whyItMatters": "Olay, ABD-İsrail'in İran'a düzenlediği saldırılarla başlayan bir çatışma sırasında Körfez ülkelerinin hedef alınmasını kapsıyor.",
+   "location": "Kuveyt"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX, test uçuşu sırasında Starship itici roketini başarıyla yakaladı",
+   "summary": "SpaceX, Pazartesi günü Starship roketini Teksas'tan fırlattı ve Super Heavy itici motorunu fırlatma rampasında başarıyla yakaladı. Bu, şirketin aracın her iki aşamasını da geri kazanmaya ilk kez girişmesi anlamına geliyordu. Üst aşamanın, 24 Starlink uydusunu fırlattıktan sonra Salı günü dönmesi planlanıyor.",
+   "whyItMatters": "Test, tamamen yeniden kullanılabilir bir roket elde etme çabasının bir parçasıdır.",
+   "location": "Teksas"
+  },
+  "184139304c9a": {
+   "title": "Ukrayna Saldırıları Kırım Köprüsünde Demiryolu Trafikinin Askıya Alınmasına Neden Oldu",
+   "summary": "Ukrayna, Rusya anakarasını işgal altındaki Kırım Yarımadası'na bağlayan Kerç Köprüsü'ne saldırılar düzenledi. Saldırıların ardından yetkililer yapının hasar durumunu incelediği için köprü üzerindeki demiryolu trafiği durduruldu. Rusya bölge başkanı Volodymyr Saldo, geçiş noktasına 10'dan fazla insansız hava aracının fırlatıldığını iddia etti.",
+   "whyItMatters": "Kerç Köprüsü, Ukrayna'nın güneyinde savaşan Rus kuvvetleri için yakıt ve mühimmat açısından kilit bir ikmal hattı işlevi görüyor.",
+   "location": "Kırım Yarımadası"
+  },
+  "a34b5693a936": {
+   "title": "Avustralya, denizaşırı suç ağlarından gelen siber saldırıların arttığı konusunda uyarıyor",
+   "summary": "Avustralya istihbarat yetkilileri, işletmelere ve kamu kurumlarına yönelik siber saldırıların sıklığının ve karmaşıklığının arttığını belirtti. Yetkililer, bu saldırıların devlet aktörleri yerine kaynakları güçlü denizaşırı suç ağları tarafından gerçekleştirildiğine inanıyor.",
+   "whyItMatters": "Başbakan Anthony Albanese, artan tehditle ilgilenmek üzere eyalet ve bölge liderleriyle bir toplantı düzenledi.",
+   "location": "Avustralya"
+  },
+  "424bcc74205c": {
+   "title": "Çin, Ürümqi'de 2015'ten Bu Yana İlk MERS Virüsü Vakalarını Doğruladı",
+   "summary": "Dünya Sağlık Örgütü, Çin'in bir ölüm de dahil olmak üzere Orta Doğu solunum sendromu koronavirüsü (MERS-CoV) enfeksiyonuna ilişkin üç vaka doğruladığını bildirdi. Vakalar, Çin'in Sincan bölgesinin başkenti Ürümqi'de doğrulandı.",
+   "whyItMatters": "BM sağlık ajansı, Çin'e yönelik seyahat kısıtlamalarına karşı çıktı.",
+   "location": "Çin"
+  },
+  "000a662c293d": {
+   "title": "Kadınını Uyuşturup Tecavüz Ettiği İçin Adam Ömür Boyu Hapis Cezasına Çarptırıldı",
+   "summary": "50 yaşındaki İngiliz adam Philip Young, eski eşi Joanne Young'ı uyuşturucu verip tecavüz ettiği için en az 24 yıl hapis cezasına çarptırıldı. Savcılar, davayı ona gizlice uyuşturucu verdiği ve başka erkekleri de ona cinsel saldırıda bulunmaya davet ettiği uzun süreli bir cinsel şiddet kampanyası olarak nitelendirdi.",
+   "whyItMatters": "Dava, Fransa'daki Gisèle Pelicot davasını andırıyor olarak kaydedildi.",
+   "location": "Birleşik Krallık"
+  }
+ }
+}

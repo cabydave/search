@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-22",
+ "overview": "Os eventos globais de hoje apresentam avanços significativos na política internacional, incluindo uma recomendação do Conselho de Segurança da ONU para um Secretário-Geral interino e reuniões de alto nível agendadas entre líderes mundiais. As atividades militares e tecnológicas também são proeminentes, com relatos de ataques com mísseis no Kuwait e a recuperação bem-sucedida de um foguete auxiliar da SpaceX durante um voo de teste.",
+ "events": {
+  "d3555a963f4d": {
+   "title": "Conselho de Segurança da ONU recomenda Catherine Pollard como Secretária-Geral Interina",
+   "summary": "O Conselho de Segurança da ONU recomendou Catherine Pollard, uma pessoa interna, para atuar como secretária-geral interina. Essa recomendação surge após o Conselho de Segurança não ter chegado a um consenso sobre um sucessor do secretário-geral saindo, António Guterres. A nomeação interina tem como objetivo supervisionar a organização nos próximos dois meses.",
+   "whyItMatters": "A nomeação de um líder responsável encerra um ano desafiador para a ONU.",
+   "location": "Nações Unidas"
+  },
+  "8caa00beff70": {
+   "title": "Primeiro-ministro israelense Gadi Eisenkot se reunirá com Donald Trump pela primeira vez",
+   "summary": "O primeiro-ministro de Israel, Gadi Eisenkot, tem encontro marcado com o presidente dos EUA, Donald Trump, em Mar-a-Lago, na terça-feira. É a primeira vez que Eisenkot se reúne com Trump desde que assumiu o cargo. Espera-se que a discussão aborde os laços tensionados entre as duas nações.",
+   "whyItMatters": "A reunião é vista como uma tentativa de reparar a aliança, que foi afetada pelas guerras em Gaza e no Irã, e pela violência dos colonos na Cisjordânia.",
+   "location": "Estados Unidos"
+  },
+  "68918175d92e": {
+   "title": "Câmara dos EUA aprova por unanimidade projeto que restringe exportações de chips de IA para a China",
+   "summary": "A Câmara dos Representantes dos EUA aprovou por unanimidade, na segunda-feira, uma legislação para reforçar os controles de exportação de chips semicondutores avançados para a China. O projeto de lei, conhecido como Lei de Modernização dos Controles de Exportação, foi encaminhado ao presidente Donald Trump para assinatura. A China e a União Europeia criticaram o projeto de lei.",
+   "whyItMatters": "A legislação foi aprovada em meio a reações negativas relacionadas ao escândalo da Nvidia e às acusações de desvio de chips para a China.",
+   "location": "Estados Unidos"
+  },
+  "7055966dc987": {
+   "title": "Primeiro-ministro da Groenlândia diz que se preparou para uma tomada dos EUA semelhante à de Maduro na Venezuela",
+   "summary": "O primeiro-ministro da Groenlândia, Jens-Frederik Nielsen, declarou que seu governo havia se preparado para uma possível captura pelos Estados Unidos no início deste ano. Os temores foram comparados à captura do líder da Venezuela, Nicolás Maduro. Nielsen fez esses comentários após as tensões entre o presidente dos EUA, Donald Trump, a Dinamarca e a ilha ártica.",
+   "whyItMatters": "Os comentários surgem em meio às reações de aliados da OTAN à exigência do presidente Trump de tomar posse da Groenlândia.",
+   "location": "Groenlândia"
+  },
+  "02c208279ac3": {
+   "title": "Irã alega ataque com mísseis e drones contra sistema Patriot dos EUA no Kuwait",
+   "summary": "O Corpo de Guarda Revolucionária Islâmica do Irã declarou na terça-feira que atingiu um sistema de defesa antimísseis Patriot dos EUA em uma base militar no Kuwait. O exército do Kuwait informou que suas defesas aéreas estavam respondendo a ameaças hostis de mísseis e drones.",
+   "whyItMatters": "O incidente envolve países do Golfo sendo alvo em meio a um conflito que começou com ataques dos EUA e de Israel ao Irã.",
+   "location": "Kuwait"
+  },
+  "8a926f31539f": {
+   "title": "SpaceX captura com sucesso o propulsor da Starship durante voo de teste",
+   "summary": "A SpaceX lançou seu foguete Starship do Texas na segunda-feira e capturou com sucesso seu propulsor Super Heavy na plataforma de lançamento. Essa foi a primeira vez que a empresa tentou recuperar ambos os estágios do veículo. Está previsto que o estágio superior retorne na terça-feira, após liberar 24 satélites Starlink.",
+   "whyItMatters": "O teste faz parte de um esforço para alcançar um foguete totalmente reutilizável.",
+   "location": "Texas"
+  },
+  "184139304c9a": {
+   "title": "Ataques ucranianos causam suspensão do tráfego ferroviário na ponte da Crimeia",
+   "summary": "A Ucrânia realizou ataques à Ponte de Kerch, que conecta a Rússia continental à Península da Crimeia ocupada. Após os ataques, o tráfego ferroviário foi suspenso sobre a ponte, enquanto autoridades inspecionavam a estrutura em busca de danos. O chefe regional russo, Volodymyr Saldo, afirmou que mais de 10 drones foram lançados contra a passagem.",
+   "whyItMatters": "A Ponte de Kerch serve como uma rota de suprimento crucial para combustível e munição das forças russas que combatem no sul da Ucrânia.",
+   "location": "Península da Crimeia"
+  },
+  "a34b5693a936": {
+   "title": "Austrália alerta para aumento de ciberataques de redes criminosas estrangeiras",
+   "summary": "Autoridades de inteligência australianas declararam que os ciberataques contra empresas e instituições públicas estão aumentando em frequência e sofisticação. As autoridades acreditam que esses ataques estão sendo realizados por redes criminosas offshore bem dotadas, e não por atores estatais.",
+   "whyItMatters": "O Primeiro-Ministro Anthony Albanese convocou uma reunião com líderes de estados e territórios para abordar a ameaça crescente.",
+   "location": "Austrália"
+  },
+  "424bcc74205c": {
+   "title": "China confirma primeiros casos do vírus MERS desde 2015 em Urumqi",
+   "summary": "A Organização Mundial da Saúde informou que a China confirmou três casos de infecção pelo coronavírus da síndrome respiratória do Oriente Médio (Mers-CoV), incluindo uma morte. Os casos foram confirmados em Urumqi, capital da região de Xinjiang, na China.",
+   "whyItMatters": "A agência de saúde da ONU desaconselhou restrições de viagem à China.",
+   "location": "China"
+  },
+  "000a662c293d": {
+   "title": "Homem condenado à prisão perpétua por drogar e estuprar esposa",
+   "summary": "Philip Young, um homem britânico de 50 anos, foi condenado a pelo menos 24 anos de prisão por drogar e estuprar sua ex-esposa, Joanne Young. Os promotores descreveram o caso como uma campanha prolongada de violência sexual, na qual ele a drogou secretamente e convidou outros homens para agredi-la sexualmente.",
+   "whyItMatters": "O caso foi considerado semelhante ao caso de Gisèle Pelicot, na França.",
+   "location": "Reino Unido"
+  }
+ }
+}
