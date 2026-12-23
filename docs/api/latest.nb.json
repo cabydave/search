@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-22",
- "overview": "Verdenshendingane i dag preges av viktige utviklingstrekk i internasjonal politikk, inkludert ei anbefaling frå FNs sikkerhetsråd om ein mellombels generalsekretær og planlagde møte på høyt nivå mellom verdensledere. Militære og teknologiske aktivitetar er òg framståande, med rapportar om missilangrep i Kuwait og vellykka gjenopptaking av ein SpaceX-booster under ein testflyging.",
+ "date": "2026-12-23",
+ "overview": "Verdensomspennande hendingar i dag omfattar diplomatiske møte mellom amerikanske og israelske tjenestemenn, pågåande militære aksjonar i Midtausten og betydelege lovgjevingsmessige og økonomiske utviklingstrekk i USA og andre land. Den internasjonale merksemda held seg på geopolitiske spenningar, medan det også blir rapportert om store teknologiske prestasjonar og kulturelle milepælar.",
  "events": {
-  "d3555a963f4d": {
-   "title": "FNs sikkerhetsråd anbefaler Catherine Pollard som mellomliggjande generalsekretær",
-   "summary": "Forsamlinga for sikkerheit i FN tilrådde Catherine Pollard, ein person med innsikt, til å vere mellomliggjande generalsekretær. Denne tilrådinga kjem etter at Sikkerheitsrådet ikkje klarte å bli samde om ein etterfølgjar for den avtredande generalsekretæren Antonio Guterres. Den mellomliggjande utnemninga skal leie organisasjonen dei neste to månadene.",
-   "whyItMatters": "Utnevinga av ein midlertidig leiar avsluttar eit krevjande år for FN.",
-   "location": "Førente nasjonar"
-  },
-  "8caa00beff70": {
-   "title": "Den israelske statsministeren Gadi Eisenkot skal møte Donald Trump for første gong",
-   "summary": "Den israelske statsministeren Gadi Eisenkot skal møte den amerikanske presidenten Donald Trump på Mar-a-Lago tirsdag. Møtet er første gong Eisenkot har møtt Trump sidan han tok til orde. Det er venta at drøftinga vil ta opp de spente relasjonane mellom dei to landa.",
-   "whyItMatters": "Møtet blir sett på som eit forsøk på å reparere alliansen, som har vorte påverka av krigane i Gaza og Iran og bosetjarvolda på Vestbredden.",
+  "5c2e406fe89a": {
+   "title": "Trump møter den nye israelske statsministeren Eisenkot; ingen umiddelbar handling mot Iran planlagd",
+   "summary": "USA-presidenten Donald Trump møtte den israelske statsministeren Gadi Eisenkot i Florida til det første møtet de hadde. Under samtala sa Trump at USA ikkje har nokon umiddelbar plan for ny militær handling mot Iran. Drøftingane omfatta òg Gaza, Syria og Libanon.",
+   "whyItMatters": "Møtet blir sett på som potensielt et signal om ei endring i USA si politikk overfor Israel og Iran etter endringa i den israelske leiinga.",
    "location": "USA"
   },
-  "68918175d92e": {
-   "title": "Det amerikanske representantanlegget vedtar einstemmig lovforslag som strammer inn eksporten av KI-chipar til Kina",
-   "summary": "Representantanes hus i USA vedtok med einstemmig røysting lovgjeving på måndag for å stramme eksportkontrollane for avanserte halvleiarchip til Kina. Lovforslaget, kjent som Export Controls Modernisation Act, vart sendt til president Donald Trump for signatur. Kina og Den europeiske unionen har kritisert lovforslaget.",
-   "whyItMatters": "Lovgjevinga vart vedteken midt i motreaksjonar knytte til Nvidia-skandalen og påstandar om avleding av chipar til Kina.",
+  "9b03cc9966ab": {
+   "title": "Russiske ballistiske missilangrep treffer Kyiv og Zaporizhzhia før våpenhviler",
+   "summary": "Russiske styrkar gjennomførte ballistiske missilangrep mot Kyiv og Zaporizhzhia tirsdag, og traff infrastruktur og boligbygningar. Den ukrainske presidenten Volodymyr Zelensky uttalte at Ukraina med suksess traff eit russisk militærmål med ein lokalt produsert ballistisk missil for første gong. Rapportar tyder på at angrepene førte til fleire dødsfall i det sørøstlege Ukraina.",
+   "whyItMatters": "Påstanden til Zelensky markerer eit viktig milepæl i Ukrainas militære oppbygging under krigen.",
+   "location": "Ukraina"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood døyr ved 96 år",
+   "summary": "Clint Eastwood, ein skodespelar og Oscar-vinnande regissør, er død i alderen 96 år. Ein talsperson for familien Eastwood sa at han døydde roleg av naturlege årsaker på tirsdag på ranchen sin i Carmel i California.",
+   "whyItMatters": "Eastwood var ein monumentalt stor skikkelse innan filmproduksjon, kjend for roller som Dirty Harry og «mannen utan namn» før han oppnådde suksess som regissør.",
    "location": "USA"
   },
-  "7055966dc987": {
-   "title": "Grønlands statsminister seier at han førebudde seg på ein amerikansk beslaglegging lik den Maduro i Venezuela gjennomførte",
-   "summary": "Grønlands statsminister Jens-Frederik Nielsen sa at regjeringa hans hadde forberedt seg på ein mogleg kapring av USA tidlegare i år. Fryktene vart samanlikna med kapringa av Venezuelas leiar Nicolás Maduro. Nielsen kom med desse kommentarane etter spenningar mellom USAs president Donald Trump, Danmark og den arktiske øya.",
-   "whyItMatters": "Kommentarane kjem i kjølvannet av reaksjonar frå NATO-allierte på kravet til president Trump om å eie Grønland.",
-   "location": "Grønland"
-  },
-  "02c208279ac3": {
-   "title": "Iran hevdar missil- og dronearrangement mot det amerikanske Patriot-systemet i Kuwait",
-   "summary": "Den iranske Islamiske revolusjonsgarden sa tirsdag at den hadde retta eit amerikansk Patriot-missilforsvarssystem mot ein militærbase i Kuwait. Kuwaits hær meldte at luftforsvaret hennar svarte på fiendtlege trugsmål frå missilar og droner.",
-   "whyItMatters": "Hendinga inneber at Golfstatar blir måltrefta midt i ein konflikt som byrja med amerikanske-israelske angrep på Iran.",
-   "location": "Kuwait"
-  },
-  "8a926f31539f": {
-   "title": "SpaceX fanger med suksess Starship-boosteren under testflyging",
-   "summary": "SpaceX sende raketa Starship sin opp frå Texas på måndag og fanga suksessfullt boosteren Super Heavy sin på lanseringsplattforma. Dette var første gong selskapet prøvde å hente tilbake begge trinnene i fartøyet. Det øvre trinnet er planlagt til å returnere på tirsdag etter å ha frigitt 24 Starlink-satellittar.",
-   "whyItMatters": "Testen er ein del av eit arbeid for å oppnå ein fullstendig gjenbrukbar rakett.",
+  "6e4371da8f63": {
+   "title": "SpaceX oppnår historisk dobbeltfangst av Starship-raketta",
+   "summary": "SpaceX har med suksess henta både boosteren og den øvre stigen av romfartøyet sitt Starship under ein nyleg gjennomført testflyging. Dette var første gong begge stigene til ein bane-rocket er blitt henta.",
+   "whyItMatters": "Den doble fangsten blir rekna som eit milepæl for gjenbrukbarheit av rakettar.",
    "location": "Texas"
   },
-  "184139304c9a": {
-   "title": "Ukrainske angrep fører til midlertidig stans i jernbanetrafikken på Krimbrua",
-   "summary": "Ukraina gjennomførte angrep på Kerch-brua, som knyter fastlands-Russland til den okkuperte Krimhalvøya. Etter åtakka vart jernbanetrafikken stanset over brua medan myndigheiter undersøkte konstruksjonen for skadar. Den russiske regionssjefen Volodymyr Saldo hevda at meir enn 10 droner vart sende mot ferja.",
-   "whyItMatters": "Kertsj-brua er ein sentral forsyningsrute for drivstoff og ammunisjon til russiske styrkar som kjempar i sør Ukraina.",
-   "location": "Krimhalvøya"
+  "6d02c3793fae": {
+   "title": "Protester mot regjeringar finn stad i India, Israel og Libanon",
+   "summary": "Antiregeringsprotester finn stad i India, Israel og Libanon. I Israel har tusenvis av israelarar på høgre fløy samla seg mot regjeringa til statsminister Gadi Eisenkot, og demonstrasjonane rettar seg av og til mot den arabiske minoriteten. Hezbollah har også auka antiregeringsprotestane i Libanon og blokkert vegar gjennom Beirut og andre område.",
+   "whyItMatters": null,
+   "location": "India, Israel, Libanon"
   },
-  "a34b5693a936": {
-   "title": "Australia advarar mot aukande cyberangrep frå kriminelle nettverk utanfor landet",
-   "summary": "Australske etterretningsoffiserar sa at cyberangrep mot verksemder og offentlege institusjonar blir fleire og meir sofistikerte. Offiserane trur at desse angripa blir utførte av velressurserte offshore-kriminelle nettverk snarare enn statlege aktørar.",
-   "whyItMatters": "Statsminister Anthony Albanese innkalte til eit møte med leiarar for delstatar og territorium for å ta opp den aukande trusselen.",
-   "location": "Australia"
+  "3da9b881a130": {
+   "title": "Droneangrep i Irak dreper fleire iranarar og ein irakar",
+   "summary": "Ein dronetreff skjedde på måndag i sør-Irak, nærmare bestemt i Dhi Qar-provinsen på hovedveien som knyter Basra og Bagdad saman. Angrepet drepte minst tre iranarar og ein irakisk militant. Iran har beskyldt USA for treffet.",
+   "whyItMatters": "Iraks statsminister fordømde angrepet som ei krenking av suvereniteten, og Iran har svore «smertefull hevn» mot fiendane sine.",
+   "location": "Irak"
   },
-  "424bcc74205c": {
-   "title": "Kina bekrefter første MERS-virusfall sidan 2015 i Urumqi",
-   "summary": "Verdens helseorganisasjon rapporterte at Kina bekrefta tre tilfelle av infeksjon med koronaviruset som forårsakar Midtøsten-lungesykdom (Mers-CoV), inkludert éin død. Tilfella vart bekrefta i Urumqi, hovudstaden i Kinas Xinjiang-region.",
-   "whyItMatters": "Verdens helseorganisasjon rådde mot reiserestriksjonar mot Kina.",
-   "location": "Kina"
+  "0614b14ab074": {
+   "title": "USAs Kongress vedtar lovforslag som strammer eksportkontrollane for chip til Kina",
+   "summary": "USAs lovgjevarar vedtok enstemmig lovgjeving på måndag 21. desember 2026 for å stramme eksportkontrollane for halvleiarchip som er avgjerande for KI. Lovforslaget har som mål å avgrense eksporten av avanserte KI-chip til Kina. President Trump gav uttrykk for at han ville avgjere om han skulle signere den partipolitisk samlede lovgjevinga.",
+   "whyItMatters": "De nye restriksjonane risikerer mottiltak frå Beijing.",
+   "location": "USA"
   },
-  "000a662c293d": {
-   "title": "Mann dømd til livstid for å ha drogat og voldtatt kona",
-   "summary": "Philip Young, ein 50 år gammal britisk mann, vart dømd til minst 24 år i fengsel for å ha drogat og voldtatt ekskonen Joanne Young. Påtalemyndigheitene omtala saka som ei langvarig kampanje med seksuell vald, der han i det skjulte drogat henne og inviterte andre menn til å utføre seksuelle overgrep mot henne.",
-   "whyItMatters": "Saka er blitt merka for å minne om saka til Gisèle Pelicot i Frankrike.",
-   "location": "Storbritannia"
+  "4766b37abaa2": {
+   "title": "USAs innenrikstryggleikspolitikk pålegg somaliske flyktningar å reise av landet innan 15. februar",
+   "summary": "USAs Departement for innenriks sikkerheit har ordna at somaliske statsborgarar med flyktningstatus må forlate landet innan 15. februar, eller risikere utvising. Ifølgje rapportar gjeld denne fristen for meir enn 4 000 lovleg innvilga somaliske flyktningar.",
+   "whyItMatters": "Det er reist ein ny sak som kjenner på ordren som grunnlovsstridig.",
+   "location": "USA"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Trump-administrasjonen skal selje hovudkontoret til Den amerikanske Røde Kors",
+   "summary": "President Donald Trump kunngjorde at administrasjonen hans hadde gått med på å selge det historiske hovudkontoret til American Red Cross i Washington for 25 millionar amerikanske dollar. Salget går til stiftelsen utan fortjenesteinteresse han oppretta for å byggje ein bibliotek etter presidentperioden. Ledarane i Det demokratiske partiet i Kongressen har lova å blokkere avtalen.",
+   "whyItMatters": "Demokratane har beskyldt president Trump for korrupsjon og misbruk av presidentmakta knytt til avtalen.",
+   "location": "USA"
+  },
+  "a020a998cede": {
+   "title": "Senegal sikrar 2 milliardar dollar i IMF-lån midt i gjeldskrisa",
+   "summary": "Senegal sikra seg ein lån på 2 milliardar dollar frå Det internasjonale valutafondet (IMF) som del av eit redningsprogram. Landet står òg overfor forhandlingar om lettelser til kreditorar på 6,55 milliardar dollar for å dekkje eit finansieringsgap på 11,3 milliardar dollar. President Bassirou Diomaye Faye tok vel imot godkjenninga frå IMF.",
+   "whyItMatters": "Lånet er meint å hjelpe Senegal med å håndtere ei gjeldskrise som blir nært av år med upåpeika lån.",
+   "location": "Senegal"
   }
  }
 }

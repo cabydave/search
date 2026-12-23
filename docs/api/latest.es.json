@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "es",
- "date": "2026-12-22",
- "overview": "Los acontecimientos globales de hoy incluyen avances significativos en la política internacional, como una recomendación del Consejo de Seguridad de la ONU para un Secretario General interino y reuniones de alto nivel programadas entre líderes mundiales. También destacan las actividades militares y tecnológicas, con informes sobre ataques con misiles en Kuwait y el éxito en la recuperación de un propulsor de SpaceX durante un vuelo de prueba.",
+ "date": "2026-12-23",
+ "overview": "Los acontecimientos globales de hoy incluyen reuniones diplomáticas entre funcionarios estadounidenses e israelíes, acciones militares en curso en Oriente Medio, y avances legislativos y económicos significativos en Estados Unidos y otras naciones. La atención internacional sigue centrada en las tensiones geopolíticas, mientras que también se informa sobre importantes logros tecnológicos y hitos culturales.",
  "events": {
-  "d3555a963f4d": {
-   "title": "El Consejo de Seguridad de la ONU recomienda a Catherine Pollard como Secretaria General interina",
-   "summary": "El Consejo de Seguridad de la ONU recomendó a Catherine Pollard, una persona con acceso interno, para que ejerciera como secretaria general interina. Esta recomendación se produce después de que el Consejo de Seguridad no lograra ponerse de acuerdo sobre un sucesor del secretario general saliente, António Guterres. El nombramiento interino tendrá como objetivo supervisar la organización durante los próximos dos meses.",
-   "whyItMatters": "El nombramiento de un líder interino cierra un año difícil para la ONU.",
-   "location": "Naciones Unidas"
-  },
-  "8caa00beff70": {
-   "title": "El primer ministro israelí, Gadi Eisenkot, se reunirá por primera vez con Donald Trump",
-   "summary": "Está previsto que el primer ministro israelí, Gadi Eisenkot, se reúna con el presidente de Estados Unidos, Donald Trump, en Mar-a-Lago el martes. Esta reunión es la primera que mantiene Eisenkot con Trump desde que asumió el cargo. Se espera que en la conversación se aborden las tensionadas relaciones entre ambas naciones.",
-   "whyItMatters": "La reunión se considera un intento de reparar la alianza, que se ha visto afectada por las guerras en Gaza e Irán y por la violencia de los colonos en Cisjordania.",
+  "5c2e406fe89a": {
+   "title": "Trump se reúne con el nuevo primer ministro israelí, Eisenkot; no hay planes inmediatos de acción contra Irán",
+   "summary": "El presidente de EE. UU., Donald Trump, se reunió con el primer ministro israelí, Gadi Eisenkot, en Florida para su primer encuentro. Durante las conversaciones, Trump afirmó que EE. UU. no tiene un plan inmediato para una nueva acción militar contra Irán. Las discusiones también abarcaron Gaza, Siria y Líbano.",
+   "whyItMatters": "Se considera que la reunión podría indicar un cambio en la política de EE. UU. respecto a Israel e Irán tras el cambio en el liderazgo israelí.",
    "location": "Estados Unidos"
   },
-  "68918175d92e": {
-   "title": "La Cámara de Representantes de EE. UU. aprueba por unanimidad un proyecto de ley que endurece las exportaciones de chips de IA a China",
-   "summary": "La Cámara de Representantes de EE. UU. aprobó el lunes por unanimidad una legislación para endurecer los controles de exportación de chips semiconductores avanzados a China. El proyecto de ley, conocido como la Ley de Modernización de los Controles de Exportación, fue enviado al presidente Donald Trump para su firma. China y la Unión Europea han criticado el proyecto de ley.",
-   "whyItMatters": "La legislación se aprobó en medio de la ola de rechazo relacionada con el escándalo de Nvidia y las acusaciones de desvío de chips a China.",
+  "9b03cc9966ab": {
+   "title": "Ataques con misiles balísticos rusos golpean Kiev y Zaporiyia antes de los alto el fuego",
+   "summary": "Las fuerzas rusas llevaron a cabo ataques con misiles balísticos contra Kiev y Zaporiyia el martes, impactando en infraestructuras y edificios residenciales. El presidente ucraniano, Volodímir Zelenski, declaró que Ucrania había alcanzado con éxito un objetivo militar ruso con un misil balístico fabricado localmente por primera vez. Los informes indican que los ataques causaron múltiples muertes en el sureste de Ucrania.",
+   "whyItMatters": "La afirmación de Zelensky marca un hito significativo en la preparación militar de Ucrania durante la guerra.",
+   "location": "Ucrania"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood fallece a los 96 años",
+   "summary": "Clint Eastwood, actor y director ganador del Óscar, ha fallecido a los 96 años. Un portavoz de la familia Eastwood declaró que murió pacíficamente por causas naturales el martes en su rancho de Carmel, California.",
+   "whyItMatters": "Eastwood fue una figura monumental en la industria cinematográfica, conocido por papeles como el de Harry el Sucio y \"el Hombre sin Nombre\", antes de alcanzar el éxito como director.",
    "location": "Estados Unidos"
   },
-  "7055966dc987": {
-   "title": "El primer ministro de Groenlandia dice que se preparó para una toma por parte de EE. UU. similar a la de Maduro en Venezuela",
-   "summary": "El primer ministro de Groenlandia, Jens-Frederik Nielsen, declaró que su gobierno se había preparado para una posible captura por parte de Estados Unidos a principios de este año. Los temores se compararon con la captura del líder de Venezuela, Nicolás Maduro. Nielsen hizo estos comentarios tras las tensiones entre el presidente de Estados Unidos, Donald Trump, Dinamarca y la isla ártica.",
-   "whyItMatters": "Los comentarios se producen en medio de las reacciones de los aliados de la OTAN a la exigencia del presidente Trump de hacerse con Groenlandia.",
-   "location": "Groenlandia"
-  },
-  "02c208279ac3": {
-   "title": "Irán afirma que un misil y un dron atacaron el sistema Patriot de EE. UU. en Kuwait",
-   "summary": "El Cuerpo de la Guardia Revolucionaria Islámica de Irán declaró el martes que había atacado un sistema de defensa antimisiles Patriot estadounidense en una base militar en Kuwait. El ejército de Kuwait informó de que sus defensas aéreas estaban respondiendo a amenazas hostiles de misiles y drones.",
-   "whyItMatters": "El incidente implica que los Estados del Golfo sean blanco de ataques en medio de un conflicto que comenzó con los bombardeos estadounidenses e israelíes contra Irán.",
-   "location": "Kuwait"
-  },
-  "8a926f31539f": {
-   "title": "SpaceX captura con éxito el propulsor de Starship durante un vuelo de prueba",
-   "summary": "SpaceX lanzó su cohete Starship desde Texas el lunes y logró recuperar con éxito su impulsor Super Heavy en la plataforma de lanzamiento. Esto marcó la primera vez que la compañía intentó recuperar ambas etapas del vehículo. Se prevé que la etapa superior regrese el martes tras liberar 24 satélites Starlink.",
-   "whyItMatters": "La prueba forma parte de un esfuerzo por lograr un cohete totalmente reutilizable.",
+  "6e4371da8f63": {
+   "title": "SpaceX logra una captura doble histórica del cohete Starship",
+   "summary": "SpaceX recuperó con éxito tanto el propulsor como la etapa superior de su nave espacial Starship durante un reciente vuelo de prueba. Este evento marcó la primera vez que se han recuperado ambas etapas de un cohete orbital.",
+   "whyItMatters": "La doble captura se considera un hito para la reutilización de cohetes.",
    "location": "Texas"
   },
-  "184139304c9a": {
-   "title": "Los ataques ucranianos provocan la suspensión del tráfico ferroviario en el puente de Crimea",
-   "summary": "Ucrania llevó a cabo ataques contra el puente de Kerch, que conecta la Rusia continental con la península de Crimea ocupada. Tras los ataques, se suspendió el tráfico ferroviario a través del puente mientras las autoridades inspeccionaban la estructura en busca de daños. El jefe regional ruso, Volodymyr Saldo, afirmó que se lanzaron más de 10 drones contra el paso.",
-   "whyItMatters": "El puente de Kerch sirve como ruta de suministro clave de combustible y municiones para las fuerzas rusas que combaten en el sur de Ucrania.",
-   "location": "Península de Crimea"
+  "6d02c3793fae": {
+   "title": "Se producen protestas contra los gobiernos en India, Israel y Líbano",
+   "summary": "Se están produciendo protestas antigubernamentales en India, Israel y Líbano. En Israel, miles de israelíes de derechas se han manifestado contra el gobierno del primer ministro Gadi Eisenkot, con protestas que en ocasiones han tenido como objetivo a la minoría árabe. Hezbolá también ha intensificado las protestas antigubernamentales en Líbano, bloqueando carreteras en Beirut y otras zonas.",
+   "whyItMatters": null,
+   "location": "India, Israel, Líbano"
   },
-  "a34b5693a936": {
-   "title": "Australia advierte de un aumento de los ciberataques procedentes de redes criminales extraterritoriales",
-   "summary": "Funcionarios de inteligencia australianos declararon que los ciberataques contra empresas e instituciones públicas están aumentando en frecuencia y sofisticación. Los funcionarios creen que estos ataques son llevados a cabo por redes criminales extraterritoriales con amplios recursos, y no por actores estatales.",
-   "whyItMatters": "El primer ministro Anthony Albanese convocó una reunión con los líderes de los estados y territorios para abordar la creciente amenaza.",
-   "location": "Australia"
+  "3da9b881a130": {
+   "title": "Ataque con dron en Irak mata a varios iraníes y a un iraquí",
+   "summary": "Un ataque con dron se produjo el lunes en el sur de Irak, concretamente en la provincia de Dhi Qar, en la autopista que conecta Basora y Bagdad. El ataque mató al menos a tres iraníes y a un militante iraquí. Irán ha acusado a Estados Unidos del ataque.",
+   "whyItMatters": "El primer ministro de Irak condenó el ataque como una violación de la soberanía, e Irán ha jurado una \"venganza dolorosa\" contra sus enemigos.",
+   "location": "Irak"
   },
-  "424bcc74205c": {
-   "title": "China confirma los primeros casos del virus MERS desde 2015 en Ürümqi",
-   "summary": "La Organización Mundial de la Salud informó que China confirmó tres casos de infección por coronavirus del síndrome respiratorio de Oriente Medio (Mers-CoV), incluida una muerte. Los casos se confirmaron en Ürümqi, capital de la región china de Xinjiang.",
-   "whyItMatters": "La agencia sanitaria de la ONU desaconsejó las restricciones de viaje a China.",
-   "location": "China"
+  "0614b14ab074": {
+   "title": "El Congreso de EE. UU. aprueba un proyecto de ley que endurece los controles de exportación de chips a China",
+   "summary": "Los legisladores estadounidenses aprobaron por unanimidad el lunes 21 de diciembre de 2026 una legislación para endurecer los controles de exportación sobre los chips semiconductores críticos para la IA. El proyecto de ley tiene como objetivo restringir la exportación de chips avanzados de IA a China. El presidente Trump indicó que decidiría si firmaba la legislación bipartidista.",
+   "whyItMatters": "Las nuevas restricciones conllevan el riesgo de medidas de represalia por parte de Pekín.",
+   "location": "Estados Unidos"
   },
-  "000a662c293d": {
-   "title": "Hombre condenado a cadena perpetua por drogar y violar a su esposa",
-   "summary": "Philip Young, un hombre británico de 50 años, fue condenado a al menos 24 años de prisión por drogar y violar a su exmujer, Joanne Young. Los fiscales describieron el caso como una campaña prolongada de violencia sexual en la que la drogaba en secreto e invitaba a otros hombres a agredirla sexualmente.",
-   "whyItMatters": "Se ha señalado que este caso recuerda al de Gisèle Pelicot en Francia.",
-   "location": "Reino Unido"
+  "4766b37abaa2": {
+   "title": "Seguridad Nacional de EE. UU. ordena a refugiados somalíes que se vayan antes del 15 de febrero",
+   "summary": "El Departamento de Seguridad Nacional de EE. UU. ha ordenado a los nacionales somalíes con estatus de refugiado que abandonen el país antes del 15 de febrero o se enfrentarán a la deportación. Según informes, más de 4.000 refugiados somalíes admitidos legalmente están sujetos a este plazo.",
+   "whyItMatters": "Se ha presentado una nueva demanda impugnando la orden por ser inconstitucional.",
+   "location": "Estados Unidos"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Administración Trump venderá la sede de la Cruz Roja Estadounidense",
+   "summary": "El presidente Donald Trump anunció que su administración ha aceptado vender la histórica sede de Washington de la Cruz Roja Estadounidense por 25 millones de dólares. La venta se realiza a la fundación sin ánimo de lucro que él creó para construir una biblioteca pospresidencial. Los líderes demócratas del Congreso se han comprometido a bloquear el acuerdo.",
+   "whyItMatters": "Los demócratas han acusado al presidente Trump de corrupción y de abuso del poder presidencial en relación con el acuerdo.",
+   "location": "Estados Unidos"
   }
  }
 }

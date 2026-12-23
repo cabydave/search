@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T10:16:44Z",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T08:23:04Z",
  "summarizer": "local-llm",
- "overview": "Global events today feature significant developments in international politics, including a UN Security Council recommendation for an interim Secretary-General and scheduled high-level meetings between world leaders. Military and technological activities are also prominent, with reports of missile attacks in Kuwait and successful SpaceX booster recovery during a test flight.",
+ "overview": "Global events this day include diplomatic meetings between US and Israeli officials, ongoing military actions in the Middle East, and significant legislative and economic developments in the United States and other nations. International focus remains on geopolitical tensions, while major technological achievements and cultural milestones are also reported.",
  "stats": {
   "sources": 26,
-  "articles": 488,
+  "articles": 508,
   "clusters": 360
  },
  "languages": [
@@ -42,190 +42,114 @@
  ],
  "events": [
   {
-   "id": "d3555a963f4d",
+   "id": "5c2e406fe89a",
    "rank": 1,
-   "score": 10.144,
+   "score": 11.216,
    "category": "politika",
-   "title": "UN Security Council Recommends Catherine Pollard as Interim Secretary-General",
-   "summary": "The UN Security Council recommended Catherine Pollard, an insider, to serve as an interim secretary-general. This recommendation comes after the Security Council failed to agree on a successor to outgoing Secretary-General Antonio Guterres. The interim appointment is set to oversee the organization for the next two months.",
-   "whyItMatters": "The appointment of a caretaker leader caps a challenging year for the UN.",
-   "location": "United Nations",
-   "sourceCount": 10,
+   "title": "Trump Meets New Israeli PM Eisenkot; No Immediate Iran Action Planned",
+   "summary": "US President Donald Trump met Israeli Prime Minister Gadi Eisenkot in Florida for their first meeting. During the talks, Trump stated that the US has no immediate plan for new military action against Iran. The discussions also covered Gaza, Syria, and Lebanon.",
+   "whyItMatters": "The meeting is viewed as potentially signaling a shift in US policy regarding Israel and Iran following the change in Israeli leadership.",
+   "location": "United States",
+   "sourceCount": 14,
    "regions": [
+    "europe",
     "americas",
     "asia",
-    "europe",
     "mideast"
    ],
-   "firstSeen": "2026-12-21T21:18:17Z",
-   "lastSeen": "2026-12-22T09:29:05Z",
+   "firstSeen": "2026-12-22T06:13:44Z",
+   "lastSeen": "2026-12-23T07:55:25Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "France 24",
-     "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-     "publishedAt": "2026-12-21T21:18:17Z"
+     "source": "BBC News",
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-22T22:17:03Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+     "publishedAt": "2026-12-23T00:00:00Z"
     },
     {
      "source": "France 24",
-     "title": "Security Council picks top official Pollard as interim UN chief",
-     "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-     "publishedAt": "2026-12-21T22:46:40Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-     "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-     "publishedAt": "2026-12-21T22:51:03Z"
+     "title": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+     "publishedAt": "2026-12-23T00:39:40Z"
     },
     {
      "source": "The Washington Post",
-     "title": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
-     "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
-     "publishedAt": "2026-12-21T22:53:06Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "UN Security Council recommends Catherine Pollard as interim chief",
-     "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-     "publishedAt": "2026-12-22T03:03:14Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "UN Security Council recommends caretaker leader as Guterres succession stalls",
-     "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls",
-     "publishedAt": "2026-12-22T03:52:38Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "UN appoints caretaker chief as search for Guterres successor stalls",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-     "publishedAt": "2026-12-22T05:11:45Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-     "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-     "publishedAt": "2026-12-22T09:25:20Z"
-    },
-    {
-     "source": "France 24",
-     "title": "UN Security Council picks interim chief",
-     "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
-     "publishedAt": "2026-12-22T09:29:05Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "UN Security Council recommends insider for caretaker leader after deadlock",
-     "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
-     "publishedAt": "2026-12-21T22:09:46Z"
-    },
-    {
-     "source": "NPR",
-     "title": "UN Security Council backs interim secretary-general",
-     "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-     "publishedAt": "2026-12-22T04:12:42Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Security Council picks top official Catherine Pollard as interim UN chief",
-     "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
-     "publishedAt": "2026-12-21T21:27:56Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-     "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-     "publishedAt": "2026-12-21T22:07:30Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Who is Catherine Pollard, the new interim Secretary General of UN",
-     "url": "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
-     "publishedAt": "2026-12-22T04:02:19Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Who is Catherine Pollard, the UN’s interim chief?",
-     "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
-     "publishedAt": "2026-12-22T06:55:33Z"
-    },
-    {
-     "source": "MercoPress",
-     "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
-     "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "publishedAt": "2026-12-22T02:24:00Z"
-    }
-   ]
-  },
-  {
-   "id": "8caa00beff70",
-   "rank": 2,
-   "score": 8.871,
-   "category": "politika",
-   "title": "Israeli PM Gadi Eisenkot to Meet Donald Trump for First Time",
-   "summary": "Israeli Prime Minister Gadi Eisenkot is scheduled to meet US President Donald Trump at Mar-a-Lago on Tuesday. The meeting is the first time Eisenkot has met with Trump since taking office. The discussion is expected to address strained ties between the two nations.",
-   "whyItMatters": "The meeting is seen as an attempt to repair the alliance, which has been affected by the wars in Gaza and Iran, and settler violence in the West Bank.",
-   "location": "United States",
-   "sourceCount": 9,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-21T12:50:51Z",
-   "lastSeen": "2026-12-22T10:00:00Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-     "publishedAt": "2026-12-22T02:05:19Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Eisenkot leaves for first meeting with President Trump",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-     "publishedAt": "2026-12-22T02:26:20Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-     "publishedAt": "2026-12-22T05:00:41Z"
+     "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+     "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+     "publishedAt": "2026-12-23T00:45:53Z"
     },
     {
      "source": "The Guardian",
-     "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-     "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
-     "publishedAt": "2026-12-22T09:00:01Z"
+     "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+     "publishedAt": "2026-12-23T00:57:38Z"
     },
     {
-     "source": "France 24",
-     "title": "Gadi Eisenkot to meet with Trump in Florida",
-     "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-     "publishedAt": "2026-12-22T09:27:48Z"
+     "source": "The Guardian",
+     "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "publishedAt": "2026-12-23T00:59:26Z"
     },
     {
-     "source": "The Washington Post",
-     "title": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
-     "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-     "publishedAt": "2026-12-22T10:00:00Z"
+     "source": "Al Jazeera",
+     "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+     "publishedAt": "2026-12-23T01:20:45Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+     "publishedAt": "2026-12-23T01:23:00Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+     "publishedAt": "2026-12-23T01:49:45Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-23T06:15:28Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+     "publishedAt": "2026-12-23T07:55:25Z"
     },
     {
      "source": "The Straits Times",
-     "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-     "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-     "publishedAt": "2026-12-22T06:12:20Z"
+     "title": "New Israel PM meets Trump as Iran looms",
+     "url": "https://www.straitstimes.com/world/united-states/new-israel-pm-meets-trump-as-iran-looms",
+     "publishedAt": "2026-12-22T22:38:42Z"
     },
     {
-     "source": "RFI",
-     "title": "Netanyahu-backed protests test Israel’s hopes for a diplomatic reset",
-     "url": "https://www.rfi.fr/en/international/20261221-netanyahu-backed-protests-test-israel-s-hopes-for-a-diplomatic-reset",
-     "publishedAt": "2026-12-21T12:50:51Z"
+     "source": "The Straits Times",
+     "title": "Trump says he and Israel’s Eisenkot have ‘no immediate plan’ for new military action against Iran",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran",
+     "publishedAt": "2026-12-23T01:00:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Israel open to Syria dialogue, Israeli PM Gadi Eisenkot says after meeting Trump",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump",
+     "publishedAt": "2026-12-23T05:57:08Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+     "publishedAt": "2026-12-23T06:11:14Z"
     },
     {
      "source": "The Hindu",
@@ -235,84 +159,409 @@
     },
     {
      "source": "Euronews",
-     "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+     "title": "New Israeli PM Eisenkot arrives in US ahead of first face-to-face talks with Trump",
      "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
      "publishedAt": "2026-12-22T06:54:30Z"
     },
     {
      "source": "Sky News",
-     "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-     "url": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+     "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+     "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
      "publishedAt": "2026-12-22T08:13:00Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran",
+     "url": "https://www.rfi.fr/en/international/20261222-israel-s-eisenkot-heads-to-florida-for-first-talks-with-trump-on-gaza-and-iran",
+     "publishedAt": "2026-12-22T11:20:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Trump gears up for high-stakes meeting with new Israeli prime minister",
+     "url": "https://www.cbsnews.com/video/trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister/",
+     "publishedAt": "2026-12-22T13:57:40Z"
     }
    ]
   },
   {
-   "id": "68918175d92e",
-   "rank": 3,
-   "score": 6.525,
-   "category": "politika",
-   "title": "US House Unanimously Passes Bill Tightening AI Chip Exports to China",
-   "summary": "The US House of Representatives unanimously passed legislation on Monday to tighten export controls on advanced semiconductor chips to China. The bill, known as the Export Controls Modernisation Act, was sent to President Donald Trump for signature. China and the European Union have criticized the bill.",
-   "whyItMatters": "The legislation was passed amid backlash related to the Nvidia scandal and allegations of chip diversion to China.",
-   "location": "United States",
-   "sourceCount": 8,
+   "id": "9b03cc9966ab",
+   "rank": 2,
+   "score": 10.285,
+   "category": "konflikt",
+   "title": "Russian Ballistic Missile Strikes Hit Kyiv and Zaporizhzhia Ahead of Ceasefires",
+   "summary": "Russian forces conducted ballistic missile attacks on Kyiv and Zaporizhzhia on Tuesday, striking infrastructure and residential buildings. Ukrainian President Volodymyr Zelensky stated that Ukraine successfully struck a Russian military target with a locally manufactured ballistic missile for the first time. Reports indicate that the attacks resulted in multiple fatalities across southeastern Ukraine.",
+   "whyItMatters": "Zelensky's claim marks a significant milestone in Ukraine's wartime military buildup.",
+   "location": "Ukraine",
+   "sourceCount": 11,
    "regions": [
     "europe",
     "asia",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-22T08:44:34Z",
+   "lastSeen": "2026-12-23T07:49:01Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
+     "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+     "publishedAt": "2026-12-22T16:03:45Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "What we know about Ukraine's new ballistic missile",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-22T20:04:03Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "publishedAt": "2026-12-23T00:18:25Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+     "publishedAt": "2026-12-23T00:52:58Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+     "publishedAt": "2026-12-23T07:49:01Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
+     "url": "https://www.straitstimes.com/world/europe/russian-attacks-on-kyiv-hit-apartment-buildings-injure-two",
+     "publishedAt": "2026-12-22T17:51:12Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+     "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
+     "publishedAt": "2026-12-22T14:40:56Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+     "publishedAt": "2026-12-22T16:49:21Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+     "publishedAt": "2026-12-22T17:59:16Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+     "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+     "publishedAt": "2026-12-22T23:18:12Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+     "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+     "publishedAt": "2026-12-22T20:37:56Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Ukraine strikes 2 bridges linking Crimea to Russian-occupied part of Kherson Oblast, military confirms",
+     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
+     "publishedAt": "2026-12-22T08:44:34Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+     "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+     "publishedAt": "2026-12-22T09:04:33Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense",
+     "url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
+     "publishedAt": "2026-12-22T19:08:18Z"
+    }
+   ]
+  },
+  {
+   "id": "fa88fb26ea00",
+   "rank": 3,
+   "score": 7.744,
+   "category": "spolecnost",
+   "title": "Clint Eastwood Dies at 96",
+   "summary": "Clint Eastwood, an actor and Oscar-winning director, has died at the age of 96. A spokesperson for the Eastwood family stated that he died peacefully of natural causes on Tuesday at his ranch in Carmel, California.",
+   "whyItMatters": "Eastwood was a monumental figure in movie-making, known for roles such as Dirty Harry and \"the Man with No Name\" before achieving success as a director.",
+   "location": "United States",
+   "sourceCount": 6,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
     "americas"
    ],
-   "firstSeen": "2026-12-21T12:28:47Z",
-   "lastSeen": "2026-12-22T09:50:54Z",
+   "firstSeen": "2026-12-23T02:07:09Z",
+   "lastSeen": "2026-12-23T07:57:00Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "The Guardian",
-     "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-     "publishedAt": "2026-12-21T21:56:24Z"
+     "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+     "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+     "publishedAt": "2026-12-23T02:07:09Z"
     },
     {
      "source": "South China Morning Post",
-     "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
-     "publishedAt": "2026-12-21T22:41:37Z"
+     "title": "Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96",
+     "publishedAt": "2026-12-23T02:11:31Z"
     },
     {
-     "source": "France 24",
-     "title": "US lawmakers unanimously pass bill tightening AI chip exports to China",
-     "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-     "publishedAt": "2026-12-22T00:22:19Z"
+     "source": "Deutsche Welle",
+     "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-23T04:01:00Z"
     },
     {
-     "source": "The Guardian",
-     "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-     "publishedAt": "2026-12-22T00:59:17Z"
+     "source": "Al Jazeera",
+     "title": "Clint Eastwood dead at 96",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+     "publishedAt": "2026-12-23T04:34:14Z"
     },
     {
-     "source": "BBC News",
-     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-22T06:54:51Z"
+     "source": "Al Jazeera",
+     "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+     "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+     "publishedAt": "2026-12-23T05:32:08Z"
     },
     {
-     "source": "France 24",
-     "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
-     "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
-     "publishedAt": "2026-12-22T09:27:49Z"
+     "source": "Deutsche Welle",
+     "title": "Hollywood monument Clint Eastwood has died",
+     "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-23T07:57:00Z"
     },
     {
      "source": "The Straits Times",
-     "title": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings",
-     "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
-     "publishedAt": "2026-12-21T21:51:13Z"
+     "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+     "url": "https://www.straitstimes.com/world/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96",
+     "publishedAt": "2026-12-23T02:28:49Z"
     },
     {
-     "source": "Sky News",
-     "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-     "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
-     "publishedAt": "2026-12-22T01:29:00Z"
+     "source": "Los Angeles Times",
+     "title": "Clint Eastwood's complicated, colorful political history in California",
+     "url": "https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california",
+     "publishedAt": "2026-12-23T04:17:58Z"
+    }
+   ]
+  },
+  {
+   "id": "6e4371da8f63",
+   "rank": 4,
+   "score": 6.47,
+   "category": "veda",
+   "title": "SpaceX achieves historic double catch of Starship rocket",
+   "summary": "SpaceX successfully recovered both the booster and the upper stage of its Starship spacecraft during a recent test flight. This event marked the first time both stages of an orbital rocket have been recovered.",
+   "whyItMatters": "The double catch is considered a milestone for rocket reusability.",
+   "location": "Texas",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-22T20:13:34Z",
+   "lastSeen": "2026-12-23T00:47:26Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-22T20:13:34Z"
+    },
+    {
+     "source": "France 24",
+     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "publishedAt": "2026-12-22T20:17:52Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "SpaceX catches Starship after booster in milestone for rocket reusability",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+     "publishedAt": "2026-12-22T20:31:23Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "SpaceX completes historic double-catch of orbital rocket",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+     "publishedAt": "2026-12-23T00:47:26Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+     "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+     "publishedAt": "2026-12-22T21:20:44Z"
+    }
+   ]
+  },
+  {
+   "id": "6d02c3793fae",
+   "rank": 5,
+   "score": 6.24,
+   "category": "politika",
+   "title": "Protests Against Governments Occur in India, Israel, and Lebanon",
+   "summary": "Anti-government protests are taking place in India, Israel, and Lebanon. In Israel, thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, with demonstrations sometimes targeting the Arab minority. Hezbollah has also increased anti-government protests in Lebanon, blocking roads across Beirut and other areas.",
+   "whyItMatters": null,
+   "location": "India, Israel, Lebanon",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "americas",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2026-12-22T07:46:08Z",
+   "lastSeen": "2026-12-23T06:48:53Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "India bans foreigners from joining anti-government protests",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-22T07:46:08Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "publishedAt": "2026-12-22T20:41:36Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Anti-Eisenkot government protests in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+     "publishedAt": "2026-12-23T01:48:47Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Hezbollah steps up anti-government protests in Lebanon",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
+     "publishedAt": "2026-12-23T06:48:53Z"
+    }
+   ]
+  },
+  {
+   "id": "3da9b881a130",
+   "rank": 6,
+   "score": 6.188,
+   "category": "konflikt",
+   "title": "Drone Strike in Iraq Kills Several Iranians and One Iraqi",
+   "summary": "A drone strike occurred on Monday in southern Iraq, specifically in Dhi Qar province on the highway linking Basra and Baghdad. The attack killed at least three Iranians and one Iraqi militant. Iran has accused the United States of the strike.",
+   "whyItMatters": "Iraq's prime minister condemned the attack as a violation of sovereignty, and Iran has vowed 'painful revenge' against its enemies.",
+   "location": "Iraq",
+   "sourceCount": 7,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-22T03:32:58Z",
+   "lastSeen": "2026-12-23T04:33:28Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Drone Strike in Iraq Kills Several Iranians",
+     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+     "publishedAt": "2026-12-22T03:32:58Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-22T12:47:13Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+     "publishedAt": "2026-12-22T13:27:25Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+     "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+     "publishedAt": "2026-12-22T12:48:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
+     "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+     "publishedAt": "2026-12-22T13:44:12Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+     "publishedAt": "2026-12-22T16:58:40Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Iran vows ‘decisive and harsh response’ after attack in Iraq",
+     "url": "https://www.thehindu.com/news/international/iran-vows-decisive-and-harsh-response-after-attack-in-iraq/article71847656.ece",
+     "publishedAt": "2026-12-23T04:33:28Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+     "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+     "publishedAt": "2026-12-22T22:27:51Z"
+    }
+   ]
+  },
+  {
+   "id": "0614b14ab074",
+   "rank": 7,
+   "score": 4.857,
+   "category": "politika",
+   "title": "U.S. Congress Passes Bill Tightening Chip Export Controls on China",
+   "summary": "U.S. lawmakers unanimously passed legislation on Monday, December 21, 2026, to tighten export controls on semiconductor chips critical to AI. The bill aims to restrict the export of advanced AI chips to China. President Trump indicated he would decide whether to sign the bipartisan legislation.",
+   "whyItMatters": "The new restrictions risk retaliatory measures from Beijing.",
+   "location": "United States",
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-22T06:46:28Z",
+   "lastSeen": "2026-12-22T23:40:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+     "publishedAt": "2026-12-22T15:19:38Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump leaves veto open for chip export curb Bill",
+     "url": "https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill",
+     "publishedAt": "2026-12-22T22:59:13Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US chip export Bills could reorder trade and risk retaliation",
+     "url": "https://www.straitstimes.com/world/united-states/us-chip-export-bills-could-reorder-trade-and-risk-retaliation",
+     "publishedAt": "2026-12-22T23:40:00Z"
     },
     {
      "source": "The Hindu",
@@ -327,353 +576,162 @@
      "publishedAt": "2026-12-22T07:15:53Z"
     },
     {
-     "source": "CNBC",
-     "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-     "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-     "publishedAt": "2026-12-21T12:28:47Z"
+     "source": "CBS News",
+     "title": "Congress passes sweeping measures to keep AI chips out of China",
+     "url": "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/",
+     "publishedAt": "2026-12-22T14:15:55Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "Trump's chip export dilemma pits allies against Congress",
+     "url": "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
+     "publishedAt": "2026-12-22T19:43:23Z"
     },
     {
      "source": "CNBC",
-     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "publishedAt": "2026-12-21T22:08:11Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Chip stocks fall after House passes bill tightening AI export controls",
-     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-     "publishedAt": "2026-12-22T09:50:54Z"
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "publishedAt": "2026-12-22T22:38:03Z"
     }
    ]
   },
   {
-   "id": "7055966dc987",
-   "rank": 4,
-   "score": 5.325,
-   "category": "politika",
-   "title": "Greenland PM says he prepared for a US seizure similar to Venezuela's Maduro",
-   "summary": "Greenland's Prime Minister, Jens-Frederik Nielsen, stated that his government had prepared for a potential capture by the United States earlier this year. The fears were likened to the capture of Venezuela's leader, Nicolás Maduro. Nielsen made these comments following tensions between US President Donald Trump, Denmark, and the Arctic island.",
-   "whyItMatters": "The comments come amid reactions from NATO allies to President Trump's demand to own Greenland.",
-   "location": "Greenland",
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "americas",
-    "asia"
-   ],
-   "firstSeen": "2026-12-21T16:47:35Z",
-   "lastSeen": "2026-12-22T03:14:00Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Greenland's PM says plan made in case he was seized by US",
-     "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-21T16:47:35Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Greenland leader feared being seized by U.S. like Venezuela’s Maduro",
-     "url": "https://www.washingtonpost.com/world/2026/12/21/greenland-leader-feared-being-seized-by-us-like-venezuelas-maduro/",
-     "publishedAt": "2026-12-21T22:23:35Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Greenland had prepared for US to seize prime minister like Maduro",
-     "url": "https://www.scmp.com/news/world/europe/article/3378928/greenland-had-prepared-us-seize-prime-minister-maduro",
-     "publishedAt": "2026-12-22T02:54:18Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro",
-     "url": "https://abcnews.com/International/wireStory/greenland-government-prepared-us-capture-prime-minister-venezuelas-139095556",
-     "publishedAt": "2026-12-21T17:11:01Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Greenland's PM says he feared Maduro-style US military capture",
-     "url": "https://news.sky.com/story/greenlands-pm-says-he-feared-maduro-style-us-military-capture-13626662",
-     "publishedAt": "2026-12-22T03:14:00Z"
-    }
-   ]
-  },
-  {
-   "id": "02c208279ac3",
-   "rank": 5,
-   "score": 4.939,
-   "category": "konflikt",
-   "title": "Iran Claims Missile, Drone Attack on US Patriot System in Kuwait",
-   "summary": "Iran's Islamic Revolutionary Guard Corps stated on Tuesday that it targeted a US Patriot missile defense system at a military base in Kuwait. Kuwait's army reported that its air defenses were responding to hostile missile and drone threats.",
-   "whyItMatters": "The incident involves Gulf states being targeted amid a conflict that began with US-Israeli strikes on Iran.",
-   "location": "Kuwait",
-   "sourceCount": 5,
-   "regions": [
-    "asia",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-21T22:09:53Z",
-   "lastSeen": "2026-12-22T08:14:20Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
-     "publishedAt": "2026-12-22T03:13:26Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-     "publishedAt": "2026-12-22T08:14:20Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
-     "url": "https://www.straitstimes.com/world/middle-east/kuwaits-army-says-it-is-responding-to-hostile-drone-and-missile-threats",
-     "publishedAt": "2026-12-21T22:09:53Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system",
-     "url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
-     "publishedAt": "2026-12-22T03:25:24Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
-     "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
-     "publishedAt": "2026-12-22T00:18:08Z"
-    }
-   ]
-  },
-  {
-   "id": "8a926f31539f",
-   "rank": 6,
-   "score": 4.9,
-   "category": "veda",
-   "title": "SpaceX successfully catches Starship booster during test flight",
-   "summary": "SpaceX launched its Starship rocket from Texas on Monday and successfully caught its Super Heavy booster at the launch pad. This marked the first time the company attempted to recover both stages of the vehicle. The upper stage is scheduled to return on Tuesday after releasing 24 Starlink satellites.",
-   "whyItMatters": "The test is part of an effort to achieve a fully reusable rocket.",
-   "location": "Texas",
-   "sourceCount": 4,
-   "regions": [
-    "europe",
-    "mideast",
-    "asia"
-   ],
-   "firstSeen": "2026-12-21T21:20:05Z",
-   "lastSeen": "2026-12-22T10:09:11Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "SpaceX successfully catches booster after Starship rocket launch",
-     "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-21T22:13:31Z"
-    },
-    {
-     "source": "France 24",
-     "title": "SpaceX launches world's largest rocket, successfully catches booster",
-     "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
-     "publishedAt": "2026-12-22T02:16:08Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "SpaceX catches Starship booster, part one of double catch",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-     "publishedAt": "2026-12-22T02:33:04Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "SpaceX launches Starship in bid for first full rocket recovery",
-     "url": "https://www.straitstimes.com/world/united-states/spacex-launches-16th-starship-aiming-for-first-tower-catch-of-entire-vehicle",
-     "publishedAt": "2026-12-21T21:20:05Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-     "url": "https://www.straitstimes.com/world/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery",
-     "publishedAt": "2026-12-22T10:09:11Z"
-    }
-   ]
-  },
-  {
-   "id": "184139304c9a",
-   "rank": 7,
-   "score": 4.402,
-   "category": "konflikt",
-   "title": "Ukrainian Strikes Cause Suspension of Rail Traffic on Crimean Bridge",
-   "summary": "Ukraine conducted strikes on the Kerch Bridge, which connects mainland Russia to the occupied Crimean Peninsula. Following the attacks, rail traffic was suspended across the bridge as officials inspected the structure for damage. Russian regional head Volodymyr Saldo claimed more than 10 drones were launched at the crossing.",
-   "whyItMatters": "The Kerch Bridge serves as a key supply route for fuel and ammunition for Russian forces fighting in the south of Ukraine.",
-   "location": "Crimean Peninsula",
-   "sourceCount": 6,
-   "regions": [
-    "europe",
-    "americas"
-   ],
-   "firstSeen": "2026-12-21T09:41:29Z",
-   "lastSeen": "2026-12-22T08:44:34Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-21T09:41:29Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
-     "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-     "publishedAt": "2026-12-21T10:14:39Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Ukrainian strikes knock out rail service on Crimean Bridge",
-     "url": "https://www.washingtonpost.com/world/2026/12/21/ukrainian-strikes-knock-out-rail-service-crimean-bridge/",
-     "publishedAt": "2026-12-21T11:54:42Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-     "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-     "publishedAt": "2026-12-21T13:49:18Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
-     "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
-     "publishedAt": "2026-12-21T13:38:17Z"
-    },
-    {
-     "source": "Kyiv Independent",
-     "title": "Ukraine reportedly strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast",
-     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
-     "publishedAt": "2026-12-22T08:44:34Z"
-    }
-   ]
-  },
-  {
-   "id": "a34b5693a936",
+   "id": "4766b37abaa2",
    "rank": 8,
-   "score": 4.197,
-   "category": "spolecnost",
-   "title": "Australia warns of increasing cyberattacks from offshore criminal networks",
-   "summary": "Australian intelligence officials stated that cyberattacks on businesses and public institutions are increasing in frequency and sophistication. Officials believe these attacks are being carried out by well-resourced offshore criminal networks rather than state actors.",
-   "whyItMatters": "Prime Minister Anthony Albanese convened a meeting with state and territory leaders to address the growing threat.",
-   "location": "Australia",
-   "sourceCount": 3,
-   "regions": [
-    "asia",
-    "europe",
-    "mideast"
-   ],
-   "firstSeen": "2026-12-22T00:46:28Z",
-   "lastSeen": "2026-12-22T04:15:33Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "Australia blames ‘capable cybercriminals’ for hacks amid warning of next wave",
-     "url": "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks",
-     "publishedAt": "2026-12-22T00:46:28Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
-     "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
-     "publishedAt": "2026-12-22T03:29:42Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-     "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-     "publishedAt": "2026-12-22T04:15:33Z"
-    }
-   ]
-  },
-  {
-   "id": "424bcc74205c",
-   "rank": 9,
-   "score": 3.92,
-   "category": "zdravi",
-   "title": "China Confirms First MERS Virus Cases Since 2015 in Urumqi",
-   "summary": "The World Health Organization reported that China confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death. The cases were confirmed in Urumqi, the capital of China’s Xinjiang region.",
-   "whyItMatters": "The UN health agency advised against travel restrictions on China.",
-   "location": "China",
+   "score": 4.06,
+   "category": "pravo",
+   "title": "US Homeland Security Orders Somali Refugees to Leave by February 15",
+   "summary": "The US Department of Homeland Security has ordered Somali nationals with refugee status to leave the country by February 15 or face deportation. Over 4,000 legally admitted Somali refugees are subject to this deadline, according to reports.",
+   "whyItMatters": "A new lawsuit has been filed challenging the order as unconstitutional.",
+   "location": "United States",
    "sourceCount": 3,
    "regions": [
     "europe",
     "mideast",
     "asia"
    ],
-   "firstSeen": "2026-12-21T05:58:56Z",
-   "lastSeen": "2026-12-22T07:55:59Z",
+   "firstSeen": "2026-12-23T00:00:23Z",
+   "lastSeen": "2026-12-23T04:54:18Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "The Guardian",
-     "title": "China confirms first Mers virus cases since 2015, including one death",
-     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-     "publishedAt": "2026-12-21T05:58:56Z"
+     "title": "US homeland security orders Somali refugees to leave country or be deported",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+     "publishedAt": "2026-12-23T00:55:17Z"
     },
     {
      "source": "Al Jazeera",
-     "title": "MERS cases confirmed in China: Here’s what you need to know",
-     "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-     "publishedAt": "2026-12-22T07:55:59Z"
+     "title": "US says all Somali refugees must leave by February 15 or face deportation",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+     "publishedAt": "2026-12-23T04:54:18Z"
     },
     {
-     "source": "The Hindu",
-     "title": "China tells WHO of first MERS cases since 2015, including death",
-     "url": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
-     "publishedAt": "2026-12-21T07:17:35Z"
+     "source": "The Straits Times",
+     "title": "US Homeland Security gives Somali refugees two months to leave",
+     "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+     "publishedAt": "2026-12-23T00:00:23Z"
     }
    ]
   },
   {
-   "id": "000a662c293d",
-   "rank": 10,
-   "score": 3.552,
-   "category": "pravo",
-   "title": "Man Sentenced to Life for Drugging and Raping Wife",
-   "summary": "Philip Young, a 50-year-old British man, was sentenced to at least 24 years in prison for drugging and raping his ex-wife, Joanne Young. Prosecutors described the case as a prolonged campaign of sexual violence where he secretly drugged her and invited other men to sexually assault her.",
-   "whyItMatters": "The case has been noted as echoing the case of Gisèle Pelicot in France.",
-   "location": "United Kingdom",
-   "sourceCount": 4,
+   "id": "5c1e4f2cbeb8",
+   "rank": 9,
+   "score": 3.97,
+   "category": "politika",
+   "title": "Trump Administration to Sell American Red Cross Headquarters",
+   "summary": "President Donald Trump announced his administration agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million. The sale is to the non-profit foundation he established to build a post-presidential library. Democratic congressional leaders have pledged to block the deal.",
+   "whyItMatters": "Democrats have accused President Trump of corruption and an abuse of presidential power regarding the deal.",
+   "location": "United States",
+   "sourceCount": 5,
    "regions": [
-    "americas",
+    "asia",
     "europe"
    ],
-   "firstSeen": "2026-12-21T16:48:31Z",
-   "lastSeen": "2026-12-22T09:30:46Z",
+   "firstSeen": "2026-12-22T17:42:26Z",
+   "lastSeen": "2026-12-23T02:25:00Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "The New York Times",
-     "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-     "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-     "publishedAt": "2026-12-21T18:45:22Z"
+     "source": "South China Morning Post",
+     "title": "Trump says American Red Cross building to become part of White House",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+     "publishedAt": "2026-12-22T17:42:26Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Inside Trump's $25m deal to buy American Red Cross building",
+     "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-22T23:17:10Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-23T01:08:35Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump says Red Cross building to become part of White House complex",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-red-cross-building-to-become-part-of-white-house-complex",
+     "publishedAt": "2026-12-22T19:28:04Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump eyes historic Red Cross headquarters for White House expansion",
+     "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
+     "publishedAt": "2026-12-22T18:28:04Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump plans to use Red Cross site for White House offices",
+     "url": "https://www.japantimes.co.jp/news/2026/12/23/world/politics/trump-red-cross-white-house/",
+     "publishedAt": "2026-12-23T02:25:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a020a998cede",
+   "rank": 10,
+   "score": 3.92,
+   "category": "ekonomika",
+   "title": "Senegal Secures $2 Billion IMF Loan Amid Debt Crisis",
+   "summary": "Senegal secured a $2 billion loan from the International Monetary Fund (IMF) as part of a rescue program. The nation is also facing negotiations for $6.55 billion in creditor relief to address an $11.3 billion financing gap. President Bassirou Diomaye Faye welcomed the IMF approval.",
+   "whyItMatters": "The loan is intended to help Senegal address a debt crisis fueled by years of undisclosed borrowing.",
+   "location": "Senegal",
+   "sourceCount": 3,
+   "regions": [
+    "mideast",
+    "europe",
+    "africa"
+   ],
+   "firstSeen": "2026-12-22T16:37:54Z",
+   "lastSeen": "2026-12-23T06:55:45Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+     "publishedAt": "2026-12-23T00:33:28Z"
     },
     {
      "source": "France 24",
-     "title": "Ex-husband of Joanne Young guilty of drugging, raping wife",
-     "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife",
-     "publishedAt": "2026-12-22T09:30:46Z"
+     "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+     "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+     "publishedAt": "2026-12-23T01:54:07Z"
     },
     {
-     "source": "CBS News",
-     "title": "Man jailed for drugging and raping wife, inviting others to take part",
-     "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
-     "publishedAt": "2026-12-21T16:48:31Z"
+     "source": "Africanews",
+     "title": "Senegal president welcomes $2 billion IMF bailout loan",
+     "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+     "publishedAt": "2026-12-22T16:37:54Z"
     },
     {
-     "source": "RFI",
-     "title": "UK man who raped wife in Pelicot-like case handed minimum 24-year jail term",
-     "url": "https://www.rfi.fr/en/international/20261221-uk-man-who-raped-wife-in-pelicot-like-case-handed-minimum-24-year-jail-term",
-     "publishedAt": "2026-12-21T21:19:59Z"
+     "source": "Africanews",
+     "title": "'Funding our children's future': Senegal's finance minister defends IMF bailout",
+     "url": "http://www.africanews.com/2026/12/23/funding-our-childrens-future-senegals-finance-minister-defends-imf-bailout/",
+     "publishedAt": "2026-12-23T06:55:45Z"
     }
    ]
   }

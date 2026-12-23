@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-23",
+ "overview": "Gli eventi globali di oggi includono incontri diplomatici tra funzionari statunitensi e israeliani, operazioni militari in corso nel Medio Oriente, nonché significativi sviluppi legislativi ed economici negli Stati Uniti e in altre nazioni. L'attenzione internazionale resta concentrata sulle tensioni geopolitiche, mentre vengono segnalati anche importanti traguardi tecnologici e tappe culturali.",
+ "events": {
+  "5c2e406fe89a": {
+   "title": "Trump incontra il nuovo primo ministro israeliano Eisenkot; nessuna azione immediata contro l'Iran prevista",
+   "summary": "Il presidente degli Stati Uniti Donald Trump ha incontrato il primo ministro israeliano Gadi Eisenkot in Florida per il loro primo incontro. Durante i colloqui, Trump ha affermato che gli Stati Uniti non hanno alcun piano immediato per nuove azioni militari contro l'Iran. Le discussioni hanno riguardato anche Gaza, Siria e Libano.",
+   "whyItMatters": "L'incontro è considerato potenzialmente un segnale di un cambiamento nella politica statunitense riguardo a Israele e all'Iran, in seguito al cambio di guida israeliana.",
+   "location": "Stati Uniti"
+  },
+  "9b03cc9966ab": {
+   "title": "Colpi di missili balistici russi colpiscono Kiev e Zaporizhzhia prima dei cessate il fuoco",
+   "summary": "Martedì le forze russe hanno effettuato attacchi con missili balistici contro Kiev e Zaporizhzhia, colpendo infrastrutture ed edifici residenziali. Il presidente ucraino Volodymyr Zelensky ha dichiarato che l'Ucraina ha colpito con successo un obiettivo militare russo con un missile balistico prodotto localmente, per la prima volta. Secondo i rapporti, gli attacchi hanno causato diverse vittime nel sud-est dell'Ucraina.",
+   "whyItMatters": "L'affermazione di Zelensky segna una tappa significativa nella preparazione militare dell'Ucraina in tempo di guerra.",
+   "location": "Ucraina"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood muore all'età di 96 anni",
+   "summary": "Clint Eastwood, attore e regista vincitore di un Oscar, è morto all'età di 96 anni. Un portavoce della famiglia Eastwood ha dichiarato che è deceduto serenamente per cause naturali martedì nel suo ranch a Carmel, in California.",
+   "whyItMatters": "Eastwood è stata una figura monumentale nel mondo del cinema, nota per ruoli come quello di Harry il Sucido e \"l'uomo senza nome\", prima di raggiungere il successo come regista.",
+   "location": "Stati Uniti"
+  },
+  "6e4371da8f63": {
+   "title": "SpaceX realizza un doppio recupero storico del razzo Starship",
+   "summary": "SpaceX ha recuperato con successo sia il booster sia lo stadio superiore della sua navicella spaziale Starship durante un recente volo di prova. Questo evento ha segnato la prima volta in cui entrambi gli stadi di un razzo orbitale sono stati recuperati.",
+   "whyItMatters": "Il doppio recupero è considerato una pietra miliare per la riutilizzabilità dei razzi.",
+   "location": "Texas"
+  },
+  "6d02c3793fae": {
+   "title": "Proteste contro i governi si verificano in India, Israele e Libano",
+   "summary": "In India, Israele e Libano si stanno svolgendo proteste antigovernative. In Israele, migliaia di israeliani di destra si sono radunati contro il governo del primo ministro Gadi Eisenkot, con manifestazioni che talvolta prendono di mira la minoranza araba. Anche Hezbollah ha intensificato le proteste antigovernative in Libano, bloccando strade in tutta Beirut e in altre aree.",
+   "whyItMatters": null,
+   "location": "India, Israele, Libano"
+  },
+  "3da9b881a130": {
+   "title": "Attacco con droni in Iraq uccide diversi iraniani e un iracheno",
+   "summary": "Lunedì si è verificato un attacco con droni nel sud dell'Iraq, precisamente nella provincia di Dhi Qar, sull'autostrada che collega Bassora e Baghdad. L'attacco ha ucciso almeno tre iraniani e un militante iracheno. L'Iran ha accusato gli Stati Uniti dell'attacco.",
+   "whyItMatters": "Il primo ministro iracheno ha condannato l'attacco come violazione della sovranità, e l'Iran ha giurato una \"dolorosa vendetta\" contro i suoi nemici.",
+   "location": "Iraq"
+  },
+  "0614b14ab074": {
+   "title": "Il Congresso degli Stati Uniti approva un disegno di legge che inasprisce i controlli sulle esportazioni di chip verso la Cina",
+   "summary": "I legislatori statunitensi hanno approvato all'unanimità lunedì 21 dicembre 2026 una normativa per rafforzare i controlli sull'esportazione dei chip semiconduttori fondamentali per l'IA. Il disegno di legge mira a limitare l'esportazione di chip avanzati per l'IA verso la Cina. Il presidente Trump ha indicato che deciderà se firmare la normativa bipartisan.",
+   "whyItMatters": "Le nuove restrizioni rischiano di scatenare misure di rappresaglia da Pechino.",
+   "location": "Stati Uniti"
+  },
+  "4766b37abaa2": {
+   "title": "La Sicurezza Interna degli Stati Uniti ordina ai rifugiati somali di partire entro il 15 febbraio",
+   "summary": "Il Dipartimento della Sicurezza Interna degli Stati Uniti ha ordinato ai cittadini somali con status di rifugiato di lasciare il Paese entro il 15 febbraio, altrimenti rischiano la deportazione. Secondo quanto riportato, oltre 4.000 rifugiati somali ammessi legalmente sono soggetti a questo termine.",
+   "whyItMatters": "È stata presentata una nuova causa che contesta l'ordinanza, definendola incostituzionale.",
+   "location": "Stati Uniti"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Amministrazione Trump venderà la sede della Croce Rossa Americana",
+   "summary": "Il presidente Donald Trump ha annunciato che la sua amministrazione ha accettato di vendere la storica sede di Washington della Croce Rossa Americana per 25 milioni di dollari statunitensi. La vendita avviene alla fondazione senza scopo di lucro da lui istituita per creare una biblioteca post-presidenziale. I leader democratici del Congresso si sono impegnati a bloccare l'accordo.",
+   "whyItMatters": "I democratici hanno accusato il presidente Trump di corruzione e di abuso del potere presidenziale in relazione all'accordo.",
+   "location": "Stati Uniti"
+  },
+  "a020a998cede": {
+   "title": "Il Senegal ottiene un prestito di 2 miliardi di dollari dal FMI nel mezzo della crisi del debito",
+   "summary": "Il Senegal ha ottenuto un prestito di 2 miliardi di dollari dal Fondo Monetario Internazionale (FMI) nell'ambito di un programma di salvataggio. Il Paese è inoltre impegnato in negoziati per ottenere agevolazioni creditizie per 6,55 miliardi di dollari, al fine di colmare un fabbisogno di finanziamenti di 11,3 miliardi di dollari. Il presidente Bassirou Diomaye Faye ha accolto con favore l'approvazione del FMI.",
+   "whyItMatters": "Il prestito è destinato ad aiutare il Senegal ad affrontare una crisi del debito alimentata da anni di prestiti non resi noti.",
+   "location": "Senegal"
+  }
+ }
+}

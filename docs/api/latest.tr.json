@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-22",
- "overview": "Bugünkü küresel gelişmeler, BM Güvenlik Konseyi'nin geçici Genel Sekreter önerisi ve dünya liderleri arasında planlanan üst düzey görüşmeler de dahil olmak üzere uluslararası politikada önemli gelişmelere sahne oluyor. Askeri ve teknolojik faaliyetler de öne çıkıyor; Kuveyt'te füze saldırılarına ve bir test uçuşu sırasında SpaceX itici roketinin başarılı şekilde geri kazanılmasına dair raporlar yer alıyor.",
+ "date": "2026-12-23",
+ "overview": "Bugünkü küresel gelişmeler arasında ABD ve İsrail yetkilileri arasındaki diplomatik görüşmeler, Orta Doğu'da süregelen askeri harekâtlar ile Amerika Birleşik Devletleri ve diğer ülkelerdeki önemli yasama ve ekonomik gelişmeler yer alıyor. Uluslararası odak jeopolitik gerilimler üzerinde seyrederken, büyük teknolojik başarılar ve kültürel dönüm noktalarına da yer veriliyor.",
  "events": {
-  "d3555a963f4d": {
-   "title": "BM Güvenlik Konseyi, Catherine Pollard'ı Geçici Genel Sekreter olarak öneriyor",
-   "summary": "BM Güvenlik Konseyi, içeriden bir kişi olan Catherine Pollard'ı geçici genel sekreter olarak görev yapması için önerdi. Bu öneri, Güvenlik Konseyi'nin görev süresi sona eren Genel Sekreter Antonio Guterres'in halefi konusunda anlaşamamasının ardından geldi. Geçici atama, örgütü önümüzdeki iki ay boyunca yönetecek.",
-   "whyItMatters": "Bir geçici liderin atanması, BM için zorlu bir yılı noktalıyor.",
-   "location": "Birleşmiş Milletler"
-  },
-  "8caa00beff70": {
-   "title": "İsrail Başbakanı Gadi Eisenkot, Donald Trump ile İlk Kez Görüşecek",
-   "summary": "İsrail Başbakanı Gadi Eisenkot'un Salı günü Mar-a-Lago'da ABD Başkanı Donald Trump ile görüşmesi planlanıyor. Bu görüşme, Eisenkot'un göreve geldiğinden bu yana Trump ile ilk kez bir araya gelmesi anlamına geliyor. Görüşmede iki ülke arasındaki gergin ilişkilerin ele alınması bekleniyor.",
-   "whyItMatters": "Toplantı, Gazze ve İran'daki savaşların ve Batı Şeria'daki yerleşimci şiddetinin etkilediği ittifakı onarma girişimi olarak görülüyor.",
+  "5c2e406fe89a": {
+   "title": "Trump, İsrail'in yeni Başbakanı Eisenkot ile görüştü; yakın vadede İran'a yönelik bir eylem planlanmıyor",
+   "summary": "ABD Başkanı Donald Trump, ilk görüşmeleri için Florida'da İsrail Başbakanı Gadi Eisenkot ile bir araya geldi. Görüşmeler sırasında Trump, ABD'nin İran'a karşı yeni askeri harekât için yakın vadede bir planı olmadığını belirtti. Görüşmeler ayrıca Gazze, Suriye ve Lübnan'ı da kapsadı.",
+   "whyItMatters": "Toplantı, İsrail liderliğindeki değişimin ardından ABD'nin İsrail ve İran'a ilişkin politikasında bir değişime işaret edebileceği şeklinde değerlendiriliyor.",
    "location": "Amerika Birleşik Devletleri"
   },
-  "68918175d92e": {
-   "title": "ABD Temsilciler Meclisi, Çin'e Yapılan YZ Çipi İhracatını Sıkılaştıran Yasa Tasarısını Oybirliğiyle Kabul Etti",
-   "summary": "ABD Temsilciler Meclisi, Pazartesi günü Çin'e yönelik gelişmiş yarı iletken çipler üzerindeki ihracat kontrollerini sıkılaştıran bir yasayı oybirliğiyle kabul etti. İhracat Kontrollerinin Modernizasyonu Yasası olarak bilinen tasarı, imzalanmak üzere Başkan Donald Trump'a gönderildi. Çin ve Avrupa Birliği tasarıyı eleştirdi.",
-   "whyItMatters": "Yasa, Nvidia skandalı ve çiplerin Çin'e aktarıldığı iddialarıyla ilgili tepkiler arasında kabul edildi.",
+  "9b03cc9966ab": {
+   "title": "Ateşkeslerden Önce Rus Balistik Füze Saldırıları Kiev ve Zaporijya'yı Vurdu",
+   "summary": "Rus kuvvetleri Salı günü Kiev ve Zaporijya'ya balistik füze saldırıları düzenleyerek altyapı ve konut binalarına isabet ettirdi. Ukrayna Devlet Başkanı Volodimir Zelenski, Ukrayna'nın yerel olarak üretilmiş bir balistik füzeyle ilk kez başarıyla bir Rus askeri hedefini vurduğunu açıkladı. Haberlere göre saldırılar, Güneydoğu Ukrayna genelinde çok sayıda can kaybına yol açtı.",
+   "whyItMatters": "Zelenski'nin açıklaması, Ukrayna'nın savaş dönemi askeri güçlenmesinde önemli bir dönüm noktasını işaret ediyor.",
+   "location": "Ukrayna"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood 96 Yaşında Hayatını Kaybetti",
+   "summary": "Oyuncu ve Oscar ödüllü yönetmen Clint Eastwood, 96 yaşında hayatını kaybetti. Eastwood ailesinin sözcüsü, Eastwood'un Salı günü Kaliforniya'nın Carmel kentindeki çiftliğinde doğal nedenlerle huzur içinde vefat ettiğini belirtti.",
+   "whyItMatters": "Eastwood, yönetmen olarak başarıya ulaşmadan önce Dirty Harry ve \"İsimsiz Adam\" gibi rollerle tanınan, sinema yapımında önemli bir isimdi.",
    "location": "Amerika Birleşik Devletleri"
   },
-  "7055966dc987": {
-   "title": "Grönland Başbakanı, Venezuela'nın Maduro'suna benzer bir ABD el koymasına hazırlandığını söyledi",
-   "summary": "Grönland Başbakanı Jens-Frederik Nielsen, hükümetinin bu yılın başlarında Amerika Birleşik Devletleri tarafından olası bir ele geçirilmeye hazırlandığını açıkladı. Endişeler, Venezuela lideri Nicolás Maduro'nun ele geçirilmesine benzetildi. Nielsen bu açıklamaları, ABD Başkanı Donald Trump, Danimarka ve Arktik adası arasındaki gerilimlerin ardından yaptı.",
-   "whyItMatters": "Yorumlar, NATO müttefiklerinin Başkan Trump'ın Grönland'a sahip olma talebine verdiği tepkilerin ortasında geldi.",
-   "location": "Grönland"
-  },
-  "02c208279ac3": {
-   "title": "İran, Kuveyt'te ABD'ye ait Patriot Sistemine Füze ve İHA Saldırısı Duyurdu",
-   "summary": "İran İslam Devrim Muhafızları Kuvvetleri Salı günü, Kuveyt'teki bir askeri üste bulunan ABD'ye ait Patriot füze savunma sistemini hedef aldığını açıkladı. Kuveyt ordusu, hava savunma sistemlerinin düşmanca füze ve insansız hava aracı tehditlerine yanıt verdiğini bildirdi.",
-   "whyItMatters": "Olay, ABD-İsrail'in İran'a düzenlediği saldırılarla başlayan bir çatışma sırasında Körfez ülkelerinin hedef alınmasını kapsıyor.",
-   "location": "Kuveyt"
-  },
-  "8a926f31539f": {
-   "title": "SpaceX, test uçuşu sırasında Starship itici roketini başarıyla yakaladı",
-   "summary": "SpaceX, Pazartesi günü Starship roketini Teksas'tan fırlattı ve Super Heavy itici motorunu fırlatma rampasında başarıyla yakaladı. Bu, şirketin aracın her iki aşamasını da geri kazanmaya ilk kez girişmesi anlamına geliyordu. Üst aşamanın, 24 Starlink uydusunu fırlattıktan sonra Salı günü dönmesi planlanıyor.",
-   "whyItMatters": "Test, tamamen yeniden kullanılabilir bir roket elde etme çabasının bir parçasıdır.",
+  "6e4371da8f63": {
+   "title": "SpaceX, Starship roketinde tarihi çift yakalama başarısına ulaştı",
+   "summary": "SpaceX, yakın zamanda gerçekleştirilen bir test uçuşunda Starship uzay aracının hem itici roketini hem de üst kademesini başarıyla geri kazandı. Bu olay, yörünge roketinin her iki kademesinin de ilk kez geri kazanılması anlamına geliyordu.",
+   "whyItMatters": "Çift yakalama, roketin yeniden kullanılabilirliği açısından bir dönüm noktası olarak kabul edilir.",
    "location": "Teksas"
   },
-  "184139304c9a": {
-   "title": "Ukrayna Saldırıları Kırım Köprüsünde Demiryolu Trafikinin Askıya Alınmasına Neden Oldu",
-   "summary": "Ukrayna, Rusya anakarasını işgal altındaki Kırım Yarımadası'na bağlayan Kerç Köprüsü'ne saldırılar düzenledi. Saldırıların ardından yetkililer yapının hasar durumunu incelediği için köprü üzerindeki demiryolu trafiği durduruldu. Rusya bölge başkanı Volodymyr Saldo, geçiş noktasına 10'dan fazla insansız hava aracının fırlatıldığını iddia etti.",
-   "whyItMatters": "Kerç Köprüsü, Ukrayna'nın güneyinde savaşan Rus kuvvetleri için yakıt ve mühimmat açısından kilit bir ikmal hattı işlevi görüyor.",
-   "location": "Kırım Yarımadası"
+  "6d02c3793fae": {
+   "title": "Hindistan, İsrail ve Lübnan'da Hükümetlere Karşı Protestolar Yaşanıyor",
+   "summary": "Hindistan, İsrail ve Lübnan'da hükümet karşıtı protestolar gerçekleşiyor. İsrail'de binlerce sağcı İsrailli, Başbakan Gadi Eisenkot'un hükümetine karşı toplandı; gösteriler bazen Arap azınlığı hedef alıyor. Hizbullah da Lübnan'da hükümet karşıtı protestoları artırarak Beyrut ve diğer bölgelerdeki yolları kapattı.",
+   "whyItMatters": null,
+   "location": "Hindistan, İsrail, Lübnan"
   },
-  "a34b5693a936": {
-   "title": "Avustralya, denizaşırı suç ağlarından gelen siber saldırıların arttığı konusunda uyarıyor",
-   "summary": "Avustralya istihbarat yetkilileri, işletmelere ve kamu kurumlarına yönelik siber saldırıların sıklığının ve karmaşıklığının arttığını belirtti. Yetkililer, bu saldırıların devlet aktörleri yerine kaynakları güçlü denizaşırı suç ağları tarafından gerçekleştirildiğine inanıyor.",
-   "whyItMatters": "Başbakan Anthony Albanese, artan tehditle ilgilenmek üzere eyalet ve bölge liderleriyle bir toplantı düzenledi.",
-   "location": "Avustralya"
+  "3da9b881a130": {
+   "title": "Irak'ta İHA Saldırısı Birkaç İranlıyı ve Bir Iraklını Öldürdü",
+   "summary": "Pazartesi günü Güney Irak'ta, özellikle Basra ile Bağdat'ı birbirine bağlayan otoyolda bulunan Dhi Qar eyaletinde bir insansız hava aracı saldırısı gerçekleşti. Saldırıda en az üç İranlı ve bir Iraklı militan hayatını kaybetti. İran, saldırıdan ABD'yi sorumlu tuttu.",
+   "whyItMatters": "Irak Başbakanı saldırıyı egemenliğin ihlali olarak kınadı ve İran düşmanlarına karşı \"acı verici bir intikam\" alacağına yemin etti.",
+   "location": "Irak"
   },
-  "424bcc74205c": {
-   "title": "Çin, Ürümqi'de 2015'ten Bu Yana İlk MERS Virüsü Vakalarını Doğruladı",
-   "summary": "Dünya Sağlık Örgütü, Çin'in bir ölüm de dahil olmak üzere Orta Doğu solunum sendromu koronavirüsü (MERS-CoV) enfeksiyonuna ilişkin üç vaka doğruladığını bildirdi. Vakalar, Çin'in Sincan bölgesinin başkenti Ürümqi'de doğrulandı.",
-   "whyItMatters": "BM sağlık ajansı, Çin'e yönelik seyahat kısıtlamalarına karşı çıktı.",
-   "location": "Çin"
+  "0614b14ab074": {
+   "title": "ABD Kongresi, Çin'e Yönelik Çip İhracat Kontrollerini Sıkılaştıran Yasa Tasarısını Kabul Etti",
+   "summary": "ABD'li milletvekilleri, 21 Aralık 2026 Pazartesi günü yapay zekâ için kritik olan yarı iletken çipler üzerindeki ihracat kontrollerini sıkılaştırmaya yönelik yasayı oybirliğiyle kabul etti. Yasa tasarısı, gelişmiş yapay zekâ çiplerinin Çin'e ihracatını kısıtlamayı amaçlıyor. Başkan Trump, iki partili yasayı imzalayıp imzalamayacağına kendisinin karar vereceğini belirtti.",
+   "whyItMatters": "Yeni kısıtlamalar, Pekin'den misilleme önlemleri riski taşıyor.",
+   "location": "Amerika Birleşik Devletleri"
   },
-  "000a662c293d": {
-   "title": "Kadınını Uyuşturup Tecavüz Ettiği İçin Adam Ömür Boyu Hapis Cezasına Çarptırıldı",
-   "summary": "50 yaşındaki İngiliz adam Philip Young, eski eşi Joanne Young'ı uyuşturucu verip tecavüz ettiği için en az 24 yıl hapis cezasına çarptırıldı. Savcılar, davayı ona gizlice uyuşturucu verdiği ve başka erkekleri de ona cinsel saldırıda bulunmaya davet ettiği uzun süreli bir cinsel şiddet kampanyası olarak nitelendirdi.",
-   "whyItMatters": "Dava, Fransa'daki Gisèle Pelicot davasını andırıyor olarak kaydedildi.",
-   "location": "Birleşik Krallık"
+  "4766b37abaa2": {
+   "title": "ABD İç Güvenlik Bakanlığı, Somalili mültecilere 15 Şubat'a kadar ülkeden ayrılmalarını emretti",
+   "summary": "ABD İç Güvenlik Bakanlığı, mülteci statüsünde olan Somalili vatandaşlara 15 Şubat'a kadar ülkeden ayrılmalarını, aksi halde sınır dışı edileceklerini emretti. Haberlere göre, yasal olarak kabul edilmiş 4.000'den fazla Somalili mülteci bu son tarihe tabidir.",
+   "whyItMatters": "Kararın anayasaya aykırı olduğunu ileri sürerek yeni bir dava açıldı.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Trump Yönetimi Amerikan Kızılhaçı Merkezini Satmayı Planlıyor",
+   "summary": "Başkan Donald Trump, yönetimininin Amerikan Kızılhaçı'nın tarihi Washington merkezini 25 milyon ABD dolarına satmayı kabul ettiğini açıkladı. Satış, başkanlıktan sonraki bir kütüphane kurmak için kurduğu kâr amacı gütmeyen vakfa yapılıyor. Demokrat Kongre liderleri anlaşmayı engellemeye söz verdi.",
+   "whyItMatters": "Demokratlar, Başkan Trump'ı bu anlaşma bağlamında yolsuzluk ve başkanlık yetkisinin kötüye kullanılmasıyla suçladı.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "a020a998cede": {
+   "title": "Senegal, Borç Krizi Ortasında 2 Milyar Dolarlık IMF Kredisini Garanti Altına Aldı",
+   "summary": "Senegal, bir kurtarma programı kapsamında Uluslararası Para Fonu'ndan (IMF) 2 milyar dolarlık kredi aldı. Ülke ayrıca 11,3 milyar dolarlık finansman açığını gidermek için alacaklılardan 6,55 milyar dolarlık rahatlama sağlanmasına yönelik müzakerelerle karşı karşıya. Cumhurbaşkanı Bassirou Diomaye Faye, IMF onayını memnuniyetle karşıladı.",
+   "whyItMatters": "Kredi, Senegal'in yıllarca açıklanmayan borçlanmaların körüklediği bir borç krizini ele almasına yardımcı olmayı amaçlamaktadır.",
+   "location": "Senegal"
   }
  }
 }

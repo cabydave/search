@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2026-12-23",
+ "overview": "A mai globális események közé tartoznak az Egyesült Államok és Izrael tisztviselői közötti diplomáciai találkozók, a Közel-Keleten folyamatban lévő katonai műveletek, valamint jelentős jogalkotási és gazdasági fejlemények az Egyesült Államokban és más országokban. A nemzetközi figyelem továbbra is a geopolitikai feszültségekre irányul, miközben jelentést tesznek nagy technológiai eredményekről és kulturális mérföldkövekről is.",
+ "events": {
+  "5c2e406fe89a": {
+   "title": "Trump találkozik Izrael új miniszterelnökével, Eisenkottal; nem terveznek közvetlen iráni lépést",
+   "summary": "Az Egyesült Államok elnöke, Donald Trump Floridában találkozott Izrael miniszterelnökével, Gadi Eisenkot-tal első találkozásuk alkalmából. A tárgyalások során Trump kijelentette, hogy az Egyesült Államoknak nincs közvetlen terv új katonai akcióra Irán ellen. A megbeszélések Gázát, Szíriát és Libanont is érintették.",
+   "whyItMatters": "Az ülést úgy tekintik, hogy potenciálisan jelezhet egy változást az Egyesült Államok Izrael és Irán vonatkozásában folytatott politikájában az izraeli vezetés váltása után.",
+   "location": "Egyesült Államok"
+  },
+  "9b03cc9966ab": {
+   "title": "Orosz ballisztikus rakétatalálatok érték Kijevet és Zaporizzsját a fegyverszünetek előtt",
+   "summary": "A orosz erők keddén ballisztikus rakétatámadásokat indítottak Kijev és Zaporizzsja ellen, infrastruktúrát és lakóépületeket sújtva. Volodimir Zelenszkij ukrán elnök azt nyilatkozta, hogy Ukrajna először sikeresen orosz katonai célpontot talált meg helyben gyártott ballisztikus rakétával. Jelentések szerint a támadások több halálesetet okoztak Délkelet-Ukrajna szerte.",
+   "whyItMatters": "Zelenszkij állítása jelentős mérföldkövet jelent Ukrajna háborús katonai felszerelésében.",
+   "location": "Ukrajna"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood 96 éves korában elhunyt",
+   "summary": "Clint Eastwood, színész és Oscar-díjas rendező 96 éves korában elhunyt. Az Eastwood-család szóvivője közölte, hogy kedden nyugodtan, természetes okból hunyt el a kaliforniai Carmelben található ranchján.",
+   "whyItMatters": "Eastwood monumentális alakja volt a filmkészítésnek; olyan szerepekkel vált ismertté, mint a Dirty Harry és a „Névtelen férfi”, mielőtt rendezőként sikerre tett szert.",
+   "location": "Egyesült Államok"
+  },
+  "6e4371da8f63": {
+   "title": "A SpaceX történelmi kettős fogást ér el a Starship rakétával",
+   "summary": "A SpaceX egy nemrégiben végrehajtott próbaletesülés során sikeresen visszanyerte Starship űrhajójának mind a hajtóműtömbjét, mind a felső szakaszát. Ez az esemény jelentette az első alkalommal, hogy egy pályára állító rakéta két szakasza is visszanyertetett.",
+   "whyItMatters": "A kettős befogást mérföldkőnek tekintik a rakéták újrafelhasználhatóságában.",
+   "location": "Texas"
+  },
+  "6d02c3793fae": {
+   "title": "Tüntetések a kormányok ellen zajlanak Indiában, Izraelben és Libanonban",
+   "summary": "Kormányellenes tüntetések folynak Indiában, Izraelben és Libanonban. Izraelben több ezer jobbközép izraeli gyűlt össze Gadi Eisenkot miniszterelnök kormánya ellen, a tüntetések néha az arab kisebbséget célozták meg. A Hezbollah szintén fokozta a kormányellenes tüntetéseket Libanonban, blokkolva a utakat egész Bejrútban és más területeken.",
+   "whyItMatters": null,
+   "location": "India, Izrael, Libanon"
+  },
+  "3da9b881a130": {
+   "title": "Dróncsapás Irakban: több iránt és egy iraki halálosult",
+   "summary": "Hétfőn dróncsapás történt Dél-Irakban, pontosabban a Dhi Qar tartományban, a Basrát és Bagdadot összekötő autópályán. A támadásban legalább három iráni és egy iraki militáns vesztette életét. Irán az Egyesült Államokat vádolta a csapással.",
+   "whyItMatters": "Irák miniszterelnöke az támadást a szuverenitás megsértéseként elítélte, és Irán „fájdalmas bosszút” esküdött meg ellenségeire.",
+   "location": "Irák"
+  },
+  "0614b14ab074": {
+   "title": "Az amerikai Kongresszus elfogadta a Kínára vonatkozó chipek kivitelének ellenőrzését szigorító törvényjavaslatot",
+   "summary": "Az Egyesült Államok törvényhozói 2026. december 21-én, hétfőn egyhangúlag elfogadtak jogszabályt az MI szempontjából kulcsfontosságú félvezetőchipekre vonatkozó kiviteli korlátozások szigorításáról. A törvényjavaslat célja, hogy korlátozza a fejlett MI-chipek Kínába történő kivitelét. Trump elnök jelezte, hogy dönt arról, aláírja-e a kétpárti jogszabályt.",
+   "whyItMatters": "Az új korlátozások kockázatát jelentik Peking ellentételező intézkedései.",
+   "location": "Egyesült Államok"
+  },
+  "4766b37abaa2": {
+   "title": "Az Egyesült Államok Nemzeti Biztonsági Hivatala elrendeli, hogy a szomáliai menekültek február 15-ig elhagyják az országot",
+   "summary": "Az Egyesült Államok Belbiztonsági Minisztériuma elrendelte, hogy a menekültstátusszal rendelkező szomáliai állampolgárok február 15-ig hagyják el az országot, különben kiutasításra számíthatnak. Jelentések szerint ennek a határidőnek több mint 4000 jogilag beengedett szomáliai menekült is alá van vetve.",
+   "whyItMatters": "Új per indult, amely a rendelet alkotmányellenességét vitatja.",
+   "location": "Egyesült Államok"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "A Trump-adminisztráció eladja az Amerikai Vöröskereszt székházát",
+   "summary": "Donald Trump elnök bejelentette, hogy kormánya hozzájárult ahhoz, hogy 25 millió amerikai dollárért eladja az Amerikai Vöröskereszt történelmi washingtoni központját. Az eladás a nonprofit alapítványnak történik, amelyet elnöki korszaka utáni könyvtár létrehozására hozott létre. A Demokrata Párt kongresszusi vezetői vállalták, hogy blokkolják a megállapodást.",
+   "whyItMatters": "A demokraták korrupcióval és a elnöki hatalom visszaélésével vádolták Trump elnököt a megállapodás kapcsán.",
+   "location": "Egyesült Államok"
+  },
+  "a020a998cede": {
+   "title": "Szenegal 2 milliárd dollárnyi IMF-hitelhez jut adósságválság közepette",
+   "summary": "Szenegal 2 milliárd dollár értékű hitelt szerezett a Nemzetközi Valutaalaptól (IMF) egy mentőprogram keretében. Az ország emellett tárgyalásokat folytat 6,55 milliárd dollárnyi hitelezői enyhítésről, hogy kezelje a 11,3 milliárd dolláros finanszírozási hiányt. Bassirou Diomaye Faye elnök üdvözölte az IMF jóváhagyását.",
+   "whyItMatters": "A hitel arra szolgál, hogy segítse Szenegált abban, hogy kezelje az évek óta nem nyilvánosított kölcsönzések által táplált adósságválságot.",
+   "location": "Szenegál"
+  }
+ }
+}

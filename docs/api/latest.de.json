@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-22",
- "overview": "Zu den globalen Ereignissen des Tages zählen bedeutende Entwicklungen in der internationalen Politik, darunter eine Empfehlung des UN-Sicherheitsrates für einen vorläufigen Generalsekretär sowie geplante hochrangige Treffen zwischen Weltführern. Auch militärische und technologische Aktivitäten stehen im Vordergrund, unter anderem Berichte über Raketenangriffe in Kuwait und die erfolgreiche Rückholung eines SpaceX-Boosters während eines Testflugs.",
+ "date": "2026-12-23",
+ "overview": "Zu den globalen Ereignissen an diesem Tag gehören diplomatische Treffen zwischen US-amerikanischen und israelischen Beamten, laufende Militäroperationen im Nahen Osten sowie bedeutende gesetzgeberische und wirtschaftliche Entwicklungen in den Vereinigten Staaten und anderen Ländern. Der internationale Fokus liegt weiterhin auf geopolitischen Spannungen, während auch bedeutende technologische Errungenschaften und kulturelle Meilensteine berichtet werden.",
  "events": {
-  "d3555a963f4d": {
-   "title": "Sicherheitsrat der Vereinten Nationen empfiehlt Catherine Pollard als vorläufige Generalsekretärin",
-   "summary": "Der Sicherheitsrat der Vereinten Nationen empfahl Catherine Pollard, eine Insiderin, als vorläufige Generalsekretärin. Diese Empfehlung erfolgt, nachdem sich der Sicherheitsrat nicht auf einen Nachfolger für den scheidenden Generalsekretär Antonio Guterres einigen konnte. Die vorläufige Ernennung soll die Organisation in den nächsten zwei Monaten leiten.",
-   "whyItMatters": "Die Ernennung eines Übergangsleiters markiert den Abschluss eines schwierigen Jahres für die UN.",
-   "location": "Vereinte Nationen"
-  },
-  "8caa00beff70": {
-   "title": "Israelischer Premierminister Gadi Eisenkot trifft sich erstmals mit Donald Trump",
-   "summary": "Der israelische Premierminister Gadi Eisenkot soll sich am Dienstag in Mar-a-Lago mit dem US-Präsidenten Donald Trump treffen. Das Treffen ist das erste, bei dem Eisenkot seit seinem Amtsantritt mit Trump zusammentrifft. Bei der Besprechung dürften die angespannten Beziehungen zwischen den beiden Ländern zur Sprache kommen.",
-   "whyItMatters": "Das Treffen wird als Versuch angesehen, die Allianz zu reparieren, die von den Kriegen in Gaza und im Iran sowie von der Siedlergewalt im Westjordanland beeinträchtigt wurde.",
+  "5c2e406fe89a": {
+   "title": "Trump trifft den neuen israelischen Ministerpräsidenten Eisenkot; keine unmittelbaren Maßnahmen gegen den Iran geplant",
+   "summary": "US-Präsident Donald Trump traf sich in Florida mit dem israelischen Premierminister Gadi Eisenkot zu ihrem ersten Treffen. Während der Gespräche erklärte Trump, die USA hätten keinen unmittelbaren Plan für neue militärische Maßnahmen gegen den Iran. Die Gespräche befassten sich außerdem mit Gaza, Syrien und dem Libanon.",
+   "whyItMatters": "Das Treffen wird als möglicher Hinweis auf eine Kursänderung der US-Politik gegenüber Israel und dem Iran nach dem Wechsel an der israelischen Führung angesehen.",
    "location": "Vereinigte Staaten"
   },
-  "68918175d92e": {
-   "title": "US-Repräsentantenhaus verabschiedet einstimmig Gesetz zur Verschärfung der Exporte von KI-Chips nach China",
-   "summary": "Das US-Repräsentantenhaus verabschiedete am Montag einstimmig Gesetzesvorhaben zur Verschärfung der Exportkontrollen für fortschrittliche Halbleiterchips nach China. Der als Export Controls Modernisation Act bekannte Gesetzentwurf wurde Präsident Donald Trump zur Unterzeichnung zugeleitet. China und die Europäische Union haben den Gesetzentwurf kritisiert.",
-   "whyItMatters": "Die Gesetzgebung wurde angesichts von Gegenreaktionen im Zusammenhang mit dem Nvidia-Skandal und Vorwürfen der Umleitung von Chips nach China verabschiedet.",
+  "9b03cc9966ab": {
+   "title": "Russische ballistische Raketenangriffe treffen Kiew und Saporischschja vor Waffenstillständen",
+   "summary": "Russische Streitkräfte führten am Dienstag Ballistikraketenangriffe auf Kiew und Saporischschja durch und trafen Infrastruktur sowie Wohngebäude. Der ukrainische Präsident Wolodymyr Selenskyj erklärte, die Ukraine habe erstmals erfolgreich ein russisches Militärziel mit einer lokal hergestellten Ballistikrakete getroffen. Berichten zufolge führten die Angriffe im südöstlichen Teil der Ukraine zu mehreren Todesfällen.",
+   "whyItMatters": "Selenskyjs Behauptung markiert einen bedeutenden Meilenstein in der Kriegszeit-Militärstärkung der Ukraine.",
+   "location": "Ukraine"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood stirbt im Alter von 96 Jahren",
+   "summary": "Clint Eastwood, Schauspieler und oscarprämierter Regisseur, ist im Alter von 96 Jahren gestorben. Ein Sprecher der Familie Eastwood erklärte, er sei am Dienstag friedlich an natürlichen Ursachen auf seinem Ranchanwesen in Carmel, Kalifornien, verstorben.",
+   "whyItMatters": "Eastwood war eine monumentale Figur im Filmgeschäft und bekannt für Rollen wie Dirty Harry und „der Mann ohne Namen“, bevor er als Regisseur Erfolg hatte.",
    "location": "Vereinigte Staaten"
   },
-  "7055966dc987": {
-   "title": "Grönlands Premierminister sagt, er habe sich auf eine US-Übernahme ähnlich der gegen Venezuelas Maduro vorbereitet",
-   "summary": "Grönlands Premierminister Jens-Frederik Nielsen erklärte, seine Regierung habe sich Anfang dieses Jahres auf eine mögliche Besetzung durch die Vereinigten Staaten vorbereitet. Die Befürchtungen wurden mit der Festnahme Venezuelas Präsidenten Nicolás Maduro verglichen. Nielsen äußerte sich so nach Spannungen zwischen US-Präsident Donald Trump, Dänemark und der arktischen Insel.",
-   "whyItMatters": "Die Kommentare kommen vor dem Hintergrund von Reaktionen von NATO-Verbündeten auf die Forderung von Präsident Trump, Grönland zu besitzen.",
-   "location": "Grönland"
-  },
-  "02c208279ac3": {
-   "title": "Iran behauptet Raketen- und Drohnenangriff auf US-Patriot-System im Kuwait",
-   "summary": "Die Islamische Revolutionsgarden des Iran erklärten am Dienstag, sie hätten ein US-amerikanisches Patriot-Raketenabwehrsystem auf einem Militärstützpunkt in Kuwait ins Visier genommen. Die kuwaitische Armee berichtete, ihre Luftverteidigung reagiere auf feindliche Raketen- und Drohnenbedrohungen.",
-   "whyItMatters": "Der Vorfall betrifft Golfstaaten, die im Zuge eines Konflikts ins Visier genommen werden, der mit US-israelischen Angriffen auf den Iran begann.",
-   "location": "Kuwait"
-  },
-  "8a926f31539f": {
-   "title": "SpaceX fängt den Starship-Booster während des Testflugs erfolgreich ab",
-   "summary": "SpaceX startete am Montag seine Starship-Rakete aus Texas und fing ihren Super Heavy-Booster erfolgreich auf der Startrampe ab. Damit unternahm das Unternehmen erstmals den Versuch, beide Stufen des Fahrzeugs wiederzuerlangen. Die obere Stufe soll am Dienstag zurückkehren, nachdem 24 Starlink-Satelliten abgesetzt wurden.",
-   "whyItMatters": "Der Test ist Teil eines Bemühens, eine vollständig wiederverwendbare Rakete zu erreichen.",
+  "6e4371da8f63": {
+   "title": "SpaceX erzielt historischen Doppelerfolg beim Fang der Starship-Rakete",
+   "summary": "SpaceX hat während eines kürzlichen Testflugs sowohl den Booster als auch die obere Stufe seines Starship-Raumschiffs erfolgreich wiedergefunden. Dieses Ereignis markierte das erste Mal, dass beide Stufen einer Orbitalrakete wiedergefunden wurden.",
+   "whyItMatters": "Der Doppelfang gilt als Meilenstein für die Wiederverwendbarkeit von Raketen.",
    "location": "Texas"
   },
-  "184139304c9a": {
-   "title": "Ukrainische Angriffe führen zur Aussetzung des Schienenverkehrs auf der Krimbrücke",
-   "summary": "Die Ukraine führte Angriffe auf die Kertsch-Brücke durch, die das russische Festland mit der besetzten Halbinsel Krim verbindet. Nach den Angriffen wurde der Schienenverkehr über die Brücke eingestellt, während Behörden die Konstruktion auf Schäden untersuchten. Der russische Regionalchef Wolodymyr Saldo behauptete, mehr als 10 Drohnen seien auf die Brücke abgefeuert worden.",
-   "whyItMatters": "Die Kertsch-Brücke dient als wichtige Versorgungsroute für Treibstoff und Munition für russische Streitkräfte, die im Süden der Ukraine kämpfen.",
-   "location": "Krim-Halbinsel"
+  "6d02c3793fae": {
+   "title": "Proteste gegen Regierungen finden in Indien, Israel und dem Libanon statt",
+   "summary": "In Indien, Israel und dem Libanon finden regierungsfeindliche Proteste statt. In Israel haben sich Tausende rechtsgerichtete Israelis gegen die Regierung von Premierminister Gadi Eisenkot versammelt, wobei die Demonstrationen manchmal die arabische Minderheit ins Visier nehmen. Auch die Hisbollah hat die regierungsfeindlichen Proteste im Libanon verstärkt und Straßen in Beirut sowie anderen Gebieten blockiert.",
+   "whyItMatters": null,
+   "location": "Indien, Israel, Libanon"
   },
-  "a34b5693a936": {
-   "title": "Australien warnt vor zunehmenden Cyberangriffen ausländischer krimineller Netzwerke",
-   "summary": "Australische Geheimdienstvertreter erklärten, dass Cyberangriffe auf Unternehmen und öffentliche Einrichtungen zunehmend häufiger und ausgefeilter werden. Die Beamten gehen davon aus, dass diese Angriffe von gut finanzierten kriminellen Netzwerken im Ausland und nicht von staatlichen Akteuren durchgeführt werden.",
-   "whyItMatters": "Premierminister Anthony Albanese berief ein Treffen mit den Regierungschefs der Bundesstaaten und Territorien ein, um der wachsenden Bedrohung zu begegnen.",
-   "location": "Australien"
+  "3da9b881a130": {
+   "title": "Drohnenangriff im Irak tötet mehrere Iraner und einen Iraker",
+   "summary": "Am Montag ereignete sich ein Drohnenangriff im Süden des Iraks, genauer gesagt in der Provinz Dhi Qar auf der Autobahn, die Basra und Bagdad verbindet. Bei dem Angriff wurden mindestens drei Iraner und ein irakischer Militant getötet. Der Iran hat die Vereinigten Staaten für den Angriff verantwortlich gemacht.",
+   "whyItMatters": "Der irakische Premierminister verurteilte den Angriff als Verletzung der Souveränität, und der Iran hat „schmerzhafte Rache“ an seinen Feinden geschworen.",
+   "location": "Irak"
   },
-  "424bcc74205c": {
-   "title": "China bestätigt erste MERS-Virusfälle seit 2015 in Ürümqi",
-   "summary": "Die Weltgesundheitsorganisation berichtete, dass China drei Fälle einer Infektion mit dem Coronavirus des Nahost-Atemwegssyndroms (MERS-CoV) bestätigt habe, darunter ein Todesfall. Die Fälle wurden in Ürümqi, der Hauptstadt der chinesischen Region Xinjiang, bestätigt.",
-   "whyItMatters": "Die Gesundheitsbehörde der Vereinten Nationen riet von Reisebeschränkungen gegenüber China ab.",
-   "location": "China"
+  "0614b14ab074": {
+   "title": "US-Kongress verabschiedet Gesetz zur Verschärfung der Chip-Exportkontrollen gegenüber China",
+   "summary": "US-Gesetzgeber verabschiedeten am Montag, dem 21. Dezember 2026, einstimmig Gesetze zur Verschärfung der Exportkontrollen für Halbleiterchips, die für KI entscheidend sind. Der Gesetzentwurf zielt darauf ab, den Export fortschrittlicher KI-Chips nach China zu beschränken. Präsident Trump deutete an, dass er entscheiden werde, ob er das parteiübergreifende Gesetz unterzeichnen würde.",
+   "whyItMatters": "Die neuen Beschränkungen bergen das Risiko von Vergeltungsmaßnahmen aus Peking.",
+   "location": "Vereinigte Staaten"
   },
-  "000a662c293d": {
-   "title": "Mann zu lebenslanger Haft wegen Drogenverabreichung und Vergewaltigung seiner Ehefrau verurteilt",
-   "summary": "Philip Young, ein 50-jähriger britischer Mann, wurde zu mindestens 24 Jahren Haft verurteilt, weil er seine Ex-Frau Joanne Young betäubt und vergewaltigt hatte. Die Staatsanwaltschaft bezeichnete den Fall als eine lang andauernde Kampagne sexueller Gewalt, bei der er sie heimlich betäubte und andere Männer einlud, sie sexuell anzugreifen.",
-   "whyItMatters": "Der Fall wurde als dem Fall von Gisèle Pelicot in Frankreich ähnlich vermerkt.",
-   "location": "Vereinigtes Königreich"
+  "4766b37abaa2": {
+   "title": "US-Heimatschutz befiehlt somalischen Flüchtlingen, bis zum 15. Februar zu gehen",
+   "summary": "Das US-Heimatschutzministerium hat somalische Staatsangehörige mit Flüchtlingsstatus angewiesen, das Land bis zum 15. Februar zu verlassen, andernfalls droht ihnen die Abschiebung. Berichten zufolge unterliegen mehr als 4.000 rechtmäßig aufgenommene somalische Flüchtlinge dieser Frist.",
+   "whyItMatters": "Eine neue Klage wurde eingereicht, mit der die Anordnung als verfassungswidrig angefochten wird.",
+   "location": "Vereinigte Staaten"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Trump-Regierung will Hauptquartier des Amerikanischen Roten Kreuzes verkaufen",
+   "summary": "Präsident Donald Trump kündigte an, seine Regierung habe zugestimmt, das historische Hauptquartier des Amerikanischen Roten Kreuzes in Washington für 25 Millionen US-Dollar zu verkaufen. Der Verkauf erfolgt an die gemeinnützige Stiftung, die er gegründet hat, um eine Bibliothek nach seinem Ausscheiden aus dem Amt zu errichten. Führende Demokraten im Kongress haben zugesagt, den Deal zu blockieren.",
+   "whyItMatters": "Die Demokraten haben Präsident Trump wegen Korruption und eines Missbrauchs der Präsidentschaftsgewalt im Zusammenhang mit dem Deal beschuldigt.",
+   "location": "Vereinigte Staaten"
+  },
+  "a020a998cede": {
+   "title": "Senegal sichert sich 2 Milliarden US-Dollar IWF-Kredit angesichts der Schuldenkrise",
+   "summary": "Senegal hat im Rahmen eines Rettungsprogramms einen Kredit in Höhe von 2 Milliarden US-Dollar vom Internationalen Währungsfonds (IWF) erhalten. Das Land befindet sich zudem in Verhandlungen über Gläubigererleichterungen in Höhe von 6,55 Milliarden US-Dollar, um eine Finanzierungslücke von 11,3 Milliarden US-Dollar zu schließen. Präsident Bassirou Diomaye Faye begrüßte die Genehmigung durch den IWF.",
+   "whyItMatters": "Der Kredit soll Senegal dabei helfen, eine Schuldenkrise zu bewältigen, die durch jahrelange nicht offengelegte Kreditaufnahmen angeheizt wurde.",
+   "location": "Senegal"
   }
  }
 }

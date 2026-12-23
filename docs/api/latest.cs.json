@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-22",
- "overview": "Dnešní globální události přinášejí významné vývoje v mezinárodní politice, včetně doporučení Rady bezpečnosti OSN ohledně prozatímního generálního tajemníka a naplánovaných setkání na vysoké úrovni mezi světovými lídry. Výrazné jsou také vojenské a technologické aktivity, přičemž se objevují zprávy o raketových útocích v Kuvajtu a o úspěšném zachycení nosné rakety SpaceX během zkušebního letu.",
+ "date": "2026-12-23",
+ "overview": "Mezi globální události tohoto dne patří diplomatická jednání mezi představiteli USA a Izraele, probíhající vojenské operace na Blízkém východě a významné legislativní a ekonomické vývoje ve Spojených státech a dalších zemích. Mezinárodní pozornost zůstává upřena na geopolitická napětí, přičemž se také informuje o významných technologických úspěších a kulturních milnících.",
  "events": {
-  "d3555a963f4d": {
-   "title": "Rada bezpečnosti OSN doporučuje Catherine Pollardovou jako prozatímní generální tajemnici",
-   "summary": "Rada bezpečnosti OSN doporučila Catherine Pollardovou, osobu zevnitř organizace, aby působila jako prozatímní generální tajemnice. Toto doporučení přichází poté, co se Rada bezpečnosti nedokázala dohodnout na nástupci odcházejícího generálního tajemníka Antónia Guterrese. Prozatímní jmenování má organizaci řídit po další dva měsíce.",
-   "whyItMatters": "Jmenování dočasného vůdce uzavírá náročný rok pro OSN.",
-   "location": "Organizace spojených národů"
-  },
-  "8caa00beff70": {
-   "title": "Izraelský premiér Gadi Eisenkot se poprvé setká s Donaldem Trumpem",
-   "summary": "Izraelský premiér Gadi Eisenkot se má v úterý v Mar-a-Lago setkat s americkým prezidentem Donaldem Trumpem. Jednání je prvním setkáním Eisenkota s Trumpem od nástupu do funkce. Očekává se, že diskuse se bude zabývat napjatými vztahy mezi oběma zeměmi.",
-   "whyItMatters": "Setkání je vnímáno jako pokus o obnovení aliance, kterou ovlivnily války v Gaze a Íránu a násilí osadníků na Západním břehu.",
+  "5c2e406fe89a": {
+   "title": "Trump se setkal s novým izraelským premiérem Eisenkotem; nejsou plánována žádná okamžitá opatření vůči Íránu",
+   "summary": "Americký prezident Donald Trump se ve Floridě setkal s izraelským premiérem Gadi Eisenkotem na jejich prvním jednání. Během rozhovorů Trump uvedl, že USA nemají bezprostřední plán na novou vojenskou akci proti Íránu. Diskuse se také týkaly Gazy, Sýrie a Libanonu.",
+   "whyItMatters": "Setkání je považováno za možný signál posunu americké politiky vůči Izraeli a Íránu po změně izraelského vedení.",
    "location": "Spojené státy"
   },
-  "68918175d92e": {
-   "title": "Sněmovna reprezentantů USA jednomyslně schválila návrh zákona, který zpřísňuje vývoz čipů pro umělou inteligenci do Číny",
-   "summary": "Sněmovna reprezentantů USA v pondělí jednomyslně schválila legislativu, která má zpřísnit vývozní kontroly nad pokročilými polovodičovými čipy směrem do Číny. Návrh zákona známý jako Export Controls Modernisation Act byl zaslán prezidentovi Donaldu Trumpovi k podpisu. Čína a Evropská unie tento návrh zákona kritizovaly.",
-   "whyItMatters": "Legislativa byla přijata uprostřed odporu spojeného se skandálem kolem Nvidia a obviněními z odklánění čipů do Číny.",
+  "9b03cc9966ab": {
+   "title": "Ruské údery balistickými raketami zasáhly Kyjev a Záporoží před příměřími",
+   "summary": "Ruské síly v úterý provedly útoky balistickými raketami na Kyjev a Záporoží, přičemž zasáhly infrastrukturu a obytné budovy. Ukrajinský prezident Volodymyr Zelenskyj uvedl, že Ukrajina poprvé úspěšně zasáhla ruský vojenský cíl balistickou raketou vyrobenou lokálně. Podle zpráv tyto útoky vedly k několika obětem na jihovýchodě Ukrajiny.",
+   "whyItMatters": "Zelenského tvrzení představuje významnou milník v válečném vojenském budování Ukrajiny.",
+   "location": "Ukrajina"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood zemřel ve věku 96 let",
+   "summary": "Clint Eastwood, herec a režisér oceněný Oscarem, zemřel ve věku 96 let. Mluvčí rodiny Eastwoodových uvedl, že v úterý pokojně zemřel přirozenou smrtí na svém ranči v Carmelu v Kalifornii.",
+   "whyItMatters": "Eastwood byl monumentální postavou ve filmovém průmyslu, známý rolami jako Špinavý Harry a „Muž bez jména“, než dosáhl úspěchu jako režisér.",
    "location": "Spojené státy"
   },
-  "7055966dc987": {
-   "title": "Premiér Grónska říká, že se připravoval na americké převzetí podobné tomu u Madura ve Venezuele",
-   "summary": "Premiér Grónska Jens-Frederik Nielsen uvedl, že jeho vláda se již začátkem tohoto roku připravovala na možné zajetí Spojenými státy. Obavy byly přirovnány k zajetí vůdce Venezuely Nicoláse Madura. Nielsen učinil tyto komentáře po napětí mezi americkým prezidentem Donaldem Trumpem, Dánskem a arktickým ostrovem.",
-   "whyItMatters": "Komentáře přicházejí uprostřed reakcí spojenců NATO na požadavek prezidenta Trumpa vlastnit Grónsko.",
-   "location": "Grónsko"
-  },
-  "02c208279ac3": {
-   "title": "Írán tvrdí, že na americký systém Patriot v Kuvajtu zaútočil raketou a dronem",
-   "summary": "Íránské Kórejské revoluční gardy v úterý uvedly, že zasáhly americký protiraketový systém Patriot na vojenské základně v Kuvajtu. Kuvajtská armáda oznámila, že její protivzdušná obrana reaguje na nepřátelské hrozby raketami a drony.",
-   "whyItMatters": "Incident zahrnuje to, že jsou terčem státy Zálivu uprostřed konfliktu, který začal americko-izraelskými údery na Írán.",
-   "location": "Kuvajt"
-  },
-  "8a926f31539f": {
-   "title": "SpaceX úspěšně zachytí raketový nosič Starship během zkušebního letu",
-   "summary": "SpaceX v pondělí vypustila svou raketu Starship z Texasu a úspěšně zachytila svůj nosník Super Heavy na odpalovací plošině. Bylo to poprvé, co se společnost pokusila zachytit obě stupně vozidla. Horní stupeň se má vrátit v úterý poté, co vypustí 24 satelitů Starlink.",
-   "whyItMatters": "Test je součástí snahy o dosažení zcela opakovaně použitelné rakety.",
+  "6e4371da8f63": {
+   "title": "SpaceX dosahuje historického dvojitého zachycení rakety Starship",
+   "summary": "SpaceX během nedávného zkušebního letu úspěšně zachytilo jak nosný motor, tak horní stupeň své kosmické lodi Starship. Tato událost představovala první případ, kdy byly zachyceny oba stupně orbitální rakety.",
+   "whyItMatters": "Dvojí zachycení je považováno za milník v opětovném použití raket.",
    "location": "Texas"
   },
-  "184139304c9a": {
-   "title": "Ukrajinské údery způsobily pozastavení železniční dopravy na Krymském mostě",
-   "summary": "Ukrajina provedla údery na Kerčský most, který spojuje ruskou pevninu s okupovaným Krymským poloostrovem. Po útocích byl po celém mostě pozastaven železniční provoz, zatímco úředníci kontrolovali konstrukci na poškození. Ruský regionální šéf Volodymyr Saldo tvrdil, že na přejezd bylo vypuštěno více než 10 dronů.",
-   "whyItMatters": "Kerčský most slouží jako klíčová zásobovací trasa pro palivo a munici pro ruské síly bojující na jihu Ukrajiny.",
-   "location": "Krymský poloostrov"
+  "6d02c3793fae": {
+   "title": "V Indii, Izraeli a Libanonu probíhají protesty proti vládám",
+   "summary": "V Indii, Izraeli a Libanonu probíhají protivládní protesty. V Izraeli se tisíce pravicových Izraelců shromáždily proti vládě premiéra Gadiho Eisenkota, přičemž demonstrace někdy mířily proti arabské menšině. Hizballáh také zintenzivnil protivládní protesty v Libanonu a blokoval silnice v celém Bejrútu i v dalších oblastech.",
+   "whyItMatters": null,
+   "location": "Indie, Izrael, Libanon"
   },
-  "a34b5693a936": {
-   "title": "Austrálie varuje před rostoucími kybernetickými útoky z offshore kriminálních sítí",
-   "summary": "Australskí představitelé zpravodajských služeb uvedli, že kybernetické útoky na podniky a veřejné instituce jsou častější a sofistikovanější. Představitelé se domnívají, že tyto útoky provádějí dobře vybavené zahraniční kriminální sítě, nikoli státní aktéři.",
-   "whyItMatters": "Předseda vlády Anthony Albanese svolal schůzku se šéfy států a teritorií, aby se zabýval rostoucí hrozbou.",
-   "location": "Austrálie"
+  "3da9b881a130": {
+   "title": "Úder dronu v Iráku zabil několik Íránců a jednoho Iráčana",
+   "summary": "V pondělí došlo k úderu dronu v jižním Iráku, konkrétně v provincii Dhi Qar na dálnici spojující Basru a Bagdád. Při útoku zahynuli nejméně tři Íránci a jeden irácký militant. Írán obvinil Spojené státy z tohoto úderu.",
+   "whyItMatters": "Irácký premiér odsoudil útok jako porušení suverenity a Írán přislíbil „bolestivou pomstu“ svým nepřátelům.",
+   "location": "Irák"
   },
-  "424bcc74205c": {
-   "title": "Čína potvrzuje první případy viru MERS od roku 2015 v Urumči",
-   "summary": "Světová zdravotnická organizace oznámila, že Čína potvrdila tři případy infekce koronavirem blízkovýchodního respiračního syndromu (Mers-CoV), včetně jednoho úmrtí. Případy byly potvrzeny v Urumči, hlavním městě čínské oblasti Sin-ťiang.",
-   "whyItMatters": "Zdravotnická agentura OSN nedoporučila zavádět cestovní omezení vůči Číně.",
-   "location": "Čína"
+  "0614b14ab074": {
+   "title": "Americký Kongres schválil návrh zákona, který zpřísňuje kontroly nad vývozem čipů do Číny",
+   "summary": "Američtí zákonodárci v pondělí 21. prosince 2026 jednomyslně schválili legislativu, která má zpřísnit vývozní kontroly nad polovodičovými čipy klíčovými pro umělou inteligenci. Návrh zákona si klade za cíl omezit vývoz pokročilých čipů pro umělou inteligenci do Číny. Prezident Trump naznačil, že rozhodne, zda bipartisánskou legislativu podepíše.",
+   "whyItMatters": "Nová omezení hrozí odvetnými opatřeními Pekingu.",
+   "location": "Spojené státy"
+  },
+  "4766b37abaa2": {
+   "title": "Americká ministerstvo vnitřní bezpečnosti nařídilo somálským uprchlíkům, aby do 15. února odešli",
+   "summary": "Americké ministerstvo vnitřní bezpečnosti nařídilo somálským státním příslušníkům s statusem uprchlíka, aby opustili zemi do 15. února, jinak jim hrozí deportace. Podle zpráv se toto lhůtové omezení vztahuje na více než 4 000 somálských uprchlíků legálně přijatých do země.",
+   "whyItMatters": "Byla podána nová žaloba, která napadá toto nařízení jako protiústavní.",
+   "location": "Spojené státy"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Administrativa Trumpa prodá sídlo Amerického červeného kříže",
+   "summary": "Prezident Donald Trump oznámil, že jeho administrativa souhlasila s prodejem historické washingtonské centrály Amerického červeného kříže za 25 milionů amerických dolarů. Prodej se uskutečňuje neziskové nadaci, kterou založil za účelem vybudování knihovny po ukončení prezidentského funkčního období. Demokratičtí vůdci Kongresu se zavázali dohodu zablokovat.",
+   "whyItMatters": "Demokraté obvinili prezidenta Trumpa z korupce a zneužití prezidentské moci v souvislosti s touto dohodou.",
+   "location": "Spojené státy"
+  },
+  "a020a998cede": {
+   "title": "Senegal získává půjčku od MMF ve výši 2 miliard dolarů uprostřed dluhové krize",
+   "summary": "Senegal získal půjčku ve výši 2 miliard dolarů od Mezinárodního měnového fondu (MMF) v rámci záchranného programu. Země se také potýká s jednáními o úlevách pro věřitele ve výši 6,55 miliardy dolarů s cílem řešit finanční mezeru ve výši 11,3 miliardy dolarů. Prezident Bassirou Diomaye Faye uvítal schválení ze strany MMF.",
+   "whyItMatters": "Půjčka má pomoci Senegalu řešit dluhovou krizi, kterou podněcovaly roky nezveřejňovaného půjčování.",
+   "location": "Senegal"
   }
  }
 }

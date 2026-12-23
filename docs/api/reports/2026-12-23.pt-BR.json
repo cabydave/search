@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-23",
+ "overview": "Os eventos globais de hoje incluem reuniões diplomáticas entre autoridades dos EUA e de Israel, ações militares em andamento no Oriente Médio, e avanços legislativos e econômicos significativos nos Estados Unidos e em outras nações. O foco internacional continua nas tensões geopolíticas, enquanto também são noticiadas importantes conquistas tecnológicas e marcos culturais.",
+ "events": {
+  "5c2e406fe89a": {
+   "title": "Trump se encontra com novo primeiro-ministro de Israel, Eisenkot; nenhuma ação imediata contra o Irã está planejada",
+   "summary": "O presidente dos EUA, Donald Trump, se reuniu com o primeiro-ministro de Israel, Gadi Eisenkot, na Flórida, em seu primeiro encontro. Durante as conversas, Trump afirmou que os EUA não têm um plano imediato para uma nova ação militar contra o Irã. As discussões também abordaram Gaza, Síria e Líbano.",
+   "whyItMatters": "A reunião é vista como potencialmente indicando uma mudança na política dos EUA em relação a Israel e ao Irã após a troca de liderança em Israel.",
+   "location": "Estados Unidos"
+  },
+  "9b03cc9966ab": {
+   "title": "Ataques de Mísseis Balísticos Russos atingem Kiev e Zaporíjia antes dos cessar-fogos",
+   "summary": "As forças russas realizaram ataques com mísseis balísticos contra Kiev e Zaporizhzhia na terça-feira, atingindo infraestrutura e edifícios residenciais. O presidente ucraniano, Volodymyr Zelensky, declarou que a Ucrânia atingiu com sucesso um alvo militar russo com um míssil balístico fabricado localmente pela primeira vez. Relatos indicam que os ataques resultaram em múltiplas mortes no sudeste da Ucrânia.",
+   "whyItMatters": "A afirmação de Zelensky marca um marco significativo no fortalecimento militar da Ucrânia em tempo de guerra.",
+   "location": "Ucrânia"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood morre aos 96 anos",
+   "summary": "Clint Eastwood, ator e diretor vencedor do Oscar, morreu aos 96 anos. Um porta-voz da família Eastwood declarou que ele faleceu em paz, por causas naturais, na terça-feira, em seu rancho em Carmel, Califórnia.",
+   "whyItMatters": "Eastwood foi uma figura monumental na produção cinematográfica, conhecido por papéis como Harry o Sujo e \"o Homem sem Nome\", antes de alcançar o sucesso como diretor.",
+   "location": "Estados Unidos"
+  },
+  "6e4371da8f63": {
+   "title": "SpaceX alcança captura dupla histórica do foguete Starship",
+   "summary": "A SpaceX recuperou com sucesso tanto o foguete propulsor quanto o estágio superior de sua nave espacial Starship durante um voo de teste recente. Esse evento marcou a primeira vez que ambos os estágios de um foguete orbital foram recuperados.",
+   "whyItMatters": "A captura dupla é considerada um marco para a reutilização de foguetes.",
+   "location": "Texas"
+  },
+  "6d02c3793fae": {
+   "title": "Protestos Contra Governos Ocorrem na Índia, em Israel e no Líbano",
+   "summary": "Protestos antigovernamentais estão ocorrendo na Índia, em Israel e no Líbano. Em Israel, milhares de israelenses de direita se reuniram contra o governo do primeiro-ministro Gadi Eisenkot, com manifestações que, às vezes, visam a minoria árabe. O Hezbollah também intensificou os protestos antigovernamentais no Líbano, bloqueando estradas em Beirute e outras áreas.",
+   "whyItMatters": null,
+   "location": "Índia, Israel, Líbano"
+  },
+  "3da9b881a130": {
+   "title": "Ataque com Drone no Iraque mata vários iranianos e um iraquiano",
+   "summary": "Um ataque com drone ocorreu na segunda-feira no sul do Iraque, especificamente na província de Dhi Qar, na rodovia que liga Basra e Bagdá. O ataque matou pelo menos três iranianos e um militante iraquiano. O Irã acusou os Estados Unidos do ataque.",
+   "whyItMatters": "O primeiro-ministro do Iraque condenou o ataque como uma violação da soberania, e o Irã prometeu \"vingança dolorosa\" contra seus inimigos.",
+   "location": "Iraque"
+  },
+  "0614b14ab074": {
+   "title": "Congresso dos EUA aprova projeto que endurece controles de exportação de chips para a China",
+   "summary": "Legisladores dos EUA aprovaram por unanimidade uma legislação na segunda-feira, 21 de dezembro de 2026, para reforçar os controles de exportação de chips semicondutores essenciais à IA. O projeto de lei visa restringir a exportação de chips avançados de IA para a China. O presidente Trump indicou que decidiria se assinaria a legislação bipartidária.",
+   "whyItMatters": "As novas restrições correm o risco de gerar medidas de retaliação por parte de Pequim.",
+   "location": "Estados Unidos"
+  },
+  "4766b37abaa2": {
+   "title": "Segurança Interna dos EUA ordena que refugiados somalis partam até 15 de fevereiro",
+   "summary": "O Departamento de Segurança Interna dos EUA ordenou que cidadãos somalis com status de refugiado deixem o país até 15 de fevereiro, sob risco de deportação. Segundo relatos, mais de 4.000 refugiados somalis legalmente admitidos estão sujeitos a esse prazo.",
+   "whyItMatters": "Uma nova ação judicial foi movida contestando a ordem por ser inconstitucional.",
+   "location": "Estados Unidos"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Administração Trump Venderá Sede da Cruz Vermelha Americana",
+   "summary": "O presidente Donald Trump anunciou que sua administração concordou em vender a histórica sede da Cruz Vermelha Americana em Washington por US$ 25 milhões. A venda será para a fundação sem fins lucrativos que ele criou para construir uma biblioteca pós-presidencial. Líderes democratas do Congresso prometeram bloquear o acordo.",
+   "whyItMatters": "Os Democratas acusaram o presidente Trump de corrupção e de abuso do poder presidencial em relação ao acordo.",
+   "location": "Estados Unidos"
+  },
+  "a020a998cede": {
+   "title": "Senegal Consegue Empréstimo de US$ 2 Bilhões do FMI em Meio à Crise da Dívida",
+   "summary": "O Senegal obteve um empréstimo de 2 bilhões de dólares do Fundo Monetário Internacional (FMI) como parte de um programa de resgate. A nação também está enfrentando negociações para obter alívio de dívida de 6,55 bilhões de dólares junto aos credores, a fim de cobrir uma lacuna de financiamento de 11,3 bilhões de dólares. O presidente Bassirou Diomaye Faye saudou a aprovação do FMI.",
+   "whyItMatters": "O empréstimo tem como objetivo ajudar o Senegal a lidar com uma crise da dívida alimentada por anos de tomadas de empréstimos não divulgados.",
+   "location": "Senegal"
+  }
+ }
+}

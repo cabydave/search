@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sv",
- "date": "2026-12-22",
- "overview": "Dagens globala händelser präglas av betydande utvecklingar inom den internationella politiken, inklusive en rekommendation från FN:s säkerhetsråd om en tillförordnad generalsekreterare samt planerade toppmöten mellan världsledare. Militära och teknologiska aktiviteter är också framträdande, med rapporter om missilattacker i Kuwait och en lyckad återvinning av en SpaceX-brytare under ett testflyg.",
+ "date": "2026-12-23",
+ "overview": "Dagens globala händelser inkluderar diplomatiska möten mellan amerikanska och israeliska tjänstemän, pågående militära insatser i Mellanöstern samt betydande lagstiftningsmässiga och ekonomiska utvecklingar i USA och andra länder. Den internationella uppmärksamheten ligger fortfarande på geopolitiska spänningar, samtidigt som stora teknologiska framgångar och kulturella milstolpar också rapporteras.",
  "events": {
-  "d3555a963f4d": {
-   "title": "FN:s säkerhetsråd rekommenderar Catherine Pollard som tillförordnad generalsekreterare",
-   "summary": "FN:s säkerhetsråd rekommenderade Catherine Pollard, en person med insyn, att tjäna som tillförordnad generalsekreterare. Denna rekommendation kommer efter att säkerhetsrådet inte kunnat enas om en efterträdare till den avgående generalsekreteraren Antonio Guterres. Den tillförordnade tjänsten är avsedd att leda organisationen under de kommande två månaderna.",
-   "whyItMatters": "Utnämningen av en tillförordnad ledare avslutar ett utmanande år för FN.",
-   "location": "Förenta nationerna"
-  },
-  "8caa00beff70": {
-   "title": "Israels premiärminister Gadi Eisenkot ska träffa Donald Trump för första gången",
-   "summary": "Den israeliske premiärministern Gadi Eisenkot ska enligt plan träffa USA:s president Donald Trump på Mar-a-Lago på tisdag. Mötet är första gången Eisenkot träffar Trump sedan han tillträdde. Diskussionen förväntas handla om de spända relationerna mellan de två länderna.",
-   "whyItMatters": "Mötet ses som ett försök att reparera alliansen, som har påverkats av krigen i Gaza och Iran samt bosättarvåldet på Västbanken.",
+  "5c2e406fe89a": {
+   "title": "Trump möter Israels nya premiärminister Eisenkot; ingen omedelbar åtgärd mot Iran planerad",
+   "summary": "USA:s president Donald Trump träffade Israels premiärminister Gadi Eisenkot i Florida för deras första möte. Under samtalet sade Trump att USA inte har någon omedelbar plan för ny militär åtgärd mot Iran. Diskussionerna omfattade också Gaza, Syrien och Libanon.",
+   "whyItMatters": "Mötet betraktas som potentiellt signalerande en förskjutning i USA:s politik gentemot Israel och Iran efter förändringen i Israels ledarskap.",
    "location": "Förenta staterna"
   },
-  "68918175d92e": {
-   "title": "USA:s representanthus röstar enhälligt för lagförslag som stramar åt exporten av AI-chip till Kina",
-   "summary": "USA:s representanthus antog enligt beslut i måndags lagstiftning för att strama åt exportkontrollerna för avancerade halvledarchip till Kina. Lagförslaget, känt som Export Controls Modernisation Act, skickades till president Donald Trump för undertecknande. Kina och Europeiska unionen har kritiserat lagförslaget.",
-   "whyItMatters": "Lagstiftningen antogs mitt i kritik kopplad till Nvidia-skandalen och anklagelser om omdirigering av chip till Kina.",
+  "9b03cc9966ab": {
+   "title": "Ryska ballistiska missilangrepp träffar Kyiv och Zaporizhzhia inför vapenvilor",
+   "summary": "Ryska styrkor genomförde ballistiska missilattacker mot Kyiv och Zaporizhzhia på tisdagen och träffade infrastruktur samt bostadshus. Ukrainas president Volodymyr Zelensky uppger att Ukraina med framgång träffade ett ryskt militärt mål med en lokalt tillverkad ballistisk missil för första gången. Rapporter tyder på att attackerna ledde till flera dödsfall i sydöstra Ukraina.",
+   "whyItMatters": "Zelenskys påstående utgör ett betydande milstolpe i Ukrainas militära uppbyggnad under kriget.",
+   "location": "Ukraina"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood avlider vid 96 års ålder",
+   "summary": "Clint Eastwood, en skådespelare och oscarvinnande regissör, har avlidit vid 96 års ålder. En talesperson för familjen Eastwood uppger att han gick bort i frid på naturliga orsaker på tisdagen på sin ranch i Carmel, Kalifornien.",
+   "whyItMatters": "Eastwood var en monumentalt betydelsefull figur inom filmproduktionen, känd för roller som Dirty Harry och \"Mannen utan namn\" innan han uppnådde framgång som regissör.",
    "location": "Förenta staterna"
   },
-  "7055966dc987": {
-   "title": "Grönlands premiärminister säger att han förberedde sig för en amerikansk beslagtagning liknande Venezuelas Maduro",
-   "summary": "Grönlands premiärminister Jens-Frederik Nielsen uppger att hans regering tidigare i år hade förberett sig för en möjlig tillfångatagning av USA. Förfarandena jämfördes med tillfångatagningen av Venezuelas ledare Nicolás Maduro. Nielsen gjorde dessa uttalanden efter spänningar mellan USA:s president Donald Trump, Danmark och den arktiska ön.",
-   "whyItMatters": "Kommentarerna kommer mitt i reaktioner från Natos allierade på president Trumps krav på att äga Grönland.",
-   "location": "Grönland"
-  },
-  "02c208279ac3": {
-   "title": "Iran hävdar missil- och drönarattack mot amerikanskt Patriot-system i Kuwait",
-   "summary": "Irans Islamiska revolutionära gardeskorps meddelade på tisdagen att det hade riktat ett amerikanskt Patriot-missilförsvarssystem mot en militärbas i Kuwait. Kuwaits armé rapporterade att dess luftförsvar svarade på fientliga hot från missiler och drönare.",
-   "whyItMatters": "Händelsen innebär att Golfstaterna utsätts för attacker mitt i en konflikt som började med amerikanska-israeliska anfall mot Iran.",
-   "location": "Kuwait"
-  },
-  "8a926f31539f": {
-   "title": "SpaceX fångar framgångsrikt Starships boosterrakett under testflygning",
-   "summary": "SpaceX sköt sin Starship-raket från Texas på måndagen och fångade framgångsrikt sin Super Heavy-booster vid uppstigningsplattformen. Detta var första gången företaget försökte återvinna båda stegen i farkosten. Den övre stegen är planerad att återvända på tisdag efter att ha släppt 24 Starlink-satelliter.",
-   "whyItMatters": "Testet är en del av ett arbete för att uppnå en helt återanvändbar raket.",
+  "6e4371da8f63": {
+   "title": "SpaceX uppnår historisk dubbelfångst av Starship-raketten",
+   "summary": "SpaceX återfick framgångsrikt både boostern och den övre stadiet av sitt Starship-rymdfarkost under en nyligen genomförd provflygning. Detta tillfälle markerade första gången som båda stadierna i en omloppsrocket har återfållits.",
+   "whyItMatters": "Den dubbla fångsten betraktas som en milstolpe för raketåteranvändbarhet.",
    "location": "Texas"
   },
-  "184139304c9a": {
-   "title": "Ukrainska attacker leder till uppsättning av järnvägstrafiken på Krimbron",
-   "summary": "Ukraina genomförde attacker mot Kerchbron, som förbinder fastlandet Ryssland med den ockuperade Krimhalvön. Efter attackerna avbröts järnvägstrafiken över bron medan tjänstemän undersökte konstruktionen för skador. Den ryske regionchefen Volodymyr Saldo hävdade att mer än 10 drönare avfyrades mot färjan.",
-   "whyItMatters": "Kerchbron fungerar som en viktig försyningsväg för bränsle och ammunition till ryska styrkor som kämpar i södra Ukraina.",
-   "location": "Krimhalvön"
+  "6d02c3793fae": {
+   "title": "Protester mot regeringar äger rum i Indien, Israel och Libanon",
+   "summary": "Antiregeringsprotester äger rum i Indien, Israel och Libanon. I Israel har tusentals israeler på högerflygeln samlats för att protestera mot premiärminister Gadi Eisenkots regering, och demonstrationerna riktar sig ibland mot den arabiska minoriteten. Hizbollah har också ökat antiregeringsprotesterna i Libanon och blockerat vägar över hela Beirut och i andra områden.",
+   "whyItMatters": null,
+   "location": "Indien, Israel, Libanon"
   },
-  "a34b5693a936": {
-   "title": "Australien varnar för ökande cyberattacker från kriminella nätverk utanför landets gränser",
-   "summary": "Australiska underrättelsetjänsttjänstemän uppger att cyberattacker mot företag och offentliga institutioner blir allt vanligare och mer sofistikerade. Tjänstemännen anser att dessa attacker utförs av välresurserade offshore-kriminella nätverk snarare än av statliga aktörer.",
-   "whyItMatters": "Premiärminister Anthony Albanese sammankallade ett möte med ledare för delstater och territorier för att ta itu med den växande hotbilden.",
-   "location": "Australien"
+  "3da9b881a130": {
+   "title": "Drönarattack i Irak dödar flera iranier och en irakier",
+   "summary": "En drönarattack ägde rum på måndagen i södra Irak, närmare bestämt i provinsen Dhi Qar vid motorvägen som förbinder Basra och Bagdad. Attacken dödade minst tre iranier och en irakisk militant. Iran har anklagat USA för attacken.",
+   "whyItMatters": "Iraks premiärminister fördömde attacken som ett intrång i suveräniteten, och Iran har svurit \"smärtsam hämnd\" mot sina fiender.",
+   "location": "Irak"
   },
-  "424bcc74205c": {
-   "title": "Kina bekräftar första MERS-virusfallen sedan 2015 i Urumqi",
-   "summary": "Världshälsoorganisationen rapporterade att Kina bekräftat tre fall av infektion med Middelösterns respiratoriska syndromkoronavirus (Mers-CoV), inklusive ett dödsfall. Fallen bekräftades i Urumqi, huvudstaden i Kinas Xinjiang-region.",
-   "whyItMatters": "FN:s hälsomyndighet avrådde från reserestriktioner mot Kina.",
-   "location": "Kina"
+  "0614b14ab074": {
+   "title": "USA:s kongress antar lagförslag som stramar åt kontrollerna över chipexport till Kina",
+   "summary": "Amerikanska lagstiftare antog enhälligt lagstiftning i måndags den 21 december 2026 för att strama åt exportkontrollerna för halvledarchip som är avgörande för AI. Lagförslaget syftar till att begränsa exporten av avancerade AI-chip till Kina. President Trump indikerade att han skulle besluta om han skulle underteckna den bipartiska lagstiftningen.",
+   "whyItMatters": "De nya restriktionerna riskerar motåtgärder från Peking.",
+   "location": "Förenta staterna"
   },
-  "000a662c293d": {
-   "title": "Man dömd till livstids fängelse för att ha drogat och våldtagit sin fru",
-   "summary": "Philip Young, en 50-årig brittisk man, dömdes till minst 24 års fängelse för att ha drogat och våldtagit sin exfru, Joanne Young. Åklagarna beskrev fallet som en långvarig kampanj av sexuellt våld där han i hemlighet drogade henne och bjöd in andra män att sexuellt överfalla henne.",
-   "whyItMatters": "Fallet har noterats som att återspegla fallet Gisèle Pelicot i Frankrike.",
-   "location": "Storbritannien"
+  "4766b37abaa2": {
+   "title": "USA:s inrikes säkerhet beordrar somaliska flyktingar att lämna senast den 15 februari",
+   "summary": "USA:s inrikes säkerhetsdepartement har beordrat somaliska medborgare med flyktingstatus att lämna landet senast den 15 februari, annars riskerar de utvisning. Enligt uppgifter omfattas över 4 000 lagligen antagna somaliska flyktingar av denna tidsfrist.",
+   "whyItMatters": "En ny stämningsansökan har lämnats in som ifrågasätter beslutet med hänvisning till att det är grundlagsstridigt.",
+   "location": "Förenta staterna"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Trump-administrationen ska sälja Amerikanska Röda Korsets huvudkontor",
+   "summary": "President Donald Trump meddelade att hans administration hade gått med på att sälja den historiska huvudkontoren i Washington för American Red Cross för 25 miljoner amerikanska dollar. Försäljningen går till den ideella stiftelsen som han grundade för att bygga en bibliotek efter presidenttiden. Ledande demokrater i kongressen har lovat att blockera affären.",
+   "whyItMatters": "Demokraterna har anklagat president Trump för korruption och missbruk av presidentmakten i samband med avtalet.",
+   "location": "Förenta staterna"
+  },
+  "a020a998cede": {
+   "title": "Senegal säkrar 2 miljarder dollar i IMF-lån mitt i skuldkrisen",
+   "summary": "Senegal har säkrat ett lån på 2 miljarder dollar från Internationella valutafonden (IMF) som en del av ett räddningsprogram. Landet står också inför förhandlingar om gäldenärslättnader på 6,55 miljarder dollar för att åtgärda ett finansieringsgap på 11,3 miljarder dollar. President Bassirou Diomaye Faye välkomnade IMF:s godkännande.",
+   "whyItMatters": "Lånet är avsett att hjälpa Senegal att hantera en skuldkris som drivs på av åratal av offentliggjord utlåning.",
+   "location": "Senegal"
   }
  }
 }

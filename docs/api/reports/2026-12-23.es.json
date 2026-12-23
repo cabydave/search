@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-23",
+ "overview": "Los acontecimientos globales de hoy incluyen reuniones diplomáticas entre funcionarios estadounidenses e israelíes, acciones militares en curso en Oriente Medio, y avances legislativos y económicos significativos en Estados Unidos y otras naciones. La atención internacional sigue centrada en las tensiones geopolíticas, mientras que también se informa sobre importantes logros tecnológicos y hitos culturales.",
+ "events": {
+  "5c2e406fe89a": {
+   "title": "Trump se reúne con el nuevo primer ministro israelí, Eisenkot; no hay planes inmediatos de acción contra Irán",
+   "summary": "El presidente de EE. UU., Donald Trump, se reunió con el primer ministro israelí, Gadi Eisenkot, en Florida para su primer encuentro. Durante las conversaciones, Trump afirmó que EE. UU. no tiene un plan inmediato para una nueva acción militar contra Irán. Las discusiones también abarcaron Gaza, Siria y Líbano.",
+   "whyItMatters": "Se considera que la reunión podría indicar un cambio en la política de EE. UU. respecto a Israel e Irán tras el cambio en el liderazgo israelí.",
+   "location": "Estados Unidos"
+  },
+  "9b03cc9966ab": {
+   "title": "Ataques con misiles balísticos rusos golpean Kiev y Zaporiyia antes de los alto el fuego",
+   "summary": "Las fuerzas rusas llevaron a cabo ataques con misiles balísticos contra Kiev y Zaporiyia el martes, impactando en infraestructuras y edificios residenciales. El presidente ucraniano, Volodímir Zelenski, declaró que Ucrania había alcanzado con éxito un objetivo militar ruso con un misil balístico fabricado localmente por primera vez. Los informes indican que los ataques causaron múltiples muertes en el sureste de Ucrania.",
+   "whyItMatters": "La afirmación de Zelensky marca un hito significativo en la preparación militar de Ucrania durante la guerra.",
+   "location": "Ucrania"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood fallece a los 96 años",
+   "summary": "Clint Eastwood, actor y director ganador del Óscar, ha fallecido a los 96 años. Un portavoz de la familia Eastwood declaró que murió pacíficamente por causas naturales el martes en su rancho de Carmel, California.",
+   "whyItMatters": "Eastwood fue una figura monumental en la industria cinematográfica, conocido por papeles como el de Harry el Sucio y \"el Hombre sin Nombre\", antes de alcanzar el éxito como director.",
+   "location": "Estados Unidos"
+  },
+  "6e4371da8f63": {
+   "title": "SpaceX logra una captura doble histórica del cohete Starship",
+   "summary": "SpaceX recuperó con éxito tanto el propulsor como la etapa superior de su nave espacial Starship durante un reciente vuelo de prueba. Este evento marcó la primera vez que se han recuperado ambas etapas de un cohete orbital.",
+   "whyItMatters": "La doble captura se considera un hito para la reutilización de cohetes.",
+   "location": "Texas"
+  },
+  "6d02c3793fae": {
+   "title": "Se producen protestas contra los gobiernos en India, Israel y Líbano",
+   "summary": "Se están produciendo protestas antigubernamentales en India, Israel y Líbano. En Israel, miles de israelíes de derechas se han manifestado contra el gobierno del primer ministro Gadi Eisenkot, con protestas que en ocasiones han tenido como objetivo a la minoría árabe. Hezbolá también ha intensificado las protestas antigubernamentales en Líbano, bloqueando carreteras en Beirut y otras zonas.",
+   "whyItMatters": null,
+   "location": "India, Israel, Líbano"
+  },
+  "3da9b881a130": {
+   "title": "Ataque con dron en Irak mata a varios iraníes y a un iraquí",
+   "summary": "Un ataque con dron se produjo el lunes en el sur de Irak, concretamente en la provincia de Dhi Qar, en la autopista que conecta Basora y Bagdad. El ataque mató al menos a tres iraníes y a un militante iraquí. Irán ha acusado a Estados Unidos del ataque.",
+   "whyItMatters": "El primer ministro de Irak condenó el ataque como una violación de la soberanía, e Irán ha jurado una \"venganza dolorosa\" contra sus enemigos.",
+   "location": "Irak"
+  },
+  "0614b14ab074": {
+   "title": "El Congreso de EE. UU. aprueba un proyecto de ley que endurece los controles de exportación de chips a China",
+   "summary": "Los legisladores estadounidenses aprobaron por unanimidad el lunes 21 de diciembre de 2026 una legislación para endurecer los controles de exportación sobre los chips semiconductores críticos para la IA. El proyecto de ley tiene como objetivo restringir la exportación de chips avanzados de IA a China. El presidente Trump indicó que decidiría si firmaba la legislación bipartidista.",
+   "whyItMatters": "Las nuevas restricciones conllevan el riesgo de medidas de represalia por parte de Pekín.",
+   "location": "Estados Unidos"
+  },
+  "4766b37abaa2": {
+   "title": "Seguridad Nacional de EE. UU. ordena a refugiados somalíes que se vayan antes del 15 de febrero",
+   "summary": "El Departamento de Seguridad Nacional de EE. UU. ha ordenado a los nacionales somalíes con estatus de refugiado que abandonen el país antes del 15 de febrero o se enfrentarán a la deportación. Según informes, más de 4.000 refugiados somalíes admitidos legalmente están sujetos a este plazo.",
+   "whyItMatters": "Se ha presentado una nueva demanda impugnando la orden por ser inconstitucional.",
+   "location": "Estados Unidos"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Administración Trump venderá la sede de la Cruz Roja Estadounidense",
+   "summary": "El presidente Donald Trump anunció que su administración ha aceptado vender la histórica sede de Washington de la Cruz Roja Estadounidense por 25 millones de dólares. La venta se realiza a la fundación sin ánimo de lucro que él creó para construir una biblioteca pospresidencial. Los líderes demócratas del Congreso se han comprometido a bloquear el acuerdo.",
+   "whyItMatters": "Los demócratas han acusado al presidente Trump de corrupción y de abuso del poder presidencial en relación con el acuerdo.",
+   "location": "Estados Unidos"
+  }
+ }
+}

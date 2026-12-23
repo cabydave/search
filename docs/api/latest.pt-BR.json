@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-22",
- "overview": "Os eventos globais de hoje apresentam avanços significativos na política internacional, incluindo uma recomendação do Conselho de Segurança da ONU para um Secretário-Geral interino e reuniões de alto nível agendadas entre líderes mundiais. As atividades militares e tecnológicas também são proeminentes, com relatos de ataques com mísseis no Kuwait e a recuperação bem-sucedida de um foguete auxiliar da SpaceX durante um voo de teste.",
+ "date": "2026-12-23",
+ "overview": "Os eventos globais de hoje incluem reuniões diplomáticas entre autoridades dos EUA e de Israel, ações militares em andamento no Oriente Médio, e avanços legislativos e econômicos significativos nos Estados Unidos e em outras nações. O foco internacional continua nas tensões geopolíticas, enquanto também são noticiadas importantes conquistas tecnológicas e marcos culturais.",
  "events": {
-  "d3555a963f4d": {
-   "title": "Conselho de Segurança da ONU recomenda Catherine Pollard como Secretária-Geral Interina",
-   "summary": "O Conselho de Segurança da ONU recomendou Catherine Pollard, uma pessoa interna, para atuar como secretária-geral interina. Essa recomendação surge após o Conselho de Segurança não ter chegado a um consenso sobre um sucessor do secretário-geral saindo, António Guterres. A nomeação interina tem como objetivo supervisionar a organização nos próximos dois meses.",
-   "whyItMatters": "A nomeação de um líder responsável encerra um ano desafiador para a ONU.",
-   "location": "Nações Unidas"
-  },
-  "8caa00beff70": {
-   "title": "Primeiro-ministro israelense Gadi Eisenkot se reunirá com Donald Trump pela primeira vez",
-   "summary": "O primeiro-ministro de Israel, Gadi Eisenkot, tem encontro marcado com o presidente dos EUA, Donald Trump, em Mar-a-Lago, na terça-feira. É a primeira vez que Eisenkot se reúne com Trump desde que assumiu o cargo. Espera-se que a discussão aborde os laços tensionados entre as duas nações.",
-   "whyItMatters": "A reunião é vista como uma tentativa de reparar a aliança, que foi afetada pelas guerras em Gaza e no Irã, e pela violência dos colonos na Cisjordânia.",
+  "5c2e406fe89a": {
+   "title": "Trump se encontra com novo primeiro-ministro de Israel, Eisenkot; nenhuma ação imediata contra o Irã está planejada",
+   "summary": "O presidente dos EUA, Donald Trump, se reuniu com o primeiro-ministro de Israel, Gadi Eisenkot, na Flórida, em seu primeiro encontro. Durante as conversas, Trump afirmou que os EUA não têm um plano imediato para uma nova ação militar contra o Irã. As discussões também abordaram Gaza, Síria e Líbano.",
+   "whyItMatters": "A reunião é vista como potencialmente indicando uma mudança na política dos EUA em relação a Israel e ao Irã após a troca de liderança em Israel.",
    "location": "Estados Unidos"
   },
-  "68918175d92e": {
-   "title": "Câmara dos EUA aprova por unanimidade projeto que restringe exportações de chips de IA para a China",
-   "summary": "A Câmara dos Representantes dos EUA aprovou por unanimidade, na segunda-feira, uma legislação para reforçar os controles de exportação de chips semicondutores avançados para a China. O projeto de lei, conhecido como Lei de Modernização dos Controles de Exportação, foi encaminhado ao presidente Donald Trump para assinatura. A China e a União Europeia criticaram o projeto de lei.",
-   "whyItMatters": "A legislação foi aprovada em meio a reações negativas relacionadas ao escândalo da Nvidia e às acusações de desvio de chips para a China.",
+  "9b03cc9966ab": {
+   "title": "Ataques de Mísseis Balísticos Russos atingem Kiev e Zaporíjia antes dos cessar-fogos",
+   "summary": "As forças russas realizaram ataques com mísseis balísticos contra Kiev e Zaporizhzhia na terça-feira, atingindo infraestrutura e edifícios residenciais. O presidente ucraniano, Volodymyr Zelensky, declarou que a Ucrânia atingiu com sucesso um alvo militar russo com um míssil balístico fabricado localmente pela primeira vez. Relatos indicam que os ataques resultaram em múltiplas mortes no sudeste da Ucrânia.",
+   "whyItMatters": "A afirmação de Zelensky marca um marco significativo no fortalecimento militar da Ucrânia em tempo de guerra.",
+   "location": "Ucrânia"
+  },
+  "fa88fb26ea00": {
+   "title": "Clint Eastwood morre aos 96 anos",
+   "summary": "Clint Eastwood, ator e diretor vencedor do Oscar, morreu aos 96 anos. Um porta-voz da família Eastwood declarou que ele faleceu em paz, por causas naturais, na terça-feira, em seu rancho em Carmel, Califórnia.",
+   "whyItMatters": "Eastwood foi uma figura monumental na produção cinematográfica, conhecido por papéis como Harry o Sujo e \"o Homem sem Nome\", antes de alcançar o sucesso como diretor.",
    "location": "Estados Unidos"
   },
-  "7055966dc987": {
-   "title": "Primeiro-ministro da Groenlândia diz que se preparou para uma tomada dos EUA semelhante à de Maduro na Venezuela",
-   "summary": "O primeiro-ministro da Groenlândia, Jens-Frederik Nielsen, declarou que seu governo havia se preparado para uma possível captura pelos Estados Unidos no início deste ano. Os temores foram comparados à captura do líder da Venezuela, Nicolás Maduro. Nielsen fez esses comentários após as tensões entre o presidente dos EUA, Donald Trump, a Dinamarca e a ilha ártica.",
-   "whyItMatters": "Os comentários surgem em meio às reações de aliados da OTAN à exigência do presidente Trump de tomar posse da Groenlândia.",
-   "location": "Groenlândia"
-  },
-  "02c208279ac3": {
-   "title": "Irã alega ataque com mísseis e drones contra sistema Patriot dos EUA no Kuwait",
-   "summary": "O Corpo de Guarda Revolucionária Islâmica do Irã declarou na terça-feira que atingiu um sistema de defesa antimísseis Patriot dos EUA em uma base militar no Kuwait. O exército do Kuwait informou que suas defesas aéreas estavam respondendo a ameaças hostis de mísseis e drones.",
-   "whyItMatters": "O incidente envolve países do Golfo sendo alvo em meio a um conflito que começou com ataques dos EUA e de Israel ao Irã.",
-   "location": "Kuwait"
-  },
-  "8a926f31539f": {
-   "title": "SpaceX captura com sucesso o propulsor da Starship durante voo de teste",
-   "summary": "A SpaceX lançou seu foguete Starship do Texas na segunda-feira e capturou com sucesso seu propulsor Super Heavy na plataforma de lançamento. Essa foi a primeira vez que a empresa tentou recuperar ambos os estágios do veículo. Está previsto que o estágio superior retorne na terça-feira, após liberar 24 satélites Starlink.",
-   "whyItMatters": "O teste faz parte de um esforço para alcançar um foguete totalmente reutilizável.",
+  "6e4371da8f63": {
+   "title": "SpaceX alcança captura dupla histórica do foguete Starship",
+   "summary": "A SpaceX recuperou com sucesso tanto o foguete propulsor quanto o estágio superior de sua nave espacial Starship durante um voo de teste recente. Esse evento marcou a primeira vez que ambos os estágios de um foguete orbital foram recuperados.",
+   "whyItMatters": "A captura dupla é considerada um marco para a reutilização de foguetes.",
    "location": "Texas"
   },
-  "184139304c9a": {
-   "title": "Ataques ucranianos causam suspensão do tráfego ferroviário na ponte da Crimeia",
-   "summary": "A Ucrânia realizou ataques à Ponte de Kerch, que conecta a Rússia continental à Península da Crimeia ocupada. Após os ataques, o tráfego ferroviário foi suspenso sobre a ponte, enquanto autoridades inspecionavam a estrutura em busca de danos. O chefe regional russo, Volodymyr Saldo, afirmou que mais de 10 drones foram lançados contra a passagem.",
-   "whyItMatters": "A Ponte de Kerch serve como uma rota de suprimento crucial para combustível e munição das forças russas que combatem no sul da Ucrânia.",
-   "location": "Península da Crimeia"
+  "6d02c3793fae": {
+   "title": "Protestos Contra Governos Ocorrem na Índia, em Israel e no Líbano",
+   "summary": "Protestos antigovernamentais estão ocorrendo na Índia, em Israel e no Líbano. Em Israel, milhares de israelenses de direita se reuniram contra o governo do primeiro-ministro Gadi Eisenkot, com manifestações que, às vezes, visam a minoria árabe. O Hezbollah também intensificou os protestos antigovernamentais no Líbano, bloqueando estradas em Beirute e outras áreas.",
+   "whyItMatters": null,
+   "location": "Índia, Israel, Líbano"
   },
-  "a34b5693a936": {
-   "title": "Austrália alerta para aumento de ciberataques de redes criminosas estrangeiras",
-   "summary": "Autoridades de inteligência australianas declararam que os ciberataques contra empresas e instituições públicas estão aumentando em frequência e sofisticação. As autoridades acreditam que esses ataques estão sendo realizados por redes criminosas offshore bem dotadas, e não por atores estatais.",
-   "whyItMatters": "O Primeiro-Ministro Anthony Albanese convocou uma reunião com líderes de estados e territórios para abordar a ameaça crescente.",
-   "location": "Austrália"
+  "3da9b881a130": {
+   "title": "Ataque com Drone no Iraque mata vários iranianos e um iraquiano",
+   "summary": "Um ataque com drone ocorreu na segunda-feira no sul do Iraque, especificamente na província de Dhi Qar, na rodovia que liga Basra e Bagdá. O ataque matou pelo menos três iranianos e um militante iraquiano. O Irã acusou os Estados Unidos do ataque.",
+   "whyItMatters": "O primeiro-ministro do Iraque condenou o ataque como uma violação da soberania, e o Irã prometeu \"vingança dolorosa\" contra seus inimigos.",
+   "location": "Iraque"
   },
-  "424bcc74205c": {
-   "title": "China confirma primeiros casos do vírus MERS desde 2015 em Urumqi",
-   "summary": "A Organização Mundial da Saúde informou que a China confirmou três casos de infecção pelo coronavírus da síndrome respiratória do Oriente Médio (Mers-CoV), incluindo uma morte. Os casos foram confirmados em Urumqi, capital da região de Xinjiang, na China.",
-   "whyItMatters": "A agência de saúde da ONU desaconselhou restrições de viagem à China.",
-   "location": "China"
+  "0614b14ab074": {
+   "title": "Congresso dos EUA aprova projeto que endurece controles de exportação de chips para a China",
+   "summary": "Legisladores dos EUA aprovaram por unanimidade uma legislação na segunda-feira, 21 de dezembro de 2026, para reforçar os controles de exportação de chips semicondutores essenciais à IA. O projeto de lei visa restringir a exportação de chips avançados de IA para a China. O presidente Trump indicou que decidiria se assinaria a legislação bipartidária.",
+   "whyItMatters": "As novas restrições correm o risco de gerar medidas de retaliação por parte de Pequim.",
+   "location": "Estados Unidos"
   },
-  "000a662c293d": {
-   "title": "Homem condenado à prisão perpétua por drogar e estuprar esposa",
-   "summary": "Philip Young, um homem britânico de 50 anos, foi condenado a pelo menos 24 anos de prisão por drogar e estuprar sua ex-esposa, Joanne Young. Os promotores descreveram o caso como uma campanha prolongada de violência sexual, na qual ele a drogou secretamente e convidou outros homens para agredi-la sexualmente.",
-   "whyItMatters": "O caso foi considerado semelhante ao caso de Gisèle Pelicot, na França.",
-   "location": "Reino Unido"
+  "4766b37abaa2": {
+   "title": "Segurança Interna dos EUA ordena que refugiados somalis partam até 15 de fevereiro",
+   "summary": "O Departamento de Segurança Interna dos EUA ordenou que cidadãos somalis com status de refugiado deixem o país até 15 de fevereiro, sob risco de deportação. Segundo relatos, mais de 4.000 refugiados somalis legalmente admitidos estão sujeitos a esse prazo.",
+   "whyItMatters": "Uma nova ação judicial foi movida contestando a ordem por ser inconstitucional.",
+   "location": "Estados Unidos"
+  },
+  "5c1e4f2cbeb8": {
+   "title": "Administração Trump Venderá Sede da Cruz Vermelha Americana",
+   "summary": "O presidente Donald Trump anunciou que sua administração concordou em vender a histórica sede da Cruz Vermelha Americana em Washington por US$ 25 milhões. A venda será para a fundação sem fins lucrativos que ele criou para construir uma biblioteca pós-presidencial. Líderes democratas do Congresso prometeram bloquear o acordo.",
+   "whyItMatters": "Os Democratas acusaram o presidente Trump de corrupção e de abuso do poder presidencial em relação ao acordo.",
+   "location": "Estados Unidos"
+  },
+  "a020a998cede": {
+   "title": "Senegal Consegue Empréstimo de US$ 2 Bilhões do FMI em Meio à Crise da Dívida",
+   "summary": "O Senegal obteve um empréstimo de 2 bilhões de dólares do Fundo Monetário Internacional (FMI) como parte de um programa de resgate. A nação também está enfrentando negociações para obter alívio de dívida de 6,55 bilhões de dólares junto aos credores, a fim de cobrir uma lacuna de financiamento de 11,3 bilhões de dólares. O presidente Bassirou Diomaye Faye saudou a aprovação do FMI.",
+   "whyItMatters": "O empréstimo tem como objetivo ajudar o Senegal a lidar com uma crise da dívida alimentada por anos de tomadas de empréstimos não divulgados.",
+   "location": "Senegal"
   }
  }
 }
