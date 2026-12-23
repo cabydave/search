@@ -157,6 +157,16 @@ struct ReportFeed: View {
                     .foregroundStyle(.primary)
                     .fixedSize(horizontal: false, vertical: true)
             }
+            if report.events.contains(where: \.aiSummary) {
+                // Označení obsahu od AI přímo u textu, ne až v detailu.
+                Label {
+                    Text("Summarised and translated by AI", comment: "Label under the daily overview marking AI-generated text")
+                } icon: {
+                    Image(systemName: "sparkles")
+                }
+                .font(.caption.weight(.medium))
+                .foregroundStyle(.secondary)
+            }
         }
     }
 
@@ -226,11 +236,13 @@ private struct HeroTile: View {
             Text(event.title)
                 .font(.title2.weight(.bold))
                 .fixedSize(horizontal: false, vertical: true)
-            Text(event.summary)
-                .font(.body)
-                .foregroundStyle(.secondary)
-                .lineLimit(4)
-                .fixedSize(horizontal: false, vertical: true)
+            if !event.summary.isEmpty {
+                Text(event.summary)
+                    .font(.body)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(4)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
             CoverageRow(event: event)
                 .padding(.top, 2)
         }
@@ -253,11 +265,13 @@ private struct EventTile: View {
                 Text(event.title)
                     .font(.headline)
                     .fixedSize(horizontal: false, vertical: true)
-                Text(event.summary)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                    .lineLimit(2)
-                    .fixedSize(horizontal: false, vertical: true)
+                if !event.summary.isEmpty {
+                    Text(event.summary)
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(2)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
                 CoverageRow(event: event)
                     .padding(.top, 2)
             }

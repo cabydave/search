@@ -19,7 +19,6 @@
  "archive": "アーカイブ",
  "settings": "設定",
  "top": "今日のトップニュース",
- "more": "その他のニュース",
  "why": "なぜ重要か",
  "sources": "情報源",
  "regions": "地域",
@@ -29,7 +28,7 @@
  "vo_coverage": "情報源: %lld、地域: %lld、最新 %@",
  "opens_article": "記事を開きます",
  "ai_disclaimer": "下記の記事の見出しとリード文をもとにAIが要約しました。詳細は元の記事で確認してください。",
- "extract_disclaimer": "この要約は元の記事の一つから引用しています。",
+ "extract_disclaimer": "このニュースの要約はありません。上の元記事をお読みください。",
  "loading": "ニュースを読み込み中…",
  "briefing_unavail": "ニュースを表示できません",
  "try_again": "再試行",
@@ -80,5 +79,7 @@
  "not_now": "今はしない",
  "filter_all": "すべて",
  "stories": "ニュース",
- "next": "次へ"
+ "next": "次へ",
+ "ai_label": "AIによる要約・翻訳",
+ "privacy": "プライバシーポリシー"
 }

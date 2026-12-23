@@ -19,7 +19,6 @@
  "archive": "Archiv",
  "settings": "Nastavení",
  "top": "HLAVNÍ UDÁLOST DNE",
- "more": "Další události",
  "why": "Proč je to důležité",
  "sources": "Zdroje",
  "regions": "Regiony",
@@ -29,7 +28,7 @@
  "vo_coverage": "Zdroje: %lld, regiony: %lld, naposledy %@",
  "opens_article": "Otevře článek",
  "ai_disclaimer": "Shrnula AI z titulků a perexů článků níže. Podrobnosti ověřuj v originále.",
- "extract_disclaimer": "Shrnutí je převzaté z jednoho z původních článků.",
+ "extract_disclaimer": "K této události není shrnutí. Přečti si původní články výše.",
  "loading": "Načítám přehled…",
  "briefing_unavail": "Přehled není k dispozici",
  "try_again": "Zkusit znovu",
@@ -80,5 +79,7 @@
  "not_now": "Teď ne",
  "filter_all": "Vše",
  "stories": "Události",
- "next": "Další"
+ "next": "Další",
+ "ai_label": "Shrnuto a přeloženo pomocí AI",
+ "privacy": "Zásady ochrany osobních údajů"
 }

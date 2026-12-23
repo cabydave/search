@@ -19,7 +19,6 @@
  "archive": "Lưu trữ",
  "settings": "Cài đặt",
  "top": "TIN NỔI BẬT NHẤT",
- "more": "Tin khác",
  "why": "Vì sao quan trọng",
  "sources": "Nguồn",
  "regions": "Khu vực",
@@ -29,7 +28,7 @@
  "vo_coverage": "Nguồn: %lld, khu vực: %lld, mới nhất %@",
  "opens_article": "Mở bài viết",
  "ai_disclaimer": "AI tóm tắt từ tiêu đề và sapo của các bài viết bên dưới. Hãy kiểm tra chi tiết trong bản gốc.",
- "extract_disclaimer": "Bản tóm tắt này lấy từ một trong các bài viết gốc.",
+ "extract_disclaimer": "Chưa có bản tóm tắt cho tin này. Hãy đọc các bài gốc ở trên.",
  "loading": "Đang tải bản tin…",
  "briefing_unavail": "Không có bản tin",
  "try_again": "Thử lại",
@@ -80,5 +79,7 @@
  "not_now": "Để sau",
  "filter_all": "Tất cả",
  "stories": "Sự kiện",
- "next": "Tiếp"
+ "next": "Tiếp",
+ "ai_label": "Do AI tóm tắt và dịch",
+ "privacy": "Chính sách quyền riêng tư"
 }

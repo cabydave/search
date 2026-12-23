@@ -19,7 +19,6 @@
   "archive": "Archive",
   "settings": "Settings",
   "top": "TOP STORY",
-  "more": "More stories",
   "why": "Why it matters",
   "sources": "Sources",
   "regions": "Regions",
@@ -29,7 +28,7 @@
   "vo_coverage": "Sources: %lld, regions: %lld, latest %@",
   "opens_article": "Opens the article",
   "ai_disclaimer": "Summarised by AI from the headlines and standfirsts of the articles below. Check the originals for details.",
-  "extract_disclaimer": "This summary is taken from one of the original articles.",
+  "extract_disclaimer": "No summary is available for this story. Read the original articles above.",
   "loading": "Loading the briefing…",
   "briefing_unavail": "Briefing unavailable",
   "try_again": "Try Again",
@@ -80,5 +79,7 @@
   "not_now": "Not Now",
   "filter_all": "All",
   "stories": "Stories",
-  "next": "Next"
+  "next": "Next",
+  "ai_label": "Summarised and translated by AI",
+  "privacy": "Privacy Policy"
 }

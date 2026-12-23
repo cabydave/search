@@ -19,7 +19,6 @@
  "archive": "Arşiv",
  "settings": "Ayarlar",
  "top": "GÜNÜN MANŞETİ",
- "more": "Diğer haberler",
  "why": "Neden önemli",
  "sources": "Kaynaklar",
  "regions": "Bölgeler",
@@ -29,7 +28,7 @@
  "vo_coverage": "Kaynaklar: %lld, bölgeler: %lld, son %@",
  "opens_article": "Makaleyi açar",
  "ai_disclaimer": "Aşağıdaki makalelerin başlık ve spotlarından yapay zekâ tarafından özetlendi. Ayrıntıları orijinalinden kontrol edin.",
- "extract_disclaimer": "Bu özet orijinal makalelerden birinden alınmıştır.",
+ "extract_disclaimer": "Bu haber için özet yok. Yukarıdaki özgün makaleleri okuyun.",
  "loading": "Bülten yükleniyor…",
  "briefing_unavail": "Bülten kullanılamıyor",
  "try_again": "Yeniden Dene",
@@ -80,5 +79,7 @@
  "not_now": "Şimdi değil",
  "filter_all": "Tümü",
  "stories": "Olaylar",
- "next": "Sonraki"
+ "next": "Sonraki",
+ "ai_label": "Yapay zekâ tarafından özetlendi ve çevrildi",
+ "privacy": "Gizlilik Politikası"
 }

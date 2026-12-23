@@ -19,7 +19,6 @@
  "archive": "Arhivă",
  "settings": "Configurări",
  "top": "ȘTIREA ZILEI",
- "more": "Alte știri",
  "why": "De ce contează",
  "sources": "Surse",
  "regions": "Regiuni",
@@ -29,7 +28,7 @@
  "vo_coverage": "Surse: %lld, regiuni: %lld, ultima %@",
  "opens_article": "Deschide articolul",
  "ai_disclaimer": "Rezumat de AI din titlurile și introducerile articolelor de mai jos. Verifică detaliile în original.",
- "extract_disclaimer": "Rezumatul este preluat din unul dintre articolele originale.",
+ "extract_disclaimer": "Nu există un rezumat pentru această știre. Citește articolele originale de mai sus.",
  "loading": "Se încarcă sinteza…",
  "briefing_unavail": "Sinteza nu este disponibilă",
  "try_again": "Încearcă din nou",
@@ -80,5 +79,7 @@
  "not_now": "Nu acum",
  "filter_all": "Toate",
  "stories": "Evenimente",
- "next": "Următorul"
+ "next": "Următorul",
+ "ai_label": "Rezumat și tradus de AI",
+ "privacy": "Politica de confidențialitate"
 }

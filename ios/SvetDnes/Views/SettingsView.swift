@@ -38,6 +38,9 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    Link(destination: AppConfig.privacyURL) {
+                        Text("Privacy Policy", comment: "Settings row opening the privacy policy web page")
+                    }
                     LabeledContent {
                         Text(verbatim: appVersion)
                     } label: {

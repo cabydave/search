@@ -7,10 +7,13 @@ name: Denní report
 
 on:
   schedule:
-    # 03:17 UTC = 04:17 v zimě / 05:17 v létě (Praha); celý běh trvá ~1 h.
+    # GitHub plánované běhy zpožďuje i o 6 hodin. Proto je jich víc za noc:
+    # běží první, který začne po 3:00 pražského času, ostatní se přeskočí.
+    - cron: "17 21 * * *"
+    - cron: "17 23 * * *"
+    - cron: "17 1 * * *"
     - cron: "17 3 * * *"
-    # Záloha: GitHub plánované běhy občas vynechá. Přeskočí se, když dnešní report existuje.
-    - cron: "47 4 * * *"
+    - cron: "47 5 * * *"
   workflow_dispatch:
     inputs:
       no_ai:
@@ -45,8 +48,15 @@ jobs:
         run: |
           today=$(TZ=Europe/Prague date +%F)
           done=$(python3 -c "import json;print(json.load(open('docs/api/latest.json'))['date'])" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$done" = "$today" ]; then
+          hour=$(TZ=Europe/Prague date +%-H)
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            exit 0
+          fi
+          if [ "$done" = "$today" ]; then
             echo "Report $today už existuje, přeskakuji."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ "$hour" -lt 3 ]; then
+            echo "Je teprve $hour h, na dnešní report je brzy."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 

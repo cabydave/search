@@ -19,7 +19,6 @@
  "archive": "Archiwum",
  "settings": "Ustawienia",
  "top": "NAJWAŻNIEJSZE WYDARZENIE DNIA",
- "more": "Kolejne wydarzenia",
  "why": "Dlaczego to ważne",
  "sources": "Źródła",
  "regions": "Regiony",
@@ -29,7 +28,7 @@
  "vo_coverage": "Źródła: %lld, regiony: %lld, ostatnio %@",
  "opens_article": "Otwiera artykuł",
  "ai_disclaimer": "Podsumowanie AI na podstawie tytułów i leadów poniższych artykułów. Szczegóły sprawdź w oryginale.",
- "extract_disclaimer": "Podsumowanie pochodzi z jednego z oryginalnych artykułów.",
+ "extract_disclaimer": "Brak streszczenia tego wydarzenia. Przeczytaj oryginalne artykuły powyżej.",
  "loading": "Wczytywanie przeglądu…",
  "briefing_unavail": "Przegląd niedostępny",
  "try_again": "Spróbuj ponownie",
@@ -80,5 +79,7 @@
  "not_now": "Nie teraz",
  "filter_all": "Wszystko",
  "stories": "Wydarzenia",
- "next": "Dalej"
+ "next": "Dalej",
+ "ai_label": "Streszczone i przetłumaczone przez AI",
+ "privacy": "Polityka prywatności"
 }

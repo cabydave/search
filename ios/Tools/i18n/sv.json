@@ -19,7 +19,6 @@
  "archive": "Arkiv",
  "settings": "Inställningar",
  "top": "DAGENS TOPPNYHET",
- "more": "Fler nyheter",
  "why": "Därför är det viktigt",
  "sources": "Källor",
  "regions": "Regioner",
@@ -29,7 +28,7 @@
  "vo_coverage": "Källor: %lld, regioner: %lld, senast %@",
  "opens_article": "Öppnar artikeln",
  "ai_disclaimer": "Sammanfattat av AI utifrån rubriker och ingresser i artiklarna nedan. Kontrollera detaljerna i originalet.",
- "extract_disclaimer": "Sammanfattningen kommer från en av originalartiklarna.",
+ "extract_disclaimer": "Det finns ingen sammanfattning för den här nyheten. Läs originalartiklarna ovan.",
  "loading": "Hämtar översikten …",
  "briefing_unavail": "Översikten är inte tillgänglig",
  "try_again": "Försök igen",
@@ -80,5 +79,7 @@
  "not_now": "Inte nu",
  "filter_all": "Alla",
  "stories": "Händelser",
- "next": "Nästa"
+ "next": "Nästa",
+ "ai_label": "Sammanfattat och översatt av AI",
+ "privacy": "Integritetspolicy"
 }

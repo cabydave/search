@@ -79,7 +79,7 @@ common_proj = (
 )
 target_common = (
     "ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; "
-    "CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = AKN6X6J6TD; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; "
+    "CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = AKN6X6J6TD; CURRENT_PROJECT_VERSION = 2; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; "
     "INFOPLIST_KEY_CFBundleDisplayName = \"Dayten\"; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; "
     "INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; "
     "INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; "

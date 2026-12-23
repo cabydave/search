@@ -19,7 +19,6 @@
  "archive": "封存",
  "settings": "設定",
  "top": "今日頭條",
- "more": "更多新聞",
  "why": "為何重要",
  "sources": "來源",
  "regions": "地區",
@@ -29,7 +28,7 @@
  "vo_coverage": "來源：%lld，地區：%lld，最新 %@",
  "opens_article": "打開文章",
  "ai_disclaimer": "由 AI 根據下方文章的標題與導言產生摘要。詳情請查看原文。",
- "extract_disclaimer": "此摘要摘自其中一篇原文。",
+ "extract_disclaimer": "此新聞暫無摘要。請閱讀上方的原文報導。",
  "loading": "正在載入簡報…",
  "briefing_unavail": "無法使用簡報",
  "try_again": "再試一次",
@@ -80,5 +79,7 @@
  "not_now": "稍後再說",
  "filter_all": "全部",
  "stories": "事件",
- "next": "下一則"
+ "next": "下一則",
+ "ai_label": "由 AI 摘要並翻譯",
+ "privacy": "隱私權政策"
 }

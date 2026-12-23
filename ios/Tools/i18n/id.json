@@ -19,7 +19,6 @@
  "archive": "Arsip",
  "settings": "Pengaturan",
  "top": "BERITA UTAMA HARI INI",
- "more": "Berita lainnya",
  "why": "Mengapa penting",
  "sources": "Sumber",
  "regions": "Wilayah",
@@ -29,7 +28,7 @@
  "vo_coverage": "Sumber: %lld, wilayah: %lld, terbaru %@",
  "opens_article": "Membuka artikel",
  "ai_disclaimer": "Diringkas oleh AI dari judul dan teras artikel di bawah. Periksa detailnya di artikel asli.",
- "extract_disclaimer": "Ringkasan ini diambil dari salah satu artikel asli.",
+ "extract_disclaimer": "Tidak ada ringkasan untuk berita ini. Baca artikel asli di atas.",
  "loading": "Memuat ringkasan…",
  "briefing_unavail": "Ringkasan tidak tersedia",
  "try_again": "Coba Lagi",
@@ -80,5 +79,7 @@
  "not_now": "Nanti Saja",
  "filter_all": "Semua",
  "stories": "Peristiwa",
- "next": "Berikutnya"
+ "next": "Berikutnya",
+ "ai_label": "Diringkas dan diterjemahkan oleh AI",
+ "privacy": "Kebijakan Privasi"
 }

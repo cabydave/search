@@ -19,7 +19,6 @@
  "archive": "Archív",
  "settings": "Nastavenia",
  "top": "HLAVNÁ UDALOSŤ DŇA",
- "more": "Ďalšie udalosti",
  "why": "Prečo je to dôležité",
  "sources": "Zdroje",
  "regions": "Regióny",
@@ -29,7 +28,7 @@
  "vo_coverage": "Zdroje: %lld, regióny: %lld, naposledy %@",
  "opens_article": "Otvorí článok",
  "ai_disclaimer": "Zhrnula AI z titulkov a perexov článkov nižšie. Podrobnosti over v origináli.",
- "extract_disclaimer": "Zhrnutie je prevzaté z jedného z pôvodných článkov.",
+ "extract_disclaimer": "K tejto udalosti nie je zhrnutie. Prečítaj si pôvodné články vyššie.",
  "loading": "Načítavam prehľad…",
  "briefing_unavail": "Prehľad nie je k dispozícii",
  "try_again": "Skúsiť znova",
@@ -80,5 +79,7 @@
  "not_now": "Teraz nie",
  "filter_all": "Všetko",
  "stories": "Udalosti",
- "next": "Ďalšia"
+ "next": "Ďalšia",
+ "ai_label": "Zhrnuté a preložené pomocou AI",
+ "privacy": "Zásady ochrany osobných údajov"
 }

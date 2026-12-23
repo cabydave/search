@@ -19,7 +19,6 @@
  "archive": "보관함",
  "settings": "설정",
  "top": "오늘의 주요 뉴스",
- "more": "다른 뉴스",
  "why": "왜 중요한가",
  "sources": "출처",
  "regions": "지역",
@@ -29,7 +28,7 @@
  "vo_coverage": "출처: %lld, 지역: %lld, 최신 %@",
  "opens_article": "기사를 엽니다",
  "ai_disclaimer": "아래 기사들의 제목과 리드를 바탕으로 AI가 요약했습니다. 자세한 내용은 원문에서 확인하세요.",
- "extract_disclaimer": "이 요약은 원문 기사 중 하나에서 가져왔습니다.",
+ "extract_disclaimer": "이 소식에 대한 요약이 없습니다. 위의 원문 기사를 읽어 보세요.",
  "loading": "브리핑 불러오는 중…",
  "briefing_unavail": "브리핑을 표시할 수 없음",
  "try_again": "다시 시도",
@@ -80,5 +79,7 @@
  "not_now": "나중에",
  "filter_all": "전체",
  "stories": "소식",
- "next": "다음"
+ "next": "다음",
+ "ai_label": "AI가 요약하고 번역함",
+ "privacy": "개인정보 처리방침"
 }

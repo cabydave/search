@@ -19,7 +19,6 @@
  "archive": "Archief",
  "settings": "Instellingen",
  "top": "TOPNIEUWS",
- "more": "Meer nieuws",
  "why": "Waarom het ertoe doet",
  "sources": "Bronnen",
  "regions": "Regio’s",
@@ -29,7 +28,7 @@
  "vo_coverage": "Bronnen: %lld, regio’s: %lld, laatst %@",
  "opens_article": "Opent het artikel",
  "ai_disclaimer": "Samengevat door AI op basis van de koppen en intro’s van de artikelen hieronder. Controleer details in het origineel.",
- "extract_disclaimer": "Deze samenvatting komt uit een van de originele artikelen.",
+ "extract_disclaimer": "Voor dit bericht is geen samenvatting beschikbaar. Lees de oorspronkelijke artikelen hierboven.",
  "loading": "Overzicht laden…",
  "briefing_unavail": "Overzicht niet beschikbaar",
  "try_again": "Probeer opnieuw",
@@ -80,5 +79,7 @@
  "not_now": "Niet nu",
  "filter_all": "Alles",
  "stories": "Verhalen",
- "next": "Volgende"
+ "next": "Volgende",
+ "ai_label": "Samengevat en vertaald door AI",
+ "privacy": "Privacybeleid"
 }

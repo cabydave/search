@@ -19,7 +19,6 @@
  "archive": "Arkisto",
  "settings": "Asetukset",
  "top": "PÄIVÄN PÄÄUUTINEN",
- "more": "Lisää uutisia",
  "why": "Miksi tämä on tärkeää",
  "sources": "Lähteet",
  "regions": "Alueet",
@@ -29,7 +28,7 @@
  "vo_coverage": "Lähteet: %lld, alueet: %lld, viimeksi %@",
  "opens_article": "Avaa artikkelin",
  "ai_disclaimer": "Tekoälyn tiivistämä alla olevien artikkelien otsikoista ja ingresseistä. Tarkista yksityiskohdat alkuperäisestä.",
- "extract_disclaimer": "Tiivistelmä on yhdestä alkuperäisestä artikkelista.",
+ "extract_disclaimer": "Tälle uutiselle ei ole tiivistelmää. Lue alkuperäiset artikkelit yltä.",
  "loading": "Ladataan katsausta…",
  "briefing_unavail": "Katsaus ei ole saatavilla",
  "try_again": "Yritä uudelleen",
@@ -80,5 +79,7 @@
  "not_now": "Ei nyt",
  "filter_all": "Kaikki",
  "stories": "Tapahtumat",
- "next": "Seuraava"
+ "next": "Seuraava",
+ "ai_label": "Tekoälyn tiivistämä ja kääntämä",
+ "privacy": "Tietosuojakäytäntö"
 }

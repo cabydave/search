@@ -19,7 +19,6 @@
  "archive": "Archivo",
  "settings": "Ajustes",
  "top": "NOTICIA DEL DÍA",
- "more": "Más noticias",
  "why": "Por qué importa",
  "sources": "Fuentes",
  "regions": "Regiones",
@@ -29,7 +28,7 @@
  "vo_coverage": "Fuentes: %lld, regiones: %lld, última %@",
  "opens_article": "Abre el artículo",
  "ai_disclaimer": "Resumido por IA a partir de los titulares y entradillas de los artículos de abajo. Comprueba los detalles en el original.",
- "extract_disclaimer": "Este resumen procede de uno de los artículos originales.",
+ "extract_disclaimer": "No hay resumen para esta noticia. Lee los artículos originales de arriba.",
  "loading": "Cargando el resumen…",
  "briefing_unavail": "Resumen no disponible",
  "try_again": "Reintentar",
@@ -80,5 +79,7 @@
  "not_now": "Ahora no",
  "filter_all": "Todo",
  "stories": "Noticias",
- "next": "Siguiente"
+ "next": "Siguiente",
+ "ai_label": "Resumido y traducido por IA",
+ "privacy": "Política de privacidad"
 }

@@ -1,21 +1,16 @@
-"""Extraktivní texty – fungují vždy, i bez jakéhokoli modelu."""
+"""Záložní texty bez modelu: jen titulek a odkazy na zdroje.
+
+Perex článku se nepřebírá – cizí text patří redakci, my na něj jen odkazujeme.
+"""
 
 from .categories import guess_category
 from .models import Event
 
 
-def _clip(text: str, limit: int) -> str:
-    text = text.strip()
-    if len(text) <= limit:
-        return text
-    cut = text[:limit].rsplit(" ", 1)[0]
-    return cut.rstrip(",;:-–") + "…"
-
-
 def apply_extractive(event: Event) -> None:
     rep = event.representative
     event.title = rep.title
-    event.summary = _clip(rep.summary or rep.title, 320)
+    event.summary = ""
     event.why_it_matters = None
     event.location = None
     event.category = guess_category(" ".join(f"{a.title} {a.summary}" for a in event.articles[:6]))

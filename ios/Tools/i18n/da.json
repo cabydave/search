@@ -19,7 +19,6 @@
  "archive": "Arkiv",
  "settings": "Indstillinger",
  "top": "DAGENS TOPHISTORIE",
- "more": "Flere nyheder",
  "why": "Derfor er det vigtigt",
  "sources": "Kilder",
  "regions": "Regioner",
@@ -29,7 +28,7 @@
  "vo_coverage": "Kilder: %lld, regioner: %lld, senest %@",
  "opens_article": "Åbner artiklen",
  "ai_disclaimer": "Opsummeret af AI ud fra overskrifter og manchetter i artiklerne nedenfor. Tjek detaljerne i originalen.",
- "extract_disclaimer": "Resuméet stammer fra en af de oprindelige artikler.",
+ "extract_disclaimer": "Der er intet resumé af denne nyhed. Læs de originale artikler ovenfor.",
  "loading": "Indlæser overblikket …",
  "briefing_unavail": "Overblikket er ikke tilgængeligt",
  "try_again": "Prøv igen",
@@ -80,5 +79,7 @@
  "not_now": "Ikke nu",
  "filter_all": "Alle",
  "stories": "Begivenheder",
- "next": "Næste"
+ "next": "Næste",
+ "ai_label": "Opsummeret og oversat af AI",
+ "privacy": "Privatlivspolitik"
 }

@@ -11,11 +11,13 @@ struct EventDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: Design.gap) {
                 hero
-                Text(event.summary)
-                    .font(.body)
-                    .lineSpacing(3)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .tile(radius: Design.smallRadius)
+                if !event.summary.isEmpty {
+                    Text(event.summary)
+                        .font(.body)
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .tile(radius: Design.smallRadius)
+                }
                 if let why = event.whyItMatters {
                     callout(why)
                 }
@@ -27,8 +29,8 @@ struct EventDetailView: View {
                         Text("Summarised by AI from the headlines and standfirsts of the articles below. Check the originals for details.",
                              comment: "Disclaimer under an AI-written summary")
                     } else {
-                        Text("This summary is taken from one of the original articles.",
-                             comment: "Disclaimer when no AI summary was available")
+                        Text("No summary is available for this story. Read the original articles above.",
+                             comment: "Note shown when an event has only a headline and source links")
                     }
                 }
                 .font(.footnote)
@@ -45,7 +47,7 @@ struct EventDetailView: View {
         .toolbar {
             if let link = event.articles.first?.link {
                 ToolbarItem(placement: .topBarTrailing) {
-                    ShareLink(item: link, subject: Text(event.title), message: Text(event.summary))
+                    ShareLink(item: link, subject: Text(event.title), message: Text(event.summary.isEmpty ? event.title : event.summary))
                 }
             }
         }

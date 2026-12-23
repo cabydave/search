@@ -174,7 +174,7 @@ def summarize_event(event: dict, client: ChatClient) -> bool:
     why = str(out.get("why", "")).strip()
     if not title or not summary:
         return False
-    # Číslo, které ve zdrojích není, je vymyšlené – pak raději původní perex.
+    # Číslo, které ve zdrojích není, je vymyšlené – pak raději jen titulek.
     known = numbers(" ".join(f"{c['title']} {c.get('summary', '')}" for c in event["_context"]))
     if not numbers(f"{title} {summary} {why}") <= known:
         log.warning("shrnutí %s obsahuje čísla mimo zdroje – zahazuji", event["id"])
@@ -201,7 +201,7 @@ def summarize_report(report: dict, client: ChatClient | None) -> None:
         except Exception as exc:  # noqa: BLE001 – shrnutí je bonus, report musí vzniknout
             log.warning("shrnutí události %s selhalo: %s", event["id"], exc)
     if done:
-        lines = "\n".join(f"{e['rank']}. {e['title']} – {e['summary']}" for e in report["events"])
+        lines = "\n".join(f"{e['rank']}. {e['title']} – {e['summary']}".rstrip(" –") for e in report["events"])
         try:
             report["overview"] = str(client.complete_json(SYSTEM_PROMPT, OVERVIEW_PROMPT.format(events=lines),
                                                           OVERVIEW_SCHEMA, 400).get("overview", "")).strip() or None
@@ -257,8 +257,9 @@ def translate_report(report: dict, client: ChatClient, languages: list[str]) -> 
         try:
             events: dict[str, dict] = {}
             for e in report["events"]:
-                title, summary = tr(e["title"]), tr(e["summary"])
-                if not title or not summary:
+                title = tr(e["title"])
+                summary = tr(e["summary"]) if e["summary"] else ""
+                if not title or summary is None:
                     continue
                 events[e["id"]] = {
                     "title": title.rstrip("."),

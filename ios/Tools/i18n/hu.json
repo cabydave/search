@@ -19,7 +19,6 @@
  "archive": "Archívum",
  "settings": "Beállítások",
  "top": "A NAP FŐ HÍRE",
- "more": "További hírek",
  "why": "Miért fontos",
  "sources": "Források",
  "regions": "Régiók",
@@ -29,7 +28,7 @@
  "vo_coverage": "Források: %lld, régiók: %lld, legutóbb %@",
  "opens_article": "Megnyitja a cikket",
  "ai_disclaimer": "Az MI foglalta össze az alábbi cikkek címei és bevezetői alapján. A részleteket az eredetiben ellenőrizd.",
- "extract_disclaimer": "Az összefoglaló az egyik eredeti cikkből származik.",
+ "extract_disclaimer": "Ehhez a hírhez nincs összefoglaló. Olvasd el a fenti eredeti cikkeket.",
  "loading": "Az összefoglaló betöltése…",
  "briefing_unavail": "Az összefoglaló nem érhető el",
  "try_again": "Újra",
@@ -80,5 +79,7 @@
  "not_now": "Most nem",
  "filter_all": "Mind",
  "stories": "Események",
- "next": "Következő"
+ "next": "Következő",
+ "ai_label": "MI által összefoglalva és lefordítva",
+ "privacy": "Adatvédelmi irányelvek"
 }

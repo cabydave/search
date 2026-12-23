@@ -19,7 +19,6 @@
  "archive": "归档",
  "settings": "设置",
  "top": "今日头条",
- "more": "更多新闻",
  "why": "为何重要",
  "sources": "来源",
  "regions": "地区",
@@ -29,7 +28,7 @@
  "vo_coverage": "来源：%lld，地区：%lld，最新 %@",
  "opens_article": "打开文章",
  "ai_disclaimer": "由 AI 根据下方文章的标题和导语生成摘要。详情请查看原文。",
- "extract_disclaimer": "此摘要摘自其中一篇原文。",
+ "extract_disclaimer": "此新闻暂无摘要。请阅读上方的原文报道。",
  "loading": "正在载入简报…",
  "briefing_unavail": "简报不可用",
  "try_again": "重试",
@@ -80,5 +79,7 @@
  "not_now": "以后再说",
  "filter_all": "全部",
  "stories": "事件",
- "next": "下一条"
+ "next": "下一条",
+ "ai_label": "由 AI 摘要并翻译",
+ "privacy": "隐私政策"
 }

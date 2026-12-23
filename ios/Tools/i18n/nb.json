@@ -19,7 +19,6 @@
  "archive": "Arkiv",
  "settings": "Innstillinger",
  "top": "DAGENS TOPPSAK",
- "more": "Flere nyheter",
  "why": "Derfor er det viktig",
  "sources": "Kilder",
  "regions": "Regioner",
@@ -29,7 +28,7 @@
  "vo_coverage": "Kilder: %lld, regioner: %lld, sist %@",
  "opens_article": "Åpner artikkelen",
  "ai_disclaimer": "Oppsummert av KI ut fra titler og ingresser i artiklene nedenfor. Sjekk detaljene i originalen.",
- "extract_disclaimer": "Sammendraget er hentet fra en av originalartiklene.",
+ "extract_disclaimer": "Det finnes ikke noe sammendrag for denne saken. Les originalartiklene ovenfor.",
  "loading": "Laster oversikten …",
  "briefing_unavail": "Oversikten er ikke tilgjengelig",
  "try_again": "Prøv igjen",
@@ -80,5 +79,7 @@
  "not_now": "Ikke nå",
  "filter_all": "Alle",
  "stories": "Hendelser",
- "next": "Neste"
+ "next": "Neste",
+ "ai_label": "Oppsummert og oversatt av KI",
+ "privacy": "Personvernerklæring"
 }

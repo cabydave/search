@@ -140,6 +140,7 @@ class SummarizeTest(unittest.TestCase):
         e = report["events"][0]
         self.assertEqual(report["summarizer"], "extractive")
         self.assertFalse(e["aiSummary"])
+        self.assertEqual(e["summary"], "")          # cizí perex se nepřebírá
         self.assertEqual(e["category"], "katastrofa")
 
     def test_model_summary_is_applied(self):

@@ -19,7 +19,6 @@
  "archive": "Archiv",
  "settings": "Einstellungen",
  "top": "TOPMELDUNG",
- "more": "Weitere Meldungen",
  "why": "Warum es wichtig ist",
  "sources": "Quellen",
  "regions": "Regionen",
@@ -29,7 +28,7 @@
  "vo_coverage": "Quellen: %lld, Regionen: %lld, zuletzt %@",
  "opens_article": "Öffnet den Artikel",
  "ai_disclaimer": "Von KI aus Schlagzeilen und Vorspännen der Artikel unten zusammengefasst. Details im Original prüfen.",
- "extract_disclaimer": "Diese Zusammenfassung stammt aus einem der Originalartikel.",
+ "extract_disclaimer": "Für diese Meldung gibt es keine Zusammenfassung. Lies die Originalartikel oben.",
  "loading": "Überblick wird geladen …",
  "briefing_unavail": "Überblick nicht verfügbar",
  "try_again": "Erneut versuchen",
@@ -80,5 +79,7 @@
  "not_now": "Nicht jetzt",
  "filter_all": "Alle",
  "stories": "Meldungen",
- "next": "Weiter"
+ "next": "Weiter",
+ "ai_label": "Von KI zusammengefasst und übersetzt",
+ "privacy": "Datenschutzerklärung"
 }
