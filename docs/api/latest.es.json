@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "es",
- "date": "2026-12-23",
- "overview": "Los acontecimientos globales de hoy incluyen reuniones diplomáticas entre funcionarios estadounidenses e israelíes, acciones militares en curso en Oriente Medio, y avances legislativos y económicos significativos en Estados Unidos y otras naciones. La atención internacional sigue centrada en las tensiones geopolíticas, mientras que también se informa sobre importantes logros tecnológicos y hitos culturales.",
+ "date": "2026-12-24",
+ "overview": "Los acontecimientos globales de hoy incluyen acciones militares en curso en Ucrania, junto con avances diplomáticos en el comercio entre Estados Unidos y China. Otras noticias destacadas son los disturbios políticos en Beirut, los desafíos legales relacionados con las deportaciones de refugiados en Estados Unidos y las graves inundaciones en toda América del Sur vinculadas a El Niño.",
  "events": {
-  "5c2e406fe89a": {
-   "title": "Trump se reúne con el nuevo primer ministro israelí, Eisenkot; no hay planes inmediatos de acción contra Irán",
-   "summary": "El presidente de EE. UU., Donald Trump, se reunió con el primer ministro israelí, Gadi Eisenkot, en Florida para su primer encuentro. Durante las conversaciones, Trump afirmó que EE. UU. no tiene un plan inmediato para una nueva acción militar contra Irán. Las discusiones también abarcaron Gaza, Siria y Líbano.",
-   "whyItMatters": "Se considera que la reunión podría indicar un cambio en la política de EE. UU. respecto a Israel e Irán tras el cambio en el liderazgo israelí.",
-   "location": "Estados Unidos"
-  },
-  "9b03cc9966ab": {
-   "title": "Ataques con misiles balísticos rusos golpean Kiev y Zaporiyia antes de los alto el fuego",
-   "summary": "Las fuerzas rusas llevaron a cabo ataques con misiles balísticos contra Kiev y Zaporiyia el martes, impactando en infraestructuras y edificios residenciales. El presidente ucraniano, Volodímir Zelenski, declaró que Ucrania había alcanzado con éxito un objetivo militar ruso con un misil balístico fabricado localmente por primera vez. Los informes indican que los ataques causaron múltiples muertes en el sureste de Ucrania.",
-   "whyItMatters": "La afirmación de Zelensky marca un hito significativo en la preparación militar de Ucrania durante la guerra.",
+  "acb2ce9ad70c": {
+   "title": "Los ataques rusos golpean Ucrania antes de las treguas navideñas previstas",
+   "summary": "Misiles y drones rusos han atacado Kiev y otras ciudades de Ucrania en las últimas 24 horas, causando muertos y heridos entre civiles. Estos ataques se produjeron solo unas horas antes de que entrara en vigor la primera de tres treguas navideñas negociadas.",
+   "whyItMatters": "Los expertos han debatido la posibilidad de que la tregua navideña conduzca a un alto el fuego más prolongado.",
    "location": "Ucrania"
   },
-  "fa88fb26ea00": {
-   "title": "Clint Eastwood fallece a los 96 años",
-   "summary": "Clint Eastwood, actor y director ganador del Óscar, ha fallecido a los 96 años. Un portavoz de la familia Eastwood declaró que murió pacíficamente por causas naturales el martes en su rancho de Carmel, California.",
-   "whyItMatters": "Eastwood fue una figura monumental en la industria cinematográfica, conocido por papeles como el de Harry el Sucio y \"el Hombre sin Nombre\", antes de alcanzar el éxito como director.",
+  "05d3c9af8cb0": {
+   "title": "EE. UU. y China prorrogan la tregua comercial seis meses",
+   "summary": "Estados Unidos y China han acordado prorrogar su tregua comercial, conocida como el Acuerdo de Busan, otros seis meses. El presidente de Estados Unidos, Donald Trump, anunció la prórroga el miércoles y señaló que el acuerdo mantiene bajas las tasas arancelarias y alivia las restricciones a las exportaciones. La prórroga estará vigente hasta el 10 de julio de 2027.",
+   "whyItMatters": "La extensión evita una nueva escalada entre las dos mayores economías del mundo.",
+   "location": "Global"
+  },
+  "3d10d356ba38": {
+   "title": "Nuevo primer ministro israelí se reúne con Trump en Florida para hablar de Irán y las relaciones con EE. UU",
+   "summary": "El primer ministro israelí, Gadi Eisenkot, se reunió con el presidente de Estados Unidos, Donald Trump, en Mar-a-Lago, Florida. La reunión abordó temas como la guerra en Irán y la ayuda estadounidense, lo que marca un cambio respecto al enfoque de su predecesor, Benjamin Netanyahu.",
+   "whyItMatters": "La reunión se considera un intento de Eisenkot por reiniciar la relación de Israel con Estados Unidos y podría afectar a las dinámicas regionales, incluido el equilibrio que mantiene India respecto a Irán.",
    "location": "Estados Unidos"
   },
-  "6e4371da8f63": {
-   "title": "SpaceX logra una captura doble histórica del cohete Starship",
-   "summary": "SpaceX recuperó con éxito tanto el propulsor como la etapa superior de su nave espacial Starship durante un reciente vuelo de prueba. Este evento marcó la primera vez que se han recuperado ambas etapas de un cohete orbital.",
-   "whyItMatters": "La doble captura se considera un hito para la reutilización de cohetes.",
-   "location": "Texas"
+  "0aec23f92fcc": {
+   "title": "SpaceX ralentizó el servicio Starlink en Ucrania por sospecha de uso de drones",
+   "summary": "SpaceX impuso límites de velocidad a su servicio de internet por satélite Starlink en Ucrania en octubre. La compañía indicó que la medida se debía a la sospecha de uso no autorizado de drones por parte de Ucrania. Funcionarios ucranianos han declarado que estas restricciones interrumpieron las operaciones militares contra Rusia.",
+   "whyItMatters": "Las restricciones provocaron una disputa en la que estuvo involucrado el presidente ucraniano.",
+   "location": "Ucrania"
   },
-  "6d02c3793fae": {
-   "title": "Se producen protestas contra los gobiernos en India, Israel y Líbano",
-   "summary": "Se están produciendo protestas antigubernamentales en India, Israel y Líbano. En Israel, miles de israelíes de derechas se han manifestado contra el gobierno del primer ministro Gadi Eisenkot, con protestas que en ocasiones han tenido como objetivo a la minoría árabe. Hezbolá también ha intensificado las protestas antigubernamentales en Líbano, bloqueando carreteras en Beirut y otras zonas.",
-   "whyItMatters": null,
-   "location": "India, Israel, Líbano"
+  "71eb62f96b8d": {
+   "title": "La ONU aprueba a Catherine Pollard como Secretaria General interina",
+   "summary": "Catherine Pollard, una diplomática guyanesa, fue juramentada como líder interina de las Naciones Unidas el miércoles. La Asamblea General ratificó su nombramiento para desempeñarse como secretaria general del 1 de enero al 28 de febrero. Este nombramiento se produce tras un estancamiento entre los miembros de la ONU respecto a un nuevo jefe.",
+   "whyItMatters": "La ONU no había sido incapaz de ponerse de acuerdo sobre un nuevo jefe desde 1961.",
+   "location": "Naciones Unidas"
   },
-  "3da9b881a130": {
-   "title": "Ataque con dron en Irak mata a varios iraníes y a un iraquí",
-   "summary": "Un ataque con dron se produjo el lunes en el sur de Irak, concretamente en la provincia de Dhi Qar, en la autopista que conecta Basora y Bagdad. El ataque mató al menos a tres iraníes y a un militante iraquí. Irán ha acusado a Estados Unidos del ataque.",
-   "whyItMatters": "El primer ministro de Irak condenó el ataque como una violación de la soberanía, e Irán ha jurado una \"venganza dolorosa\" contra sus enemigos.",
-   "location": "Irak"
+  "ae075bca3880": {
+   "title": "Las protestas en Beirut provocan incendios premeditados y bloqueos de carreteras por parte de partidarios de Hezbolá",
+   "summary": "Las protestas contra el gobierno en Beirut, en las que participan partidarios del grupo Hezbolá respaldado por Irán, han incluido bloqueos de carreteras y la quema de un árbol de Navidad. Estas manifestaciones han interrumpido el acceso al aeropuerto de la ciudad.",
+   "whyItMatters": "Las protestas tienen lugar mientras el Gobierno libanés busca desarmar al grupo militante.",
+   "location": "Líbano"
   },
-  "0614b14ab074": {
-   "title": "El Congreso de EE. UU. aprueba un proyecto de ley que endurece los controles de exportación de chips a China",
-   "summary": "Los legisladores estadounidenses aprobaron por unanimidad el lunes 21 de diciembre de 2026 una legislación para endurecer los controles de exportación sobre los chips semiconductores críticos para la IA. El proyecto de ley tiene como objetivo restringir la exportación de chips avanzados de IA a China. El presidente Trump indicó que decidiría si firmaba la legislación bipartidista.",
-   "whyItMatters": "Las nuevas restricciones conllevan el riesgo de medidas de represalia por parte de Pekín.",
+  "7bb8cc0039a3": {
+   "title": "Juez estadounidense detiene la deportación de refugiados somalíes por parte de la administración Trump",
+   "summary": "Un juez federal de EE. UU. emitió una orden que bloquea temporalmente a la administración Trump de deportar a más de 4.400 inmigrantes somalíes admitidos como refugiados. La medida se tomó después de que varias organizaciones de refugiados presentaran una demanda contra el plan de la administración. El juez emitió la orden el miércoles mientras consideraba un recurso legal.",
+   "whyItMatters": "La acción se produce en medio de repetidas críticas del presidente Donald Trump respecto a los refugiados somalíes.",
    "location": "Estados Unidos"
   },
-  "4766b37abaa2": {
-   "title": "Seguridad Nacional de EE. UU. ordena a refugiados somalíes que se vayan antes del 15 de febrero",
-   "summary": "El Departamento de Seguridad Nacional de EE. UU. ha ordenado a los nacionales somalíes con estatus de refugiado que abandonen el país antes del 15 de febrero o se enfrentarán a la deportación. Según informes, más de 4.000 refugiados somalíes admitidos legalmente están sujetos a este plazo.",
-   "whyItMatters": "Se ha presentado una nueva demanda impugnando la orden por ser inconstitucional.",
-   "location": "Estados Unidos"
+  "2102ebb92400": {
+   "title": "Reino Unido y EE. UU. piden la liberación de Jimmy Lai en medio de su hospitalización",
+   "summary": "Los informes indican que el magnate de los medios de Hong Kong Jimmy Lai, ciudadano del Reino Unido, ha sido trasladado al hospital mientras cumple una condena de 20 años en virtud de la ley de seguridad nacional impuesta por Pekín. Activistas y políticos han instado al Gobierno del Reino Unido a responder a las preocupaciones sobre su salud.",
+   "whyItMatters": "Su familia ha advertido sobre su deterioro de salud mientras está encarcelado.",
+   "location": "Hong Kong"
   },
-  "5c1e4f2cbeb8": {
-   "title": "Administración Trump venderá la sede de la Cruz Roja Estadounidense",
-   "summary": "El presidente Donald Trump anunció que su administración ha aceptado vender la histórica sede de Washington de la Cruz Roja Estadounidense por 25 millones de dólares. La venta se realiza a la fundación sin ánimo de lucro que él creó para construir una biblioteca pospresidencial. Los líderes demócratas del Congreso se han comprometido a bloquear el acuerdo.",
-   "whyItMatters": "Los demócratas han acusado al presidente Trump de corrupción y de abuso del poder presidencial en relación con el acuerdo.",
-   "location": "Estados Unidos"
+  "27e93f7e38d3": {
+   "title": "Avión de combate finlandés derriba un objeto no tripulado sobre la frontera oriental",
+   "summary": "Un caza finlandés derribó un objeto volador no tripulado sobre el centro de Finlandia tras cruzar la frontera oriental con Rusia. Las autoridades indicaron que era probablemente una aeronave o un misil no tripulado, y se ha abierto una investigación sobre el incidente.",
+   "whyItMatters": "El suceso se registra como un acontecimiento sumamente inusual en Finlandia, que no ha llevado a cabo una intercepción similar desde la Guerra de Laponia de 1944-1945.",
+   "location": "Finlandia"
+  },
+  "4dab65a1b2a5": {
+   "title": "Inundaciones relacionadas con El Niño atrapan a mineros y desplazan a miles en Sudamérica",
+   "summary": "Las lluvias torrenciales vinculadas a un El Niño récord han provocado inundaciones mortales en toda Sudamérica. En Bolivia, las inundaciones repentinas han atrapado a mineros, con informes que oscilan entre 34 y 36 personas atrapadas. Las inundaciones también han provocado desplazamientos en Paraguay y Perú.",
+   "whyItMatters": "El evento está vinculado a un El Niño excepcionalmente intenso, un patrón meteorológico que se repite de forma natural y calienta el Pacífico tropical.",
+   "location": "América del Sur"
   }
  }
 }

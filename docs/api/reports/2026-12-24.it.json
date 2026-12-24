@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-24",
+ "overview": "Gli eventi globali di oggi includono azioni militari in corso in Ucraina, insieme a sviluppi diplomatici nel commercio tra Stati Uniti e Cina. Altre notizie rilevanti riguardano l'instabilità politica a Beirut, le contestazioni legali sulle deportazioni di rifugiati negli Stati Uniti e gravi alluvioni in tutta l'America meridionale legate a El Niño.",
+ "events": {
+  "acb2ce9ad70c": {
+   "title": "Gli attacchi russi colpiscono l'Ucraina prima delle tregue natalizie previste",
+   "summary": "Missili e droni russi hanno colpito Kiev e altre città dell'Ucraina nelle ultime 24 ore, uccidendo e ferendo civili. Questi attacchi sono avvenuti poche ore prima che entrasse in vigore la prima delle tre tregue natalizie negoziate.",
+   "whyItMatters": "Gli esperti hanno discusso della possibilità che la tregua natalizia porti a un cessate il fuoco più duraturo.",
+   "location": "Ucraina"
+  },
+  "05d3c9af8cb0": {
+   "title": "Stati Uniti e Cina prorogano la tregua commerciale di sei mesi",
+   "summary": "Gli Stati Uniti e la Cina hanno concordato di prorogare la loro tregua commerciale, nota come Accordo di Busan, per altri sei mesi. Il presidente degli Stati Uniti Donald Trump ha annunciato la proroga mercoledì, affermando che l'accordo mantiene basse le aliquote tariffarie e allenta le restrizioni alle esportazioni. La proroga durerà fino al 10 luglio 2027.",
+   "whyItMatters": "L'estensione evita una nuova escalation tra le due maggiori economie del mondo.",
+   "location": "Globale"
+  },
+  "3d10d356ba38": {
+   "title": "Il nuovo primo ministro israeliano incontra Trump in Florida per discutere dell'Iran e dei rapporti con gli Stati Uniti",
+   "summary": "Il primo ministro israeliano Gadi Eisenkot ha incontrato il presidente degli Stati Uniti Donald Trump a Mar-a-Lago, in Florida. L'incontro ha affrontato temi tra cui la guerra in Iran e gli aiuti statunitensi, segnando un cambiamento rispetto all'approccio del suo predecessore, Benjamin Netanyahu.",
+   "whyItMatters": "L'incontro è considerato un tentativo da parte di Eisenkot di ripristinare i rapporti di Israele con gli Stati Uniti e potrebbe influire sulle dinamiche regionali, compresa l'operazione di equilibrio dell'India riguardo all'Iran.",
+   "location": "Stati Uniti"
+  },
+  "0aec23f92fcc": {
+   "title": "SpaceX ha rallentato il servizio Starlink in Ucraina a causa del sospetto utilizzo di droni",
+   "summary": "A ottobre, SpaceX ha imposto limiti di velocità sul proprio servizio Internet satellitare Starlink in Ucraina. L'azienda ha dichiarato che l'azione era dovuta al sospetto utilizzo non autorizzato di droni da parte dell'Ucraina. Le autorità ucraine hanno affermato che tali restrizioni hanno ostacolato le operazioni militari contro la Russia.",
+   "whyItMatters": "Le restrizioni hanno scatenato una disputa che ha coinvolto il presidente ucraino.",
+   "location": "Ucraina"
+  },
+  "71eb62f96b8d": {
+   "title": "L'ONU approva Catherine Pollard come Segretaria generale facente funzioni",
+   "summary": "Catherine Pollard, una diplomatica guianese, è stata insediata mercoledì come capo ad interim delle Nazioni Unite. L'Assemblea generale ha ratificato la sua nomina a segretaria generale dal 1° gennaio al 28 febbraio. Questa nomina segue un vicolo cieco tra i membri dell'ONU riguardo a un nuovo capo.",
+   "whyItMatters": "Le Nazioni Unite non riuscivano a mettersi d'accordo su un nuovo capo dal 1961.",
+   "location": "Nazioni Unite"
+  },
+  "ae075bca3880": {
+   "title": "Le proteste a Beirut portano ad incendi dolosi e blocchi stradali da parte dei sostenitori di Hezbollah",
+   "summary": "Le proteste contro il governo a Beirut, che coinvolgono sostenitori del gruppo Hezbollah appoggiato dall'Iran, hanno visto blocchi stradali e l'incendio di un albero di Natale. Queste manifestazioni hanno interrotto l'accesso all'aeroporto della città.",
+   "whyItMatters": "Le proteste si stanno verificando mentre il governo libanese cerca di disarmare il gruppo militante.",
+   "location": "Libano"
+  },
+  "7bb8cc0039a3": {
+   "title": "Giudice statunitense sospende la deportazione di rifugiati somali da parte dell'amministrazione Trump",
+   "summary": "Un giudice federale statunitense ha emesso un'ordinanza che blocca temporaneamente l'amministrazione Trump dal deportare più di 4.400 immigrati somali ammessi come rifugiati. La misura è stata adottata dopo che diverse organizzazioni per i rifugiati hanno intentato una causa contro il piano dell'amministrazione. Il giudice ha emesso l'ordinanza mercoledì, mentre esaminava un ricorso legale.",
+   "whyItMatters": "L'azione avviene in mezzo alle ripetute critiche del presidente Donald Trump riguardo ai rifugiati somali.",
+   "location": "Stati Uniti"
+  },
+  "2102ebb92400": {
+   "title": "Regno Unito e Stati Uniti chiedono il rilascio di Jimmy Lai in seguito all'ospedalizzazione",
+   "summary": "Secondo quanto riportato, il magnate dei media di Hong Kong Jimmy Lai, cittadino britannico, è stato portato in ospedale mentre scontava una pena di 20 anni ai sensi della legge sulla sicurezza nazionale imposta da Pechino. Attivisti e politici hanno esortato il governo britannico a rispondere alle preoccupazioni per le sue condizioni di salute.",
+   "whyItMatters": "La sua famiglia ha avvertito del suo peggioramento delle condizioni di salute mentre era in prigione.",
+   "location": "Hong Kong"
+  },
+  "27e93f7e38d3": {
+   "title": "Caccia finlandese abbatte un oggetto senza pilota sopra il confine orientale",
+   "summary": "Un caccia finlandese ha abbattuto un oggetto volante senza equipaggio sopra la Finlandia centrale dopo che aveva attraversato il confine orientale con la Russia. Le autorità hanno dichiarato che l'oggetto era probabilmente un aeromobile o un missile senza equipaggio, ed è stata avviata un'indagine sull'incidente.",
+   "whyItMatters": "L'evento è registrato come un avvenimento estremamente insolito in Finlandia, che non ha effettuato un intercettamento simile dalla Guerra della Lapponia del 1944-1945.",
+   "location": "Finlandia"
+  },
+  "4dab65a1b2a5": {
+   "title": "Le inondazioni legate a El Niño intrappolano i minatori e sfollano migliaia di persone in Sud America",
+   "summary": "Le piogge torrenziali legate a un El Niño record hanno causato alluvioni mortali in tutta l'America meridionale. In Bolivia, le piene improvvise hanno intrappolato dei minatori; secondo i resoconti, il numero di persone bloccate varia tra 34 e 36. Le alluvioni hanno inoltre provocato sfollamenti in Paraguay e Perù.",
+   "whyItMatters": "L'evento è legato a un El Niño insolitamente potente, un fenomeno meteorologico che si ripete naturalmente e riscalda il Pacifico tropicale.",
+   "location": "America del Sud"
+  }
+ }
+}

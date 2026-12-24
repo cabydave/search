@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-23",
- "overview": "Mezi globální události tohoto dne patří diplomatická jednání mezi představiteli USA a Izraele, probíhající vojenské operace na Blízkém východě a významné legislativní a ekonomické vývoje ve Spojených státech a dalších zemích. Mezinárodní pozornost zůstává upřena na geopolitická napětí, přičemž se také informuje o významných technologických úspěších a kulturních milnících.",
+ "date": "2026-12-24",
+ "overview": "Mezinárodní události dne zahrnují pokračující vojenské operace na Ukrajině spolu s diplomatickým vývojem v obchodu mezi USA a Čínou. Mezi další významné zprávy patří politické nepokoje v Bejrútu, právní spory týkající se deportací uprchlíků v USA a rozsáhlé povodně po celé Jižní Americe spojené s jevem El Niño.",
  "events": {
-  "5c2e406fe89a": {
-   "title": "Trump se setkal s novým izraelským premiérem Eisenkotem; nejsou plánována žádná okamžitá opatření vůči Íránu",
-   "summary": "Americký prezident Donald Trump se ve Floridě setkal s izraelským premiérem Gadi Eisenkotem na jejich prvním jednání. Během rozhovorů Trump uvedl, že USA nemají bezprostřední plán na novou vojenskou akci proti Íránu. Diskuse se také týkaly Gazy, Sýrie a Libanonu.",
-   "whyItMatters": "Setkání je považováno za možný signál posunu americké politiky vůči Izraeli a Íránu po změně izraelského vedení.",
-   "location": "Spojené státy"
-  },
-  "9b03cc9966ab": {
-   "title": "Ruské údery balistickými raketami zasáhly Kyjev a Záporoží před příměřími",
-   "summary": "Ruské síly v úterý provedly útoky balistickými raketami na Kyjev a Záporoží, přičemž zasáhly infrastrukturu a obytné budovy. Ukrajinský prezident Volodymyr Zelenskyj uvedl, že Ukrajina poprvé úspěšně zasáhla ruský vojenský cíl balistickou raketou vyrobenou lokálně. Podle zpráv tyto útoky vedly k několika obětem na jihovýchodě Ukrajiny.",
-   "whyItMatters": "Zelenského tvrzení představuje významnou milník v válečném vojenském budování Ukrajiny.",
+  "acb2ce9ad70c": {
+   "title": "Ruské údery zasáhly Ukrajinu před plánovanými vánočními příměřími",
+   "summary": "Ruské rakety a drony za posledních 24 hodin zasáhly Kyjev a další města na Ukrajině, přičemž zabily a zranily civilisty. K těmto útokům došlo jen několik hodin předtím, než měla vstoupit v platnost první ze tří vyjednaných vánočních příměří.",
+   "whyItMatters": "Odborníci diskutovali o možnosti, že vánoční příměří povede k delšímu příměří.",
    "location": "Ukrajina"
   },
-  "fa88fb26ea00": {
-   "title": "Clint Eastwood zemřel ve věku 96 let",
-   "summary": "Clint Eastwood, herec a režisér oceněný Oscarem, zemřel ve věku 96 let. Mluvčí rodiny Eastwoodových uvedl, že v úterý pokojně zemřel přirozenou smrtí na svém ranči v Carmelu v Kalifornii.",
-   "whyItMatters": "Eastwood byl monumentální postavou ve filmovém průmyslu, známý rolami jako Špinavý Harry a „Muž bez jména“, než dosáhl úspěchu jako režisér.",
+  "05d3c9af8cb0": {
+   "title": "USA a Čína prodlužují obchodní příměří o šest měsíců",
+   "summary": "Spojené státy a Čína se dohodly prodloužit své obchodní příměří známé jako Busanská dohoda o dalších šest měsíců. Americký prezident Donald Trump oznámil prodloužení ve středu a uvedl, že dohoda udržuje celní sazby nízké a zmírňuje vývozní omezení. Prodloužení má trvat do 10. července 2027.",
+   "whyItMatters": "Toto rozšíření zabraňuje nové eskalaci mezi dvěma největšími ekonomikami světa.",
+   "location": "Globální"
+  },
+  "3d10d356ba38": {
+   "title": "Nový izraelský premiér se setkal s Trumpem na Floridě, aby projednal Írán a vztahy USA",
+   "summary": "Izraelský premiér Gadi Eisenkot se setkal s americkým prezidentem Donaldem Trumpem v Mar-a-Lago na Floridě. Na setkání byla projednána témata včetně války v Íránu a americké pomoci, což představuje posun od přístupu jeho předchůdce Benjamina Netanjahua.",
+   "whyItMatters": "Schůzka je vnímána jako pokus Eisenkota o obnovení izraelsko-amerických vztahů a mohla by ovlivnit regionální dynamiku, včetně indického balancování ve vztahu k Íránu.",
    "location": "Spojené státy"
   },
-  "6e4371da8f63": {
-   "title": "SpaceX dosahuje historického dvojitého zachycení rakety Starship",
-   "summary": "SpaceX během nedávného zkušebního letu úspěšně zachytilo jak nosný motor, tak horní stupeň své kosmické lodi Starship. Tato událost představovala první případ, kdy byly zachyceny oba stupně orbitální rakety.",
-   "whyItMatters": "Dvojí zachycení je považováno za milník v opětovném použití raket.",
-   "location": "Texas"
+  "0aec23f92fcc": {
+   "title": "SpaceX zpomalil službu Starlink na Ukrajině kvůli podezření na použití dronů",
+   "summary": "Společnost SpaceX v říjnu zavedla limity rychlosti pro svou satelitní internetovou službu Starlink na Ukrajině. Společnost uvedla, že k tomuto kroku došlo kvůli podezření na neoprávněné používání dronů ze strany Ukrajiny. Ukrajinští představitelé uvedli, že tyto omezení narušily vojenské operace proti Rusku.",
+   "whyItMatters": "Omezení vyvolala spor, do něhož byl zapojen ukrajinský prezident.",
+   "location": "Ukrajina"
   },
-  "6d02c3793fae": {
-   "title": "V Indii, Izraeli a Libanonu probíhají protesty proti vládám",
-   "summary": "V Indii, Izraeli a Libanonu probíhají protivládní protesty. V Izraeli se tisíce pravicových Izraelců shromáždily proti vládě premiéra Gadiho Eisenkota, přičemž demonstrace někdy mířily proti arabské menšině. Hizballáh také zintenzivnil protivládní protesty v Libanonu a blokoval silnice v celém Bejrútu i v dalších oblastech.",
-   "whyItMatters": null,
-   "location": "Indie, Izrael, Libanon"
+  "71eb62f96b8d": {
+   "title": "OSN schvaluje Catherine Pollardovou jako prozatímní generální tajemnici",
+   "summary": "Catherine Pollardová, guyanská diplomatka, byla ve středu složena přísaha jako prozatímní vedoucí představitelka Organizace spojených národů. Valné shromáždění ratifikovalo její jmenování do funkce generální tajemnice od 1. ledna do 28. února. Toto jmenování přichází po patové situaci mezi členy OSN ohledně nového šéfa.",
+   "whyItMatters": "OSN nebyla neschopna dohodnout se na novém šéfovi od roku 1961.",
+   "location": "Organizace spojených národů"
   },
-  "3da9b881a130": {
-   "title": "Úder dronu v Iráku zabil několik Íránců a jednoho Iráčana",
-   "summary": "V pondělí došlo k úderu dronu v jižním Iráku, konkrétně v provincii Dhi Qar na dálnici spojující Basru a Bagdád. Při útoku zahynuli nejméně tři Íránci a jeden irácký militant. Írán obvinil Spojené státy z tohoto úderu.",
-   "whyItMatters": "Irácký premiér odsoudil útok jako porušení suverenity a Írán přislíbil „bolestivou pomstu“ svým nepřátelům.",
-   "location": "Irák"
+  "ae075bca3880": {
+   "title": "Protesty v Bejrútu vedou k žhářství a blokádám silnic ze strany příznivců Hizballáhu",
+   "summary": "Protesty proti vládě v Bejrútu, do nichž jsou zapojeni příznivci skupiny Hizballáh podporované Íránem, zahrnovaly blokády silnic a spálení vánočního stromku. Tyto demonstrace narušily přístup k městskému letišti.",
+   "whyItMatters": "Protesty probíhají v době, kdy libanonská vláda usiluje o odzbrojení militantní skupiny.",
+   "location": "Libanon"
   },
-  "0614b14ab074": {
-   "title": "Americký Kongres schválil návrh zákona, který zpřísňuje kontroly nad vývozem čipů do Číny",
-   "summary": "Američtí zákonodárci v pondělí 21. prosince 2026 jednomyslně schválili legislativu, která má zpřísnit vývozní kontroly nad polovodičovými čipy klíčovými pro umělou inteligenci. Návrh zákona si klade za cíl omezit vývoz pokročilých čipů pro umělou inteligenci do Číny. Prezident Trump naznačil, že rozhodne, zda bipartisánskou legislativu podepíše.",
-   "whyItMatters": "Nová omezení hrozí odvetnými opatřeními Pekingu.",
+  "7bb8cc0039a3": {
+   "title": "Americký soudce zastavil deportaci somálských uprchlíků administrativou Trumpa",
+   "summary": "Americký federální soudce vydal příkaz, který dočasně brání Trumpově administrativě deportovat více než 4 400 somálských imigrantů přijatých jako uprchlíci. K tomuto kroku došlo poté, co několik organizací na ochranu uprchlíků podalo žalobu proti plánu administrativy. Soudce vydal příkaz ve středu během posuzování právní výzvy.",
+   "whyItMatters": "K této akci dochází uprostřed opakované kritiky prezidenta Donalda Trumpa ohledně somálských uprchlíků.",
    "location": "Spojené státy"
   },
-  "4766b37abaa2": {
-   "title": "Americká ministerstvo vnitřní bezpečnosti nařídilo somálským uprchlíkům, aby do 15. února odešli",
-   "summary": "Americké ministerstvo vnitřní bezpečnosti nařídilo somálským státním příslušníkům s statusem uprchlíka, aby opustili zemi do 15. února, jinak jim hrozí deportace. Podle zpráv se toto lhůtové omezení vztahuje na více než 4 000 somálských uprchlíků legálně přijatých do země.",
-   "whyItMatters": "Byla podána nová žaloba, která napadá toto nařízení jako protiústavní.",
-   "location": "Spojené státy"
+  "27e93f7e38d3": {
+   "title": "Finský stíhací letoun sestřelil bezpilotní objekt nad východní hranicí",
+   "summary": "Finský stíhací letoun sestřelil bezpilotní létající objekt nad střední Finskem poté, co překročil východní hranici s Ruskem. Úřady uvedly, že se objekt pravděpodobně jednalo o bezpilotní letoun nebo raketu, a k incidentu bylo zahájeno vyšetřování.",
+   "whyItMatters": "Tato událost je označována za velmi neobvyklý jev ve Finsku, které neprovedlo podobnou intercepci od laponské války v letech 1944–1945.",
+   "location": "Finsko"
   },
-  "5c1e4f2cbeb8": {
-   "title": "Administrativa Trumpa prodá sídlo Amerického červeného kříže",
-   "summary": "Prezident Donald Trump oznámil, že jeho administrativa souhlasila s prodejem historické washingtonské centrály Amerického červeného kříže za 25 milionů amerických dolarů. Prodej se uskutečňuje neziskové nadaci, kterou založil za účelem vybudování knihovny po ukončení prezidentského funkčního období. Demokratičtí vůdci Kongresu se zavázali dohodu zablokovat.",
-   "whyItMatters": "Demokraté obvinili prezidenta Trumpa z korupce a zneužití prezidentské moci v souvislosti s touto dohodou.",
-   "location": "Spojené státy"
-  },
-  "a020a998cede": {
-   "title": "Senegal získává půjčku od MMF ve výši 2 miliard dolarů uprostřed dluhové krize",
-   "summary": "Senegal získal půjčku ve výši 2 miliard dolarů od Mezinárodního měnového fondu (MMF) v rámci záchranného programu. Země se také potýká s jednáními o úlevách pro věřitele ve výši 6,55 miliardy dolarů s cílem řešit finanční mezeru ve výši 11,3 miliardy dolarů. Prezident Bassirou Diomaye Faye uvítal schválení ze strany MMF.",
-   "whyItMatters": "Půjčka má pomoci Senegalu řešit dluhovou krizi, kterou podněcovaly roky nezveřejňovaného půjčování.",
-   "location": "Senegal"
+  "4dab65a1b2a5": {
+   "title": "Povodně související s El Niño uvěznily těžaře a vysídly tisíce lidí v Jižní Americe",
+   "summary": "Prudké deště spojené s rekordním jevem El Niño způsobily smrtící povodně v celé Jižní Americe. V Bolívii uvězly do bleskových povodní horníci, přičemž podle zpráv jich je uvězněno mezi 34 a 36. Povodně také vedly k vysídlení v Paraguayi a Peru.",
+   "whyItMatters": "Tato událost souvisí s neobvykle silným jevem El Niño, což je přirozeně se opakující vzorec počasí, který zahřívá tropický Tichý oceán.",
+   "location": "Jižní Amerika"
   }
  }
 }

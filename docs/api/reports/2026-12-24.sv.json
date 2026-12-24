@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2026-12-24",
+ "overview": "Dagens globala händelser omfattar pågående militära insatser i Ukraina, tillsammans med diplomatiska utvecklingar inom handeln mellan USA och Kina. Andra betydelsefulla nyheter inkluderar politisk oro i Beirut, rättsliga utmaningar kring utvisningar av flyktingar i USA samt allvarliga översvämningar över hela Sydamerika kopplade till El Niño.",
+ "events": {
+  "acb2ce9ad70c": {
+   "title": "Ryska attacker träffar Ukraina före planerade julvila",
+   "summary": "Ryska missiler och drönare slog mot Kyiv och andra städer i Ukraina under de senaste 24 timmarna, vilket ledde till att civila dödades och skadades. Dessa attacker ägde rum bara några timmar innan den första av tre förhandlade julvapenvilor skulle träda i kraft.",
+   "whyItMatters": "Experter har diskuterat möjligheten att julvilan kan leda till ett längre vapenvila.",
+   "location": "Ukraina"
+  },
+  "05d3c9af8cb0": {
+   "title": "USA och Kina förlänger handelsvilan med sex månader",
+   "summary": "USA och Kina har kommit överens om att förlänga sitt handelsvila, kallat Busanavtalet, med ytterligare sex månader. USA:s president Donald Trump tillkännagav förlängningen på onsdagen och sade att avtalet håller tullsatserna låga och mildrar exportrestriktioner. Förlängningen beräknas pågå fram till den 10 juli 2027.",
+   "whyItMatters": "Utvidgningen förhindrar en ny eskalation mellan världens två största ekonomier.",
+   "location": "Globalt"
+  },
+  "3d10d356ba38": {
+   "title": "Ny israelisk premiärminister träffar Trump i Florida för att diskutera Iran och USA:s relationer",
+   "summary": "Israels premiärminister Gadi Eisenkot träffade USA:s president Donald Trump på Mar-a-Lago i Florida. Mötet behandlade bland annat kriget i Iran och amerikansk bistånd, vilket markerade en förskjutning från hans föregängares, Benjamin Netanyahus, tillvägagångssätt.",
+   "whyItMatters": "Mötet ses som ett försök från Eisenkot att sätta om Israels relation med USA och kan påverka den regionala dynamiken, inklusive Indiens balansgång när det gäller Iran.",
+   "location": "Förenta staterna"
+  },
+  "0aec23f92fcc": {
+   "title": "SpaceX saktade ner Starlink-tjänsten i Ukraina på grund av misstänkt drönanvändning",
+   "summary": "SpaceX införde hastighetsbegränsningar för sin Starlink-satellitinternettjänst i Ukraina i oktober. Företaget uppger att åtgärden berodde på misstanke om otillåten drönaranvändning av Ukraina. Ukrainska tjänstemän har uppgett att dessa restriktioner störde militära operationer mot Ryssland.",
+   "whyItMatters": "Restriktionerna utlöste en tvist som involverade Ukrainas president.",
+   "location": "Ukraina"
+  },
+  "71eb62f96b8d": {
+   "title": "FN godkänner Catherine Pollard som tillförordnad generalsekreterare",
+   "summary": "Catherine Pollard, en guyansk diplomat, svor in som FN:s tillförordnade ledare på onsdagen. Generalförsamlingen ratificerade hennes utnämning att tjäna som generalsekreterare från den 1 januari till den 28 februari. Denna utnämning följer på en blockering bland FN-medlemmarna gällande en ny chef.",
+   "whyItMatters": "FN hade inte varit oförmöget att enas om en ny chef sedan 1961.",
+   "location": "Förenta nationerna"
+  },
+  "ae075bca3880": {
+   "title": "Protester i Beirut leder till brandstiftning och vägblockader av Hizbollah-anhängare",
+   "summary": "Protester mot regeringen i Beirut, med anhängare till den av Iran stödda gruppen Hizbollah inblandade, har inneburit vägblockader och att en julgran bränts. Dessa demonstrationer har stört tillgången till stadens flygplats.",
+   "whyItMatters": "Protesterna äger rum medan den libanesiska regeringen försöker avväpna den militanta gruppen.",
+   "location": "Libanon"
+  },
+  "7bb8cc0039a3": {
+   "title": "USA-domare stoppar Trump-administrationens utvisning av somaliska flyktingar",
+   "summary": "En federal domare i USA utfärdade ett beslut som tillfälligt förbjuder Trump-administrationen att deportera mer än 4 400 somaliska invandrare som beviljats asyl. Åtgärden vidtogs efter att flera flyktingorganisationer lämnat in stämning mot administrationens plan. Domaren utfärdade beslutet på onsdagen medan han prövade ett rättsligt överklagande.",
+   "whyItMatters": "Åtgärden kommer mitt i upprepade kritiker från president Donald Trump angående somaliska flyktingar.",
+   "location": "Förenta staterna"
+  },
+  "2102ebb92400": {
+   "title": "Storbritannien och USA uppmanar till frigivning av Jimmy Lai mitt under sjukhusvistelse",
+   "summary": "Rapporter indikerar att Hongkongs medietycoon Jimmy Lai, som är brittisk medborgare, har förts till sjukhus medan han avtjänar ett 20-årigt straff enligt den nationella säkerhetslagen som införts av Peking. Aktivister och politiker har uppmanat den brittiska regeringen att svara på farhågorna kring hans hälsa.",
+   "whyItMatters": "Hans familj har varnat för hans försämrade hälsa medan han är fängslad.",
+   "location": "Hongkong"
+  },
+  "27e93f7e38d3": {
+   "title": "Finsk stridsjet skjuter ner obemannat objekt över östra gränsen",
+   "summary": "Ett finskt stridsflygplan sköt ner ett obemannat flygande objekt över centrala Finland efter att det hade korsat den östra gränsen mot Ryssland. Myndigheter uppger att objektet troligen var ett obemannat luftfartyg eller en missil, och en utredning har inlemts avseende händelsen.",
+   "whyItMatters": "Händelsen noteras som en mycket ovanlig händelse i Finland, som inte har genomfört någon liknande avlyssning sedan Lapplandskriget 1944–1945.",
+   "location": "Finland"
+  },
+  "4dab65a1b2a5": {
+   "title": "Översvämningar kopplade till El Niño fångar gruvarbetare och tvingar tusentals att fly från sina hem i Sydamerika",
+   "summary": "Skyfall kopplade till en rekordstark El Niño har orsakat dödliga översvämningar över hela Sydamerika. I Bolivia har plötsliga översvämningar fångat gruvarbetare, och uppgifterna varierar mellan 34 och 36 personer som är instängda. Översvämningarna har också lett till fördrivning i Paraguay och Peru.",
+   "whyItMatters": "Händelsen är kopplad till en ovanligt kraftig El Niño, ett naturligt återkommande vädermönster som värmer den tropiska Stilla havet.",
+   "location": "Sydamerika"
+  }
+ }
+}

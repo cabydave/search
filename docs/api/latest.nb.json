@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-23",
- "overview": "Verdensomspennande hendingar i dag omfattar diplomatiske møte mellom amerikanske og israelske tjenestemenn, pågåande militære aksjonar i Midtausten og betydelege lovgjevingsmessige og økonomiske utviklingstrekk i USA og andre land. Den internasjonale merksemda held seg på geopolitiske spenningar, medan det også blir rapportert om store teknologiske prestasjonar og kulturelle milepælar.",
+ "date": "2026-12-24",
+ "overview": "Verdenshendingar i dag omfattar pågåande militære aksjonar i Ukraina, saman med diplomatiske utviklingstrekk i handelen mellom USA og Kina. Andre viktige saker er politisk uro i Beirut, juridiske utfordringar knytte til deportasjonar av flyktningar i USA, og alvorlege flom i heile Sør-Amerika knytte til El Niño.",
  "events": {
-  "5c2e406fe89a": {
-   "title": "Trump møter den nye israelske statsministeren Eisenkot; ingen umiddelbar handling mot Iran planlagd",
-   "summary": "USA-presidenten Donald Trump møtte den israelske statsministeren Gadi Eisenkot i Florida til det første møtet de hadde. Under samtala sa Trump at USA ikkje har nokon umiddelbar plan for ny militær handling mot Iran. Drøftingane omfatta òg Gaza, Syria og Libanon.",
-   "whyItMatters": "Møtet blir sett på som potensielt et signal om ei endring i USA si politikk overfor Israel og Iran etter endringa i den israelske leiinga.",
-   "location": "USA"
-  },
-  "9b03cc9966ab": {
-   "title": "Russiske ballistiske missilangrep treffer Kyiv og Zaporizhzhia før våpenhviler",
-   "summary": "Russiske styrkar gjennomførte ballistiske missilangrep mot Kyiv og Zaporizhzhia tirsdag, og traff infrastruktur og boligbygningar. Den ukrainske presidenten Volodymyr Zelensky uttalte at Ukraina med suksess traff eit russisk militærmål med ein lokalt produsert ballistisk missil for første gong. Rapportar tyder på at angrepene førte til fleire dødsfall i det sørøstlege Ukraina.",
-   "whyItMatters": "Påstanden til Zelensky markerer eit viktig milepæl i Ukrainas militære oppbygging under krigen.",
+  "acb2ce9ad70c": {
+   "title": "Russiske angrep treffer Ukraina før planlagde julevapenvilar",
+   "summary": "Russiske missiler og droner traff Kyiv og andre byar i Ukraina dei siste 24 timane, og drepte og såra sivile. Desse åtakka skjedde berre nokre timar før den første av tre forhandla julefredsavtalar skulle tre i kraft.",
+   "whyItMatters": "Eksperter har drøfta moglegheita for at julefreden kan føre til ein lengre våpenhvile.",
    "location": "Ukraina"
   },
-  "fa88fb26ea00": {
-   "title": "Clint Eastwood døyr ved 96 år",
-   "summary": "Clint Eastwood, ein skodespelar og Oscar-vinnande regissør, er død i alderen 96 år. Ein talsperson for familien Eastwood sa at han døydde roleg av naturlege årsaker på tirsdag på ranchen sin i Carmel i California.",
-   "whyItMatters": "Eastwood var ein monumentalt stor skikkelse innan filmproduksjon, kjend for roller som Dirty Harry og «mannen utan namn» før han oppnådde suksess som regissør.",
+  "05d3c9af8cb0": {
+   "title": "USA og Kina forlenger handelsfreden i seks månader",
+   "summary": "USA og Kina har blitt einige om å forlenge handelsfreden sin, kjend som Busan-avtalen, med ytterligare seks månader. USA-president Donald Trump kunngjorde forlenginga onsdag og sa at avtalen held tollsatsane låge og lettar eksportrestriksjonane. Forlenginga skal vare til 10. juli 2027.",
+   "whyItMatters": "Utvidinga hindrar ei ny eskalering mellom verdas to største økonomiar.",
+   "location": "Globalt"
+  },
+  "3d10d356ba38": {
+   "title": "Den nye israelske statsministeren møter Trump i Florida for å drøfte Iran og banda til USA",
+   "summary": "Den israelske statsministeren Gadi Eisenkot møtte USA-president Donald Trump i Mar-a-Lago i Florida. Møtet handla om temaer som krigen i Iran og amerikansk bistand, og markerte ei endring frå tilnærminga til forgjengaren hans, Benjamin Netanyahu.",
+   "whyItMatters": "Møtet blir sett på som eit forsøk frå Eisenkot på å setje forholdet mellom Israel og USA på nytt, og kan påverke regionale dynamikkar, inkludert Indias balansegang når det gjeld Iran.",
    "location": "USA"
   },
-  "6e4371da8f63": {
-   "title": "SpaceX oppnår historisk dobbeltfangst av Starship-raketta",
-   "summary": "SpaceX har med suksess henta både boosteren og den øvre stigen av romfartøyet sitt Starship under ein nyleg gjennomført testflyging. Dette var første gong begge stigene til ein bane-rocket er blitt henta.",
-   "whyItMatters": "Den doble fangsten blir rekna som eit milepæl for gjenbrukbarheit av rakettar.",
-   "location": "Texas"
+  "0aec23f92fcc": {
+   "title": "SpaceX reduserte Starlink-tjenesten i Ukraina på grunn av mistanke om bruk av drone",
+   "summary": "SpaceX innførte fartsgrenser for Starlink-satellittinternetttenesta si i Ukraina i oktober. Selskapet oppgav at tiltaket skuldast mistanke om uautorisert bruk av drone av Ukraina. Ukrainiske myndigheiter har oppgitt at desse restriksjonane forstyrra militære operasjonar mot Russland.",
+   "whyItMatters": "Restriksjonane utløyste ein tvist som involverte den ukrainske presidenten.",
+   "location": "Ukraina"
   },
-  "6d02c3793fae": {
-   "title": "Protester mot regjeringar finn stad i India, Israel og Libanon",
-   "summary": "Antiregeringsprotester finn stad i India, Israel og Libanon. I Israel har tusenvis av israelarar på høgre fløy samla seg mot regjeringa til statsminister Gadi Eisenkot, og demonstrasjonane rettar seg av og til mot den arabiske minoriteten. Hezbollah har også auka antiregeringsprotestane i Libanon og blokkert vegar gjennom Beirut og andre område.",
-   "whyItMatters": null,
-   "location": "India, Israel, Libanon"
+  "71eb62f96b8d": {
+   "title": "FN godkjenner Catherine Pollard som midlertidig generalsekretær",
+   "summary": "Catherine Pollard, ein guyansk diplomat, vart innviet som mellombels leiar for Dei sameinte nasjonane onsdag. Generalforsamlinga ratifiserte utnemninga hennar til å vere generalsekretær frå 1. januar til 28. februar. Denne utnemninga kjem etter ei dødgang mellom FN-medlemmene om ein ny leiar.",
+   "whyItMatters": "FN hadde ikkje vore ueiande til å bli einige om ein ny leiar sidan 1961.",
+   "location": "Førente nasjonar"
   },
-  "3da9b881a130": {
-   "title": "Droneangrep i Irak dreper fleire iranarar og ein irakar",
-   "summary": "Ein dronetreff skjedde på måndag i sør-Irak, nærmare bestemt i Dhi Qar-provinsen på hovedveien som knyter Basra og Bagdad saman. Angrepet drepte minst tre iranarar og ein irakisk militant. Iran har beskyldt USA for treffet.",
-   "whyItMatters": "Iraks statsminister fordømde angrepet som ei krenking av suvereniteten, og Iran har svore «smertefull hevn» mot fiendane sine.",
-   "location": "Irak"
+  "ae075bca3880": {
+   "title": "Protester i Beirut fører til brannstifting og veiblokkader av Hezbollah-støttespelarar",
+   "summary": "Protester mot regjeringa i Beirut, med tilhengjarar av den iranskstøtta gruppa Hizbollah, har ført til veiblokkader og brending av ein juletre. Desse demonstrasjonane har forstyrra tilgangen til byens lufthamn.",
+   "whyItMatters": "Protestane finn stad medan den libanesiske regjeringa søkjer å avvæpne den militante gruppa.",
+   "location": "Libanon"
   },
-  "0614b14ab074": {
-   "title": "USAs Kongress vedtar lovforslag som strammer eksportkontrollane for chip til Kina",
-   "summary": "USAs lovgjevarar vedtok enstemmig lovgjeving på måndag 21. desember 2026 for å stramme eksportkontrollane for halvleiarchip som er avgjerande for KI. Lovforslaget har som mål å avgrense eksporten av avanserte KI-chip til Kina. President Trump gav uttrykk for at han ville avgjere om han skulle signere den partipolitisk samlede lovgjevinga.",
-   "whyItMatters": "De nye restriksjonane risikerer mottiltak frå Beijing.",
+  "7bb8cc0039a3": {
+   "title": "US-dommar stoppar utvisinga av somaliske flyktningar av Trump-administrasjonen",
+   "summary": "Ein føderal dommar i USA gav ut ei ordre som midlertidig hindrar Trump-administrasjonen i å deportere meir enn 4 400 somaliiske innvandrarar som er innvilga opphold som flyktningar. Vedtaket vart teke etter at fleire flyktningorganisasjonar la inn søksmål mot planen til administrasjonen. Dommaren gav ut ordren på onsdag medan han vurderte ei rettsleg anførsel.",
+   "whyItMatters": "Tiltaket kjem midt i gjentekne kritikkuttalelser frå president Donald Trump om somaliske flyktningar.",
    "location": "USA"
   },
-  "4766b37abaa2": {
-   "title": "USAs innenrikstryggleikspolitikk pålegg somaliske flyktningar å reise av landet innan 15. februar",
-   "summary": "USAs Departement for innenriks sikkerheit har ordna at somaliske statsborgarar med flyktningstatus må forlate landet innan 15. februar, eller risikere utvising. Ifølgje rapportar gjeld denne fristen for meir enn 4 000 lovleg innvilga somaliske flyktningar.",
-   "whyItMatters": "Det er reist ein ny sak som kjenner på ordren som grunnlovsstridig.",
-   "location": "USA"
+  "2102ebb92400": {
+   "title": "Storbritannia og USA oppmodar til frigivelse av Jimmy Lai i lys av innlegging på sjukehus",
+   "summary": "Rapportar viser at Hongkongs medie-magnat Jimmy Lai, som er britisk statsborger, har vorte ført til sjukehuset medan han avsonar ei 20 års lang straff etter nasjonaltryggleikslova som Beijing har innført. Aktivistar og politikarar har oppmoda Storbritannias regjering til å svare på bekymringane knytte til helsa hans.",
+   "whyItMatters": "Familien hans har advart om at helsa hans har forverra seg medan han har vore fengsla.",
+   "location": "Hongkong"
   },
-  "5c1e4f2cbeb8": {
-   "title": "Trump-administrasjonen skal selje hovudkontoret til Den amerikanske Røde Kors",
-   "summary": "President Donald Trump kunngjorde at administrasjonen hans hadde gått med på å selge det historiske hovudkontoret til American Red Cross i Washington for 25 millionar amerikanske dollar. Salget går til stiftelsen utan fortjenesteinteresse han oppretta for å byggje ein bibliotek etter presidentperioden. Ledarane i Det demokratiske partiet i Kongressen har lova å blokkere avtalen.",
-   "whyItMatters": "Demokratane har beskyldt president Trump for korrupsjon og misbruk av presidentmakta knytt til avtalen.",
-   "location": "USA"
+  "27e93f7e38d3": {
+   "title": "Finnsk kampfly skjærer ned ubemannet objekt over austlege grense",
+   "summary": "Ein finsk kampfly skaut ned eit ubemannet flygende objekt over sentral Finland etter at det hadde krysset den austlege grensa til Russland. Tilsynsmenn sa at objektet truleg var eit ubemannet luftfartøy eller ein missil, og ei gransking er sett i gang av hendinga.",
+   "whyItMatters": "Hendinga blir merka som eit svært uvanleg tilfelle i Finland, som ikkje har gjennomført ei liknande avlytting sidan Lapplandkrigen 1944–1945.",
+   "location": "Finland"
   },
-  "a020a998cede": {
-   "title": "Senegal sikrar 2 milliardar dollar i IMF-lån midt i gjeldskrisa",
-   "summary": "Senegal sikra seg ein lån på 2 milliardar dollar frå Det internasjonale valutafondet (IMF) som del av eit redningsprogram. Landet står òg overfor forhandlingar om lettelser til kreditorar på 6,55 milliardar dollar for å dekkje eit finansieringsgap på 11,3 milliardar dollar. President Bassirou Diomaye Faye tok vel imot godkjenninga frå IMF.",
-   "whyItMatters": "Lånet er meint å hjelpe Senegal med å håndtere ei gjeldskrise som blir nært av år med upåpeika lån.",
-   "location": "Senegal"
+  "4dab65a1b2a5": {
+   "title": "Flaumar knytte til El Niño fanger gruvearbeidarar og fortrengjer tusenvis i Sør-Amerika",
+   "summary": "Kraftig regn knytt til ein rekord-El Niño har ført til dødeleg flom over heile Sør-Amerika. I Bolivia har raske flom fanget gruvearbeidarar, og rapportane varierer mellom 34 og 36 som er fanget. Flommene har òg ført til fordrivning i Paraguay og Peru.",
+   "whyItMatters": "Hendinga er knytt til ein uvanleg kraftig El Niño, eit naturleg tilbakevendande værmønster som varmar opp den tropiske Stillehavet.",
+   "location": "Sør-Amerika"
   }
  }
 }

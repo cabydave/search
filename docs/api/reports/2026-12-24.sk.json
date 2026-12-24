@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-24",
+ "overview": "Medzi globálne udalosti dňa patria prebiehajúce vojenské operácie na Ukrajine spolu s diplomatickým vývojom v obchode medzi USA a Čínou. Ďalšie významné správy zahŕňajú politické nepokoje v Bejrúte, právne spory týkajúce sa deportácií utečencov v USA a vážne povodne v celej Južnej Amerike spojené s El Niño.",
+ "events": {
+  "acb2ce9ad70c": {
+   "title": "Ruské údery zasiahli Ukrajinu pred plánovanými vianočnými prímiermi",
+   "summary": "Ruské rakety a drony za posledných 24 hodín zasiahli Kyjev a ďalšie mestá na Ukrajine, pričom zabili a zranili civilistov. Tieto útoky sa uskutočnili len niekoľko hodín predtým, než mala nadobudnúť účinnosť prvá zo troch vyjednaných vianočných prestávok vo výstreloch.",
+   "whyItMatters": "Odborníci diskutovali o možnosti, že vianočné prímierie povedie k dlhšiemu prestaniu streľby.",
+   "location": "Ukrajina"
+  },
+  "05d3c9af8cb0": {
+   "title": "USA a Čína predlžujú obchodnú prestávku o šesť mesiacov",
+   "summary": "Spojené štáty a Čína sa dohodli predĺžiť svoj obchodný prímier, známy ako Busanská dohoda, o ďalšie šesť mesiacov. Americký prezident Donald Trump oznámil predĺženie v stredu s tým, že dohoda udržiava colné sadzby nízke a zmierňuje vývozné obmedzenia. Predpokladá sa, že predĺženie potrvá do 10. júla 2027.",
+   "whyItMatters": "Toto rozšírenie zabraňuje novej eskalácii medzi dvoma najväčšími ekonomikami sveta.",
+   "location": "Globálny"
+  },
+  "3d10d356ba38": {
+   "title": "Nový izraelský premiér sa stretol s Trumpom na Floride, aby diskutoval o Iráne a vzťahoch medzi USA a Izraelom",
+   "summary": "Izraelský premiér Gadi Eisenkot sa stretil s americkým prezidentom Donaldom Trumpom v Mar-a-Lago na Floride. Na stretnutí sa riešili témy vrátane vojny v Iráne a americkej pomoci, čo predstavuje posun od prístupu jeho predchodcu Benjamina Netanjahua.",
+   "whyItMatters": "Toto stretnutie sa vníma ako pokus Eisenkota o obnovenie vzťahov Izraela s USA a mohlo by ovplyvniť regionálnu dynamiku vrátane indického balansovania v otázke Iránu.",
+   "location": "Spojené štáty"
+  },
+  "0aec23f92fcc": {
+   "title": "SpaceX spomalil službu Starlink na Ukrajine kvôli podozreniu na použitie dronov",
+   "summary": "SpaceX v októbri uvalil obmedzenia rýchlosti na svoju satelitnú internetovú službu Starlink na Ukrajine. Spoločnosť uviedla, že k tomuto kroku došlo pre podozrenie z neoprávneného používania dronov zo strany Ukrajiny. Ukrajinskí predstavitelia uviedli, že tieto obmedzenia narušili vojenské operácie proti Rusku.",
+   "whyItMatters": "Obmedzenia vyvolali spor, do ktorého bol zapojený ukrajinský prezident.",
+   "location": "Ukrajina"
+  },
+  "71eb62f96b8d": {
+   "title": "OSN schvaľuje Catherine Pollard ako prozatýmnú generálnu tajomníčku",
+   "summary": "Catherine Pollardová, guyanská diplomatka, bola v stredu zaprisahaná do funkcie prozatimnej vodkyne Organizácie Spojených národov. Valné zhromaždenie ratifikovalo jej menovanie do funkcie generálneho tajomníka od 1. januára do 28. februára. Toto menovanie nasleduje po patovej situácii medzi členmi OSN ohľadne nového vodcu.",
+   "whyItMatters": "OSN nebola od roku 1961 neschopná dohodnúť sa na novom vedúcom.",
+   "location": "Organizácia Spojených národov"
+  },
+  "ae075bca3880": {
+   "title": "Protesty v Bejrúte vedú k žháreniu a blokádam ciest zo strany prívržencov Hizballáhu",
+   "summary": "Protesty proti vláde v Bejrúte, do ktorých sú zapojení prívrženci skupiny Hizballáh podporovanej Íránom, sa vyznačovali blokádami ciest a spálením vianočného stromčeka. Tieto demonstrácie narušili prístup k mestskému letisku.",
+   "whyItMatters": "Protesty prebiehajú v čase, keď libanonská vláda usiluje o odzbrojenie militantnej skupiny.",
+   "location": "Libanon"
+  },
+  "7bb8cc0039a3": {
+   "title": "Americký súdca zastavil deportáciu somálskych utečencov administratívou Trumpa",
+   "summary": "Federálny súdca v USA vydal príkaz, ktorý dočasne bráni Trumpovej administratíve deportovať viac ako 4 400 somálskych prisťahovalcov prijatých ako utečenci. K tomuto kroku došlo potom, čo niekoľko organizácií na ochranu utečencov podalo žalobu proti plánu administratívy. Súdca vydal príkaz vo stredu počas preskúmavania právneho námietku.",
+   "whyItMatters": "Tento krok prichádza uprostred opakovaných kritík prezidenta Donalda Trumpa týkajúcich sa somálskych utečencov.",
+   "location": "Spojené štáty"
+  },
+  "2102ebb92400": {
+   "title": "Veľká Británia a USA vyzývajú na prepustenie Jimmyho Laiho v súvislosti s hospitalizáciou",
+   "summary": "Správy naznačujú, že hongkongský mediálny magnát Jimmy Lai, občan Spojeného kráľovstva, bol odvezený do nemocnice počas vykonávania 20-ročného trestu podľa zákona o národnej bezpečnosti uvaleného Pekingom. Aktivisti a politici vyzvali britskú vládu, aby reagovala na obavy o jeho zdravie.",
+   "whyItMatters": "Jeho rodina varovala pred zhoršujúcim sa zdravím počas väzenia.",
+   "location": "Hongkong"
+  },
+  "27e93f7e38d3": {
+   "title": "Fínsky stíhač sestrelil bezpilotný objekt nad východnou hranicou",
+   "summary": "Fínsky stíhač zosadil bezpilotný lietajúci objekt nad strednou Fínskom potom, čo prekročil východnú hranicu s Ruskom. Úradníci uviedli, že objekt bol pravdepodobne bezpilotné lietadlo alebo raketa, a v súvislosti s incidentom bola začatá vyšetrovanie.",
+   "whyItMatters": "Táto udalosť je označovaná za veľmi nezvyčajný jav vo Fínsku, ktoré neprovedlo podobné zachytenie od laponskej vojny v rokoch 1944 – 1945.",
+   "location": "Fínsko"
+  },
+  "4dab65a1b2a5": {
+   "title": "Povodne súvisiace s El Niño uväzňujú baníkov a vysťahujú tisíce ľudí v Južnej Amerike",
+   "summary": "Prudké dažde spojené s rekordným El Niño spôsobili smrteľné povodne v celej Južnej Amerike. V Bolivii uvrelo bleskové povodne baníkov; podľa správ je medzi uvretými 34 až 36 osôb. Povodne tiež viedli k vysídleniu v Paraguaji a Peru.",
+   "whyItMatters": "Táto udalosť súvisí s nezvyčajne silným El Niño, prirodzene sa opakujúcim vzorom počasia, ktorý ohrieva tropický Pacifik.",
+   "location": "Južná Amerika"
+  }
+ }
+}

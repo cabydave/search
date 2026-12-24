@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-23",
- "overview": "Do globalnych wydarzeń tego dnia należą spotkania dyplomatyczne między urzędnikami USA i Izraela, trwające działania wojskowe na Bliskim Wschodzie oraz istotne zmiany legislacyjne i gospodarcze w Stanach Zjednoczonych i innych krajach. Międzynarodowa uwaga nadal skupia się na napięciach geopolitycznych, a także donosi się o ważnych osiągnięciach technologicznych i kamieniach milowych w dziedzinie kultury.",
+ "date": "2026-12-24",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują trwające działania wojskowe na Ukrainie oraz rozwój stosunków dyplomatycznych w handlu między USA a Chinami. Inne istotne doniesienia to niepokoje polityczne w Bejrucie, spory prawne dotyczące deportacji uchodźców w USA oraz poważne powodzie w całej Ameryce Południowej związane z zjawiskiem El Niño.",
  "events": {
-  "5c2e406fe89a": {
-   "title": "Trump spotyka się z nowym premierem Izraela Eisenkotem; nie planuje się natychmiastowych działań wobec Iranu",
-   "summary": "Prezydent USA Donald Trump spotkał się na Florydzie z premierem Izraela Gadi Eisenkotem podczas ich pierwszego spotkania. Podczas rozmów Trump oświadczył, że Stany Zjednoczone nie mają natychmiastowego planu nowej akcji wojskowej przeciwko Iranowi. Dyskusje dotyczyły także Gazy, Syrii i Libanu.",
-   "whyItMatters": "Spotkanie jest postrzegane jako potencjalny sygnał zmiany polityki USA wobec Izraela i Iranu po zmianie przywództwa w Izraelu.",
-   "location": "Stany Zjednoczone"
-  },
-  "9b03cc9966ab": {
-   "title": "Rosyjskie uderzenia pociskami balistycznymi trafiły w Kijów i Zaporoże przed zawieszeniem broni",
-   "summary": "We wtorek siły rosyjskie przeprowadziły ataki pociskami balistycznymi na Kijów i Zaporosze, uderzając w infrastrukturę i budynki mieszkalne. Prezydent Ukrainy Wołodymyr Zełenski oświadczył, że Ukraina po raz pierwszy z powodzeniem uderzyła w rosyjski cel wojskowy pociskiem balistycznym wyprodukowanym lokalnie. Doniesienia wskazują, że ataki spowodowały wiele ofiar śmiertelnych na południowym wschodzie Ukrainy.",
-   "whyItMatters": "Twierdzenie Zełenskiego stanowi istotny kamień milowy w wojennym budowaniu potencjału wojskowego Ukrainy.",
+  "acb2ce9ad70c": {
+   "title": "Rosyjskie ataki uderzyły w Ukrainę przed zaplanowanymi świątecznymi rozejmami",
+   "summary": "Rosyjskie pociski i drony uderzyły w Kijów i inne miasta na Ukrainie w ciągu ostatnich 24 godzin, zabijając i raniąc cywilów. Ataki te miały miejsce zaledwie kilka godzin przed wejściem w życie pierwszego z trzech wynegocjowanych rozejmów bożonarodzeniowych.",
+   "whyItMatters": "Eksperci omówili możliwość, że świąteczne zawieszenie broni doprowadzi do dłuższego rozejmu.",
    "location": "Ukraina"
   },
-  "fa88fb26ea00": {
-   "title": "Clint Eastwood zmarł w wieku 96 lat",
-   "summary": "Clint Eastwood, aktor i zdobywca Oscara reżyser, zmarł w wieku 96 lat. Rzecznik rodziny Eastwoodów poinformował, że zmarł spokojnie z przyczyn naturalnych we wtorek na swoim ranczu w Carmel w Kalifornii.",
-   "whyItMatters": "Eastwood był monumentalną postacią w kinematografii, znanym ze ról takich jak Brudny Harry i „Człowiek bez imienia”, zanim odniósł sukces jako reżyser.",
+  "05d3c9af8cb0": {
+   "title": "USA i Chiny przedłużają rozejm handlowy o sześć miesięcy",
+   "summary": "Stany Zjednoczone i Chiny zgodziły się przedłużyć swoje zawieszenie broni handlowej, znane jako Porozumienie z Busanu, o kolejne sześć miesięcy. Prezydent USA Donald Trump ogłosił przedłużenie w środę, stwierdzając, że porozumienie utrzymuje niskie stawki taryfowe i łagodzi ograniczenia eksportowe. Przedłużenie ma potrwać do 10 lipca 2027 r.",
+   "whyItMatters": "Rozszerzenie zapobiega nowej eskalacji między dwiema największymi gospodarkami świata.",
+   "location": "Globalne"
+  },
+  "3d10d356ba38": {
+   "title": "Nowy premier Izraela spotyka się z Trumpem na Florydzie, by omówić Iran i stosunki USA",
+   "summary": "Premier Izraela Gadi Eisenkot spotkał się z prezydentem USA Donaldem Trumpem w Mar-a-Lago na Florydzie. Podczas spotkania omówiono m.in. wojnę w Iranie i pomoc USA, co stanowi zwrot w stosunku do podejścia jego poprzednika, Benjamina Netanjahu.",
+   "whyItMatters": "Spotkanie postrzegane jest jako próba Eisenkota zresetowania stosunków Izraela ze Stanami Zjednoczonymi i może wpłynąć na dynamikę regionalną, w tym na grę równowagi Indii wobec Iranu.",
    "location": "Stany Zjednoczone"
   },
-  "6e4371da8f63": {
-   "title": "SpaceX osiąga historyczny podwójny połów rakiety Starship",
-   "summary": "SpaceX z powodzeniem odzyskało zarówno silnik nośny, jak i górną stopień swojego statku kosmicznego Starship podczas niedawnego lotu testowego. Wydarzenie to oznaczało pierwszy raz, kiedy odzyskano oba stopnie rakiety orbitalnej.",
-   "whyItMatters": "Podwójne złapanie jest uważane za kamień milowy w zakresie wielokrotnego wykorzystania rakiet.",
-   "location": "Teksas"
+  "0aec23f92fcc": {
+   "title": "SpaceX spowolniło usługę Starlink na Ukrainie z powodu podejrzenia wykorzystania dronów",
+   "summary": "W październiku SpaceX nałożyła ograniczenia prędkości na swoją usługę internetu satelitarnego Starlink na Ukrainie. Firma poinformowała, że działanie to wynikało z podejrzenia nieautoryzowanego wykorzystywania dronów przez Ukrainę. Urzędnicy ukraińscy oświadczyli, że ograniczenia te zakłóciły operacje wojskowe przeciwko Rosji.",
+   "whyItMatters": "Ograniczenia wywołały spór, w który zaangażowany był prezydent Ukrainy.",
+   "location": "Ukraina"
   },
-  "6d02c3793fae": {
-   "title": "W Indiach, Izraelu i Libanie dochodzi do protestów przeciwko rządom",
-   "summary": "W Indiach, Izraelu i Libanie odbywają się protesty antyrządowe. W Izraelu tysiące izraelskich prawicowców zebrało się przeciwko rządowi premiera Gadi Eisenkota, a demonstracje czasami wymierzone są w mniejszość arabską. Hezbollah również nasilił protesty antyrządowe w Libanie, blokując drogi w całym Bejrucie i innych rejonach.",
-   "whyItMatters": null,
-   "location": "Indie, Izrael, Liban"
+  "71eb62f96b8d": {
+   "title": "ONZ zatwierdza Catherine Pollard na pełniącą obowiązki Sekretarza Generalnego",
+   "summary": "Catherine Pollard, dyplomatka z Gwiany, została w środę zaprzysiężona na tymczasową szefową Organizacji Narodów Zjednoczonych. Zgromadzenie Ogólne zatwierdziło jej mianowanie na stanowisko sekretarza generalnego od 1 stycznia do 28 lutego. Mianowanie to następuje po impasie wśród państw członkowskich ONZ dotyczącym nowego szefa.",
+   "whyItMatters": "ONZ nie była niezdolna do uzgodnienia nowego szefa od 1961 roku.",
+   "location": "Organizacja Narodów Zjednoczonych"
   },
-  "3da9b881a130": {
-   "title": "Uderzenie drona w Iraku zabija kilku Irańczyków i jednego Irakijczyka",
-   "summary": "W poniedziałek doszło do ataku drona w południowym Iraku, a dokładnie w prowincji Dhi Qar, na autostradzie łączącej Basrę i Bagdad. W wyniku ataku zginęło co najmniej trzech Irańczyków i jeden iracki bojownik. Iran oskarżył Stany Zjednoczone o ten atak.",
-   "whyItMatters": "Premier Iraku potępił atak jako naruszenie suwerenności, a Iran zapowiedział „bolesną zemstę” na swoich wrogach.",
-   "location": "Irak"
+  "ae075bca3880": {
+   "title": "Protesty w Bejrucie prowadzą do podpaleń i blokad dróg przez zwolenników Hezbollahu",
+   "summary": "Protesty przeciwko rządowi w Bejrucie, w których uczestniczą zwolennicy wspieranego przez Iran ugrupowania Hezbollah, obejmowały blokady dróg oraz spalenie choinki. Demonstracje te zakłóciły dostęp do lotniska w mieście.",
+   "whyItMatters": "Protesty mają miejsce, gdy rząd Libanu dąży do rozbrojenia grupy bojowników.",
+   "location": "Liban"
   },
-  "0614b14ab074": {
-   "title": "Kongres USA uchwala ustawę zaostrzającą kontrole eksportu chipów do Chin",
-   "summary": "Amerykańscy ustawodawcy jednogłośnie przyjęli w poniedziałek 21 grudnia 2026 r. ustawę mającą na celu zaostrzenie kontroli eksportowych dotyczących chipów półprzewodnikowych kluczowych dla sztucznej inteligencji. Projekt ustawy ma na celu ograniczenie eksportu zaawansowanych chipów AI do Chin. Prezydent Trump dał do zrozumienia, że zdecyduje, czy podpisze tę dwupartyjną ustawę.",
-   "whyItMatters": "Nowe ograniczenia niosą ryzyko działań odwetowych ze strony Pekinu.",
+  "7bb8cc0039a3": {
+   "title": "Sędzia USA wstrzymuje deportację somalijskich uchodźców przez administrację Trumpa",
+   "summary": "Sąd federalny w USA wydał postanowienie tymczasowo blokujące administrację Trumpa przed deportacją ponad 4400 somalijskich imigrantów przyjętych jako uchodźcy. Decyzja została podjęta po tym, jak kilka organizacji uchodźczych wniiosło pozew przeciwko planowi administracji. Sędzia wydał postanowienie w środę, rozpatrując zarzut prawniczy.",
+   "whyItMatters": "Działania te następują w obliczu powtarzających się krytycznych uwag prezydenta Donalda Trumpa dotyczących somalijskich uchodźców.",
    "location": "Stany Zjednoczone"
   },
-  "4766b37abaa2": {
-   "title": "Amerykańskie Ministerstwo Bezpieczeństwa Wewnętrznego nakazuje somalijskim uchodźcom opuścić kraj do 15 lutego",
-   "summary": "Departament Bezpieczeństwa Wewnętrznego USA nakazał obywatelom Somalii posiadającym status uchodźcy opuszczenie kraju do 15 lutego, w przeciwnym razie grozi im deportacja. Według doniesień termin ten dotyczy ponad 4000 legalnie przyjętych somalijskich uchodźców.",
-   "whyItMatters": "Złożono nową pozew kwestionujący postanowienie jako niezgodne z konstytucją.",
-   "location": "Stany Zjednoczone"
+  "2102ebb92400": {
+   "title": "Wielka Brytania i USA wzywają do uwolnienia Jimmy'ego Lai w związku z hospitalizacją",
+   "summary": "Doniesienia wskazują, że hongkoński magnat mediów Jimmy Lai, obywatel Wielkiej Brytanii, został przewieziony do szpitala podczas odbywania 20-letniego wyroku na podstawie narzuconego przez Pekin prawo o bezpieczeństwie narodowym. Aktywiści i politycy wezwali rząd Wielkiej Brytanii do zareagowania na obawy dotyczące jego zdrowia.",
+   "whyItMatters": "Jego rodzina ostrzegała przed pogarszającym się stanem zdrowia podczas uwięzienia.",
+   "location": "Hongkong"
   },
-  "5c1e4f2cbeb8": {
-   "title": "Administracja Trumpa sprzeda siedzibę Amerykańskiego Czerwonego Krzyża",
-   "summary": "Prezydent Donald Trump ogłosił, że jego administracja zgodziła się sprzedać historyczną siedzibę Amerykańskiego Czerwonego Krzyża w Waszyngtonie za 25 milionów dolarów USA. Sprzedaż następuje na rzecz fundacji non-profit, którą założył, aby zbudować bibliotekę po prezydenckiej kadencji. Liderzy Demokratów w Kongresie zobowiązali się zablokować tę transakcję.",
-   "whyItMatters": "Demokraci oskarżyli prezydenta Trumpa o korupcję i nadużycie władzy prezydenckiej w związku z tą umową.",
-   "location": "Stany Zjednoczone"
+  "27e93f7e38d3": {
+   "title": "Fiński myśliwiec zestrzelił bezzałogowy obiekt nad wschodnią granicą",
+   "summary": "Fiński myśliwiec zestrzelił bezzałogowy obiekt latający nad środkowymi Fińskimi Wyspami Sztokholmskimi po tym, jak przekroczył wschodnią granicę z Rosją. Urzędnicy oświadczyli, że obiekt był prawdopodobnie bezzałogowym statkiem powietrznym lub pociskiem, i wszczęto dochodzenie w sprawie tego incydentu.",
+   "whyItMatters": "Wydarzenie jest odnotowywane jako niezwykle nietypowe zjawisko w Finlandii, która nie przeprowadziła podobnego przechwycenia od czasu wojny lapońskiej w latach 1944–1945.",
+   "location": "Finlandia"
   },
-  "a020a998cede": {
-   "title": "Senegal zabezpiecza pożyczkę MFW w wysokości 2 miliardów dolarów w obliczu kryzysu zadłużenia",
-   "summary": "Senegal uzyskał pożyczkę w wysokości 2 miliardów dolarów od Międzynarodowego Funduszu Walutowego (MFW) w ramach programu ratunkowego. Kraj boryka się również z negocjacjami w sprawie ulg dla wierzycieli o wartości 6,55 miliarda dolarów, mających na celu pokrycie luki finansowania wynoszącej 11,3 miliarda dolarów. Prezydent Bassirou Diomaye Faye przyjął z zadowoleniem zgodę MFW.",
-   "whyItMatters": "Pożyczka ma pomóc Senegalowi w rozwiązaniu kryzysu zadłużenia napędzanego latami nieujawnianych zaciąganych pożyczek.",
-   "location": "Senegal"
+  "4dab65a1b2a5": {
+   "title": "Powodzie związane z El Niño uwięzły górników i przesiedliły tysiące ludzi w Ameryce Południowej",
+   "summary": "Ulewny deszcz związany z rekordowym El Niño spowodował śmiertelne powodzie w całej Ameryce Południowej. W Boliwii nagłe powodzie uwięziły górników; według doniesień liczba uwięzionych waha się od 34 do 36 osób. Powodzie doprowadziły również do przesiedleń w Paragwaju i Peru.",
+   "whyItMatters": "Wydarzenie jest powiązane z niezwykle silnym El Niño – naturalnie powracającym wzorcem pogodowym, który ogrzewa tropikalny Pacyfik.",
+   "location": "Ameryka Południowa"
   }
  }
 }

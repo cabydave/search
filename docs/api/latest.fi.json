@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-23",
- "overview": "Tänään maailmassa tapahtuvia asioita ovat Yhdysvaltojen ja Israelin virkamiesten väliset diplomaattiset tapaamiset, käynnissä olevat sotilaalliset toimet Lähi-idässä sekä merkittävät lainsäädännölliset ja taloudelliset kehityskulut Yhdysvalloissa ja muissa maissa. Kansainvälinen huomio keskittyy edelleen geopoliittisiin jännitteisiin, mutta myös merkittävistä teknologisista saavutuksista ja kulttuurisista virstanpylväistä raportoidaan.",
+ "date": "2026-12-24",
+ "overview": "Tänään maailmassa tapahtuvat asiat käsittävät jatkuvia sotilasoperaatioita Ukrainassa sekä diplomaattisia kehityskulkuja Yhdysvaltojen ja Kiinan välisessä kaupassa. Muihin merkittäviin uutisiin kuuluvat poliittinen levottomuus Beirutissa, oikeudelliset haasteet pakolaisten palauttamiseen liittyen Yhdysvalloissa sekä El Niín kanssa yhteydessä olevat vakavat tulvat koko Etelä-Amerikassa.",
  "events": {
-  "5c2e406fe89a": {
-   "title": "Trump tapaa Israelin uuden pääministerin Eisenkotin; välitöntä toimintaa Irania vastaan ei ole suunnitteilla",
-   "summary": "Yhdysvaltain presidentti Donald Trump tapasi Israelin pääministeri Gadin Eisenkotin Floridassa heidän ensimmäisessään tapaamisessaan. Neuvottelujen aikana Trump totesi, että Yhdysvalloilla ei ole välitöntä suunnitelmaa uudesta sotilaallisesta toiminnasta Irania vastaan. Keskusteluissa käsiteltiin myös Gazaa, Syyriaa ja Libanonia.",
-   "whyItMatters": "Kokousta pidetään mahdollisesti merkkinä muutoksesta Yhdysvaltojen politiikassa Israelia ja Irania kohtaan Israelin johtajuuden vaihtumisen jälkeen.",
-   "location": "Yhdysvallat"
-  },
-  "9b03cc9966ab": {
-   "title": "Venäjän ballististen ohjusten iskut osuivat Kiovaan ja Zaporizhzhiaan aselepojen edellä",
-   "summary": "Venäjän joukot suorittivat tiistaina ballististen ohjusten iskut Kiovaan ja Zaporizhzhiaan, iskien infrastruktuuriin ja asuinrakennuksiin. Ukrainan presidentti Volodymyr Zelensky totesi, että Ukraina iski ensimmäistä kertaa onnistuneesti venäläistä sotilaskohdetta paikallisesti valmistetulla ballistisella ohjuksella. Raporttien mukaan iskujen seurauksena useat ihmiset kuolivat Ukrainan kaakkoisosassa.",
-   "whyItMatters": "Zelenskin väite merkitsee merkittävää virstanpylvästä Ukrainan sodan aikaisessa sotilaallisessa valmistautumisessa.",
+  "acb2ce9ad70c": {
+   "title": "Venäjän iskut osuivat Ukrainaan ennen suunniteltuja joululepoja",
+   "summary": "Venäjän ohjukset ja droonit iskivät Kiovaan ja muihin Ukrainan kaupunkeihin viimeisten 24 tunnin aikana, mikä johti siviilien kuolemiin ja loukkaantumisiin. Nämä hyökkäykset tapahtuivat vain muutama tunti ennen kuin kolmesta neuvotellusta joulusopimuksesta ensimmäinen oli määrä tulla voimaan.",
+   "whyItMatters": "Asiantuntijat ovat keskustelleet siitä, miten joulun aikainen aselepo voisi johtaa pidempään aselepoon.",
    "location": "Ukraina"
   },
-  "fa88fb26ea00": {
-   "title": "Clint Eastwood kuoli 96-vuotiaana",
-   "summary": "Clint Eastwood, näyttelijä ja Oscar-palkittu ohjaaja, on kuollut 96-vuotiaana. Eastwoodin perheen edustajan mukaan hän kuoli rauhallisesti luonnollisiin syihin tiistaina omalla ranchillaan Carmelissa Kaliforniassa.",
-   "whyItMatters": "Eastwood oli elokuvantekemisen monumentaalinen hahmo, tunnettu rooleistaan kuten Dirty Harry ja \"Nimeämätön mies\" ennen kuin hän saavutti menestyksen ohjaajana.",
+  "05d3c9af8cb0": {
+   "title": "Yhdysvallat ja Kiina pidentävät kauppasopua kuudella kuukaudella",
+   "summary": "Yhdysvallat ja Kiina ovat sopineet pidentävänsä kauppasopuaan, jota kutsutaan Busanin sopimukseksi, vielä kuudella kuukaudella. Yhdysvaltain presidentti Donald Trump ilmoitti pidentämisestä keskiviikkona ja totesi, että sopimus pitää tullimaksut matalina ja lieventää vientirajoituksia. Pidentämisen odotetaan kestävän 10. heinäkuuta 2027 asti.",
+   "whyItMatters": "Laajennus estää uuden eskalaation maailman kahden suurimman talouden välillä.",
+   "location": "Maailmanlaajuinen"
+  },
+  "3d10d356ba38": {
+   "title": "Israelin uusi pääministeri tapaa Trumpin Floridassa keskustellakseen Iranista ja Yhdysvaltojen suhteista",
+   "summary": "Israelin pääministeri Gadi Eisenkot tapasi Yhdysvaltain presidentin Donald Trumpin Mar-a-Lagossa Floridassa. Tapaamisessa käsiteltiin muun muassa Iranin sotaa ja Yhdysvaltojen apua, mikä merkitsi siirtymistä edeltäjänsä Benjamin Netanyahun lähestymistavasta.",
+   "whyItMatters": "Kokousta pidetään Eisenkon yrittämisenä uudistaa Israelin suhdetta Yhdysvaltoihin, ja se voi vaikuttaa alueelliseen dynamiikkaan, mukaan lukien Intian tasapainoiluun Iranin suhteen.",
    "location": "Yhdysvallat"
   },
-  "6e4371da8f63": {
-   "title": "SpaceX saavuttaa historiallisen kaksinkertaisen Starship-raketin kiinnityksen",
-   "summary": "SpaceX on onnistuneesti palauttanut sekä Starship-avaruusalustansa nosturin että ylemmän vaiheen äskettäisessä testilennossa. Tämä tapahtuma merkitsi ensimmäistä kertaa, kun orbitaaliraketin molemmat vaiheet on palautettu.",
-   "whyItMatters": "Kaksoiskiinnitys pidetään merkkipaaluna raketin uudelleenkäytettävyydelle.",
-   "location": "Texas"
+  "0aec23f92fcc": {
+   "title": "SpaceX hidasti Starlink-palvelua Ukrainassa epäillyn droonin käytön vuoksi",
+   "summary": "SpaceX asetti lokakuussa nopeusrajoitukset Starlink-satelliitti-internetipalveluunsa Ukrainassa. Yhtiö ilmoitti, että toimenpide johtui epäillystä Ukrainan luvattomasta droonien käytöstä. Ukrainan viranomaiset ovat ilmoittaneet, että nämä rajoitukset häiritsivät sotilasoperaatioita Venäjää vastaan.",
+   "whyItMatters": "Rajoitukset herättivät riidan, johon Ukrainan presidentti oli osallisena.",
+   "location": "Ukraina"
   },
-  "6d02c3793fae": {
-   "title": "Vastalauseet hallituksia vastaan tapahtuvat Intiassa, Israelissa ja Libanonissa",
-   "summary": "Hallituksenvastaisia mielenosoituksia järjestetään Intiassa, Israelissa ja Libanonissa. Israellissa tuhannet oikeistolaiset israelilaiset ovat kokoontuneet vastustamaan pääministeri Gadi Eisenkotin hallitusta, ja mielenosoituksissa on joskus kohdistettu arabi-vähemmistöön. Hizbollah on myös lisännyt hallituksenvastaisia mielenosoituksia Libanonissa estäen teitä ympäri Beirutia ja muita alueita.",
-   "whyItMatters": null,
-   "location": "Intia, Israel, Libanon"
+  "71eb62f96b8d": {
+   "title": "YK hyväksyy Catherine Pollardin väliaikaiseksi pääsihteeriksi",
+   "summary": "Guyanan diplomaatti Catherine Pollard vannoi valan Yhdistyneiden kansakuntien väliaikaiseksi johtajaksi keskiviikkona. Yleiskokous vahvisti hänen nimityksensä pääsihteeriksi 1. tammikuuta 28. helmikuuta asti. Tämä nimitys seuraa umpikujaa YK:n jäsenten välillä uuden pään osalta.",
+   "whyItMatters": "YK ei ollut ollut kykenemätön sopimaan uudesta päämiehestä vuodesta 1961 lähtien.",
+   "location": "Yhdistyneet kansakunnat"
   },
-  "3da9b881a130": {
-   "title": "Droonihyökkäys Irakissa tappaa useita iranilaisia ja yhden irakilaisen",
-   "summary": "Droneisku tapahtui maanantaina Irakin eteläosassa, tarkemmin sanottuna Dhi Qarin maakunnassa Basran ja Bagdadin yhdistävällä moottoritiealueella. Hyökkäyksessä kuoli vähintään kolme irania ja yksi irakilainen militantti. Iran on syyttänyt Yhdysvaltoja iskusta.",
-   "whyItMatters": "Irakin pääministeri tuomitsi hyökkäyksen suvereniteetin loukkaukseksi, ja Iran on lupautunut toteuttamaan \"kivuliaan koston\" vihollisiaan vastaan.",
-   "location": "Irak"
+  "ae075bca3880": {
+   "title": "Mielenosoitukset Beirutissa johtavat Hizbollan tukijoiden tekemiin tulipaloihin ja tieestokkeisiin",
+   "summary": "Beirutissa hallitusta vastaan järjestetyissä mielenosoituksissa, joihin osallistuvat Iranin tukeman Hesbollan ryhmän tukijat, on tapahtunut teiden estämisiä ja joulupuun polttamista. Nämä mielenosoitukset ovat häirinneet pääsyä kaupungin lentoasemalle.",
+   "whyItMatters": "Mielenosoitukset tapahtuvat, kun Libanonin hallitus pyrkii aseistamaan militanttiryhmän.",
+   "location": "Libanon"
   },
-  "0614b14ab074": {
-   "title": "Yhdysvaltain kongressi hyväksyi lakiesityksen, jolla kiristetään piirien vientivalvontaa Kiinaan",
-   "summary": "Yhdysvaltain lainsäätäjät hyväksyivät yksimielisesti lainsäädännön maanantaina 21. joulukuuta 2026 tiukentamaan tekoälylle ratkaisevan tärkeiden puolijohdepiirien vientivalvontaa. Lakiesityksen tavoitteena on rajoittaa edistyneiden tekoälypiirien vientiä Kiinaan. Presidentti Trump vihjasi, että hän päättäisi, allekirjoittaisiko hän kahden puolueen yhteisen lainsäädännön.",
-   "whyItMatters": "Uudet rajoitukset voivat johtaa Pekingin vastatoimiin.",
+  "7bb8cc0039a3": {
+   "title": "Yhdysvaltain tuomari keskeyttää Trumpin hallinnon somalialaisten pakolaisten maasta poistamisen",
+   "summary": "Yhdysvaltain liittovaltion tuomari antoi määräyksen, jolla estettiin väliaikaisesti Trumpin hallintoa deportoimasta yli 4 400 somalialaista maahanmuuttajaa, jotka oli hyväksytty pakolaisina. Päätös tehtiin sen jälkeen, kun useat pakolaisjärjestöt olivat nostaneet kanne hallinnon suunnitelmaa vastaan. Tuomari antoi määräyksen keskiviikkona käsitellessään oikeudellista haastetta.",
+   "whyItMatters": "Toimenpide tulee presidentti Donald Trumpin toistuvan kritiikin keskellä somalialaisten pakolaisten osalta.",
    "location": "Yhdysvallat"
   },
-  "4766b37abaa2": {
-   "title": "Yhdysvaltain sisäisen turvallisuuden virasto määrää somalialaiset pakolaiset lähtemään 15. helmikuuta mennessä",
-   "summary": "Yhdysvaltain sisäisen turvallisuuden ministeriö on määrännyt pakolaisaseman omaavien somalialaisten lähtemään maasta 15. helmikuuta mennessä, muuten heidät karkotetaan. Raporttien mukaan yli 4 000 laillisesti maahan otettua somaalipakolaista on tämän määräajan piirissä.",
-   "whyItMatters": "Uusi kanne on nostettu, jossa määräystä haastetaan perustuslain vastaiseksi.",
-   "location": "Yhdysvallat"
+  "2102ebb92400": {
+   "title": "Iso-Britannia ja Yhdysvallat vaativat Jimmy Lain vapauttamista sairaalahoidon aikana",
+   "summary": "Raporttien mukaan Hongkongin mediatycoon Jimmy Lai, Yhdistyneen kuningaskunnan kansalainen, on viety sairaalaan, kun hän suorittaa 20 vuoden tuomiota Pekingin asettaman kansallisen turvallisuuden lain nojalla. Kampanjoijat ja poliitikot ovat vaatineet Yhdistyneen kuningaskunnan hallitusta vastaamaan huoliin hänen terveydestään.",
+   "whyItMatters": "Perheensä on varoittanut hänen heikentyvästä terveydestään vangitsevan ajan kuluessa.",
+   "location": "Hongkong"
   },
-  "5c1e4f2cbeb8": {
-   "title": "Trumpin hallinto myy Amerikan Punaisen Ristin päämaja",
-   "summary": "Presidentti Donald Trump ilmoitti, että hänen hallinnonsa oli sopinut myymään Amerikan Punaisen Ristin historiallisen Washingtonin päämajan 25 miljoonalla Yhdysvaltain dollarilla. Myynti tapahtuu sille voittoa tavoittelemattomalle säätiölle, jonka hän perusti presidenttikauden jälkeistä kirjastoa rakentaakseen. Demokraattien kongressin johtajat ovat sitoutuneet estämään kaupan.",
-   "whyItMatters": "Demokraatit ovat syyttäneet presidentti Trumpia korruptiosta ja presidenttivallan väärinkäytöstä sopimuksen osalta.",
-   "location": "Yhdysvallat"
+  "27e93f7e38d3": {
+   "title": "Suomen hävittäjälentokone laski alas miehittämättömän kohteen itäisellä rajalla",
+   "summary": "Suomen hävittäjä ammensi alas miehittämättömän lentävän kohteen Keski-Suomen yllä sen jälkeen, kun se oli ylittänyt Venäjän itärajan. Viranomaiset totesivat, että kohde oli todennäköisesti miehittämätön lentokone tai ohjuks, ja tapauksesta on käynnistetty tutkinta.",
+   "whyItMatters": "Tapahtuma merkitään erittäin epätavallisena ilmiönä Suomessa, joka ei ole tehnyt vastaavaa salakuuntelua vuoden 1944–1945 Lapin sodan jälkeen.",
+   "location": "Suomi"
   },
-  "a020a998cede": {
-   "title": "Senegal saa 2 miljardin dollarin IMF-lainan velkakriisin keskellä",
-   "summary": "Senegal sai Kansainväliseltä rahastonilta 2 miljardin dollarin lainan pelastusohjelman yhteydessä. Maa on myös neuvottelemassa 6,55 miljardin dollarin suuruisesta velkojien helpotuksesta 11,3 miljardin dollarin rahoitusaukon kattamiseksi. Presidentti Bassirou Diomaye Faye ilmoitti tyytyvänsä IMF:n hyväksyntään.",
-   "whyItMatters": "Luotto on tarkoitettu auttamaan Senegalia käsittelemään velkakriisiä, jota ovat ruokineet vuosien mittaiset ilman julkistamista tehdyt lainat.",
-   "location": "Senegal"
+  "4dab65a1b2a5": {
+   "title": "El Niinon liittyvät tulvat vangitsevat kaivostyöläiset ja siirtävät tuhansia ihmisiä paikastaan Etelä-Amerikassa",
+   "summary": "Raju sade, joka liittyy ennätykselliseen El Niño-ilmiöön, on aiheuttanut kuolemaan johtaneita tulvia koko Etelä-Amerikassa. Boliviassa äkilliset tulvat ovat jäädyttäneet kaivostyöläiset loukkuun, ja raportit vaihtelevat 34:n ja 36:n loukkuun jääneen välillä. Tulvat ovat myös johtaneet siirtymiseen kodistaan Paraguayssa ja Perussa.",
+   "whyItMatters": "Tapahtuma liittyy poikkeuksellisen voimakkaaseen El Niñoon, luonnollisesti toistuvaan sääilmiöön, joka lämmittää trooppista Tyynenmeren aluetta.",
+   "location": "Etelä-Amerikka"
   }
  }
 }

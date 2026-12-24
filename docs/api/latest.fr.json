@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-23",
- "overview": "Les événements mondiaux de la journée comprennent des réunions diplomatiques entre responsables américains et israéliens, des opérations militaires en cours au Moyen-Orient, ainsi que des avancées législatives et économiques significatives aux États-Unis et dans d'autres pays. L'attention internationale reste portée sur les tensions géopolitiques, tandis que des réalisations technologiques majeures et des étapes culturelles importantes sont également rapportées.",
+ "date": "2026-12-24",
+ "overview": "Les événements mondiaux de la journée portent sur les opérations militaires en cours en Ukraine, ainsi que sur l'évolution diplomatique du commerce entre les États-Unis et la Chine. Parmi les autres sujets majeurs figurent les troubles politiques à Beyrouth, les contestations juridiques liées aux déportations de réfugiés aux États-Unis, et les graves inondations qui touchent l'Amérique du Sud en lien avec El Niño.",
  "events": {
-  "5c2e406fe89a": {
-   "title": "Trump rencontre le nouveau Premier ministre israélien Eisenkot ; aucune action immédiate contre l'Iran n'est prévue",
-   "summary": "Le président américain Donald Trump a rencontré le Premier ministre israélien Gadi Eisenkot en Floride lors de leur première rencontre. Lors des discussions, Trump a déclaré que les États-Unis n'avaient aucun plan immédiat d'action militaire nouvelle contre l'Iran. Les discussions ont également porté sur Gaza, la Syrie et le Liban.",
-   "whyItMatters": "Cette réunion est perçue comme pouvant signaler un changement de politique américaine à l'égard d'Israël et de l'Iran, suite au changement de direction en Israël.",
-   "location": "États-Unis"
-  },
-  "9b03cc9966ab": {
-   "title": "Des frappes de missiles balistiques russes touchent Kyiv et Zaporijjia avant les cessez-le-feu",
-   "summary": "Les forces russes ont mené mardi des attaques de missiles balistiques contre Kyiv et Zaporijjia, frappant des infrastructures et des bâtiments résidentiels. Le président ukrainien Volodymyr Zelensky a déclaré que l'Ukraine avait réussi pour la première fois à frapper une cible militaire russe avec un missile balistique fabriqué localement. Selon les rapports, ces attaques ont fait plusieurs morts dans le sud-est de l'Ukraine.",
-   "whyItMatters": "L'affirmation de Zelensky marque une étape importante dans le renforcement militaire de l'Ukraine en temps de guerre.",
+  "acb2ce9ad70c": {
+   "title": "Des frappes russes touchent l'Ukraine avant les trêves de Noël prévues",
+   "summary": "Des missiles et des drones russes ont frappé Kyiv et d'autres villes en Ukraine au cours des dernières 24 heures, tuant et blessant des civils. Ces attaques ont eu lieu quelques heures seulement avant l'entrée en vigueur de la première des trois trêves de Noël négociées.",
+   "whyItMatters": "Des experts ont discuté du potentiel de la trêve de Noël à mener à un cessez-le-feu plus long.",
    "location": "Ukraine"
   },
-  "fa88fb26ea00": {
-   "title": "Clint Eastwood décède à l'âge de 96 ans",
-   "summary": "Clint Eastwood, acteur et réalisateur lauréat d'un Oscar, est décédé à l'âge de 96 ans. Un porte-parole de la famille Eastwood a déclaré qu'il était mort paisiblement des causes naturelles mardi dans son ranch de Carmel, en Californie.",
-   "whyItMatters": "Eastwood était une figure monumentale du cinéma, connu pour des rôles tels que Dirty Harry et « l'Homme sans nom » avant de connaître le succès en tant que réalisateur.",
+  "05d3c9af8cb0": {
+   "title": "Les États-Unis et la Chine prolongent la trêve commerciale de six mois",
+   "summary": "Les États-Unis et la Chine ont convenu de prolonger leur trêve commerciale, connue sous le nom d'Accord de Busan, de six mois supplémentaires. Le président américain Donald Trump a annoncé cette prolongation mercredi, déclarant que l'accord maintient les taux tarifaires à un niveau bas et assouplit les restrictions à l'exportation. La prolongation est prévue jusqu'au 10 juillet 2027.",
+   "whyItMatters": "Cette extension évite une nouvelle escalade entre les deux plus grandes économies mondiales.",
+   "location": "Globale"
+  },
+  "3d10d356ba38": {
+   "title": "Le nouveau Premier ministre israélien rencontre Trump en Floride pour discuter de l'Iran et des liens avec les États-Unis",
+   "summary": "Le Premier ministre israélien Gadi Eisenkot s'est entretenu avec le président américain Donald Trump à Mar-a-Lago, en Floride. La réunion a porté sur des sujets tels que la guerre en Iran et l'aide américaine, marquant un changement par rapport à l'approche de son prédécesseur, Benjamin Netanyahu.",
+   "whyItMatters": "La réunion est perçue comme une tentative d'Eisenkot de rétablir les relations d'Israël avec les États-Unis et pourrait influencer la dynamique régionale, y compris l'équilibre que cherche à maintenir l'Inde face à l'Iran.",
    "location": "États-Unis"
   },
-  "6e4371da8f63": {
-   "title": "SpaceX réalise un double rattrapage historique de la fusée Starship",
-   "summary": "SpaceX a récupéré avec succès à la fois le propulseur et l'étage supérieur de sa fusée Starship lors d'un récent vol d'essai. Cet événement a marqué la première fois que les deux étages d'une fusée orbitale ont été récupérés.",
-   "whyItMatters": "Le double capture est considéré comme une étape importante pour la réutilisabilité des fusées.",
-   "location": "Texas"
+  "0aec23f92fcc": {
+   "title": "SpaceX a ralenti le service Starlink en Ukraine en raison d'un usage suspect de drones",
+   "summary": "En octobre, SpaceX a imposé des limites de vitesse à son service d'internet par satellite Starlink en Ukraine. L'entreprise a indiqué que cette mesure était due à des soupçons d'utilisation non autorisée de drones par l'Ukraine. Des responsables ukrainiens ont déclaré que ces restrictions avaient perturbé les opérations militaires contre la Russie.",
+   "whyItMatters": "Les restrictions ont déclenché un différend impliquant le président ukrainien.",
+   "location": "Ukraine"
   },
-  "6d02c3793fae": {
-   "title": "Des manifestations contre les gouvernements ont lieu en Inde, en Israël et au Liban",
-   "summary": "Des manifestations antigouvernementales ont lieu en Inde, en Israël et au Liban. En Israël, des milliers d'Israéliens de droite se sont rassemblés contre le gouvernement du Premier ministre Gadi Eisenkot, les manifestations ciblant parfois la minorité arabe. Le Hezbollah a également intensifié les manifestations antigouvernementales au Liban, bloquant des routes à travers Beyrouth et d'autres régions.",
-   "whyItMatters": null,
-   "location": "Inde, Israël, Liban"
+  "71eb62f96b8d": {
+   "title": "L'ONU approuve Catherine Pollard comme secrétaire générale par intérim",
+   "summary": "Catherine Pollard, une diplomate guyanaise, a prêté serment mercredi en tant que dirigeante intérimaire des Nations unies. L'Assemblée générale a ratifié sa nomination au poste de secrétaire générale du 1er janvier au 28 février. Cette nomination intervient après un blocage parmi les membres de l'ONU concernant un nouveau chef.",
+   "whyItMatters": "L'ONU n'était pas incapable de s'accorder sur un nouveau chef depuis 1961.",
+   "location": "Nations Unies"
   },
-  "3da9b881a130": {
-   "title": "Une frappe de drone en Irak tue plusieurs Iraniens et un Irakien",
-   "summary": "Un raid aérien par drone a eu lieu lundi dans le sud de l'Irak, plus précisément dans la province de Dhi Qar, sur l'autoroute reliant Bassorah et Bagdad. L'attaque a tué au moins trois Iraniens et un militant irakien. L'Iran a accusé les États-Unis d'avoir mené ce raid.",
-   "whyItMatters": "Le Premier ministre irakien a condamné l'attaque comme une violation de la souveraineté, et l'Iran a juré une « vengeance douloureuse » contre ses ennemis.",
-   "location": "Irak"
+  "ae075bca3880": {
+   "title": "Des manifestations à Beyrouth entraînent des incendies criminels et des blocages de routes par des partisans du Hezbollah",
+   "summary": "Des manifestations contre le gouvernement à Beyrouth, impliquant des partisans du groupe Hezbollah soutenu par l'Iran, ont donné lieu à des blocages routiers et à la combustion d'un sapin de Noël. Ces manifestations ont perturbé l'accès à l'aéroport de la ville.",
+   "whyItMatters": "Les manifestations ont lieu alors que le gouvernement libanais cherche à désarmer le groupe militant.",
+   "location": "Liban"
   },
-  "0614b14ab074": {
-   "title": "Le Congrès américain adopte un projet de loi renforçant les contrôles sur l'exportation de puces vers la Chine",
-   "summary": "Les législateurs américains ont adopté à l'unanimité, lundi 21 décembre 2026, une législation visant à renforcer les contrôles à l'exportation sur les puces semi-conductrices essentielles à l'IA. Le projet de loi vise à restreindre l'exportation vers la Chine de puces avancées destinées à l'IA. Le président Trump a indiqué qu'il déciderait s'il signait cette législation bipartisane.",
-   "whyItMatters": "Les nouvelles restrictions risquent de provoquer des mesures de rétorsion de Pékin.",
+  "7bb8cc0039a3": {
+   "title": "Un juge américain suspend l'expulsion de réfugiés somaliens par l'administration Trump",
+   "summary": "Un juge fédéral américain a rendu une ordonnance bloquant temporairement l'administration Trump de déporter plus de 4 400 immigrants somaliens admis en tant que réfugiés. Cette mesure a été prise après que plusieurs organisations de réfugiés ont intenté un procès contre le plan de l'administration. Le juge a rendu l'ordonnance mercredi, alors qu'il examinait un recours juridique.",
+   "whyItMatters": "Cette action intervient au milieu de critiques répétées du président Donald Trump concernant les réfugiés somaliens.",
    "location": "États-Unis"
   },
-  "4766b37abaa2": {
-   "title": "Les États-Unis ordonnent aux réfugiés somaliens de partir avant le 15 février",
-   "summary": "Le département de la Sécurité intérieure des États-Unis a ordonné aux ressortissants somaliens bénéficiant du statut de réfugié de quitter le pays d'ici le 15 février, sous peine d'être déportés. Selon les rapports, plus de 4 000 réfugiés somaliens admis légalement sont soumis à ce délai.",
-   "whyItMatters": "Une nouvelle action en justice a été déposée, contestant l'ordonnance au motif qu'elle est inconstitutionnelle.",
-   "location": "États-Unis"
+  "2102ebb92400": {
+   "title": "Royaume-Uni et États-Unis demandent la libération de Jimmy Lai alors qu'il est hospitalisé",
+   "summary": "Selon des rapports, le magnat des médias de Hong Kong Jimmy Lai, citoyen britannique, a été transporté à l'hôpital alors qu'il purgeait une peine de 20 ans au titre de la loi sur la sécurité nationale imposée par Pékin. Des militants et des responsables politiques ont exhorté le gouvernement britannique à répondre aux inquiétudes concernant son état de santé.",
+   "whyItMatters": "Sa famille a mis en garde contre le déclin de sa santé alors qu'il est emprisonné.",
+   "location": "Hong Kong"
   },
-  "5c1e4f2cbeb8": {
-   "title": "L'administration Trump va vendre le siège de la Croix-Rouge américaine",
-   "summary": "Le président Donald Trump a annoncé que son administration avait accepté de vendre le siège historique de la Croix-Rouge américaine à Washington pour 25 millions de dollars américains. La vente est destinée à la fondation à but non lucratif qu'il a créée pour construire une bibliothèque post-présidentielle. Les dirigeants démocrates du Congrès ont promis de bloquer cet accord.",
-   "whyItMatters": "Les démocrates ont accusé le président Trump de corruption et d'abus de pouvoir présidentiel concernant cet accord.",
-   "location": "États-Unis"
+  "27e93f7e38d3": {
+   "title": "Avion de chasse finlandais abat un objet sans pilote au-dessus de la frontière orientale",
+   "summary": "Un avion de chasse finlandais a abattu un objet volant non piloté au-dessus du centre de la Finlande après qu'il a franchi la frontière orientale avec la Russie. Les autorités ont indiqué que l'objet était probablement un aéronef ou un missile sans pilote, et une enquête a été ouverte sur l'incident.",
+   "whyItMatters": "L'événement est qualifié de phénomène hautement inhabituel en Finlande, qui n'a pas effectué d'interception similaire depuis la guerre de Laponie de 1944-1945.",
+   "location": "Finlande"
   },
-  "a020a998cede": {
-   "title": "Le Sénégal obtient un prêt de 2 milliards de dollars du FMI au milieu d'une crise de la dette",
-   "summary": "Le Sénégal a obtenu un prêt de 2 milliards de dollars du Fonds monétaire international (FMI) dans le cadre d'un programme de sauvetage. Le pays est également en pleine négociation pour obtenir 6,55 milliards de dollars d'allègement de la dette auprès des créanciers afin de combler un déficit de financement de 11,3 milliards de dollars. Le président Bassirou Diomaye Faye s'est félicité de l'approbation du FMI.",
-   "whyItMatters": "Ce prêt vise à aider le Sénégal à faire face à une crise de la dette alimentée par des années d'emprunts non déclarés.",
-   "location": "Sénégal"
+  "4dab65a1b2a5": {
+   "title": "Les inondations liées à El Niño piègent des mineurs et déplacent des milliers de personnes en Amérique du Sud",
+   "summary": "Des pluies torrentielles liées à un El Niño record ont provoqué des inondations mortelles dans toute l'Amérique du Sud. En Bolivie, des crues soudaines ont piégé des mineurs, avec des chiffres variant entre 34 et 36 personnes bloquées. Les inondations ont également entraîné des déplacements au Paraguay et au Pérou.",
+   "whyItMatters": "L'événement est lié à un El Niño exceptionnellement puissant, un phénomène météorologique naturel récurrent qui réchauffe le Pacifique tropical.",
+   "location": "Amérique du Sud"
   }
  }
 }
