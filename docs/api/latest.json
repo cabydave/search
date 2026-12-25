@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T03:20:09Z",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T03:11:14Z",
  "summarizer": "local-llm",
- "overview": "Global events this day feature ongoing military actions in Ukraine, alongside diplomatic developments in trade between the US and China. Other significant stories include political unrest in Beirut, legal challenges regarding refugee deportations in the US, and severe flooding across South America linked to El Niño.",
+ "overview": "Global events today include ongoing geopolitical tensions, with Russian missile and drone attacks hitting Ukraine ahead of a fragile ceasefire, and the US and China extending a trade truce. Other significant developments involve international legal rulings on technology, holiday celebrations amidst regional conflict, and various localized incidents across the globe.",
  "stats": {
   "sources": 25,
-  "articles": 489,
-  "clusters": 321
+  "articles": 451,
+  "clusters": 307
  },
  "languages": [
   "ar",
@@ -42,96 +42,153 @@
  ],
  "events": [
   {
-   "id": "acb2ce9ad70c",
+   "id": "2ce1868735c4",
    "rank": 1,
-   "score": 11.814,
-   "category": "konflikt",
-   "title": "Russian strikes hit Ukraine before scheduled Christmas truces",
-   "summary": "Russian missiles and drones struck Kyiv and other cities in Ukraine over the past 24 hours, killing and injuring civilians. These attacks occurred just hours before the first of three negotiated Christmas truces was set to take effect.",
-   "whyItMatters": "Experts have discussed the potential for the Christmas truce to lead to a longer ceasefire.",
-   "location": "Ukraine",
-   "sourceCount": 16,
+   "score": 8.224,
+   "category": "veda",
+   "title": "Astronaut Conduct Christmas Eve Spacewalk to Repair ISS Cooling Pump",
+   "summary": "Canadian astronaut Joshua Kutryk and NASA's Anil Menon began a spacewalk outside the International Space Station on Thursday. The mission involved replacing a failed external cooling pump, with a follow-up spacewalk scheduled for Saturday. The spacewalk was the first of several planned for the ISS.",
+   "whyItMatters": "The pump is part of a cooling system that helps keep the ISS from overheating.",
+   "location": null,
+   "sourceCount": 6,
    "regions": [
     "europe",
-    "americas",
     "asia",
-    "mideast"
+    "mideast",
+    "americas"
    ],
-   "firstSeen": "2026-12-23T09:22:55Z",
-   "lastSeen": "2026-12-24T01:38:07Z",
+   "firstSeen": "2026-12-24T15:29:38Z",
+   "lastSeen": "2026-12-25T01:08:31Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "France 24",
-     "title": "Russia strikes Ukraine ahead of truce",
-     "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
-     "publishedAt": "2026-12-23T09:22:55Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-     "publishedAt": "2026-12-23T09:39:50Z"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-     "publishedAt": "2026-12-23T13:17:00Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/russian-drones-missiles-hit-ukraine-hours-before-holiday-ceasefire/",
-     "publishedAt": "2026-12-23T15:32:21Z"
+     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+     "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+     "publishedAt": "2026-12-24T15:29:38Z"
     },
     {
      "source": "South China Morning Post",
-     "title": "Russian barrage kills at least 20 in Ukraine before Christmas ceasefire",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
-     "publishedAt": "2026-12-23T16:34:26Z"
+     "title": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+     "publishedAt": "2026-12-24T16:40:33Z"
     },
     {
-     "source": "The Guardian",
-     "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-     "publishedAt": "2026-12-23T17:21:09Z"
+     "source": "Al Jazeera",
+     "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+     "publishedAt": "2026-12-24T18:51:14Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+     "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+     "publishedAt": "2026-12-24T19:00:00Z"
     },
     {
      "source": "BBC News",
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-23T18:43:15Z"
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-24T20:54:43Z"
     },
+    {
+     "source": "The Straits Times",
+     "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
+     "url": "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+     "publishedAt": "2026-12-24T15:54:10Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+     "url": "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+     "publishedAt": "2026-12-25T01:08:31Z"
+    }
+   ]
+  },
+  {
+   "id": "57111d6af27e",
+   "rank": 2,
+   "score": 7.789,
+   "category": "konflikt",
+   "title": "Russian Attacks on Ukraine Occur Ahead of Christmas Ceasefire",
+   "summary": "Russian missile and drone attacks hit Kyiv and other cities in Ukraine, resulting in at least a dozen to 20 people killed. A fragile 48-hour ceasefire between Russia and Ukraine has begun, though both sides have accused the other of violations.",
+   "whyItMatters": null,
+   "location": "Ukraine",
+   "sourceCount": 11,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-23T21:48:49Z",
+   "lastSeen": "2026-12-25T02:59:32Z",
+   "aiSummary": true,
+   "articles": [
     {
      "source": "The New York Times",
      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
      "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-     "publishedAt": "2026-12-23T18:59:06Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-     "publishedAt": "2026-12-23T20:42:49Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-     "publishedAt": "2026-12-23T20:45:07Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "publishedAt": "2026-12-23T23:23:27Z"
+     "publishedAt": "2026-12-24T08:58:13Z"
     },
     {
      "source": "France 24",
-     "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-     "publishedAt": "2026-12-23T23:38:15Z"
+     "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+     "publishedAt": "2026-12-24T11:03:44Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+     "publishedAt": "2026-12-24T14:06:53Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+     "url": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
+     "publishedAt": "2026-12-24T15:00:00Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+     "publishedAt": "2026-12-24T15:27:23Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "publishedAt": "2026-12-24T15:54:34Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+     "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+     "publishedAt": "2026-12-24T17:15:11Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+     "publishedAt": "2026-12-24T18:10:23Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+     "publishedAt": "2026-12-24T19:54:09Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+     "publishedAt": "2026-12-24T21:52:08Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+     "publishedAt": "2026-12-25T02:59:32Z"
     },
     {
      "source": "The Straits Times",
@@ -140,28 +197,34 @@
      "publishedAt": "2026-12-23T21:48:49Z"
     },
     {
-     "source": "RFI",
-     "title": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
-     "url": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire",
-     "publishedAt": "2026-12-23T15:55:53Z"
+     "source": "The Straits Times",
+     "title": "Christmas truce takes effect in war-weary Ukraine a day after air strikes kill at least 20 people",
+     "url": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine",
+     "publishedAt": "2026-12-24T08:44:09Z"
     },
     {
-     "source": "The Hindu",
-     "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
-     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-     "publishedAt": "2026-12-23T16:27:06Z"
+     "source": "NPR",
+     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+     "publishedAt": "2026-12-24T11:30:18Z"
     },
     {
-     "source": "Euronews",
-     "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-     "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
-     "publishedAt": "2026-12-23T22:23:27Z"
+     "source": "NPR",
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "publishedAt": "2026-12-24T14:40:34Z"
     },
     {
-     "source": "Africanews",
-     "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-     "url": "http://www.africanews.com/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack/",
-     "publishedAt": "2026-12-23T22:23:35Z"
+     "source": "The Straits Times",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "publishedAt": "2026-12-24T17:36:41Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
+     "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
+     "publishedAt": "2026-12-23T22:56:00Z"
     },
     {
      "source": "CBS News",
@@ -177,61 +240,175 @@
     },
     {
      "source": "The Hindu",
-     "title": "Ukraine truce starts after day of massive Russian attacks",
-     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-     "publishedAt": "2026-12-24T01:38:07Z"
+     "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+     "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+     "publishedAt": "2026-12-24T11:31:31Z"
     }
    ]
   },
   {
-   "id": "05d3c9af8cb0",
-   "rank": 2,
-   "score": 9.057,
-   "category": "ekonomika",
-   "title": "US and China Extend Trade Truce for Six Months",
-   "summary": "The United States and China have agreed to extend their trade truce, known as the Busan Agreement, for another six months. US President Donald Trump announced the extension on Wednesday, stating the agreement keeps tariff rates low and eases export restrictions. The extension is set to last until July 10, 2027.",
-   "whyItMatters": "The extension averts a fresh escalation between the world's two largest economies.",
-   "location": "Global",
+   "id": "a9cb2ba94ae8",
+   "rank": 3,
+   "score": 7.627,
+   "category": "konflikt",
+   "title": "Suicide Bomber Kills at Least 27 at Funeral in Northwest Pakistan",
+   "summary": "A suicide bomber detonated an explosive vest among mourners at a funeral in the village of Qambar Khel, Khyber Pakhtunkhwa province, on Thursday. The attack killed at least 27 people and wounded about 20 others. There was no immediate claim of responsibility for the attack.",
+   "whyItMatters": "The attack occurred as Pakistani authorities face a surge in militant violence, and security forces in the border province are battling intensifying militancy.",
+   "location": "Pakistan",
    "sourceCount": 9,
    "regions": [
     "asia",
     "europe",
-    "mideast",
     "americas"
    ],
-   "firstSeen": "2026-12-23T21:47:01Z",
-   "lastSeen": "2026-12-24T01:39:37Z",
+   "firstSeen": "2026-12-24T09:50:30Z",
+   "lastSeen": "2026-12-25T01:50:17Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "South China Morning Post",
-     "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
-     "publishedAt": "2026-12-23T21:47:01Z"
+     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "publishedAt": "2026-12-24T09:50:30Z"
     },
+    {
+     "source": "France 24",
+     "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+     "publishedAt": "2026-12-24T10:07:41Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-24T15:31:12Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+     "publishedAt": "2026-12-24T17:44:40Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "publishedAt": "2026-12-24T11:13:06Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+     "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+     "publishedAt": "2026-12-24T12:52:49Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "publishedAt": "2026-12-24T14:02:08Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan",
+     "url": "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+     "publishedAt": "2026-12-24T14:34:20Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Suicide bombing kills 27 in Pakistan’s Khyber Pakhtunkhwa",
+     "url": "https://timesofindia.indiatimes.com/world/pakistan/suicide-bombing-kills-27-in-pakistans-khyber-pakhtunkhwa/articleshow/137030728.cms",
+     "publishedAt": "2026-12-25T01:50:17Z"
+    }
+   ]
+  },
+  {
+   "id": "7ee024a406af",
+   "rank": 4,
+   "score": 6.524,
+   "category": "politika",
+   "title": "Ousted Bangladeshi PM Sheikh Hasina Plans Return to Bangladesh on Saturday",
+   "summary": "Fugitive former Prime Minister Sheikh Hasina plans to return to Bangladesh on Saturday, according to her political aide. She is reportedly ending her exile in India after more than two years. Hasina faces a death sentence in her home country for crimes against humanity.",
+   "whyItMatters": "Her planned return has heightened political tensions in Bangladesh.",
+   "location": "Bangladesh",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-24T02:00:38Z",
+   "lastSeen": "2026-12-25T01:56:59Z",
+   "aiSummary": true,
+   "articles": [
     {
      "source": "The Guardian",
-     "title": "US and China agree to extend trade truce for another six months",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-     "publishedAt": "2026-12-23T22:48:12Z"
+     "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+     "publishedAt": "2026-12-24T02:00:38Z"
     },
     {
-     "source": "Al Jazeera",
-     "title": "US and China extend trade truce by 6 months, Trump administration says",
-     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-     "publishedAt": "2026-12-24T00:30:20Z"
+     "source": "France 24",
+     "title": "Bangladesh: Hasina plans return despite death sentence",
+     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+     "publishedAt": "2026-12-24T11:37:09Z"
     },
+    {
+     "source": "BBC News",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-24T12:46:02Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+     "publishedAt": "2026-12-24T13:11:49Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
+     "publishedAt": "2026-12-24T09:52:17Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+     "publishedAt": "2026-12-24T09:54:09Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Bangladesh readies for showdown amid buzz of Sheikh Hasina’s return",
+     "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-readies-for-showdown-amid-buzz-of-sheikh-hasinas-return/articleshow/137030788.cms",
+     "publishedAt": "2026-12-25T01:56:59Z"
+    }
+   ]
+  },
+  {
+   "id": "a53392f81590",
+   "rank": 5,
+   "score": 6.507,
+   "category": "ekonomika",
+   "title": "US and China Extend Trade Truce for Six Months Until July 2027",
+   "summary": "The United States and China have agreed to extend their trade truce by six months. The agreement keeps tariff rates low and eases export restrictions, such as those on China's rare earth elements.",
+   "whyItMatters": "The extension offers temporary stability to global markets despite ongoing tensions, including proposed US chip restrictions.",
+   "location": "Global",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "asia",
+    "americas",
+    "africa"
+   ],
+   "firstSeen": "2026-12-23T22:00:00Z",
+   "lastSeen": "2026-12-24T15:55:42Z",
+   "aiSummary": true,
+   "articles": [
     {
      "source": "BBC News",
      "title": "US and China agree to extend trade truce by six months",
      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-24T00:39:29Z"
-    },
-    {
-     "source": "France 24",
-     "title": "US and China extend trade truce by six months, freezing tariffs until July",
-     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-     "publishedAt": "2026-12-24T00:54:09Z"
+     "publishedAt": "2026-12-24T14:25:11Z"
     },
     {
      "source": "The Straits Times",
@@ -240,16 +417,34 @@
      "publishedAt": "2026-12-23T22:00:00Z"
     },
     {
-     "source": "The Japan Times",
-     "title": "U.S. and China agree to extend trade truce by another six months",
-     "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-     "publishedAt": "2026-12-24T01:31:00Z"
+     "source": "NPR",
+     "title": "U.S. and China agree to extend their trade truce for 6 months",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "publishedAt": "2026-12-24T06:33:05Z"
     },
     {
      "source": "The Hindu",
      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
      "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
      "publishedAt": "2026-12-24T01:39:37Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S., China agree to extend their trade truce for 6 months until July",
+     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+     "publishedAt": "2026-12-24T06:06:52Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+     "publishedAt": "2026-12-24T14:39:24Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "China and US agree to extend trade truce by six months",
+     "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+     "publishedAt": "2026-12-24T15:55:42Z"
     },
     {
      "source": "CNBC",
@@ -260,564 +455,226 @@
    ]
   },
   {
-   "id": "3d10d356ba38",
-   "rank": 3,
-   "score": 8.745,
-   "category": "politika",
-   "title": "New Israeli PM Meets Trump in Florida to Discuss Iran and US Ties",
-   "summary": "Israeli Prime Minister Gadi Eisenkot met with U.S. President Donald Trump at Mar-a-Lago in Florida. The meeting addressed topics including the war in Iran and US aid, marking a shift from the approach of his predecessor, Benjamin Netanyahu.",
-   "whyItMatters": "The meeting is viewed as an attempt by Eisenkot to reset Israel's relationship with the U.S. and could affect regional dynamics, including India's balancing act regarding Iran.",
-   "location": "United States",
-   "sourceCount": 14,
-   "regions": [
-    "americas",
-    "europe",
-    "asia"
-   ],
-   "firstSeen": "2026-12-22T22:17:03Z",
-   "lastSeen": "2026-12-24T02:24:32Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-22T22:17:03Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
-     "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-     "publishedAt": "2026-12-23T00:45:53Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-     "publishedAt": "2026-12-23T00:57:38Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Trump and Eisenkot meet at Mar-a-Lago",
-     "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
-     "publishedAt": "2026-12-23T09:42:02Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Why India’s balancing act on Iran just got easier with Netanyahu out",
-     "url": "https://www.scmp.com/week-asia/politics/article/3379120/why-indias-balancing-act-iran-just-got-easier-netanyahu-out",
-     "publishedAt": "2026-12-23T11:00:06Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-     "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-     "publishedAt": "2026-12-23T11:55:29Z"
-    },
-    {
-     "source": "France 24",
-     "title": "US President: \"No immediate plan\" for more stikres on Iran",
-     "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
-     "publishedAt": "2026-12-23T12:11:20Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-     "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-     "publishedAt": "2026-12-23T14:22:17Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-23T15:26:37Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-     "publishedAt": "2026-12-24T02:24:32Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-     "publishedAt": "2026-12-23T06:11:14Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-     "publishedAt": "2026-12-23T09:41:29Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Eisenkot holds first face-to-face meeting with Trump",
-     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-     "publishedAt": "2026-12-23T01:14:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-     "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
-     "publishedAt": "2026-12-23T01:29:49Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
-     "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
-     "publishedAt": "2026-12-23T02:19:00Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
-     "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-     "publishedAt": "2026-12-23T04:27:00Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Eisenkot warns Iran as Trump plays down prospect of renewed conflict",
-     "url": "https://www.rfi.fr/en/international/20261223-eisenkot-warns-iran-as-trump-plays-down-prospect-of-renewed-conflict",
-     "publishedAt": "2026-12-23T09:36:44Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
-     "publishedAt": "2026-12-24T01:15:00Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-     "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
-     "publishedAt": "2026-12-22T22:33:21Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Trump says 'no immediate plan' for new military action against Iran",
-     "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-     "publishedAt": "2026-12-23T03:11:07Z"
-    }
-   ]
-  },
-  {
-   "id": "0aec23f92fcc",
-   "rank": 4,
-   "score": 8.499,
-   "category": "konflikt",
-   "title": "SpaceX Slowed Starlink Service in Ukraine Over Suspected Drone Use",
-   "summary": "SpaceX imposed speed limits on its Starlink satellite internet service in Ukraine in October. The company stated the action was due to suspected unauthorized drone use by Ukraine. Ukrainian officials have stated that these restrictions disrupted military operations against Russia.",
-   "whyItMatters": "The restrictions sparked a dispute involving the Ukrainian president.",
-   "location": "Ukraine",
-   "sourceCount": 8,
-   "regions": [
-    "europe",
-    "americas",
-    "mideast",
-    "asia"
-   ],
-   "firstSeen": "2026-12-23T18:32:43Z",
-   "lastSeen": "2026-12-24T02:10:17Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Guardian",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-     "publishedAt": "2026-12-23T19:28:27Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
-     "publishedAt": "2026-12-23T19:51:02Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-     "publishedAt": "2026-12-23T23:35:30Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-23T23:54:02Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "publishedAt": "2026-12-24T02:10:17Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
-     "publishedAt": "2026-12-23T20:17:46Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-     "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
-     "publishedAt": "2026-12-24T00:57:00Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-     "publishedAt": "2026-12-24T01:50:06Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "publishedAt": "2026-12-23T21:55:01Z"
-    },
-    {
-     "source": "Kyiv Independent",
-     "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-     "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-     "publishedAt": "2026-12-23T18:32:43Z"
-    }
-   ]
-  },
-  {
-   "id": "71eb62f96b8d",
-   "rank": 5,
-   "score": 7.456,
-   "category": "politika",
-   "title": "UN Approves Catherine Pollard as Caretaker Secretary-General",
-   "summary": "Catherine Pollard, a Guyanese diplomat, was sworn in as the United Nations' interim leader on Wednesday. The General Assembly ratified her appointment to serve as secretary-general from January 1 to February 28. This appointment follows a deadlock among UN members regarding a new chief.",
-   "whyItMatters": "The UN had not been unable to agree on a new chief since 1961.",
-   "location": "United Nations",
-   "sourceCount": 6,
-   "regions": [
-    "europe",
-    "asia",
-    "mideast",
-    "americas"
-   ],
-   "firstSeen": "2026-12-23T21:05:23Z",
-   "lastSeen": "2026-12-24T02:14:36Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-     "publishedAt": "2026-12-23T21:05:23Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-     "publishedAt": "2026-12-23T23:36:16Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-     "publishedAt": "2026-12-24T00:40:39Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-     "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-     "publishedAt": "2026-12-24T02:14:36Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "UN appoints Catherine Pollard as interim secretary-general",
-     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-     "publishedAt": "2026-12-23T21:43:40Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Catherine Pollard sworn in as UN interim chief",
-     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
-     "publishedAt": "2026-12-23T23:49:02Z"
-    },
-    {
-     "source": "Fox News",
-     "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
-     "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
-     "publishedAt": "2026-12-24T00:16:57Z"
-    }
-   ]
-  },
-  {
-   "id": "ae075bca3880",
+   "id": "e6c26763afd5",
    "rank": 6,
-   "score": 6.158,
-   "category": "politika",
-   "title": "Protests in Beirut Lead to Arson and Road Blockades by Hezbollah Supporters",
-   "summary": "Protests against the government in Beirut, involving supporters of the Iran-backed group Hezbollah, have seen road blockades and the burning of a Christmas tree. These demonstrations have disrupted access to the city's airport.",
-   "whyItMatters": "The protests are occurring as the Lebanese government seeks to disarm the militant group.",
-   "location": "Lebanon",
-   "sourceCount": 7,
-   "regions": [
-    "americas",
-    "europe",
-    "asia"
-   ],
-   "firstSeen": "2026-12-23T10:48:33Z",
-   "lastSeen": "2026-12-23T20:25:24Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Washington Post",
-     "title": "Beirut’s Christmas tree goes up in flames during protests",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
-     "publishedAt": "2026-12-23T16:45:00Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-23T16:56:28Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-     "publishedAt": "2026-12-23T20:25:24Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Christmas tree in Beirut square torched as Hezbollah supporters block roads",
-     "url": "https://www.straitstimes.com/world/middle-east/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
-     "publishedAt": "2026-12-23T11:51:58Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-     "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
-     "publishedAt": "2026-12-23T10:48:33Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-     "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
-     "publishedAt": "2026-12-23T13:38:24Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Crowds block Beirut roads as Hezbollah ramps up protests against government",
-     "url": "https://www.rfi.fr/en/international/20261223-crowds-block-beirut-roads-as-hezbollah-ramps-up-protests-against-government",
-     "publishedAt": "2026-12-23T19:03:50Z"
-    }
-   ]
-  },
-  {
-   "id": "7bb8cc0039a3",
-   "rank": 7,
-   "score": 5.92,
+   "score": 4.637,
    "category": "pravo",
-   "title": "US Judge Halts Trump Administration's Deportation of Somali Refugees",
-   "summary": "A US federal judge issued an order temporarily blocking the Trump administration from deporting more than 4,400 Somali immigrants admitted as refugees. The move was made after several refugee organizations filed a lawsuit against the administration's plan. The judge issued the order on Wednesday while considering a legal challenge.",
-   "whyItMatters": "The action comes amid repeated criticism from President Donald Trump regarding Somali refugees.",
-   "location": "United States",
-   "sourceCount": 4,
-   "regions": [
-    "europe",
-    "mideast",
-    "asia",
-    "africa"
-   ],
-   "firstSeen": "2026-12-23T13:20:18Z",
-   "lastSeen": "2026-12-24T01:12:41Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Guardian",
-     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-     "publishedAt": "2026-12-23T20:55:41Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-     "publishedAt": "2026-12-24T01:12:41Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "url": "https://www.straitstimes.com/world/united-states/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
-     "publishedAt": "2026-12-23T18:11:11Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Advocates file lawsuit against Trump plan to deport Somali refugees from US",
-     "url": "http://www.africanews.com/2026/12/23/advocates-file-lawsuit-against-trump-plan-to-deport-somali-refugees-from-us/",
-     "publishedAt": "2026-12-23T13:20:18Z"
-    }
-   ]
-  },
-  {
-   "id": "2102ebb92400",
-   "rank": 8,
-   "score": 5.52,
-   "category": "pravo",
-   "title": "UK and US Call for Release of Jimmy Lai Amid Hospitalization",
-   "summary": "Reports indicate that Hong Kong media tycoon Jimmy Lai, a UK citizen, has been taken to the hospital while serving a 20-year sentence under Beijing-imposed national security law. Campaigners and politicians have urged the UK government to respond to concerns over his health.",
-   "whyItMatters": "His family has warned about his deteriorating health while imprisoned.",
-   "location": "Hong Kong",
-   "sourceCount": 7,
-   "regions": [
-    "europe",
-    "americas",
-    "asia"
-   ],
-   "firstSeen": "2026-12-23T07:07:00Z",
-   "lastSeen": "2026-12-23T16:24:08Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-23T08:04:26Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-     "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-     "publishedAt": "2026-12-23T10:30:22Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-     "publishedAt": "2026-12-23T14:35:45Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "U.S., Britain call for Jimmy Lai’s release amid his hospitalization",
-     "url": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/",
-     "publishedAt": "2026-12-23T16:00:22Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
-     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
-     "publishedAt": "2026-12-23T07:07:00Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
-     "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
-     "publishedAt": "2026-12-23T11:25:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
-     "url": "https://www.thehindu.com/news/international/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai/article71850085.ece",
-     "publishedAt": "2026-12-23T16:24:08Z"
-    }
-   ]
-  },
-  {
-   "id": "27e93f7e38d3",
-   "rank": 9,
-   "score": 5.499,
-   "category": "konflikt",
-   "title": "Finnish Fighter Jet Shoots Down Unmanned Object Over Eastern Border",
-   "summary": "A Finnish fighter jet shot down an unmanned flying object over central Finland after it crossed the eastern border with Russia. Officials stated the object was likely an unmanned aircraft or missile, and an investigation has been launched into the incident.",
-   "whyItMatters": "The event is noted as a highly unusual occurrence in Finland, which has not conducted a similar interception since the Lapland War of 1944-1945.",
-   "location": "Finland",
-   "sourceCount": 6,
+   "title": "Dutch Court Bans Sale of Meta Smart Glasses Over Privacy Concerns",
+   "summary": "A Dutch court ordered Meta Platforms to immediately halt the sale of its smart glasses in the Netherlands. The ruling stated that the devices posed an unacceptable threat to privacy, citing the potential for widespread covert filming due to the glasses' discreet design.",
+   "whyItMatters": "The interim ruling is noted as one of the world's most far-reaching regarding this issue.",
+   "location": "Netherlands",
+   "sourceCount": 5,
    "regions": [
     "asia",
     "europe",
     "americas"
    ],
-   "firstSeen": "2026-12-23T13:54:54Z",
-   "lastSeen": "2026-12-24T01:02:00Z",
+   "firstSeen": "2026-12-24T12:49:18Z",
+   "lastSeen": "2026-12-24T16:40:54Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "South China Morning Post",
-     "title": "Finnish fighter jet shoots down unmanned object that crossed border",
-     "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
-     "publishedAt": "2026-12-23T14:47:34Z"
+     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+     "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+     "publishedAt": "2026-12-24T12:49:18Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+     "publishedAt": "2026-12-24T14:01:14Z"
     },
     {
      "source": "BBC News",
-     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-23T16:54:36Z"
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-24T16:40:54Z"
     },
     {
      "source": "The Straits Times",
-     "title": "Finland fighter jet shoots down drone in latest security scare",
-     "url": "https://www.straitstimes.com/world/europe/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
-     "publishedAt": "2026-12-23T14:22:36Z"
+     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+     "url": "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+     "publishedAt": "2026-12-24T13:12:00Z"
     },
     {
      "source": "ABC News",
-     "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
-     "url": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
-     "publishedAt": "2026-12-23T13:54:54Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Finland shoots down suspect drone or missile in its airspace",
-     "url": "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
-     "publishedAt": "2026-12-24T01:02:00Z"
-    },
-    {
-     "source": "Kyiv Independent",
-     "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
-     "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
-     "publishedAt": "2026-12-23T20:48:48Z"
+     "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+     "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+     "publishedAt": "2026-12-24T14:34:39Z"
     }
    ]
   },
   {
-   "id": "4dab65a1b2a5",
-   "rank": 10,
-   "score": 5.28,
-   "category": "katastrofa",
-   "title": "El Niño-Related Floods Trap Miners and Displace Thousands in South America",
-   "summary": "Torrential rain linked to a record El Niño has caused deadly flooding across South America. In Bolivia, flash floods have trapped miners, with reports varying between 34 and 36 trapped. The floods have also led to displacement in Paraguay and Peru.",
-   "whyItMatters": "The event is linked to an unusually powerful El Niño, a naturally recurring weather pattern warming the tropical Pacific.",
-   "location": "South America",
-   "sourceCount": 4,
+   "id": "1c96f9fcb34b",
+   "rank": 7,
+   "score": 3.92,
+   "category": "konflikt",
+   "title": "Bethlehem Celebrates Christmas Amid West Bank Tensions and Violence",
+   "summary": "Bethlehem, in the Israeli-occupied West Bank, held Christmas celebrations involving Palestinian Christian scouts. The city's holiday atmosphere comes after a year marked by violence in the West Bank, ongoing Israeli strikes on Gaza, and the US-Israeli war against Iran. A photojournalist documenting West Bank violence was reportedly attacked while on assignment.",
+   "whyItMatters": null,
+   "location": "West Bank",
+   "sourceCount": 3,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-24T10:00:00Z",
+   "lastSeen": "2026-12-24T22:54:21Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Documenting West Bank violence, a Post photojournalist became a target",
+     "url": "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
+     "publishedAt": "2026-12-24T10:00:00Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+     "publishedAt": "2026-12-24T13:07:40Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+     "publishedAt": "2026-12-24T13:18:35Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.K., Israel committed to 'more constructive' relations",
+     "url": "https://www.thehindu.com/news/international/uk-israel-committed-to-more-constructive-relations/article71850519.ece",
+     "publishedAt": "2026-12-24T22:54:21Z"
+    }
+   ]
+  },
+  {
+   "id": "72e8cd6e31b3",
+   "rank": 8,
+   "score": 3.64,
+   "category": "politika",
+   "title": "Hezbollah Pauses Protests for Christmas Amid Government Condemnation",
+   "summary": "The Lebanese armed group Hezbollah announced it would suspend its anti-government protests on December 24 and 25. This pause occurred after the Prime Minister condemned rioters following the torchings of a Christmas tree in Beirut's Martyrs' Square.",
+   "whyItMatters": null,
+   "location": "Lebanon",
+   "sourceCount": 3,
    "regions": [
     "mideast",
-    "europe",
     "asia",
     "americas"
    ],
-   "firstSeen": "2026-12-22T23:35:45Z",
-   "lastSeen": "2026-12-24T02:57:00Z",
+   "firstSeen": "2026-12-24T08:44:15Z",
+   "lastSeen": "2026-12-24T22:04:48Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "Al Jazeera",
-     "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-     "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-     "publishedAt": "2026-12-23T21:32:01Z"
+     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+     "publishedAt": "2026-12-24T18:38:02Z"
     },
     {
-     "source": "The Guardian",
-     "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-     "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-     "publishedAt": "2026-12-23T22:46:32Z"
+     "source": "The Straits Times",
+     "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
+     "publishedAt": "2026-12-24T08:44:15Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+     "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+     "publishedAt": "2026-12-24T22:04:48Z"
+    }
+   ]
+  },
+  {
+   "id": "12dcf798bb91",
+   "rank": 9,
+   "score": 3.64,
+   "category": "konflikt",
+   "title": "Three Killed, Seven Injured in Damascus Taxi Explosion",
+   "summary": "A taxi exploded near a security checkpoint in the Mazzeh district of Damascus, resulting in at least three deaths and seven injuries. The incident occurred on Christmas Eve, and no group has claimed responsibility for the explosion.",
+   "whyItMatters": null,
+   "location": "Syria",
+   "sourceCount": 3,
+   "regions": [
+    "mideast",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-24T16:29:22Z",
+   "lastSeen": "2026-12-25T02:05:53Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Three killed, several injured in Damascus taxi explosion",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+     "publishedAt": "2026-12-24T19:28:18Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Three dead, seven injured in Damascus taxi explosion",
+     "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+     "publishedAt": "2026-12-24T16:29:22Z"
     },
     {
      "source": "The Hindu",
-     "title": "Bolivia says 35 miners trapped after deadly El Nino floods",
-     "url": "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece",
-     "publishedAt": "2026-12-22T23:35:45Z"
+     "title": "Three dead as Syria security source reports Damascus car bomb",
+     "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
+     "publishedAt": "2026-12-25T02:05:53Z"
+    }
+   ]
+  },
+  {
+   "id": "d02e693e239d",
+   "rank": 10,
+   "score": 3.552,
+   "category": "klima",
+   "title": "US Holiday Travel Disrupted by Christmas Storm Causing Flight Delays",
+   "summary": "A major winter storm brought heavy rain and wind to the United States during the holiday travel period, causing flight disruptions on Christmas Eve in New York and other locations. Some airports in the US Midwest experienced delays, and flood warnings were issued for coastal areas of the US and Canada.",
+   "whyItMatters": "The storm disrupted travel during a busy time of year.",
+   "location": "United States",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-24T19:31:13Z",
+   "lastSeen": "2026-12-25T01:21:15Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+     "publishedAt": "2026-12-24T19:33:27Z"
     },
     {
-     "source": "MercoPress",
-     "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
-     "url": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "publishedAt": "2026-12-24T02:57:00Z"
+     "source": "Deutsche Welle",
+     "title": "Storms spark US holiday travel chaos",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-24T21:31:00Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+     "publishedAt": "2026-12-24T22:30:27Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-25T01:21:15Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "url": "https://www.straitstimes.com/world/united-states/wretched-weather-in-us-prompts-holiday-travel-chaos",
+     "publishedAt": "2026-12-24T19:31:13Z"
     }
    ]
   }

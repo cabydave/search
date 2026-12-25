@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "da",
- "date": "2026-12-24",
- "overview": "Dagens globale begivenheder omfatter fortsatte militære handlinger i Ukraine sammen med diplomatiske udviklinger i handelen mellem USA og Kina. Andre væsentlige historier omfatter politisk uro i Beirut, retslige udfordringer vedrørende deportationer af flygtninge i USA samt alvorlige oversvømmelser på tværs af Sydamerika forbundet med El Niño.",
+ "date": "2026-12-25",
+ "overview": "Verdensbegivenheder i dag omfatter vedvarende geopolitiske spændinger, hvor russiske missil- og droneangreb rammer Ukraine på baggrund af en sårbar våbenhvile, samt at USA og Kina forlænger en handelsfred. Andre betydningsfulde udviklinger omfatter internationale retlige afgørelser om teknologi, festligheder i forbindelse med helligdage midt i regional konflikt og forskellige lokaliserede hændelser over hele verden.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Russiske angreb rammer Ukraine før de planlagte julevåbenhvileaftaler",
-   "summary": "Russiske missiler og droner har ramt Kyiv og andre byer i Ukraine i løbet af de seneste 24 timer og dræbt samt såret civile. Disse angreb fandt sted blot få timer, før den første af tre forhandlede julevåbenhvile skulle træde i kraft.",
-   "whyItMatters": "Eksperter har drøftet potentialet for, at julefreden kan føre til en længere våbenhvile.",
-   "location": "Ukraina"
+  "2ce1868735c4": {
+   "title": "Astronaut udfører rumvandring på juleaften for at reparere ISS' kølepumpe",
+   "summary": "Den canadiske astronaut Joshua Kutryk og NASAs Anil Menon påbegyndte torsdag en rumvandring uden for Den Internationale Rumstation. Missionen omfattede udskiftning af en fejlfunktionerende ekstern kølepumpe, med en efterfølgende rumvandring planlagt til lørdag. Rumvandringen var den første af flere, der var planlagt til ISS.",
+   "whyItMatters": "Pumpen er en del af et kølesystem, som hjælper med at forhindre, at ISS overophedes.",
+   "location": null
   },
-  "05d3c9af8cb0": {
-   "title": "USA og Kina forlænger handelsfreden med seks måneder",
-   "summary": "USA og Kina har aftalt at forlænge deres handelsvådepause, kendt som Busan-aftalen, med yderligere seks måneder. USA's præsident Donald Trump meddelte forlængelsen onsdag og udtalte, at aftalen holder toldsatserne lave og lemper eksportbegrænsninger. Forlængelsen forventes at vare indtil den 10. juli 2027.",
-   "whyItMatters": "Udvidelsen afværger en ny eskalation mellem verdens to største økonomier.",
-   "location": "Global"
-  },
-  "3d10d356ba38": {
-   "title": "Ny israelsk statsminister møder Trump i Florida for at drøfte Iran og forbindelserne til USA",
-   "summary": "Den israelske premierminister Gadi Eisenkot mødtes med USA's præsident Donald Trump i Mar-a-Lago i Florida. Mødet behandlede emner som krigen i Iran og amerikansk bistand, hvilket markerede en ændring fra tilgangen hos hans forgænger, Benjamin Netanyahu.",
-   "whyItMatters": "Mødet betragtes som et forsøg fra Eisenkot på at genoprette Israels forhold til USA og kan påvirke den regionale dynamik, herunder Indiens afvejningsspil med hensyn til Iran.",
-   "location": "Forenede Stater"
-  },
-  "0aec23f92fcc": {
-   "title": "SpaceX nedbremsede Starlink-tjenesten i Ukraine på grund af mistænkt brug af droner",
-   "summary": "SpaceX indførte hastighedsbegrænsninger for sin Starlink-satellitinternettjeneste i Ukraine i oktober. Virksomheden oplyste, at tiltaget skyldtes mistanke om ulovlig brug af droner fra Ukraine. Ukrainske myndigheder har oplyst, at disse restriktioner forstyrrede militære operationer mod Rusland.",
-   "whyItMatters": "Begrænsningerne udløste en tvist, der involverede den ukrainske præsident.",
+  "57111d6af27e": {
+   "title": "Russiske angreb på Ukraine finder sted før julevåbenhvilen",
+   "summary": "Russiske missil- og dronangreb har ramt Kyiv og andre byer i Ukraine, hvilket har ført til at mindst et dusin til 20 personer er blevet dræbt. Et skrøbeligt 48-timers våbenhvile mellem Rusland og Ukraine er begyndt, selvom begge parter har beskyldt den anden for overtrædelser.",
+   "whyItMatters": null,
    "location": "Ukraine"
   },
-  "71eb62f96b8d": {
-   "title": "FN godkender Catherine Pollard som midlertidig generalsekretær",
-   "summary": "Catherine Pollard, en guyansk diplomat, blev indviet som FN's midlertidige leder onsdag. Generalforsamlingen ratificerede hendes udpegning til at fungere som generalsekretær fra den 1. januar til den 28. februar. Denne udpegning følger efter en dødsspiral blandt FN-medlemmerne om en ny chef.",
-   "whyItMatters": "FN havde ikke været ude af stand til at blive enige om en ny chef siden 1961.",
-   "location": "Førende Nationer"
+  "a9cb2ba94ae8": {
+   "title": "Selvmordsbomber dræber mindst 27 ved begravelse i nordvestligt Pakistan",
+   "summary": "En selvmordsbombardør sprængte en eksplosiv vest blandt sørgerende ved en begravelse i landsbyen Qambar Khel i provinsen Khyber Pakhtunkhwa onsdag. Angrebet kostede mindst 27 mennesker livet og sårede omkring 20 andre. Der kom ingen umiddelbar tilkendegivelse om ansvar for angrebet.",
+   "whyItMatters": "Angrebet fandt sted, mens de pakistanske myndigheder står over for en stigning i militant vold, og sikkerhedsstyrker i grænseprovinsen kæmper mod intensiverende militans.",
+   "location": "Pakistan"
   },
-  "ae075bca3880": {
-   "title": "Protester i Beirut fører til brandstiftelse og vejblokader af Hezbollah-støtter",
-   "summary": "Protester mod regeringen i Beirut, som involverer tilhængere af den af Iran støttede gruppe Hizbollah, har medført vejblokader og brænding af et juletræ. Disse demonstrationer har forstyrret adgangen til byens lufthavn.",
-   "whyItMatters": "Protesterne finder sted, mens den libanesiske regering forsøger at udvæbne den militante gruppe.",
+  "7ee024a406af": {
+   "title": "Den afsatte bangladeshiske premierminister Sheikh Hasina planlægger at vende tilbage til Bangladesh på lørdag",
+   "summary": "Den flygtende tidligere premierminister Sheikh Hasina planlægger at vende tilbage til Bangladesh på lørdag, ifølge hendes politiske rådgiver. Hun afslutter ifølge rapporter sit eksil i Indien efter mere end to år. Hasina står over for dødsdom i sit hjemland for forbrydelser mod menneskeheden.",
+   "whyItMatters": "Hendes planlagte tilbagevenden har forøget de politiske spændinger i Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "USA og Kina forlænger handelsfreden med seks måneder til juli 2027",
+   "summary": "USA og Kina har aftalt at forlænge deres handelsfredsperiode med seks måneder. Aftalen holder toldsatserne lave og lemper eksportbegrænsninger, såsom dem på Kinas sjældne jordarter.",
+   "whyItMatters": "Udvidelsen giver midlertidig stabilitet til de globale markeder på trods af vedvarende spændinger, herunder foreslåede amerikanske begrænsninger for chips.",
+   "location": "Global"
+  },
+  "e6c26763afd5": {
+   "title": "Hollandsk domstol forbyder salg af Meta-smartbriller på grund af bekymringer om privatliv",
+   "summary": "Et nederlandsk domstol pålagde Meta Platforms at øjeblikkeligt ophøre med salget af sine smartbriller i Nederlandene. Afgørelsen fastslog, at enhederne udgjorde en uacceptabel trussel mod privatlivet, og henviste til muligheden for udbredt hemmelig optagelse på grund af brillernes diskrete design.",
+   "whyItMatters": "Den midlertidige afgørelse anføres som en af verdens mest vidtrækkende med hensyn til dette spørgsmål.",
+   "location": "Holland"
+  },
+  "1c96f9fcb34b": {
+   "title": "Betlehem fejrer jul midt i spændinger og vold på Vestbredden",
+   "summary": "Bethlehem i den israelsk okkuperede Vestbredde afholdt julefejringer med palæstinensiske kristne skaut. Byens festlige stemning kommer efter et år præget af vold på Vestbredden, fortsatte israelske angreb på Gaza og den amerikansk-israelske krig mod Iran. En fotoreporter, der dokumenterede volden på Vestbredden, blev ifølge rapporter angrebet under udførelse af sit arbejde.",
+   "whyItMatters": null,
+   "location": "Vestbredden"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hezbollah udsætter protesterne til jul midt under regeringens fordømmelse",
+   "summary": "Den libanesiske væbnede gruppe Hizbollah meddelte, at den ville suspenderere sine regeringsmodstande protester den 24. og 25. december. Denne pause kom efter, at premierministeren fordømte oprørere efter, at der var sat ild til en juletræ i Martyrernes Plads i Beirut.",
+   "whyItMatters": null,
    "location": "Libanon"
   },
-  "7bb8cc0039a3": {
-   "title": "US-dommer stopper Trump-administrationens udvisning af somaliske flygtninge",
-   "summary": "En amerikansk føderal dommer udstedte en kendelse, der midlertidigt forbyder Trump-administrationen at deportere mere end 4.400 somaliske immigranter, der er blevet optaget som flygtninge. Skridtet blev taget, efter at flere flygtningeorganisationer havde anlagt sag mod administrationens plan. Dommeren udstedte kendelsen onsdag, mens han behandlede en retlig udfordring.",
-   "whyItMatters": "Handlingen kommer midt i gentagen kritik fra præsident Donald Trump vedrørende somaliske flygtninge.",
+  "12dcf798bb91": {
+   "title": "Tre dræbt, syv såret i taxibomben i Damaskus",
+   "summary": "En taxa eksploderede nær en sikkerhedskontrol i Mazzeh-distriktet i Damaskus, hvilket resulterede i mindst tre dødsfald og syv personer sårede. Hændelsen fandt sted på juleaften, og ingen gruppe har taget ansvar for eksplosionen.",
+   "whyItMatters": null,
+   "location": "Syrien"
+  },
+  "d02e693e239d": {
+   "title": "Rejser til amerikanske feriedestinationer forstyrret af julestorm, der forårsager flyforsinkelser",
+   "summary": "En stor vinterstorm bragte kraftig regn og vind til USA i ferietidsperioden, hvilket forårsagede flyforstyrrelser på juleaften i New York og andre steder. Nogle lufthavne i det amerikanske midvest oplevede forsinkelser, og der blev udstedt oversvømmelsesadvarsler for kystområder i USA og Canada.",
+   "whyItMatters": "Stormen forstyrrede rejser i en travl tid på året.",
    "location": "Forenede Stater"
-  },
-  "2102ebb92400": {
-   "title": "Storbritannien og USA opfordrer til løsladelse af Jimmy Lai midt under indlæggelse",
-   "summary": "Rapporter indikerer, at Hongkongs medie-magnat Jimmy Lai, som er britisk statsborger, er blevet ført til hospitalet, mens han afsoner en 20-årig dom efter den af Beijing pålagte lov om national sikkerhed. Aktivister og politikere har opfordret den britiske regering til at reagere på bekymringerne om hans helbred.",
-   "whyItMatters": "Hans familie har advaret om hans forværrede helbred under fængslingen.",
-   "location": "Hongkong"
-  },
-  "27e93f7e38d3": {
-   "title": "Finsk kampfly skuder ned et ubemandet objekt over den østlige grænse",
-   "summary": "Et finsk kampfly skød ned et ubemandet flyvende objekt over central Finland efter at det havde krydset den østlige grænse til Rusland. Myndighederne udtalte, at objektet sandsynligvis var et ubemandet luftfartøj eller en missil, og der er iværksat en undersøgelse af hændelsen.",
-   "whyItMatters": "Hændelsen betragtes som et meget usædvanligt fænomen i Finland, som ikke har gennemført en lignende aflytning siden Lapplandskrigen 1944-1945.",
-   "location": "Finland"
-  },
-  "4dab65a1b2a5": {
-   "title": "Floder relateret til El Niño fanger gruvearbejdere og fordriver tusindvis i Sydamerika",
-   "summary": "Kraftig regn forbundet med et rekord-El Niño har forårsaget dødelige oversvømmelser i hele Sydamerika. I Bolivia har pludselige oversvømmelser fanget gruvearbejdere, og oplysningerne varierer mellem 34 og 36 personer, der er fanget. Oversvømmelserne har også ført til forflyttelse i Paraguay og Peru.",
-   "whyItMatters": "Hændelsen er forbundet med et unormalt kraftigt El Niño, et naturligt tilbagevendende vejr mønster, der opvarmer det tropiske Stillehav.",
-   "location": "Sydamerika"
   }
  }
 }

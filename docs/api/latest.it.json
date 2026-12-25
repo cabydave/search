@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-24",
- "overview": "Gli eventi globali di oggi includono azioni militari in corso in Ucraina, insieme a sviluppi diplomatici nel commercio tra Stati Uniti e Cina. Altre notizie rilevanti riguardano l'instabilità politica a Beirut, le contestazioni legali sulle deportazioni di rifugiati negli Stati Uniti e gravi alluvioni in tutta l'America meridionale legate a El Niño.",
+ "date": "2026-12-25",
+ "overview": "Gli eventi globali di oggi includono le tensioni geopolitiche in corso, con attacchi russi con missili e droni che colpiscono l'Ucraina alla vigilia di un fragile cessate il fuoco, e gli Stati Uniti e la Cina che prorogano una tregua commerciale. Altri sviluppi significativi riguardano sentenze giuridiche internazionali sulla tecnologia, celebrazioni festive in mezzo a conflitti regionali e vari incidenti localizzati in tutto il mondo.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Gli attacchi russi colpiscono l'Ucraina prima delle tregue natalizie previste",
-   "summary": "Missili e droni russi hanno colpito Kiev e altre città dell'Ucraina nelle ultime 24 ore, uccidendo e ferendo civili. Questi attacchi sono avvenuti poche ore prima che entrasse in vigore la prima delle tre tregue natalizie negoziate.",
-   "whyItMatters": "Gli esperti hanno discusso della possibilità che la tregua natalizia porti a un cessate il fuoco più duraturo.",
+  "2ce1868735c4": {
+   "title": "Un astronauta effettua una passeggiata nello spazio la vigilia di Natale per riparare la pompa di raffreddamento della Stazione Spaziale Internazionale",
+   "summary": "Giovedì l'astronauta canadese Joshua Kutryk e Anil Menon della NASA hanno iniziato una passeggiata nello spazio all'esterno della Stazione Spaziale Internazionale. La missione prevedeva la sostituzione di una pompa di raffreddamento esterna guasta, con un'altra passeggiata nello spazio programmata per sabato. La passeggiata nello spazio è stata la prima di diverse previste per la ISS.",
+   "whyItMatters": "La pompa fa parte di un sistema di raffreddamento che aiuta a impedire all'ISS di surriscaldarsi.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Attacchi russi all'Ucraina avvengono prima del cessate il fuoco natalizio",
+   "summary": "Attacchi con missili e droni russi hanno colpito Kiev e altre città in Ucraina, causando la morte di almeno una dozzina di persone, per un totale che potrebbe arrivare a 20. È iniziato un fragile cessate il fuoco di 48 ore tra Russia e Ucraina, sebbene entrambe le parti si siano accusate reciprocamente di violazioni.",
+   "whyItMatters": null,
    "location": "Ucraina"
   },
-  "05d3c9af8cb0": {
-   "title": "Stati Uniti e Cina prorogano la tregua commerciale di sei mesi",
-   "summary": "Gli Stati Uniti e la Cina hanno concordato di prorogare la loro tregua commerciale, nota come Accordo di Busan, per altri sei mesi. Il presidente degli Stati Uniti Donald Trump ha annunciato la proroga mercoledì, affermando che l'accordo mantiene basse le aliquote tariffarie e allenta le restrizioni alle esportazioni. La proroga durerà fino al 10 luglio 2027.",
-   "whyItMatters": "L'estensione evita una nuova escalation tra le due maggiori economie del mondo.",
+  "a9cb2ba94ae8": {
+   "title": "Un attentatore suicida uccide almeno 27 persone a un funerale nel nord-ovest del Pakistan",
+   "summary": "Giovedì un attentatore suicida ha fatto esplodere una giacca esplosiva tra i partecipanti a un funerale nel villaggio di Qambar Khel, nella provincia del Khyber Pakhtunkhwa. L'attacco ha ucciso almeno 27 persone e ne ha ferite circa 20 altre. Non è stata immediatamente rivendicata alcuna responsabilità per l'attacco.",
+   "whyItMatters": "L'attacco è avvenuto mentre le autorità pakistane affrontano un'ondata di violenza militante, e le forze di sicurezza nella provincia di confine stanno combattendo una militanza in intensificazione.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "La premier bengalese deposta Sheikh Hasina prevede di tornare in Bangladesh sabato",
+   "summary": "L'ex primo ministro in fuga Sheikh Hasina intende tornare in Bangladesh sabato, secondo il suo assistente politico. Si apprende che sta ponendo fine al proprio esilio in India dopo più di due anni. Hasina rischia la pena di morte nel proprio Paese d'origine per crimini contro l'umanità.",
+   "whyItMatters": "Il suo ritorno previsto ha acuito le tensioni politiche in Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "Stati Uniti e Cina prorogano la tregua commerciale di sei mesi fino a luglio 2027",
+   "summary": "Gli Stati Uniti e la Cina hanno concordato di prorogare la loro tregua commerciale di sei mesi. L'accordo mantiene basse le aliquote tariffarie e allenta le restrizioni alle esportazioni, come quelle sugli elementi a terre rare della Cina.",
+   "whyItMatters": "L'estensione offre stabilità temporanea ai mercati globali nonostante le tensioni in corso, tra cui le proposte restrizioni statunitensi sui chip.",
    "location": "Globale"
   },
-  "3d10d356ba38": {
-   "title": "Il nuovo primo ministro israeliano incontra Trump in Florida per discutere dell'Iran e dei rapporti con gli Stati Uniti",
-   "summary": "Il primo ministro israeliano Gadi Eisenkot ha incontrato il presidente degli Stati Uniti Donald Trump a Mar-a-Lago, in Florida. L'incontro ha affrontato temi tra cui la guerra in Iran e gli aiuti statunitensi, segnando un cambiamento rispetto all'approccio del suo predecessore, Benjamin Netanyahu.",
-   "whyItMatters": "L'incontro è considerato un tentativo da parte di Eisenkot di ripristinare i rapporti di Israele con gli Stati Uniti e potrebbe influire sulle dinamiche regionali, compresa l'operazione di equilibrio dell'India riguardo all'Iran.",
-   "location": "Stati Uniti"
+  "e6c26763afd5": {
+   "title": "La Corte olandese vieta la vendita degli occhiali intelligenti Meta per motivi di privacy",
+   "summary": "Un tribunale olandese ha ordinato a Meta Platforms di sospendere immediatamente la vendita dei propri occhiali intelligenti nei Paesi Bassi. La sentenza ha affermato che i dispositivi rappresentavano una minaccia inaccettabile per la privacy, citando la possibilità di riprese occulte su larga scala dovuta al design discreto degli occhiali.",
+   "whyItMatters": "La decisione provvisoria è considerata una delle più incisive al mondo su questa questione.",
+   "location": "Paesi Bassi"
   },
-  "0aec23f92fcc": {
-   "title": "SpaceX ha rallentato il servizio Starlink in Ucraina a causa del sospetto utilizzo di droni",
-   "summary": "A ottobre, SpaceX ha imposto limiti di velocità sul proprio servizio Internet satellitare Starlink in Ucraina. L'azienda ha dichiarato che l'azione era dovuta al sospetto utilizzo non autorizzato di droni da parte dell'Ucraina. Le autorità ucraine hanno affermato che tali restrizioni hanno ostacolato le operazioni militari contro la Russia.",
-   "whyItMatters": "Le restrizioni hanno scatenato una disputa che ha coinvolto il presidente ucraino.",
-   "location": "Ucraina"
+  "1c96f9fcb34b": {
+   "title": "Betlemme celebra il Natale tra tensioni e violenza nella Cisgiordania",
+   "summary": "Betlemme, nella Cisgiordania occupata da Israele, ha ospitato celebrazioni natalizie che hanno coinvolto scout cristiani palestinesi. L'atmosfera festiva della città arriva dopo un anno segnato dalla violenza in Cisgiordania, dagli attacchi israeliani in corso a Gaza e dalla guerra tra Stati Uniti e Israele contro l'Iran. Un fotoreporter che documentava la violenza in Cisgiordania sarebbe stato aggredito mentre era in servizio.",
+   "whyItMatters": null,
+   "location": "Cisgiordania"
   },
-  "71eb62f96b8d": {
-   "title": "L'ONU approva Catherine Pollard come Segretaria generale facente funzioni",
-   "summary": "Catherine Pollard, una diplomatica guianese, è stata insediata mercoledì come capo ad interim delle Nazioni Unite. L'Assemblea generale ha ratificato la sua nomina a segretaria generale dal 1° gennaio al 28 febbraio. Questa nomina segue un vicolo cieco tra i membri dell'ONU riguardo a un nuovo capo.",
-   "whyItMatters": "Le Nazioni Unite non riuscivano a mettersi d'accordo su un nuovo capo dal 1961.",
-   "location": "Nazioni Unite"
-  },
-  "ae075bca3880": {
-   "title": "Le proteste a Beirut portano ad incendi dolosi e blocchi stradali da parte dei sostenitori di Hezbollah",
-   "summary": "Le proteste contro il governo a Beirut, che coinvolgono sostenitori del gruppo Hezbollah appoggiato dall'Iran, hanno visto blocchi stradali e l'incendio di un albero di Natale. Queste manifestazioni hanno interrotto l'accesso all'aeroporto della città.",
-   "whyItMatters": "Le proteste si stanno verificando mentre il governo libanese cerca di disarmare il gruppo militante.",
+  "72e8cd6e31b3": {
+   "title": "Hezbollah sospende le proteste per Natale mentre il governo condanna",
+   "summary": "Il gruppo armato libanese Hezbollah ha annunciato che sospenderebbe le sue proteste antigovernative il 24 e il 25 dicembre. Questa pausa è avvenuta dopo che il Primo Ministro ha condannato i manifestanti violenti in seguito alle incursioni con torce contro un albero di Natale in Piazza dei Martiri a Beirut.",
+   "whyItMatters": null,
    "location": "Libano"
   },
-  "7bb8cc0039a3": {
-   "title": "Giudice statunitense sospende la deportazione di rifugiati somali da parte dell'amministrazione Trump",
-   "summary": "Un giudice federale statunitense ha emesso un'ordinanza che blocca temporaneamente l'amministrazione Trump dal deportare più di 4.400 immigrati somali ammessi come rifugiati. La misura è stata adottata dopo che diverse organizzazioni per i rifugiati hanno intentato una causa contro il piano dell'amministrazione. Il giudice ha emesso l'ordinanza mercoledì, mentre esaminava un ricorso legale.",
-   "whyItMatters": "L'azione avviene in mezzo alle ripetute critiche del presidente Donald Trump riguardo ai rifugiati somali.",
+  "12dcf798bb91": {
+   "title": "Tre morti, sette feriti nell'esplosione di un taxi a Damasco",
+   "summary": "Un taxi è esploso vicino a un posto di controllo di sicurezza nel quartiere Mazzeh di Damasco, causando almeno tre morti e sette feriti. L'incidente è avvenuto la vigilia di Natale e nessun gruppo ha rivendicato la responsabilità dell'esplosione.",
+   "whyItMatters": null,
+   "location": "Siria"
+  },
+  "d02e693e239d": {
+   "title": "Viaggi per le festività negli Stati Uniti interrotti da una tempesta natalizia che causa ritardi dei voli",
+   "summary": "Una grave tempesta invernale ha portato piogge intense e vento negli Stati Uniti durante il periodo dei viaggi festivi, causando interruzioni dei voli la vigilia di Natale a New York e in altre località. Alcuni aeroporti del Midwest statunitense hanno registrato ritardi, e sono state emesse allerte alluvionali per le aree costiere degli Stati Uniti e del Canada.",
+   "whyItMatters": "La tempesta ha ostacolato gli spostamenti in un periodo dell'anno particolarmente intenso.",
    "location": "Stati Uniti"
-  },
-  "2102ebb92400": {
-   "title": "Regno Unito e Stati Uniti chiedono il rilascio di Jimmy Lai in seguito all'ospedalizzazione",
-   "summary": "Secondo quanto riportato, il magnate dei media di Hong Kong Jimmy Lai, cittadino britannico, è stato portato in ospedale mentre scontava una pena di 20 anni ai sensi della legge sulla sicurezza nazionale imposta da Pechino. Attivisti e politici hanno esortato il governo britannico a rispondere alle preoccupazioni per le sue condizioni di salute.",
-   "whyItMatters": "La sua famiglia ha avvertito del suo peggioramento delle condizioni di salute mentre era in prigione.",
-   "location": "Hong Kong"
-  },
-  "27e93f7e38d3": {
-   "title": "Caccia finlandese abbatte un oggetto senza pilota sopra il confine orientale",
-   "summary": "Un caccia finlandese ha abbattuto un oggetto volante senza equipaggio sopra la Finlandia centrale dopo che aveva attraversato il confine orientale con la Russia. Le autorità hanno dichiarato che l'oggetto era probabilmente un aeromobile o un missile senza equipaggio, ed è stata avviata un'indagine sull'incidente.",
-   "whyItMatters": "L'evento è registrato come un avvenimento estremamente insolito in Finlandia, che non ha effettuato un intercettamento simile dalla Guerra della Lapponia del 1944-1945.",
-   "location": "Finlandia"
-  },
-  "4dab65a1b2a5": {
-   "title": "Le inondazioni legate a El Niño intrappolano i minatori e sfollano migliaia di persone in Sud America",
-   "summary": "Le piogge torrenziali legate a un El Niño record hanno causato alluvioni mortali in tutta l'America meridionale. In Bolivia, le piene improvvise hanno intrappolato dei minatori; secondo i resoconti, il numero di persone bloccate varia tra 34 e 36. Le alluvioni hanno inoltre provocato sfollamenti in Paraguay e Perù.",
-   "whyItMatters": "L'evento è legato a un El Niño insolitamente potente, un fenomeno meteorologico che si ripete naturalmente e riscalda il Pacifico tropicale.",
-   "location": "America del Sud"
   }
  }
 }

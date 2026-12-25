@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2026-12-25",
+ "overview": "Les événements mondiaux d'aujourd'hui comprennent des tensions géopolitiques persistantes, avec des attaques russes par missiles et drones contre l'Ukraine à la veille d'un cessez-le-feu fragile, ainsi que le prolongement d'une trêve commerciale entre les États-Unis et la Chine. D'autres développements significatifs concernent des décisions juridiques internationales sur la technologie, des célébrations de fêtes en pleine situation de conflit régional, et divers incidents localisés à travers le monde.",
+ "events": {
+  "2ce1868735c4": {
+   "title": "Un astronaute effectue une sortie extravéhiculaire de la veille de Noël pour réparer la pompe de refroidissement de la Station spatiale internationale",
+   "summary": "L'astronaute canadien Joshua Kutryk et Anil Menon de la NASA ont entamé jeudi une sortie extravéhiculaire à l'extérieur de la Station spatiale internationale. La mission consistait à remplacer une pompe de refroidissement externe défectueuse, une autre sortie extravéhiculaire étant prévue samedi. Cette sortie extravéhiculaire était la première de plusieurs prévues pour la ISS.",
+   "whyItMatters": "La pompe fait partie d'un système de refroidissement qui aide à empêcher l'ISS de surchauffer.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Des attaques russes contre l'Ukraine ont lieu avant un cessez-le-feu de Noël",
+   "summary": "Des attaques russes par missiles et drones ont frappé Kiev et d'autres villes en Ukraine, faisant au moins une douzaine à 20 morts. Un fragile cessez-le-feu de 48 heures entre la Russie et l'Ukraine a commencé, bien que les deux parties se soient accusées mutuellement de violations.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "a9cb2ba94ae8": {
+   "title": "Un kamikaze tue au moins 27 personnes lors d'un enterrement dans le nord-ouest du Pakistan",
+   "summary": "Un kamikaze a fait exploser une ceinture explosive parmi les personnes venues assister aux funérailles dans le village de Qambar Khel, province du Khyber Pakhtunkhwa, jeudi. L'attaque a fait au moins 27 morts et environ 20 blessés. Aucune revendication n'a été immédiatement formulée pour cet attentat.",
+   "whyItMatters": "L'attaque s'est produite alors que les autorités pakistanaises font face à une flambée de violences militantes, et que les forces de sécurité de la province frontalière luttent contre une militance qui s'intensifie.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "L'ancienne Première ministre bangladaise Sheikh Hasina, déchue de son poste, prévoit de retourner au Bangladesh samedi",
+   "summary": "L'ancienne Première ministre en fuite, Sheikh Hasina, prévoit de retourner au Bangladesh samedi, selon son conseiller politique. Elle mettrait ainsi fin à son exil en Inde après plus de deux ans. Hasina risque la peine de mort dans son pays d'origine pour crimes contre l'humanité.",
+   "whyItMatters": "Son retour prévu a exacerbé les tensions politiques au Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "Les États-Unis et la Chine prolongent la trêve commerciale de six mois jusqu'en juillet 2027",
+   "summary": "Les États-Unis et la Chine ont convenu de prolonger leur trêve commerciale de six mois. Cet accord maintient les taux tarifaires à un niveau bas et assouplit les restrictions à l'exportation, telles que celles concernant les terres rares chinoises.",
+   "whyItMatters": "L'extension offre une stabilité temporaire aux marchés mondiaux malgré les tensions persistantes, y compris les restrictions américaines proposées sur les puces.",
+   "location": "Globale"
+  },
+  "e6c26763afd5": {
+   "title": "La Cour néerlandaise interdit la vente des lunettes intelligentes Meta en raison de préoccupations relatives à la vie privée",
+   "summary": "Un tribunal néerlandais a ordonné à Meta Platforms de suspendre immédiatement la vente de ses lunettes intelligentes aux Pays-Bas. La décision indiquait que ces appareils représentaient une menace inacceptable pour la vie privée, invoquant la possibilité de tournages clandestins généralisés en raison du design discret des lunettes.",
+   "whyItMatters": "Cette décision provisoire est considérée comme l'une des plus influentes au monde sur cette question.",
+   "location": "Pays-Bas"
+  },
+  "1c96f9fcb34b": {
+   "title": "Bethléem célèbre Noël au milieu des tensions et de la violence en Cisjordanie",
+   "summary": "Bethléem, en Cisjordanie occupée par Israël, a organisé des célébrations de Noël impliquant des scouts chrétiens palestiniens. L’atmosphère festive qui règne dans la ville intervient après une année marquée par la violence en Cisjordanie, les frappes israéliennes continues contre Gaza et la guerre entre les États-Unis et Israël contre l’Iran. Un photojournaliste documentant la violence en Cisjordanie aurait été attaqué alors qu’il était en mission.",
+   "whyItMatters": null,
+   "location": "Cisjordanie"
+  },
+  "72e8cd6e31b3": {
+   "title": "Le Hezbollah suspend les manifestations pour Noël alors que le gouvernement le condamne",
+   "summary": "Le groupe armé libanais Hezbollah a annoncé qu'il suspendrait ses manifestations antigouvernementales les 24 et 25 décembre. Cette pause est intervenue après que le Premier ministre a condamné les émeutiers à la suite des incendies criminels d'un sapin de Noël sur la place des Martyrs à Beyrouth.",
+   "whyItMatters": null,
+   "location": "Liban"
+  },
+  "12dcf798bb91": {
+   "title": "Trois morts, sept blessés dans l'explosion d'un taxi à Damas",
+   "summary": "Un taxi a explosé près d'un point de contrôle de sécurité dans le quartier de Mazzeh à Damas, faisant au moins trois morts et sept blessés. L'incident s'est produit la veille de Noël, et aucun groupe n'a revendiqué la responsabilité de l'explosion.",
+   "whyItMatters": null,
+   "location": "Syrie"
+  },
+  "d02e693e239d": {
+   "title": "Voyages de fêtes aux États-Unis perturbés par une tempête de Noël provoquant des retards de vols",
+   "summary": "Une importante tempête hivernale a apporté de fortes pluies et du vent aux États-Unis pendant la période des déplacements des fêtes, provoquant des perturbations des vols le soir de Noël à New York et dans d'autres lieux. Certains aéroports du Midwest américain ont connu des retards, et des alertes aux inondations ont été émises pour les zones côtières des États-Unis et du Canada.",
+   "whyItMatters": "La tempête a perturbé les déplacements en pleine période chargée de l'année.",
+   "location": "États-Unis"
+  }
+ }
+}

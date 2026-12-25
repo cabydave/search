@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-24",
- "overview": "Tänään maailmassa tapahtuvat asiat käsittävät jatkuvia sotilasoperaatioita Ukrainassa sekä diplomaattisia kehityskulkuja Yhdysvaltojen ja Kiinan välisessä kaupassa. Muihin merkittäviin uutisiin kuuluvat poliittinen levottomuus Beirutissa, oikeudelliset haasteet pakolaisten palauttamiseen liittyen Yhdysvalloissa sekä El Niín kanssa yhteydessä olevat vakavat tulvat koko Etelä-Amerikassa.",
+ "date": "2026-12-25",
+ "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät jatkuvia geopoliittisia jännitteitä, joissa Venäjän ohjus- ja droonihyökkäykset osuvat Ukrainaan herkällä aseleposopimuksella ennen sitä, sekä Yhdysvaltojen ja Kiinan pidentämän kauppasopimuksen. Muihin merkittäviin kehityskulkuihin kuuluvat teknologiaa koskevat kansainväliset oikeudelliset ratkaisut, lomitilaisuudet alueellisen konfliktin keskellä sekä erilaiset paikalliset tapahtumat ympäri maailmaa.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Venäjän iskut osuivat Ukrainaan ennen suunniteltuja joululepoja",
-   "summary": "Venäjän ohjukset ja droonit iskivät Kiovaan ja muihin Ukrainan kaupunkeihin viimeisten 24 tunnin aikana, mikä johti siviilien kuolemiin ja loukkaantumisiin. Nämä hyökkäykset tapahtuivat vain muutama tunti ennen kuin kolmesta neuvotellusta joulusopimuksesta ensimmäinen oli määrä tulla voimaan.",
-   "whyItMatters": "Asiantuntijat ovat keskustelleet siitä, miten joulun aikainen aselepo voisi johtaa pidempään aselepoon.",
-   "location": "Ukraina"
+  "2ce1868735c4": {
+   "title": "Astronautti suorittaa jouluaattona avaruuskävelyn ISS:n jäähdytyspumpun korjaamiseksi",
+   "summary": "Kanadalainen astronautti Joshua Kutryk ja NASAn Anil Menon aloittivat torstaina ulkoilun kansainvälisen avaruusaseman ulkopuolella. Tehtävässä vaihdettiin viallinen ulkoinen jäähdytyspumppu, ja seuraava ulkoilu on suunniteltu lauantaille. Ulkoilu oli ensimmäinen useista ISS:lle suunnitelluista.",
+   "whyItMatters": "Pumppu on osa jäähdytysjärjestelmää, joka auttaa estämään ISS:n ylikuumenemisen.",
+   "location": null
   },
-  "05d3c9af8cb0": {
-   "title": "Yhdysvallat ja Kiina pidentävät kauppasopua kuudella kuukaudella",
-   "summary": "Yhdysvallat ja Kiina ovat sopineet pidentävänsä kauppasopuaan, jota kutsutaan Busanin sopimukseksi, vielä kuudella kuukaudella. Yhdysvaltain presidentti Donald Trump ilmoitti pidentämisestä keskiviikkona ja totesi, että sopimus pitää tullimaksut matalina ja lieventää vientirajoituksia. Pidentämisen odotetaan kestävän 10. heinäkuuta 2027 asti.",
-   "whyItMatters": "Laajennus estää uuden eskalaation maailman kahden suurimman talouden välillä.",
+  "a9cb2ba94ae8": {
+   "title": "Itsemurhapommitusmurhaaja tappaa vähintään 27 ihmistä hautajaisissa Lounais-Pakistanissa",
+   "summary": "Itsemurhapommitaja räjäytti räjähteitä sisältävän vyön surijoitten keskellä hautajaisissa Qambar Khelin kylässä Khyber Pakhtunkhwanin maakunnassa torstaina. Hyökkäyksessä kuoli vähintään 27 ihmistä ja noin 20 muuta loukkaantui. Hyökkäyksestä ei välittömästi otettu vastuuta.",
+   "whyItMatters": "Hyökkäys tapahtui hetkellä, jolloin Pakistanin viranomaiset kohtaavat militanttiväkivallan lisääntymistä, ja rajaprovinssin turvavoimat taistelevat voimistuvaa militanttisuutta vastaan.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Karkotettu Bangladeshin pääministeri Sheikh Hasina suunnittelee paluutaan Bangladeshiin lauantaina",
+   "summary": "Karkuri entinen pääministeri Sheikh Hasina aikoo palata Bangladeshiin lauantaina hänen poliittisen avustajansa mukaan. Hän lopettaisi ilmoitusten mukaan pakolaisuutensa Intiassa yli kahden vuoden jälkeen. Hasinaa odottaa kuolemantuomio kotimaassaan ihmiskuntaa vastaan tehdyistä rikoksista.",
+   "whyItMatters": "Hänen suunniteltu paluunsa on lisännyt poliittista jännitettä Bangladeschissa.",
+   "location": "Bangladeshi"
+  },
+  "a53392f81590": {
+   "title": "Yhdysvallat ja Kiina pidentävät kauppasopua kuudella kuukaudella eli heinäkuuhun 2027",
+   "summary": "Yhdysvallat ja Kiina ovat sopineet pidentävänsä kauppasopuaan kuudella kuukaudella. Sopimus pitää tullimaksut alhaisina ja lieventää vientirajoituksia, kuten niitä, jotka koskevat Kiinan harvinaismaa-alkuja.",
+   "whyItMatters": "Laajennus tarjoaa väliaikaista vakautta maailmanmarkkinoille jatkuvista jännitteistä huolimatta, mukaan lukien ehdotetut Yhdysvaltojen piirirajoitukset.",
    "location": "Maailmanlaajuinen"
   },
-  "3d10d356ba38": {
-   "title": "Israelin uusi pääministeri tapaa Trumpin Floridassa keskustellakseen Iranista ja Yhdysvaltojen suhteista",
-   "summary": "Israelin pääministeri Gadi Eisenkot tapasi Yhdysvaltain presidentin Donald Trumpin Mar-a-Lagossa Floridassa. Tapaamisessa käsiteltiin muun muassa Iranin sotaa ja Yhdysvaltojen apua, mikä merkitsi siirtymistä edeltäjänsä Benjamin Netanyahun lähestymistavasta.",
-   "whyItMatters": "Kokousta pidetään Eisenkon yrittämisenä uudistaa Israelin suhdetta Yhdysvaltoihin, ja se voi vaikuttaa alueelliseen dynamiikkaan, mukaan lukien Intian tasapainoiluun Iranin suhteen.",
-   "location": "Yhdysvallat"
+  "e6c26763afd5": {
+   "title": "Alankomaiden tuomioistuin kieltää Meta-silmälasien myynnin yksityisyyden huolten vuoksi",
+   "summary": "Alankomaiden tuomioistuin määräsi Meta Platformsin lopettamaan välittömästi älylasiensa myynnin Alankomaissa. Päätöksessä todettiin, että laitteet muodostivat hyväksymättömän uhan yksityisyydelle, ja viitattiin siihen mahdollisuuteen, että lasien hillitty suunnittelu voisi johtaa laajaan salaiseen kuvaamiseen.",
+   "whyItMatters": "Väliaikainen päätös mainitaan yhtenä maailman kauaskantoisimmista tässä asiassa.",
+   "location": "Alankomaat"
   },
-  "0aec23f92fcc": {
-   "title": "SpaceX hidasti Starlink-palvelua Ukrainassa epäillyn droonin käytön vuoksi",
-   "summary": "SpaceX asetti lokakuussa nopeusrajoitukset Starlink-satelliitti-internetipalveluunsa Ukrainassa. Yhtiö ilmoitti, että toimenpide johtui epäillystä Ukrainan luvattomasta droonien käytöstä. Ukrainan viranomaiset ovat ilmoittaneet, että nämä rajoitukset häiritsivät sotilasoperaatioita Venäjää vastaan.",
-   "whyItMatters": "Rajoitukset herättivät riidan, johon Ukrainan presidentti oli osallisena.",
-   "location": "Ukraina"
+  "1c96f9fcb34b": {
+   "title": "Betlehem juhlistaa joulua Länsirannan jännitteiden ja väkivallan keskellä",
+   "summary": "Betlehemissa, Israelin miehittämällä Länsirannalla, järjestettiin joulunviettoja, joihin osallistui palestiinalaisia kristillisiä skautteja. Kaupungin juhlamainen ilmapiiri syntyy vuoden jälkeen, jota leimasi väkivalta Länsirannalla, Israelin jatkuvat iskut Gazaan sekä Yhdysvaltojen ja Israelin sota Irania vastaan. Raporttien mukaan valokuvajournalisti, joka dokumentoi Länsirannan väkivaltaa, hyökkäystyi tehtävässään ollessaan.",
+   "whyItMatters": null,
+   "location": "Länsiranta"
   },
-  "71eb62f96b8d": {
-   "title": "YK hyväksyy Catherine Pollardin väliaikaiseksi pääsihteeriksi",
-   "summary": "Guyanan diplomaatti Catherine Pollard vannoi valan Yhdistyneiden kansakuntien väliaikaiseksi johtajaksi keskiviikkona. Yleiskokous vahvisti hänen nimityksensä pääsihteeriksi 1. tammikuuta 28. helmikuuta asti. Tämä nimitys seuraa umpikujaa YK:n jäsenten välillä uuden pään osalta.",
-   "whyItMatters": "YK ei ollut ollut kykenemätön sopimaan uudesta päämiehestä vuodesta 1961 lähtien.",
-   "location": "Yhdistyneet kansakunnat"
-  },
-  "ae075bca3880": {
-   "title": "Mielenosoitukset Beirutissa johtavat Hizbollan tukijoiden tekemiin tulipaloihin ja tieestokkeisiin",
-   "summary": "Beirutissa hallitusta vastaan järjestetyissä mielenosoituksissa, joihin osallistuvat Iranin tukeman Hesbollan ryhmän tukijat, on tapahtunut teiden estämisiä ja joulupuun polttamista. Nämä mielenosoitukset ovat häirinneet pääsyä kaupungin lentoasemalle.",
-   "whyItMatters": "Mielenosoitukset tapahtuvat, kun Libanonin hallitus pyrkii aseistamaan militanttiryhmän.",
+  "72e8cd6e31b3": {
+   "title": "Hezbollah keskeyttää mielenosoitukset joulun ajaksi hallituksen tuomitessa toimet",
+   "summary": "Libanonin aseellinen ryhmä Hizbollah ilmoitti keskeyttävänsä hallituksenvastaiset mielenosoituksensa 24. ja 25. joulukuuta. Tämä tauko tuli sen jälkeen, kun pääministeri tuomitsi mellakoijat Beirutin Märtyyrien aukiolla joulupuun polttamisten jälkeen.",
+   "whyItMatters": null,
    "location": "Libanon"
   },
-  "7bb8cc0039a3": {
-   "title": "Yhdysvaltain tuomari keskeyttää Trumpin hallinnon somalialaisten pakolaisten maasta poistamisen",
-   "summary": "Yhdysvaltain liittovaltion tuomari antoi määräyksen, jolla estettiin väliaikaisesti Trumpin hallintoa deportoimasta yli 4 400 somalialaista maahanmuuttajaa, jotka oli hyväksytty pakolaisina. Päätös tehtiin sen jälkeen, kun useat pakolaisjärjestöt olivat nostaneet kanne hallinnon suunnitelmaa vastaan. Tuomari antoi määräyksen keskiviikkona käsitellessään oikeudellista haastetta.",
-   "whyItMatters": "Toimenpide tulee presidentti Donald Trumpin toistuvan kritiikin keskellä somalialaisten pakolaisten osalta.",
+  "12dcf798bb91": {
+   "title": "Kolme kuollutta, seitsemän loukkaantunutta Damaskoksessa tapahtuneessa taksiräjähdyksessä",
+   "summary": "Taksi räjähti Damaskoksen Mazzeh-kaupunginosassa turvallisuustarkastusaseman lähellä, minkä seurauksena ainakin kolme henkilöä kuoli ja seitsemän loukkaantui. Tapahtuma sattui jouluaattona, eikä mikään ryhmä ole ottanut vastuuta räjähdyksestä.",
+   "whyItMatters": null,
+   "location": "Syyria"
+  },
+  "d02e693e239d": {
+   "title": "Yhdysvaltain lomamatkailu häiriintyi joulumyrskyn aiheuttamien lennonviivästysten vuoksi",
+   "summary": "Suuri talvisääilmiö toi Yhdysvaltoihin raskasta sataa ja tuulta lomamatkustuskauden aikana, mikä aiheutti lennoliikenteen häiriöitä jouluaattona New Yorkissa ja muilla paikoilla. Joillakin Yhdysvaltojen Keski-Lännen lentoasemilla esiintyi viivästyksiä, ja tulvahälytyksiä annettiin Yhdysvaltojen ja Kanadan rannikkoalueille.",
+   "whyItMatters": "Myrsky häiritsi matkustamista vuoden vilkkaalla kaudella.",
    "location": "Yhdysvallat"
-  },
-  "2102ebb92400": {
-   "title": "Iso-Britannia ja Yhdysvallat vaativat Jimmy Lain vapauttamista sairaalahoidon aikana",
-   "summary": "Raporttien mukaan Hongkongin mediatycoon Jimmy Lai, Yhdistyneen kuningaskunnan kansalainen, on viety sairaalaan, kun hän suorittaa 20 vuoden tuomiota Pekingin asettaman kansallisen turvallisuuden lain nojalla. Kampanjoijat ja poliitikot ovat vaatineet Yhdistyneen kuningaskunnan hallitusta vastaamaan huoliin hänen terveydestään.",
-   "whyItMatters": "Perheensä on varoittanut hänen heikentyvästä terveydestään vangitsevan ajan kuluessa.",
-   "location": "Hongkong"
-  },
-  "27e93f7e38d3": {
-   "title": "Suomen hävittäjälentokone laski alas miehittämättömän kohteen itäisellä rajalla",
-   "summary": "Suomen hävittäjä ammensi alas miehittämättömän lentävän kohteen Keski-Suomen yllä sen jälkeen, kun se oli ylittänyt Venäjän itärajan. Viranomaiset totesivat, että kohde oli todennäköisesti miehittämätön lentokone tai ohjuks, ja tapauksesta on käynnistetty tutkinta.",
-   "whyItMatters": "Tapahtuma merkitään erittäin epätavallisena ilmiönä Suomessa, joka ei ole tehnyt vastaavaa salakuuntelua vuoden 1944–1945 Lapin sodan jälkeen.",
-   "location": "Suomi"
-  },
-  "4dab65a1b2a5": {
-   "title": "El Niinon liittyvät tulvat vangitsevat kaivostyöläiset ja siirtävät tuhansia ihmisiä paikastaan Etelä-Amerikassa",
-   "summary": "Raju sade, joka liittyy ennätykselliseen El Niño-ilmiöön, on aiheuttanut kuolemaan johtaneita tulvia koko Etelä-Amerikassa. Boliviassa äkilliset tulvat ovat jäädyttäneet kaivostyöläiset loukkuun, ja raportit vaihtelevat 34:n ja 36:n loukkuun jääneen välillä. Tulvat ovat myös johtaneet siirtymiseen kodistaan Paraguayssa ja Perussa.",
-   "whyItMatters": "Tapahtuma liittyy poikkeuksellisen voimakkaaseen El Niñoon, luonnollisesti toistuvaan sääilmiöön, joka lämmittää trooppista Tyynenmeren aluetta.",
-   "location": "Etelä-Amerikka"
   }
  }
 }

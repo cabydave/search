@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "fi",
+ "date": "2026-12-25",
+ "overview": "Nykyiset maailmanlaajuiset tapahtumat sisältävät jatkuvia geopoliittisia jännitteitä, joissa Venäjän ohjus- ja droonihyökkäykset osuvat Ukrainaan herkällä aseleposopimuksella ennen sitä, sekä Yhdysvaltojen ja Kiinan pidentämän kauppasopimuksen. Muihin merkittäviin kehityskulkuihin kuuluvat teknologiaa koskevat kansainväliset oikeudelliset ratkaisut, lomitilaisuudet alueellisen konfliktin keskellä sekä erilaiset paikalliset tapahtumat ympäri maailmaa.",
+ "events": {
+  "2ce1868735c4": {
+   "title": "Astronautti suorittaa jouluaattona avaruuskävelyn ISS:n jäähdytyspumpun korjaamiseksi",
+   "summary": "Kanadalainen astronautti Joshua Kutryk ja NASAn Anil Menon aloittivat torstaina ulkoilun kansainvälisen avaruusaseman ulkopuolella. Tehtävässä vaihdettiin viallinen ulkoinen jäähdytyspumppu, ja seuraava ulkoilu on suunniteltu lauantaille. Ulkoilu oli ensimmäinen useista ISS:lle suunnitelluista.",
+   "whyItMatters": "Pumppu on osa jäähdytysjärjestelmää, joka auttaa estämään ISS:n ylikuumenemisen.",
+   "location": null
+  },
+  "a9cb2ba94ae8": {
+   "title": "Itsemurhapommitusmurhaaja tappaa vähintään 27 ihmistä hautajaisissa Lounais-Pakistanissa",
+   "summary": "Itsemurhapommitaja räjäytti räjähteitä sisältävän vyön surijoitten keskellä hautajaisissa Qambar Khelin kylässä Khyber Pakhtunkhwanin maakunnassa torstaina. Hyökkäyksessä kuoli vähintään 27 ihmistä ja noin 20 muuta loukkaantui. Hyökkäyksestä ei välittömästi otettu vastuuta.",
+   "whyItMatters": "Hyökkäys tapahtui hetkellä, jolloin Pakistanin viranomaiset kohtaavat militanttiväkivallan lisääntymistä, ja rajaprovinssin turvavoimat taistelevat voimistuvaa militanttisuutta vastaan.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Karkotettu Bangladeshin pääministeri Sheikh Hasina suunnittelee paluutaan Bangladeshiin lauantaina",
+   "summary": "Karkuri entinen pääministeri Sheikh Hasina aikoo palata Bangladeshiin lauantaina hänen poliittisen avustajansa mukaan. Hän lopettaisi ilmoitusten mukaan pakolaisuutensa Intiassa yli kahden vuoden jälkeen. Hasinaa odottaa kuolemantuomio kotimaassaan ihmiskuntaa vastaan tehdyistä rikoksista.",
+   "whyItMatters": "Hänen suunniteltu paluunsa on lisännyt poliittista jännitettä Bangladeschissa.",
+   "location": "Bangladeshi"
+  },
+  "a53392f81590": {
+   "title": "Yhdysvallat ja Kiina pidentävät kauppasopua kuudella kuukaudella eli heinäkuuhun 2027",
+   "summary": "Yhdysvallat ja Kiina ovat sopineet pidentävänsä kauppasopuaan kuudella kuukaudella. Sopimus pitää tullimaksut alhaisina ja lieventää vientirajoituksia, kuten niitä, jotka koskevat Kiinan harvinaismaa-alkuja.",
+   "whyItMatters": "Laajennus tarjoaa väliaikaista vakautta maailmanmarkkinoille jatkuvista jännitteistä huolimatta, mukaan lukien ehdotetut Yhdysvaltojen piirirajoitukset.",
+   "location": "Maailmanlaajuinen"
+  },
+  "e6c26763afd5": {
+   "title": "Alankomaiden tuomioistuin kieltää Meta-silmälasien myynnin yksityisyyden huolten vuoksi",
+   "summary": "Alankomaiden tuomioistuin määräsi Meta Platformsin lopettamaan välittömästi älylasiensa myynnin Alankomaissa. Päätöksessä todettiin, että laitteet muodostivat hyväksymättömän uhan yksityisyydelle, ja viitattiin siihen mahdollisuuteen, että lasien hillitty suunnittelu voisi johtaa laajaan salaiseen kuvaamiseen.",
+   "whyItMatters": "Väliaikainen päätös mainitaan yhtenä maailman kauaskantoisimmista tässä asiassa.",
+   "location": "Alankomaat"
+  },
+  "1c96f9fcb34b": {
+   "title": "Betlehem juhlistaa joulua Länsirannan jännitteiden ja väkivallan keskellä",
+   "summary": "Betlehemissa, Israelin miehittämällä Länsirannalla, järjestettiin joulunviettoja, joihin osallistui palestiinalaisia kristillisiä skautteja. Kaupungin juhlamainen ilmapiiri syntyy vuoden jälkeen, jota leimasi väkivalta Länsirannalla, Israelin jatkuvat iskut Gazaan sekä Yhdysvaltojen ja Israelin sota Irania vastaan. Raporttien mukaan valokuvajournalisti, joka dokumentoi Länsirannan väkivaltaa, hyökkäystyi tehtävässään ollessaan.",
+   "whyItMatters": null,
+   "location": "Länsiranta"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hezbollah keskeyttää mielenosoitukset joulun ajaksi hallituksen tuomitessa toimet",
+   "summary": "Libanonin aseellinen ryhmä Hizbollah ilmoitti keskeyttävänsä hallituksenvastaiset mielenosoituksensa 24. ja 25. joulukuuta. Tämä tauko tuli sen jälkeen, kun pääministeri tuomitsi mellakoijat Beirutin Märtyyrien aukiolla joulupuun polttamisten jälkeen.",
+   "whyItMatters": null,
+   "location": "Libanon"
+  },
+  "12dcf798bb91": {
+   "title": "Kolme kuollutta, seitsemän loukkaantunutta Damaskoksessa tapahtuneessa taksiräjähdyksessä",
+   "summary": "Taksi räjähti Damaskoksen Mazzeh-kaupunginosassa turvallisuustarkastusaseman lähellä, minkä seurauksena ainakin kolme henkilöä kuoli ja seitsemän loukkaantui. Tapahtuma sattui jouluaattona, eikä mikään ryhmä ole ottanut vastuuta räjähdyksestä.",
+   "whyItMatters": null,
+   "location": "Syyria"
+  },
+  "d02e693e239d": {
+   "title": "Yhdysvaltain lomamatkailu häiriintyi joulumyrskyn aiheuttamien lennonviivästysten vuoksi",
+   "summary": "Suuri talvisääilmiö toi Yhdysvaltoihin raskasta sataa ja tuulta lomamatkustuskauden aikana, mikä aiheutti lennoliikenteen häiriöitä jouluaattona New Yorkissa ja muilla paikoilla. Joillakin Yhdysvaltojen Keski-Lännen lentoasemilla esiintyi viivästyksiä, ja tulvahälytyksiä annettiin Yhdysvaltojen ja Kanadan rannikkoalueille.",
+   "whyItMatters": "Myrsky häiritsi matkustamista vuoden vilkkaalla kaudella.",
+   "location": "Yhdysvallat"
+  }
+ }
+}

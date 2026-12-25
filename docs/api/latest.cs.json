@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-24",
- "overview": "Mezinárodní události dne zahrnují pokračující vojenské operace na Ukrajině spolu s diplomatickým vývojem v obchodu mezi USA a Čínou. Mezi další významné zprávy patří politické nepokoje v Bejrútu, právní spory týkající se deportací uprchlíků v USA a rozsáhlé povodně po celé Jižní Americe spojené s jevem El Niño.",
+ "date": "2026-12-25",
+ "overview": "Mezi dnešní globální události patří pokračující geopolitické napětí, kdy ruské raketové a dronové útoky zasahují Ukrajinu před křehkým příměřím, a také prodloužení obchodního příměří mezi USA a Čínou. Další významné vývoje zahrnují mezinárodní právní rozhodnutí týkající se technologií, oslavy svátků uprostřed regionálního konfliktu a různé lokální incidenty po celém světě.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Ruské údery zasáhly Ukrajinu před plánovanými vánočními příměřími",
-   "summary": "Ruské rakety a drony za posledních 24 hodin zasáhly Kyjev a další města na Ukrajině, přičemž zabily a zranily civilisty. K těmto útokům došlo jen několik hodin předtím, než měla vstoupit v platnost první ze tří vyjednaných vánočních příměří.",
-   "whyItMatters": "Odborníci diskutovali o možnosti, že vánoční příměří povede k delšímu příměří.",
+  "2ce1868735c4": {
+   "title": "Astronaut provede na Štědrý večer výstup do vesmíru za účelem opravy chladicí pumpy ISS",
+   "summary": "Kanadský astronaut Joshua Kutryk a Anil Menon z NASA zahájili ve čtvrtek výstup do vesmíru mimo Mezinárodní vesmírnou stanici. Misí byla výměna selhavé vnější chladicí pumpy, přičemž další výstup do vesmíru je naplánován na sobotu. Výstup do vesmíru byl prvním z několika plánovaných pro ISS.",
+   "whyItMatters": "Čerpadlo je součástí chladicího systému, který pomáhá zabránit přehřátí ISS.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Ruské útoky na Ukrajinu probíhají před vánočním příměřím",
+   "summary": "Ruské raketové a dronové útoky zasáhly Kyjev a další města na Ukrajině, přičemž zahynulo nejméně dvanáct až 20 lidí. Začalo křehké 48hodinové příměří mezi Ruskem a Ukrajinou, ačkoli obě strany obvinily druhou ze porušení.",
+   "whyItMatters": null,
    "location": "Ukrajina"
   },
-  "05d3c9af8cb0": {
-   "title": "USA a Čína prodlužují obchodní příměří o šest měsíců",
-   "summary": "Spojené státy a Čína se dohodly prodloužit své obchodní příměří známé jako Busanská dohoda o dalších šest měsíců. Americký prezident Donald Trump oznámil prodloužení ve středu a uvedl, že dohoda udržuje celní sazby nízké a zmírňuje vývozní omezení. Prodloužení má trvat do 10. července 2027.",
-   "whyItMatters": "Toto rozšíření zabraňuje nové eskalaci mezi dvěma největšími ekonomikami světa.",
+  "a9cb2ba94ae8": {
+   "title": "Sebevražedný atentátník zabil při pohřbu na severozápadě Pákistánu nejméně 27 lidí",
+   "summary": "Sebevražedný atentátník ve čtvrtek odpálil výbušnou vestu mezi truchlícími na pohřbu ve vesnici Qambar Khel v provincii Chajbar Pachtunchva. Při útoku zahynulo nejméně 27 lidí a asi 20 dalších bylo zraněno. K útoku se okamžitě nikdo nepřihlásil.",
+   "whyItMatters": "K útoku došlo v době, kdy pákistánské úřady čelí nárůstu militantního násilí a bezpečnostní síly v pohraniční provincii bojují s eskalujícím militantismem.",
+   "location": "Pákistán"
+  },
+  "7ee024a406af": {
+   "title": "Svržená bangladéšská premiérka Šejch Hasína plánuje v sobotu návrat do Bangladéše",
+   "summary": "Uprchlá bývalá premiérka šejcha Hasina plánuje v sobotu vrátit se do Bangladéše, uvedl její politický poradce. Podle zpráv ukončuje svůj exil v Indii po více než dvou letech. Hasina čelí ve své domovské zemi trestu smrti za zločiny proti lidskosti.",
+   "whyItMatters": "Její plánovaný návrat zvýšil politické napětí v Bangladéši.",
+   "location": "Bangladéš"
+  },
+  "a53392f81590": {
+   "title": "USA a Čína prodlužují obchodní příměří o šest měsíců do července 2027",
+   "summary": "Spojené státy a Čína se dohodly prodloužit své obchodní příměří o šest měsíců. Dohoda udržuje celní sazby nízké a zmírňuje vývozní omezení, jako jsou ta na čínské vzácné zeminy.",
+   "whyItMatters": "Toto rozšíření poskytuje globálním trhům dočasnou stabilitu navzdory pokračujícím napětím, včetně navrhovaných omezení USA týkajících se čipů.",
    "location": "Globální"
   },
-  "3d10d356ba38": {
-   "title": "Nový izraelský premiér se setkal s Trumpem na Floridě, aby projednal Írán a vztahy USA",
-   "summary": "Izraelský premiér Gadi Eisenkot se setkal s americkým prezidentem Donaldem Trumpem v Mar-a-Lago na Floridě. Na setkání byla projednána témata včetně války v Íránu a americké pomoci, což představuje posun od přístupu jeho předchůdce Benjamina Netanjahua.",
-   "whyItMatters": "Schůzka je vnímána jako pokus Eisenkota o obnovení izraelsko-amerických vztahů a mohla by ovlivnit regionální dynamiku, včetně indického balancování ve vztahu k Íránu.",
-   "location": "Spojené státy"
+  "e6c26763afd5": {
+   "title": "Nizozemský soud zakázal prodej chytrých brýlí Meta kvůli obavám o soukromí",
+   "summary": "Nizozemský soud nařídil společnosti Meta Platforms, aby okamžitě zastavila prodej svých chytrých brýlí v Nizozemsku. Rozsudek uvedl, že tyto zařízení představují nepřijatelnou hrozbu pro soukromí, a jako důvod uvedl možnost rozsáhlého tajného natáčení v důsledku diskrétního designu brýlí.",
+   "whyItMatters": "Prozatímní rozhodnutí je označováno za jedno z nejdalekosáhlejších na světě v této otázce.",
+   "location": "Nizozemsko"
   },
-  "0aec23f92fcc": {
-   "title": "SpaceX zpomalil službu Starlink na Ukrajině kvůli podezření na použití dronů",
-   "summary": "Společnost SpaceX v říjnu zavedla limity rychlosti pro svou satelitní internetovou službu Starlink na Ukrajině. Společnost uvedla, že k tomuto kroku došlo kvůli podezření na neoprávněné používání dronů ze strany Ukrajiny. Ukrajinští představitelé uvedli, že tyto omezení narušily vojenské operace proti Rusku.",
-   "whyItMatters": "Omezení vyvolala spor, do něhož byl zapojen ukrajinský prezident.",
-   "location": "Ukrajina"
+  "1c96f9fcb34b": {
+   "title": "Betlém slaví Vánoce uprostřed napětí a násilí na Západním břehu",
+   "summary": "Betlém na izraelsky okupovaném Západním břehu uspořádal vánoční oslavy s účastí palestinských křesťanských skautů. Sváteční atmosféra ve městě přichází po roce poznamenaném násilím na Západním břehu, pokračujícími izraelskými údery na Gazu a americko-izraelskou válkou proti Íránu. Fotoreportér dokumentující násilí na Západním břehu byl podle zpráv napaden během plnění služebního úkolu.",
+   "whyItMatters": null,
+   "location": "Západní břeh"
   },
-  "71eb62f96b8d": {
-   "title": "OSN schvaluje Catherine Pollardovou jako prozatímní generální tajemnici",
-   "summary": "Catherine Pollardová, guyanská diplomatka, byla ve středu složena přísaha jako prozatímní vedoucí představitelka Organizace spojených národů. Valné shromáždění ratifikovalo její jmenování do funkce generální tajemnice od 1. ledna do 28. února. Toto jmenování přichází po patové situaci mezi členy OSN ohledně nového šéfa.",
-   "whyItMatters": "OSN nebyla neschopna dohodnout se na novém šéfovi od roku 1961.",
-   "location": "Organizace spojených národů"
-  },
-  "ae075bca3880": {
-   "title": "Protesty v Bejrútu vedou k žhářství a blokádám silnic ze strany příznivců Hizballáhu",
-   "summary": "Protesty proti vládě v Bejrútu, do nichž jsou zapojeni příznivci skupiny Hizballáh podporované Íránem, zahrnovaly blokády silnic a spálení vánočního stromku. Tyto demonstrace narušily přístup k městskému letišti.",
-   "whyItMatters": "Protesty probíhají v době, kdy libanonská vláda usiluje o odzbrojení militantní skupiny.",
+  "72e8cd6e31b3": {
+   "title": "Hizballáh pozastavuje protesty na Vánoce uprostřed odsouzení ze strany vlády",
+   "summary": "Libanonská ozbrojená skupina Hizballáh oznámila, že od 24. do 25. prosince pozastaví své protivládní protesty. Tato pauza nastala poté, co premiér odsoudil výtržníky po zapálení vánočního stromu na Náměstí mučedníků v Bejrútu.",
+   "whyItMatters": null,
    "location": "Libanon"
   },
-  "7bb8cc0039a3": {
-   "title": "Americký soudce zastavil deportaci somálských uprchlíků administrativou Trumpa",
-   "summary": "Americký federální soudce vydal příkaz, který dočasně brání Trumpově administrativě deportovat více než 4 400 somálských imigrantů přijatých jako uprchlíci. K tomuto kroku došlo poté, co několik organizací na ochranu uprchlíků podalo žalobu proti plánu administrativy. Soudce vydal příkaz ve středu během posuzování právní výzvy.",
-   "whyItMatters": "K této akci dochází uprostřed opakované kritiky prezidenta Donalda Trumpa ohledně somálských uprchlíků.",
+  "12dcf798bb91": {
+   "title": "Tři mrtví, sedm zraněných při výbuchu taxíku v Damašku",
+   "summary": "Taxi explodovalo poblíž bezpečnostní kontroly v městské čtvrti Mazzeh v Damašku, což mělo za následek nejméně tři mrtvé a sedm zraněných. K incidentu došlo na Štědrý večer a žádná skupina se k výbuchu nepřihlásila.",
+   "whyItMatters": null,
+   "location": "Sýrie"
+  },
+  "d02e693e239d": {
+   "title": "Cestování během amerických svátků narušila vánoční bouře, která způsobila zpoždění letů",
+   "summary": "Velká zimní bouře přinesla do Spojených států během období svátečních cest silný déšť a vítr, což způsobilo narušení letů na Štědrý večer v New Yorku a na dalších místech. Některá letiště ve středozápadní části USA zažila zpoždění a pro pobřežní oblasti USA a Kanady byla vydána výstraha před povodněmi.",
+   "whyItMatters": "Bouře narušila cestování v rušném období roku.",
    "location": "Spojené státy"
-  },
-  "27e93f7e38d3": {
-   "title": "Finský stíhací letoun sestřelil bezpilotní objekt nad východní hranicí",
-   "summary": "Finský stíhací letoun sestřelil bezpilotní létající objekt nad střední Finskem poté, co překročil východní hranici s Ruskem. Úřady uvedly, že se objekt pravděpodobně jednalo o bezpilotní letoun nebo raketu, a k incidentu bylo zahájeno vyšetřování.",
-   "whyItMatters": "Tato událost je označována za velmi neobvyklý jev ve Finsku, které neprovedlo podobnou intercepci od laponské války v letech 1944–1945.",
-   "location": "Finsko"
-  },
-  "4dab65a1b2a5": {
-   "title": "Povodně související s El Niño uvěznily těžaře a vysídly tisíce lidí v Jižní Americe",
-   "summary": "Prudké deště spojené s rekordním jevem El Niño způsobily smrtící povodně v celé Jižní Americe. V Bolívii uvězly do bleskových povodní horníci, přičemž podle zpráv jich je uvězněno mezi 34 a 36. Povodně také vedly k vysídlení v Paraguayi a Peru.",
-   "whyItMatters": "Tato událost souvisí s neobvykle silným jevem El Niño, což je přirozeně se opakující vzorec počasí, který zahřívá tropický Tichý oceán.",
-   "location": "Jižní Amerika"
   }
  }
 }

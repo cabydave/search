@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-25",
+ "overview": "Mezi dnešní globální události patří pokračující geopolitické napětí, kdy ruské raketové a dronové útoky zasahují Ukrajinu před křehkým příměřím, a také prodloužení obchodního příměří mezi USA a Čínou. Další významné vývoje zahrnují mezinárodní právní rozhodnutí týkající se technologií, oslavy svátků uprostřed regionálního konfliktu a různé lokální incidenty po celém světě.",
+ "events": {
+  "2ce1868735c4": {
+   "title": "Astronaut provede na Štědrý večer výstup do vesmíru za účelem opravy chladicí pumpy ISS",
+   "summary": "Kanadský astronaut Joshua Kutryk a Anil Menon z NASA zahájili ve čtvrtek výstup do vesmíru mimo Mezinárodní vesmírnou stanici. Misí byla výměna selhavé vnější chladicí pumpy, přičemž další výstup do vesmíru je naplánován na sobotu. Výstup do vesmíru byl prvním z několika plánovaných pro ISS.",
+   "whyItMatters": "Čerpadlo je součástí chladicího systému, který pomáhá zabránit přehřátí ISS.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Ruské útoky na Ukrajinu probíhají před vánočním příměřím",
+   "summary": "Ruské raketové a dronové útoky zasáhly Kyjev a další města na Ukrajině, přičemž zahynulo nejméně dvanáct až 20 lidí. Začalo křehké 48hodinové příměří mezi Ruskem a Ukrajinou, ačkoli obě strany obvinily druhou ze porušení.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "a9cb2ba94ae8": {
+   "title": "Sebevražedný atentátník zabil při pohřbu na severozápadě Pákistánu nejméně 27 lidí",
+   "summary": "Sebevražedný atentátník ve čtvrtek odpálil výbušnou vestu mezi truchlícími na pohřbu ve vesnici Qambar Khel v provincii Chajbar Pachtunchva. Při útoku zahynulo nejméně 27 lidí a asi 20 dalších bylo zraněno. K útoku se okamžitě nikdo nepřihlásil.",
+   "whyItMatters": "K útoku došlo v době, kdy pákistánské úřady čelí nárůstu militantního násilí a bezpečnostní síly v pohraniční provincii bojují s eskalujícím militantismem.",
+   "location": "Pákistán"
+  },
+  "7ee024a406af": {
+   "title": "Svržená bangladéšská premiérka Šejch Hasína plánuje v sobotu návrat do Bangladéše",
+   "summary": "Uprchlá bývalá premiérka šejcha Hasina plánuje v sobotu vrátit se do Bangladéše, uvedl její politický poradce. Podle zpráv ukončuje svůj exil v Indii po více než dvou letech. Hasina čelí ve své domovské zemi trestu smrti za zločiny proti lidskosti.",
+   "whyItMatters": "Její plánovaný návrat zvýšil politické napětí v Bangladéši.",
+   "location": "Bangladéš"
+  },
+  "a53392f81590": {
+   "title": "USA a Čína prodlužují obchodní příměří o šest měsíců do července 2027",
+   "summary": "Spojené státy a Čína se dohodly prodloužit své obchodní příměří o šest měsíců. Dohoda udržuje celní sazby nízké a zmírňuje vývozní omezení, jako jsou ta na čínské vzácné zeminy.",
+   "whyItMatters": "Toto rozšíření poskytuje globálním trhům dočasnou stabilitu navzdory pokračujícím napětím, včetně navrhovaných omezení USA týkajících se čipů.",
+   "location": "Globální"
+  },
+  "e6c26763afd5": {
+   "title": "Nizozemský soud zakázal prodej chytrých brýlí Meta kvůli obavám o soukromí",
+   "summary": "Nizozemský soud nařídil společnosti Meta Platforms, aby okamžitě zastavila prodej svých chytrých brýlí v Nizozemsku. Rozsudek uvedl, že tyto zařízení představují nepřijatelnou hrozbu pro soukromí, a jako důvod uvedl možnost rozsáhlého tajného natáčení v důsledku diskrétního designu brýlí.",
+   "whyItMatters": "Prozatímní rozhodnutí je označováno za jedno z nejdalekosáhlejších na světě v této otázce.",
+   "location": "Nizozemsko"
+  },
+  "1c96f9fcb34b": {
+   "title": "Betlém slaví Vánoce uprostřed napětí a násilí na Západním břehu",
+   "summary": "Betlém na izraelsky okupovaném Západním břehu uspořádal vánoční oslavy s účastí palestinských křesťanských skautů. Sváteční atmosféra ve městě přichází po roce poznamenaném násilím na Západním břehu, pokračujícími izraelskými údery na Gazu a americko-izraelskou válkou proti Íránu. Fotoreportér dokumentující násilí na Západním břehu byl podle zpráv napaden během plnění služebního úkolu.",
+   "whyItMatters": null,
+   "location": "Západní břeh"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hizballáh pozastavuje protesty na Vánoce uprostřed odsouzení ze strany vlády",
+   "summary": "Libanonská ozbrojená skupina Hizballáh oznámila, že od 24. do 25. prosince pozastaví své protivládní protesty. Tato pauza nastala poté, co premiér odsoudil výtržníky po zapálení vánočního stromu na Náměstí mučedníků v Bejrútu.",
+   "whyItMatters": null,
+   "location": "Libanon"
+  },
+  "12dcf798bb91": {
+   "title": "Tři mrtví, sedm zraněných při výbuchu taxíku v Damašku",
+   "summary": "Taxi explodovalo poblíž bezpečnostní kontroly v městské čtvrti Mazzeh v Damašku, což mělo za následek nejméně tři mrtvé a sedm zraněných. K incidentu došlo na Štědrý večer a žádná skupina se k výbuchu nepřihlásila.",
+   "whyItMatters": null,
+   "location": "Sýrie"
+  },
+  "d02e693e239d": {
+   "title": "Cestování během amerických svátků narušila vánoční bouře, která způsobila zpoždění letů",
+   "summary": "Velká zimní bouře přinesla do Spojených států během období svátečních cest silný déšť a vítr, což způsobilo narušení letů na Štědrý večer v New Yorku a na dalších místech. Některá letiště ve středozápadní části USA zažila zpoždění a pro pobřežní oblasti USA a Kanady byla vydána výstraha před povodněmi.",
+   "whyItMatters": "Bouře narušila cestování v rušném období roku.",
+   "location": "Spojené státy"
+  }
+ }
+}

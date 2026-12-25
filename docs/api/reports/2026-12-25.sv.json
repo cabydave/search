@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2026-12-25",
+ "overview": "Dagens globala händelser inkluderar pågående geopolitiska spänningar, där ryska missil- och drönarangrepp träffar Ukraina inför en sårbar vapenvila, samt att USA och Kina förlänger en handelsvila. Andra betydande utvecklingar omfattar internationella rättsliga avgöranden om teknik, helgdagsfiranden mitt i regional konflikt och olika lokala händelser över hela världen.",
+ "events": {
+  "2ce1868735c4": {
+   "title": "Astronaut genomför juldagsrymdvandring för att reparera ISS:s kylpump",
+   "summary": "Den kanadensiske astronauten Joshua Kutryk och NASAs Anil Menon påbörjade en rymdpromenad utanför Internationella rymdstationen på torsdagen. Uppdraget innebar att byta ut en defekt extern kylpump, med en uppföljande rymdpromenad planerad till lördag. Rymdpromenaden var den första av flera som är planerade för ISS.",
+   "whyItMatters": "Pumpen är en del av ett kylsystem som hjälper till att förhindra att ISS överhettas.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Ryska attacker mot Ukraina äger rum inför julsveppen",
+   "summary": "Ryska missil- och drönarangrepp har träffat Kiev och andra städer i Ukraina, vilket har lett till att minst ett dussin till 20 personer har dödats. Ett skört vapenvila på 48 timmar mellan Ryssland och Ukraina har inletts, även om båda sidor har anklagat den andra för överträdelser.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "a9cb2ba94ae8": {
+   "title": "Självmordsbombare dödar minst 27 vid begravning i nordvästra Pakistan",
+   "summary": "En självmordsbombare detonerade en sprängväst bland sörjande vid en begravning i byn Qambar Khel, provinsen Khyber Pakhtunkhwa, på torsdagen. Attacken dödade minst 27 personer och sårade cirka 20 andra. Det fanns inget omedelbart ansvarstagande för attacken.",
+   "whyItMatters": "Attacken inträffade samtidigt som pakistanska myndigheter står inför en ökning av militant våld, och säkerhetsstyrkor i gränsprovinsen bekämpar en intensifierande militans.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Avsatt bangladeshisk premiärminister Sheikh Hasina planerar återkomst till Bangladesh på lördag",
+   "summary": "Den flyende tidigare premiärministern Sheikh Hasina planerar att återvända till Bangladesh på lördag, enligt hennes politiska medarbetare. Enligt uppgift avslutar hon sitt exil i Indien efter mer än två år. Hasina riskerar dödsstraff i sitt hemland för brott mot mänskligheten.",
+   "whyItMatters": "Hennes planerade återkomst har förstärkt de politiska spänningarna i Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "USA och Kina förlänger handelsvilan med sex månader till juli 2027",
+   "summary": "Förenta staterna och Kina har kommit överens om att förlänga sitt handelsvapenvila med sex månader. Avtalet håller tullsatserna låga och mildrar exportrestriktioner, såsom de som gäller Kinas sällsynta jordartsmetaller.",
+   "whyItMatters": "Utvidgningen erbjuder tillfällig stabilitet för de globala marknaderna trots pågående spänningar, inklusive föreslagna amerikanska begränsningar av chip.",
+   "location": "Global"
+  },
+  "e6c26763afd5": {
+   "title": "Nederländsk domstol förbjuder försäljning av Meta-smartglasögon på grund av integritetsfarhågor",
+   "summary": "En nederländsk domstol beordrade Meta Platforms att omedelbart upphöra med försäljningen av sina smarta glasögon i Nederländerna. Domslutet anförde att enheterna utgjorde ett oacceptabelt hot mot integriteten och hänvisade till risken för omfattande hemlig filmning på grund av glasögonens diskreta design.",
+   "whyItMatters": "Det preliminära beslutet noteras som ett av världens mest genomgripande i denna fråga.",
+   "location": "Nederländerna"
+  },
+  "1c96f9fcb34b": {
+   "title": "Betlehem firar jul mitt i spänningar och våld på Västbanken",
+   "summary": "Bethlehem, i den israeliskt ockuperade Västbanken, höll julfiranden med palestinska kristna scouter. Stadens festliga stämning kommer efter ett år präglat av våld på Västbanken, pågående israeliska attacker mot Gaza och det amerikansko-israeliska kriget mot Iran. En fotojournalist som dokumenterade våldet på Västbanken ska enligt uppgift ha blivit attackerad medan han var ute i uppdrag.",
+   "whyItMatters": null,
+   "location": "Västbanken"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hezbollah pausar protester för jul mitt under regeringens fördömande",
+   "summary": "Den libanesiska beväpnade gruppen Hizbollah tillkännagav att den skulle uppskjuta sina regeringskritiska protester den 24 och 25 december. Denna paus inträffade efter att premiärministern fördömt upploppare i samband med att en julgran brändes ner på Martyrernas torg i Beirut.",
+   "whyItMatters": null,
+   "location": "Libanon"
+  },
+  "12dcf798bb91": {
+   "title": "Tre döda, sju skadade i taxexplosion i Damaskus",
+   "summary": "En taxi exploderade nära en säkerhetskontrollpunkt i Mazzeh-distriktet i Damaskus, vilket ledde till minst tre dödsfall och sju skadade. Händelsen inträffade på julafton, och ingen grupp har tagit ansvar för explosionen.",
+   "whyItMatters": null,
+   "location": "Syrien"
+  },
+  "d02e693e239d": {
+   "title": "USA:s semesterresor störda av julstorm som orsakar flygförseningar",
+   "summary": "En stor vinterstorm förde kraftigt regn och vind till USA under semesterresperioden, vilket orsakade flygstörningar på julafton i New York och andra platser. Vissa flygplatser i USA:s Mellanväst upplevde förseningar, och översvämningsvarningar utfärdades för kustområden i USA och Kanada.",
+   "whyItMatters": "Stormen störde resandet under en hektisk tid på året.",
+   "location": "Förenta staterna"
+  }
+ }
+}

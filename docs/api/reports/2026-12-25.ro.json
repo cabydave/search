@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "ro",
+ "date": "2026-12-25",
+ "overview": "Evenimentele globale de astăzi includ tensiunile geopolitice continue, cu atacuri rusești cu rachete și drone asupra Ucrainei înaintea unui armistițiu fragil, precum și prelungirea unei pauze comerciale de către SUA și China. Alte evoluții semnificative vizează hotărâri juridice internaționale privind tehnologia, sărbătoririle de sărbători în contextul unui conflict regional și diverse incidente localizate la nivel mondial.",
+ "events": {
+  "2ce1868735c4": {
+   "title": "Un astronaut efectuează o plimbare în spațiu în ajunul Crăciunului pentru a repara pompa de răcire a ISS",
+   "summary": "Astronautul canadian Joshua Kutryk și Anil Menon de la NASA au început joi o plimbare în spațiu în afara Stației Spațiale Internaționale. Misiunea a presupus înlocuirea unei pompe externe de răcire defecte, urmând să aibă loc vineri o altă plimbare în spațiu. Plimbarea în spațiu a fost prima dintre mai multe planificate pentru ISS.",
+   "whyItMatters": "Pompa face parte dintr-un sistem de răcire care ajută la menținerea ISS sub temperaturi ridicate.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Atacurile rusești asupra Ucrainei au loc înaintea încetării focului de Crăciun",
+   "summary": "Atacurile rusești cu rachete și drone au lovit Kievul și alte orașe din Ucraina, provocând cel puțin o duzină până la 20 de morți. A început un fragile armistițiu de 48 de ore între Rusia și Ucraina, deși ambele părți l-au acuzat pe celălalt de încălcări.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "a9cb2ba94ae8": {
+   "title": "Un atentator sinucigaș ucide cel puțin 27 de persoane la o înmormântare din nord-vestul Pakistanului",
+   "summary": "Un atentator sinucigaș a detonat o vestă explozivă printre cei care participau la doliu la un înmormântare în satul Qambar Khel, provincia Khyber Pakhtunkhwa, joi. Atacul a ucis cel puțin 27 de persoane și a rănit aproximativ alte 20. Nu a existat o revendicare imediată de responsabilitate pentru atac.",
+   "whyItMatters": "Atacul a avut loc în contextul în care autoritățile pakistaneze se confruntă cu o creștere a violenței militante, iar forțele de securitate din provincia de la graniță luptă împotriva militantismului în intensificare.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Prim-ministrul bangladezez înlăturat, Sheikh Hasina, plănuiește să se întoarcă în Bangladesh sâmbătă",
+   "summary": "Fostul prim-ministru fugitiv Sheikh Hasina intenționează să se întoarcă în Bangladesh sâmbătă, potrivit consilierului său politic. Se spune că își încheie exilul în India după mai bine de doi ani. Hasina se confruntă cu o sentință de moarte în țara sa natală pentru crime împotriva umanității.",
+   "whyItMatters": "Întoarcerea ei planificată a intensificat tensiunile politice din Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "Statele Unite și China prelungesc trupeul comercial cu șase luni, până în iulie 2027",
+   "summary": "Statele Unite și China au convenit să prelungească tregua comercială cu șase luni. Acordul menține ratele tarifare la un nivel scăzut și relaxează restricțiile la export, cum ar fi cele privind elementele rare ale Chinei.",
+   "whyItMatters": "Extinderea oferă stabilitate temporară piețelor globale, în ciuda tensiunilor continue, inclusiv a restricțiilor propuse de SUA privind cipurile.",
+   "location": "Global"
+  },
+  "e6c26763afd5": {
+   "title": "Curtea olandeză interzice vânzarea ochelarilor inteligenți Meta din cauza preocupărilor privind confidențialitatea",
+   "summary": "Un tribunal olandez a ordonat Meta Platforms să oprească imediat vânzarea ochelarilor săi inteligenți în Olanda. Hotărârea a precizat că dispozitivele reprezentau o amenințare inacceptabilă la adresa intimității, invocând posibilitatea unei filmări secrete pe scară largă din cauza designului discret al ochelarilor.",
+   "whyItMatters": "Hotărârea provizorie este menționată ca una dintre cele mai ample din lume în ceea ce privește această problemă.",
+   "location": "Olanda"
+  },
+  "1c96f9fcb34b": {
+   "title": "Betleem sărbătorește Crăciunul în contextul tensiunilor și al violenței din Cisiordania",
+   "summary": "Bethleem, din Cisiordania ocupată de Israel, a găzduit celebrări de Crăciun la care au participat scouturi creștine palestiniene. Atmosfera festivă din oraș survine după un an marcat de violențe în Cisiordania, de atacuri israeliene continue asupra Gazei și de războiul SUA-Israel împotriva Iranului. Un fotojurnalist care documenta violențele din Cisiordania ar fi fost atacat în timp ce își desfășura misiunea.",
+   "whyItMatters": null,
+   "location": "Cisiordania"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hezbollah suspendă protestele pentru Crăciun în contextul condamnării guvernului",
+   "summary": "Gruparea armată libaneză Hezbollah a anunțat că va suspenda protestele sale anti-guvernamentale pe 24 și 25 decembrie. Această pauză a avut loc după ce prim-ministrul a condamnat tulburătorii în urma incendierilor unui brad de Crăciun din Piața Martirilor din Beirut.",
+   "whyItMatters": null,
+   "location": "Liban"
+  },
+  "12dcf798bb91": {
+   "title": "Trei morți, șapte răniți în explozia unui taxi din Damasc",
+   "summary": "Un taxi a explodat lângă un punct de control de securitate din cartierul Mazzeh din Damasc, provocând cel puțin trei decese și șapte răniți. Incidentul a avut loc în ajunul Crăciunului, iar nicio grupare nu și-a asumat responsabilitatea pentru explozie.",
+   "whyItMatters": null,
+   "location": "Siria"
+  },
+  "d02e693e239d": {
+   "title": "Călătoriile de sărbători în SUA perturbate de furtuna de Crăciun care provoacă întârzieri ale zborurilor",
+   "summary": "O furtună majoră de iarnă a adus ploi abundente și vânt puternic în Statele Unite în perioada călătoriilor de sărbători, provocând perturbări ale zborurilor în ajunul Crăciunului la New York și în alte locații. Unele aeroporturi din Midwest-ul Statelor Unite au înregistrat întârzieri, iar avertismente de inundații au fost emise pentru zonele costiere ale Statelor Unite și Canada.",
+   "whyItMatters": "Furtuna a perturbat deplasările într-o perioadă aglomerată a anului.",
+   "location": "Statele Unite"
+  }
+ }
+}

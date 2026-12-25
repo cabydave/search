@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-24",
- "overview": "Peristiwa global hari ini mencakup operasi militer yang masih berlangsung di Ukraina, seiring dengan perkembangan diplomatik dalam perdagangan antara AS dan Tiongkok. Berita penting lainnya meliputi kerusuhan politik di Beirut, tantangan hukum terkait deportasi pengungsi di AS, serta banjir parah di seluruh Amerika Selatan yang terkait dengan El Niño.",
+ "date": "2026-12-25",
+ "overview": "Peristiwa global hari ini mencakup ketegangan geopolitik yang masih berlangsung, dengan serangan rudal dan drone Rusia yang menghantam Ukraina menjelang gencatan senjata yang rapuh, serta Amerika Serikat dan Tiongkok memperpanjang gencatan senjata perdagangan. Perkembangan penting lainnya meliputi putusan hukum internasional terkait teknologi, perayaan hari raya di tengah konflik regional, dan berbagai insiden lokal di seluruh dunia.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Serangan Rusia menghantam Ukraina sebelum gencatan senjata Natal yang dijadwalkan",
-   "summary": "Rudal dan drone Rusia menyerang Kyiv serta kota-kota lain di Ukraina dalam 24 jam terakhir, menyebabkan warga sipil tewas dan terluka. Serangan-serangan ini terjadi hanya beberapa jam sebelum gencatan senjata Natal yang merupakan bagian dari kesepakatan tiga tahap pertama dijadwalkan mulai berlaku.",
-   "whyItMatters": "Para ahli telah membahas potensi gencatan senjata Natal untuk mengarah pada gencatan senjata yang lebih lama.",
+  "2ce1868735c4": {
+   "title": "Astronaut Melakukan Jalan Luar Angkasa Malam Natal untuk Memperbaiki Pompa Pendingin ISS",
+   "summary": "Astronaut Kanada Joshua Kutryk dan Anil Menon dari NASA memulai jalan di luar angkasa di luar Stasiun Luar Angkasa Internasional pada hari Kamis. Misi tersebut melibatkan penggantian pompa pendingin eksternal yang rusak, dengan jalan di luar angkasa lanjutan yang dijadwalkan pada hari Sabtu. Jalan di luar angkasa itu merupakan yang pertama dari sejumlah jalan di luar angkasa yang direncanakan untuk ISS.",
+   "whyItMatters": "Pompa tersebut merupakan bagian dari sistem pendingin yang membantu mencegah ISS dari panas berlebih.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Serangan Rusia terhadap Ukraina Terjadi Menjelang Gencatan Senjata Natal",
+   "summary": "Serangan rudal dan drone Rusia menghantam Kyiv dan kota-kota lain di Ukraina, menyebabkan sedikitnya dua belas hingga 20 orang tewas. Gencatan senjata rapuh selama 48 jam antara Rusia dan Ukraina telah dimulai, meskipun kedua pihak saling menuduh melakukan pelanggaran.",
+   "whyItMatters": null,
    "location": "Ukraina"
   },
-  "05d3c9af8cb0": {
-   "title": "AS dan Tiongkok Perpanjang Gencatan Senjata Perdagangan Selama Enam Bulan",
-   "summary": "Amerika Serikat dan Tiongkok telah sepakat memperpanjang gencatan senjata perdagangan mereka, yang dikenal sebagai Perjanjian Busan, selama enam bulan lagi. Presiden AS Donald Trump mengumumkan perpanjangan tersebut pada hari Rabu, dengan menyatakan bahwa perjanjian itu menjaga tarif tetap rendah dan meringankan pembatasan ekspor. Perpanjangan ini akan berlaku hingga 10 Juli 2027.",
-   "whyItMatters": "Perpanjangan tersebut mencegah eskalasi baru antara dua ekonomi terbesar di dunia.",
+  "a9cb2ba94ae8": {
+   "title": "Pembom Bunuh Diri Menewaskan Setidaknya 27 Orang di Pemakaman di Pakistan Barat Laut",
+   "summary": "Seorang pelaku bom bunuh diri meledakkan rompi peledak di tengah para pelayat dalam sebuah pemakaman di desa Qambar Khel, provinsi Khyber Pakhtunkhwa, pada hari Kamis. Serangan itu menewaskan setidaknya 27 orang dan melukai sekitar 20 orang lainnya. Belum ada klaim tanggung jawab atas serangan tersebut secara langsung.",
+   "whyItMatters": "Serangan tersebut terjadi saat otoritas Pakistan menghadapi lonjakan kekerasan militan, dan pasukan keamanan di provinsi perbatasan sedang berjuang melawan militansi yang semakin meningkat.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Perdana Menteri Bangladesh yang Digulingkan, Sheikh Hasina, Berencana Kembali ke Bangladesh pada Sabtu",
+   "summary": "Mantan Perdana Menteri yang buron, Sheikh Hasina, berencana kembali ke Bangladesh pada hari Sabtu, menurut asistennya di bidang politik. Ia dilaporkan akan mengakhiri pengasingannya di India setelah lebih dari dua tahun. Hasina menghadapi hukuman mati di negara asalnya atas kejahatan terhadap kemanusiaan.",
+   "whyItMatters": "Kembalinya yang telah direncanakan itu telah meningkatkan ketegangan politik di Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "AS dan Tiongkok Perpanjang Gencatan Senjata Perdagangan Selama Enam Bulan Hingga Juli 2027",
+   "summary": "Amerika Serikat dan Tiongkok telah sepakat untuk memperpanjang gencatan senjata perdagangan mereka selama enam bulan. Kesepakatan tersebut menjaga tarif tetap rendah dan melonggarkan pembatasan ekspor, seperti yang berlaku terhadap unsur tanah jarang Tiongkok.",
+   "whyItMatters": "Perpanjangan tersebut memberikan stabilitas sementara bagi pasar global meskipun ketegangan masih berlanjut, termasuk rencana pembatasan chip oleh AS.",
    "location": "Global"
   },
-  "3d10d356ba38": {
-   "title": "Perdana Menteri Israel Baru Bertemu Trump di Florida untuk membahas Iran dan Hubungan AS",
-   "summary": "Perdana Menteri Israel Gadi Eisenkot bertemu dengan Presiden AS Donald Trump di Mar-a-Lago, Florida. Pertemuan tersebut membahas topik-topik termasuk perang di Iran dan bantuan AS, menandai pergeseran dari pendekatan pendahulunya, Benjamin Netanyahu.",
-   "whyItMatters": "Pertemuan tersebut dipandang sebagai upaya Eisenkot untuk mereset hubungan Israel dengan AS dan dapat memengaruhi dinamika regional, termasuk upaya India dalam menjaga keseimbangan terkait Iran.",
+  "e6c26763afd5": {
+   "title": "Pengadilan Belanda Melarang Penjualan Kacamata Pintar Meta karena Kekhawatiran Privasi",
+   "summary": "Pengadilan Belanda memerintahkan Meta Platforms untuk segera menghentikan penjualan kacamata pintarnya di Belanda. Putusan tersebut menyatakan bahwa perangkat-perangkat tersebut menimbulkan ancaman terhadap privasi yang tidak dapat diterima, dengan alasan potensi perekaman rahasia secara luas akibat desain kacamata yang tidak mencolok.",
+   "whyItMatters": "Putusan sementara ini dicatat sebagai salah satu yang paling berdampak luas di dunia terkait isu ini.",
+   "location": "Belanda"
+  },
+  "1c96f9fcb34b": {
+   "title": "Bethlehem Merayakan Natal di Tengah Ketegangan dan Kekerasan di Tepi Barat",
+   "summary": "Bethlehem, di Tepi Barat yang diduduki Israel, menggelar perayaan Natal yang melibatkan pramuka Kristen Palestina. Suasana hari raya di kota itu muncul setelah tahun yang ditandai dengan kekerasan di Tepi Barat, serangan Israel yang terus berlanjut terhadap Gaza, dan perang AS-Israel melawan Iran. Seorang fotografer jurnalistik yang mendokumentasikan kekerasan di Tepi Barat dilaporkan diserang saat sedang menjalankan tugas.",
+   "whyItMatters": null,
+   "location": "Pantai Barat"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hezbollah Menunda Aksi Protes untuk Natal di Tengah Kecaman Pemerintah",
+   "summary": "Kelompok bersenjata Lebanon, Hizbullah, mengumumkan akan menangguhkan protes anti-pemerintahnya pada 24 dan 25 Desember. Jeda ini terjadi setelah Perdana Menteri mengutuk para perusuh menyusul pembakaran pohon Natal di Alun-alun Para Syuhada, Beirut.",
+   "whyItMatters": null,
+   "location": "Libanon"
+  },
+  "12dcf798bb91": {
+   "title": "Tiga Tewas, Tujuh Terluka dalam Ledakan Taksi di Damaskus",
+   "summary": "Sebuah taksi meledak di dekat pos pemeriksaan keamanan di distrik Mazzeh, Damaskus, menyebabkan sedikitnya tiga orang tewas dan tujuh orang terluka. Insiden tersebut terjadi pada Malam Natal, dan belum ada kelompok yang mengaku bertanggung jawab atas ledakan itu.",
+   "whyItMatters": null,
+   "location": "Suriah"
+  },
+  "d02e693e239d": {
+   "title": "Perjalanan Liburan di AS Terganggu oleh Badai Natal yang Menyebabkan Keterlambatan Penerbangan",
+   "summary": "Badai musim dingin besar membawa hujan lebat dan angin kencang ke Amerika Serikat selama periode perjalanan liburan, menyebabkan gangguan penerbangan pada Malam Natal di New York dan lokasi lainnya. Beberapa bandara di Midwest AS mengalami keterlambatan, dan peringatan banjir dikeluarkan untuk wilayah pesisir AS dan Kanada.",
+   "whyItMatters": "Badai mengganggu perjalanan pada masa yang sibuk dalam setahun.",
    "location": "Amerika Serikat"
-  },
-  "0aec23f92fcc": {
-   "title": "SpaceX Melambatkan Layanan Starlink di Ukraina Akibat Diduga Penggunaan Drone",
-   "summary": "SpaceX memberlakukan batas kecepatan pada layanan internet satelit Starlink-nya di Ukraina pada bulan Oktober. Perusahaan menyatakan tindakan tersebut disebabkan oleh dugaan penggunaan drone tanpa izin oleh Ukraina. Pejabat Ukraina menyatakan bahwa pembatasan-pembatasan ini mengganggu operasi militer terhadap Rusia.",
-   "whyItMatters": "Pembatasan tersebut memicu sengketa yang melibatkan presiden Ukraina.",
-   "location": "Ukraina"
-  },
-  "71eb62f96b8d": {
-   "title": "PBB Menyetujui Catherine Pollard sebagai Sekretaris Jenderal Pelaksana",
-   "summary": "Catherine Pollard, seorang diplomat Guyana, dilantik sebagai pemimpin sementara Perserikatan Bangsa-Bangsa pada hari Rabu. Majelis Umum meratifikasi penunjukannya untuk menjabat sekretaris jenderal dari 1 Januari hingga 28 Februari. Penunjukan ini menyusul kebuntuan di antara anggota PBB mengenai kepala baru.",
-   "whyItMatters": "PBB belum mampu mencapai kesepakatan mengenai kepala baru sejak tahun 1961.",
-   "location": "Perserikatan Bangsa-Bangsa"
-  },
-  "ae075bca3880": {
-   "title": "Protes di Beirut Berujung pada Pembakaran dan Pemblokiran Jalan oleh Pendukung Hezbollah",
-   "summary": "Protes terhadap pemerintah di Beirut, yang melibatkan pendukung kelompok Hizbullah yang didukung Iran, telah menyebabkan blokade jalan dan pembakaran pohon Natal. Aksi demonstrasi ini telah mengganggu akses ke bandara kota tersebut.",
-   "whyItMatters": "Protes-protes ini terjadi saat pemerintah Lebanon berupaya melucuti senjata kelompok militan.",
-   "location": "Lebanon"
-  },
-  "7bb8cc0039a3": {
-   "title": "Hakim AS Menghentikan Pengusiran Pengungsi Somalia oleh Pemerintahan Trump",
-   "summary": "Seorang hakim federal AS mengeluarkan perintah yang secara sementara melarang pemerintahan Trump untuk mendeporasi lebih dari 4.400 imigran Somalia yang diterima sebagai pengungsi. Langkah ini diambil setelah sejumlah organisasi pengungsi mengajukan gugatan terhadap rencana pemerintah tersebut. Hakim mengeluarkan perintah itu pada hari Rabu saat mempertimbangkan tantangan hukum.",
-   "whyItMatters": "Tindakan tersebut terjadi di tengah kritik berulang dari Presiden Donald Trump terkait pengungsi Somalia.",
-   "location": "Amerika Serikat"
-  },
-  "2102ebb92400": {
-   "title": "Inggris dan AS Mendesak Pembebasan Jimmy Lai Saat Dirawat di Rumah Sakit",
-   "summary": "Laporan menyebutkan bahwa taipan media Hong Kong Jimmy Lai, warga negara Inggris, telah dibawa ke rumah sakit saat menjalani hukuman 20 tahun berdasarkan undang-undang keamanan nasional yang diberlakukan Beijing. Para aktivis dan politisi telah mendesak pemerintah Inggris untuk menanggapi kekhawatiran terkait kesehatannya.",
-   "whyItMatters": "Keluarganya telah memperingatkan tentang kondisi kesehatannya yang semakin memburuk saat dipenjara.",
-   "location": "Hong Kong"
-  },
-  "27e93f7e38d3": {
-   "title": "Pesawat Tempur Finlandia Menembak Jatuh Objek Tak Berawak di Atas Perbatasan Timur",
-   "summary": "Sebuah jet tempur Finlandia menembak jatuh objek terbang tak berawak di atas Finlandia tengah setelah objek tersebut melintasi perbatasan timur dengan Rusia. Pejabat menyatakan bahwa objek tersebut kemungkinan merupakan pesawat tak berawak atau rudal, dan penyelidikan telah dilakukan terhadap insiden tersebut.",
-   "whyItMatters": "Peristiwa ini dicatat sebagai kejadian yang sangat tidak biasa di Finlandia, yang belum melakukan penyelamatan serupa sejak Perang Lapland tahun 1944-1945.",
-   "location": "Finlandia"
-  },
-  "4dab65a1b2a5": {
-   "title": "Banjir Terkait El Niño Menjebak Para Penambang dan Menggeser Ribuan Orang di Amerika Selatan",
-   "summary": "Hujan lebat yang terkait dengan El Niño rekor telah menyebabkan banjir mematikan di seluruh Amerika Selatan. Di Bolivia, banjir bandang telah mengurung para penambang, dengan laporan yang bervariasi antara 34 hingga 36 orang terperangkap. Banjir tersebut juga menyebabkan orang-orang mengungsi di Paraguay dan Peru.",
-   "whyItMatters": "Peristiwa ini terkait dengan El Niño yang luar biasa kuat, sebuah pola cuaca yang terjadi secara alami dan memanaskan Samudra Pasifik tropis.",
-   "location": "Amerika Selatan"
   }
  }
 }

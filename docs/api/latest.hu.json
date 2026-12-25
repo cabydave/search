@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-24",
- "overview": "A nap globális eseményei között szerepelnek az Ukrajnában folyamatban lévő katonai műveletek, valamint a USA és Kína közötti kereskedelemben bekövetkező diplomáciai fejlemények. További jelentős hírek közé tartozik a politikai zavargás Bejrútban, a menekültek kiutasításával kapcsolatos jogi kihívások az Egyesült Államokban, valamint az El Niño-hoz kapcsolódó súlyos árvizek Dél-Amerikában.",
+ "date": "2026-12-25",
+ "overview": "A mai globális események közé tartoznak a folyamatos geopolitikai feszültségek – amelyek során orosz rakétai és drónos támadások érik Ukrajnát egy törékeny fegyverszünet előtt –, valamint az, hogy az Egyesült Államok és Kína meghosszabbította a kereskedelmi fegyverszünetet. További jelentős fejlemények közé tartoznak a technológiára vonatkozó nemzetközi jogi ítéletek, a regionális konfliktus közepette zajló ünneplések, valamint a világ szerte előforduló különféle helyi incidensek.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Orosz támadások érik Ukrajnát a tervezett karácsonyi fegyverszünetek előtt",
-   "summary": "Orosz rakéták és drónok támadták Kijevet és Ukrajna más városait az elmúlt 24 órában, halálos áldozatokat és sebesülteket okozva civilek körében. Ezek a támadások mindössze néhány órával azelőtt történtek, hogy hatályba lépjen a három tárgyalt karácsonyi fegyverszünet elsője.",
-   "whyItMatters": "A szakértők megvitatták, hogy a karácsonyi fegyverszünet hosszabb fegyverszünethez vezethet-e.",
+  "2ce1868735c4": {
+   "title": "Az űrhajós karácsonyeste űrsétát végez az ISS hűtőszivattyújának javítása érdekében",
+   "summary": "A kanadai űrhajós, Joshua Kutryk és a NASA Anil Menonje csütörtökön külső űrsétát kezdett az Nemzetközi Űrállomás külvilágában. A misszió magában foglalta egy meghibásodott külső hűtőszivattyú cseréjét, a következő külső űrsétát pedig szombatra tervezték. A külső űrsétta az volt az első több közül, amelyet az ISS-re terveztek.",
+   "whyItMatters": "A szivattyú egy hűtőrendszer része, amely segít megakadályozni, hogy az ISS túlmelegedjen.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Oroszország ukrajnai támadásai a karácsonyi fegyverszünet előtt történnek",
+   "summary": "Orosz rakétai és drónos támadások érték Kijevet és más ukrán városokat, aminek következtében legalább tucatnyi, legfeljebb 20 ember halt meg. Megkezdődött az Oroszország és Ukrajna közötti törékeny 48 órás fegyverszünet, bár mindkét fél a másikat megsértésekkel vádolta.",
+   "whyItMatters": null,
    "location": "Ukrajna"
   },
-  "05d3c9af8cb0": {
-   "title": "Az Egyesült Államok és Kína hat hónapra meghosszabbítja a kereskedelmi fegyverszünetet",
-   "summary": "Az Egyesült Államok és Kína megállapodott abban, hogy a Busan-i Megállapodás néven ismert kereskedelmi fegyverszünetüket további hat hónappal meghosszabbítják. Az amerikai elnök, Donald Trump szerdán jelentette be a meghosszabbítást, mondván, hogy a megállapodás alacsonyan tartja a vámokat, és enyhíti az exportkorlátozásokat. A meghosszabbítás 2027. július 10-ig tart.",
-   "whyItMatters": "A kiterjesztés elkerüli az újabb fokozódást a világ két legnagyobb gazdasága között.",
+  "a9cb2ba94ae8": {
+   "title": "Öngyilkos merénylő legalább 27 embert öl meg Pakisztán északnyugati részén egy temetésen",
+   "summary": "Egy öngyilkos merénylő csütörtökön robbanóövvel robbantott a gyászolók között egy temetésen Qambar Khel faluban, a Khyber Pakhtunkhwa tartományban. A támadásban legalább 27 ember halt meg, és mintegy 20 másikat sérültek meg. Nem jelent meg azonnal felelősségvállalás a támadásért.",
+   "whyItMatters": "A támadás akkor történt, amikor a pakisztáni hatóságok a militáns erőszak növekedésével néznek szembe, és a határprovinciában lévő biztonsági erők egyre fokozódó militánssággal harcolnak.",
+   "location": "Pakisztán"
+  },
+  "7ee024a406af": {
+   "title": "Elmozdított bangladesi miniszterelnök, Sheikh Hasina szombaton tervezi visszatérését Bangladesbe",
+   "summary": "A menekült volt miniszterelnök, Sheikh Hasina szombaton tervezi visszatérni Bangladesbe – jelentette saját politikai tanácsadója. Úgy tudni, több mint két év után véget veti Indiai száműzetésének. Hasinát hazájában halálbüntetés fenyegeti emberiség elleni bűncselekmények miatt.",
+   "whyItMatters": "Tervezett visszatérése fokozta a politikai feszültségeket Bangladesben.",
+   "location": "Bangladesz"
+  },
+  "a53392f81590": {
+   "title": "Az Egyesült Államok és Kína hat hónappal meghosszabbítja a kereskedelmi fegyverszünetet 2027 júliusáig",
+   "summary": "Az Egyesült Államok és Kína megállapodott abban, hogy hat hónappal meghosszabbítja kereskedelmi fegyverszünetét. A megállapodás alacsonyan tartja a vámrátaikat, és enyhíti az exportkorlátozásokat, például Kína ritkaföldfém-vegyületeire vonatkozókat.",
+   "whyItMatters": "A kiterjesztés ideiglenes stabilitást biztosít a globális piacoknak a folyamatos feszültségek ellenére is, beleértve az Egyesült Államok tervezett chiptiltásait is.",
    "location": "Globális"
   },
-  "3d10d356ba38": {
-   "title": "Az izraeli új miniszterelnök Floridában találkozik Trumppal, hogy megvitassák Iránt és az Egyesült Államokkal való kapcsolatokat",
-   "summary": "Izrael miniszterelnöke, Gadi Eisenkot találkozott az Egyesült Államok elnökével, Donald Trumppal Floridában, Mar-a-Lagóban. A találkozáson olyan témák kerültek szóba, mint az iráni háború és az amerikai segély, ami elmozdulást jelentett elődjének, Benjamin Netanjahunak az álláspontjától.",
-   "whyItMatters": "Az ülést Eisenkot Izrael és az Egyesült Államok közötti kapcsolat újrakezdésére tett kísérletnek tekintik, és hatással lehet a regionális dinamikára, beleértve India Iránhoz való egyensúlyozását is.",
-   "location": "Egyesült Államok"
+  "e6c26763afd5": {
+   "title": "Holland bíróság tilalmazza a Meta okosszemüvegeinek értékesítését adatvédelmi aggályok miatt",
+   "summary": "Egy holland bíróság elrendelte, hogy a Meta Platforms azonnal szüntesse meg okosszemüvegeinek értékesítését Hollandiában. A határozat kimondta, hogy a készülékek elfogadhatatlan fenyegetést jelentenek a magánéletre, hivatkozva arra, hogy az okosszemüvegek diszkrét kialakítása miatt széles körű, rejtett felvétel készítésének lehetősége merül fel.",
+   "whyItMatters": "Az ideiglenes határozatot a világ e kérdésben legmesszebbre menő határozatai között említik.",
+   "location": "Hollandia"
   },
-  "0aec23f92fcc": {
-   "title": "A SpaceX lelassította a Starlink-szolgáltatást Ukrajnában a drónhasználat gyanúja miatt",
-   "summary": "A SpaceX októberben sebességhatárokat vezetett be Ukrajnában működő Starlink műholdas internet-szolgáltatására. A vállalat szerint az intézkedés Ukrajna feltételezett engedély nélküli drónhasználatának volt köszönhető. Ukrajnai tisztviselők azt mondták, hogy ezek a korlátozások zavart okoztak Oroszország elleni katonai műveletekben.",
-   "whyItMatters": "A korlátozások vitát váltottak ki, amelybe az ukrán elnök is bekapcsolódott.",
-   "location": "Ukrajna"
+  "1c96f9fcb34b": {
+   "title": "Betlehem ünnepli a karácsonyt a Nyugati Part feszültségei és erőszaka közepette",
+   "summary": "Bethlehem, az izraeli megszállás alatt álló Nyugati Parton, karácsonyi ünneplést tartott, amelyben palesztin keresztény csillagosszövetségesek vettek részt. A város ünnepi hangulata egy olyan év után alakult ki, amelyet erőszak jellemezte a Nyugati Parton, Izrael folyamatos támadásai Gázával szemben, valamint az Egyesült Államok és Izrael Irán elleni háborúja. Egy, a Nyugati Parton uralkodó erőszakot dokumentáló fotós újságírót jelentések szerint feladatvégzése során megtámadtak.",
+   "whyItMatters": null,
+   "location": "Nyugati Part"
   },
-  "71eb62f96b8d": {
-   "title": "Az ENSZ jóváhagyja Catherine Pollardot ideiglenes főtitkárként",
-   "summary": "Catherine Pollard, guyanai diplomata szerdán esküt tett az Egyesült Nemzetek ideiglenes vezetőjeként. Az Egyetemes Közgyűlés jóváhagyta kinevezését arra, hogy január 1-jétől február 28-áig töltsön be főtitkári tisztséget. Ez a kinevezés az ENSZ-tagok közötti új vezetővel kapcsolatos pattanás után jött létre.",
-   "whyItMatters": "Az ENSZ nem volt képtelen új vezetőre megállapodni 1961 óta.",
-   "location": "Egyesült Nemzetek Szervezete"
-  },
-  "ae075bca3880": {
-   "title": "A bejrúti tiltakozások tüzet okoznak, és Hezbolláh-támogatók útlezárást hajtanak végre",
-   "summary": "Bejrútban a kormány elleni tiltakozások, amelyekben az iráni támogatású Hezbollah csoport támogatói is részt vesznek, útfelzárolásokkal és egy karácsonyfa elégetésével jártak. Ezek a tüntetések zavart okoztak a város repülőteréhez való hozzáférésben.",
-   "whyItMatters": "A tiltakozások akkor zajlanak, amikor a libanoni kormány megpróbálja fegyvermentesíteni a militáns csoportot.",
+  "72e8cd6e31b3": {
+   "title": "A Hezbollah felfüggeszti a karácsonyi tüntetéseket a kormány elítélése közepette",
+   "summary": "A libanoni fegyveres csoport, a Hezbollah bejelentette, hogy december 24-én és 25-én felfüggeszti kormányellenes tüntetéseit. Ez a szünet azután következett be, hogy a miniszterelnök elítélte a zavargókat a bécsi Märtyrerek téren egy karácsonyfa meggyújtása után.",
+   "whyItMatters": null,
    "location": "Libanon"
   },
-  "7bb8cc0039a3": {
-   "title": "Egy amerikai bíró megállítja a Trump-adminisztráció somáliai menekültek kiutasítását",
-   "summary": "Egy amerikai szövetségi bíró olyan végzést adott ki, amely ideiglenesen megtiltja a Trump-kormánynak, hogy több mint 4400 menekültként befogadott somáli bevándorlót deportáljon. A lépést azután tették, hogy több menekültszervezet pert indított a kormányzat terve ellen. A bíró szerdán adta ki a végzést egy jogi kifogás elbírálása során.",
-   "whyItMatters": "A lépés arra a háttérre kerül, hogy Donald Trump elnök ismételten bírálta a szomáliai menekülteket.",
+  "12dcf798bb91": {
+   "title": "Három halott, hét sebesült a damaszkuszi taxi-robbanásban",
+   "summary": "Egy taxiszállító jármű felrobbant Damaszkusz Mazzeh negyedében egy biztonsági ellenőrzőpont közelében, ami legalább három halálesetet és hét sérültet okozott. A történtek karácsony előestéjén történtek, és egyik csoport sem vallotta magáénak a robbanásért a felelősséget.",
+   "whyItMatters": null,
+   "location": "Szíria"
+  },
+  "d02e693e239d": {
+   "title": "Az Egyesült Államokban a ünnepi utazásokat zavarta a karácsonyi vihar, amely repülőjárat-késéseket okozott",
+   "summary": "Egy nagy téli vihar erős esőt és szélvihart hozott az Egyesült Államokba a ünnepek idején tartó utazási időszakban, ami karácsonyeste repülési zavarokat okozott New Yorkban és más helyeken. Az Egyesült Államok középnyugati részén egyes repülőtereken késések voltak, és árvízi figyelmeztetéseket adtak ki az Egyesült Államok és Kanada part menti területeire.",
+   "whyItMatters": "A vihar zavarta a közlekedést az év egy forgalmas időszakában.",
    "location": "Egyesült Államok"
-  },
-  "2102ebb92400": {
-   "title": "Egyesült Királyság és az Egyesült Államok Jimmy Lai kórházba szállítása miatt szabadon bocsátását követelik",
-   "summary": "Jelentések szerint Hongkong médiamogulja, Jimmy Lai, aki Egyesült Királyság állampolgára, kórházba szállították, miközben Peking által bevezetett nemzeti biztonsági törvény alapján 20 éves börtönbüntetését tölti. Aktivisták és politikusok sürgették az Egyesült Királyság kormányát, hogy reagáljon egészségével kapcsolatos aggodalmakra.",
-   "whyItMatters": "Családja figyelmeztetett arra, hogy romló az egészsége börtönben lévő állapotában.",
-   "location": "Hongkong"
-  },
-  "27e93f7e38d3": {
-   "title": "Finn harci repülő lelövi a pilóta nélküli objektumot az keleti határ felett",
-   "summary": "Egy finn harci repülő lelőtt egy pilóta nélküli repülő objektumot Finnország középső része felett azután, hogy átlépte Oroszországgal határos keleti határát. Tisztviselők szerint az objektum valószínűleg pilóta nélküli repülőgép vagy rakéta volt, és az esettel kapcsolatban vizsgálatot indítottak.",
-   "whyItMatters": "Az eseményt rendkívül szokatlan jelenségként jegyzik fel Finnországban, amely nem végezett hasonló lefogást az 1944–1945-ös Lappföldi háború óta.",
-   "location": "Finnország"
-  },
-  "4dab65a1b2a5": {
-   "title": "Az El Niño-val összefüggő árvizek bányászokat szorítanak hálóba, és több ezer embert üldöznek ki Dél-Amerikában",
-   "summary": "A rekord El Niño-hoz kapcsolódó záporos eső halálos árvizeket okozott Dél-Amerikában. Bolíviában hirtelen áradások foglyul ejtették a bányászokat; a jelentések szerint 34 és 36 között van a foglyul esett személy száma. Az árvizek elszármaztatáshoz is vezettek Paraguayban és Peruban.",
-   "whyItMatters": "Az esemény egy rendkívül erős El Niño-hoz kapcsolódik, amely természetes módon visszatérő időjárási mintázat, és felmelegíti a trópusi Csendes-óceánt.",
-   "location": "Dél-Amerika"
   }
  }
 }

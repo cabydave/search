@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-24",
- "overview": "Os eventos globais de hoje incluem ações militares em curso na Ucrânia, juntamente com desenvolvimentos diplomáticos no comércio entre os EUA e a China. Outras notícias importantes abrangem instabilidade política em Beirute, desafios legais relacionados à deportação de refugiados nos EUA e inundações severas em toda a América do Sul ligadas ao El Niño.",
+ "date": "2026-12-25",
+ "overview": "Os eventos globais de hoje incluem tensões geopolíticas em curso, com ataques russos com mísseis e drones atingindo a Ucrânia antes de um frágil cessar-fogo, e os EUA e a China estendendo uma trégua comercial. Outros desenvolvimentos significativos envolvem decisões judiciais internacionais sobre tecnologia, celebrações de feriados em meio a conflitos regionais e diversos incidentes locais em todo o mundo.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Ataques russos atingem a Ucrânia antes das tréguas de Natal previstas",
-   "summary": "Mísseis e drones russos atingiram Kiev e outras cidades da Ucrânia nas últimas 24 horas, matando e ferindo civis. Esses ataques ocorreram poucas horas antes de entrar em vigor a primeira de três tréguas de Natal negociadas.",
-   "whyItMatters": "Especialistas discutiram o potencial de a trégua de Natal levar a um cessar-fogo mais duradouro.",
+  "2ce1868735c4": {
+   "title": "Astronauta realiza caminhada espacial na véspera de Natal para consertar bomba de resfriamento da ISS",
+   "summary": "O astronauta canadense Joshua Kutryk e Anil Menon, da NASA, iniciaram uma caminhada espacial fora da Estação Espacial Internacional na quinta-feira. A missão envolveu a substituição de uma bomba de resfriamento externa que havia falhado, com outra caminhada espacial prevista para sábado. A caminhada espacial foi a primeira de várias planejadas para a ISS.",
+   "whyItMatters": "A bomba faz parte de um sistema de resfriamento que ajuda a impedir o superaquecimento da Estação Espacial Internacional.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Ataques russos à Ucrânia ocorrem antes do cessar-fogo de Natal",
+   "summary": "Ataques com mísseis e drones russos atingiram Kiev e outras cidades na Ucrânia, resultando em pelo menos uma dúzia a 20 mortos. Começou um frágil cessar-fogo de 48 horas entre a Rússia e a Ucrânia, embora ambos os lados tenham acusado o outro de violações.",
+   "whyItMatters": null,
    "location": "Ucrânia"
   },
-  "05d3c9af8cb0": {
-   "title": "EUA e China Estendem Trégua Comercial por Seis Meses",
-   "summary": "Os Estados Unidos e a China concordaram em prorrogar sua trégua comercial, conhecida como Acordo de Busan, por mais seis meses. O presidente dos EUA, Donald Trump, anunciou a prorrogação na quarta-feira, afirmando que o acordo mantém as alíquotas tarifárias baixas e flexibiliza as restrições às exportações. A prorrogação terá duração até 10 de julho de 2027.",
-   "whyItMatters": "A extensão evita uma nova escalada entre as duas maiores economias do mundo.",
+  "a9cb2ba94ae8": {
+   "title": "Homem-bomba mata pelo menos 27 pessoas em funeral no noroeste do Paquistão",
+   "summary": "Na quinta-feira, um homem-bomba suicida detonou um colete explosivo entre enlutados em um funeral na aldeia de Qambar Khel, província de Khyber Pakhtunkhwa. O ataque matou pelo menos 27 pessoas e feriu cerca de 20 outras. Não houve reivindicação imediata de responsabilidade pelo ataque.",
+   "whyItMatters": "O ataque ocorreu enquanto as autoridades paquistanesas enfrentam um aumento da violência militante, e as forças de segurança na província fronteiriça combatem uma militância em intensificação.",
+   "location": "Paquistão"
+  },
+  "7ee024a406af": {
+   "title": "Primeira-ministra deposta de Bangladesh, Sheikh Hasina, planeja retornar a Bangladesh no sábado",
+   "summary": "A ex-primeira-ministra fugitiva Sheikh Hasina planeja retornar ao Bangladesh no sábado, segundo seu assessor político. Segundo informações, ela está encerrando seu exílio na Índia após mais de dois anos. Hasina enfrenta sentença de morte em seu país natal por crimes contra a humanidade.",
+   "whyItMatters": "Seu retorno planejado aumentou as tensões políticas em Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "EUA e China Prorrogam Trégua Comercial por Seis Meses, Até Julho de 2027",
+   "summary": "Os Estados Unidos e a China concordaram em prorrogar sua trégua comercial por seis meses. O acordo mantém as alíquotas tarifárias baixas e flexibiliza as restrições às exportações, como aquelas sobre os elementos de terras raras da China.",
+   "whyItMatters": "A extensão oferece estabilidade temporária aos mercados globais, apesar das tensões contínuas, incluindo as propostas de restrições dos EUA a chips.",
    "location": "Global"
   },
-  "3d10d356ba38": {
-   "title": "Novo primeiro-ministro de Israel se encontra com Trump na Flórida para discutir Irã e laços com os EUA",
-   "summary": "O primeiro-ministro israelense, Gadi Eisenkot, reuniu-se com o presidente dos EUA, Donald Trump, em Mar-a-Lago, na Flórida. A reunião abordou temas como a guerra no Irã e a ajuda dos EUA, marcando uma mudança em relação à abordagem de seu antecessor, Benjamin Netanyahu.",
-   "whyItMatters": "A reunião é vista como uma tentativa de Eisenkot de redefinir a relação de Israel com os EUA e poderia afetar as dinâmicas regionais, incluindo o papel de equilíbrio da Índia em relação ao Irã.",
-   "location": "Estados Unidos"
+  "e6c26763afd5": {
+   "title": "Tribunal Holandês Proíbe Venda de Óculos Inteligentes Meta por Preocupações com Privacidade",
+   "summary": "Um tribunal holandês ordenou que a Meta Platforms interrompesse imediatamente a venda de seus óculos inteligentes nos Países Baixos. A decisão afirmou que os dispositivos representavam uma ameaça inaceitável à privacidade, citando o potencial para filmagens secretas em larga escala devido ao design discreto dos óculos.",
+   "whyItMatters": "A decisão provisória é considerada uma das de maior alcance mundial em relação a essa questão.",
+   "location": "Países Baixos"
   },
-  "0aec23f92fcc": {
-   "title": "SpaceX reduziu o serviço Starlink na Ucrânia devido a suspeita de uso de drones",
-   "summary": "A SpaceX impôs limites de velocidade em seu serviço de internet por satélite Starlink na Ucrânia em outubro. A empresa afirmou que a medida se deveu à suspeita de uso não autorizado de drones pela Ucrânia. Autoridades ucranianas declararam que essas restrições prejudicaram operações militares contra a Rússia.",
-   "whyItMatters": "As restrições provocaram uma disputa envolvendo o presidente ucraniano.",
-   "location": "Ucrânia"
+  "1c96f9fcb34b": {
+   "title": "Belém celebra o Natal em meio a tensões e violência na Cisjordânia",
+   "summary": "Bethlehem, na Cisjordânia ocupada por Israel, realizou celebrações de Natal envolvendo escoteiros cristãos palestinos. O clima festivo da cidade surge após um ano marcado pela violência na Cisjordânia, pelos ataques israelenses contínuos a Gaza e pela guerra entre os EUA e Israel contra o Irã. Um fotojornalista que documentava a violência na Cisjordânia teria sido atacado enquanto estava em serviço.",
+   "whyItMatters": null,
+   "location": "Cisjordânia"
   },
-  "71eb62f96b8d": {
-   "title": "ONU aprova Catherine Pollard como Secretária-Geral Interina",
-   "summary": "Catherine Pollard, uma diplomata guianense, tomou posse como líder interina das Nações Unidas na quarta-feira. A Assembleia Geral ratificou sua nomeação para atuar como secretária-geral de 1º de janeiro a 28 de fevereiro. Essa nomeação surge após um impasse entre os membros da ONU em relação a um novo chefe.",
-   "whyItMatters": "A ONU não conseguia chegar a um acordo sobre um novo chefe desde 1961.",
-   "location": "Nações Unidas"
-  },
-  "ae075bca3880": {
-   "title": "Protestos em Beirute Levam a Incêndios Criminosos e Bloqueios de Estradas por Apoiadores do Hezbollah",
-   "summary": "Os protestos contra o governo em Beirute, envolvendo apoiadores do grupo Hezbollah, apoiado pelo Irã, resultaram em bloqueios de estradas e na queima de uma árvore de Natal. Essas manifestações interromperam o acesso ao aeroporto da cidade.",
-   "whyItMatters": "Os protestos estão ocorrendo enquanto o governo libanês busca desarmar o grupo militante.",
+  "72e8cd6e31b3": {
+   "title": "Hezbollah suspende protestos por Natal em meio a condenação do governo",
+   "summary": "O grupo armado libanês Hezbollah anunciou que suspenderia seus protestos contra o governo nos dias 24 e 25 de dezembro. Essa pausa ocorreu após o primeiro-ministro condenar os manifestantes violentos, na sequência do incêndio de uma árvore de Natal na Praça dos Mártires, em Beirute.",
+   "whyItMatters": null,
    "location": "Líbano"
   },
-  "7bb8cc0039a3": {
-   "title": "Juiz dos EUA suspende deportação de refugiados somalis pela administração Trump",
-   "summary": "Um juiz federal dos EUA emitiu uma ordem que bloqueia temporariamente a administração Trump de deportar mais de 4.400 imigrantes somalis admitidos como refugiados. A medida foi tomada após várias organizações de refugiados entrarem com uma ação judicial contra o plano da administração. O juiz emitiu a ordem na quarta-feira, enquanto analisava um desafio jurídico.",
-   "whyItMatters": "A ação ocorre em meio a críticas repetidas do presidente Donald Trump sobre refugiados somalis.",
+  "12dcf798bb91": {
+   "title": "Três mortos e sete feridos em explosão de táxi em Damasco",
+   "summary": "Um táxi explodiu perto de um posto de controle de segurança no distrito de Mazzeh, em Damasco, resultando em pelo menos três mortes e sete feridos. O incidente ocorreu na véspera de Natal, e nenhum grupo reivindicou responsabilidade pela explosão.",
+   "whyItMatters": null,
+   "location": "Síria"
+  },
+  "d02e693e239d": {
+   "title": "Viagens de Fim de Ano nos EUA Interrompidas por Tempestade de Natal que Causa Atrasos em Voos",
+   "summary": "Uma grande tempestade de inverno trouxe chuvas intensas e ventos aos Estados Unidos durante o período de viagens de fim de ano, causando interrupções nos voos na véspera de Natal em Nova York e em outros locais. Alguns aeroportos do Meio-Oeste dos EUA sofreram atrasos, e alertas de inundação foram emitidos para áreas costeiras dos EUA e do Canadá.",
+   "whyItMatters": "A tempestade atrapalhou as viagens em um período movimentado do ano.",
    "location": "Estados Unidos"
-  },
-  "2102ebb92400": {
-   "title": "Reino Unido e EUA pedem libertação de Jimmy Lai em meio à hospitalização",
-   "summary": "Relatos indicam que o magnata da mídia de Hong Kong Jimmy Lai, cidadão britânico, foi levado ao hospital enquanto cumpria uma pena de 20 anos sob a lei de segurança nacional imposta por Pequim. Ativistas e políticos têm instado o governo britânico a responder às preocupações sobre sua saúde.",
-   "whyItMatters": "Sua família alertou sobre o seu estado de saúde em declínio enquanto ele estava preso.",
-   "location": "Hong Kong"
-  },
-  "27e93f7e38d3": {
-   "title": "Caça Finlandês Derruba Objeto Não Tripulado sobre a Fronteira Oriental",
-   "summary": "Um caça finlandês derrubou um objeto voador não tripulado sobre o centro da Finlândia, após ele cruzar a fronteira leste com a Rússia. Autoridades declararam que o objeto era provavelmente uma aeronave ou míssil não tripulado, e foi iniciada uma investigação sobre o incidente.",
-   "whyItMatters": "O evento é registrado como uma ocorrência altamente incomum na Finlândia, que não realizou uma intercepção semelhante desde a Guerra da Lapônia de 1944-1945.",
-   "location": "Finlândia"
-  },
-  "4dab65a1b2a5": {
-   "title": "Inundações relacionadas ao El Niño prendem mineradores e deslocam milhares na América do Sul",
-   "summary": "Chuvas torrenciais ligadas a um El Niño recorde causaram inundações mortais em toda a América do Sul. Na Bolívia, enxurradas repentinas prenderam mineradores, com relatos variando entre 34 e 36 pessoas presas. As inundações também resultaram em deslocamento no Paraguai e no Peru.",
-   "whyItMatters": "O evento está associado a um El Niño excepcionalmente intenso, um padrão climático que ocorre naturalmente e aquece o Pacífico tropical.",
-   "location": "América do Sul"
   }
  }
 }

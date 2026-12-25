@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-24",
- "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm các hoạt động quân sự đang diễn ra tại Ukraine, cùng với những diễn biến ngoại giao trong thương mại giữa Mỹ và Trung Quốc. Các tin tức quan trọng khác gồm bất ổn chính trị tại Beirut, các thách thức pháp lý liên quan đến việc trục xuất người tị nạn tại Mỹ, và lũ lụt nghiêm trọng trên khắp Nam Mỹ liên quan đến El Niño.",
+ "date": "2026-12-25",
+ "overview": "Các sự kiện toàn cầu hôm nay bao gồm tình trạng căng thẳng địa chính trị đang tiếp diễn, với các cuộc tấn công bằng tên lửa và máy bay không người lái của Nga nhắm vào Ukraine trước một lệnh ngừng bắn mong manh, cùng việc Mỹ và Trung Quốc gia hạn thỏa thuận ngừng giao tranh thương mại. Các diễn biến quan trọng khác bao gồm các phán quyết pháp lý quốc tế về công nghệ, các hoạt động kỷ niệm ngày lễ giữa bối cảnh xung đột khu vực, và nhiều sự việc cục bộ khác nhau trên toàn thế giới.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Các cuộc tấn công của Nga giáng vào Ukraine trước lệnh ngừng bắn Giáng sinh đã được lên kế hoạch",
-   "summary": "Tên lửa và máy bay không người lái của Nga đã tấn công Kyiv và các thành phố khác ở Ukraine trong 24 giờ qua, khiến dân thường thiệt mạng và bị thương. Những cuộc tấn công này diễn ra chỉ vài giờ trước khi lệnh ngừng bắn Giáng sinh đầu tiên trong số ba lệnh ngừng bắn được đàm phán dự kiến có hiệu lực.",
-   "whyItMatters": "Các chuyên gia đã thảo luận về khả năng lệnh ngừng bắn Giáng sinh dẫn đến một lệnh ngừng bắn kéo dài hơn.",
+  "2ce1868735c4": {
+   "title": "Phi hành gia thực hiện hoạt động đi bộ ngoài không gian đêm Giáng sinh để sửa máy bơm làm mát ISS",
+   "summary": "Phi hành gia người Canada Joshua Kutryk và Anil Menon của NASA đã bắt đầu hoạt động đi bộ ngoài không gian bên ngoài Trạm Vũ trụ Quốc tế vào thứ Năm. Nhiệm vụ này bao gồm việc thay thế một máy bơm làm mát bên ngoài đã hỏng, với một lần đi bộ ngoài không gian tiếp theo dự kiến vào thứ Bảy. Hoạt động đi bộ ngoài không gian này là lần đầu tiên trong số nhiều lần được lên kế hoạch cho ISS.",
+   "whyItMatters": "Bơm là một bộ phận của hệ thống làm mát giúp duy trì không để ISS bị quá nhiệt.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Các cuộc tấn công của Nga vào Ukraine diễn ra trước lệnh ngừng bắn dịp Giáng sinh",
+   "summary": "Các cuộc tấn công bằng tên lửa và máy bay không người lái của Nga đã giáng vào Kyiv và các thành phố khác ở Ukraine, khiến ít nhất từ mười hai đến 20 người thiệt mạng. Lệnh ngừng bắn mong manh kéo dài 48 giờ giữa Nga và Ukraine đã bắt đầu, dù cả hai bên đều cáo buộc phía kia vi phạm.",
+   "whyItMatters": null,
    "location": "Ukraine"
   },
-  "05d3c9af8cb0": {
-   "title": "Mỹ và Trung Quốc gia hạn lệnh ngừng bắn thương mại thêm sáu tháng",
-   "summary": "Mỹ và Trung Quốc đã đồng ý gia hạn lệnh ngừng bắn thương mại của hai bên, được gọi là Thỏa thuận Busan, thêm sáu tháng nữa. Tổng thống Mỹ Donald Trump đã công bố việc gia hạn vào thứ Tư, cho biết thỏa thuận giúp duy trì mức thuế quan ở mức thấp và nới lỏng các hạn chế xuất khẩu. Việc gia hạn dự kiến kéo dài đến ngày 10 tháng 7 năm 2027.",
-   "whyItMatters": "Việc mở rộng này ngăn chặn một đợt leo thang mới giữa hai nền kinh tế lớn nhất thế giới.",
+  "a9cb2ba94ae8": {
+   "title": "Kẻ đánh bom liều chết giết ít nhất 27 người tại lễ tang ở Tây Bắc Pakistan",
+   "summary": "Hôm thứ Năm, một kẻ đánh bom liều chết đã kích nổ áo chứa chất nổ giữa những người đang viếng tang tại một đám tang ở làng Qambar Khel, tỉnh Khyber Pakhtunkhwa. Vụ tấn công khiến ít nhất 27 người thiệt mạng và khoảng 20 người khác bị thương. Chưa có thông báo nhận trách nhiệm nào về vụ tấn công ngay lập tức.",
+   "whyItMatters": "Vụ tấn công xảy ra trong bối cảnh chính quyền Pakistan đang đối mặt với làn sóng bạo lực của các phần tử vũ trang gia tăng, và lực lượng an ninh tại tỉnh biên giới đang chiến đấu chống lại chủ nghĩa vũ trang ngày càng gia tăng.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Thủ tướng Bangladesh bị lật đổ Sheikh Hasina dự định trở về Bangladesh vào thứ Bảy",
+   "summary": "Cựu Thủ tướng đào tẩu Sheikh Hasina dự kiến sẽ trở về Bangladesh vào thứ Bảy, theo trợ lý chính trị của bà. Theo thông tin, bà sẽ kết thúc thời gian lưu vong tại Ấn Độ sau hơn hai năm. Hasina đang đối mặt với án tử hình tại quê nhà vì các tội ác chống lại loài người.",
+   "whyItMatters": "Kế hoạch trở lại của bà đã làm gia tăng căng thẳng chính trị ở Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "Mỹ và Trung Quốc gia hạn lệnh ngừng bắn thương mại thêm sáu tháng đến tháng 7 năm 2027",
+   "summary": "Hoa Kỳ và Trung Quốc đã đồng ý gia hạn lệnh ngừng bắn thương mại thêm sáu tháng. Thỏa thuận này giữ mức thuế quan ở mức thấp và nới lỏng các hạn chế xuất khẩu, chẳng hạn như những hạn chế đối với các nguyên tố đất hiếm của Trung Quốc.",
+   "whyItMatters": "Việc mở rộng này mang lại sự ổn định tạm thời cho các thị trường toàn cầu bất chấp những căng thẳng đang diễn ra, bao gồm các hạn chế vi mạch do Mỹ đề xuất.",
    "location": "Toàn cầu"
   },
-  "3d10d356ba38": {
-   "title": "Thủ tướng Israel mới gặp Trump tại Florida để thảo luận về Iran và quan hệ Mỹ",
-   "summary": "Thủ tướng Israel Gadi Eisenkot đã gặp Tổng thống Mỹ Donald Trump tại Mar-a-Lago ở Florida. Cuộc gặp đã bàn các chủ đề bao gồm cuộc chiến ở Iran và viện trợ của Mỹ, đánh dấu sự chuyển hướng so với cách tiếp cận của người tiền nhiệm ông, Benjamin Netanyahu.",
-   "whyItMatters": "Cuộc gặp được xem là nỗ lực của Eisenkot nhằm đặt lại mối quan hệ giữa Israel và Mỹ, và có thể ảnh hưởng đến động lực khu vực, bao gồm việc Ấn Độ cân bằng quan hệ đối với Iran.",
-   "location": "Hoa Kỳ"
+  "e6c26763afd5": {
+   "title": "Tòa án Hà Lan cấm bán kính thông minh Meta do lo ngại về quyền riêng tư",
+   "summary": "Một tòa án Hà Lan đã ra lệnh yêu cầu Meta Platforms ngay lập tức dừng việc bán kính thông minh của mình tại Hà Lan. Phán quyết nêu rằng các thiết bị này gây ra mối đe dọa đối với quyền riêng tư là không thể chấp nhận được, đồng thời viện dẫn khả năng quay phim bí mật trên diện rộng do thiết kế kín đáo của kính.",
+   "whyItMatters": "Phán quyết tạm thời được ghi nhận là một trong những phán quyết có tác động sâu rộng nhất trên thế giới liên quan đến vấn đề này.",
+   "location": "Hà Lan"
   },
-  "0aec23f92fcc": {
-   "title": "SpaceX làm chậm dịch vụ Starlink tại Ukraine do nghi ngờ sử dụng máy bay không người lái",
-   "summary": "SpaceX đã áp đặt giới hạn tốc độ đối với dịch vụ internet vệ tinh Starlink của mình tại Ukraine vào tháng 10. Công ty cho biết hành động này là do nghi ngờ Ukraine sử dụng máy bay không người lái trái phép. Các quan chức Ukraine đã tuyên bố rằng những hạn chế này đã cản trở các hoạt động quân sự chống lại Nga.",
-   "whyItMatters": "Những hạn chế này đã làm bùng phát một tranh cãi liên quan đến tổng thống Ukraine.",
-   "location": "Ukraina"
+  "1c96f9fcb34b": {
+   "title": "Bethlehem kỷ niệm Giáng sinh giữa bối cảnh căng thẳng và bạo lực ở Bờ Tây",
+   "summary": "Bethlehem, nằm ở Bờ Tây do Israel chiếm đóng, đã tổ chức các lễ kỷ niệm Giáng sinh có sự tham gia của các hướng đạo sinh Kitô giáo Palestine. Bầu không khí lễ hội của thành phố diễn ra sau một năm đầy bạo lực ở Bờ Tây, các cuộc không kích liên tục của Israel vào Gaza, và cuộc chiến Mỹ-Israel chống Iran. Theo thông tin, một nhiếp ảnh gia báo chí đang ghi lại bạo lực ở Bờ Tây đã bị tấn công trong khi đang thực hiện nhiệm vụ.",
+   "whyItMatters": null,
+   "location": "Bờ Tây"
   },
-  "71eb62f96b8d": {
-   "title": "Liên Hợp Quốc phê chuẩn Catherine Pollard làm Tổng Thư ký kiêm nhiệm",
-   "summary": "Bà Catherine Pollard, một nhà ngoại giao Guyana, đã tuyên thệ nhậm chức lãnh đạo tạm quyền của Liên Hợp Quốc vào thứ Tư. Đại hội đồng đã phê chuẩn việc bổ nhiệm bà giữ chức Tổng thư ký từ ngày 1 tháng 1 đến ngày 28 tháng 2. Việc bổ nhiệm này diễn ra sau tình trạng bế tắc giữa các thành viên Liên Hợp Quốc về một người đứng đầu mới.",
-   "whyItMatters": "Liên Hợp Quốc đã không thể đạt được thỏa thuận về một người đứng đầu mới kể từ năm 1961.",
-   "location": "Liên Hợp Quốc"
-  },
-  "ae075bca3880": {
-   "title": "Biểu tình ở Beirut dẫn đến hành vi phóng hỏa và chặn đường bởi những người ủng hộ Hezbollah",
-   "summary": "Các cuộc biểu tình phản đối chính phủ ở Beirut, có sự tham gia của những người ủng hộ nhóm Hezbollah được Iran hậu thuẫn, đã dẫn đến việc chặn đường và đốt một cây thông Noel. Những cuộc biểu tình này đã làm gián đoạn việc tiếp cận sân bay của thành phố.",
-   "whyItMatters": "Các cuộc biểu tình đang diễn ra trong bối cảnh chính phủ Lebanon tìm cách phi vũ trang nhóm vũ trang.",
+  "72e8cd6e31b3": {
+   "title": "Hezbollah tạm dừng các cuộc biểu tình nhân dịp Giáng sinh giữa lúc chính phủ lên án",
+   "summary": "Nhóm vũ trang Lebanon Hezbollah thông báo sẽ tạm dừng các cuộc biểu tình chống chính phủ vào ngày 24 và 25 tháng 12. Việc tạm dừng này diễn ra sau khi Thủ tướng lên án những kẻ gây rối sau vụ đốt cây thông Noel tại Quảng trường các Liệt sĩ ở Beirut.",
+   "whyItMatters": null,
    "location": "Liban"
   },
-  "7bb8cc0039a3": {
-   "title": "Thẩm phán Mỹ đình chỉ việc trục xuất người tị nạn Somalia của chính quyền Trump",
-   "summary": "Một thẩm phán liên bang Hoa Kỳ đã ban hành lệnh tạm thời cấm chính quyền Trump trục xuất hơn 4.400 người nhập cư Somalia được công nhận là người tị nạn. Động thái này được thực hiện sau khi một số tổ chức người tị nạn đệ đơn kiện kế hoạch của chính quyền. Thẩm phán đã ban hành lệnh vào thứ Tư trong khi xem xét một yêu cầu pháp lý.",
-   "whyItMatters": "Hành động này diễn ra giữa những lời chỉ trích liên tiếp từ Tổng thống Donald Trump về người tị nạn Somalia.",
+  "12dcf798bb91": {
+   "title": "Ba người thiệt mạng, bảy người bị thương trong vụ nổ taxi ở Damascus",
+   "summary": "Một chiếc taxi phát nổ gần một chốt kiểm soát an ninh ở quận Mazzeh, Damascus, khiến ít nhất ba người thiệt mạng và bảy người bị thương. Vụ việc xảy ra vào đêm Giáng sinh, và chưa có nhóm nào nhận trách nhiệm về vụ nổ.",
+   "whyItMatters": null,
+   "location": "Syria"
+  },
+  "d02e693e239d": {
+   "title": "Du lịch trong dịp lễ tại Mỹ bị gián đoạn do bão Giáng sinh khiến chuyến bay bị trì hoãn",
+   "summary": "Một cơn bão mùa đông lớn đã mang mưa lớn và gió mạnh đến Hoa Kỳ trong giai đoạn đi lại dịp lễ, khiến các chuyến bay bị gián đoạn vào đêm Giáng sinh tại New York và nhiều địa điểm khác. Một số sân bay ở miền Trung Tây Hoa Kỳ gặp tình trạng chậm trễ, và cảnh báo lũ đã được ban hành cho các khu vực ven biển của Hoa Kỳ và Canada.",
+   "whyItMatters": "Cơn bão đã làm gián đoạn việc đi lại vào một thời điểm nhộn nhịp trong năm.",
    "location": "Hoa Kỳ"
-  },
-  "2102ebb92400": {
-   "title": "Anh và Mỹ kêu gọi trả tự do cho Jimmy Lai trong bối cảnh ông đang nhập viện",
-   "summary": "Các báo cáo cho thấy ông Jimmy Lai, tỷ phú truyền thông Hồng Kông và là công dân Anh, đã được đưa đến bệnh viện trong lúc đang chấp hành án 20 năm theo luật an ninh quốc gia do Bắc Kinh áp đặt. Các nhà vận động và chính trị gia đã kêu gọi chính phủ Anh phản hồi những lo ngại về tình trạng sức khỏe của ông.",
-   "whyItMatters": "Gia đình anh ấy đã cảnh báo về tình trạng sức khỏe ngày càng suy giảm của anh ấy trong thời gian bị giam giữ.",
-   "location": "Hồng Kông"
-  },
-  "27e93f7e38d3": {
-   "title": "Máy bay chiến đấu Phần Lan bắn hạ vật thể không người lái trên biên giới phía đông",
-   "summary": "Một máy bay chiến đấu Phần Lan đã bắn hạ một vật thể bay không người lái trên miền trung Phần Lan sau khi nó vượt qua biên giới phía đông với Nga. Các quan chức cho biết vật thể này có khả năng là máy bay không người lái hoặc tên lửa, và một cuộc điều tra đã được khởi xướng đối với sự việc.",
-   "whyItMatters": "Sự kiện này được ghi nhận là một diễn biến vô cùng bất thường tại Phần Lan, nơi chưa từng tiến hành một cuộc chặn đón tương tự kể từ Chiến tranh Lapland năm 1944-1945.",
-   "location": "Phần Lan"
-  },
-  "4dab65a1b2a5": {
-   "title": "Lũ lụt liên quan đến El Niño giam giữ thợ mỏ và khiến hàng nghìn người phải di dời ở Nam Mỹ",
-   "summary": "Mưa xối xả liên quan đến hiện tượng El Niño kỷ lục đã gây lũ lụt chết người trên khắp Nam Mỹ. Tại Bolivia, lũ quét đã khiến các thợ mỏ bị mắc kẹt, với các báo cáo cho biết số người bị mắc kẹt dao động từ 34 đến 36 người. Lũ lụt cũng khiến người dân phải di dời tại Paraguay và Peru.",
-   "whyItMatters": "Sự kiện này liên quan đến một hiện tượng El Niño mạnh bất thường, một kiểu thời tiết xuất hiện tự nhiên và lặp lại, làm ấm khu vực Thái Bình Dương nhiệt đới.",
-   "location": "Nam Mỹ"
   }
  }
 }

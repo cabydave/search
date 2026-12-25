@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-24",
- "overview": "Bugünkü küresel gelişmelerde Ukrayna'da süregelen askerî harekâtların yanı sıra ABD ile Çin arasındaki ticaretteki diplomatik gelişmeler yer alıyor. Diğer önemli haberler arasında Beyrut'taki siyasi huzursuzluk, ABD'de mültecilerin sınır dışı edilmesine ilişkin hukuki itirazlar ve El Niño ile bağlantılı olarak Güney Amerika genelinde yaşanan şiddetli seller bulunuyor.",
+ "date": "2026-12-25",
+ "overview": "Bugünkü küresel gelişmeler arasında, kırılgan bir ateşkes öncesinde Rus füze ve insansız hava aracı saldırılarının Ukrayna'yı vurmasıyla süregelen jeopolitik gerilimler ile ABD ve Çin'in ticaret ateşkesini uzatması yer alıyor. Diğer önemli gelişmeler ise teknolojiye ilişkin uluslararası hukuki kararlar, bölgesel çatışma ortamında kutlanan tatiller ve dünya genelinde yaşanan çeşitli yerel olayları kapsıyor.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Rus saldırıları, planlanan Noel ateşkeslerinden önce Ukrayna'ya isabet etti",
-   "summary": "Son 24 saat içinde Rus füzeleri ve insansız hava araçları, sivillerin ölümüne ve yaralanmasına neden olarak Kiev ve Ukrayna'daki diğer şehirlere saldırdı. Bu saldırılar, üçlü müzakere edilen Noel ateşkeslerinden ilkinin yürürlüğe girmesine sadece birkaç saat kala gerçekleşti.",
-   "whyItMatters": "Uzmanlar, Noel ateşkesinin daha uzun bir ateşkesle sonuçlanma ihtimalini tartıştı.",
+  "2ce1868735c4": {
+   "title": "Astronot, ISS Soğutma Pompasını Onarmak İçin Noel Arifesi Uzay Yürüyüşü Yaptı",
+   "summary": "Kanadalı astronot Joshua Kutryk ve NASA'dan Anil Menon, Perşembe günü Uluslararası Uzay İstasyonu'nun dışında bir uzay yürüyüşüne başladı. Görev, arızalanan harici soğutma pompasının değiştirilmesini içeriyordu; ardından Cumartesi için bir uzay yürüyüşü planlandı. Bu uzay yürüyüşü, ISS için planlanan birkaç uzay yürüyüşünün ilkiydi.",
+   "whyItMatters": "Pompa, ISS'nin aşırı ısınmasını önlemeye yardımcı olan bir soğutma sisteminin parçasıdır.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Rusya'nın Ukrayna'ya Saldırıları Noel Ateşkesi Öncesinde Gerçekleşiyor",
+   "summary": "Rus füze ve insansız hava aracı saldırıları Kiev ve Ukrayna'nın diğer şehirlerine isabet etti; en az on iki ila 20 kişinin ölümüne yol açtı. Rusya ile Ukrayna arasında kırılgan bir 48 saatlik ateşkes başladı; ancak her iki taraf da diğerini ihlallerle suçladı.",
+   "whyItMatters": null,
    "location": "Ukrayna"
   },
-  "05d3c9af8cb0": {
-   "title": "ABD ve Çin Ticaret Ateşkesini Altı Ay Uzattı",
-   "summary": "Amerika Birleşik Devletleri ve Çin, Busan Anlaşması olarak bilinen ticaret ateşkesini altı ay daha uzatmayı kabul etti. ABD Başkanı Donald Trump, anlaşmanın gümrük tarifelerini düşük tuttuğunu ve ihracat kısıtlamalarını hafiflettiğini belirterek uzatmayı Çarşamba günü duyurdu. Uzatmanın 10 Temmuz 2027'ye kadar süreceği öngörülüyor.",
-   "whyItMatters": "Uzantı, dünyanın en büyük iki ekonomisi arasında yeni bir tırmanışı önler.",
+  "a9cb2ba94ae8": {
+   "title": "İntihar Bombacısı, Kuzeybatı Pakistan'daki Cenazede En Az 27 Kişiyi Öldürdü",
+   "summary": "Perşembe günü Hayber Pakhtunkhva eyaletinin Qambar Khel köyünde bir cenaze töreninde intihar bombacısı, yas tutanlar arasında patlayıcı yelek patlattı. Saldırıda en az 27 kişi hayatını kaybetti, yaklaşık 20 kişi de yaralandı. Saldırının sorumluluğunu üstlenen bir grup derhal ortaya çıkmadı.",
+   "whyItMatters": "Saldırı, Pakistan makamlarının militan şiddetteki artışla karşı karşıya olduğu ve sınır eyaletindeki güvenlik güçlerinin yoğunlaşan militanlığa karşı mücadele ettiği bir dönemde meydana geldi.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Görevden alınan Bangladeş Başbakanı Şeyh Hasina Cumartesi günü Bangladeş'e dönmeyi planlıyor",
+   "summary": "Eski Başbakan ve firari Şeyh Hasina'nın siyasi yardımcısına göre, Hasina Cumartesi günü Bangladeş'e dönmeyi planlıyor. Haberlere göre, iki yıldan fazla süren Hindistan'daki sürgününü sona erdiriyor. Hasina, memleketinde insanlığa karşı işlediği suçlardan ölüm cezasıyla karşı karşıya.",
+   "whyItMatters": "Planlanan dönüşü, Bangladeş'te siyasi gerilimi artırdı.",
+   "location": "Bangladeş"
+  },
+  "a53392f81590": {
+   "title": "ABD ve Çin, Ticaret Ateşkesini Haziran 2027'ye Kadar Altı Ay Uzattı",
+   "summary": "Amerika Birleşik Devletleri ve Çin, ticaret ateşkesini altı ay uzatmayı kabul etti. Anlaşma, gümrük tarifelerini düşük seviyede tutuyor ve Çin'in nadir toprak elementlerine ilişkin kısıtlamalar gibi ihracat kısıtlamalarını hafifletiyor.",
+   "whyItMatters": "Eklenti, ABD'nin çip kısıtlamaları önerisi de dahil olmak üzere süregelen gerilimlere rağmen küresel piyasalara geçici istikrar sağlıyor.",
    "location": "Küresel"
   },
-  "3d10d356ba38": {
-   "title": "Yeni İsrail Başbakanı, İran ve ABD ilişkilerini görüşmek üzere Florida'da Trump ile bir araya geldi",
-   "summary": "İsrail Başbakanı Gadi Eisenkot, Florida'daki Mar-a-Lago'da ABD Başkanı Donald Trump ile bir araya geldi. Görüşmede İran'daki savaş ve ABD yardımı da dahil olmak üzere konular ele alındı; bu durum, selefi Benjamin Netanyahu'nun yaklaşımından bir sapma olarak değerlendirildi.",
-   "whyItMatters": "Toplantı, Eisenkot'un İsrail'in ABD ile ilişkilerini sıfırlamaya yönelik bir girişimi olarak görülüyor ve İran'a ilişkin Hindistan'ın denge politikası da dahil olmak üzere bölgesel dinamikleri etkileyebilir.",
-   "location": "Amerika Birleşik Devletleri"
+  "e6c26763afd5": {
+   "title": "Hollanda Mahkemesi, Gizlilik Endişeleri Nedeniyle Meta Akıllı Gözlüklerinin Satışını Yasakladı",
+   "summary": "Bir Hollanda mahkemesi, Meta Platforms'a Hollanda'da akıllı gözlüklerinin satışını derhal durdurmasını emretti. Kararda, cihazların gizlilik için kabul edilemez bir tehdit oluşturduğu belirtilerek, gözlüklerin göze çarpmayan tasarımı nedeniyle yaygın ve gizli çekim yapılma ihtimaline atıfta bulunuldu.",
+   "whyItMatters": "Geçici karar, bu konuda dünyanın en kapsamlı kararlarından biri olarak kaydedilmektedir.",
+   "location": "Hollanda"
   },
-  "0aec23f92fcc": {
-   "title": "SpaceX, Ukrayna'da Şüpheli Drone Kullanımı Nedeniyle Starlink Hizmetini Yavaşlattı",
-   "summary": "SpaceX, Ekim ayında Ukrayna'daki Starlink uydulu internet hizmetine hız sınırlamaları getirdi. Şirket, bu adımın Ukrayna tarafından izinsiz drone kullanımı şüphesi nedeniyle atıldığını belirtti. Ukraynalı yetkililer, bu kısıtlamaların Rusya'ya karşı yürütülen askeri operasyonları aksattığını ifade etti.",
-   "whyItMatters": "Kısıtlamalar, Ukrayna cumhurbaşkanını da içine alan bir anlaşmazlığa yol açtı.",
-   "location": "Ukrayna"
+  "1c96f9fcb34b": {
+   "title": "Bethlehem, Batı Şeria'daki Gerilim ve Şiddet Ortamında Noel'i Kutluyor",
+   "summary": "İsrail işgali altındaki Batı Şeria'da bulunan Beytüllahim, Filistinli Hristiyan izcilerin katıldığı Noel kutlamalarına ev sahipliği yaptı. Şehrin bayram atmosferi, Batı Şeria'da şiddetin yaşandığı, İsrail'in Gazze'ye yönelik saldırılarının sürdüğü ve ABD-İsrail'in İran'a karşı savaşını içeren bir yılın ardından ortaya çıktı. Batı Şeria'daki şiddeti belgeleyen bir foto muhabirinin görev başındayken saldırıya uğradığı bildirildi.",
+   "whyItMatters": null,
+   "location": "Batı Şeria"
   },
-  "71eb62f96b8d": {
-   "title": "BM, Catherine Pollard'ı Geçici Genel Sekreter olarak Onayladı",
-   "summary": "Guyana'lı diplomat Catherine Pollard, Çarşamba günü Birleşmiş Milletler'in geçici lideri olarak yemin etti. Genel Kurul, onun 1 Ocak'tan 28 Şubat'a kadar genel sekreter olarak görev yapmasına ilişkin atamasını onayladı. Bu atama, yeni başkan konusunda BM üyeleri arasındaki çıkmaza yol açtı.",
-   "whyItMatters": "BM, 1961'den beri yeni bir başkan üzerinde anlaşamıyordu.",
-   "location": "Birleşmiş Milletler"
-  },
-  "ae075bca3880": {
-   "title": "Beirut'taki Protestolar Hizbullah Destekçileri Tarafından Kundaklama ve Yol Kapatmalarına Yol Açtı",
-   "summary": "Beirut'ta İran destekli Hizbullah grubunun destekçilerinin katıldığı hükümete karşı protestolarda yol kapatmalar ve bir Noel ağacının yakılması yaşandı. Bu gösteriler, şehrin havalimanına erişimi aksattı.",
-   "whyItMatters": "Protestolar, Lübnan hükümeti militan grubu silahsızlandırmaya çalışırken gerçekleşiyor.",
+  "72e8cd6e31b3": {
+   "title": "Hizbullah, Hükümetin Kınaması Arasında Noel İçin Protestolarını Askıya Aldı",
+   "summary": "Lübnanlı silahlı grup Hizbullah, 24 ve 25 Aralık'ta hükümet karşıtı protestolarını askıya alacağını duyurdu. Bu ara verme, Başbakan'ın Beyrut'un Şehitler Meydanı'nda bir Noel ağacının yakılmasının ardından isyancıları kınamasının ardından gerçekleşti.",
+   "whyItMatters": null,
    "location": "Lübnan"
   },
-  "7bb8cc0039a3": {
-   "title": "ABD'li Hakim, Trump Yönetimi'nin Somalili Mültecilerin Sınır Dışı Edilmesini Durdurdu",
-   "summary": "ABD'de bir federal yargıç, Trump yönetiminin mülteci olarak kabul edilen 4.400'den fazla Somalili göçmeni sınır dışı etmesini geçici olarak engelleyen bir karar verdi. Bu adım, birkaç mülteci kuruluşunun yönetimin planına karşı dava açmasının ardından atıldı. Yargıç, bu kararı Çarşamba günü hukuki bir itirazı değerlendirirken verdi.",
-   "whyItMatters": "Bu gelişme, Başkan Donald Trump'ın Somalili mültecilere ilişkin art arda yönelttiği eleştirilerin ortasında yaşanıyor.",
+  "12dcf798bb91": {
+   "title": "Şam'da Taksi Patlamasında Üç Kişi Öldü, Yedi Kişi Yaralandı",
+   "summary": "Şam'ın Mazzeh semtinde bir güvenlik kontrol noktasının yakınında bir taksi patladı; en az üç kişi hayatını kaybetti, yedi kişi yaralandı. Olay Noel Arifesi meydana geldi ve henüz hiçbir grup patlamadan sorumluluğu üstlenmedi.",
+   "whyItMatters": null,
+   "location": "Suriye"
+  },
+  "d02e693e239d": {
+   "title": "Amerika'da Tatil Seyahatleri, Uçuş Gecikmelerine Neden Olan Noel Fırtınasıyla Aksadı",
+   "summary": "Büyük bir kış fırtınası, tatil seyahat döneminde Amerika Birleşik Devletleri'ne şiddetli yağmur ve rüzgâr getirdi; bu da Noel Arifesi'nde New York ve diğer yerlerde uçuş aksaklıklarına yol açtı. ABD Ortabatısı'ndaki bazı havalimanlarında gecikmeler yaşandı ve ABD ile Kanada'nın kıyı bölgeleri için sel uyarıları yayımlandı.",
+   "whyItMatters": "Fırtına, yılın yoğun bir döneminde seyahatleri aksattı.",
    "location": "Amerika Birleşik Devletleri"
-  },
-  "2102ebb92400": {
-   "title": "İngiltere ve ABD, Jimmy Lai'nin Hastaneye Yatırılması Sırasında Serbest Bırakılması İçin Çağrıda Bulunuyor",
-   "summary": "Raporlara göre, Birleşik Krallık vatandaşı Hong Konglu medya patronu Jimmy Lai, Pekin tarafından dayatılan ulusal güvenlik yasası kapsamında 20 yıl hapis cezasını çekerken hastaneye kaldırıldı. Kampanyacılar ve siyasetçiler, Birleşik Krallık hükümetini sağlığına ilişkin endişelere yanıt vermesi için çağırdı.",
-   "whyItMatters": "Ailesi, hapisteyken sağlığının kötüleşmesi konusunda uyardı.",
-   "location": "Hong Kong"
-  },
-  "27e93f7e38d3": {
-   "title": "Fin Savaş Uçağı Doğu Sınırı Üzerinde İnsansız Bir Nesneyi Düşürdü",
-   "summary": "Bir Finlandiya savaş uçağı, insansız bir uçuş nesnesinin Rusya ile olan doğu sınırını geçmesinin ardından Finlandiya'nın orta kesimlerinde bu nesneyi düşürdü. Yetkililer, nesnenin muhtemelen insansız bir hava aracı veya füze olduğunu belirtti ve olayla ilgili soruşturma başlatıldı.",
-   "whyItMatters": "Etkinlik, Finlandiya'da son derece olağandışı bir olay olarak kaydedildi; Finlandiya, 1944-1945 Laponya Savaşı'ndan bu yana benzer bir önleme gerçekleştirmemiştir.",
-   "location": "Finlandiya"
-  },
-  "4dab65a1b2a5": {
-   "title": "El Niño'yla İlgili Sel Felaketleri Güney Amerika'da Madencileri Tuzağa Düşürdü ve Binlerce Kişiyi Yerinden Eddi",
-   "summary": "Rekor bir El Niño ile bağlantılı sağanak yağışlar, Güney Amerika genelinde ölümcül sel felaketlerine yol açtı. Bolivya'da ani seller madencileri mahsur bıraktı; raporlara göre 34 ila 36 kişi mahsur kaldı. Seller ayrıca Paraguay ve Peru'da yerinden edilmelere neden oldu.",
-   "whyItMatters": "Etkinlik, tropikal Pasifik'i ısıtan ve doğal olarak tekrarlanan bir hava olayı olan alışılmadık derecede güçlü bir El Niño ile ilişkilidir.",
-   "location": "Güney Amerika"
   }
  }
 }

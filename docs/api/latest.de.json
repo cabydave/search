@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-24",
- "overview": "Zu den globalen Ereignissen an diesem Tag zählen laufende militärische Aktionen in der Ukraine sowie diplomatische Entwicklungen im Handel zwischen den USA und China. Weitere bedeutende Meldungen umfassen politische Unruhen in Beirut, rechtliche Auseinandersetzungen rund um die Abschiebung von Flüchtlingen in den USA und schwere Überschwemmungen in ganz Südamerika im Zusammenhang mit El Niño.",
+ "date": "2026-12-25",
+ "overview": "Zu den globalen Ereignissen des Tages gehören anhaltende geopolitische Spannungen, bei denen russische Raketen- und Drohnenangriffe die Ukraine treffen – kurz vor einem brüchigen Waffenstillstand – sowie die Verlängerung einer Handelspause zwischen den USA und China. Weitere bedeutende Entwicklungen umfassen internationale Rechtsentscheidungen zu Technologie, Feierlichkeiten anlässlich von Feiertagen inmitten regionaler Konflikte und verschiedene lokale Vorfälle auf der ganzen Welt.",
  "events": {
-  "acb2ce9ad70c": {
-   "title": "Russische Angriffe treffen die Ukraine vor den geplanten Weihnachtswaffenruhen",
-   "summary": "Russische Raketen und Drohnen haben in den vergangenen 24 Stunden Kiew und andere Städte in der Ukraine getroffen und dabei Zivilisten getötet und verletzt. Diese Angriffe ereigneten sich nur wenige Stunden, bevor die erste von drei ausgehandelten Weihnachtswaffenruhen in Kraft treten sollte.",
-   "whyItMatters": "Experten haben das Potenzial des Weihnachtswaffenstillstands erörtert, zu einem längeren Waffenstillstand zu führen.",
+  "2ce1868735c4": {
+   "title": "Astronaut führt Heiligabend-Weltraumspaziergang durch, um Kühlpumpe der ISS zu reparieren",
+   "summary": "Der kanadische Astronaut Joshua Kutryk und Anil Menon von der NASA begannen am Donnerstag einen Weltraumausstieg außerhalb der Internationalen Raumstation. Im Rahmen der Mission sollte eine defekte externe Kühlpumpe ausgetauscht werden; ein weiterer Weltraumausstieg ist für Samstag geplant. Der Weltraumausstieg war der erste von mehreren, die für die ISS vorgesehen sind.",
+   "whyItMatters": "Die Pumpe ist Teil eines Kühlsystems, das dazu beiträgt, die ISS vor Überhitzung zu schützen.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Russische Angriffe auf die Ukraine finden vor dem Weihnachts-Waffenstillstand statt",
+   "summary": "Russische Raketen- und Drohnenangriffe trafen Kiew und andere Städte in der Ukraine und führten zu mindestens einem Dutzend bis 20 Todesopfern. Ein brüchiges 48-Stunden-Waffenstillstandsabkommen zwischen Russland und der Ukraine hat begonnen, wobei beide Seiten die Gegenseite der Verletzungen beschuldigt haben.",
+   "whyItMatters": null,
    "location": "Ukraine"
   },
-  "05d3c9af8cb0": {
-   "title": "USA und China verlängern Handelswaffenstillstand um sechs Monate",
-   "summary": "Die Vereinigten Staaten und China haben vereinbart, ihre Handelspause, bekannt als Busan-Abkommen, um weitere sechs Monate zu verlängern. US-Präsident Donald Trump kündigte die Verlängerung am Mittwoch an und erklärte, das Abkommen halte die Zollsätze niedrig und lockere Exportbeschränkungen. Die Verlängerung soll bis zum 10. Juli 2027 andauern.",
-   "whyItMatters": "Die Erweiterung verhindert eine neue Eskalation zwischen den beiden größten Volkswirtschaften der Welt.",
-   "location": "Globale"
+  "a9cb2ba94ae8": {
+   "title": "Selbstmordattentäter tötet mindestens 27 Menschen bei einer Beerdigung im Nordwesten Pakistans",
+   "summary": "Ein Selbstmordattentäter zündete am Donnerstag eine Sprengweste unter Trauernden bei einer Beerdigung im Dorf Qambar Khel in der Provinz Khyber Pakhtunkhwa. Bei dem Angriff kamen mindestens 27 Menschen ums Leben, etwa 20 weitere wurden verletzt. Es gab zunächst keine Übernahme der Verantwortung für den Angriff.",
+   "whyItMatters": "Der Angriff ereignete sich, während die pakistanischen Behörden mit einem Anstieg militanten Gewalts konfrontiert sind und die Sicherheitskräfte in der Grenzprovinz gegen zunehmende Militanz kämpfen.",
+   "location": "Pakistan"
   },
-  "3d10d356ba38": {
-   "title": "Neuer israelischer Premierminister trifft sich in Florida mit Trump, um über den Iran und die Beziehungen zu den USA zu sprechen",
-   "summary": "Der israelische Premierminister Gadi Eisenkot traf sich mit dem US-Präsidenten Donald Trump in Mar-a-Lago in Florida. Bei dem Treffen wurden unter anderem Themen wie der Krieg im Iran und US-Hilfe erörtert, was eine Abkehr von der Herangehensweise seines Vorgängers Benjamin Netanyahu darstellt.",
-   "whyItMatters": "Das Treffen wird als Versuch Eisenkots angesehen, die Beziehungen Israels zu den USA neu auszurichten, und könnte die regionalen Dynamiken beeinflussen, einschließlich Indiens Balanceakt in Bezug auf den Iran.",
-   "location": "Vereinigte Staaten"
+  "7ee024a406af": {
+   "title": "Entmachtete bangladeschische Premierministerin Sheikh Hasina plant Rückkehr nach Bangladesch am Samstag",
+   "summary": "Die flüchtige ehemalige Premierministerin Sheikh Hasina plant laut ihrem politischen Berater, am Samstag nach Bangladesch zurückzukehren. Berichten zufolge beendet sie nach mehr als zwei Jahren ihr Exil in Indien. In ihrem Heimatland droht Hasina wegen Verbrechen gegen die Menschlichkeit die Todesstrafe.",
+   "whyItMatters": "Ihre geplante Rückkehr hat die politischen Spannungen in Bangladesch verschärft.",
+   "location": "Bangladesch"
   },
-  "0aec23f92fcc": {
-   "title": "SpaceX hat den Starlink-Dienst in der Ukraine wegen mutmaßlicher Drohnennutzung verlangsamt",
-   "summary": "SpaceX hat im Oktober Geschwindigkeitsbegrenzungen für seinen Starlink-Satelliten-Internetdienst in der Ukraine verhängt. Das Unternehmen erklärte, die Maßnahme sei auf den Verdacht einer unbefugten Drohnennutzung durch die Ukraine zurückzuführen. Ukrainische Beamte haben erklärt, dass diese Einschränkungen militärische Operationen gegen Russland gestört hätten.",
-   "whyItMatters": "Die Beschränkungen lösten einen Streit aus, an dem der ukrainische Präsident beteiligt war.",
-   "location": "Ukraine"
+  "a53392f81590": {
+   "title": "USA und China verlängern Handelswaffenstillstand um sechs Monate bis Juli 2027",
+   "summary": "Die Vereinigten Staaten und China haben sich darauf geeinigt, ihre Handelspause um sechs Monate zu verlängern. Die Vereinbarung hält die Zollsätze niedrig und lockert Exportbeschränkungen, etwa diejenigen für Chinas Seltenerdmetalle.",
+   "whyItMatters": "Die Ausweitung bietet den globalen Märkten trotz anhaltender Spannungen – einschließlich der vorgeschlagenen US-Chipbeschränkungen – vorübergehende Stabilität.",
+   "location": "Global"
   },
-  "71eb62f96b8d": {
-   "title": "UN bestätigt Catherine Pollard als amtierende Generalsekretärin",
-   "summary": "Catherine Pollard, eine guyanische Diplomatin, wurde am Mittwoch als Übergangsleiterin der Vereinten Nationen vereidigt. Die Generalversammlung bestätigte ihre Ernennung zur Generalsekretärin vom 1. Januar bis zum 28. Februar. Diese Ernennung folgt auf einen Stillstand unter den UN-Mitgliedern bezüglich eines neuen Chefs.",
-   "whyItMatters": "Die UN war seit 1961 nicht mehr dazu in der Lage, sich auf einen neuen Chef zu einigen.",
-   "location": "Vereinte Nationen"
+  "e6c26763afd5": {
+   "title": "Niederländischer Hof verbietet den Verkauf von Meta-Smartglasses wegen Datenschutzbedenken",
+   "summary": "Ein niederländisches Gericht ordnete an, dass Meta Platforms den Verkauf seiner Smart Glasses in den Niederlanden unverzüglich einstellt. In der Entscheidung hieß es, die Geräte stellten eine inakzeptable Bedrohung für die Privatsphäre dar; als Begründung wurde das Potenzial für weit verbreitete heimliche Filmaufnahmen aufgrund des diskreten Designs der Brillen angeführt.",
+   "whyItMatters": "Das Zwischenurteil gilt als eines der weltweit weitreichendsten zu dieser Frage.",
+   "location": "Niederlande"
   },
-  "ae075bca3880": {
-   "title": "Proteste in Beirut führen zu Brandstiftung und Straßenblockaden durch Hisbollah-Anhänger",
-   "summary": "Proteste gegen die Regierung in Beirut mit Beteiligung von Unterstützern der vom Iran unterstützten Gruppe Hisbollah haben zu Straßensperrungen und der Verbrennung eines Weihnachtsbaums geführt. Diese Demonstrationen haben den Zugang zum Flughafen der Stadt beeinträchtigt.",
-   "whyItMatters": "Die Proteste finden statt, während die libanesische Regierung versucht, die militante Gruppe zu entwaffnen.",
+  "1c96f9fcb34b": {
+   "title": "Bethlehem feiert Weihnachten angesichts von Spannungen und Gewalt im Westjordanland",
+   "summary": "Bethlehem im von Israel besetzten Westjordanland veranstaltete Weihnachtsfeiern mit palästinensischen christlichen Pfadfindern. Die festliche Stimmung in der Stadt setzt ein nach einem Jahr, das von Gewalt im Westjordanland, anhaltenden israelischen Angriffen auf Gaza und dem US-israelischen Krieg gegen den Iran geprägt war. Ein Fotojournalist, der die Gewalt im Westjordanland dokumentierte, soll während einer Reportage angegriffen worden sein.",
+   "whyItMatters": null,
+   "location": "Westjordanland"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hezbollah setzt Proteste zu Weihnachten aus – angesichts der Verurteilung durch die Regierung",
+   "summary": "Die libanesische bewaffnete Gruppe Hisbollah kündigte an, ihre regierungsfeindlichen Proteste am 24. und 25. Dezember auszusetzen. Diese Pause erfolgte, nachdem der Premierminister die Randalierer verurteilt hatte, die nach der Zerstörung eines Weihnachtsbaums auf dem Märtyrerplatz in Beirut randaliert hatten.",
+   "whyItMatters": null,
    "location": "Libanon"
   },
-  "7bb8cc0039a3": {
-   "title": "US-Richter stoppt Abschiebung somalischer Flüchtlinge durch die Trump-Regierung",
-   "summary": "Ein US-Bundesrichter erließ eine Anordnung, mit der die Trump-Regierung vorübergehend daran gehindert wird, mehr als 4.400 somalische Einwanderer abzuschieben, die als Flüchtlinge aufgenommen wurden. Die Maßnahme erfolgte, nachdem mehrere Flüchtlingsorganisationen Klage gegen den Plan der Regierung eingereicht hatten. Der Richter erließ die Anordnung am Mittwoch, während er eine rechtliche Anfechtung prüfte.",
-   "whyItMatters": "Die Maßnahme erfolgt vor dem Hintergrund wiederholter Kritik von Präsident Donald Trump an somalischen Flüchtlingen.",
+  "12dcf798bb91": {
+   "title": "Drei Tote, sieben Verletzte bei Taxieexplosion in Damaskus",
+   "summary": "Ein Taxi ist in der Nähe eines Sicherheitskontrollpunkts im Stadtteil Mazzeh in Damaskus explodiert, wodurch mindestens drei Menschen ums Leben kamen und sieben verletzt wurden. Der Vorfall ereignete sich am Heiligabend, und keine Gruppe hat die Verantwortung für die Explosion übernommen.",
+   "whyItMatters": null,
+   "location": "Syrien"
+  },
+  "d02e693e239d": {
+   "title": "US-Feiertagsreisen durch Weihnachtssturm gestört – Flugverspätungen",
+   "summary": "Ein schwerer Wintersturm brachte während der Reisezeit zu den Feiertagen starken Regen und Wind in die Vereinigten Staaten und verursachte am Heiligabend in New York sowie an anderen Orten Flugausfälle. Einige Flughäfen im Mittleren Westen der USA verzeichneten Verspätungen, und für Küstengebiete der USA und Kanadas wurden Hochwasserwarnungen herausgegeben.",
+   "whyItMatters": "Der Sturm störte die Reisen zu einer geschäftigen Jahreszeit.",
    "location": "Vereinigte Staaten"
-  },
-  "2102ebb92400": {
-   "title": "Großbritannien und USA fordern Freilassung von Jimmy Lai angesichts seiner Krankenhauseinweisung",
-   "summary": "Berichten zufolge wurde der Hongkonger Medienmagnat Jimmy Lai, ein britischer Staatsbürger, ins Krankenhaus gebracht, während er eine 20-jährige Haftstrafe nach dem von Peking verhängten Gesetz zur nationalen Sicherheit verbüßt. Aktivisten und Politiker haben die britische Regierung aufgefordert, auf die Bedenken hinsichtlich seines Gesundheitszustands zu reagieren.",
-   "whyItMatters": "Seine Familie hat vor seinem sich verschlechternden Gesundheitszustand während der Inhaftierung gewarnt.",
-   "location": "Hongkong"
-  },
-  "27e93f7e38d3": {
-   "title": "Finnischer Kampfjet schießt unbemanntes Objekt über der Ostgrenze ab",
-   "summary": "Ein finnisches Kampfflugzeug hat ein unbemanntes Flugobjekt über Zentralfinnland abgeschossen, nachdem es die östliche Grenze zu Russland überschritten hatte. Behörden erklärten, das Objekt sei wahrscheinlich ein unbemanntes Luftfahrzeug oder eine Rakete gewesen, und es wurde eine Untersuchung des Vorfalls eingeleitet.",
-   "whyItMatters": "Das Ereignis gilt als äußerst ungewöhnlicher Vorfall in Finnland, das seit dem Lapplandkrieg von 1944–1945 keine ähnliche Abfangaktion durchgeführt hat.",
-   "location": "Finnland"
-  },
-  "4dab65a1b2a5": {
-   "title": "Mit El Niño verbundene Überschwemmungen fangen Bergarbeiter ein und vertreiben Tausende in Südamerika",
-   "summary": "Starker Regen im Zusammenhang mit einem Rekord-El-Niño hat tödliche Überschwemmungen in ganz Südamerika verursacht. In Bolivien haben Sturzfluten Bergarbeiter eingeschlossen; Berichten zufolge sind zwischen 34 und 36 Personen gefangen. Die Überschwemmungen haben zudem zu Vertreibungen in Paraguay und Peru geführt.",
-   "whyItMatters": "Das Ereignis steht in Verbindung mit einem ungewöhnlich starken El Niño, einem natürlichen, wiederkehrenden Wetterphänomen, das den tropischen Pazifik erwärmt.",
-   "location": "Südamerika"
   }
  }
 }

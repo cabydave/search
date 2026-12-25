@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-25",
+ "overview": "Verdensbegivenheder i dag omfatter vedvarende geopolitiske spændinger, hvor russiske missil- og droneangreb rammer Ukraine på baggrund af en sårbar våbenhvile, samt at USA og Kina forlænger en handelsfred. Andre betydningsfulde udviklinger omfatter internationale retlige afgørelser om teknologi, festligheder i forbindelse med helligdage midt i regional konflikt og forskellige lokaliserede hændelser over hele verden.",
+ "events": {
+  "2ce1868735c4": {
+   "title": "Astronaut udfører rumvandring på juleaften for at reparere ISS' kølepumpe",
+   "summary": "Den canadiske astronaut Joshua Kutryk og NASAs Anil Menon påbegyndte torsdag en rumvandring uden for Den Internationale Rumstation. Missionen omfattede udskiftning af en fejlfunktionerende ekstern kølepumpe, med en efterfølgende rumvandring planlagt til lørdag. Rumvandringen var den første af flere, der var planlagt til ISS.",
+   "whyItMatters": "Pumpen er en del af et kølesystem, som hjælper med at forhindre, at ISS overophedes.",
+   "location": null
+  },
+  "57111d6af27e": {
+   "title": "Russiske angreb på Ukraine finder sted før julevåbenhvilen",
+   "summary": "Russiske missil- og dronangreb har ramt Kyiv og andre byer i Ukraine, hvilket har ført til at mindst et dusin til 20 personer er blevet dræbt. Et skrøbeligt 48-timers våbenhvile mellem Rusland og Ukraine er begyndt, selvom begge parter har beskyldt den anden for overtrædelser.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "a9cb2ba94ae8": {
+   "title": "Selvmordsbomber dræber mindst 27 ved begravelse i nordvestligt Pakistan",
+   "summary": "En selvmordsbombardør sprængte en eksplosiv vest blandt sørgerende ved en begravelse i landsbyen Qambar Khel i provinsen Khyber Pakhtunkhwa onsdag. Angrebet kostede mindst 27 mennesker livet og sårede omkring 20 andre. Der kom ingen umiddelbar tilkendegivelse om ansvar for angrebet.",
+   "whyItMatters": "Angrebet fandt sted, mens de pakistanske myndigheder står over for en stigning i militant vold, og sikkerhedsstyrker i grænseprovinsen kæmper mod intensiverende militans.",
+   "location": "Pakistan"
+  },
+  "7ee024a406af": {
+   "title": "Den afsatte bangladeshiske premierminister Sheikh Hasina planlægger at vende tilbage til Bangladesh på lørdag",
+   "summary": "Den flygtende tidligere premierminister Sheikh Hasina planlægger at vende tilbage til Bangladesh på lørdag, ifølge hendes politiske rådgiver. Hun afslutter ifølge rapporter sit eksil i Indien efter mere end to år. Hasina står over for dødsdom i sit hjemland for forbrydelser mod menneskeheden.",
+   "whyItMatters": "Hendes planlagte tilbagevenden har forøget de politiske spændinger i Bangladesh.",
+   "location": "Bangladesh"
+  },
+  "a53392f81590": {
+   "title": "USA og Kina forlænger handelsfreden med seks måneder til juli 2027",
+   "summary": "USA og Kina har aftalt at forlænge deres handelsfredsperiode med seks måneder. Aftalen holder toldsatserne lave og lemper eksportbegrænsninger, såsom dem på Kinas sjældne jordarter.",
+   "whyItMatters": "Udvidelsen giver midlertidig stabilitet til de globale markeder på trods af vedvarende spændinger, herunder foreslåede amerikanske begrænsninger for chips.",
+   "location": "Global"
+  },
+  "e6c26763afd5": {
+   "title": "Hollandsk domstol forbyder salg af Meta-smartbriller på grund af bekymringer om privatliv",
+   "summary": "Et nederlandsk domstol pålagde Meta Platforms at øjeblikkeligt ophøre med salget af sine smartbriller i Nederlandene. Afgørelsen fastslog, at enhederne udgjorde en uacceptabel trussel mod privatlivet, og henviste til muligheden for udbredt hemmelig optagelse på grund af brillernes diskrete design.",
+   "whyItMatters": "Den midlertidige afgørelse anføres som en af verdens mest vidtrækkende med hensyn til dette spørgsmål.",
+   "location": "Holland"
+  },
+  "1c96f9fcb34b": {
+   "title": "Betlehem fejrer jul midt i spændinger og vold på Vestbredden",
+   "summary": "Bethlehem i den israelsk okkuperede Vestbredde afholdt julefejringer med palæstinensiske kristne skaut. Byens festlige stemning kommer efter et år præget af vold på Vestbredden, fortsatte israelske angreb på Gaza og den amerikansk-israelske krig mod Iran. En fotoreporter, der dokumenterede volden på Vestbredden, blev ifølge rapporter angrebet under udførelse af sit arbejde.",
+   "whyItMatters": null,
+   "location": "Vestbredden"
+  },
+  "72e8cd6e31b3": {
+   "title": "Hezbollah udsætter protesterne til jul midt under regeringens fordømmelse",
+   "summary": "Den libanesiske væbnede gruppe Hizbollah meddelte, at den ville suspenderere sine regeringsmodstande protester den 24. og 25. december. Denne pause kom efter, at premierministeren fordømte oprørere efter, at der var sat ild til en juletræ i Martyrernes Plads i Beirut.",
+   "whyItMatters": null,
+   "location": "Libanon"
+  },
+  "12dcf798bb91": {
+   "title": "Tre dræbt, syv såret i taxibomben i Damaskus",
+   "summary": "En taxa eksploderede nær en sikkerhedskontrol i Mazzeh-distriktet i Damaskus, hvilket resulterede i mindst tre dødsfald og syv personer sårede. Hændelsen fandt sted på juleaften, og ingen gruppe har taget ansvar for eksplosionen.",
+   "whyItMatters": null,
+   "location": "Syrien"
+  },
+  "d02e693e239d": {
+   "title": "Rejser til amerikanske feriedestinationer forstyrret af julestorm, der forårsager flyforsinkelser",
+   "summary": "En stor vinterstorm bragte kraftig regn og vind til USA i ferietidsperioden, hvilket forårsagede flyforstyrrelser på juleaften i New York og andre steder. Nogle lufthavne i det amerikanske midvest oplevede forsinkelser, og der blev udstedt oversvømmelsesadvarsler for kystområder i USA og Canada.",
+   "whyItMatters": "Stormen forstyrrede rejser i en travl tid på året.",
+   "location": "Forenede Stater"
+  }
+ }
+}
