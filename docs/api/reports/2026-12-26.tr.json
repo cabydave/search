@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "tr",
+ "date": "2026-12-26",
+ "overview": "Bugünkü küresel gelişmeler arasında yapay zekânın riskleri hakkında dünya liderlerinden gelen uyarıların yanı sıra Doğu Avrupa'daki süregelen gerilimler yer alıyor. Doğal afetler ve siyasi gelişmeler de manşetleri meşgul ediyor; Demokratik Kongo Cumhuriyeti'nde seller can kaybına yol açarken, eski bir başbakan Bangladeş'e dönmeyi planlıyor.",
+ "events": {
+  "7012859eae27": {
+   "title": "Kral Charles, Noel Mesajında YZ'nin İnsanlığı Geride Bırakmasına Karşı Uyardı",
+   "summary": "Kral Charles, yıllık Noel konuşmasını yapay zekânın hem muazzam iyilik hem de büyük zararlara yol açma potansiyeli konusunda uyarıda bulunmak için kullandı. Teknolojinin 'akıl almaz ateşi'nin 'içimizdeki insanlık ışığını' gölgelememesi gerektiğini belirtti. Konuşma Highgrove House'ta kaydedildi.",
+   "whyItMatters": "Kral bu yıl yapay zekâ geliştirmesi için koruyucu önlemler uygulama yönündeki İngiliz çabalarına da dahil olmuştur.",
+   "location": "Birleşik Krallık"
+  },
+  "cff82c48b394": {
+   "title": "Finlandiya, hava sahasında şüpheli bir Rus füzesinin düşürüldüğünü bildiriyor",
+   "summary": "Finlandiya Savunma Bakanlığı, Finlandiya'nın orta kesiminde insansız bir uçan cismin düşürüldüğünü bildirdi; Cumhurbaşkanı Alexander Stubb bunun muhtemelen Rus bir seyir füzesi olduğunu açıkladı. Olay, Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesi sırasında meydana geldi ve ateşkes, her iki tarafın ihlaller bildirmesiyle sona erdi.",
+   "whyItMatters": "NATO, saldırının ardından doğu kanadı boyunca güvenliği güçlendirmeye devam edeceğini açıkladı.",
+   "location": "Finlandiya"
+  },
+  "37dfb124dd29": {
+   "title": "Papa XIV. Leo Noel Arifesi Dünyaya Seslendi, Barış Çağrısında Bulundu ve YZ Risklerine İşaret Etti",
+   "summary": "Papa XIV. Leo, Noel kutlamaları sırasında Aziz Petrus Bazilikası'nda inananlara hitap etti. Geleneksel kutsamasında küresel barış umudunu dile getirdi ve Gazze, Sudan ve Ukrayna'daki çatışmaların yol açtığı acılardan duyduğu üzüntüyü ifade etti. Ayrıca yapay zekâyla bağlantılı riskler konusunda uyarılarda bulundu.",
+   "whyItMatters": "Papa, devam eden küresel çatışmalar ve teknolojik riskler konusunda dünyanın vicdanının uyanmasını talep etti.",
+   "location": "Küresel"
+  },
+  "7bfd88ead40b": {
+   "title": "48 Saatlik Noel Ateşkesi Sona Erdikten Sonra Rus Füzeleri Kiev'i Vurdu",
+   "summary": "Belediye Başkanı Vitali Klitschko, 48 saatlik Noel ateşkesinin sona ermesinin ardından Rus füzelerinin Kiev'deki altyapı tesislerine isabet ettiğini bildirdi. Ateşkesin bitiminden yaklaşık bir saat sonra Ukrayna'nın başkentinde en az iki patlama duyuldu. Klitschko, sakinleri sığınaklarda kalmaya çağırdı.",
+   "whyItMatters": null,
+   "location": "Ukrayna"
+  },
+  "76879a56b1c0": {
+   "title": "Nijerya'daki Noel Hayır Etkinliğindeki Panik En Az 19 Kişinin Ölümüne Neden Oldu",
+   "summary": "Nijerya'nın Calabar kentinde, insanların yiyecek ve paket almak için toplandığı bir Noel hayır etkinliğinde panik yaşandı. Polis, bir senatör tarafından düzenlenen etkinlikte en az 19 kişinin öldüğünü ve 12 kişinin daha yaralandığını bildirdi.",
+   "whyItMatters": "Amnesty Nigeria, artan yoksulluk ve gıda güvensizliği ortamında meydana gelen ölümcül kalabalık sıkışmasıyla ilgili soruşturma çağrısında bulundu.",
+   "location": "Nijerya"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakistan, Düzenleyici Sorunlar Nedeniyle El Cezire'nin İslamabad Bürosunu Kapattı",
+   "summary": "Pakistan, El Cezire'nin İslamabad'daki muhabirlik ofisini faaliyet göstermekten alıkoymuş durumda. Pakistan Enformasyon Bakanlığı, kanalın gerekli belgeleri sunamadığını ve faaliyet şartlarını yerine getirmediğini açıkladı. El Cezire bu adımı sert bir dille kınadı.",
+   "whyItMatters": "Kapatma, bazıları tarafından basın özgürlüğüne karşı ciddi bir tırmanış olarak nitelendirildi.",
+   "location": "Pakistan"
+  },
+  "0baad9b3d86a": {
+   "title": "Kinşasa'daki Selde En Az 115 Kişi Öldü",
+   "summary": "Yoğun yağışların yaşandığı günler, Demokratik Kongo Cumhuriyeti'nin başkenti Kinshasa'da sel felaketine yol açtı. Yetkililer, bazı kurbanların boğulduğu, elektrik çarpması sonucu hayatını kaybettiği veya binaların çökmesiyle öldüğü en az 115 ölüm bildirdi. Sel felaketi en az 5.600 hanehalkını etkiledi ve 12 kişi kayıp.",
+   "whyItMatters": "Etkinlik, yetersiz drenaj, tıkanmış su yolları ve yetersiz altyapı nedeniyle yoğun nüfuslu bir metropol olan Kinshasa'nın kırılganlığını ortaya çıkardı.",
+   "location": "DK Kongo"
+  },
+  "41ce0ec334f3": {
+   "title": "Eski Başbakan Şeyh Hasina, Ölüm Cezası Arasında Bangladeş'e Dönüş Planlıyor",
+   "summary": "Partisine göre eski Başbakan Şeyh Hasina, Pazartesi günü Hindistan'daki sürgünden Bangladeş'e dönmeyi planlıyor. Bu açıklama, ülke genelinde şiddet ve protesto endişelerine yol açtı. Hasina, insanlığa karşı suçlardan suçlu bulunmasının ardından ölüm cezasına çarptırılmıştı.",
+   "whyItMatters": "Onun dönüşü bazıları tarafından riskli bir kumar olarak görülüyor ve hükümet, belirli koşullar sağlanmadıkça onun dönüşüne karşı çıkıyor.",
+   "location": "Bangladeş"
+  },
+  "86e783928bc3": {
+   "title": "ABD'de Kış Fırtınası Noel Gününde Uçuş Aksaklıklarına ve Elektrik Kesintilerine Neden Oldu",
+   "summary": "Güçlü bir kış fırtınası Amerika Birleşik Devletleri'ni kasıp kavurdu ve seyahat kaosu ile elektrik kesintilerine yol açtı. Hava olayı çok sayıda uçuş gecikmesi ve iptaline neden oldu; bazı raporlar Cuma günü 700'den fazla iptalin yaşandığını gösteriyor. Özellikle Doğu Kıyısı'nda 230.000'den fazla hane elektriksiz kaldı.",
+   "whyItMatters": "Fırtına, tatil seyahatlerini aksattı ve ülkenin bazı bölgelerinde yaygın elektrik kesintilerine neden oldu.",
+   "location": "Amerika Birleşik Devletleri"
+  },
+  "28d932dcdead": {
+   "title": "Rusya-Ukrayna Ateşkesi, Karşılıklı İhlal Suçlamaları Arasında Sona Erdi",
+   "summary": "Rusya ile Ukrayna arasındaki ateşkes, Cuma akşamı büyük çaplı saldırılara dair haberler olmaksızın sonuçlandı. Her iki taraf da birbirini ateşkesi ihlal etmekle suçladı ve Rusya, uzatma çağrılarını reddetti.",
+   "whyItMatters": null,
+   "location": "Ukrayna"
+  }
+ }
+}

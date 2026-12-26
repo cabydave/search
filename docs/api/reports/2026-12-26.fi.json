@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fi",
+ "date": "2026-12-26",
+ "overview": "Tänä päivänä maailmanlaajuisiin tapahtumiin kuuluvat maailman johtajien varoitukset tekoälyn riskeistä sekä jatkuvat jännitteet Itä-Euroopassa. Luonnonkatastrofit ja poliittiset kehityskulut ovat myös uutisotsikoissa: tulvat ovat aiheuttaneet kuolonuhreja Kongo demokraattisessa tasavallassa, ja entinen pääministeri suunnittelee paluutaan Bangladeshiin.",
+ "events": {
+  "7012859eae27": {
+   "title": "Kuningas Charles varoittaa tekoälyn voittavan ihmiskunnan joulukirjeessään",
+   "summary": "Kuningas Charles käytti vuosittaista joulukirjettään varoittaakseen siitä, että tekoäly voi aiheuttaa sekä valtavaa hyvää että suurta vahinkoa. Hän totesi, ettei teknologian \"valkoinen kuumuus\" saisi peittää \"ihmiskunnan valoa meissä\". Kirje tallennettiin Highgrove House -kartanossa.",
+   "whyItMatters": "Kuningas on myös ollut mukana Britannian pyrkimyksissä toteuttaa tekoälyn kehittämistä koskevia suojatoimenpiteitä tänä vuonna.",
+   "location": "Yhdistynyt kuningaskunta"
+  },
+  "cff82c48b394": {
+   "title": "Suomi ilmoittaa epäillyn venäläisen ohjuksen pudonneen ilmatilassa",
+   "summary": "Suomen puolustusministeriö ilmoitti ammunneensa alas miehittämättömän lentävän kohteen Keski-Suomessa; presidentti Alexander Stubb totesi, että kyseessä oli todennäköisesti venäläinen ohjuskivi. Tapaus sattui Venäjän ja Ukrainan välisen 48 tunnin joulusopimuksen aikana, ja se päättyi siihen, että molemmat osapuolet ilmoittivat rikkomuksista.",
+   "whyItMatters": "NATO ilmoitti, että se jatkaa turvallisuuden vahvistamista itäflankkinsa varrella hyökkäyksen jälkeen.",
+   "location": "Suomi"
+  },
+  "37dfb124dd29": {
+   "title": "Paavi Leo XIV puhuu maailmalle jouluaikeana, kehottaa rauhaan ja käsittelee tekoälyn riskejä",
+   "summary": "Paavi Leo XIV puhui uskoville Pyhän Pietarin basilikassa joulun juhlissa. Perinteisessä siunauksessaan hän ilmaisi toivon maailmanlaajuisesta rauhasta ja valitti Gazassa, Sudaanissa ja Ukrainassa käyvistä konflikteista aiheutuvaa kärsimystä. Hän antoi myös varoituksia tekoälyn liittyvistä riskeistä.",
+   "whyItMatters": "Paavi vaati maailman omantunnon heräämistä jatkuvien globaalien konfliktien ja teknologisten riskien osalta.",
+   "location": "Maailmanlaajuinen"
+  },
+  "7bfd88ead40b": {
+   "title": "Venäläiset ohjukset osuivat Kiovaan, kun 48 tunnin joulusodanjäädytys päätyi",
+   "summary": "Kaupunginjohtaja Vitali Klitschko ilmoitti, että venäläiset ohjukset iskivät infrastruktuuriin Kiovassa sen jälkeen, kun 48 tunnin joulusodanjälkitauko päätyi. Ukrainan pääkaupungissa kuultiin ainakin kaksi räjähdystä noin tunti sen jälkeen, kun tauko päättyi. Klitschko kehotti asukkaita pysymään suojissa.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "76879a56b1c0": {
+   "title": "Paniikki Nigeriassa järjestetyssä jouluhyväntekeväisyystapahtumassa on vaatinut ainakin 19 hengen uhreja",
+   "summary": "Calabarissa, Nigerian, järjestetyssä jouluhyväntekeväisyystapahtumassa syntyi paniikki, kun ihmisjoukot kokoontuivat vastaanottamaan ruokaa ja paketteja. Poliisi ilmoitti, että ainakin 19 ihmistä kuoli ja 12 muuta loukkaantui senaattorin järjestämässä tapahtumassa.",
+   "whyItMatters": "Amnesty Nigeria on vaatinut tutkintaa kuolemaan johtaneeseen painajaisjoukkoon kasvavan köyhyyden ja ruoka-epävarmuuden keskellä.",
+   "location": "Nigeria"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakistan sulkee Al Jazeeran Islamabadin toimiston sääntelykysymysten vuoksi",
+   "summary": "Pakistan on estänyt Al Jazeeran harjoittamasta toimistoaan Islaminabadda. Pakistanin tiedoministeriö ilmoitti, että kanava ei ole toimittanut tarvittavia asiakirjoja eikä täyttänyt toimintaedellytyksiä. Al Jazeera on tuominnut toimenpiteen ankarammin.",
+   "whyItMatters": "Sulkemista on joitakin osapuolia lukuun ottamatta kuvattu vakavaksi eskalaatioksi lehdistönvapautta vastaan.",
+   "location": "Pakistan"
+  },
+  "0baad9b3d86a": {
+   "title": "Vähintään 115 kuollutta Kinshasan tulvissa",
+   "summary": "Raskaiden sateiden päivät aiheuttivat tulvia Kinshasassa, Kongon demokraattisen tasavallan pääkaupungissa. Viranomaiset ilmoittivat vähintään 115 kuolemasta; joitakin uhreja oli uutunut, sähköisku oli tappanut tai rakennusten romahdukset olivat tappaneet. Tulvat ovat vaikuttaneet vähintään 5 600 kotitalouteen, ja 12 ihmistä on kadonnut.",
+   "whyItMatters": "Tapahtuma paljasti Kinshasan, tiheästi asutun megakaupungin, haavoittuvuuden heikon viemäröinnin, tukkeutuneiden vesiväylien ja riittämättömän infrastruktuurin vuoksi.",
+   "location": "Kongo Demokraattinen Tasavalta"
+  },
+  "41ce0ec334f3": {
+   "title": "Entinen pääministeri Sheikh Hasina suunnittelee paluutaan Bangladeshiin kuolemantuomion keskellä",
+   "summary": "Entinen pääministeri Sheikh Hasina aikoo palata Bangladeshiin Intian pakolaisuudesta maanantaina hänen puolueensa mukaan. Ilmoitus on herättänyt pelkoa väkivallasta ja mielenosoituksista koko maassa. Hasina tuomittiin kuolemaan, kun hän todettiin syylliseksi ihmisyyttä vastaisiin rikoksiin.",
+   "whyItMatters": "Jotkut pitävät hänen paluutaan riskialttiina panoksena, ja hallitus on vastustanut hänen paluutaan, ellei tietyt edellytykset täyty.",
+   "location": "Bangladeshi"
+  },
+  "86e783928bc3": {
+   "title": "Yhdysvaltain talvisääilmiö aiheuttaa lentohäiriöitä ja sähkökatkoja joulupäivänä",
+   "summary": "Voimakas talvisäätö puhalsi Yhdysvaltojen yli, mikä johti matkustuskaoseen ja sähkökatkoihin. Sääilmiö aiheutti lukuisia lennon viivästyksiä ja perumisia, ja joitakin raportteja mukaan perjantaina peruttiin yli 700 lentoa. Yli 230 000 kotitaloutta jäi ilman sähköä, pääasiassa Itärannikolla.",
+   "whyItMatters": "Myrsky häiritsi lomamatkoja ja aiheutti laajalle levinneen sähkökatkon maan eri osissa.",
+   "location": "Yhdysvallat"
+  },
+  "28d932dcdead": {
+   "title": "Venäjän ja Ukrainan välillä vallinnut aselepo päättyy vastavuoroisten rikkomussyytösten keskellä",
+   "summary": "Venäjän ja Ukrainan välillä solmittiin viikonloppuna perjantai-iltapäivällä aselepo ilman raportteja merkittävistä iskuista. Molemmat osapuolet syyttivät toisiaan aselepon rikkomisesta, ja Venäjä hylkäsi pyynnöt sen pidentämiseksi.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  }
+ }
+}

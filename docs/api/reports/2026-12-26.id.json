@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "id",
+ "date": "2026-12-26",
+ "overview": "Peristiwa global hari ini mencakup peringatan dari para pemimpin dunia mengenai risiko kecerdasan buatan, seiring dengan ketegangan yang berlangsung di Eropa Timur. Bencana alam dan perkembangan politik juga menjadi berita utama, dengan banjir yang menyebabkan korban jiwa di DR Kongo dan seorang mantan Perdana Menteri yang merencanakan kepulangannya ke Bangladesh.",
+ "events": {
+  "7012859eae27": {
+   "title": "Raja Charles Memperingatkan Bahaya AI yang Melampaui Kemanusiaan dalam Pidato Natal",
+   "summary": "Raja Charles menggunakan pidato Natal tahunannya untuk memperingatkan tentang potensi kecerdasan buatan untuk menimbulkan baik manfaat yang luar biasa maupun kerugian yang besar. Ia menyatakan bahwa 'panasnya' teknologi tidak boleh menutupi 'cahaya kemanusiaan di dalam diri kita'. Pidato tersebut direkam di Highgrove House.",
+   "whyItMatters": "Raja juga telah terlibat dalam upaya Inggris untuk menerapkan langkah-langkah perlindungan bagi pengembangan AI tahun ini.",
+   "location": "Britania Raya"
+  },
+  "cff82c48b394": {
+   "title": "Finlandia melaporkan jatuhnya rudal Rusia yang diduga di ruang udara",
+   "summary": "Kementerian Pertahanan Finlandia melaporkan telah menembak jatuh objek terbang tak berawak di Finlandia tengah, yang menurut Presiden Alexander Stubb kemungkinan merupakan rudal jelajah Rusia. Insiden tersebut terjadi di tengah gencatan senjata Natal selama 48 jam antara Rusia dan Ukraina, yang berakhir dengan kedua pihak melaporkan adanya pelanggaran.",
+   "whyItMatters": "NATO menyatakan akan terus memperkuat keamanan di sisi timurnya menyusul insersi tersebut.",
+   "location": "Finlandia"
+  },
+  "37dfb124dd29": {
+   "title": "Paus Leo XIV Berbicara kepada Dunia pada Malam Natal, Menyerukan Perdamaian dan Mengangkat Risiko Kecerdasan Buatan",
+   "summary": "Paus Leo XIV menyampaikan pesan kepada umat beriman di Basilika Santo Petrus selama perayaan Natal. Dalam berkat tradisionalnya, ia menyatakan harapan akan perdamaian global dan menyayangkan penderitaan akibat konflik di Gaza, Sudan, dan Ukraina. Ia juga mengeluarkan peringatan terkait risiko yang terkait dengan kecerdasan buatan.",
+   "whyItMatters": "Paus menyerukan terbangunnya hati nurani dunia terkait konflik global yang sedang berlangsung dan risiko teknologi.",
+   "location": "Global"
+  },
+  "7bfd88ead40b": {
+   "title": "Rudal Rusia Menghantam Kyiv Setelah Gencatan Senjata Natal Selama 48 Jam Berakhir",
+   "summary": "Wali Kota Vitali Klitschko melaporkan bahwa rudal Rusia menyerang fasilitas infrastruktur di Kyiv setelah gencatan senjata Natal selama 48 jam berakhir. Setidaknya dua ledakan terdengar di ibu kota Ukraina sekitar satu jam setelah gencatan senjata berakhir. Klitschko mendesak warga untuk tetap berada di tempat perlindungan.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "76879a56b1c0": {
+   "title": "Tawuran di Acara Amal Natal di Nigeria Menewaskan Setidaknya 19 Orang",
+   "summary": "Terjadi tindakan desak-desakan di acara amal Natal di Calabar, Nigeria, tempat kerumunan orang berkumpul untuk menerima makanan dan paket. Polisi melaporkan bahwa setidaknya 19 orang tewas dan 12 lainnya terluka dalam acara yang diselenggarakan oleh seorang senator.",
+   "whyItMatters": "Amnesty Nigeria menyerukan penyelidikan terhadap insiden tindihan mematikan di tengah meningkatnya kemiskinan dan ketidakamanan pangan.",
+   "location": "Nigeria"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakistan Menutup Kantor Al Jazeera Islamabad Akibat Masalah Regulasi",
+   "summary": "Pakistan telah menghentikan Al Jazeera dari menjalankan kantor beritanya di Islamabad. Kementerian Informasi Pakistan menyatakan bahwa jaringan tersebut gagal menyerahkan dokumen yang diperlukan dan memenuhi persyaratan operasional. Al Jazeera dengan tegas mengecam langkah tersebut.",
+   "whyItMatters": "Penutupan tersebut oleh sebagian pihak digambarkan sebagai eskalasi serius terhadap kebebasan pers.",
+   "location": "Pakistan"
+  },
+  "0baad9b3d86a": {
+   "title": "Setidaknya 115 Orang Tewas dalam Banjir di Kinshasa",
+   "summary": "Hari-hari hujan lebat menyebabkan banjir di Kinshasa, ibu kota Republik Demokratik Kongo. Pihak berwenang melaporkan setidaknya 115 kematian, dengan sejumlah korban tenggelam, tersengat listrik, atau tewas akibat runtuhnya bangunan. Banjir telah memengaruhi setidaknya 5.600 rumah tangga, dan 12 orang masih hilang.",
+   "whyItMatters": "Acara tersebut mengungkap kerentanan Kinshasa, sebuah megakota yang padat penduduk, akibat drainase yang buruk, saluran air yang tersumbat, dan infrastruktur yang tidak memadai.",
+   "location": "Kongo DR"
+  },
+  "41ce0ec334f3": {
+   "title": "Mantan Perdana Menteri Sheikh Hasina Berencana Kembali ke Bangladesh di Tengah Hukuman Mati",
+   "summary": "Mantan Perdana Menteri Sheikh Hasina berencana kembali ke Bangladesh dari pengasingan di India pada hari Senin, menurut partainya. Pengumuman tersebut memicu kekhawatiran akan terjadinya kekerasan dan protes di seluruh negeri. Hasina dijatuhi hukuman mati setelah dinyatakan bersalah atas kejahatan terhadap kemanusiaan.",
+   "whyItMatters": "Kembalinya dia dianggap sebagai taruhan berisiko oleh sebagian orang, dan pemerintah menentang kepulangannya kecuali syarat-syarat tertentu terpenuhi.",
+   "location": "Bangladesh"
+  },
+  "86e783928bc3": {
+   "title": "Badai Musim Dingin AS Menyebabkan Gangguan Penerbangan dan Pemadaman Listrik pada Hari Natal",
+   "summary": "Badai musim dingin yang dahsyat melanda Amerika Serikat, menyebabkan kekacauan perjalanan dan pemadaman listrik. Peristiwa cuaca tersebut menimbulkan banyak penundaan dan pembatalan penerbangan, dengan beberapa laporan menunjukkan lebih dari 700 pembatalan pada hari Jumat. Lebih dari 230.000 rumah tangga kehilangan pasokan listrik, terutama di Pantai Timur.",
+   "whyItMatters": "Badai mengganggu perjalanan saat liburan dan menyebabkan pemadaman listrik secara luas di sejumlah wilayah negara ini.",
+   "location": "Amerika Serikat"
+  },
+  "28d932dcdead": {
+   "title": "Gencatan Senjata Rusia-Ukraina Berakhir di Tengah Tuduhan Timbal Balik atas Pelanggaran",
+   "summary": "Gencatan senjata antara Rusia dan Ukraina ditetapkan pada Jumat malam tanpa laporan serangan besar-besaran. Kedua pihak saling menuduh melanggar gencatan senjata, dan Rusia menolak seruan untuk memperpanjangnya.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  }
+ }
+}

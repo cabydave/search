@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-25",
- "overview": "A mai globális események közé tartoznak a folyamatos geopolitikai feszültségek – amelyek során orosz rakétai és drónos támadások érik Ukrajnát egy törékeny fegyverszünet előtt –, valamint az, hogy az Egyesült Államok és Kína meghosszabbította a kereskedelmi fegyverszünetet. További jelentős fejlemények közé tartoznak a technológiára vonatkozó nemzetközi jogi ítéletek, a regionális konfliktus közepette zajló ünneplések, valamint a világ szerte előforduló különféle helyi incidensek.",
+ "date": "2026-12-26",
+ "overview": "A mai globális események közé tartoznak a világ vezetőinek az mesterséges intelligencia kockázatairól szóló figyelmeztetései, valamint a folyamatos feszültségek Kelet-Európában. A természeti katasztrófák és a politikai fejlemények is címlapokra kerülnek: az árvizek halálos áldozatokat okoznak a Kongói Demokratikus Köztársaságban, egy volt miniszterelnök pedig visszatérést tervez Bangladesbe.",
  "events": {
-  "2ce1868735c4": {
-   "title": "Az űrhajós karácsonyeste űrsétát végez az ISS hűtőszivattyújának javítása érdekében",
-   "summary": "A kanadai űrhajós, Joshua Kutryk és a NASA Anil Menonje csütörtökön külső űrsétát kezdett az Nemzetközi Űrállomás külvilágában. A misszió magában foglalta egy meghibásodott külső hűtőszivattyú cseréjét, a következő külső űrsétát pedig szombatra tervezték. A külső űrsétta az volt az első több közül, amelyet az ISS-re terveztek.",
-   "whyItMatters": "A szivattyú egy hűtőrendszer része, amely segít megakadályozni, hogy az ISS túlmelegedjen.",
-   "location": null
+  "7012859eae27": {
+   "title": "II. Károly király figyelmeztet arra, hogy az MI felülmúlja az emberiséget a karácsonyi beszédében",
+   "summary": "II. Károly király éves karácsonyi beszédét arra használta, hogy figyelmeztesse az emberi intelligencia arra a lehetőségére, hogy hatalmas jót és nagy kárt egyaránt okozzon. Kijelentette, hogy a technológia „fehér forrósága” ne árnyékolja be a „bennünk lévő emberiség fényét”. A beszédet Highgrove House-ban rögzítették.",
+   "whyItMatters": "A király idén részt vett a brit erőfeszítésekben is az MI-fejlesztésre vonatkozó védelmi intézkedések bevezetése érdekében.",
+   "location": "Egyesült Királyság"
   },
-  "57111d6af27e": {
-   "title": "Oroszország ukrajnai támadásai a karácsonyi fegyverszünet előtt történnek",
-   "summary": "Orosz rakétai és drónos támadások érték Kijevet és más ukrán városokat, aminek következtében legalább tucatnyi, legfeljebb 20 ember halt meg. Megkezdődött az Oroszország és Ukrajna közötti törékeny 48 órás fegyverszünet, bár mindkét fél a másikat megsértésekkel vádolta.",
+  "cff82c48b394": {
+   "title": "Finnország jelenti, hogy lelőtte a gyanúsnak tartott orosz rakétát a légtérben",
+   "summary": "Finnország védelmi minisztériuma bejelentette, hogy egy pilóta nélküli repülő objektumot lőttek le Finnország középső részén; Alexander Stubb elnök szerint ez valószínűleg orosz kroszálórakéta volt. Az esemény Oroszország és Ukrajna közötti 48 órás karácsonyi fegyverszünet idején történt, amely azzal zárult, hogy mindkét fél megsértésekről számolt be.",
+   "whyItMatters": "A NATO közölte, hogy a behatolás után tovább erősíteni fogja a biztonságot keleti szárnyán.",
+   "location": "Finnország"
+  },
+  "37dfb124dd29": {
+   "title": "XIV. Leó pápa üzen a világnak karácsony előestéjén, békeért szólít fel, és foglalkozik az MI-kockázatokkal",
+   "summary": "XIV. Leó pápa a karácsonyi ünneplések során szólt a hívekhez a Szent Péter-bazilikában. Hagyományos áldásában reményét fejezte ki a világbéke iránt, és sajnálkozott a Gázában, Szudánban és Ukrajnában zajló konfliktusok által okozott szenvedés miatt. Figyelmeztetéseket is adott az mesterséges intelligenciával összefüggő kockázatokra.",
+   "whyItMatters": "A pápa felszólította a világ lelkiismeretének felébresztésére a folyamatban lévő globális konfliktusok és technológiai kockázatok kapcsán.",
+   "location": "Globális"
+  },
+  "7bfd88ead40b": {
+   "title": "Orosz rakéták találtak Kijevben, miután véget ért a 48 órás karácsonyi fegyverszünet",
+   "summary": "Vitalij Klitscsko polgármester jelentette, hogy orosz rakéták találtak el infrastrukturális létesítményeket Kijevben a 48 órás karácsonyi fegyverszünet lejárta után. A ukrán fővárosban legalább két robbanást hallottak a fegyverszünet vége után mintegy egy órával. Klitscsko arra sürgette a lakosokat, hogy maradjanak menedékekben.",
    "whyItMatters": null,
    "location": "Ukrajna"
   },
-  "a9cb2ba94ae8": {
-   "title": "Öngyilkos merénylő legalább 27 embert öl meg Pakisztán északnyugati részén egy temetésen",
-   "summary": "Egy öngyilkos merénylő csütörtökön robbanóövvel robbantott a gyászolók között egy temetésen Qambar Khel faluban, a Khyber Pakhtunkhwa tartományban. A támadásban legalább 27 ember halt meg, és mintegy 20 másikat sérültek meg. Nem jelent meg azonnal felelősségvállalás a támadásért.",
-   "whyItMatters": "A támadás akkor történt, amikor a pakisztáni hatóságok a militáns erőszak növekedésével néznek szembe, és a határprovinciában lévő biztonsági erők egyre fokozódó militánssággal harcolnak.",
+  "76879a56b1c0": {
+   "title": "Túlzsúfoltság Nigéria karácsonyi jótékonysági eseményén: legalább 19 halott",
+   "summary": "Tömegzúzódás történt egy karácsonyi jótékonysági eseményen Kalabarban, Nigériában, ahol tömegek gyűltek össze élelem és csomagok átvétele céljából. A rendőrség jelentése szerint legalább 19 ember halt meg, és további 12-en sérültek meg egy szenátor által szervezett eseményen.",
+   "whyItMatters": "Az Amnesty Nigeria nyomást gyakorolt arra, hogy vizsgálják meg a halálos tömegszerencsétlenséget a növekvő szegénység és élelmiszer-ellátás bizonytalansága közepette.",
+   "location": "Nigéria"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakisztán bezárja az Al Jazeera iszlámábádi híroldalát szabályozási kérdések miatt",
+   "summary": "Pakisztán megtiltotta, hogy az Al Jazeera működtesse irodáját Iszlámábádban. A pakisztáni információs minisztérium közölte, hogy a hálózat nem nyújtotta be a szükséges dokumentációt, és nem felelt meg a működési követelményeknek. Az Al Jazeera határozottan elítélte ezt a lépést.",
+   "whyItMatters": "Egyesek súlyos eszkalációnak a sajtószabadság ellen írták le a lezárást.",
    "location": "Pakisztán"
   },
-  "7ee024a406af": {
-   "title": "Elmozdított bangladesi miniszterelnök, Sheikh Hasina szombaton tervezi visszatérését Bangladesbe",
-   "summary": "A menekült volt miniszterelnök, Sheikh Hasina szombaton tervezi visszatérni Bangladesbe – jelentette saját politikai tanácsadója. Úgy tudni, több mint két év után véget veti Indiai száműzetésének. Hasinát hazájában halálbüntetés fenyegeti emberiség elleni bűncselekmények miatt.",
-   "whyItMatters": "Tervezett visszatérése fokozta a politikai feszültségeket Bangladesben.",
+  "0baad9b3d86a": {
+   "title": "Legalább 115 ember halt meg Kinshasában az árvízben",
+   "summary": "A heves esőzések napjai árvizeket okoztak Kinshasában, a Kongói Demokratikus Köztársaság fővárosában. A hatóságok legalább 115 halálesetről számoltak be; egyes áldozatok megfulladtak, áramütést szenvedtek, vagy épületösszeomlások következtében haltak meg. Az árvíz legalább 5600 háztartást érintett, és 12 ember még mindig eltűnt.",
+   "whyItMatters": "Az esemény feltárta Kinshasa, egy sűrűn lakott metropolisz sebezhetőségét a gyenge vízelvezetés, a eldugult vízi útvonalak és az elégtelen infrastruktúra miatt.",
+   "location": "DRC"
+  },
+  "41ce0ec334f3": {
+   "title": "Az ex-miniszterelnök, Sheikh Hasina visszatérést tervez Bangladesbe halálos ítélet közepette",
+   "summary": "A volt miniszterelnök, Sheikh Hasina hétfőn tervezi, hogy Indiában töltött száműzetéséből visszatér Bangladesbe – közölte pártja. A bejelentés erőszak és országos tiltakozások miatti félelmeket váltott ki. Hasinát halálbüntetésre ítélték, miután emberiség elleni bűncselekményekben bűnösnek találták.",
+   "whyItMatters": "Néhányan kockázatos fogadásnak tekintik visszatérését, és a kormány ellenzi visszatérését, hacsak bizonyos feltételek nem teljesülnek.",
    "location": "Bangladesz"
   },
-  "a53392f81590": {
-   "title": "Az Egyesült Államok és Kína hat hónappal meghosszabbítja a kereskedelmi fegyverszünetet 2027 júliusáig",
-   "summary": "Az Egyesült Államok és Kína megállapodott abban, hogy hat hónappal meghosszabbítja kereskedelmi fegyverszünetét. A megállapodás alacsonyan tartja a vámrátaikat, és enyhíti az exportkorlátozásokat, például Kína ritkaföldfém-vegyületeire vonatkozókat.",
-   "whyItMatters": "A kiterjesztés ideiglenes stabilitást biztosít a globális piacoknak a folyamatos feszültségek ellenére is, beleértve az Egyesült Államok tervezett chiptiltásait is.",
-   "location": "Globális"
-  },
-  "e6c26763afd5": {
-   "title": "Holland bíróság tilalmazza a Meta okosszemüvegeinek értékesítését adatvédelmi aggályok miatt",
-   "summary": "Egy holland bíróság elrendelte, hogy a Meta Platforms azonnal szüntesse meg okosszemüvegeinek értékesítését Hollandiában. A határozat kimondta, hogy a készülékek elfogadhatatlan fenyegetést jelentenek a magánéletre, hivatkozva arra, hogy az okosszemüvegek diszkrét kialakítása miatt széles körű, rejtett felvétel készítésének lehetősége merül fel.",
-   "whyItMatters": "Az ideiglenes határozatot a világ e kérdésben legmesszebbre menő határozatai között említik.",
-   "location": "Hollandia"
-  },
-  "1c96f9fcb34b": {
-   "title": "Betlehem ünnepli a karácsonyt a Nyugati Part feszültségei és erőszaka közepette",
-   "summary": "Bethlehem, az izraeli megszállás alatt álló Nyugati Parton, karácsonyi ünneplést tartott, amelyben palesztin keresztény csillagosszövetségesek vettek részt. A város ünnepi hangulata egy olyan év után alakult ki, amelyet erőszak jellemezte a Nyugati Parton, Izrael folyamatos támadásai Gázával szemben, valamint az Egyesült Államok és Izrael Irán elleni háborúja. Egy, a Nyugati Parton uralkodó erőszakot dokumentáló fotós újságírót jelentések szerint feladatvégzése során megtámadtak.",
-   "whyItMatters": null,
-   "location": "Nyugati Part"
-  },
-  "72e8cd6e31b3": {
-   "title": "A Hezbollah felfüggeszti a karácsonyi tüntetéseket a kormány elítélése közepette",
-   "summary": "A libanoni fegyveres csoport, a Hezbollah bejelentette, hogy december 24-én és 25-én felfüggeszti kormányellenes tüntetéseit. Ez a szünet azután következett be, hogy a miniszterelnök elítélte a zavargókat a bécsi Märtyrerek téren egy karácsonyfa meggyújtása után.",
-   "whyItMatters": null,
-   "location": "Libanon"
-  },
-  "12dcf798bb91": {
-   "title": "Három halott, hét sebesült a damaszkuszi taxi-robbanásban",
-   "summary": "Egy taxiszállító jármű felrobbant Damaszkusz Mazzeh negyedében egy biztonsági ellenőrzőpont közelében, ami legalább három halálesetet és hét sérültet okozott. A történtek karácsony előestéjén történtek, és egyik csoport sem vallotta magáénak a robbanásért a felelősséget.",
-   "whyItMatters": null,
-   "location": "Szíria"
-  },
-  "d02e693e239d": {
-   "title": "Az Egyesült Államokban a ünnepi utazásokat zavarta a karácsonyi vihar, amely repülőjárat-késéseket okozott",
-   "summary": "Egy nagy téli vihar erős esőt és szélvihart hozott az Egyesült Államokba a ünnepek idején tartó utazási időszakban, ami karácsonyeste repülési zavarokat okozott New Yorkban és más helyeken. Az Egyesült Államok középnyugati részén egyes repülőtereken késések voltak, és árvízi figyelmeztetéseket adtak ki az Egyesült Államok és Kanada part menti területeire.",
-   "whyItMatters": "A vihar zavarta a közlekedést az év egy forgalmas időszakában.",
+  "86e783928bc3": {
+   "title": "Az Egyesült Államok téli vihara repülési zavarokat és áramkimaradásokat okoz karácsonnap napján",
+   "summary": "Egy erős téli vihar söpört végig az Egyesült Államokon, ami utazási káoszt és áramkimaradásokat okozott. Az időjárási esemény számos repülőjárat-késést és -törlést eredményezett; egyes jelentések szerint pénteken több mint 700 járatot töröltek. Több mint 230 000 háztartás maradt áram nélkül, főként az East Coast-on.",
+   "whyItMatters": "A vihar zavarta a ünneplési utazásokat, és ország egyes részein széles körű áramkimaradást okozott.",
    "location": "Egyesült Államok"
+  },
+  "28d932dcdead": {
+   "title": "Oroszország–Ukrajna fegyverszünete véget ér a megsértésekkel kapcsolatos kölcsönös vádak közepette",
+   "summary": "Oroszország és Ukrajna között péntek este fegyverszünet jött létre, anélkül, hogy jelentések szóltak volna nagyszabású támadásokról. Mindkét fél egymást vádolta a fegyverszünet megsértésével, Oroszország pedig elutasította a meghosszabbításra irányuló felszólításokat.",
+   "whyItMatters": null,
+   "location": "Ukrajna"
   }
  }
 }

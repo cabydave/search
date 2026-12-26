@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2026-12-26",
+ "overview": "Dagens globala händelser inkluderar varningar från världsledare om riskerna med artificiell intelligens, tillsammans med pågående spänningar i Östeuropa. Naturkatastrofer och politiska utvecklingar hamnar också i nyhetsrubrikerna, med översvämningar som orsakat dödsfall i Demokratiska republiken Kongo och en tidigare premiärminister som planerar att återvända till Bangladesh.",
+ "events": {
+  "7012859eae27": {
+   "title": "Kung Charles varnar för att AI övervinner mänskligheten i jultal",
+   "summary": "Kung Charles använde sitt årliga julsamtal för att varna för risken att artificiell intelligens kan orsaka både enormt gott och stor skada. Han uttalade att teknikens \"heta hetta\" inte borde överskugga \"mänsklighetens ljus inom oss\". Samtalet spelades in på Highgrove House.",
+   "whyItMatters": "Kungen har också varit involverad i Storbritanniens ansträngningar att införa skyddsåtgärder för AI-utveckling i år.",
+   "location": "Förenade kungariket"
+  },
+  "cff82c48b394": {
+   "title": "Finland rapporterar nedfall av misstänkt rysk missil i luftrummet",
+   "summary": "Finlands försvarsministerium rapporterade att ett obemannat flygobjekt hade skjutits ner i centrala Finland, vilket president Alexander Stubb sade troligen var en rysk kryssningsmissil. Händelsen inträffade under en 48-timmars julsvep mellan Ryssland och Ukraina, som avslutades med att båda sidor rapporterade överträdelser.",
+   "whyItMatters": "NATO meddelade att det kommer att fortsätta stärka säkerheten längs sin östra flank efter intrånget.",
+   "location": "Finland"
+  },
+  "37dfb124dd29": {
+   "title": "Påve Leo XIV vänder sig till världen på julafton, uppmanar till fred och tar upp riskerna med AI",
+   "summary": "Påven Leo XIV vände sig till de troende vid Sankt Petri basilika under julfirandena. I sin traditionella välsignelse uttryckte han hopp om global fred och beklagade lidandet som orsakas av konflikter i Gaza, Sudan och Ukraina. Han utfärdade också varningar om riskerna kopplade till artificiell intelligens.",
+   "whyItMatters": "Paven uppmanade till en väckelse av världens samvete beträffande pågående globala konflikter och teknologiska risker.",
+   "location": "Globalt"
+  },
+  "7bfd88ead40b": {
+   "title": "Ryska missiler träffar Kyiv efter att en 48-timmars julvapenvila har upphört",
+   "summary": "Borgmästaren Vitali Klitschko rapporterade att ryska missiler träffade infrastrukturanläggningar i Kyiv efter att ett 48-timmars julvapenvila hade löpt ut. Minst två explosioner hördes i den ukrainska huvudstaden cirka en timme efter att vapenvilan upphört. Klitschko uppmanade invånarna att förbli i skyddsrummen.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "76879a56b1c0": {
+   "title": "Panik vid välgörenhetsevenemang i Nigeria under jul dödar minst 19",
+   "summary": "En paniknedstörtning inträffade vid en julcharityevenemang i Calabar, Nigeria, där folkmassor samlades för att ta emot mat och paket. Polisen rapporterade att minst 19 personer dödades och 12 andra skadades vid evenemanget som organiserats av en senator.",
+   "whyItMatters": "Amnesty Nigeria har krävt en utredning av den dödliga paniken mitt i ökande fattigdom och livsmedelsosäkerhet.",
+   "location": "Nigeria"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakistan stänger Al Jaziras Islamabad-byrå på grund av regleringsfrågor",
+   "summary": "Pakistan har stoppat Al Jazeera från att driva sitt byråkontor i Islamabad. Pakistans informationsministerium uppger att nätverket inte lämnade in den nödvändiga dokumentationen och inte uppfyllde driftkraven. Al Jazeera har starkt fördömt åtgärden.",
+   "whyItMatters": "Stängningen har av vissa beskrivits som en allvarlig eskalation mot pressfriheten.",
+   "location": "Pakistan"
+  },
+  "0baad9b3d86a": {
+   "title": "Minst 115 döda i översvämningarna i Kinshasa",
+   "summary": "Dagar med kraftigt regn orsakade översvämningar i Kinshasa, huvudstaden i Demokratiska republiken Kongo. Myndigheterna rapporterade minst 115 dödsfall, varvid vissa offer drunknat, elektrifierats eller dödats av byggnadskollaps. Översvämningarna har drabbat minst 5 600 hushåll, och 12 personer saknas.",
+   "whyItMatters": "Händelsen avslöjade sårbarheten hos Kinshasa, en tätbefolkad megastad, på grund av dålig dränering, igensatta vattenvägar och otillräcklig infrastruktur.",
+   "location": "Demokratiska republiken Kongo"
+  },
+  "41ce0ec334f3": {
+   "title": "Tidigare premiärminister Sheikh Hasina planerar återkomst till Bangladesh mitt under dödsdomen",
+   "summary": "Den tidigare premiärministern Sheikh Hasina planerar att återvända till Bangladesh från exil i Indien på måndag, enligt hennes parti. Tillkännagivandet har lett till farhågor för våld och protester över hela landet. Hasina dömdes till döden efter att ha befunnits skyldig till brott mot mänskligheten.",
+   "whyItMatters": "Hennes återkomst ses av vissa som ett riskabelt spel, och regeringen har motsatt sig hennes återkomst om inte vissa villkor uppfylls.",
+   "location": "Bangladesh"
+  },
+  "86e783928bc3": {
+   "title": "Vinterstorm i USA orsakar flygförstörningar och strömavbrott på julafton",
+   "summary": "En kraftig vinterstorm svepte över USA och ledde till resekaos och strömavbrott. Väderhändelsen orsakade många flygförseningar och inställda flygningar, och vissa rapporter tyder på över 700 inställda flygningar på fredagen. Mer än 230 000 hushåll förlorade ström, främst på östkusten.",
+   "whyItMatters": "Stormen störde semesterrörelsen och orsakade utbredd strömavbrott i delar av landet.",
+   "location": "Förenta staterna"
+  },
+  "28d932dcdead": {
+   "title": "Vapenvilan mellan Ryssland och Ukraina upphör mitt i ömsesidiga anklagelser om överträdelser",
+   "summary": "En vapenvila mellan Ryssland och Ukraina slöts på fredagskvällen utan rapporter om stora attacker. Båda sidor anklagade varandra för att bryta vapenvilan, och Ryssland avvisade uppmaningar om förlängning.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  }
+ }
+}

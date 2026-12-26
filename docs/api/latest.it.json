@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-25",
- "overview": "Gli eventi globali di oggi includono le tensioni geopolitiche in corso, con attacchi russi con missili e droni che colpiscono l'Ucraina alla vigilia di un fragile cessate il fuoco, e gli Stati Uniti e la Cina che prorogano una tregua commerciale. Altri sviluppi significativi riguardano sentenze giuridiche internazionali sulla tecnologia, celebrazioni festive in mezzo a conflitti regionali e vari incidenti localizzati in tutto il mondo.",
+ "date": "2026-12-26",
+ "overview": "Gli eventi globali di oggi includono avvertimenti dei leader mondiali sui rischi dell'intelligenza artificiale, insieme alle tensioni in corso nell'Europa orientale. Anche i disastri naturali e gli sviluppi politici sono al centro delle notizie: le inondazioni hanno causato vittime nella Repubblica Democratica del Congo, mentre un ex primo ministro sta pianificando il ritorno in Bangladesh.",
  "events": {
-  "2ce1868735c4": {
-   "title": "Un astronauta effettua una passeggiata nello spazio la vigilia di Natale per riparare la pompa di raffreddamento della Stazione Spaziale Internazionale",
-   "summary": "Giovedì l'astronauta canadese Joshua Kutryk e Anil Menon della NASA hanno iniziato una passeggiata nello spazio all'esterno della Stazione Spaziale Internazionale. La missione prevedeva la sostituzione di una pompa di raffreddamento esterna guasta, con un'altra passeggiata nello spazio programmata per sabato. La passeggiata nello spazio è stata la prima di diverse previste per la ISS.",
-   "whyItMatters": "La pompa fa parte di un sistema di raffreddamento che aiuta a impedire all'ISS di surriscaldarsi.",
-   "location": null
+  "7012859eae27": {
+   "title": "Il re Carlo avverte contro il superamento dell'umanità dall'IA nel messaggio di Natale",
+   "summary": "Re Carlo ha utilizzato il suo discorso natalizio annuale per mettere in guardia dal potenziale dell'intelligenza artificiale di produrre sia un bene immenso sia un danno enorme. Ha affermato che il \"calore bianco\" della tecnologia non dovrebbe offuscare \"la luce dell'umanità che è in noi\". Il discorso è stato registrato a Highgrove House.",
+   "whyItMatters": "Quest'anno il Re è stato coinvolto anche negli sforzi britannici per attuare misure di salvaguardia nello sviluppo dell'IA.",
+   "location": "Regno Unito"
   },
-  "57111d6af27e": {
-   "title": "Attacchi russi all'Ucraina avvengono prima del cessate il fuoco natalizio",
-   "summary": "Attacchi con missili e droni russi hanno colpito Kiev e altre città in Ucraina, causando la morte di almeno una dozzina di persone, per un totale che potrebbe arrivare a 20. È iniziato un fragile cessate il fuoco di 48 ore tra Russia e Ucraina, sebbene entrambe le parti si siano accusate reciprocamente di violazioni.",
+  "cff82c48b394": {
+   "title": "La Finlandia segnala il abbattimento di un sospetto missile russo nello spazio aereo",
+   "summary": "Il ministero della Difesa finlandese ha riferito di aver abbattuto un oggetto volante senza equipaggio nel centro della Finlandia, che il presidente Alexander Stubb ha dichiarato essere probabilmente un missile da crociera russo. L'incidente è avvenuto nel corso di una tregua natalizia di 48 ore tra Russia e Ucraina, giunta al termine con entrambe le parti che hanno denunciato violazioni.",
+   "whyItMatters": "La NATO ha dichiarato che continuerà a rafforzare la sicurezza lungo il proprio fianco orientale in seguito all'incursione.",
+   "location": "Finlandia"
+  },
+  "37dfb124dd29": {
+   "title": "Papa Leone XIV si rivolge al mondo alla vigilia di Natale, invoca la pace e affronta i rischi legati all'IA",
+   "summary": "Papa Leone XIV si è rivolto ai fedeli in Basilica di San Pietro durante le celebrazioni natalizie. Nella sua benedizione tradizionale, ha espresso la speranza per la pace globale e ha deplorato le sofferenze causate dai conflitti a Gaza, in Sudan e in Ucraina. Ha inoltre lanciato avvertimenti riguardo ai rischi associati all'intelligenza artificiale.",
+   "whyItMatters": "Il Papa ha chiesto un risveglio della coscienza mondiale riguardo ai conflitti globali in corso e ai rischi tecnologici.",
+   "location": "Globale"
+  },
+  "7bfd88ead40b": {
+   "title": "Missili russi colpiscono Kiev dopo la fine del cessate il fuoco natalizio di 48 ore",
+   "summary": "Il sindaco Vitali Klitschko ha riferito che missili russi hanno colpito strutture infrastrutturali a Kiev dopo la scadenza del cessate il fuoco natalizio di 48 ore. Almeno due esplosioni sono state udite nella capitale ucraina circa un'ora dopo la fine della tregua. Klitschko ha esortato i residenti a rimanere nei rifugi.",
    "whyItMatters": null,
    "location": "Ucraina"
   },
-  "a9cb2ba94ae8": {
-   "title": "Un attentatore suicida uccide almeno 27 persone a un funerale nel nord-ovest del Pakistan",
-   "summary": "Giovedì un attentatore suicida ha fatto esplodere una giacca esplosiva tra i partecipanti a un funerale nel villaggio di Qambar Khel, nella provincia del Khyber Pakhtunkhwa. L'attacco ha ucciso almeno 27 persone e ne ha ferite circa 20 altre. Non è stata immediatamente rivendicata alcuna responsabilità per l'attacco.",
-   "whyItMatters": "L'attacco è avvenuto mentre le autorità pakistane affrontano un'ondata di violenza militante, e le forze di sicurezza nella provincia di confine stanno combattendo una militanza in intensificazione.",
+  "76879a56b1c0": {
+   "title": "La calca all'evento benefico natalizio in Nigeria uccide almeno 19 persone",
+   "summary": "Si è verificata una calca durante un evento benefico natalizio a Calabar, in Nigeria, dove la folla si era radunata per ricevere cibo e pacchi. La polizia ha riferito che almeno 19 persone sono morte e altre 12 sono rimaste ferite all'evento organizzato da un senatore.",
+   "whyItMatters": "Amnesty Nigeria ha chiesto un'indagine sulla mortale calca, in un contesto di crescente povertà e insicurezza alimentare.",
+   "location": "Nigeria"
+  },
+  "cb37b2c8741e": {
+   "title": "Il Pakistan chiude la redazione di Al Jazeera a Islamabad per questioni normative",
+   "summary": "Il Pakistan ha impedito ad Al Jazeera di gestire il proprio ufficio a Islamabad. Il ministero dell'Informazione pakistano ha dichiarato che il canale non ha presentato la documentazione necessaria e non ha soddisfatto i requisiti operativi. Al Jazeera ha condannato fermamente questa misura.",
+   "whyItMatters": "La chiusura è stata descritta da alcuni come una grave escalation contro la libertà di stampa.",
    "location": "Pakistan"
   },
-  "7ee024a406af": {
-   "title": "La premier bengalese deposta Sheikh Hasina prevede di tornare in Bangladesh sabato",
-   "summary": "L'ex primo ministro in fuga Sheikh Hasina intende tornare in Bangladesh sabato, secondo il suo assistente politico. Si apprende che sta ponendo fine al proprio esilio in India dopo più di due anni. Hasina rischia la pena di morte nel proprio Paese d'origine per crimini contro l'umanità.",
-   "whyItMatters": "Il suo ritorno previsto ha acuito le tensioni politiche in Bangladesh.",
+  "0baad9b3d86a": {
+   "title": "Almeno 115 morti nelle alluvioni di Kinshasa",
+   "summary": "Giorni di piogge intense hanno causato allagamenti a Kinshasa, capitale della Repubblica Democratica del Congo. Le autorità hanno segnalato almeno 115 morti, con alcune vittime annegate, folgorate o uccise dal crollo di edifici. Gli allagamenti hanno colpito almeno 5.600 nuclei familiari e 12 persone risultano disperse.",
+   "whyItMatters": "L'evento ha messo in luce la vulnerabilità di Kinshasa, una megalopoli densamente popolata, a causa di un deflusso delle acque scadente, corsi d'acqua ostruiti e infrastrutture inadeguate.",
+   "location": "RC del Congo"
+  },
+  "41ce0ec334f3": {
+   "title": "L'ex primo ministro Sheikh Hasina prevede il ritorno in Bangladesh mentre è stata condannata a morte",
+   "summary": "L'ex primo ministro Sheikh Hasina intende tornare in Bangladesh dall'esilio in India lunedì, secondo il suo partito. L'annuncio ha suscitato timori di violenze e proteste in tutto il Paese. Hasina è stata condannata a morte dopo essere stata riconosciuta colpevole di crimini contro l'umanità.",
+   "whyItMatters": "Il suo ritorno è considerato da alcuni una scommessa rischiosa, e il governo si è opposto al suo ritorno a meno che non vengano soddisfatte determinate condizioni.",
    "location": "Bangladesh"
   },
-  "a53392f81590": {
-   "title": "Stati Uniti e Cina prorogano la tregua commerciale di sei mesi fino a luglio 2027",
-   "summary": "Gli Stati Uniti e la Cina hanno concordato di prorogare la loro tregua commerciale di sei mesi. L'accordo mantiene basse le aliquote tariffarie e allenta le restrizioni alle esportazioni, come quelle sugli elementi a terre rare della Cina.",
-   "whyItMatters": "L'estensione offre stabilità temporanea ai mercati globali nonostante le tensioni in corso, tra cui le proposte restrizioni statunitensi sui chip.",
-   "location": "Globale"
-  },
-  "e6c26763afd5": {
-   "title": "La Corte olandese vieta la vendita degli occhiali intelligenti Meta per motivi di privacy",
-   "summary": "Un tribunale olandese ha ordinato a Meta Platforms di sospendere immediatamente la vendita dei propri occhiali intelligenti nei Paesi Bassi. La sentenza ha affermato che i dispositivi rappresentavano una minaccia inaccettabile per la privacy, citando la possibilità di riprese occulte su larga scala dovuta al design discreto degli occhiali.",
-   "whyItMatters": "La decisione provvisoria è considerata una delle più incisive al mondo su questa questione.",
-   "location": "Paesi Bassi"
-  },
-  "1c96f9fcb34b": {
-   "title": "Betlemme celebra il Natale tra tensioni e violenza nella Cisgiordania",
-   "summary": "Betlemme, nella Cisgiordania occupata da Israele, ha ospitato celebrazioni natalizie che hanno coinvolto scout cristiani palestinesi. L'atmosfera festiva della città arriva dopo un anno segnato dalla violenza in Cisgiordania, dagli attacchi israeliani in corso a Gaza e dalla guerra tra Stati Uniti e Israele contro l'Iran. Un fotoreporter che documentava la violenza in Cisgiordania sarebbe stato aggredito mentre era in servizio.",
-   "whyItMatters": null,
-   "location": "Cisgiordania"
-  },
-  "72e8cd6e31b3": {
-   "title": "Hezbollah sospende le proteste per Natale mentre il governo condanna",
-   "summary": "Il gruppo armato libanese Hezbollah ha annunciato che sospenderebbe le sue proteste antigovernative il 24 e il 25 dicembre. Questa pausa è avvenuta dopo che il Primo Ministro ha condannato i manifestanti violenti in seguito alle incursioni con torce contro un albero di Natale in Piazza dei Martiri a Beirut.",
-   "whyItMatters": null,
-   "location": "Libano"
-  },
-  "12dcf798bb91": {
-   "title": "Tre morti, sette feriti nell'esplosione di un taxi a Damasco",
-   "summary": "Un taxi è esploso vicino a un posto di controllo di sicurezza nel quartiere Mazzeh di Damasco, causando almeno tre morti e sette feriti. L'incidente è avvenuto la vigilia di Natale e nessun gruppo ha rivendicato la responsabilità dell'esplosione.",
-   "whyItMatters": null,
-   "location": "Siria"
-  },
-  "d02e693e239d": {
-   "title": "Viaggi per le festività negli Stati Uniti interrotti da una tempesta natalizia che causa ritardi dei voli",
-   "summary": "Una grave tempesta invernale ha portato piogge intense e vento negli Stati Uniti durante il periodo dei viaggi festivi, causando interruzioni dei voli la vigilia di Natale a New York e in altre località. Alcuni aeroporti del Midwest statunitense hanno registrato ritardi, e sono state emesse allerte alluvionali per le aree costiere degli Stati Uniti e del Canada.",
-   "whyItMatters": "La tempesta ha ostacolato gli spostamenti in un periodo dell'anno particolarmente intenso.",
+  "86e783928bc3": {
+   "title": "Tempesta invernale negli Stati Uniti provoca disagi ai voli e interruzioni di corrente il giorno di Natale",
+   "summary": "Una potente tempesta invernale ha travolto gli Stati Uniti, provocando caos nei trasporti e interruzioni di corrente. L'evento meteorologico ha causato numerosi ritardi e cancellazioni dei voli; alcune segnalazioni indicano oltre 700 cancellazioni venerdì. Più di 230.000 nuclei familiari sono rimasti senza elettricità, principalmente sulla Costa Orientale.",
+   "whyItMatters": "La tempesta ha interrotto i viaggi per le festività e ha causato ampi blackout in diverse zone del paese.",
    "location": "Stati Uniti"
+  },
+  "28d932dcdead": {
+   "title": "La tregua tra Russia e Ucraina termina tra accuse reciproche di violazioni",
+   "summary": "Una tregua tra Russia e Ucraina è stata conclusa venerdì sera senza segnalazioni di attacchi significativi. Entrambe le parti si sono accusate a vicenda di aver violato il cessate il fuoco, e la Russia ha respinto le richieste di proroga.",
+   "whyItMatters": null,
+   "location": "Ucraina"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-25",
- "overview": "Bugünkü küresel gelişmeler arasında, kırılgan bir ateşkes öncesinde Rus füze ve insansız hava aracı saldırılarının Ukrayna'yı vurmasıyla süregelen jeopolitik gerilimler ile ABD ve Çin'in ticaret ateşkesini uzatması yer alıyor. Diğer önemli gelişmeler ise teknolojiye ilişkin uluslararası hukuki kararlar, bölgesel çatışma ortamında kutlanan tatiller ve dünya genelinde yaşanan çeşitli yerel olayları kapsıyor.",
+ "date": "2026-12-26",
+ "overview": "Bugünkü küresel gelişmeler arasında yapay zekânın riskleri hakkında dünya liderlerinden gelen uyarıların yanı sıra Doğu Avrupa'daki süregelen gerilimler yer alıyor. Doğal afetler ve siyasi gelişmeler de manşetleri meşgul ediyor; Demokratik Kongo Cumhuriyeti'nde seller can kaybına yol açarken, eski bir başbakan Bangladeş'e dönmeyi planlıyor.",
  "events": {
-  "2ce1868735c4": {
-   "title": "Astronot, ISS Soğutma Pompasını Onarmak İçin Noel Arifesi Uzay Yürüyüşü Yaptı",
-   "summary": "Kanadalı astronot Joshua Kutryk ve NASA'dan Anil Menon, Perşembe günü Uluslararası Uzay İstasyonu'nun dışında bir uzay yürüyüşüne başladı. Görev, arızalanan harici soğutma pompasının değiştirilmesini içeriyordu; ardından Cumartesi için bir uzay yürüyüşü planlandı. Bu uzay yürüyüşü, ISS için planlanan birkaç uzay yürüyüşünün ilkiydi.",
-   "whyItMatters": "Pompa, ISS'nin aşırı ısınmasını önlemeye yardımcı olan bir soğutma sisteminin parçasıdır.",
-   "location": null
+  "7012859eae27": {
+   "title": "Kral Charles, Noel Mesajında YZ'nin İnsanlığı Geride Bırakmasına Karşı Uyardı",
+   "summary": "Kral Charles, yıllık Noel konuşmasını yapay zekânın hem muazzam iyilik hem de büyük zararlara yol açma potansiyeli konusunda uyarıda bulunmak için kullandı. Teknolojinin 'akıl almaz ateşi'nin 'içimizdeki insanlık ışığını' gölgelememesi gerektiğini belirtti. Konuşma Highgrove House'ta kaydedildi.",
+   "whyItMatters": "Kral bu yıl yapay zekâ geliştirmesi için koruyucu önlemler uygulama yönündeki İngiliz çabalarına da dahil olmuştur.",
+   "location": "Birleşik Krallık"
   },
-  "57111d6af27e": {
-   "title": "Rusya'nın Ukrayna'ya Saldırıları Noel Ateşkesi Öncesinde Gerçekleşiyor",
-   "summary": "Rus füze ve insansız hava aracı saldırıları Kiev ve Ukrayna'nın diğer şehirlerine isabet etti; en az on iki ila 20 kişinin ölümüne yol açtı. Rusya ile Ukrayna arasında kırılgan bir 48 saatlik ateşkes başladı; ancak her iki taraf da diğerini ihlallerle suçladı.",
+  "cff82c48b394": {
+   "title": "Finlandiya, hava sahasında şüpheli bir Rus füzesinin düşürüldüğünü bildiriyor",
+   "summary": "Finlandiya Savunma Bakanlığı, Finlandiya'nın orta kesiminde insansız bir uçan cismin düşürüldüğünü bildirdi; Cumhurbaşkanı Alexander Stubb bunun muhtemelen Rus bir seyir füzesi olduğunu açıkladı. Olay, Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesi sırasında meydana geldi ve ateşkes, her iki tarafın ihlaller bildirmesiyle sona erdi.",
+   "whyItMatters": "NATO, saldırının ardından doğu kanadı boyunca güvenliği güçlendirmeye devam edeceğini açıkladı.",
+   "location": "Finlandiya"
+  },
+  "37dfb124dd29": {
+   "title": "Papa XIV. Leo Noel Arifesi Dünyaya Seslendi, Barış Çağrısında Bulundu ve YZ Risklerine İşaret Etti",
+   "summary": "Papa XIV. Leo, Noel kutlamaları sırasında Aziz Petrus Bazilikası'nda inananlara hitap etti. Geleneksel kutsamasında küresel barış umudunu dile getirdi ve Gazze, Sudan ve Ukrayna'daki çatışmaların yol açtığı acılardan duyduğu üzüntüyü ifade etti. Ayrıca yapay zekâyla bağlantılı riskler konusunda uyarılarda bulundu.",
+   "whyItMatters": "Papa, devam eden küresel çatışmalar ve teknolojik riskler konusunda dünyanın vicdanının uyanmasını talep etti.",
+   "location": "Küresel"
+  },
+  "7bfd88ead40b": {
+   "title": "48 Saatlik Noel Ateşkesi Sona Erdikten Sonra Rus Füzeleri Kiev'i Vurdu",
+   "summary": "Belediye Başkanı Vitali Klitschko, 48 saatlik Noel ateşkesinin sona ermesinin ardından Rus füzelerinin Kiev'deki altyapı tesislerine isabet ettiğini bildirdi. Ateşkesin bitiminden yaklaşık bir saat sonra Ukrayna'nın başkentinde en az iki patlama duyuldu. Klitschko, sakinleri sığınaklarda kalmaya çağırdı.",
    "whyItMatters": null,
    "location": "Ukrayna"
   },
-  "a9cb2ba94ae8": {
-   "title": "İntihar Bombacısı, Kuzeybatı Pakistan'daki Cenazede En Az 27 Kişiyi Öldürdü",
-   "summary": "Perşembe günü Hayber Pakhtunkhva eyaletinin Qambar Khel köyünde bir cenaze töreninde intihar bombacısı, yas tutanlar arasında patlayıcı yelek patlattı. Saldırıda en az 27 kişi hayatını kaybetti, yaklaşık 20 kişi de yaralandı. Saldırının sorumluluğunu üstlenen bir grup derhal ortaya çıkmadı.",
-   "whyItMatters": "Saldırı, Pakistan makamlarının militan şiddetteki artışla karşı karşıya olduğu ve sınır eyaletindeki güvenlik güçlerinin yoğunlaşan militanlığa karşı mücadele ettiği bir dönemde meydana geldi.",
+  "76879a56b1c0": {
+   "title": "Nijerya'daki Noel Hayır Etkinliğindeki Panik En Az 19 Kişinin Ölümüne Neden Oldu",
+   "summary": "Nijerya'nın Calabar kentinde, insanların yiyecek ve paket almak için toplandığı bir Noel hayır etkinliğinde panik yaşandı. Polis, bir senatör tarafından düzenlenen etkinlikte en az 19 kişinin öldüğünü ve 12 kişinin daha yaralandığını bildirdi.",
+   "whyItMatters": "Amnesty Nigeria, artan yoksulluk ve gıda güvensizliği ortamında meydana gelen ölümcül kalabalık sıkışmasıyla ilgili soruşturma çağrısında bulundu.",
+   "location": "Nijerya"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakistan, Düzenleyici Sorunlar Nedeniyle El Cezire'nin İslamabad Bürosunu Kapattı",
+   "summary": "Pakistan, El Cezire'nin İslamabad'daki muhabirlik ofisini faaliyet göstermekten alıkoymuş durumda. Pakistan Enformasyon Bakanlığı, kanalın gerekli belgeleri sunamadığını ve faaliyet şartlarını yerine getirmediğini açıkladı. El Cezire bu adımı sert bir dille kınadı.",
+   "whyItMatters": "Kapatma, bazıları tarafından basın özgürlüğüne karşı ciddi bir tırmanış olarak nitelendirildi.",
    "location": "Pakistan"
   },
-  "7ee024a406af": {
-   "title": "Görevden alınan Bangladeş Başbakanı Şeyh Hasina Cumartesi günü Bangladeş'e dönmeyi planlıyor",
-   "summary": "Eski Başbakan ve firari Şeyh Hasina'nın siyasi yardımcısına göre, Hasina Cumartesi günü Bangladeş'e dönmeyi planlıyor. Haberlere göre, iki yıldan fazla süren Hindistan'daki sürgününü sona erdiriyor. Hasina, memleketinde insanlığa karşı işlediği suçlardan ölüm cezasıyla karşı karşıya.",
-   "whyItMatters": "Planlanan dönüşü, Bangladeş'te siyasi gerilimi artırdı.",
+  "0baad9b3d86a": {
+   "title": "Kinşasa'daki Selde En Az 115 Kişi Öldü",
+   "summary": "Yoğun yağışların yaşandığı günler, Demokratik Kongo Cumhuriyeti'nin başkenti Kinshasa'da sel felaketine yol açtı. Yetkililer, bazı kurbanların boğulduğu, elektrik çarpması sonucu hayatını kaybettiği veya binaların çökmesiyle öldüğü en az 115 ölüm bildirdi. Sel felaketi en az 5.600 hanehalkını etkiledi ve 12 kişi kayıp.",
+   "whyItMatters": "Etkinlik, yetersiz drenaj, tıkanmış su yolları ve yetersiz altyapı nedeniyle yoğun nüfuslu bir metropol olan Kinshasa'nın kırılganlığını ortaya çıkardı.",
+   "location": "DK Kongo"
+  },
+  "41ce0ec334f3": {
+   "title": "Eski Başbakan Şeyh Hasina, Ölüm Cezası Arasında Bangladeş'e Dönüş Planlıyor",
+   "summary": "Partisine göre eski Başbakan Şeyh Hasina, Pazartesi günü Hindistan'daki sürgünden Bangladeş'e dönmeyi planlıyor. Bu açıklama, ülke genelinde şiddet ve protesto endişelerine yol açtı. Hasina, insanlığa karşı suçlardan suçlu bulunmasının ardından ölüm cezasına çarptırılmıştı.",
+   "whyItMatters": "Onun dönüşü bazıları tarafından riskli bir kumar olarak görülüyor ve hükümet, belirli koşullar sağlanmadıkça onun dönüşüne karşı çıkıyor.",
    "location": "Bangladeş"
   },
-  "a53392f81590": {
-   "title": "ABD ve Çin, Ticaret Ateşkesini Haziran 2027'ye Kadar Altı Ay Uzattı",
-   "summary": "Amerika Birleşik Devletleri ve Çin, ticaret ateşkesini altı ay uzatmayı kabul etti. Anlaşma, gümrük tarifelerini düşük seviyede tutuyor ve Çin'in nadir toprak elementlerine ilişkin kısıtlamalar gibi ihracat kısıtlamalarını hafifletiyor.",
-   "whyItMatters": "Eklenti, ABD'nin çip kısıtlamaları önerisi de dahil olmak üzere süregelen gerilimlere rağmen küresel piyasalara geçici istikrar sağlıyor.",
-   "location": "Küresel"
-  },
-  "e6c26763afd5": {
-   "title": "Hollanda Mahkemesi, Gizlilik Endişeleri Nedeniyle Meta Akıllı Gözlüklerinin Satışını Yasakladı",
-   "summary": "Bir Hollanda mahkemesi, Meta Platforms'a Hollanda'da akıllı gözlüklerinin satışını derhal durdurmasını emretti. Kararda, cihazların gizlilik için kabul edilemez bir tehdit oluşturduğu belirtilerek, gözlüklerin göze çarpmayan tasarımı nedeniyle yaygın ve gizli çekim yapılma ihtimaline atıfta bulunuldu.",
-   "whyItMatters": "Geçici karar, bu konuda dünyanın en kapsamlı kararlarından biri olarak kaydedilmektedir.",
-   "location": "Hollanda"
-  },
-  "1c96f9fcb34b": {
-   "title": "Bethlehem, Batı Şeria'daki Gerilim ve Şiddet Ortamında Noel'i Kutluyor",
-   "summary": "İsrail işgali altındaki Batı Şeria'da bulunan Beytüllahim, Filistinli Hristiyan izcilerin katıldığı Noel kutlamalarına ev sahipliği yaptı. Şehrin bayram atmosferi, Batı Şeria'da şiddetin yaşandığı, İsrail'in Gazze'ye yönelik saldırılarının sürdüğü ve ABD-İsrail'in İran'a karşı savaşını içeren bir yılın ardından ortaya çıktı. Batı Şeria'daki şiddeti belgeleyen bir foto muhabirinin görev başındayken saldırıya uğradığı bildirildi.",
-   "whyItMatters": null,
-   "location": "Batı Şeria"
-  },
-  "72e8cd6e31b3": {
-   "title": "Hizbullah, Hükümetin Kınaması Arasında Noel İçin Protestolarını Askıya Aldı",
-   "summary": "Lübnanlı silahlı grup Hizbullah, 24 ve 25 Aralık'ta hükümet karşıtı protestolarını askıya alacağını duyurdu. Bu ara verme, Başbakan'ın Beyrut'un Şehitler Meydanı'nda bir Noel ağacının yakılmasının ardından isyancıları kınamasının ardından gerçekleşti.",
-   "whyItMatters": null,
-   "location": "Lübnan"
-  },
-  "12dcf798bb91": {
-   "title": "Şam'da Taksi Patlamasında Üç Kişi Öldü, Yedi Kişi Yaralandı",
-   "summary": "Şam'ın Mazzeh semtinde bir güvenlik kontrol noktasının yakınında bir taksi patladı; en az üç kişi hayatını kaybetti, yedi kişi yaralandı. Olay Noel Arifesi meydana geldi ve henüz hiçbir grup patlamadan sorumluluğu üstlenmedi.",
-   "whyItMatters": null,
-   "location": "Suriye"
-  },
-  "d02e693e239d": {
-   "title": "Amerika'da Tatil Seyahatleri, Uçuş Gecikmelerine Neden Olan Noel Fırtınasıyla Aksadı",
-   "summary": "Büyük bir kış fırtınası, tatil seyahat döneminde Amerika Birleşik Devletleri'ne şiddetli yağmur ve rüzgâr getirdi; bu da Noel Arifesi'nde New York ve diğer yerlerde uçuş aksaklıklarına yol açtı. ABD Ortabatısı'ndaki bazı havalimanlarında gecikmeler yaşandı ve ABD ile Kanada'nın kıyı bölgeleri için sel uyarıları yayımlandı.",
-   "whyItMatters": "Fırtına, yılın yoğun bir döneminde seyahatleri aksattı.",
+  "86e783928bc3": {
+   "title": "ABD'de Kış Fırtınası Noel Gününde Uçuş Aksaklıklarına ve Elektrik Kesintilerine Neden Oldu",
+   "summary": "Güçlü bir kış fırtınası Amerika Birleşik Devletleri'ni kasıp kavurdu ve seyahat kaosu ile elektrik kesintilerine yol açtı. Hava olayı çok sayıda uçuş gecikmesi ve iptaline neden oldu; bazı raporlar Cuma günü 700'den fazla iptalin yaşandığını gösteriyor. Özellikle Doğu Kıyısı'nda 230.000'den fazla hane elektriksiz kaldı.",
+   "whyItMatters": "Fırtına, tatil seyahatlerini aksattı ve ülkenin bazı bölgelerinde yaygın elektrik kesintilerine neden oldu.",
    "location": "Amerika Birleşik Devletleri"
+  },
+  "28d932dcdead": {
+   "title": "Rusya-Ukrayna Ateşkesi, Karşılıklı İhlal Suçlamaları Arasında Sona Erdi",
+   "summary": "Rusya ile Ukrayna arasındaki ateşkes, Cuma akşamı büyük çaplı saldırılara dair haberler olmaksızın sonuçlandı. Her iki taraf da birbirini ateşkesi ihlal etmekle suçladı ve Rusya, uzatma çağrılarını reddetti.",
+   "whyItMatters": null,
+   "location": "Ukrayna"
   }
  }
 }

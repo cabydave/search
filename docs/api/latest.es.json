@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "es",
- "date": "2026-12-25",
- "overview": "Los acontecimientos globales de hoy incluyen las tensiones geopolíticas en curso, con ataques rusos con misiles y drones contra Ucrania en vísperas de un frágil alto el fuego, y la extensión de una tregua comercial entre Estados Unidos y China. Otros acontecimientos significativos abarcan resoluciones judiciales internacionales sobre tecnología, celebraciones festivas en medio de conflictos regionales y diversos incidentes localizados en todo el mundo.",
+ "date": "2026-12-26",
+ "overview": "Los acontecimientos mundiales de hoy incluyen advertencias de líderes mundiales sobre los riesgos de la inteligencia artificial, junto con las tensiones continuas en Europa del Este. Los desastres naturales y los avances políticos también ocupan los titulares: las inundaciones han causado muertes en la República Democrática del Congo y un ex primer ministro planea regresar a Bangladés.",
  "events": {
-  "2ce1868735c4": {
-   "title": "Un astronauta realiza una caminata espacial en vísperas de Navidad para reparar la bomba de refrigeración de la Estación Espacial Internacional",
-   "summary": "El astronauta canadiense Joshua Kutryk y Anil Menon, de la NASA, iniciaron el jueves una caminata espacial fuera de la Estación Espacial Internacional. La misión consistió en sustituir una bomba de refrigeración externa averiada, con otra caminata espacial prevista para el sábado. La caminata espacial fue la primera de varias planificadas para la EEI.",
-   "whyItMatters": "La bomba forma parte de un sistema de refrigeración que ayuda a evitar que la Estación Espacial Internacional se sobrecaliente.",
-   "location": null
+  "7012859eae27": {
+   "title": "El rey Carlos advierte contra que la IA supere a la humanidad en su discurso navideño",
+   "summary": "El rey Carlos utilizó su discurso anual de Navidad para advertir sobre el potencial de la inteligencia artificial para causar tanto un bien enorme como un gran daño. Manifestó que el \"calor blanco\" de la tecnología no debería eclipsar \"la luz de la humanidad que llevamos dentro\". El discurso se grabó en Highgrove House.",
+   "whyItMatters": "Este año, el Rey también ha participado en los esfuerzos británicos por implementar salvaguardas para el desarrollo de la IA.",
+   "location": "Reino Unido"
   },
-  "57111d6af27e": {
-   "title": "Ataques rusos contra Ucrania se producen antes del alto el fuego navideño",
-   "summary": "Ataques con misiles y drones rusos han impactado en Kiev y otras ciudades de Ucrania, dejando al menos entre una docena y 20 personas muertas. Ha comenzado un frágil alto el fuego de 48 horas entre Rusia y Ucrania, aunque ambas partes se han acusado mutuamente de violaciones.",
+  "cff82c48b394": {
+   "title": "Finlandia informa de la derribo de un presunto misil ruso en su espacio aéreo",
+   "summary": "El Ministerio de Defensa de Finlandia informó de la derribo de un objeto volador no tripulado en el centro de Finlandia, que el presidente Alexander Stubb afirmó que probablemente era un misil de crucero ruso. El incidente ocurrió en medio de una tregua navideña de 48 horas entre Rusia y Ucrania, que concluyó con ambos bandos denunciando violaciones.",
+   "whyItMatters": "La OTAN declaró que seguirá reforzando la seguridad a lo largo de su flanco oriental tras la incursión.",
+   "location": "Finlandia"
+  },
+  "37dfb124dd29": {
+   "title": "El papa León XIV se dirige al mundo en Nochebuena, hace un llamamiento a la paz y aborda los riesgos de la IA",
+   "summary": "El papa León XIV se dirigió a los fieles en la Basílica de San Pedro durante las celebraciones navideñas. En su bendición tradicional, expresó su esperanza en una paz mundial y lamentó el sufrimiento causado por los conflictos en Gaza, Sudán y Ucrania. También emitió advertencias sobre los riesgos asociados a la inteligencia artificial.",
+   "whyItMatters": "El Papa hizo un llamamiento a despertar la conciencia mundial respecto a los conflictos globales en curso y los riesgos tecnológicos.",
+   "location": "Global"
+  },
+  "7bfd88ead40b": {
+   "title": "Misiles rusos alcanzan Kiev tras finalizar el alto el fuego navideño de 48 horas",
+   "summary": "El alcalde Vitali Klitschko informó de que misiles rusos alcanzaron instalaciones de infraestructura en Kiev tras vencer un alto el fuego navideño de 48 horas. Se oyeron al menos dos explosiones en la capital ucraniana aproximadamente una hora después de que terminara la tregua. Klitschko instó a los residentes a permanecer en los refugios.",
    "whyItMatters": null,
    "location": "Ucrania"
   },
-  "a9cb2ba94ae8": {
-   "title": "Un atentador suicida mata a al menos 27 personas en un funeral en el noroeste de Pakistán",
-   "summary": "Un atacante suicida detonó un chaleco explosivo entre los dolientes en un funeral en la aldea de Qambar Khel, provincia de Khyber Pakhtunkhwa, el jueves. El ataque dejó al menos 27 muertos y unos 20 heridos. No hubo una reivindicación inmediata de responsabilidad por el ataque.",
-   "whyItMatters": "El ataque se produjo mientras las autoridades paquistaníes enfrentan un aumento de la violencia militante, y las fuerzas de seguridad en la provincia fronteriza luchan contra una militancia que se intensifica.",
+  "76879a56b1c0": {
+   "title": "Estampida en evento benéfico navideño en Nigeria deja al menos 19 muertos",
+   "summary": "Se produjo una estampida en un evento benéfico navideño en Calabar, Nigeria, donde se congregó multitud para recibir comida y paquetes. La policía informó de que al menos 19 personas murieron y otras 12 resultaron heridas en el evento organizado por un senador.",
+   "whyItMatters": "Amnistía Nigeria ha instado a investigar la mortífera estampida en medio del creciente aumento de la pobreza y la inseguridad alimentaria.",
+   "location": "Nigeria"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakistán cierra la oficina de Al Jazeera en Islamabad por cuestiones regulatorias",
+   "summary": "Pakistán ha impedido que Al Jazeera opere su oficina en Islamabad. El Ministerio de Información pakistaní declaró que la cadena no presentó la documentación necesaria ni cumplió los requisitos de funcionamiento. Al Jazeera ha condenado enérgicamente esta medida.",
+   "whyItMatters": "Algunos han descrito el cierre como una grave escalada contra la libertad de prensa.",
    "location": "Pakistán"
   },
-  "7ee024a406af": {
-   "title": "La primera ministra de Bangladés, destituida, Sheikh Hasina, planea regresar a Bangladés el sábado",
-   "summary": "La exprimera ministra fugitiva Sheikh Hasina planea regresar a Bangladés el sábado, según su asistente político. Se informa que pone fin a su exilio en India tras más de dos años. Hasina enfrenta una sentencia de muerte en su país natal por crímenes de lesa humanidad.",
-   "whyItMatters": "Su regreso previsto ha intensificado las tensiones políticas en Bangladés.",
+  "0baad9b3d86a": {
+   "title": "Al menos 115 muertos en las inundaciones de Kinshasa",
+   "summary": "Días de lluvias intensas provocaron inundaciones en Kinshasa, la capital de la República Democrática del Congo. Las autoridades informaron de al menos 115 muertes, con algunas víctimas ahogadas, electrocutadas o fallecidas por derrumbes de edificios. Las inundaciones han afectado a al menos 5.600 hogares, y 12 personas están desaparecidas.",
+   "whyItMatters": "El evento puso de manifiesto la vulnerabilidad de Kinshasa, una megaciudad densamente poblada, debido a un drenaje deficiente, vías fluviales obstruidas e infraestructuras inadecuadas.",
+   "location": "RDC"
+  },
+  "41ce0ec334f3": {
+   "title": "La ex primera ministra Sheikh Hasina planea regresar a Bangladés en medio de su sentencia de muerte",
+   "summary": "La ex primera ministra Sheikh Hasina planea regresar a Bangladés desde el exilio en la India el lunes, según su partido. El anuncio ha generado temores de violencia y protestas en todo el país. Hasina fue condenada a muerte tras ser declarada culpable de crímenes contra la humanidad.",
+   "whyItMatters": "Para algunos, su regreso se considera una apuesta arriesgada, y el gobierno se ha opuesto a que regrese a menos que se cumplan ciertas condiciones.",
    "location": "Bangladés"
   },
-  "a53392f81590": {
-   "title": "EE. UU. y China prorrogan la tregua comercial seis meses hasta julio de 2027",
-   "summary": "Estados Unidos y China han acordado prorrogar su tregua comercial seis meses. El acuerdo mantiene bajas las tasas arancelarias y flexibiliza las restricciones a las exportaciones, como las relativas a los elementos de tierras raras de China.",
-   "whyItMatters": "La extensión ofrece estabilidad temporal a los mercados globales a pesar de las tensiones continuas, incluidas las propuestas restricciones estadounidenses a los chips.",
-   "location": "Global"
-  },
-  "e6c26763afd5": {
-   "title": "El Tribunal neerlandés prohíbe la venta de las gafas inteligentes Meta por preocupaciones de privacidad",
-   "summary": "Un tribunal neerlandés ordenó a Meta Platforms que detuviera de inmediato la venta de sus gafas inteligentes en los Países Bajos. La resolución señalaba que los dispositivos suponían una amenaza inaceptable para la privacidad, y citaba la posibilidad de filmaciones encubiertas generalizadas debido al diseño discreto de las gafas.",
-   "whyItMatters": "La sentencia provisional se considera una de las más trascendentales del mundo en relación con este asunto.",
-   "location": "Países Bajos"
-  },
-  "1c96f9fcb34b": {
-   "title": "Belén celebra la Navidad en medio de las tensiones y la violencia en Cisjordania",
-   "summary": "Belén, en Cisjordania ocupada por Israel, celebró actos navideños con la participación de scouts cristianos palestinos. El ambiente festivo de la ciudad llega tras un año marcado por la violencia en Cisjordania, los continuos ataques israelíes contra Gaza y la guerra entre Estados Unidos e Israel contra Irán. Según se informó, un fotoperiodista que documentaba la violencia en Cisjordania fue atacado mientras estaba de servicio.",
-   "whyItMatters": null,
-   "location": "Ribera Occidental"
-  },
-  "72e8cd6e31b3": {
-   "title": "Hezbolá suspende las protestas por Navidad en medio de la condena del Gobierno",
-   "summary": "El grupo armado libanés Hezbolá anunció que suspendería sus protestas contra el Gobierno los días 24 y 25 de diciembre. Esta pausa se produjo tras la condena del primer ministro a los alborotadores a raíz de los incendios de un árbol de Navidad en la Plaza de los Mártires de Beirut.",
-   "whyItMatters": null,
-   "location": "Líbano"
-  },
-  "12dcf798bb91": {
-   "title": "Tres muertos y siete heridos en la explosión de un taxi en Damasco",
-   "summary": "Un taxi explotó cerca de un punto de control de seguridad en el distrito de Mazzeh, en Damasco, lo que provocó al menos tres muertos y siete heridos. El incidente ocurrió en la víspera de Navidad, y ningún grupo se ha hecho responsable de la explosión.",
-   "whyItMatters": null,
-   "location": "Siria"
-  },
-  "d02e693e239d": {
-   "title": "Los viajes festivos en EE. UU. se ven interrumpidos por una tormenta navideña que provoca retrasos en los vuelos",
-   "summary": "Una importante tormenta invernal trajo fuertes lluvias y viento a Estados Unidos durante el periodo de viajes festivos, causando interrupciones en los vuelos en Nochebuena en Nueva York y otros lugares. Algunos aeropuertos del Medio Oeste de EE. UU. sufrieron retrasos, y se emitieron avisos de inundación para las zonas costeras de Estados Unidos y Canadá.",
-   "whyItMatters": "La tormenta interrumpió los desplazamientos en una época del año de mucho ajetreo.",
+  "86e783928bc3": {
+   "title": "Tormenta invernal en EE. UU. provoca interrupciones de vuelos y cortes de electricidad el Día de Navidad",
+   "summary": "Una potente tormenta invernal azotó Estados Unidos, provocando caos en los desplazamientos y cortes de electricidad. El fenómeno meteorológico causó numerosos retrasos y cancelaciones de vuelos, y algunos informes indican más de 700 cancelaciones el viernes. Más de 230.000 hogares quedaron sin electricidad, principalmente en la costa este.",
+   "whyItMatters": "La tormenta interrumpió los viajes festivos y provocó apagones generalizados en varias zonas del país.",
    "location": "Estados Unidos"
+  },
+  "28d932dcdead": {
+   "title": "La tregua entre Rusia y Ucrania termina en medio de acusaciones mutuas de violaciones",
+   "summary": "Una tregua entre Rusia y Ucrania se cerró el viernes por la noche sin informes de ataques importantes. Ambas partes se acusaron mutuamente de violar el alto el fuego, y Rusia rechazó los llamamientos a prorrogarlo.",
+   "whyItMatters": null,
+   "location": "Ucrania"
   }
  }
 }

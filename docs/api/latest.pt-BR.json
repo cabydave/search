@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-25",
- "overview": "Os eventos globais de hoje incluem tensões geopolíticas em curso, com ataques russos com mísseis e drones atingindo a Ucrânia antes de um frágil cessar-fogo, e os EUA e a China estendendo uma trégua comercial. Outros desenvolvimentos significativos envolvem decisões judiciais internacionais sobre tecnologia, celebrações de feriados em meio a conflitos regionais e diversos incidentes locais em todo o mundo.",
+ "date": "2026-12-26",
+ "overview": "Os eventos globais de hoje incluem alertas de líderes mundiais sobre os riscos da inteligência artificial, além das tensões contínuas na Europa Oriental. Desastres naturais e desdobramentos políticos também estão nas manchetes: inundações causam mortes na República Democrática do Congo, e um ex-primeiro-ministro planeja retornar a Bangladesh.",
  "events": {
-  "2ce1868735c4": {
-   "title": "Astronauta realiza caminhada espacial na véspera de Natal para consertar bomba de resfriamento da ISS",
-   "summary": "O astronauta canadense Joshua Kutryk e Anil Menon, da NASA, iniciaram uma caminhada espacial fora da Estação Espacial Internacional na quinta-feira. A missão envolveu a substituição de uma bomba de resfriamento externa que havia falhado, com outra caminhada espacial prevista para sábado. A caminhada espacial foi a primeira de várias planejadas para a ISS.",
-   "whyItMatters": "A bomba faz parte de um sistema de resfriamento que ajuda a impedir o superaquecimento da Estação Espacial Internacional.",
-   "location": null
+  "7012859eae27": {
+   "title": "Rei Charles Adverte Contra a IA Suplantar a Humanidade em Discurso de Natal",
+   "summary": "O Rei Charles usou seu discurso anual de Natal para alertar sobre o potencial da inteligência artificial de causar tanto um bem tremendo quanto um grande mal. Ele afirmou que o \"calor intenso\" da tecnologia não deveria ofuscar a \"luz da humanidade dentro de nós\". O discurso foi gravado na Casa Highgrove.",
+   "whyItMatters": "O Rei também esteve envolvido nos esforços britânicos para implementar salvaguardas para o desenvolvimento de IA neste ano.",
+   "location": "Reino Unido"
   },
-  "57111d6af27e": {
-   "title": "Ataques russos à Ucrânia ocorrem antes do cessar-fogo de Natal",
-   "summary": "Ataques com mísseis e drones russos atingiram Kiev e outras cidades na Ucrânia, resultando em pelo menos uma dúzia a 20 mortos. Começou um frágil cessar-fogo de 48 horas entre a Rússia e a Ucrânia, embora ambos os lados tenham acusado o outro de violações.",
+  "cff82c48b394": {
+   "title": "Finlândia relata queda de míssil russo suspeito no espaço aéreo",
+   "summary": "O Ministério da Defesa da Finlândia informou o abate de um objeto voador não tripulado no centro da Finlândia, que o presidente Alexander Stubb afirmou ser provavelmente um míssil de cruzeiro russo. O incidente ocorreu em meio a uma trégua de Natal de 48 horas entre Rússia e Ucrânia, que terminou com ambos os lados relatando violações.",
+   "whyItMatters": "A OTAN declarou que continuará a reforçar a segurança ao longo de seu flanco oriental após o incêndio.",
+   "location": "Finlândia"
+  },
+  "37dfb124dd29": {
+   "title": "Papa Leão XIV Fala ao Mundo na Véspera de Natal, Apela pela Paz e Aborda Riscos da IA",
+   "summary": "O Papa Leão XIV dirigiu-se aos fiéis na Basílica de São Pedro durante as celebrações de Natal. Em sua bênção tradicional, expressou esperança pela paz global e lamentou o sofrimento causado pelos conflitos em Gaza, Sudão e Ucrânia. Também emitiu alertas sobre os riscos associados à inteligência artificial.",
+   "whyItMatters": "O Papa pediu um despertar da consciência mundial em relação aos conflitos globais em curso e aos riscos tecnológicos.",
+   "location": "Global"
+  },
+  "7bfd88ead40b": {
+   "title": "Mísseis russos atingem Kiev após o fim do cessar-fogo de Natal de 48 horas",
+   "summary": "O prefeito Vitali Klitschko informou que mísseis russos atingiram instalações de infraestrutura em Kiev após o fim do cessar-fogo de Natal de 48 horas. Pelo menos duas explosões foram ouvidas na capital ucraniana cerca de uma hora após o término da trégua. Klitschko pediu aos moradores que permanecessem nos abrigos.",
    "whyItMatters": null,
    "location": "Ucrânia"
   },
-  "a9cb2ba94ae8": {
-   "title": "Homem-bomba mata pelo menos 27 pessoas em funeral no noroeste do Paquistão",
-   "summary": "Na quinta-feira, um homem-bomba suicida detonou um colete explosivo entre enlutados em um funeral na aldeia de Qambar Khel, província de Khyber Pakhtunkhwa. O ataque matou pelo menos 27 pessoas e feriu cerca de 20 outras. Não houve reivindicação imediata de responsabilidade pelo ataque.",
-   "whyItMatters": "O ataque ocorreu enquanto as autoridades paquistanesas enfrentam um aumento da violência militante, e as forças de segurança na província fronteiriça combatem uma militância em intensificação.",
+  "76879a56b1c0": {
+   "title": "Corrida Desenfreada em Evento Beneficente de Natal na Nigéria Mata Pelo Menos 19 Pessoas",
+   "summary": "Ocorreu uma debandada em um evento beneficente de Natal em Calabar, na Nigéria, onde multidões se reuniram para receber comida e pacotes. A polícia informou que pelo menos 19 pessoas morreram e outras 12 ficaram feridas no evento organizado por um senador.",
+   "whyItMatters": "A Anistia Nigéria pediu uma investigação sobre a debandada fatal em meio ao aumento da pobreza e da insegurança alimentar.",
+   "location": "Nigéria"
+  },
+  "cb37b2c8741e": {
+   "title": "Paquistão fecha escritório da Al Jazeera em Islamabad devido a questões regulatórias",
+   "summary": "O Paquistão impediu a Al Jazeera de operar seu escritório em Islamabad. O Ministério da Informação paquistanês afirmou que a emissora não apresentou a documentação necessária nem atendeu aos requisitos operacionais. A Al Jazeera condenou veementemente essa medida.",
+   "whyItMatters": "O fechamento foi descrito por alguns como uma grave escalada contra a liberdade de imprensa.",
    "location": "Paquistão"
   },
-  "7ee024a406af": {
-   "title": "Primeira-ministra deposta de Bangladesh, Sheikh Hasina, planeja retornar a Bangladesh no sábado",
-   "summary": "A ex-primeira-ministra fugitiva Sheikh Hasina planeja retornar ao Bangladesh no sábado, segundo seu assessor político. Segundo informações, ela está encerrando seu exílio na Índia após mais de dois anos. Hasina enfrenta sentença de morte em seu país natal por crimes contra a humanidade.",
-   "whyItMatters": "Seu retorno planejado aumentou as tensões políticas em Bangladesh.",
+  "0baad9b3d86a": {
+   "title": "Pelo menos 115 mortos em enchentes em Kinshasa",
+   "summary": "Dias de chuvas intensas causaram inundações em Kinshasa, capital da República Democrática do Congo. As autoridades relataram pelo menos 115 mortes, com algumas vítimas afogadas, eletrocutadas ou mortas por desabamentos de edifícios. As inundações afetaram pelo menos 5.600 domicílios, e 12 pessoas estão desaparecidas.",
+   "whyItMatters": "O evento expôs a vulnerabilidade de Kinshasa, uma megacidade densamente povoada, devido ao drenagem deficiente, aos canais de água entupidos e à infraestrutura inadequada.",
+   "location": "RDC"
+  },
+  "41ce0ec334f3": {
+   "title": "Ex-primeira-ministra Sheikh Hasina planeja retornar a Bangladesh em meio a sentença de morte",
+   "summary": "A ex-primeira-ministra Sheikh Hasina planeja retornar a Bangladesh do exílio na Índia na segunda-feira, segundo seu partido. O anúncio gerou temores de violência e protestos em todo o país. Hasina foi condenada à morte após ser considerada culpada de crimes contra a humanidade.",
+   "whyItMatters": "O retorno dela é visto como uma aposta arriscada por alguns, e o governo se opôs ao seu retorno a menos que certas condições sejam atendidas.",
    "location": "Bangladesh"
   },
-  "a53392f81590": {
-   "title": "EUA e China Prorrogam Trégua Comercial por Seis Meses, Até Julho de 2027",
-   "summary": "Os Estados Unidos e a China concordaram em prorrogar sua trégua comercial por seis meses. O acordo mantém as alíquotas tarifárias baixas e flexibiliza as restrições às exportações, como aquelas sobre os elementos de terras raras da China.",
-   "whyItMatters": "A extensão oferece estabilidade temporária aos mercados globais, apesar das tensões contínuas, incluindo as propostas de restrições dos EUA a chips.",
-   "location": "Global"
-  },
-  "e6c26763afd5": {
-   "title": "Tribunal Holandês Proíbe Venda de Óculos Inteligentes Meta por Preocupações com Privacidade",
-   "summary": "Um tribunal holandês ordenou que a Meta Platforms interrompesse imediatamente a venda de seus óculos inteligentes nos Países Baixos. A decisão afirmou que os dispositivos representavam uma ameaça inaceitável à privacidade, citando o potencial para filmagens secretas em larga escala devido ao design discreto dos óculos.",
-   "whyItMatters": "A decisão provisória é considerada uma das de maior alcance mundial em relação a essa questão.",
-   "location": "Países Baixos"
-  },
-  "1c96f9fcb34b": {
-   "title": "Belém celebra o Natal em meio a tensões e violência na Cisjordânia",
-   "summary": "Bethlehem, na Cisjordânia ocupada por Israel, realizou celebrações de Natal envolvendo escoteiros cristãos palestinos. O clima festivo da cidade surge após um ano marcado pela violência na Cisjordânia, pelos ataques israelenses contínuos a Gaza e pela guerra entre os EUA e Israel contra o Irã. Um fotojornalista que documentava a violência na Cisjordânia teria sido atacado enquanto estava em serviço.",
+  "28d932dcdead": {
+   "title": "Trégua entre Rússia e Ucrânia termina em meio a acusações mútuas de violações",
+   "summary": "Uma trégua entre a Rússia e a Ucrânia foi concluída na noite de sexta-feira sem relatos de ataques significativos. Ambos os lados acusaram o outro de violar o cessar-fogo, e a Rússia rejeitou os pedidos de prorrogação.",
    "whyItMatters": null,
-   "location": "Cisjordânia"
-  },
-  "72e8cd6e31b3": {
-   "title": "Hezbollah suspende protestos por Natal em meio a condenação do governo",
-   "summary": "O grupo armado libanês Hezbollah anunciou que suspenderia seus protestos contra o governo nos dias 24 e 25 de dezembro. Essa pausa ocorreu após o primeiro-ministro condenar os manifestantes violentos, na sequência do incêndio de uma árvore de Natal na Praça dos Mártires, em Beirute.",
-   "whyItMatters": null,
-   "location": "Líbano"
-  },
-  "12dcf798bb91": {
-   "title": "Três mortos e sete feridos em explosão de táxi em Damasco",
-   "summary": "Um táxi explodiu perto de um posto de controle de segurança no distrito de Mazzeh, em Damasco, resultando em pelo menos três mortes e sete feridos. O incidente ocorreu na véspera de Natal, e nenhum grupo reivindicou responsabilidade pela explosão.",
-   "whyItMatters": null,
-   "location": "Síria"
-  },
-  "d02e693e239d": {
-   "title": "Viagens de Fim de Ano nos EUA Interrompidas por Tempestade de Natal que Causa Atrasos em Voos",
-   "summary": "Uma grande tempestade de inverno trouxe chuvas intensas e ventos aos Estados Unidos durante o período de viagens de fim de ano, causando interrupções nos voos na véspera de Natal em Nova York e em outros locais. Alguns aeroportos do Meio-Oeste dos EUA sofreram atrasos, e alertas de inundação foram emitidos para áreas costeiras dos EUA e do Canadá.",
-   "whyItMatters": "A tempestade atrapalhou as viagens em um período movimentado do ano.",
-   "location": "Estados Unidos"
+   "location": "Ucrânia"
   }
  }
 }

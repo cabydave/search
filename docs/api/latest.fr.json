@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-25",
- "overview": "Les événements mondiaux d'aujourd'hui comprennent des tensions géopolitiques persistantes, avec des attaques russes par missiles et drones contre l'Ukraine à la veille d'un cessez-le-feu fragile, ainsi que le prolongement d'une trêve commerciale entre les États-Unis et la Chine. D'autres développements significatifs concernent des décisions juridiques internationales sur la technologie, des célébrations de fêtes en pleine situation de conflit régional, et divers incidents localisés à travers le monde.",
+ "date": "2026-12-26",
+ "overview": "Parmi les événements mondiaux de la journée figurent des avertissements de dirigeants du monde entier concernant les risques liés à l'intelligence artificielle, ainsi que des tensions persistantes en Europe de l'Est. Les catastrophes naturelles et les évolutions politiques font également la une : des inondations ont causé des décès en République démocratique du Congo, et un ancien Premier ministre prévoit de retourner au Bangladesh.",
  "events": {
-  "2ce1868735c4": {
-   "title": "Un astronaute effectue une sortie extravéhiculaire de la veille de Noël pour réparer la pompe de refroidissement de la Station spatiale internationale",
-   "summary": "L'astronaute canadien Joshua Kutryk et Anil Menon de la NASA ont entamé jeudi une sortie extravéhiculaire à l'extérieur de la Station spatiale internationale. La mission consistait à remplacer une pompe de refroidissement externe défectueuse, une autre sortie extravéhiculaire étant prévue samedi. Cette sortie extravéhiculaire était la première de plusieurs prévues pour la ISS.",
-   "whyItMatters": "La pompe fait partie d'un système de refroidissement qui aide à empêcher l'ISS de surchauffer.",
-   "location": null
+  "7012859eae27": {
+   "title": "Le roi Charles met en garde contre le risque que l'IA dépasse l'humanité dans son discours de Noël",
+   "summary": "Le roi Charles a utilisé son discours de Noël annuel pour avertir du potentiel de l'intelligence artificielle à provoquer à la fois d'immenses bienfaits et de grands préjudices. Il a déclaré que l'« effervescence » technologique ne devait pas éclipser « la lumière de l'humanité en nous ». Le discours a été enregistré au manoir de Highgrove.",
+   "whyItMatters": "Le Roi a également participé cette année aux efforts britanniques visant à mettre en place des garanties pour le développement de l'IA.",
+   "location": "Royaume-Uni"
   },
-  "57111d6af27e": {
-   "title": "Des attaques russes contre l'Ukraine ont lieu avant un cessez-le-feu de Noël",
-   "summary": "Des attaques russes par missiles et drones ont frappé Kiev et d'autres villes en Ukraine, faisant au moins une douzaine à 20 morts. Un fragile cessez-le-feu de 48 heures entre la Russie et l'Ukraine a commencé, bien que les deux parties se soient accusées mutuellement de violations.",
+  "cff82c48b394": {
+   "title": "La Finlande signale la chute d’un missile russe présumé dans son espace aérien",
+   "summary": "Le ministère de la Défense finlandais a annoncé avoir abattu un objet volant non piloté dans le centre de la Finlande, que le président Alexander Stubb a qualifié de missile de croisière russe avec une forte probabilité. L'incident s'est produit au cours d'un cessez-le-feu de Noël de 48 heures entre la Russie et l'Ukraine, qui s'est achevé avec des déclarations de violations de part et d'autre.",
+   "whyItMatters": "L'OTAN a déclaré qu'elle continuerait de renforcer la sécurité le long de son flanc oriental à la suite de l'incursion.",
+   "location": "Finlande"
+  },
+  "37dfb124dd29": {
+   "title": "Le pape Léon XIV s'adresse au monde à la veille de Noël, appelle à la paix et aborde les risques liés à l'IA",
+   "summary": "Le pape Léon XIV s'est adressé aux fidèles à la basilique Saint-Pierre lors des célébrations de Noël. Dans sa bénédiction traditionnelle, il a exprimé l'espoir d'une paix mondiale et déploré les souffrances causées par les conflits à Gaza, au Soudan et en Ukraine. Il a également lancé des avertissements concernant les risques liés à l'intelligence artificielle.",
+   "whyItMatters": "Le Pape a appelé à un éveil de la conscience mondiale concernant les conflits mondiaux en cours et les risques technologiques.",
+   "location": "Globale"
+  },
+  "7bfd88ead40b": {
+   "title": "Des missiles russes frappent Kiev après la fin d'un cessez-le-feu de Noël de 48 heures",
+   "summary": "Le maire Vitali Klitschko a rapporté que des missiles russes avaient frappé des installations d'infrastructure à Kyiv après l'expiration du cessez-le-feu de Noël de 48 heures. Au moins deux explosions ont été entendues dans la capitale ukrainienne environ une heure après la fin de la trêve. Klitschko a exhorté les habitants à rester dans les abris.",
    "whyItMatters": null,
    "location": "Ukraine"
   },
-  "a9cb2ba94ae8": {
-   "title": "Un kamikaze tue au moins 27 personnes lors d'un enterrement dans le nord-ouest du Pakistan",
-   "summary": "Un kamikaze a fait exploser une ceinture explosive parmi les personnes venues assister aux funérailles dans le village de Qambar Khel, province du Khyber Pakhtunkhwa, jeudi. L'attaque a fait au moins 27 morts et environ 20 blessés. Aucune revendication n'a été immédiatement formulée pour cet attentat.",
-   "whyItMatters": "L'attaque s'est produite alors que les autorités pakistanaises font face à une flambée de violences militantes, et que les forces de sécurité de la province frontalière luttent contre une militance qui s'intensifie.",
+  "76879a56b1c0": {
+   "title": "Une ruée lors d’un événement caritatif de Noël au Nigéria fait au moins 19 morts",
+   "summary": "Une bousculade s'est produite lors d'un événement caritatif de Noël à Calabar, au Nigeria, où des foules s'étaient rassemblées pour recevoir de la nourriture et des colis. La police a indiqué qu'au moins 19 personnes avaient été tuées et 12 autres blessées lors de cet événement organisé par un sénateur.",
+   "whyItMatters": "Amnesty Nigeria a demandé une enquête sur la bousculade mortelle, dans un contexte de pauvreté croissante et d'insécurité alimentaire.",
+   "location": "Nigeria"
+  },
+  "cb37b2c8741e": {
+   "title": "Le Pakistan ferme le bureau d'Al Jazeera à Islamabad en raison de problèmes réglementaires",
+   "summary": "Le Pakistan a empêché Al Jazeera d'exploiter son bureau à Islamabad. Le ministère pakistanais de l'Information a déclaré que la chaîne n'avait pas soumis la documentation nécessaire et ne remplissait pas les exigences d'exploitation. Al Jazeera a vivement condamné cette mesure.",
+   "whyItMatters": "La fermeture a été qualifiée par certains d'escalade grave contre la liberté de la presse.",
    "location": "Pakistan"
   },
-  "7ee024a406af": {
-   "title": "L'ancienne Première ministre bangladaise Sheikh Hasina, déchue de son poste, prévoit de retourner au Bangladesh samedi",
-   "summary": "L'ancienne Première ministre en fuite, Sheikh Hasina, prévoit de retourner au Bangladesh samedi, selon son conseiller politique. Elle mettrait ainsi fin à son exil en Inde après plus de deux ans. Hasina risque la peine de mort dans son pays d'origine pour crimes contre l'humanité.",
-   "whyItMatters": "Son retour prévu a exacerbé les tensions politiques au Bangladesh.",
+  "0baad9b3d86a": {
+   "title": "Au moins 115 morts dans les inondations à Kinshasa",
+   "summary": "Des jours de fortes pluies ont provoqué des inondations à Kinshasa, la capitale de la République démocratique du Congo. Les autorités ont fait état d'au moins 115 décès, certaines victimes ayant été noyées, électrocutées ou tuées par l'effondrement de bâtiments. Les inondations ont touché au moins 5 600 foyers, et 12 personnes sont portées disparues.",
+   "whyItMatters": "Cet événement a mis en évidence la vulnérabilité de Kinshasa, une mégapole densément peuplée, en raison d'un mauvais assainissement, de voies navigables obstruées et d'infrastructures inadéquates.",
+   "location": "RDC"
+  },
+  "41ce0ec334f3": {
+   "title": "L'ancienne Première ministre Sheikh Hasina prévoit de retourner au Bangladesh alors qu'elle a été condamnée à mort",
+   "summary": "L'ancienne Première ministre Sheikh Hasina compte revenir au Bangladesh depuis son exil en Inde lundi, selon son parti. Cet annonce a suscité des craintes de violences et de manifestations dans tout le pays. Hasina a été condamnée à mort après avoir été reconnue coupable de crimes contre l'humanité.",
+   "whyItMatters": "Son retour est considéré comme un pari risqué par certains, et le gouvernement s'est opposé à son retour sauf si certaines conditions sont remplies.",
    "location": "Bangladesh"
   },
-  "a53392f81590": {
-   "title": "Les États-Unis et la Chine prolongent la trêve commerciale de six mois jusqu'en juillet 2027",
-   "summary": "Les États-Unis et la Chine ont convenu de prolonger leur trêve commerciale de six mois. Cet accord maintient les taux tarifaires à un niveau bas et assouplit les restrictions à l'exportation, telles que celles concernant les terres rares chinoises.",
-   "whyItMatters": "L'extension offre une stabilité temporaire aux marchés mondiaux malgré les tensions persistantes, y compris les restrictions américaines proposées sur les puces.",
-   "location": "Globale"
-  },
-  "e6c26763afd5": {
-   "title": "La Cour néerlandaise interdit la vente des lunettes intelligentes Meta en raison de préoccupations relatives à la vie privée",
-   "summary": "Un tribunal néerlandais a ordonné à Meta Platforms de suspendre immédiatement la vente de ses lunettes intelligentes aux Pays-Bas. La décision indiquait que ces appareils représentaient une menace inacceptable pour la vie privée, invoquant la possibilité de tournages clandestins généralisés en raison du design discret des lunettes.",
-   "whyItMatters": "Cette décision provisoire est considérée comme l'une des plus influentes au monde sur cette question.",
-   "location": "Pays-Bas"
-  },
-  "1c96f9fcb34b": {
-   "title": "Bethléem célèbre Noël au milieu des tensions et de la violence en Cisjordanie",
-   "summary": "Bethléem, en Cisjordanie occupée par Israël, a organisé des célébrations de Noël impliquant des scouts chrétiens palestiniens. L’atmosphère festive qui règne dans la ville intervient après une année marquée par la violence en Cisjordanie, les frappes israéliennes continues contre Gaza et la guerre entre les États-Unis et Israël contre l’Iran. Un photojournaliste documentant la violence en Cisjordanie aurait été attaqué alors qu’il était en mission.",
-   "whyItMatters": null,
-   "location": "Cisjordanie"
-  },
-  "72e8cd6e31b3": {
-   "title": "Le Hezbollah suspend les manifestations pour Noël alors que le gouvernement le condamne",
-   "summary": "Le groupe armé libanais Hezbollah a annoncé qu'il suspendrait ses manifestations antigouvernementales les 24 et 25 décembre. Cette pause est intervenue après que le Premier ministre a condamné les émeutiers à la suite des incendies criminels d'un sapin de Noël sur la place des Martyrs à Beyrouth.",
-   "whyItMatters": null,
-   "location": "Liban"
-  },
-  "12dcf798bb91": {
-   "title": "Trois morts, sept blessés dans l'explosion d'un taxi à Damas",
-   "summary": "Un taxi a explosé près d'un point de contrôle de sécurité dans le quartier de Mazzeh à Damas, faisant au moins trois morts et sept blessés. L'incident s'est produit la veille de Noël, et aucun groupe n'a revendiqué la responsabilité de l'explosion.",
-   "whyItMatters": null,
-   "location": "Syrie"
-  },
-  "d02e693e239d": {
-   "title": "Voyages de fêtes aux États-Unis perturbés par une tempête de Noël provoquant des retards de vols",
-   "summary": "Une importante tempête hivernale a apporté de fortes pluies et du vent aux États-Unis pendant la période des déplacements des fêtes, provoquant des perturbations des vols le soir de Noël à New York et dans d'autres lieux. Certains aéroports du Midwest américain ont connu des retards, et des alertes aux inondations ont été émises pour les zones côtières des États-Unis et du Canada.",
-   "whyItMatters": "La tempête a perturbé les déplacements en pleine période chargée de l'année.",
+  "86e783928bc3": {
+   "title": "Tempête hivernale aux États-Unis provoque des perturbations aériennes et des coupures d'électricité le jour de Noël",
+   "summary": "Une violente tempête hivernale a balayé les États-Unis, provoquant un chaos dans les déplacements et des coupures d'électricité. Cet événement météorologique a entraîné de nombreux retards et annulations de vols, certains rapports indiquant plus de 700 annulations vendredi. Plus de 230 000 foyers ont été privés d'électricité, principalement sur la côte Est.",
+   "whyItMatters": "La tempête a perturbé les déplacements de vacances et a provoqué des coupures d'électricité généralisées dans certaines régions du pays.",
    "location": "États-Unis"
+  },
+  "28d932dcdead": {
+   "title": "La trêve entre la Russie et l'Ukraine prend fin au milieu d'accusations mutuelles de violations",
+   "summary": "Une trêve entre la Russie et l'Ukraine a été conclue vendredi soir, sans signalements d'attaques majeures. Les deux parties s'accusaient mutuellement de violer le cessez-le-feu, et la Russie a rejeté les appels à son prolongation.",
+   "whyItMatters": null,
+   "location": "Ukraine"
   }
  }
 }

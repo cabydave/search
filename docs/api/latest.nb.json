@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-25",
- "overview": "Verdensomspennande hendingar i dag omfattar pågåande geopolitiske spenningar, der russiske missil- og droneangrep treffer Ukraina før ein sårbar våpenhvile, og at USA og Kina forlenger ein handelsfred. Andre viktige utviklingstrekk gjeld internasjonale rettsavgjerder om teknologi, feiringar av høytider midt i regional konflikt, og ulike lokale hendingar over heile verda.",
+ "date": "2026-12-26",
+ "overview": "Verdenshendingar i dag omfattar advarslar frå verdensleiarar om risikoane ved kunstig intelligens, saman med pågåande spenningar i Aust-Europa. Naturkatastrofar og politiske utviklingstrekk er òg i overskriftene, der flom har ført til dødsfall i Den demokratiske republikken Kongo, og ein tidlegare statsminister planlegg å returnere til Bangladesh.",
  "events": {
-  "2ce1868735c4": {
-   "title": "Astronaut utfører romvandring på julaften for å reparere kjølepumpa til ISS",
-   "summary": "Den kanadiske astronauten Joshua Kutryk og Anil Menon ved NASA starta ein romvandring utanfor Det internasjonale romstasjonen på torsdag. Oppdraget innebar å erstatte ein sviktande ekstern kjølepumpe, med ein oppfølgingsromvandring planlagt til lørdag. Romvandringa var den første av fleire som var planlagde for ISS.",
-   "whyItMatters": "Pumpa er ein del av eit kjølesystem som hjelper til med å hindre at ISS overopphetar seg.",
-   "location": null
+  "7012859eae27": {
+   "title": "Kong Charles advarer mot at KI overgår menneskeheten i juletale",
+   "summary": "Kong Charles brukte sin årlege juleadresse til å advare mot at kunstig intelligens kan føre både til enormt godt og stor skade. Han sa at den «hvite hetta» ved teknologien ikkje bør overskygge «lyset av menneskeheten i oss». Adressa vart oppteken på Highgrove House.",
+   "whyItMatters": "Kongen har òg vore involvert i britiske innsatsar for å iverksetje vern tiltak for AI-utvikling i år.",
+   "location": "Storbritannia"
   },
-  "57111d6af27e": {
-   "title": "Russiske angrep på Ukraina skjer før julevåpenhvilen",
-   "summary": "Russiske missil- og dronearrangementer traff Kyiv og andre byar i Ukraina, noko som førte til at minst ein dusin til 20 personar vart drepte. Ein sårbar 48-timers våpenhvile mellom Russland og Ukraina har starta, sjølv om begge sider har beskyldt den andre for brot.",
+  "cff82c48b394": {
+   "title": "Finland rapporterer om nedskyting av mistenkt russisk missil i luftrommet",
+   "summary": "Finlands forsvarsdepartement meldte at eit ubemannet flygande objekt var skote ned i Sentral-Finland, noko president Alexander Stubb sa truleg var ein russisk kryssermissil. Hendinga skjedde i løpet av ei 48-timers julvile mellom Russland og Ukraina, som enda med at begge sider meldte om brot.",
+   "whyItMatters": "NATO sa at det vil halde fram med å styrkje tryggleiken langs den austlege flanken etter innbruddet.",
+   "location": "Finland"
+  },
+  "37dfb124dd29": {
+   "title": "Pave Leo XIV rettar seg til verda på julaften, oppfordrar til fred og tar opp risikoane ved kunstig intelligens",
+   "summary": "Pave Leo XIV retta seg til trusfellerne i Petersbasilikaen under julefeiringane. I si tradisjonelle velsigning uttrykte han håp om global fred og beklaget lidelsen som konfliktane i Gaza, Sudan og Ukraina fører med seg. Han ga også advarsler om risikoane knytte til kunstig intelligens.",
+   "whyItMatters": "Paven oppfordra til ei vekking av verdens samvit om pågåande globale konfliktar og teknologiske risikoar.",
+   "location": "Globalt"
+  },
+  "7bfd88ead40b": {
+   "title": "Russiske missiler treffer Kyiv etter at 48-timers julevåpenhvile er slutt",
+   "summary": "Borgmester Vitali Klitschko rapporterte at russiske missiler traff infrastrukturanlegg i Kyiv etter at ein 48 timar lang julevåpenhvile var utløpt. Minst to eksplosjonar vart høyra i den ukrainske hovudstaden om lag ein time etter at våpenhvilen tok slutt. Klitschko oppmoda innbyggjarane om å halde seg i skjermer.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "a9cb2ba94ae8": {
-   "title": "Selvmordsbombar dreper minst 27 ved gravferd i nordvestlege Pakistan",
-   "summary": "Ein selvmordsbombar detonerte ein eksplosiv vest blant sørgerande ved ei gravferd i landsbyen Qambar Khel i provinsen Khyber Pakhtunkhwa på torsdag. Angrepet drepte minst 27 personar og såra om lag 20 andre. Det kom ikkje straks nokon påstand om ansvar for angrepet.",
-   "whyItMatters": "Angrepet skjedde medan pakistanske myndigheatar står overfor ein auke i militant vold, og sikkerheitsstyrkar i grenseprovinsen kjempar mot aukande militans.",
+  "76879a56b1c0": {
+   "title": "Stampet på julegodegjerningsarrangement i Nigeria dreper minst 19",
+   "summary": "Det oppstod ei flokking ved eit julegodegjerningsarrangement i Calabar i Nigeria, der folkemengder samla seg for å få mat og pakker. Politiet meldte at minst 19 personar vart drepte og 12 andre skadde ved arrangementet som var organisert av ein senator.",
+   "whyItMatters": "Amnesty Nigeria har krevd ei gransking av den dødelege flokktrengselen midt i aukande fattigdom og matusikkerheit.",
+   "location": "Nigeria"
+  },
+  "cb37b2c8741e": {
+   "title": "Pakistan stengjer Al Jazeera sitt kontor i Islamabad på grunn av reguleringsspørsmål",
+   "summary": "Pakistan har stoppa Al Jazeera frå å drive kontoret sitt i Islamabad. Det pakistanske informasjonsdepartementet sa at nettverket ikkje leverte nødvendig dokumentasjon og ikkje oppfylte driftskrava. Al Jazeera har sterkt fordømt tiltaket.",
+   "whyItMatters": "Stenginga har vorte skildra av nokre som ei alvorleg eskalering mot pressefriheita.",
    "location": "Pakistan"
   },
-  "7ee024a406af": {
-   "title": "Den avsatte bangladeshiske statsministeren Sheikh Hasina planlegg å returnere til Bangladesh på laurdag",
-   "summary": "Den flyktige tidlegare statsministeren Sheikh Hasina planlegg å returnere til Bangladesh på laurdag, ifølgje politiske rådgjevaren hennar. Ho skal ifølge rapportar avslutte eksilet sitt i India etter meir enn to år. Hasina står overfor dødsdom i heimlandet sitt for forbrytelser mot menneskeheten.",
-   "whyItMatters": "Hennar planlagde tilbakekomst har skjerpa dei politiske spenningane i Bangladesh.",
+  "0baad9b3d86a": {
+   "title": "Minst 115 drepte i flom i Kinshasa",
+   "summary": "Dager med kraftig regn førte til flom i Kinshasa, hovudstaden i Den demokratiske republikken Kongo. Myndigheitene rapporterte minst 115 dødsfall, der nokre av offera drukna, fekk elektrisk støyt eller vart drepte av bygningskollapsar. Flommen har råka minst 5 600 hushald, og 12 personar er savna.",
+   "whyItMatters": "Hendinga avdekte sårbarheita til Kinshasa, ein tettbefolket megaby, på grunn av dårleg drenering, tilstoppa vassvegar og utilstrekkeleg infrastruktur.",
+   "location": "Demokratisk Republikk Kongo"
+  },
+  "41ce0ec334f3": {
+   "title": "Tidlegare statsminister Sheikh Hasina planlegg å returnere til Bangladesh midt i dødsdommen",
+   "summary": "Tidlegare statsminister Sheikh Hasina planlegg å vende tilbake til Bangladesh frå eksil i India på måndag, ifølgje partiet hennar. Kunngjeringa har ført til frykt for vald og protestar over heile landet. Hasina blei dømt til døden etter å ha vorte funnen skyldig i forbrytelser mot menneskeheten.",
+   "whyItMatters": "Hennar tilbakekomst blir av nokre sett på som eit risikabelt spill, og regjeringa har motsett seg hennar tilbakekomst med mindre visse vilkår er oppfylte.",
    "location": "Bangladesh"
   },
-  "a53392f81590": {
-   "title": "USA og Kina forlenger handelsfreden i seks månader til juli 2027",
-   "summary": "USA og Kina har blitt einige om å forlenge handelsfreden sin med seks månader. Avtalen held tollsatser låge og lettar eksportrestriksjonar, som dei som gjeld Kinas sjeldne jordartar.",
-   "whyItMatters": "Utvidinga gir midlertidig stabilitet til globale marknader trass i pågåande spenningar, inkludert foreslåtte amerikanske restriksjonar for chipar.",
-   "location": "Globalt"
-  },
-  "e6c26763afd5": {
-   "title": "Nederlandsk domstol forbyr salg av Meta-smartbriller på grunn av personvernhensyn",
-   "summary": "Eit nederlandsk domstol påla Meta Platforms å straks stanse salget av smartbrillene sine i Nederland. Avgjerda sa at enhetane utgjorde ein uakseptabel trussel mot personvern, og viste til moglegheita for omfattande skjult filming på grunn av brillenes diskrete design.",
-   "whyItMatters": "Den mellombelse avgjerda blir merka som ein av dei mest omfattande i verda når det gjeld dette spørsmålet.",
-   "location": "Nederland"
-  },
-  "1c96f9fcb34b": {
-   "title": "Betlehem feirer jul midt i spenningar og vald på Vestbredden",
-   "summary": "Bethlehem, i den israelsk okkuperte Vestbredden, arrangerte julefeiringar med palestinske kristne skautar. Høytidsstemninga i byen kjem etter eit år prega av vald i Vestbredden, pågåande israelske angrep på Gaza og den amerikansk-israelske krigen mot Iran. Ein fotoreporter som dokumenterte valden i Vestbredden, skal ifølgje rapportar ha vorte angripen medan han var i oppdrag.",
-   "whyItMatters": null,
-   "location": "Vestbredden"
-  },
-  "72e8cd6e31b3": {
-   "title": "Hezbollah stoppar protestane for jul midt i regjeringas fordømming",
-   "summary": "Den libanesiske væpna gruppa Hizbollah kunngjorde at ho ville setje på vent protestane sine mot regjeringa 24. og 25. desember. Denne pause kom etter at statsministeren fordømde opprørarane etter at ein juletre vart brent ned i Martyrerplassen i Beirut.",
-   "whyItMatters": null,
-   "location": "Libanon"
-  },
-  "12dcf798bb91": {
-   "title": "Tre drepte, sju skadde i taxieeksplosjon i Damaskus",
-   "summary": "Ein taxi eksploderte nær ein sikkerheitskontrollpunkt i Mazzeh-distriktet i Damaskus, noko som førte til minst tre dødsfall og sju skadelege. Hendinga skjedde på julaften, og ingen gruppe har påtatt seg ansvaret for eksplosjonen.",
-   "whyItMatters": null,
-   "location": "Syria"
-  },
-  "d02e693e239d": {
-   "title": "Reiser til amerikanske helger forstyrra av julesnøvær som fører til flyforseinkingar",
-   "summary": "Ein stor vinterstorm førte med seg kraftig regn og vind til USA i ferietida, noko som førte til flyforstyrringar på julaften i New York og andre stader. Nokre lufthamner i Midtvesten i USA opplevde forsinkelser, og flomvarsel vart gitt for kystområde i USA og Canada.",
-   "whyItMatters": "Stormen forstyrra reisinga i ein travle tid på året.",
+  "86e783928bc3": {
+   "title": "Vinterstorm i USA fører til flyforstyrringar og straumutfall på julaften",
+   "summary": "Ein kraftig vinterstorm gjekk over USA og førte til reisekaos og strømbrudd. Vêrhendinga førte til mange flyforseinkingar og avlysingar, og enkelte rapportar tyder på over 700 avlysingar på fredag. Meir enn 230 000 hushald mista straumen, hovudsakleg på Østkysten.",
+   "whyItMatters": "Stormen forstyrra feriedrifta og førte til utbreidd strømutfall i delar av landet.",
    "location": "USA"
+  },
+  "28d932dcdead": {
+   "title": "Våpenhvilen mellom Russland og Ukraina sluttar midt i gjensidige anklagningar om brot",
+   "summary": "Ein våpenhvile mellom Russland og Ukraina vart inngått fredag kveld utan meldingar om store angrep. Begge sider skulda kvarandre for å bryte våpenhvilen, og Russland avviste oppmodingar om forlenging.",
+   "whyItMatters": null,
+   "location": "Ukraina"
   }
  }
 }
