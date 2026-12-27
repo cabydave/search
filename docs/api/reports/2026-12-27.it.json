@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-27",
+ "overview": "Gli eventi globali di oggi riguardano le tensioni militari in corso nel Medio Oriente, tra cui attacchi in Libano e proteste in Israele. Altri sviluppi significativi includono un incendio mortale in Brasile, un'epidemia di Ebola nella Repubblica Democratica del Congo e attività militari che coinvolgono Finlandia e Russia.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Le proteste antigovernative contro il nuovo governo israeliano degenerano in violenza",
+   "summary": "Migliaia di persone si sono radunate per proteste antigovernative contro il nuovo governo israeliano, guidato dal primo ministro Gadi Eisenkot. Le manifestazioni, che talvolta hanno preso di mira la minoranza araba, hanno visto scontri con le forze di sicurezza a Tel Aviv. La polizia ha segnalato feriti e arresti durante le proteste.",
+   "whyItMatters": "Le proteste hanno coinvolto violenza, con alcune persone arrestate per aver minacciato funzionari eletti e cospirato per commettere omicidio.",
+   "location": "Israele"
+  },
+  "ac5d935b4291": {
+   "title": "Israele afferma che un attacco ha ucciso il capo di stato maggiore di Hezbollah in Libano",
+   "summary": "L'esercito israeliano ha dichiarato di aver effettuato sabato un attacco aereo nell'area del Monte Libano vicino a Beirut, prendendo di mira Bilal Abu Issa, identificato come capo di stato maggiore di Hezbollah. Fonti della sicurezza libanesi hanno riferito che almeno una persona è rimasta uccisa nell'attacco, con la possibilità di ulteriori vittime. Hezbollah non ha rilasciato subito commenti.",
+   "whyItMatters": "L'attacco è considerato il più vicino alla capitale libanese da parte di Israele negli ultimi mesi.",
+   "location": "Libano"
+  },
+  "46fe00b99e57": {
+   "title": "La Finlandia segnala presunte violazioni dello spazio aereo russo dopo l'abbattimento di un missile",
+   "summary": "La Finlandia ha riferito che è stato individuato, sopra il Golfo di Finlandia vicino a Porvoo, un presunto aereo militare russo. Ciò segue un incidente avvenuto due giorni prima, durante il quale la Finlandia avrebbe abbattuto un presunto missile da crociera russo. Il Ministero della Difesa finlandese ha dichiarato di prendere sul serio la presunta violazione territoriale e che è stata avviata un'indagine.",
+   "whyItMatters": "La NATO ha dichiarato che continuerà a rafforzare le proprie difese orientali in seguito al presunto missile russo abbattuto sopra la Finlandia.",
+   "location": "Finlandia"
+  },
+  "bd49079d331e": {
+   "title": "Missili russi colpiscono Kiev dopo la fine del cessate il fuoco natalizio",
+   "summary": "Missili balistici russi hanno colpito Kiev poco dopo la scadenza di una tregua natalizia di 48 ore. Secondo i resoconti, almeno una persona è morta e tra 13 e 25 persone sono rimaste ferite in tutta l'Ucraina. I raid sono avvenuti dopo la prima delle tre tregue festive previste tra Russia e Ucraina.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "bb1359b0a680": {
+   "title": "Almeno 14 morti nell'incendio in una casa di riposo nel Brasile meridionale",
+   "summary": "Un incendio in una casa di riposo a Porto Belo, nello stato di Santa Catarina, nel sud del Brasile, ha causato almeno 14 morti e ha ferito altre otto persone. Il corpo dei vigili del fuoco militare di Santa Catarina è intervenuto sull'incendio avvenuto il giorno di Natale.",
+   "whyItMatters": null,
+   "location": "Brasile"
+  },
+  "35cb8314ecbc": {
+   "title": "Attacco di Boko Haram uccide 56 soldati ciadiani nella regione del Lago Ciad",
+   "summary": "Un attacco dei militanti di Boko Haram contro una pattuglia militare ciadiana nella regione del Lago Ciad ha causato la morte di 56 soldati e il ferimento di 145, secondo l'esercito ciadiano. L'esercito ha inoltre dichiarato che più di 200 militanti sono stati uccisi durante gli scontri. Il presidente Mahamat Idriss Deby ha affermato che i militanti che hanno ucciso i soldati sono fuggiti in Niger.",
+   "whyItMatters": "L'attacco avviene in un contesto di ripresa della violenza jihadista che colpisce diverse nazioni dell'Africa occidentale.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Il Pakistan vieta ad Al Jazeera di operare nel Paese",
+   "summary": "Il Pakistan ha sospeso le attività di Al Jazeera e chiuso il suo ufficio a Islamabad. Il ministero dell'Informazione pakistano ha dichiarato che la decisione è dovuta al fatto che il network non ha rispettato le condizioni normative, mentre Al Jazeera ha affermato che questa mossa mina la libertà di stampa.",
+   "whyItMatters": "La chiusura è avvenuta in seguito alle critiche del governo riguardo al servizio dell'emittente su un attacco separatista contro un progetto minerario che ha causato otto morti.",
+   "location": "Pakistan"
+  },
+  "b3b6b242df80": {
+   "title": "Il bilancio delle vittime dell'Ebola supera le 7.000 nell'epidemia in Repubblica Democratica del Congo",
+   "summary": "I dati governativi indicano che l'epidemia di Ebola nella Repubblica Democratica del Congo ha causato più di 7.000 decessi. Si tratta della 17ª epidemia in Congo, in corso dal 15 maggio. Gli esperti medici hanno espresso preoccupazione riguardo al monitoraggio e all'accesso alle cure nella provincia del Kivu Settentrionale.",
+   "whyItMatters": "L'epidemia è causata da una specie di Ebola per la quale al momento non esiste alcun vaccino o trattamento approvato.",
+   "location": "RC del Congo"
+  },
+  "9dbcb4444398": {
+   "title": "Hezbollah organizza la più lunga protesta seduta mai avvenuta, bloccando l'accesso all'aeroporto di Beirut",
+   "summary": "Sabato i sostenitori di Hezbollah hanno organizzato la più lunga protesta con occupazione del suolo finora davanti all'aeroporto di Beirut, bloccando l'accesso ai viaggiatori. Le proteste fanno parte di settimane di manifestazioni contro le autorità libanesi. Il gruppo chiede la liberazione delle persone detenute in relazione agli esplosivi sequestrati e l'annullamento del divieto, imposto a marzo, sulle sue attività militari e di sicurezza.",
+   "whyItMatters": "Il governo libanese cerca di disarmare il gruppo, che si oppone a questo sforzo.",
+   "location": "Libano"
+  },
+  "edc19583fd1c": {
+   "title": "Nave da guerra statunitense avvistata al largo della costa cubana tra crescenti tensioni",
+   "summary": "La nave da guerra della Marina statunitense USS Hershel \"Woody\" Williams è stata avvistata al largo delle coste di Cuba la vigilia di Natale. I passeggeri di una nave da crociera hanno riferito di aver visto la nave, osservata vicino a Playa Covarrubias e dotata di almeno quattro elicotteri MH-60.",
+   "whyItMatters": "L'avvistamento ha alimentato i timori di un possibile attacco militare statunitense sull'isola governata dai comunisti, in un contesto di crescenti tensioni tra Washington e L'Avana.",
+   "location": "Cuba"
+  }
+ }
+}

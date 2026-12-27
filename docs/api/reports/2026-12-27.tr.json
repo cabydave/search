@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "tr",
+ "date": "2026-12-27",
+ "overview": "Bugünkü küresel gelişmeler arasında Lübnan'daki saldırılar ve İsrail'deki protestolar da dahil olmak üzere Orta Doğu'da süregelen askeri gerilimler yer alıyor. Diğer önemli gelişmeler arasında Brezilya'da meydana gelen ölümcül yangın, Demokratik Kongo Cumhuriyeti'nde Ebola salgını ve Finlandiya ile Rusya'yı ilgilendiren askeri faaliyetler bulunuyor.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "İsrail'in Yeni Hükümetine Karşı Hükümet Karşıtı Protestolar Şiddete Dönüştü",
+   "summary": "Binlerce kişi, Başbakan Gadi Eisenkot liderliğindeki İsrail'in yeni hükümetine karşı hükümet karşıtı protestolar için bir araya geldi. Bazen Arap azınlığı hedef alan gösterilerde Tel Aviv'de güvenlik güçleriyle çatışmalar yaşandı. Polis, protestolar sırasında yaralanmalar ve tutuklamalar olduğunu bildirdi.",
+   "whyItMatters": "Protestolarda şiddet yaşandı; bazı kişiler seçilmiş yetkililere tehdit savurdukları ve cinayet planladıkları gerekçesiyle tutuklandı.",
+   "location": "İsrail"
+  },
+  "ac5d935b4291": {
+   "title": "İsrail, saldırının Lübnan'da Hizbullah Genelkurmay Başkanı'nı öldürdüğünü iddia ediyor",
+   "summary": "İsrail ordusu, Cumartesi günü Beyrut yakınlarındaki Lübnan Dağı bölgesinde Hizbullah'ın Genelkurmay Başkanı olarak tespit edilen Bilal Ebu İssa'yı hedef alan bir hava saldırısı düzenlediğini açıkladı. Lübnanlı güvenlik kaynakları, saldırıda en az bir kişinin öldüğünü ve daha fazla can kaybı ihtimali bulunduğunu bildirdi. Hizbullah henüz acil bir açıklama yapmadı.",
+   "whyItMatters": "Saldırı, birkaç aydır Lübnan başkentine en yakın İsrail saldırısı olarak kaydedildi.",
+   "location": "Lübnan"
+  },
+  "46fe00b99e57": {
+   "title": "Finlandiya, füzenin düşürülmesinin ardından Rusya'nın hava sahasını ihlal ettiğinden şüphelendiğini bildirdi",
+   "summary": "Finlandiya, Porvoo yakınlarında Finlandiya Körfezi üzerinde şüpheli bir Rus askeri uçağının tespit edildiğini bildirdi. Bu gelişme, iki gün önce Finlandiya'nın şüpheli bir Rus seyir füzesini düşürdüğünün bildirilmesinin ardından yaşandı. Finlandiya Savunma Bakanlığı, şüpheli toprak ihlalini ciddiye aldığını ve soruşturma başlatıldığını açıkladı.",
+   "whyItMatters": "NATO, Finlandiya üzerinde düşürüldüğü şüphelenilen Rus füzesinin ardından doğu savunmalarını güçlendirmeye devam edeceğini açıkladı.",
+   "location": "Finlandiya"
+  },
+  "bd49079d331e": {
+   "title": "Noel Ateşkesi Sona Erdikten Sonra Rus Füzeleri Kiev'i Vurdu",
+   "summary": "Rus balistik füzeleri, 48 saatlik Noel ateşkesinin sona ermesinden kısa bir süre sonra Kiev'i vurdu. Haberlere göre Ukrayna genelinde en az bir kişi hayatını kaybetti ve 13 ila 25 kişi yaralandı. Saldırılar, Rusya ile Ukrayna arasında planlanan üç tatil ateşkesinin ilincinin ardından gerçekleşti.",
+   "whyItMatters": null,
+   "location": "Ukrayna"
+  },
+  "bb1359b0a680": {
+   "title": "Güney Brezilya'daki huzurevi yangınında en az 14 kişi öldü",
+   "summary": "Brezilya'nın güneyindeki Santa Catarina eyaletinin Porto Belo kentinde bir huzurevinde çıkan yangında en az 14 kişi hayatını kaybetti, sekiz kişi yaralandı. Santa Catarina askeri itfaiye teşkilatı, Noel Günü'nde çıkan yangına müdahale etti.",
+   "whyItMatters": null,
+   "location": "Brezilya"
+  },
+  "35cb8314ecbc": {
+   "title": "Boko Haram Saldırısı, Çad Gölü Bölgesinde 56 Çadlı Askeri Öldürdü",
+   "summary": "Çad ordusuna göre, Boko Haram militanlarının Çad Gölü bölgesinde bir Çad askeri devriyesine düzenlediği saldırıda 56 asker öldü ve 145 asker yaralandı. Ordu ayrıca çatışmalar sırasında 200'den fazla militanın öldürüldüğünü belirtti. Cumhurbaşkanı Mahamat Idriss Deby, askerleri öldüren militanların Nijer'e kaçtığını açıkladı.",
+   "whyItMatters": "Saldırı, birkaç Batı Afrika ülkesini etkileyen cihatçı şiddetinin yeniden yükselişi sırasında gerçekleşiyor.",
+   "location": "Çad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistan, El Cezire'nin Ülkede Faaliyet Göstermesini Yasakladı",
+   "summary": "Pakistan, El Cezire'nin faaliyetlerini durdurdu ve İslamabad'daki bürosunu kapattı. Pakistan Enformasyon Bakanlığı, kararın kanalın düzenleyici koşulları yerine getirememesinden kaynaklandığını açıklarken, El Cezire bu adımın basın özgürlüğünü baltaladığını belirtti.",
+   "whyItMatters": "Kapatma, yayıncının sekiz kişinin ölümüyle sonuçlanan bir madencilik projesine yönelik ayrılıkçı saldırıyı haberleştirmesine ilişkin hükümet eleştirilerinin ardından geldi.",
+   "location": "Pakistan"
+  },
+  "b3b6b242df80": {
+   "title": "DR Kongo'daki Ebola Salgınında Ölü Sayısı 7.000'i Aştı",
+   "summary": "Hükümet verileri, Demokratik Kongo Cumhuriyeti'ndeki Ebola salgınının 7.000'den fazla ölüme yol açtığını gösteriyor. Bu, 15 Mayıs'tan beri süregelen Kongo'nun 17. salgınıdır. Tıp uzmanları, Kuzey Kivu eyaletinde izleme ve sağlık hizmetlerine erişim konusunda endişe dile getirmiştir.",
+   "whyItMatters": "Salgın, şu anda onaylanmış bir aşısı veya tedavisi bulunmayan bir Ebola türü nedeniyle ortaya çıkmaktadır.",
+   "location": "DK Kongo"
+  },
+  "9dbcb4444398": {
+   "title": "Hizbullah Şimdiye Kadarki En Uzun Oturma Eylemini Gerçekleştiriyor, Beyrut Havalimanına Girişi Engelliyor",
+   "summary": "Hizbullah destekçileri Cumartesi günü Beyrut Havalimanı'nın dışında şimdiye kadarki en uzun oturma eylemini düzenleyerek yolcuların girişini engelledi. Protestolar, Lübnan makamlarına karşı haftalardır süren gösterilerin bir parçası. Grup, ele geçirilen patlayıcılar nedeniyle gözaltına alınan kişilerin serbest bırakılmasını ve Mart ayında grubun askeri ve güvenlik faaliyetlerine getirilen yasağın kaldırılmasını talep ediyor.",
+   "whyItMatters": "Lübnan hükümeti grubu silahsızlandırmaya çalışıyor; grup ise bu çabayı karşı çıkıyor.",
+   "location": "Lübnan"
+  },
+  "edc19583fd1c": {
+   "title": "Tartışmaların Tırmanması Sırasında Küba Kıyılarının Açıklarında ABD Savaş Gemisi Görüldü",
+   "summary": "ABD Donanması savaş gemisi USS Hershel \"Woody\" Williams, Noel Arifesi'nde Küba kıyılarının açığında görüldü. Bir yolcu gemisindeki yolcular, Playa Covarrubias yakınlarında gözlemlenen ve en az dört MH-60 helikopteri taşıyan bu gemiyi gördüklerini bildirdi.",
+   "whyItMatters": "Gözlemler, Washington ile Havana arasındaki artan gerilimlerin ortasında komünistlerin yönettiği adaya olası bir ABD askeri saldırısı korkularını körükledi.",
+   "location": "Küba"
+  }
+ }
+}

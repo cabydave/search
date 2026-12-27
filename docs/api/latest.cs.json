@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-26",
- "overview": "Mezi globální události dnešního dne patří varování světových lídrů ohledně rizik umělé inteligence spolu s pokračujícím napětím ve východní Evropě. Do titulků se dostávají také přírodní katastrofy a politický vývoj, přičemž povodně způsobily úmrtí v Demokratické republice Kongo a bývalý premiér plánuje návrat do Bangladéše.",
+ "date": "2026-12-27",
+ "overview": "Dnešní globální události zahrnují pokračující vojenské napětí na Blízkém východě, včetně úderů v Libanonu a protestů v Izraeli. Mezi další významné události patří smrtelný požár v Brazílii, epidemie eboly v Demokratické republice Kongo a vojenská aktivita zahrnující Finsko a Rusko.",
  "events": {
-  "7012859eae27": {
-   "title": "Král Karel varuje před tím, že umělá inteligence překoná lidstvo, v vánočním projevu",
-   "summary": "Král Karel využil svého každoročního vánočního projevu k varování před tím, že umělá inteligence může způsobit jak obrovské dobro, tak velkou škodu. Uvedl, že „bílý žár“ technologií by neměl zastínit „světlo lidskosti v nás“. Projev byl nahrán v Highgrove House.",
-   "whyItMatters": "Král se letos také podílel na britských snahách o zavedení ochranných opatření pro vývoj umělé inteligence.",
-   "location": "Spojené království"
+  "b0db20b2bd1f": {
+   "title": "Protivládní protesty proti nové izraelské vládě přerůstají v násilí",
+   "summary": "Tisíce lidí se shromáždily k protivládním protestům proti nové izraelské vládě vedené premiérem Gadi Eisenkotem. Při demonstracích, které se někdy zaměřovaly na arabskou menšinu, došlo v Tel Avivu ke střetům s bezpečnostními silami. Policie oznámila zranění a zatčení během protestů.",
+   "whyItMatters": "Protesty zahrnovaly násilí, přičemž někteří jednotlivci byli zatčeni za vyhrožování zvoleným úředníkům a spiknutí za účelem vraždy.",
+   "location": "Izrael"
   },
-  "cff82c48b394": {
-   "title": "Finsko hlásí sestřelení podezřelé ruské rakety ve vzdušném prostoru",
-   "summary": "Finské ministerstvo obrany oznámilo sestřelení bezpilotního létajícího objektu ve středním Finsku, o němž prezident Alexander Stubb uvedl, že pravděpodobně šlo o ruskou raketu s plochou dráhou letu. K incidentu došlo během 48hodinového vánočního příměří mezi Ruskem a Ukrajinou, které skončilo tím, že obě strany oznámily porušení.",
-   "whyItMatters": "NATO uvedlo, že po invazi bude nadále posilovat bezpečnost podél své východní flanky.",
+  "ac5d935b4291": {
+   "title": "Izrael tvrdí, že úder zabil náčelníka štábu Hizballáhu v Libanonu",
+   "summary": "Izraelská armáda uvedla, že v sobotu provedla letecký úder v oblasti Libanonských hor poblíž Bejrútu, zaměřený na Bilála Abú Issu, označovaného za náčelníka štábu Hizballáhu. Libanonské bezpečnostní zdroje informovaly, že při útoku byla zabita nejméně jedna osoba, přičemž existuje možnost dalších obětí. Hizballáh zatím neposkytl okamžitý komentář.",
+   "whyItMatters": "Úder je označován za nejbližší izraelský útok k libanonskému hlavnímu městu za několik měsíců.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Finsko hlásí podezření na porušení ruského vzdušného prostoru po sestřelení rakety",
+   "summary": "Finsko oznámilo, že nad Finským zálivem poblíž Porvoo bylo zachyceno podezřelé ruské vojenské letadlo. Následuje to po incidentu o dva dny dříve, kdy Finsko údajně sestřelilo podezřelou ruskou střelu s plochou dráhou letu. Finské ministerstvo obrany uvedlo, že podezřelé porušení územní celistvosti bere vážně a bylo zahájeno vyšetřování.",
+   "whyItMatters": "NATO uvedlo, že bude nadále posilovat svou východní obranu po podezřelém ruském raketě sestřelené nad Finskem.",
    "location": "Finsko"
   },
-  "37dfb124dd29": {
-   "title": "Papež Lev XIV. promlouvá ke světu na Štědrý večer, vyzývá k míru a zabývá se riziky umělé inteligence",
-   "summary": "Papež Lev XIV. promluvil k věřícím v bazilice svatého Petra během vánočních oslav. Ve svém tradičním požehnání vyjádřil naději na světový mír a oplakával utrpení způsobené konflikty v Gaze, Súdánu a na Ukrajině. Vydal také varování ohledně rizik spojených s umělou inteligencí.",
-   "whyItMatters": "Papež vyzval k probuzení světového svědomí ohledně probíhajících globálních konfliktů a technologických rizik.",
-   "location": "Globální"
-  },
-  "7bfd88ead40b": {
-   "title": "Ruské rakety zasáhly Kyjev poté, co skončilo 48hodinové vánoční příměří",
-   "summary": "Starosta Vitalij Kličko uvedl, že ruské rakety zasáhly infrastrukturní zařízení v Kyjevě poté, co vypršelo 48hodinové vánoční příměří. V ukrajinském hlavním městě bylo slyšet nejméně dvě exploze přibližně hodinu po skončení příměří. Kličko vyzval obyvatele, aby zůstali v krytech.",
+  "bd49079d331e": {
+   "title": "Ruské rakety zasáhly Kyjev poté, co skončilo vánoční příměří",
+   "summary": "Ruské balistické střely zasáhly Kyjev krátce poté, co vypršelo 48hodinové vánoční příměří. Zprávy naznačují, že na celém území Ukrajiny byla zabita nejméně jedna osoba a 13 až 25 lidí bylo zraněno. Útoky se odehrály po prvním ze tří plánovaných svátečních příměří mezi Ruskem a Ukrajinou.",
    "whyItMatters": null,
    "location": "Ukrajina"
   },
-  "76879a56b1c0": {
-   "title": "Panika na vánoční charitativní akci v Nigérii si vyžádala nejméně 19 obětí",
-   "summary": "V Calabaru v Nigérii došlo k tlačenici na vánoční charitativní akci, kde se davy shromáždily, aby obdržely jídlo a balíčky. Policie uvedla, že při akci uspořádané senátorem bylo zabito nejméně 19 lidí a dalších 12 bylo zraněno.",
-   "whyItMatters": "Amnesty Nigeria vyzvala k vyšetřování smrtícího tlačenice uprostřed rostoucí chudoby a nejistoty v oblasti potravin.",
-   "location": "Nigérie"
+  "bb1359b0a680": {
+   "title": "Nejméně 14 mrtvých při požáru v domově pro seniory na jihu Brazílie",
+   "summary": "Požár v domově pro seniory v Porto Belo ve státě Santa Catarina na jihu Brazílie si vyžádal nejméně 14 obětí na životech a osm dalších lidí bylo zraněno. Vojenský hasičský sbor Santa Catariny zasáhl u požáru, k němuž došlo v den Vánoc.",
+   "whyItMatters": null,
+   "location": "Brazílie"
   },
-  "cb37b2c8741e": {
-   "title": "Pákistán uzavírá islamabádskou kancelář Al Džazíry kvůli regulačním otázkám",
-   "summary": "Pákistán zakázal Al Džazíře provozovat svou kancelář v Islámábádu. Pákistánské ministerstvo informací uvedlo, že stanice nepředložila potřebnou dokumentaci a nesplnila provozní požadavky. Al Džazíra tento krok důrazně odsoudila.",
-   "whyItMatters": "Zavření někteří popisovali jako vážné eskalování proti svobodě tisku.",
+  "35cb8314ecbc": {
+   "title": "Útok Boko Haram zabil 56 čadských vojáků v oblasti Čadského jezera",
+   "summary": "Podle čadské armády vedl útok militantů Boko Haram na čadskou vojenskou hlídku v oblasti Čadského jezera k zabití 56 vojáků a zranění 145. Armáda také uvedla, že během bojů bylo zabito více než 200 militantů. Prezident Mahamat Idriss Deby prohlásil, že militanti, kteří zabili vojáky, uprchli do Nigeru.",
+   "whyItMatters": "Útok přichází v době obnovení džihádistického násilí, které zasahuje několik západoafrických států.",
+   "location": "Čad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pákistán zakázal Al Džazíře působit v zemi",
+   "summary": "Pákistán pozastavil činnost Al Džazíry a uzavřel její zpravodajskou kancelář v Islámábádu. Pákistánské ministerstvo informací uvedlo, že rozhodnutí bylo motivováno tím, že stanice nesplňuje regulační podmínky, zatímco Al Džazíra prohlásila, že tento krok podkopává svobodu tisku.",
+   "whyItMatters": "K uzavření došlo po kritice vlády ohledně zpravodajství vysílatele o separatistickém útoku na těžební projekt, při němž zahynulo osm lidí.",
    "location": "Pákistán"
   },
-  "0baad9b3d86a": {
-   "title": "Při povodních v Kinshase zahynulo nejméně 115 lidí",
-   "summary": "Dny silných dešťů způsobily povodně v Kinshase, hlavním městě Demokratické republiky Kongo. Úřady oznámily nejméně 115 úmrtí, přičemž někteří oběti se utopili, byli zasaženi elektrickým proudem nebo zahynuli při zřícení budov. Povodně postihly nejméně 5 600 domácností a 12 lidí je pohřešováno.",
-   "whyItMatters": "Tato událost odhalila zranitelnost Kinshasy, hustě osídlené megaměsta, kvůli špatnému odvodnění, ucpaným vodním cestám a nedostatečné infrastruktuře.",
+  "b3b6b242df80": {
+   "title": "Počet úmrtí na ebolu přesáhl 7 000 v epidemii v Demokratické republice Kongo",
+   "summary": "Vládní údaje naznačují, že epidemie eboly v Demokratické republice Kongo si vyžádala více než 7 000 úmrtí. Jde o 17. epidemii v Kongu, která trvá od 15. května. Lékařští odborníci vyjádřili obavy ohledně dohledu a přístupu ke zdravotní péči v provincii Severní Kivu.",
+   "whyItMatters": "Vypuknutí je způsobeno druhem eboly, pro který v současnosti neexistuje schválená vakcína ani léčba.",
    "location": "Demokratická republika Kongo"
   },
-  "41ce0ec334f3": {
-   "title": "Bývalá premiérka Šejch Hasína plánuje návrat do Bangladéše uprostřed trestu smrti",
-   "summary": "Bývalá premiérka Šejch Hasína hodlá podle své strany v pondělí vrátit do Bangladéše z exilu v Indii. Toto oznámení vyvolalo obavy z násilí a protestů po celé zemi. Hasína byla odsouzena k trestu smrti poté, co byla shledána vinnou ze zločinů proti lidskosti.",
-   "whyItMatters": "Návrat někteří považují za riskantní sázku a vláda se staví proti jejímu návratu, pokud nebudou splněny určité podmínky.",
-   "location": "Bangladéš"
+  "9dbcb4444398": {
+   "title": "Hizballáh uspořádává dosud nejdelší protestní okupaci, blokuje přístup na letiště v Bejrútu",
+   "summary": "Příznivci Hizballáhu v sobotu uspořádali dosud nejdelší protestní okupaci před letištěm v Bejrútu a zablokovali tak přístup cestujícím. Protesty jsou součástí týdnů demonstrací proti libanonským úřadům. Skupina požaduje propuštění osob zadržených kvůli zabaveným výbušninám a zrušení březnového zákazu jejích vojenských a bezpečnostních aktivit.",
+   "whyItMatters": "Libanonská vláda usiluje o odzbrojení této skupiny, která se tomuto úsilí staví na odpor.",
+   "location": "Libanon"
   },
-  "86e783928bc3": {
-   "title": "Zimní bouře ve Spojených státech způsobuje výpadky letů a výpadky elektřiny o Vánocích",
-   "summary": "Silná zimní bouře se přehnala přes Spojené státy, což vedlo k dopravnímu chaosu a výpadkům elektřiny. Tato povětrnostní událost způsobila četné zpoždění a zrušení letů, přičemž některé zprávy uvádějí více než 700 zrušení v pátek. Více než 230 000 domácností zůstalo bez elektřiny, především na východním pobřeží.",
-   "whyItMatters": "Bouře narušila sváteční cestování a způsobila rozsáhlé výpadky elektřiny v částech země.",
-   "location": "Spojené státy"
-  },
-  "28d932dcdead": {
-   "title": "Příměří mezi Ruskem a Ukrajinou končí uprostřed vzájemných obvinění z porušování",
-   "summary": "Příměří mezi Ruskem a Ukrajinou bylo uzavřeno v pátek večer bez zpráv o rozsáhlých úderech. Obě strany se obviňovaly navzájem z porušování příměří a Rusko odmítlo výzvy k jeho prodloužení.",
-   "whyItMatters": null,
-   "location": "Ukrajina"
+  "edc19583fd1c": {
+   "title": "Americká válečná loď spatřena u kubánského pobřeží v době rostoucích napětí",
+   "summary": "Válečná loď amerického námořnictva USS Hershel „Woody“ Williams byla spatřena u pobřeží Kuby na Štědrý večer. Cestující na výletní lodi uvedli, že viděli tuto loď, která byla pozorována poblíž Playa Covarrubias a nesla nejméně čtyři vrtulníky MH-60.",
+   "whyItMatters": "Toto spatření podnítilo obavy z možného vojenského úderu USA na ostrov řízený komunisty uprostřed rostoucích napětí mezi Washingtonem a Havanou.",
+   "location": "Kuba"
   }
  }
 }

@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-27",
+ "overview": "Os eventos globais de hoje destacam as tensões militares contínuas no Oriente Médio, incluindo ataques no Líbano e protestos em Israel. Outros acontecimentos significativos incluem um incêndio mortal no Brasil, um surto de Ebola na República Democrática do Congo e atividade militar envolvendo a Finlândia e a Rússia.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Protestos Antigovernamentais Contra o Novo Governo de Israel Tornam-se Violentos",
+   "summary": "Milhares de pessoas se reuniram para protestos antigovernamentais contra o novo governo de Israel, liderado pelo primeiro-ministro Gadi Eisenkot. As manifestações, que às vezes tinham como alvo a minoria árabe, envolveram confrontos com as forças de segurança em Tel Aviv. A polícia informou feridos e prisões durante os protestos.",
+   "whyItMatters": "Os protestos envolveram violência, com algumas pessoas presas por ameaçar autoridades eleitas e planejar assassinato.",
+   "location": "Israel"
+  },
+  "ac5d935b4291": {
+   "title": "Israel afirma que ataque matou chefe do Estado-Maior do Hezbollah no Líbano",
+   "summary": "Os militares israelenses declararam que realizaram um ataque aéreo na região do Monte Líbano, perto de Beirute, no sábado, visando Bilal Abu Issa, identificado como chefe do Estado-Maior do Hezbollah. Fontes de segurança libanesas informaram que pelo menos uma pessoa morreu no ataque, com possibilidade de mais vítimas. O Hezbollah não emitiu comentário imediato.",
+   "whyItMatters": "O ataque é considerado o mais próximo da capital libanesa realizado por Israel em vários meses.",
+   "location": "Líbano"
+  },
+  "46fe00b99e57": {
+   "title": "Finlândia relata suspeitas de violações do espaço aéreo russo após derrubar míssil",
+   "summary": "A Finlândia informou que uma aeronave militar russa suspeita foi detectada sobre o Golfo da Finlândia, perto de Porvoo. Isso ocorre após um incidente dois dias antes, quando a Finlândia teria abatido um míssil de cruzeiro russo suspeito. O Ministério da Defesa finlandês declarou que está levando a sério a suposta violação territorial e que uma investigação foi iniciada.",
+   "whyItMatters": "A OTAN declarou que continuará a reforçar suas defesas no leste após o suposto míssil russo abatido sobre a Finlândia.",
+   "location": "Finlândia"
+  },
+  "bd49079d331e": {
+   "title": "Mísseis russos atingem Kiev após o fim do cessar-fogo de Natal",
+   "summary": "Mísseis balísticos russos atingiram Kiev pouco depois de expirar o cessar-fogo de Natal de 48 horas. Relatos indicam que pelo menos uma pessoa morreu e entre 13 e 25 ficaram feridas em toda a Ucrânia. Os ataques ocorreram após o primeiro de três cessar-fogos festivos planejados entre Rússia e Ucrânia.",
+   "whyItMatters": null,
+   "location": "Ucrânia"
+  },
+  "bb1359b0a680": {
+   "title": "Pelo menos 14 mortos em incêndio em casa de repouso no sul do Brasil",
+   "summary": "Um incêndio em uma casa de repouso em Porto Belo, no estado de Santa Catarina, no sul do Brasil, resultou em pelo menos 14 mortes e deixou outras oito pessoas feridas. O corpo de bombeiros militar de Santa Catarina atendeu ao incêndio ocorrido no dia de Natal.",
+   "whyItMatters": null,
+   "location": "Brasil"
+  },
+  "35cb8314ecbc": {
+   "title": "Ataque do Boko Haram mata 56 soldados chadianos na região do Lago Chade",
+   "summary": "Um ataque de militantes do Boko Haram contra uma patrulha militar chadiana na região do Lago Chade resultou na morte de 56 soldados e no ferimento de 145, segundo o exército chadiano. O exército também afirmou que mais de 200 militantes foram mortos durante os combates. O presidente Mahamat Idriss Deby declarou que os militantes que mataram os soldados fugiram para o Níger.",
+   "whyItMatters": "O ataque ocorre em meio a um ressurgimento da violência jihadista que afeta várias nações da África Ocidental.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Paquistão proíbe a Al Jazeera de operar no país",
+   "summary": "O Paquistão suspendeu as operações da Al Jazeera e fechou sua redação em Islamabad. O Ministério da Informação paquistanês afirmou que a decisão se deveu ao fato de a emissora não ter cumprido as condições regulatórias, enquanto a Al Jazeera declarou que a medida mina a liberdade de imprensa.",
+   "whyItMatters": "O fechamento ocorreu após críticas do governo à cobertura da emissora sobre um ataque separatista a um projeto de mineração que resultou em oito mortes.",
+   "location": "Paquistão"
+  },
+  "9dbcb4444398": {
+   "title": "Hezbollah realiza a maior ocupação até agora, bloqueando acesso ao Aeroporto de Beirute",
+   "summary": "Apoiadores do Hezbollah realizaram no sábado o mais longo protesto sentado de sua história em frente ao aeroporto de Beirute, bloqueando o acesso dos viajantes. Os protestos fazem parte de semanas de manifestações contra as autoridades libanesas. O grupo exige a libertação de pessoas detidas por explosivos apreendidos e a revogação da proibição, imposta em março, às suas atividades militares e de segurança.",
+   "whyItMatters": "O governo libanês está buscando desarmar o grupo, que se opõe a esse esforço.",
+   "location": "Líbano"
+  },
+  "edc19583fd1c": {
+   "title": "Navio de Guerra dos EUA Avistado ao Largo da Costa Cubana em Meio ao Aumento das Tensões",
+   "summary": "O navio de guerra da Marinha dos EUA USS Hershel \"Woody\" Williams foi avistado ao largo da costa de Cuba na véspera de Natal. Passageiros de um navio de cruzeiro relataram ter visto a embarcação, que foi observada perto de Playa Covarrubias e transportava pelo menos quatro helicópteros MH-60.",
+   "whyItMatters": "O avistamento alimentou temores de um possível ataque militar dos EUA à ilha governada pelos comunistas, em meio ao aumento das tensões entre Washington e Havana.",
+   "location": "Cuba"
+  }
+ }
+}

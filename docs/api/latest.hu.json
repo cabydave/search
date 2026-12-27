@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-26",
- "overview": "A mai globális események közé tartoznak a világ vezetőinek az mesterséges intelligencia kockázatairól szóló figyelmeztetései, valamint a folyamatos feszültségek Kelet-Európában. A természeti katasztrófák és a politikai fejlemények is címlapokra kerülnek: az árvizek halálos áldozatokat okoznak a Kongói Demokratikus Köztársaságban, egy volt miniszterelnök pedig visszatérést tervez Bangladesbe.",
+ "date": "2026-12-27",
+ "overview": "A mai globális események között szerepelnek a Közel-Keleten folyamatosan fennálló katonai feszültségek, beleértve a Libanonban elkövetett támadásokat és az Izraelben zajló tiltakozásokat. További jelentős események közé tartozik egy halálos tűz Brazíliában, egy ebola-járvány a Kongói Demokratikus Köztársaságban, valamint Oroszországot és Finnországot érintő katonai tevékenység.",
  "events": {
-  "7012859eae27": {
-   "title": "II. Károly király figyelmeztet arra, hogy az MI felülmúlja az emberiséget a karácsonyi beszédében",
-   "summary": "II. Károly király éves karácsonyi beszédét arra használta, hogy figyelmeztesse az emberi intelligencia arra a lehetőségére, hogy hatalmas jót és nagy kárt egyaránt okozzon. Kijelentette, hogy a technológia „fehér forrósága” ne árnyékolja be a „bennünk lévő emberiség fényét”. A beszédet Highgrove House-ban rögzítették.",
-   "whyItMatters": "A király idén részt vett a brit erőfeszítésekben is az MI-fejlesztésre vonatkozó védelmi intézkedések bevezetése érdekében.",
-   "location": "Egyesült Királyság"
+  "b0db20b2bd1f": {
+   "title": "Az Izrael új kormánya elleni kormányellenes tüntetések erőszakossá válnak",
+   "summary": "Több ezer ember gyűlt össze Izrael új kormánya elleni kormányellenes tüntetésekre, amelyet Gadi Eisenkot miniszterelnök vezet. A tüntetések, amelyek néha az arab kisebbséget célozták, összecsapásokkal jártak a biztonsági erőkkel Tel-Avivban. A rendőrség arról számolt be, hogy a tüntetések során sérülések és letartóztatások történtek.",
+   "whyItMatters": "A tiltakozások erőszakkal jártak; egyes személyeket letartóztattak választott tisztviselők fenyegetése és gyilkossági szándék szövésége miatt.",
+   "location": "Izrael"
   },
-  "cff82c48b394": {
-   "title": "Finnország jelenti, hogy lelőtte a gyanúsnak tartott orosz rakétát a légtérben",
-   "summary": "Finnország védelmi minisztériuma bejelentette, hogy egy pilóta nélküli repülő objektumot lőttek le Finnország középső részén; Alexander Stubb elnök szerint ez valószínűleg orosz kroszálórakéta volt. Az esemény Oroszország és Ukrajna közötti 48 órás karácsonyi fegyverszünet idején történt, amely azzal zárult, hogy mindkét fél megsértésekről számolt be.",
-   "whyItMatters": "A NATO közölte, hogy a behatolás után tovább erősíteni fogja a biztonságot keleti szárnyán.",
+  "ac5d935b4291": {
+   "title": "Izrael állítása szerint a támadás megölte a Hezbollah főparancsnokát Libanonban",
+   "summary": "Az izraeli hadsereg közölte, hogy szombaton légitámadást hajtott végre Bejrút közelében, a Libanoni-hegység területén, Bilal Abu Issa ellen, akit a Hezbollah főparancsnokaként azonosítottak. Libanoni biztonsági források szerint a támadásban legalább egy ember halt meg, további áldozatok lehetőségével. A Hezbollah nem adott ki azonnali kommentárt.",
+   "whyItMatters": "A támadást Izrael több hónapja a libanoni fővárosnak legközelebbi támadásaként jegyezték fel.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Finnország jelentett gyanús orosz légtérbe való behatolásokat rakéta lelövése után",
+   "summary": "Finnország jelentette, hogy gyanús orosz katonai repülőgépet észleltek a Finn-öböl felett, Porvoo közelében. Ez egy két nappal korábbi esemény után történik, amikor Finnország szerint lelőtt egy gyanús orosz szállítórakétát. A finn védelmi minisztérium közölte, hogy komolyan veszi a gyanús területi megsértést, és vizsgálat indult.",
+   "whyItMatters": "A NATO közölte, hogy folytatni fogja keleti védelmének erősítését a Finnország felett lelőttnek vélt orosz rakéta után.",
    "location": "Finnország"
   },
-  "37dfb124dd29": {
-   "title": "XIV. Leó pápa üzen a világnak karácsony előestéjén, békeért szólít fel, és foglalkozik az MI-kockázatokkal",
-   "summary": "XIV. Leó pápa a karácsonyi ünneplések során szólt a hívekhez a Szent Péter-bazilikában. Hagyományos áldásában reményét fejezte ki a világbéke iránt, és sajnálkozott a Gázában, Szudánban és Ukrajnában zajló konfliktusok által okozott szenvedés miatt. Figyelmeztetéseket is adott az mesterséges intelligenciával összefüggő kockázatokra.",
-   "whyItMatters": "A pápa felszólította a világ lelkiismeretének felébresztésére a folyamatban lévő globális konfliktusok és technológiai kockázatok kapcsán.",
-   "location": "Globális"
-  },
-  "7bfd88ead40b": {
-   "title": "Orosz rakéták találtak Kijevben, miután véget ért a 48 órás karácsonyi fegyverszünet",
-   "summary": "Vitalij Klitscsko polgármester jelentette, hogy orosz rakéták találtak el infrastrukturális létesítményeket Kijevben a 48 órás karácsonyi fegyverszünet lejárta után. A ukrán fővárosban legalább két robbanást hallottak a fegyverszünet vége után mintegy egy órával. Klitscsko arra sürgette a lakosokat, hogy maradjanak menedékekben.",
+  "bd49079d331e": {
+   "title": "Orosz rakéták csapnak le Kijevre a karácsonyi fegyverszünet vége után",
+   "summary": "Orosz ballisztikus rakéták csaptak le Kijevre röviddel azután, hogy lejárt a 48 órás karácsonyi fegyverszünet. Jelentések szerint Ukrajna területén legalább egy ember halt meg, és 13–25 ember sérült meg. A támadások a Oroszország és Ukrajna között tervezett három ünnepi fegyverszünet elsőjét követően történtek.",
    "whyItMatters": null,
    "location": "Ukrajna"
   },
-  "76879a56b1c0": {
-   "title": "Túlzsúfoltság Nigéria karácsonyi jótékonysági eseményén: legalább 19 halott",
-   "summary": "Tömegzúzódás történt egy karácsonyi jótékonysági eseményen Kalabarban, Nigériában, ahol tömegek gyűltek össze élelem és csomagok átvétele céljából. A rendőrség jelentése szerint legalább 19 ember halt meg, és további 12-en sérültek meg egy szenátor által szervezett eseményen.",
-   "whyItMatters": "Az Amnesty Nigeria nyomást gyakorolt arra, hogy vizsgálják meg a halálos tömegszerencsétlenséget a növekvő szegénység és élelmiszer-ellátás bizonytalansága közepette.",
-   "location": "Nigéria"
+  "bb1359b0a680": {
+   "title": "Legalább 14 ember halt meg Dél-Brazíliában egy idősek otthonában történt tűzesetben",
+   "summary": "Tűz tört ki egy idősek otthonában Porto Belóban, Santa Catarina államban, Dél-Brazíliában; legalább 14 haláleset történt, és további nyolcan sérültek meg. A Santa Catarina katonai tűzoltósága reagált a karácsonnapi napon kitört tűzre.",
+   "whyItMatters": null,
+   "location": "Brazília"
   },
-  "cb37b2c8741e": {
-   "title": "Pakisztán bezárja az Al Jazeera iszlámábádi híroldalát szabályozási kérdések miatt",
-   "summary": "Pakisztán megtiltotta, hogy az Al Jazeera működtesse irodáját Iszlámábádban. A pakisztáni információs minisztérium közölte, hogy a hálózat nem nyújtotta be a szükséges dokumentációt, és nem felelt meg a működési követelményeknek. Az Al Jazeera határozottan elítélte ezt a lépést.",
-   "whyItMatters": "Egyesek súlyos eszkalációnak a sajtószabadság ellen írták le a lezárást.",
+  "35cb8314ecbc": {
+   "title": "A Boko Haram támadása 56 csádi katonát ölt meg a Csád-tó régióban",
+   "summary": "A csádi hadsereg szerint a Boko Haram harcosainak csádi katonai őrörségre tett támadása következtében 56 katona halt meg, és 145 sebesült meg a Csád-tó régióban. A hadsereg azt is közölte, hogy a harcok során több mint 200 harcos halt meg. Mahamat Idriss Deby elnök azt nyilatkozta, hogy a katonákat megölő harcosok Nigériába menekültek.",
+   "whyItMatters": "A támadás olyan időben történik, amikor újra fellendül a dzsihádista erőszak, amely több nyugat-afrikai országot érint.",
+   "location": "Csád"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakisztán betiltja, hogy az Al Jazeera a országban működjön",
+   "summary": "Pakisztán felfüggesztette az Al Jazeera működését, és bezárta annak iszlámábádi irodáját. A pakisztáni információs minisztérium azt közölte, hogy a döntés annak köszönhető, hogy a hálózat nem felelt meg a szabályozási feltételeknek, míg az Al Jazeera szerint a lépés aláássa a sajtószabadságot.",
+   "whyItMatters": "A bezárás a kormány kritikáját követte a műsorszolgáltató egy szeparatista támadásra vonatkozó beszámolása kapcsán, amely egy bányaprojekt ellen történt, és nyolc halálesettel járt.",
    "location": "Pakisztán"
   },
-  "0baad9b3d86a": {
-   "title": "Legalább 115 ember halt meg Kinshasában az árvízben",
-   "summary": "A heves esőzések napjai árvizeket okoztak Kinshasában, a Kongói Demokratikus Köztársaság fővárosában. A hatóságok legalább 115 halálesetről számoltak be; egyes áldozatok megfulladtak, áramütést szenvedtek, vagy épületösszeomlások következtében haltak meg. Az árvíz legalább 5600 háztartást érintett, és 12 ember még mindig eltűnt.",
-   "whyItMatters": "Az esemény feltárta Kinshasa, egy sűrűn lakott metropolisz sebezhetőségét a gyenge vízelvezetés, a eldugult vízi útvonalak és az elégtelen infrastruktúra miatt.",
-   "location": "DRC"
+  "b3b6b242df80": {
+   "title": "Az Ebola áldozatainak száma meghaladta a 7000-et a Kongói Demokratikus Köztársaságban tartó járványban",
+   "summary": "A kormányzati adatok szerint a kongói Demokratikus Köztársaságban kitört ebola-járvány több mint 7000 halálesethez vezetett. Ez Kongó 17. járványa, amely május 15 óta tart. Az orvosi szakértők aggodalmukat fejezték ki Északi Kivu tartományban a megfigyelés és az egészségügyi ellátáshoz való hozzáférés miatt.",
+   "whyItMatters": "A kitörést egy ebola-faj okozza, amelyre jelenleg nem létezik jóváhagyott védőoltás vagy kezelés.",
+   "location": "DK Kongó"
   },
-  "41ce0ec334f3": {
-   "title": "Az ex-miniszterelnök, Sheikh Hasina visszatérést tervez Bangladesbe halálos ítélet közepette",
-   "summary": "A volt miniszterelnök, Sheikh Hasina hétfőn tervezi, hogy Indiában töltött száműzetéséből visszatér Bangladesbe – közölte pártja. A bejelentés erőszak és országos tiltakozások miatti félelmeket váltott ki. Hasinát halálbüntetésre ítélték, miután emberiség elleni bűncselekményekben bűnösnek találták.",
-   "whyItMatters": "Néhányan kockázatos fogadásnak tekintik visszatérését, és a kormány ellenzi visszatérését, hacsak bizonyos feltételek nem teljesülnek.",
-   "location": "Bangladesz"
+  "9dbcb4444398": {
+   "title": "A Hezbollah eddigi leghosszabb tüntetőülést szervezi, blokkolva a bejrúti repülőtérhez való hozzáférést",
+   "summary": "A Hezbollah támogatói szombaton tartották eddigi leghosszabb ülősztrájkjukat Bejrút repülőterének előtt, megakadályozva az utazók bejutását. A tiltakozások hetek óta tartó tüntetések részei a libanoni hatóságok ellen. A csoport követeli azok szabadon bocsátását, akiket elkobzott robbanóanyagok miatt tartóztattak le, valamint márciusban elrendelt katonai és biztonsági tevékenységeire vonatkozó tilalom visszavonását.",
+   "whyItMatters": "A libanoni kormány arra törekszik, hogy felszámolja a csoport fegyverzetét, amely ellenzi ezt a törekvést.",
+   "location": "Libanon"
   },
-  "86e783928bc3": {
-   "title": "Az Egyesült Államok téli vihara repülési zavarokat és áramkimaradásokat okoz karácsonnap napján",
-   "summary": "Egy erős téli vihar söpört végig az Egyesült Államokon, ami utazási káoszt és áramkimaradásokat okozott. Az időjárási esemény számos repülőjárat-késést és -törlést eredményezett; egyes jelentések szerint pénteken több mint 700 járatot töröltek. Több mint 230 000 háztartás maradt áram nélkül, főként az East Coast-on.",
-   "whyItMatters": "A vihar zavarta a ünneplési utazásokat, és ország egyes részein széles körű áramkimaradást okozott.",
-   "location": "Egyesült Államok"
-  },
-  "28d932dcdead": {
-   "title": "Oroszország–Ukrajna fegyverszünete véget ér a megsértésekkel kapcsolatos kölcsönös vádak közepette",
-   "summary": "Oroszország és Ukrajna között péntek este fegyverszünet jött létre, anélkül, hogy jelentések szóltak volna nagyszabású támadásokról. Mindkét fél egymást vádolta a fegyverszünet megsértésével, Oroszország pedig elutasította a meghosszabbításra irányuló felszólításokat.",
-   "whyItMatters": null,
-   "location": "Ukrajna"
+  "edc19583fd1c": {
+   "title": "Egy amerikai hadihajót észleltek a kubai partoknál növekvő feszültség közepette",
+   "summary": "Az Egyesült Államok Haditengerészetének USS Hershel „Woody” Williams hadihajóját karácsonyeste a Kuba partjai előtt észlelték. Egy hajóúti hajón utazók jelentették, hogy látták a hajót, amelyet a Playa Covarrubias közelében figyeltek meg, és amely legalább négy MH-60 helikoptert szállított.",
+   "whyItMatters": "A látás megerősítette a félelmeket egy lehetséges amerikai katonai csapástól a kommunista uralom alatt álló szigeten, miközben nőnek a feszültségek Washington és Havana között.",
+   "location": "Kuba"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-26",
- "overview": "Peristiwa global hari ini mencakup peringatan dari para pemimpin dunia mengenai risiko kecerdasan buatan, seiring dengan ketegangan yang berlangsung di Eropa Timur. Bencana alam dan perkembangan politik juga menjadi berita utama, dengan banjir yang menyebabkan korban jiwa di DR Kongo dan seorang mantan Perdana Menteri yang merencanakan kepulangannya ke Bangladesh.",
+ "date": "2026-12-27",
+ "overview": "Peristiwa global hari ini menyoroti ketegangan militer yang berlangsung di Timur Tengah, termasuk serangan di Lebanon dan protes di Israel. Perkembangan penting lainnya meliputi kebakaran mematikan di Brasil, wabah Ebola di Republik Demokratik Kongo, serta aktivitas militer yang melibatkan Finlandia dan Rusia.",
  "events": {
-  "7012859eae27": {
-   "title": "Raja Charles Memperingatkan Bahaya AI yang Melampaui Kemanusiaan dalam Pidato Natal",
-   "summary": "Raja Charles menggunakan pidato Natal tahunannya untuk memperingatkan tentang potensi kecerdasan buatan untuk menimbulkan baik manfaat yang luar biasa maupun kerugian yang besar. Ia menyatakan bahwa 'panasnya' teknologi tidak boleh menutupi 'cahaya kemanusiaan di dalam diri kita'. Pidato tersebut direkam di Highgrove House.",
-   "whyItMatters": "Raja juga telah terlibat dalam upaya Inggris untuk menerapkan langkah-langkah perlindungan bagi pengembangan AI tahun ini.",
-   "location": "Britania Raya"
+  "b0db20b2bd1f": {
+   "title": "Protes Anti-Pemerintah Terhadap Pemerintahan Baru Israel Berubah Menjadi Kekerasan",
+   "summary": "Ribuan orang berkumpul untuk aksi protes anti-pemerintah terhadap pemerintahan baru Israel yang dipimpin oleh Perdana Menteri Gadi Eisenkot. Aksi demonstrasi, yang kadang menargetkan minoritas Arab, berujung pada bentrokan dengan pasukan keamanan di Tel Aviv. Polisi melaporkan adanya korban luka dan penangkapan selama aksi protes.",
+   "whyItMatters": "Protes-protes tersebut melibatkan kekerasan, dengan sejumlah individu ditangkap karena mengancam pejabat terpilih dan merencanakan pembunuhan.",
+   "location": "Israel"
   },
-  "cff82c48b394": {
-   "title": "Finlandia melaporkan jatuhnya rudal Rusia yang diduga di ruang udara",
-   "summary": "Kementerian Pertahanan Finlandia melaporkan telah menembak jatuh objek terbang tak berawak di Finlandia tengah, yang menurut Presiden Alexander Stubb kemungkinan merupakan rudal jelajah Rusia. Insiden tersebut terjadi di tengah gencatan senjata Natal selama 48 jam antara Rusia dan Ukraina, yang berakhir dengan kedua pihak melaporkan adanya pelanggaran.",
-   "whyItMatters": "NATO menyatakan akan terus memperkuat keamanan di sisi timurnya menyusul insersi tersebut.",
+  "ac5d935b4291": {
+   "title": "Israel mengklaim serangan menewaskan kepala staf Hizbullah di Lebanon",
+   "summary": "Militer Israel menyatakan telah melakukan serangan udara di kawasan Gunung Lebanon dekat Beirut pada hari Sabtu, yang menargetkan Bilal Abu Issa, yang diidentifikasi sebagai kepala staf Hizbullah. Sumber keamanan Lebanon melaporkan setidaknya satu orang tewas dalam serangan tersebut, dengan kemungkinan adanya korban jiwa lebih lanjut. Hizbullah belum mengeluarkan komentar secara langsung.",
+   "whyItMatters": "Serangan itu dicatat sebagai serangan Israel paling dekat dengan ibu kota Lebanon dalam beberapa bulan terakhir.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Finlandia melaporkan dugaan pelanggaran ruang udara Rusia setelah menembak jatuh rudal",
+   "summary": "Finlandia melaporkan bahwa pesawat militer Rusia yang diduga terdeteksi di atas Teluk Finlandia dekat Porvoo. Hal ini menyusul insiden dua hari sebelumnya ketika Finlandia dilaporkan menembak jatuh rudal jelajah Rusia yang diduga. Kementerian Pertahanan Finlandia menyatakan bahwa pihaknya menanggapi dengan serius dugaan pelanggaran wilayah tersebut dan penyelidikan telah dimulai.",
+   "whyItMatters": "NATO menyatakan akan terus memperkuat pertahanan di sektor timurnya setelah dugaan rudal Rusia ditembak jatuh di atas Finlandia.",
    "location": "Finlandia"
   },
-  "37dfb124dd29": {
-   "title": "Paus Leo XIV Berbicara kepada Dunia pada Malam Natal, Menyerukan Perdamaian dan Mengangkat Risiko Kecerdasan Buatan",
-   "summary": "Paus Leo XIV menyampaikan pesan kepada umat beriman di Basilika Santo Petrus selama perayaan Natal. Dalam berkat tradisionalnya, ia menyatakan harapan akan perdamaian global dan menyayangkan penderitaan akibat konflik di Gaza, Sudan, dan Ukraina. Ia juga mengeluarkan peringatan terkait risiko yang terkait dengan kecerdasan buatan.",
-   "whyItMatters": "Paus menyerukan terbangunnya hati nurani dunia terkait konflik global yang sedang berlangsung dan risiko teknologi.",
-   "location": "Global"
-  },
-  "7bfd88ead40b": {
-   "title": "Rudal Rusia Menghantam Kyiv Setelah Gencatan Senjata Natal Selama 48 Jam Berakhir",
-   "summary": "Wali Kota Vitali Klitschko melaporkan bahwa rudal Rusia menyerang fasilitas infrastruktur di Kyiv setelah gencatan senjata Natal selama 48 jam berakhir. Setidaknya dua ledakan terdengar di ibu kota Ukraina sekitar satu jam setelah gencatan senjata berakhir. Klitschko mendesak warga untuk tetap berada di tempat perlindungan.",
+  "bd49079d331e": {
+   "title": "Rudal Rusia Menyerang Kyiv Setelah Gencatan Senjata Natal Berakhir",
+   "summary": "Rudal balistik Rusia menyerang Kyiv tak lama setelah gencatan senjata Natal selama 48 jam berakhir. Laporan menunjukkan setidaknya satu orang tewas dan 13 hingga 25 orang terluka di seluruh Ukraina. Serangan-serangan itu terjadi setelah gencatan senjata pertama dari tiga gencatan senjata liburan yang direncanakan antara Rusia dan Ukraina.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "76879a56b1c0": {
-   "title": "Tawuran di Acara Amal Natal di Nigeria Menewaskan Setidaknya 19 Orang",
-   "summary": "Terjadi tindakan desak-desakan di acara amal Natal di Calabar, Nigeria, tempat kerumunan orang berkumpul untuk menerima makanan dan paket. Polisi melaporkan bahwa setidaknya 19 orang tewas dan 12 lainnya terluka dalam acara yang diselenggarakan oleh seorang senator.",
-   "whyItMatters": "Amnesty Nigeria menyerukan penyelidikan terhadap insiden tindihan mematikan di tengah meningkatnya kemiskinan dan ketidakamanan pangan.",
-   "location": "Nigeria"
+  "bb1359b0a680": {
+   "title": "Setidaknya 14 orang tewas dalam kebakaran panti jompo di Brasil selatan",
+   "summary": "Kebakaran di panti jompo di Porto Belo, negara bagian Santa Catarina, Brasil selatan, menyebabkan sedikitnya 14 orang tewas dan delapan orang lainnya terluka. Dinas Pemadam Kebakaran Militer Santa Catarina merespons kebakaran pada Hari Natal tersebut.",
+   "whyItMatters": null,
+   "location": "Brasil"
   },
-  "cb37b2c8741e": {
-   "title": "Pakistan Menutup Kantor Al Jazeera Islamabad Akibat Masalah Regulasi",
-   "summary": "Pakistan telah menghentikan Al Jazeera dari menjalankan kantor beritanya di Islamabad. Kementerian Informasi Pakistan menyatakan bahwa jaringan tersebut gagal menyerahkan dokumen yang diperlukan dan memenuhi persyaratan operasional. Al Jazeera dengan tegas mengecam langkah tersebut.",
-   "whyItMatters": "Penutupan tersebut oleh sebagian pihak digambarkan sebagai eskalasi serius terhadap kebebasan pers.",
+  "35cb8314ecbc": {
+   "title": "Serangan Boko Haram Menewaskan 56 Tentara Tchad di Wilayah Danau Chad",
+   "summary": "Serangan oleh militan Boko Haram terhadap patroli militer Chad di wilayah Danau Chad mengakibatkan 56 tentara tewas dan 145 terluka, menurut tentara Chad. Tentara juga menyatakan bahwa lebih dari 200 militan tewas selama pertempuran. Presiden Mahamat Idriss Deby menyatakan bahwa para militan yang membunuh tentara-tentara tersebut melarikan diri ke Niger.",
+   "whyItMatters": "Serangan itu terjadi di tengah munculnya kembali kekerasan jihadis yang memengaruhi sejumlah negara Afrika Barat.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistan Melarang Al Jazeera Beroperasi di Negara Ini",
+   "summary": "Pakistan telah menghentikan operasi Al Jazeera dan menutup kantor beritanya di Islamabad. Kementerian Informasi Pakistan menyatakan keputusan tersebut diambil karena jaringan berita itu gagal memenuhi persyaratan regulasi, sementara Al Jazeera menyatakan langkah itu merusak kebebasan pers.",
+   "whyItMatters": "Penutupan tersebut menyusul kritik pemerintah terhadap liputan penyiar atas serangan separatis terhadap proyek pertambangan yang mengakibatkan delapan orang tewas.",
    "location": "Pakistan"
   },
-  "0baad9b3d86a": {
-   "title": "Setidaknya 115 Orang Tewas dalam Banjir di Kinshasa",
-   "summary": "Hari-hari hujan lebat menyebabkan banjir di Kinshasa, ibu kota Republik Demokratik Kongo. Pihak berwenang melaporkan setidaknya 115 kematian, dengan sejumlah korban tenggelam, tersengat listrik, atau tewas akibat runtuhnya bangunan. Banjir telah memengaruhi setidaknya 5.600 rumah tangga, dan 12 orang masih hilang.",
-   "whyItMatters": "Acara tersebut mengungkap kerentanan Kinshasa, sebuah megakota yang padat penduduk, akibat drainase yang buruk, saluran air yang tersumbat, dan infrastruktur yang tidak memadai.",
+  "b3b6b242df80": {
+   "title": "Jumlah Korban Tewas Ebola Melampaui 7.000 dalam Wabah di DR Kongo",
+   "summary": "Data pemerintah menunjukkan bahwa wabah Ebola di Republik Demokratik Kongo telah menyebabkan lebih dari 7.000 kematian. Ini adalah wabah ke-17 di Kongo, yang telah berlangsung sejak 15 Mei. Para ahli medis telah menyatakan kekhawatiran terkait pemantauan dan akses layanan kesehatan di Provinsi Kivu Utara.",
+   "whyItMatters": "Wabah disebabkan oleh spesies Ebola yang saat ini belum memiliki vaksin atau pengobatan yang telah disetujui.",
    "location": "Kongo DR"
   },
-  "41ce0ec334f3": {
-   "title": "Mantan Perdana Menteri Sheikh Hasina Berencana Kembali ke Bangladesh di Tengah Hukuman Mati",
-   "summary": "Mantan Perdana Menteri Sheikh Hasina berencana kembali ke Bangladesh dari pengasingan di India pada hari Senin, menurut partainya. Pengumuman tersebut memicu kekhawatiran akan terjadinya kekerasan dan protes di seluruh negeri. Hasina dijatuhi hukuman mati setelah dinyatakan bersalah atas kejahatan terhadap kemanusiaan.",
-   "whyItMatters": "Kembalinya dia dianggap sebagai taruhan berisiko oleh sebagian orang, dan pemerintah menentang kepulangannya kecuali syarat-syarat tertentu terpenuhi.",
-   "location": "Bangladesh"
+  "9dbcb4444398": {
+   "title": "Hezbollah Melakukan Aksi Duduk Terpanjang Sejauh Ini, Memblokir Akses Bandara Beirut",
+   "summary": "Pendukung Hezbollah menggelar aksi duduk terpanjang sejauh ini di luar bandara Beirut pada Sabtu, memblokir akses para pelancong. Protes-protes tersebut merupakan bagian dari rangkaian demonstrasi selama berminggu-minggu terhadap otoritas Lebanon. Kelompok itu menuntut pembebasan orang-orang yang ditahan terkait penyitaan bahan peledak serta pembatalan larangan pada Maret terhadap aktivitas militer dan keamanannya.",
+   "whyItMatters": "Pemerintah Lebanon berupaya melucuti senjata kelompok tersebut, yang menentang upaya ini.",
+   "location": "Libanon"
   },
-  "86e783928bc3": {
-   "title": "Badai Musim Dingin AS Menyebabkan Gangguan Penerbangan dan Pemadaman Listrik pada Hari Natal",
-   "summary": "Badai musim dingin yang dahsyat melanda Amerika Serikat, menyebabkan kekacauan perjalanan dan pemadaman listrik. Peristiwa cuaca tersebut menimbulkan banyak penundaan dan pembatalan penerbangan, dengan beberapa laporan menunjukkan lebih dari 700 pembatalan pada hari Jumat. Lebih dari 230.000 rumah tangga kehilangan pasokan listrik, terutama di Pantai Timur.",
-   "whyItMatters": "Badai mengganggu perjalanan saat liburan dan menyebabkan pemadaman listrik secara luas di sejumlah wilayah negara ini.",
-   "location": "Amerika Serikat"
-  },
-  "28d932dcdead": {
-   "title": "Gencatan Senjata Rusia-Ukraina Berakhir di Tengah Tuduhan Timbal Balik atas Pelanggaran",
-   "summary": "Gencatan senjata antara Rusia dan Ukraina ditetapkan pada Jumat malam tanpa laporan serangan besar-besaran. Kedua pihak saling menuduh melanggar gencatan senjata, dan Rusia menolak seruan untuk memperpanjangnya.",
-   "whyItMatters": null,
-   "location": "Ukraina"
+  "edc19583fd1c": {
+   "title": "Kapal Perang AS Terlihat di Lepas Pantai Kuba di Tengah Meningkatnya Ketegangan",
+   "summary": "Kapal perang Angkatan Laut AS USS Hershel \"Woody\" Williams terlihat di lepas pantai Kuba pada Malam Natal. Penumpang kapal pesiar melaporkan melihat kapal tersebut, yang teramati di dekat Playa Covarrubias dan membawa setidaknya empat helikopter MH-60.",
+   "whyItMatters": "Pengamatan tersebut memperkuat kekhawatiran akan kemungkinan serangan militer AS terhadap pulau yang dikelola komunis, di tengah meningkatnya ketegangan antara Washington dan Havana.",
+   "location": "Kuba"
   }
  }
 }

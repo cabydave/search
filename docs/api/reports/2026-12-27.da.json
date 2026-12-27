@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2026-12-27",
+ "overview": "Verdensbegivenhederne i dag omfatter vedvarende militære spændinger i Mellemøsten, herunder angreb i Libanon og protester i Israel. Andre betydningsfulde udviklinger omfatter en dødelig brand i Brasilien, et ebolautbrud i Den Demokratiske Republik Congo og militær aktivitet, der involverer Finland og Rusland.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Regeringsmodstande proteste mod Israels nye regering bliver voldelige",
+   "summary": "Tusindvis af mennesker samledes til regeringsmodstande protester mod Israels nye regering under ledelse af premierminister Gadi Eisenkot. Demonstrationer, som nogle gange rettede sig mod den arabiske minoritet, medførte sammenstød med sikkerhedsstyrker i Tel Aviv. Politiet rapporterede om skader og anholdelser under protesterne.",
+   "whyItMatters": "Protesterne involverede vold, og enkelte personer blev anholdt for at have truet valgte embedsmænd og planlagt mord.",
+   "location": "Israel"
+  },
+  "ac5d935b4291": {
+   "title": "Israel påstår, at et angreb dræbte Hizbollahs stabschef i Libanon",
+   "summary": "Det israelske militær oplyste, at det lørdag udførte et luftangreb i området omkring Libanons Bjerg tæt på Beirut, rettet mod Bilal Abu Issa, som er identificeret som Hizbollahs chef for generalstaben. Libanesiske sikkerhedskilder rapporterede, at mindst én person blev dræbt i angrebet, med mulighed for yderligere ofre. Hizbollah har ikke udtalt sig umiddelbart.",
+   "whyItMatters": "Strejken betragtes som den nærmeste israelske angreb på Libanons hovedstad i flere måneder.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Finland rapporterer mistænkte overtrædelser af russisk luftrum efter nedskydning af missil",
+   "summary": "Finland rapporterede, at et mistænkt russisk militærfly var blevet opdaget over Finlands Bugt nær Porvoo. Dette følger på et incident to dage tidligere, hvor Finland ifølge rapporter skød ned et mistænkt russisk krydserrakette. Det finske forsvarsministerium udtalte, at det tager den mistænkte territoriale overtrædelse alvorligt, og at en undersøgelse er begyndt.",
+   "whyItMatters": "NATO erklærede, at det vil fortsætte med at styrke sine østlige forsvar efter den mistænkte russiske missil, der blev skudt ned over Finland.",
+   "location": "Finland"
+  },
+  "bd49079d331e": {
+   "title": "Russiske missiler rammer Kyiv efter at julevåbenhvilen er ophørt",
+   "summary": "Russiske ballistiske missiler ramte Kyiv kort efter at en 48-timers julevåbenhvile var udløbet. Rapporter indikerer, at mindst én person blev dræbt og 13 til 25 personer blev såret på tværs af Ukraine. Angrebene fandt sted efter den første af tre planlagte helligdagsvåbenhviler mellem Rusland og Ukraine.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "bb1359b0a680": {
+   "title": "Mindst 14 dræbt i brand i plejehjem i sydbrasilien",
+   "summary": "En brand på et plejehjem i Porto Belo i delstaten Santa Catarina i det sydlige Brasilien førte til mindst 14 dødsfald og gjorde otte andre til skade. Den militære brandvæsen i Santa Catarina rykkede ud til branden på juledag.",
+   "whyItMatters": null,
+   "location": "Brasilien"
+  },
+  "35cb8314ecbc": {
+   "title": "Boko Haram-angreb dræber 56 tsjadiske soldater i Lake Chad-regionen",
+   "summary": "Et angreb fra Boko Haram-militanter mod en chadisk militærpatrulje i Chad-søområdet resulterede i, at 56 soldater blev dræbt og 145 såret, ifølge den chadiske hær. Hæren oplyste også, at mere end 200 militanter blev dræbt under kamphandlingerne. Præsident Mahamat Idriss Deby udtalte, at militanterne, der dræbte soldaterne, flygtede til Niger.",
+   "whyItMatters": "Angrebet kommer midt i en genopblussen af jihadistisk vold, der rammer flere vestafrikanske lande.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistan forbyder Al Jazeera at drive virksomhed i landet",
+   "summary": "Pakistan har sat Al Jaziras aktiviteter på pause og lukket dets bureau i Islamabad. Det pakistanske informationsministerium udtalte, at beslutningen skyldtes, at netværket ikke opfyldte de reguleringsmæssige betingelser, mens Al Jazeera udtalte, at tiltaget undergraver pressefriheden.",
+   "whyItMatters": "Lukningen fulgte efter kritik fra regeringen af senders dækning af et separatistisk angreb på et minedriftsprojekt, som resulterede i otte dødsfald.",
+   "location": "Pakistan"
+  },
+  "b3b6b242df80": {
+   "title": "Dødstallene ved ebolaudbrydelsen i Den Demokratiske Republik Congo overstiger 7.000",
+   "summary": "Regeringsdata viser, at ebolaudbrydelsen i Den Demokratiske Republik Congo har resulteret i mere end 7.000 dødsfald. Dette er Congos 17. udbrud, som har været vedvarende siden den 15. maj. Medicinske eksperter har udtrykt bekymring over overvågning og adgang til behandling i provinsen Nord-Kivu.",
+   "whyItMatters": "Udbredelsen skyldes en Ebola-art, for hvilken der for øjeblikket ikke findes nogen godkendt vaccine eller behandling.",
+   "location": "Demokratiske Republik Congo"
+  },
+  "9dbcb4444398": {
+   "title": "Hezbollah afholder hidtil længste sit-in og blokerer adgangen til Beiruts lufthavn",
+   "summary": "Hizbollah-støtter afholdt lørdag deres hidtil længste sit-in uden for Beiruts lufthavn og blokerede adgangen for rejsende. Protesterne er en del af uger lange demonstrationer mod de libanesiske myndigheder. Gruppen kræver frigivelse af personer, der er anholdt i forbindelse med beslaglagte eksplosiver, samt ophævelse af et forbud i marts mod dens militære og sikkerhedsmæssige aktiviteter.",
+   "whyItMatters": "Den libanesiske regering søger at ophæve gruppens våben, som modsætter sig denne indsats.",
+   "location": "Libanon"
+  },
+  "edc19583fd1c": {
+   "title": "US-krigsskib set ud for Kubas kyst midt i stigende spændinger",
+   "summary": "Det amerikanske flådes krigsskib USS Hershel \"Woody\" Williams blev set ud for Kubas kyst på juleaften. Passagerer om bord på et cruiseskib rapporterede, at de havde set skibet, som blev observeret nær Playa Covarrubias og bar mindst fire MH-60-helikoptere.",
+   "whyItMatters": "Opgørelsen har forstærket frygten for et potentielt amerikansk militært angreb på den kommunistisk styrede ø midt i stigende spændinger mellem Washington og Havana.",
+   "location": "Cuba"
+  }
+ }
+}

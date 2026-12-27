@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-26",
- "overview": "Do globalnych wydarzeń tego dnia należą ostrzeżenia przywódców świata dotyczące ryzyka związanego ze sztuczną inteligencją, obok utrzymujących się napięć w Europie Wschodniej. W nagłówkach pojawiają się również klęski żywiołowe i wydarzenia polityczne: powodzie spowodowały ofiary śmiertelne w Demokratycznej Republice Konga, a były premier planuje powrót do Bangladeszu.",
+ "date": "2026-12-27",
+ "overview": "Dzisiejsze wydarzenia globalne dotyczą utrzymujących się napięć wojskowych na Bliskim Wschodzie, w tym ataków w Libanie i protestów w Izraelu. Inne istotne wydarzenia to śmiertelny pożar w Brazylii, wybuch epidemii Ebola w Demokratycznej Republice Konga oraz działalność wojskowa obejmująca Finlandię i Rosję.",
  "events": {
-  "7012859eae27": {
-   "title": "Król Karol ostrzega przed tym, by sztuczna inteligencja prześcignęła ludzkość, w orędziu bożonarodzeniowym",
-   "summary": "Król Karol wykorzystał swoje coroczne orędzie bożonarodzeniowe, aby ostrzec przed możliwością tego, że sztuczna inteligencja może przynieść zarówno ogromne dobro, jak i wielką szkodę. Stwierdził, że „biały żar” technologii nie powinien przyćmić „światła ludzkości w nas”. Orędzie zostało nagrane w Highgrove House.",
-   "whyItMatters": "Król brał również w tym roku udział w brytyjskich działaniach na rzecz wprowadzenia środków ostrożności w zakresie rozwoju sztucznej inteligencji.",
-   "location": "Zjednoczone Królestwo"
+  "b0db20b2bd1f": {
+   "title": "Antyrządowe protesty przeciwko nowemu rządowi Izraela przeradzają się w przemoc",
+   "summary": "Tysiące ludzi zebrały się na antyrządowych protestach przeciwko nowemu rządowi Izraela, kierowanemu przez premiera Gadi'ego Eisenkota. Podczas demonstracji, które czasami były skierowane przeciwko mniejszości arabskiej, doszło w Tel Awiwie do starć z siłami bezpieczeństwa. Policja poinformowała o obrażeniach i aresztowaniach podczas protestów.",
+   "whyItMatters": "Protesty wiązały się z przemocą, a niektóre osoby zostały aresztowane za grożenie wybranym urzędnikom i spiskowanie w celu popełnienia morderstwa.",
+   "location": "Izrael"
   },
-  "cff82c48b394": {
-   "title": "Finlandia informuje o zestrzeleniu podejrzanego rosyjskiego pocisku w przestrzeni powietrznej",
-   "summary": "Ministerstwo Obrony Finlandii poinformowało o zestrzeleniu bezzałogowego obiektu latającego w centralnej Finlandii; prezydent Alexander Stubb stwierdził, że był to prawdopodobnie rosyjski pocisk manewrujący. Do incydentu doszło w trakcie 48-godzinnego świątecznego rozejmu między Rosją a Ukrainą, który zakończył się doniesieniami obu stron o naruszeniach.",
-   "whyItMatters": "NATO oświadczyło, że będzie nadal wzmacniać bezpieczeństwo na swoim wschodnim skrzydle po incydencie.",
+  "ac5d935b4291": {
+   "title": "Izrael twierdzi, że atak zabił szefa sztabu Hezbollahu w Libanie",
+   "summary": "Wojsko izraelskie poinformowało, że w sobotę przeprowadziło uderzenie lotnicze w rejonie Góry Libanu w pobliżu Bejrutu, wymierzając je w Bilala Abu Issę, zidentyfikowanego jako szef sztabu Hezbollahu. Źródła bezpieczeństwa libańskie poinformowały, że w wyniku uderzenia zginęła co najmniej jedna osoba, przy możliwości dalszych ofiar. Hezbollah nie wydał jeszcze natychmiastowego komentarza.",
+   "whyItMatters": "Atak jest odnotowywany jako najbliższy izraelski atak wobec stolicy Libanu od kilku miesięcy.",
+   "location": "Liban"
+  },
+  "46fe00b99e57": {
+   "title": "Finlandia zgłasza podejrzewane naruszenia przestrzeni powietrznej przez Rosję po zestrzeleniu pocisku",
+   "summary": "Finlandia poinformowała, że nad Zatoką Fińską w pobliżu Porvoo wykryto podejrzany rosyjski statek powietrzny. Ma to miejsce po incydencie sprzed dwóch dni, gdy Finlandia miała zestrzelić podejrzany rosyjski pocisk manewrujący. Ministerstwo Obrony Finlandii oświadczyło, że poważnie traktuje podejrzenie naruszenia terytorium i że rozpoczęto śledztwo.",
+   "whyItMatters": "NATO oświadczyło, że będzie nadal wzmacniać swoją obronę wschodnią po domniemanym zestrzeleniu rosyjskiej rakiety nad Finlandią.",
    "location": "Finlandia"
   },
-  "37dfb124dd29": {
-   "title": "Papież Leon XIV zwraca się do świata w wigilię Bożego Narodzenia, wzywa do pokoju i mówi o zagrożeniach związanych z sztuczną inteligencją",
-   "summary": "Papież Leon XIV zwrócił się do wiernych w Bazylice Świętego Piotra podczas obchodów Bożego Narodzenia. W swoim tradycyjnym błogosławieństwie wyraził nadzieję na pokój na świecie i ubolewał nad cierpieniem spowodowanym konfliktami w Gazie, Sudanie i Ukrainie. Wydał również ostrzeżenia dotyczące ryzyk związanych ze sztuczną inteligencją.",
-   "whyItMatters": "Papież wezwał do przebudzenia sumienia świata w związku z trwającymi konfliktami globalnymi i ryzykami technologicznymi.",
-   "location": "Globalne"
-  },
-  "7bfd88ead40b": {
-   "title": "Rosyjskie pociski uderzyły w Kijów po zakończeniu 48-godzinnego rocznicowego zawieszenia broni",
-   "summary": "Burmistrz Witalij Kliczko poinformował, że rosyjskie pociski uderzyły w obiekty infrastrukturalne w Kijowie po wygaśnięciu 48-godzinnego rozejmu bożonarodzeniowego. W ukraińskiej stolicy usłyszano co najmniej dwa wybuchy około godziny po zakończeniu rozejmu. Kliczko wezwał mieszkańców do pozostania w schronach.",
+  "bd49079d331e": {
+   "title": "Rosyjskie pociski uderzają w Kijów po zakończeniu rozejmu świątecznego",
+   "summary": "Rosyjskie pociski balistyczne uderzyły w Kijów krótko po wygaśnięciu 48-godzinnego rocznicowego zawieszenia broni. Doniesienia wskazują, że co najmniej jedna osoba zginęła, a od 13 do 25 osób zostało rannych na terenie całej Ukrainy. Uderzenia nastąpiły po pierwszym z trzech zaplanowanych świątecznych rozejmów między Rosją a Ukrainą.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "76879a56b1c0": {
-   "title": "Tłok na chrześcijańskim wydarzeniu charytatywnym w Nigerii kosztował życie co najmniej 19 osób",
-   "summary": "Do tłoku doszło podczas świątecznego wydarzenia charytatywnego w Kalabarze w Nigerii, gdzie tłumy zgromadziły się, aby otrzymać jedzenie i paczki. Policja poinformowała, że co najmniej 19 osób zginęło, a 12 innych zostało rannych podczas wydarzenia zorganizowanego przez senatora.",
-   "whyItMatters": "Amnesty Nigeria wezwała do zbadania śmiertelnego tłoku wśród rosnącej biedy i niepewności żywnościowej.",
-   "location": "Nigeria"
+  "bb1359b0a680": {
+   "title": "Co najmniej 14 osób zginęło w pożarze domu opieki na południu Brazylii",
+   "summary": "Pożar w domu opieki w Porto Belo w stanie Santa Catarina, w południowej Brazylii, spowodował co najmniej 14 ofiar śmiertelnych i ranił osiem innych osób. Wojskowy oddział straży pożarnej Santa Catariny przybył na miejsce pożaru w Boże Narodzenie.",
+   "whyItMatters": null,
+   "location": "Brazylia"
   },
-  "cb37b2c8741e": {
-   "title": "Pakistan zamyka biuro Al Jazeera w Islamabadzie z powodu kwestii regulacyjnych",
-   "summary": "Pakistan zakazał Al Jazeera prowadzenia swojego biura w Islamabadzie. Pakistańskie ministerstwo informacji poinformowało, że stacja nie złożyła niezbędnej dokumentacji i nie spełniła wymogów dotyczących prowadzenia działalności. Al Jazeera stanowczo potępiła ten krok.",
-   "whyItMatters": "Niektórzy opisali to zamknięcie jako poważną eskalację przeciwko wolności prasy.",
+  "35cb8314ecbc": {
+   "title": "Atak Boko Haram zabija 56 czadzkich żołnierzy w regionie jeziora Czad",
+   "summary": "Atak bojowników Boko Haram na czadyjską patroli wojskową w regionie Jeziora Czad doprowadził do śmierci 56 żołnierzy i rannych 145, według armii Czadu. Armia poinformowała również, że podczas walk zginęło ponad 200 bojowników. Prezydent Mahamat Idriss Deby oświadczył, że bojownicy, którzy zabili żołnierzy, uciekli do Nigeru.",
+   "whyItMatters": "Atak następuje w obliczu ponownego nasilenia przemocy dżihadystycznej, która dotyka kilku państw Afryki Zachodniej.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistan zakazuje Al Jazeera działalności w kraju",
+   "summary": "Pakistan wstrzymał działalność Al Jazeery i zamknął jej biuro w Islamabadzie. Pakistańskie ministerstwo informacji oświadczyło, że decyzja wynikała z tego, iż stacja nie spełniała warunków regulacyjnych, natomiast Al Jazeera stwierdziła, że ten krok podważa wolność prasy.",
+   "whyItMatters": "Zamknięcie nastąpiło po krytyce ze strony rządu dotyczącej relacjonowania przez nadawcę ataku separatystów na projekt górniczy, w wyniku którego zginęło osiem osób.",
    "location": "Pakistan"
   },
-  "0baad9b3d86a": {
-   "title": "Co najmniej 115 osób zabitych w powodziach w Kinshasie",
-   "summary": "Dni intensywnych opadów deszczu spowodowały powodzie w Kinshasie, stolicy Demokratycznej Republiki Konga. Władze poinformowały o co najmniej 115 ofiarach śmiertelnych; niektóre z nich utonęły, zostały porażone prądem lub zginęły w wyniku zawalenia się budynków. Powodzie dotknęły co najmniej 5600 gospodarstw domowych, a 12 osób uważa się za zaginione.",
-   "whyItMatters": "Wydarzenie ujawniło podatność Kinshasy – gęsto zaludnionej metropolii – na skutek złego systemu odwadniania, zatkanych kanałów wodnych oraz niewystarczającej infrastruktury.",
+  "b3b6b242df80": {
+   "title": "Liczba ofiar śmiertelnych epidemii Ebola w Demokratycznej Republice Konga przekroczyła 7000",
+   "summary": "Dane rządowe wskazują, że wybuch epidemii Eboli w Demokratycznej Republice Konga spowodował ponad 7000 zgonów. Jest to 17. wybuch epidemii w Kongu, który trwa od 15 maja. Eksperci medyczni wyrazili zaniepokojenie nadzorem oraz dostępem do opieki zdrowotnej w prowincji Północne Kivu.",
+   "whyItMatters": "Wybuch epidemii jest spowodowany gatunkiem Ebola, dla którego obecnie nie istnieje zatwierdzona szczepionka ani leczenie.",
    "location": "Demokratyczna Republika Konga"
   },
-  "41ce0ec334f3": {
-   "title": "Była premier Sheikh Hasina planuje powrót do Bangladeszu w obliczu wyroku śmierci",
-   "summary": "Była premier Sheikh Hasina planuje w poniedziałek powrócić do Bangladeszu z wygnania w Indiach – poinformowała jej partia. Ogłoszenie to wywołało obawy przed przemocą i protestami w całym kraju. Hasina została skazana na śmierć po uznaniu jej winnej zbrodni przeciwko ludzkości.",
-   "whyItMatters": "Powrót niektórych postrzega się jako ryzykowną grę, a rząd sprzeciwia się jej powrotowi, chyba że zostaną spełnione określone warunki.",
-   "location": "Bangladesz"
+  "9dbcb4444398": {
+   "title": "Hezbollah organizuje najdłuższy jak dotąd protest siedzący, blokując dostęp do lotniska w Bejrucie",
+   "summary": "W sobotę zwolennicy Hezbollahu zorganizowali najdłuższy jak dotąd protest siedzący przed lotniskiem w Bejrucie, blokując dostęp podróżnym. Protesty są częścią tygodni trwających demonstracji przeciwko władzom Libanu. Grupa domaga się uwolnienia osób zatrzymanych w związku z przejętymi materiałami wybuchowymi oraz odwołania wprowadzonego w marcu zakazu jej działalności wojskowej i bezpieczeństwa.",
+   "whyItMatters": "Rząd Libanu dąży do rozbrojenia grupy, która sprzeciwia się temu wysiłkowi.",
+   "location": "Liban"
   },
-  "86e783928bc3": {
-   "title": "Amerykańska zimowa burza powoduje zakłócenia w lotach i przerwy w dostawie prądu w Boże Narodzenie",
-   "summary": "Potężna zimowa burza przetoczyła się przez Stany Zjednoczone, powodując chaos w komunikacji i przerwy w dostawie prądu. To zjawisko pogodowe spowodowało liczne opóźnienia i odwołania lotów; według niektórych doniesień w piątek odwołano ponad 700 lotów. Ponad 230 000 gospodarstw domowych pozostało bez prądu, głównie na Wybrzeżu Wschodnim.",
-   "whyItMatters": "Burza zakłóciła podróże świąteczne i spowodowała szeroko zakrojone przerwy w dostawie prądu w niektórych częściach kraju.",
-   "location": "Stany Zjednoczone"
-  },
-  "28d932dcdead": {
-   "title": "Przerwa w walkach na linii Rosja–Ukraina kończy się w obliczu wzajemnych oskarżeń o naruszenia",
-   "summary": "Przerwa w ogniu między Rosją a Ukrainą została zawarta w piątek wieczorem bez doniesień o poważnych atakach. Obie strony oskarżały się nawzajem o naruszenie rozejmu, a Rosja odrzuciła wezwania do jego przedłużenia.",
-   "whyItMatters": null,
-   "location": "Ukraina"
+  "edc19583fd1c": {
+   "title": "Amerykański okręt wojenny zauważony u wybrzeży Kuby w obliczu narastających napięć",
+   "summary": "Okręt wojenny Marynarki Wojennej USA USS Hershel „Woody” Williams został zauważony u wybrzeży Kuby w Wigilię Bożego Narodzenia. Pasażerowie statku wycieczkowego zgłosili, że widzieli ten okręt, który obserwowano w pobliżu Playa Covarrubias i który przewoził co najmniej cztery śmigłowce MH-60.",
+   "whyItMatters": "To zdarzenie wzmogło obawy przed potencjalnym amerykańskim uderzeniem wojskowym na kierowaną przez komunistów wyspę w obliczu narastających napięć między Waszyngtonem a Hawaną.",
+   "location": "Kuba"
   }
  }
 }

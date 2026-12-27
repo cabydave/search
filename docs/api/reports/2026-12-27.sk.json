@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sk",
+ "date": "2026-12-27",
+ "overview": "Medzi dnešné globálne udalosti patrí pretrvávajúce vojenské napätie na Blízkom východe, vrátane úderov v Libanone a protestov v Izraeli. K ďalším významným vývojom patria smrteľný požiar v Brazílii, výskyt eboly v Demokratickej republike Kongo a vojenská aktivita zahŕňajúca Fínsko a Rusko.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Protivládne protesty proti novej izraelskej vláde sa zvrhli do násilia",
+   "summary": "Tisíce ľudí sa zhromaždili na protivládnych protestoch proti novej izraelskej vláde vedenej premiérom Gadim Eisenkotom. Počas demonstrácií, ktoré sa niekedy zamerali na arabskú menšinu, došlo v Tel Avive k stretom so silami bezpečnosti. Polícia oznámila zranenia a zatknutia počas protestov.",
+   "whyItMatters": "Protesty zahŕňali násilie, pričom niektoré osoby boli zatknuté za vyhrážanie sa zvoleným verejným činiteľom a plánovanie vraždy.",
+   "location": "Izrael"
+  },
+  "ac5d935b4291": {
+   "title": "Izrael tvrdí, že úder zabil náčelníka štábu Hizballáhu v Libane",
+   "summary": "Izraelské vojsko uviedlo, že v sobotu uskutočnilo letecký úder v oblasti Hory Libanon blízko Bejrútu, ktorý bol namierený proti Bilalovi Abu Issovi, identifikovanému ako náčelník štábu Hizballáhu. Libanonské bezpečnostné zdroje informovali, že pri údere zahynula aspoň jedna osoba, pričom existuje možnosť ďalších obetí. Hizballáh zatiaľ nevydal okamžitý komentár.",
+   "whyItMatters": "Útok sa označuje za najbližší izraelský útok k libanonskému hlavnému mestu za niekoľko mesiacov.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Fínsko hlási podozrenia z porušenia ruskej vzdušnej zóny po sestrelení rakety",
+   "summary": "Fínsko oznámilo, že nad Fínskym zálivom blízko Porvoo bolo zaznamenané podozrivé ruské vojenské lietadlo. Ide o pokračovanie incidentu dva dni predtým, keď Fínsko údajne srazilo podozrivú ruskú raketu s plochou dráhou letu. Fínske ministerstvo obrany uviedlo, že podozrivé porušenie územia berie vážne a začalo sa vyšetrovanie.",
+   "whyItMatters": "NATO uviedlo, že bude naďalej posilňovať svoju východnú obranu po tom, čo bol nad Fínskom svedčene sestrený ruský raketový projektil.",
+   "location": "Fínsko"
+  },
+  "bd49079d331e": {
+   "title": "Ruské rakety zasiahli Kyjev po skončení prestávky vo výstreloch po Vianociach",
+   "summary": "Ruské balistické rakety zasiahli Kyjev krátko po vypršaní 48-hodinového vianočného prímieru. Správy naznačujú, že na celom území Ukrajiny zahynula aspoň jedna osoba a bolo zranených 13 až 25 ľudí. Údery nastali po prvom z troch plánovaných sviatočných prímierov medzi Ruskom a Ukrajinou.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "bb1359b0a680": {
+   "title": "Aspoň 14 zabitých pri požiari v domove pre dôchodcov na juhu Brazílie",
+   "summary": "Požiar v domove pre seniorov v Porto Belo vo štáte Santa Catarina na juhu Brazílie spôsobil aspoň 14 úmrtí a ďalších osem ľudí zranil. Vojenská hasičská služba Santa Catariny zasiahla pri požiari v deň Vianoc.",
+   "whyItMatters": null,
+   "location": "Brazília"
+  },
+  "35cb8314ecbc": {
+   "title": "Útok Boko Haram zabil 56 čadijských vojakov v regióne Jazero Čad",
+   "summary": "Útok militantov Boko Haram na čadijskú vojenskú hlídku v oblasti Jazera Čad mal podľa čadijskej armády za následok smrť 56 vojakov a zranenie 145. Armáda tiež uviedla, že počas bojov bolo zabitých viac ako 200 militantov. Prezident Mahamat Idriss Deby uviedol, že militanti, ktorí zabili vojakov, utiekli do Nigeru.",
+   "whyItMatters": "Útok prichádza v čase obnovenia džihádistického násilia, ktoré zasahuje niekoľko západoafrických krajín.",
+   "location": "Čad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pákistán zakazuje Al Jazeera pôsobiť v krajine",
+   "summary": "Pakistán zastavil činnosť Al Jazeera a uzavrel jej kanceláriu v Islamevale. Pakistánske ministerstvo informácií uviedlo, že rozhodnutie bolo spôsobené tým, že sieť nespĺňa regulačné podmienky, zatiaľ čo Al Jazeera uviedla, že tento krok podkopáva slobodu tlače.",
+   "whyItMatters": "Zatvorenie nasledovalo po kritike vlády týkajúcej sa spravodajstva vysielateľa o separatistickom útoku na banský projekt, ktorý mal za následok osem úmrtí.",
+   "location": "Pakistán"
+  },
+  "b3b6b242df80": {
+   "title": "Počet úmrtí na ebolu v epidémii v Demokratickej republike Kongo prekročil 7 000",
+   "summary": "Údaje vlády naznačujú, že výskyt eboly v Demokratickej republike Kongo spôsobil viac ako 7 000 úmrtí. Ide o 17. výskyt eboly v Kongu, ktorý pretrváva od 15. mája. Lekárski odborníci vyjadrili obavy týkajúce sa monitorovania a prístupu k starostlivosti v provincii Severné Kivu.",
+   "whyItMatters": "Výskyt spôsobuje druh Eboly, pre ktorý v súčasnosti neexistuje schválená vakcína ani liečba.",
+   "location": "Demokratická republika Kongo"
+  },
+  "9dbcb4444398": {
+   "title": "Hezbollah usporadúva doteraz najdlhšie okupovanie priestoru, blokuje prístup k letisku v Bejrúte",
+   "summary": "Podporovatelia Hizballáhu v sobotu usporiadali najdlhšie doteraz trvajúce okupovanie priestoru pred letiskom v Bejrúte a zablokovali prístup cestujúcim. Protesty sú súčasťou týždňov demonštrácií proti libanonským úradom. Skupina požaduje prepustenie osôb zadržaných v súvislosti so zabavenými výbušninami a zrušenie marcového zákazu jej vojenských a bezpečnostných aktivít.",
+   "whyItMatters": "Libanonská vláda sa snaží odzbrojiť túto skupinu, ktorá sa tomuto úsiliu vzďaľuje.",
+   "location": "Libanon"
+  },
+  "edc19583fd1c": {
+   "title": "Americká vojnová loď spozorovaná pred kubánskym pobrežím v čase rastúcich napätí",
+   "summary": "Vojnová loď amerického námorníctva USS Hershel „Woody“ Williams bola spozorovaná pred pobrežím Kuby o Štedrovej noci. Cestujúci na výletnej lodi uviedli, že videli túto loď, ktorá bola pozorovaná poblíž Playa Covarrubias a niesla aspoň štyri vrtuľníky MH-60.",
+   "whyItMatters": "Toto pozorovanie podnietilo obavy z možného vojenského útoku USA na ostrov riadený komunistami v čase narastajúceho napätia medzi Washingtonom a Havánou.",
+   "location": "Kuba"
+  }
+ }
+}

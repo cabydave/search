@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "es",
- "date": "2026-12-26",
- "overview": "Los acontecimientos mundiales de hoy incluyen advertencias de líderes mundiales sobre los riesgos de la inteligencia artificial, junto con las tensiones continuas en Europa del Este. Los desastres naturales y los avances políticos también ocupan los titulares: las inundaciones han causado muertes en la República Democrática del Congo y un ex primer ministro planea regresar a Bangladés.",
+ "date": "2026-12-27",
+ "overview": "Los acontecimientos globales de hoy incluyen las tensiones militares en curso en Oriente Medio, con ataques en Líbano y protestas en Israel. Otros acontecimientos significativos son un incendio mortal en Brasil, un brote de ébola en la República Democrática del Congo y actividad militar que involucra a Finlandia y Rusia.",
  "events": {
-  "7012859eae27": {
-   "title": "El rey Carlos advierte contra que la IA supere a la humanidad en su discurso navideño",
-   "summary": "El rey Carlos utilizó su discurso anual de Navidad para advertir sobre el potencial de la inteligencia artificial para causar tanto un bien enorme como un gran daño. Manifestó que el \"calor blanco\" de la tecnología no debería eclipsar \"la luz de la humanidad que llevamos dentro\". El discurso se grabó en Highgrove House.",
-   "whyItMatters": "Este año, el Rey también ha participado en los esfuerzos británicos por implementar salvaguardas para el desarrollo de la IA.",
-   "location": "Reino Unido"
+  "b0db20b2bd1f": {
+   "title": "Las protestas antigubernamentales contra el nuevo gobierno de Israel se vuelven violentas",
+   "summary": "Miles de personas se reunieron para protestas contra el gobierno en contra del nuevo gobierno de Israel, liderado por el primer ministro Gadi Eisenkot. Las manifestaciones, que en ocasiones tenían como objetivo a la minoría árabe, incluyeron enfrentamientos con las fuerzas de seguridad en Tel Aviv. La policía informó de heridos y detenciones durante las protestas.",
+   "whyItMatters": "Las protestas incluyeron violencia, y algunas personas fueron arrestadas por amenazar a funcionarios electos y conspirar para cometer un asesinato.",
+   "location": "Israel"
   },
-  "cff82c48b394": {
-   "title": "Finlandia informa de la derribo de un presunto misil ruso en su espacio aéreo",
-   "summary": "El Ministerio de Defensa de Finlandia informó de la derribo de un objeto volador no tripulado en el centro de Finlandia, que el presidente Alexander Stubb afirmó que probablemente era un misil de crucero ruso. El incidente ocurrió en medio de una tregua navideña de 48 horas entre Rusia y Ucrania, que concluyó con ambos bandos denunciando violaciones.",
-   "whyItMatters": "La OTAN declaró que seguirá reforzando la seguridad a lo largo de su flanco oriental tras la incursión.",
+  "ac5d935b4291": {
+   "title": "Israel afirma que un ataque mató al jefe de Estado Mayor de Hezbolá en Líbano",
+   "summary": "El ejército israelí declaró que llevó a cabo un ataque aéreo el sábado en la zona del Monte Líbano, cerca de Beirut, contra Bilal Abu Issa, identificado como jefe de Estado Mayor de Hezbolá. Fuentes de seguridad libanesas informaron de que al menos una persona murió en el ataque, con posibilidad de más víctimas. Hezbolá no ha emitido un comentario inmediato.",
+   "whyItMatters": "El ataque se registra como el más cercano de Israel a la capital libanesa en varios meses.",
+   "location": "Líbano"
+  },
+  "46fe00b99e57": {
+   "title": "Finlandia informa de presuntas violaciones del espacio aéreo ruso tras derribar un misil",
+   "summary": "Finlandia informó de que se había detectado un presunto avión militar ruso sobre el golfo de Finlandia, cerca de Porvoo. Esto ocurre tras un incidente ocurrido dos días antes, en el que, según se informó, Finlandia derribó un presunto misil de crucero ruso. El Ministerio de Defensa finlandés declaró que toma en serio la presunta violación territorial y que se ha iniciado una investigación.",
+   "whyItMatters": "La OTAN declaró que seguirá reforzando sus defensas orientales tras el presunto misil ruso derribado sobre Finlandia.",
    "location": "Finlandia"
   },
-  "37dfb124dd29": {
-   "title": "El papa León XIV se dirige al mundo en Nochebuena, hace un llamamiento a la paz y aborda los riesgos de la IA",
-   "summary": "El papa León XIV se dirigió a los fieles en la Basílica de San Pedro durante las celebraciones navideñas. En su bendición tradicional, expresó su esperanza en una paz mundial y lamentó el sufrimiento causado por los conflictos en Gaza, Sudán y Ucrania. También emitió advertencias sobre los riesgos asociados a la inteligencia artificial.",
-   "whyItMatters": "El Papa hizo un llamamiento a despertar la conciencia mundial respecto a los conflictos globales en curso y los riesgos tecnológicos.",
-   "location": "Global"
-  },
-  "7bfd88ead40b": {
-   "title": "Misiles rusos alcanzan Kiev tras finalizar el alto el fuego navideño de 48 horas",
-   "summary": "El alcalde Vitali Klitschko informó de que misiles rusos alcanzaron instalaciones de infraestructura en Kiev tras vencer un alto el fuego navideño de 48 horas. Se oyeron al menos dos explosiones en la capital ucraniana aproximadamente una hora después de que terminara la tregua. Klitschko instó a los residentes a permanecer en los refugios.",
+  "bd49079d331e": {
+   "title": "Misiles rusos atacan Kiev tras finalizar el alto el fuego navideño",
+   "summary": "Misiles balísticos rusos alcanzaron Kiev poco después de que expirara un alto el fuego navideño de 48 horas. Los informes indican que al menos una persona murió y entre 13 y 25 resultaron heridas en toda Ucrania. Los ataques se produjeron tras el primero de tres alto el fuegos festivos previstos entre Rusia y Ucrania.",
    "whyItMatters": null,
    "location": "Ucrania"
   },
-  "76879a56b1c0": {
-   "title": "Estampida en evento benéfico navideño en Nigeria deja al menos 19 muertos",
-   "summary": "Se produjo una estampida en un evento benéfico navideño en Calabar, Nigeria, donde se congregó multitud para recibir comida y paquetes. La policía informó de que al menos 19 personas murieron y otras 12 resultaron heridas en el evento organizado por un senador.",
-   "whyItMatters": "Amnistía Nigeria ha instado a investigar la mortífera estampida en medio del creciente aumento de la pobreza y la inseguridad alimentaria.",
-   "location": "Nigeria"
+  "bb1359b0a680": {
+   "title": "Al menos 14 muertos en un incendio en un asilo de ancianos en el sur de Brasil",
+   "summary": "Un incendio en un asilo de ancianos en Porto Belo, estado de Santa Catarina, en el sur de Brasil, dejó al menos 14 muertos y ocho heridos. El cuerpo de bomberos militar de Santa Catarina respondió al incendio ocurrido el Día de Navidad.",
+   "whyItMatters": null,
+   "location": "Brasil"
   },
-  "cb37b2c8741e": {
-   "title": "Pakistán cierra la oficina de Al Jazeera en Islamabad por cuestiones regulatorias",
-   "summary": "Pakistán ha impedido que Al Jazeera opere su oficina en Islamabad. El Ministerio de Información pakistaní declaró que la cadena no presentó la documentación necesaria ni cumplió los requisitos de funcionamiento. Al Jazeera ha condenado enérgicamente esta medida.",
-   "whyItMatters": "Algunos han descrito el cierre como una grave escalada contra la libertad de prensa.",
+  "35cb8314ecbc": {
+   "title": "Ataque de Boko Haram mata a 56 soldados chadianos en la región del lago Chad",
+   "summary": "Un ataque de militantes de Boko Haram contra una patrulla militar chadiana en la región del lago Chad dejó 56 soldados muertos y 145 heridos, según el ejército chadiano. El ejército también afirmó que más de 200 militantes murieron durante los combates. El presidente Mahamat Idriss Deby declaró que los militantes que mataron a los soldados huyeron a Níger.",
+   "whyItMatters": "El ataque se produce en medio de un resurgimiento de la violencia yihadista que afecta a varias naciones de África Occidental.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistán prohíbe a Al Jazeera operar en el país",
+   "summary": "Pakistán ha suspendido las operaciones de Al Jazeera y cerrado su oficina en Islamabad. El Ministerio de Información paquistaní declaró que la decisión se debió a que la cadena no cumplía las condiciones regulatorias, mientras que Al Jazeera afirmó que esta medida socava la libertad de prensa.",
+   "whyItMatters": "El cierre se produjo tras las críticas del gobierno respecto a la cobertura por parte de la emisora de un ataque separatista contra un proyecto minero que dejó ocho muertos.",
    "location": "Pakistán"
   },
-  "0baad9b3d86a": {
-   "title": "Al menos 115 muertos en las inundaciones de Kinshasa",
-   "summary": "Días de lluvias intensas provocaron inundaciones en Kinshasa, la capital de la República Democrática del Congo. Las autoridades informaron de al menos 115 muertes, con algunas víctimas ahogadas, electrocutadas o fallecidas por derrumbes de edificios. Las inundaciones han afectado a al menos 5.600 hogares, y 12 personas están desaparecidas.",
-   "whyItMatters": "El evento puso de manifiesto la vulnerabilidad de Kinshasa, una megaciudad densamente poblada, debido a un drenaje deficiente, vías fluviales obstruidas e infraestructuras inadecuadas.",
-   "location": "RDC"
+  "9dbcb4444398": {
+   "title": "Hezbolá lleva a cabo la protesta sentada más larga hasta la fecha y bloquea el acceso al aeropuerto de Beirut",
+   "summary": "Los partidarios de Hezbolá protagonizaron el sábado la manifestación sentada más larga hasta la fecha frente al aeropuerto de Beirut, bloqueando el acceso de los viajeros. Las protestas forman parte de semanas de manifestaciones contra las autoridades libanesas. El grupo exige la liberación de personas detenidas por explosivos incautados y la revocación de la prohibición de marzo sobre sus actividades militares y de seguridad.",
+   "whyItMatters": "El gobierno libanés busca desarmar al grupo, que se opone a este esfuerzo.",
+   "location": "Líbano"
   },
-  "41ce0ec334f3": {
-   "title": "La ex primera ministra Sheikh Hasina planea regresar a Bangladés en medio de su sentencia de muerte",
-   "summary": "La ex primera ministra Sheikh Hasina planea regresar a Bangladés desde el exilio en la India el lunes, según su partido. El anuncio ha generado temores de violencia y protestas en todo el país. Hasina fue condenada a muerte tras ser declarada culpable de crímenes contra la humanidad.",
-   "whyItMatters": "Para algunos, su regreso se considera una apuesta arriesgada, y el gobierno se ha opuesto a que regrese a menos que se cumplan ciertas condiciones.",
-   "location": "Bangladés"
-  },
-  "86e783928bc3": {
-   "title": "Tormenta invernal en EE. UU. provoca interrupciones de vuelos y cortes de electricidad el Día de Navidad",
-   "summary": "Una potente tormenta invernal azotó Estados Unidos, provocando caos en los desplazamientos y cortes de electricidad. El fenómeno meteorológico causó numerosos retrasos y cancelaciones de vuelos, y algunos informes indican más de 700 cancelaciones el viernes. Más de 230.000 hogares quedaron sin electricidad, principalmente en la costa este.",
-   "whyItMatters": "La tormenta interrumpió los viajes festivos y provocó apagones generalizados en varias zonas del país.",
-   "location": "Estados Unidos"
-  },
-  "28d932dcdead": {
-   "title": "La tregua entre Rusia y Ucrania termina en medio de acusaciones mutuas de violaciones",
-   "summary": "Una tregua entre Rusia y Ucrania se cerró el viernes por la noche sin informes de ataques importantes. Ambas partes se acusaron mutuamente de violar el alto el fuego, y Rusia rechazó los llamamientos a prorrogarlo.",
-   "whyItMatters": null,
-   "location": "Ucrania"
+  "edc19583fd1c": {
+   "title": "Buque de guerra estadounidense avistado frente a la costa cubana en medio del aumento de las tensiones",
+   "summary": "El buque de guerra de la Marina de los Estados Unidos USS Hershel \"Woody\" Williams fue avistado frente a las costas de Cuba en vísperas de Navidad. Pasajeros de un crucero informaron haber visto el buque, que fue observado cerca de Playa Covarrubias y transportaba al menos cuatro helicópteros MH-60.",
+   "whyItMatters": "El avistamiento ha avivado los temores a un posible ataque militar estadounidense contra la isla gobernada por comunistas, en medio de las crecientes tensiones entre Washington y La Habana.",
+   "location": "Cuba"
   }
  }
 }

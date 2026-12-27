@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-27",
+ "overview": "Dnešní globální události zahrnují pokračující vojenské napětí na Blízkém východě, včetně úderů v Libanonu a protestů v Izraeli. Mezi další významné události patří smrtelný požár v Brazílii, epidemie eboly v Demokratické republice Kongo a vojenská aktivita zahrnující Finsko a Rusko.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Protivládní protesty proti nové izraelské vládě přerůstají v násilí",
+   "summary": "Tisíce lidí se shromáždily k protivládním protestům proti nové izraelské vládě vedené premiérem Gadi Eisenkotem. Při demonstracích, které se někdy zaměřovaly na arabskou menšinu, došlo v Tel Avivu ke střetům s bezpečnostními silami. Policie oznámila zranění a zatčení během protestů.",
+   "whyItMatters": "Protesty zahrnovaly násilí, přičemž někteří jednotlivci byli zatčeni za vyhrožování zvoleným úředníkům a spiknutí za účelem vraždy.",
+   "location": "Izrael"
+  },
+  "ac5d935b4291": {
+   "title": "Izrael tvrdí, že úder zabil náčelníka štábu Hizballáhu v Libanonu",
+   "summary": "Izraelská armáda uvedla, že v sobotu provedla letecký úder v oblasti Libanonských hor poblíž Bejrútu, zaměřený na Bilála Abú Issu, označovaného za náčelníka štábu Hizballáhu. Libanonské bezpečnostní zdroje informovaly, že při útoku byla zabita nejméně jedna osoba, přičemž existuje možnost dalších obětí. Hizballáh zatím neposkytl okamžitý komentář.",
+   "whyItMatters": "Úder je označován za nejbližší izraelský útok k libanonskému hlavnímu městu za několik měsíců.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Finsko hlásí podezření na porušení ruského vzdušného prostoru po sestřelení rakety",
+   "summary": "Finsko oznámilo, že nad Finským zálivem poblíž Porvoo bylo zachyceno podezřelé ruské vojenské letadlo. Následuje to po incidentu o dva dny dříve, kdy Finsko údajně sestřelilo podezřelou ruskou střelu s plochou dráhou letu. Finské ministerstvo obrany uvedlo, že podezřelé porušení územní celistvosti bere vážně a bylo zahájeno vyšetřování.",
+   "whyItMatters": "NATO uvedlo, že bude nadále posilovat svou východní obranu po podezřelém ruském raketě sestřelené nad Finskem.",
+   "location": "Finsko"
+  },
+  "bd49079d331e": {
+   "title": "Ruské rakety zasáhly Kyjev poté, co skončilo vánoční příměří",
+   "summary": "Ruské balistické střely zasáhly Kyjev krátce poté, co vypršelo 48hodinové vánoční příměří. Zprávy naznačují, že na celém území Ukrajiny byla zabita nejméně jedna osoba a 13 až 25 lidí bylo zraněno. Útoky se odehrály po prvním ze tří plánovaných svátečních příměří mezi Ruskem a Ukrajinou.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "bb1359b0a680": {
+   "title": "Nejméně 14 mrtvých při požáru v domově pro seniory na jihu Brazílie",
+   "summary": "Požár v domově pro seniory v Porto Belo ve státě Santa Catarina na jihu Brazílie si vyžádal nejméně 14 obětí na životech a osm dalších lidí bylo zraněno. Vojenský hasičský sbor Santa Catariny zasáhl u požáru, k němuž došlo v den Vánoc.",
+   "whyItMatters": null,
+   "location": "Brazílie"
+  },
+  "35cb8314ecbc": {
+   "title": "Útok Boko Haram zabil 56 čadských vojáků v oblasti Čadského jezera",
+   "summary": "Podle čadské armády vedl útok militantů Boko Haram na čadskou vojenskou hlídku v oblasti Čadského jezera k zabití 56 vojáků a zranění 145. Armáda také uvedla, že během bojů bylo zabito více než 200 militantů. Prezident Mahamat Idriss Deby prohlásil, že militanti, kteří zabili vojáky, uprchli do Nigeru.",
+   "whyItMatters": "Útok přichází v době obnovení džihádistického násilí, které zasahuje několik západoafrických států.",
+   "location": "Čad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pákistán zakázal Al Džazíře působit v zemi",
+   "summary": "Pákistán pozastavil činnost Al Džazíry a uzavřel její zpravodajskou kancelář v Islámábádu. Pákistánské ministerstvo informací uvedlo, že rozhodnutí bylo motivováno tím, že stanice nesplňuje regulační podmínky, zatímco Al Džazíra prohlásila, že tento krok podkopává svobodu tisku.",
+   "whyItMatters": "K uzavření došlo po kritice vlády ohledně zpravodajství vysílatele o separatistickém útoku na těžební projekt, při němž zahynulo osm lidí.",
+   "location": "Pákistán"
+  },
+  "b3b6b242df80": {
+   "title": "Počet úmrtí na ebolu přesáhl 7 000 v epidemii v Demokratické republice Kongo",
+   "summary": "Vládní údaje naznačují, že epidemie eboly v Demokratické republice Kongo si vyžádala více než 7 000 úmrtí. Jde o 17. epidemii v Kongu, která trvá od 15. května. Lékařští odborníci vyjádřili obavy ohledně dohledu a přístupu ke zdravotní péči v provincii Severní Kivu.",
+   "whyItMatters": "Vypuknutí je způsobeno druhem eboly, pro který v současnosti neexistuje schválená vakcína ani léčba.",
+   "location": "Demokratická republika Kongo"
+  },
+  "9dbcb4444398": {
+   "title": "Hizballáh uspořádává dosud nejdelší protestní okupaci, blokuje přístup na letiště v Bejrútu",
+   "summary": "Příznivci Hizballáhu v sobotu uspořádali dosud nejdelší protestní okupaci před letištěm v Bejrútu a zablokovali tak přístup cestujícím. Protesty jsou součástí týdnů demonstrací proti libanonským úřadům. Skupina požaduje propuštění osob zadržených kvůli zabaveným výbušninám a zrušení březnového zákazu jejích vojenských a bezpečnostních aktivit.",
+   "whyItMatters": "Libanonská vláda usiluje o odzbrojení této skupiny, která se tomuto úsilí staví na odpor.",
+   "location": "Libanon"
+  },
+  "edc19583fd1c": {
+   "title": "Americká válečná loď spatřena u kubánského pobřeží v době rostoucích napětí",
+   "summary": "Válečná loď amerického námořnictva USS Hershel „Woody“ Williams byla spatřena u pobřeží Kuby na Štědrý večer. Cestující na výletní lodi uvedli, že viděli tuto loď, která byla pozorována poblíž Playa Covarrubias a nesla nejméně čtyři vrtulníky MH-60.",
+   "whyItMatters": "Toto spatření podnítilo obavy z možného vojenského úderu USA na ostrov řízený komunisty uprostřed rostoucích napětí mezi Washingtonem a Havanou.",
+   "location": "Kuba"
+  }
+ }
+}

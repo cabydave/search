@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2026-12-27",
+ "overview": "Les événements mondiaux d'aujourd'hui mettent en lumière les tensions militaires persistantes au Moyen-Orient, notamment des frappes au Liban et des manifestations en Israël. Parmi les autres développements majeurs figurent un incendie mortel au Brésil, une épidémie d'Ebola en République démocratique du Congo, ainsi qu'une activité militaire impliquant la Finlande et la Russie.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Des manifestations antigouvernementales contre le nouveau gouvernement israélien dégénèrent en violences",
+   "summary": "Des milliers de personnes se sont rassemblées pour des manifestations antigouvernementales contre le nouveau gouvernement israélien, dirigé par le Premier ministre Gadi Eisenkot. Les manifestations, qui ont parfois ciblé la minorité arabe, ont donné lieu à des affrontements avec les forces de sécurité à Tel-Aviv. La police a fait état de blessés et d'arrestations lors des protestations.",
+   "whyItMatters": "Les manifestations ont été marquées par des actes de violence, et certaines personnes ont été arrêtées pour avoir menacé des responsables élus et comploté en vue d'un meurtre.",
+   "location": "Israël"
+  },
+  "ac5d935b4291": {
+   "title": "Israël affirme qu'une frappe a tué le chef d'état-major du Hezbollah au Liban",
+   "summary": "L'armée israélienne a déclaré avoir mené samedi une frappe aérienne dans la région du Mont-Liban, près de Beyrouth, visant Bilal Abu Issa, identifié comme le chef d'état-major du Hezbollah. Des sources sécuritaires libanaises ont rapporté qu'au moins une personne avait été tuée dans cette frappe, avec la possibilité de nouvelles victimes. Le Hezbollah n'a pas fait de commentaire immédiat.",
+   "whyItMatters": "Cette frappe est considérée comme la plus proche de la capitale libanaise menée par Israël depuis plusieurs mois.",
+   "location": "Liban"
+  },
+  "46fe00b99e57": {
+   "title": "La Finlande signale des violations présumées de l'espace aérien russe après l'abattage d'un missile",
+   "summary": "La Finlande a signalé la détection, au-dessus du golfe de Finlande près de Porvoo, d'un avion militaire russe présumé. Cela fait suite à un incident survenu deux jours plus tôt, au cours duquel la Finlande aurait abattu une missile de croisière russe présumé. Le ministère finlandais de la Défense a déclaré prendre au sérieux cette violation territoriale présumée et qu'une enquête avait été ouverte.",
+   "whyItMatters": "L'OTAN a déclaré qu'elle continuerait de renforcer ses défenses orientales à la suite du tir de missile russe présumé abattu au-dessus de la Finlande.",
+   "location": "Finlande"
+  },
+  "bd49079d331e": {
+   "title": "Des missiles russes frappent Kiev après la fin du cessez-le-feu de Noël",
+   "summary": "Des missiles balistiques russes ont frappé Kyiv peu après l'expiration d'un cessez-le-feu de Noël de 48 heures. Selon les rapports, au moins une personne a été tuée et entre 13 et 25 personnes ont été blessées dans toute l'Ukraine. Ces frappes ont eu lieu après le premier des trois cessez-le-feu prévus pour les fêtes entre la Russie et l'Ukraine.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "bb1359b0a680": {
+   "title": "Au moins 14 morts dans un incendie à une maison de retraite dans le sud du Brésil",
+   "summary": "Un incendie survenu dans une maison de retraite à Porto Belo, dans l'État de Santa Catarina, au sud du Brésil, a fait au moins 14 morts et en a blessé huit autres. Le service d'incendie militaire de Santa Catarina est intervenu lors de cet incendie survenu le jour de Noël.",
+   "whyItMatters": null,
+   "location": "Brésil"
+  },
+  "35cb8314ecbc": {
+   "title": "Une attaque de Boko Haram fait 56 morts parmi des soldats tchadiens dans la région du lac Tchad",
+   "summary": "Une attaque menée par des militants de Boko Haram contre une patrouille militaire tchadienne dans la région du lac Tchad a fait 56 soldats tués et 145 blessés, selon l'armée tchadienne. L'armée a également indiqué que plus de 200 militants avaient été tués au cours des affrontements. Le président Mahamat Idriss Deby a déclaré que les militants ayant tué les soldats s'étaient enfuis au Niger.",
+   "whyItMatters": "L’attaque intervient dans un contexte de regain de violence djihadiste touchant plusieurs pays d’Afrique de l’Ouest.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Le Pakistan interdit à Al Jazeera d’exercer dans le pays",
+   "summary": "Le Pakistan a suspendu les activités d'Al Jazeera et fermé son bureau à Islamabad. Le ministère pakistanais de l'Information a indiqué que cette décision était due au fait que la chaîne ne respectait pas les conditions réglementaires, tandis qu'Al Jazeera a affirmé que cette mesure porte atteinte à la liberté de la presse.",
+   "whyItMatters": "Cette fermeture a suivi les critiques du gouvernement concernant le traitement par la chaîne d'une attaque séparatiste contre un projet minier qui a fait huit morts.",
+   "location": "Pakistan"
+  },
+  "b3b6b242df80": {
+   "title": "Le bilan des décès liés à l'épidémie d'Ebola dépasse 7 000 en République démocratique du Congo",
+   "summary": "Les données gouvernementales indiquent que l'épidémie d'Ebola en République démocratique du Congo a entraîné plus de 7 000 décès. Il s'agit de la 17e épidémie au Congo, qui est en cours depuis le 15 mai. Des experts médicaux ont exprimé leur inquiétude concernant la surveillance et l'accès aux soins dans la province du Nord-Kivu.",
+   "whyItMatters": "L'épidémie est causée par une souche d'Ebola pour laquelle aucun vaccin ni aucun traitement approuvé n'existe actuellement.",
+   "location": "RDC"
+  },
+  "9dbcb4444398": {
+   "title": "Le Hezbollah organise la plus longue occupation de l’histoire, bloquant l’accès à l’aéroport de Beyrouth",
+   "summary": "Samedi, des partisans du Hezbollah ont organisé la plus longue occupation qu'ils aient jamais menée devant l'aéroport de Beyrouth, bloquant l'accès aux voyageurs. Ces manifestations s'inscrivent dans le cadre de semaines de démonstrations contre les autorités libanaises. Le groupe exige la libération des personnes détenues en lien avec des explosifs saisis ainsi que l'abrogation d'une interdiction, prononcée en mars, de ses activités militaires et de sécurité.",
+   "whyItMatters": "Le gouvernement libanais cherche à désarmer le groupe, qui s'oppose à cet effort.",
+   "location": "Liban"
+  },
+  "edc19583fd1c": {
+   "title": "Navire de guerre américain aperçu au large des côtes cubaines alors que les tensions montent",
+   "summary": "Le navire de guerre de la marine américaine USS Hershel \"Woody\" Williams a été aperçu au large des côtes de Cuba à la veille de Noël. Des passagers d'un paquebot ont rapporté avoir vu ce navire, observé près de Playa Covarrubias et transportant au moins quatre hélicoptères MH-60.",
+   "whyItMatters": "Cette observation a alimenté les craintes d'une éventuelle frappe militaire américaine sur l'île dirigée par les communistes, dans un contexte de tensions croissantes entre Washington et La Havane.",
+   "location": "Cuba"
+  }
+ }
+}

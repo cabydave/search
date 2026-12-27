@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-26",
- "overview": "Verdenshendingar i dag omfattar advarslar frå verdensleiarar om risikoane ved kunstig intelligens, saman med pågåande spenningar i Aust-Europa. Naturkatastrofar og politiske utviklingstrekk er òg i overskriftene, der flom har ført til dødsfall i Den demokratiske republikken Kongo, og ein tidlegare statsminister planlegg å returnere til Bangladesh.",
+ "date": "2026-12-27",
+ "overview": "Verdenshendingane i dag omfattar vedvarande militære spenningar i Midtausten, inkludert angrep i Libanon og demonstrasjonar i Israel. Andre viktige utviklingstrekk er ein dødeleg brann i Brasil, ein ebolautbrudd i Den demokratiske republikken Kongo og militær aktivitet som involverer Finland og Russland.",
  "events": {
-  "7012859eae27": {
-   "title": "Kong Charles advarer mot at KI overgår menneskeheten i juletale",
-   "summary": "Kong Charles brukte sin årlege juleadresse til å advare mot at kunstig intelligens kan føre både til enormt godt og stor skade. Han sa at den «hvite hetta» ved teknologien ikkje bør overskygge «lyset av menneskeheten i oss». Adressa vart oppteken på Highgrove House.",
-   "whyItMatters": "Kongen har òg vore involvert i britiske innsatsar for å iverksetje vern tiltak for AI-utvikling i år.",
-   "location": "Storbritannia"
+  "b0db20b2bd1f": {
+   "title": "Regjeringskritiske demonstrasjonar mot Israels nye regjering blir voldsame",
+   "summary": "Tusenvis av menneske samla seg til regjeringskritiske demonstrasjonar mot Israels nye regjering, leia av statsminister Gadi Eisenkot. Demonstrasjonane, som av og til retta seg mot den arabiske minoriteten, førte til sammenstøyt med sikkerheitsstyrkar i Tel Aviv. Politiet rapporterte om skadar og gripingar under demonstrasjonane.",
+   "whyItMatters": "Protestane innebar vald, og nokre personar vart arresterte for å ha truga valgte embetspersonar og planlagt drap.",
+   "location": "Israel"
   },
-  "cff82c48b394": {
-   "title": "Finland rapporterer om nedskyting av mistenkt russisk missil i luftrommet",
-   "summary": "Finlands forsvarsdepartement meldte at eit ubemannet flygande objekt var skote ned i Sentral-Finland, noko president Alexander Stubb sa truleg var ein russisk kryssermissil. Hendinga skjedde i løpet av ei 48-timers julvile mellom Russland og Ukraina, som enda med at begge sider meldte om brot.",
-   "whyItMatters": "NATO sa at det vil halde fram med å styrkje tryggleiken langs den austlege flanken etter innbruddet.",
+  "ac5d935b4291": {
+   "title": "Israel hevdar at et angrep drepte Hizbollahs stabsjef i Libanon",
+   "summary": "Den israelske militæret oppgav at det gjennomførte ein luftangrep i området rundt Libanonfjellet nær Beirut på laurdag, retta mot Bilal Abu Issa, identifisert som sjef for staben til Hezbollah. Libanesiske sikkerheitskilder rapporterte at minst éin person ble drept i angrepet, med moglegheit for fleire ofre. Hezbollah har ikkje gitt umiddelbar kommentar.",
+   "whyItMatters": "Streiken blir merka som den nærmaste israelske angrepet på den libanesiske hovudstaden på fleire månader.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Finland rapporterer mistenkte russiske luftromskrenkingar etter nedskyting av missil",
+   "summary": "Finland rapporterte at eit mistenkt russisk militærfly var påvist over Finnmarka like ved Porvoo. Dette kjem etter ein hending to dagar tidlegare der Finland ifølgje rapportar skaut ned ein mistenkt russisk kryssermissil. Det finske forsvarsdepartementet sa at det tek den mistenkte territorielle overtrådinga alvorleg, og at ei gransking er starta.",
+   "whyItMatters": "NATO sa at det vil halde fram med å styrkje dei austlege forsvara etter den mistenkte russiske missilen som vart skoten ned over Finland.",
    "location": "Finland"
   },
-  "37dfb124dd29": {
-   "title": "Pave Leo XIV rettar seg til verda på julaften, oppfordrar til fred og tar opp risikoane ved kunstig intelligens",
-   "summary": "Pave Leo XIV retta seg til trusfellerne i Petersbasilikaen under julefeiringane. I si tradisjonelle velsigning uttrykte han håp om global fred og beklaget lidelsen som konfliktane i Gaza, Sudan og Ukraina fører med seg. Han ga også advarsler om risikoane knytte til kunstig intelligens.",
-   "whyItMatters": "Paven oppfordra til ei vekking av verdens samvit om pågåande globale konfliktar og teknologiske risikoar.",
-   "location": "Globalt"
-  },
-  "7bfd88ead40b": {
-   "title": "Russiske missiler treffer Kyiv etter at 48-timers julevåpenhvile er slutt",
-   "summary": "Borgmester Vitali Klitschko rapporterte at russiske missiler traff infrastrukturanlegg i Kyiv etter at ein 48 timar lang julevåpenhvile var utløpt. Minst to eksplosjonar vart høyra i den ukrainske hovudstaden om lag ein time etter at våpenhvilen tok slutt. Klitschko oppmoda innbyggjarane om å halde seg i skjermer.",
+  "bd49079d331e": {
+   "title": "Russiske missiler treffer Kyiv etter at julevapenhvilen er over",
+   "summary": "Russiske ballistiske missiler traff Kyiv kort tid etter at ein 48 timar lang julevåpenhvile utløp. Rapportar tyder på at minst éin person vart drept og 13 til 25 personar vart såra over heile Ukraina. Angrepene skjedde etter den første av tre planlagde høytidsvåpenhvilar mellom Russland og Ukraina.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "76879a56b1c0": {
-   "title": "Stampet på julegodegjerningsarrangement i Nigeria dreper minst 19",
-   "summary": "Det oppstod ei flokking ved eit julegodegjerningsarrangement i Calabar i Nigeria, der folkemengder samla seg for å få mat og pakker. Politiet meldte at minst 19 personar vart drepte og 12 andre skadde ved arrangementet som var organisert av ein senator.",
-   "whyItMatters": "Amnesty Nigeria har krevd ei gransking av den dødelege flokktrengselen midt i aukande fattigdom og matusikkerheit.",
-   "location": "Nigeria"
+  "bb1359b0a680": {
+   "title": "Minst 14 drepte i brann i omsorgsbustad i sør-Brazil",
+   "summary": "Ein brann på eit omsorgshjem i Porto Belo i delstaten Santa Catarina, sør i Brasil, førte til minst 14 dødsfall og skadde åtte andre. Den militære brannvesenet i Santa Catarina rykte ut til brannen på julaften.",
+   "whyItMatters": null,
+   "location": "Brasil"
   },
-  "cb37b2c8741e": {
-   "title": "Pakistan stengjer Al Jazeera sitt kontor i Islamabad på grunn av reguleringsspørsmål",
-   "summary": "Pakistan har stoppa Al Jazeera frå å drive kontoret sitt i Islamabad. Det pakistanske informasjonsdepartementet sa at nettverket ikkje leverte nødvendig dokumentasjon og ikkje oppfylte driftskrava. Al Jazeera har sterkt fordømt tiltaket.",
-   "whyItMatters": "Stenginga har vorte skildra av nokre som ei alvorleg eskalering mot pressefriheita.",
+  "35cb8314ecbc": {
+   "title": "Boko Haram-angrep dreper 56 tsjadiske soldatar i Sjø Chad-regionen",
+   "summary": "Ein åtak frå Boko Haram-kombattantar mot ein tsjadisk militærpatrulje i Chadsjøregionen førte til at 56 soldatar vart drepte og 145 sårde, ifølgje den tsjadiske hæren. Hæren oppgav òg at meir enn 200 kombattantar vart drepte under kampane. President Mahamat Idriss Deby sa at kombattantane som drepte soldatane, flykta til Niger.",
+   "whyItMatters": "Angrepet kjem i ein periode med ny oppblussing av jihadistisk vold som rår over fleire vestafrikanske land.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistan forbyr Al Jazeera å drive i landet",
+   "summary": "Pakistan har stanset driften til Al Jazeera og stengt byrået sitt i Islamabad. Det pakistanske informasjonsdepartementet sa at avgjerda kom av at nettverket ikkje oppfylte reguleringskrava, medan Al Jazeera sa at tiltaket undergraver pressefriheten.",
+   "whyItMatters": "Stenginga kom etter kritikk frå regjeringa om kringkastarane si dekking av ein separatistisk åtak på eit gruveprosjekt som førte til åtte dødsfall.",
    "location": "Pakistan"
   },
-  "0baad9b3d86a": {
-   "title": "Minst 115 drepte i flom i Kinshasa",
-   "summary": "Dager med kraftig regn førte til flom i Kinshasa, hovudstaden i Den demokratiske republikken Kongo. Myndigheitene rapporterte minst 115 dødsfall, der nokre av offera drukna, fekk elektrisk støyt eller vart drepte av bygningskollapsar. Flommen har råka minst 5 600 hushald, og 12 personar er savna.",
-   "whyItMatters": "Hendinga avdekte sårbarheita til Kinshasa, ein tettbefolket megaby, på grunn av dårleg drenering, tilstoppa vassvegar og utilstrekkeleg infrastruktur.",
+  "b3b6b242df80": {
+   "title": "Dødstalet etter ebola overstiger 7 000 i utbrotet i Den demokratiske republikken Kongo",
+   "summary": "Regjeringsdata viser at ebolautbruddet i Den demokratiske republikken Kongo har ført til meir enn 7 000 dødsfall. Dette er Kongo si 17. utbrot, som har vart vedvarande sidan 15. mai. Medisinske ekspertar har uttrykt bekymring knytt til overvaking og tilgang til helsetjenester i provinsen Nord-Kivu.",
+   "whyItMatters": "Utbrotet blir forårsaka av ein ebolatype som det for tida ikkje finst noka godkjend vaksine eller behandling mot.",
    "location": "Demokratisk Republikk Kongo"
   },
-  "41ce0ec334f3": {
-   "title": "Tidlegare statsminister Sheikh Hasina planlegg å returnere til Bangladesh midt i dødsdommen",
-   "summary": "Tidlegare statsminister Sheikh Hasina planlegg å vende tilbake til Bangladesh frå eksil i India på måndag, ifølgje partiet hennar. Kunngjeringa har ført til frykt for vald og protestar over heile landet. Hasina blei dømt til døden etter å ha vorte funnen skyldig i forbrytelser mot menneskeheten.",
-   "whyItMatters": "Hennar tilbakekomst blir av nokre sett på som eit risikabelt spill, og regjeringa har motsett seg hennar tilbakekomst med mindre visse vilkår er oppfylte.",
-   "location": "Bangladesh"
+  "9dbcb4444398": {
+   "title": "Hezbollah arrangerer den lengste sittstreiken noensinne og blokkerer tilgangen til Beiruts lufthamn",
+   "summary": "Støttespelarar til Hezbollah arrangerte laurdag den lengste sittstreiken sin no til no utanfor lufthavna i Beirut og blokkerte tilgangen for reisande. Protestane er ein del av veker med demonstrasjonar mot libanesiske myndigheiter. Gruppa krev at personar som er holdne tilbake på grunnlag av beslaglagde eksplosivstoff, blir sleppte fri, og at ein forbod i mars mot militære og sikkerhetsmessige aktivitetar til gruppa blir oppheva.",
+   "whyItMatters": "Den libanesiske regjeringa søkjer å avvæpne gruppa, som er imot denne innsatsen.",
+   "location": "Libanon"
   },
-  "86e783928bc3": {
-   "title": "Vinterstorm i USA fører til flyforstyrringar og straumutfall på julaften",
-   "summary": "Ein kraftig vinterstorm gjekk over USA og førte til reisekaos og strømbrudd. Vêrhendinga førte til mange flyforseinkingar og avlysingar, og enkelte rapportar tyder på over 700 avlysingar på fredag. Meir enn 230 000 hushald mista straumen, hovudsakleg på Østkysten.",
-   "whyItMatters": "Stormen forstyrra feriedrifta og førte til utbreidd strømutfall i delar av landet.",
-   "location": "USA"
-  },
-  "28d932dcdead": {
-   "title": "Våpenhvilen mellom Russland og Ukraina sluttar midt i gjensidige anklagningar om brot",
-   "summary": "Ein våpenhvile mellom Russland og Ukraina vart inngått fredag kveld utan meldingar om store angrep. Begge sider skulda kvarandre for å bryte våpenhvilen, og Russland avviste oppmodingar om forlenging.",
-   "whyItMatters": null,
-   "location": "Ukraina"
+  "edc19583fd1c": {
+   "title": "US-krigsskip sett utanfor Cuba-kysten midt i aukande spenningar",
+   "summary": "Krigsskipet USS Hershel «Woody» Williams i den amerikanske marinen vart sett utanfor kysten av Cuba på julaften. Passasjerar om bord på eit cruiseskip rapporterte at dei hadde sett fartøyet, som vart observert nær Playa Covarrubias og hadde minst fire MH-60-helikoptrar om bord.",
+   "whyItMatters": "Observasjonen har forsterka fryktene for ein mogleg amerikansk militærangrep på den kommunistisk styrte øya, midt i aukande spenningar mellom Washington og Havana.",
+   "location": "Kuba"
   }
  }
 }

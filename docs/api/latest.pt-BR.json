@@ -1,62 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-26",
- "overview": "Os eventos globais de hoje incluem alertas de líderes mundiais sobre os riscos da inteligência artificial, além das tensões contínuas na Europa Oriental. Desastres naturais e desdobramentos políticos também estão nas manchetes: inundações causam mortes na República Democrática do Congo, e um ex-primeiro-ministro planeja retornar a Bangladesh.",
+ "date": "2026-12-27",
+ "overview": "Os eventos globais de hoje destacam as tensões militares contínuas no Oriente Médio, incluindo ataques no Líbano e protestos em Israel. Outros acontecimentos significativos incluem um incêndio mortal no Brasil, um surto de Ebola na República Democrática do Congo e atividade militar envolvendo a Finlândia e a Rússia.",
  "events": {
-  "7012859eae27": {
-   "title": "Rei Charles Adverte Contra a IA Suplantar a Humanidade em Discurso de Natal",
-   "summary": "O Rei Charles usou seu discurso anual de Natal para alertar sobre o potencial da inteligência artificial de causar tanto um bem tremendo quanto um grande mal. Ele afirmou que o \"calor intenso\" da tecnologia não deveria ofuscar a \"luz da humanidade dentro de nós\". O discurso foi gravado na Casa Highgrove.",
-   "whyItMatters": "O Rei também esteve envolvido nos esforços britânicos para implementar salvaguardas para o desenvolvimento de IA neste ano.",
-   "location": "Reino Unido"
+  "b0db20b2bd1f": {
+   "title": "Protestos Antigovernamentais Contra o Novo Governo de Israel Tornam-se Violentos",
+   "summary": "Milhares de pessoas se reuniram para protestos antigovernamentais contra o novo governo de Israel, liderado pelo primeiro-ministro Gadi Eisenkot. As manifestações, que às vezes tinham como alvo a minoria árabe, envolveram confrontos com as forças de segurança em Tel Aviv. A polícia informou feridos e prisões durante os protestos.",
+   "whyItMatters": "Os protestos envolveram violência, com algumas pessoas presas por ameaçar autoridades eleitas e planejar assassinato.",
+   "location": "Israel"
   },
-  "cff82c48b394": {
-   "title": "Finlândia relata queda de míssil russo suspeito no espaço aéreo",
-   "summary": "O Ministério da Defesa da Finlândia informou o abate de um objeto voador não tripulado no centro da Finlândia, que o presidente Alexander Stubb afirmou ser provavelmente um míssil de cruzeiro russo. O incidente ocorreu em meio a uma trégua de Natal de 48 horas entre Rússia e Ucrânia, que terminou com ambos os lados relatando violações.",
-   "whyItMatters": "A OTAN declarou que continuará a reforçar a segurança ao longo de seu flanco oriental após o incêndio.",
+  "ac5d935b4291": {
+   "title": "Israel afirma que ataque matou chefe do Estado-Maior do Hezbollah no Líbano",
+   "summary": "Os militares israelenses declararam que realizaram um ataque aéreo na região do Monte Líbano, perto de Beirute, no sábado, visando Bilal Abu Issa, identificado como chefe do Estado-Maior do Hezbollah. Fontes de segurança libanesas informaram que pelo menos uma pessoa morreu no ataque, com possibilidade de mais vítimas. O Hezbollah não emitiu comentário imediato.",
+   "whyItMatters": "O ataque é considerado o mais próximo da capital libanesa realizado por Israel em vários meses.",
+   "location": "Líbano"
+  },
+  "46fe00b99e57": {
+   "title": "Finlândia relata suspeitas de violações do espaço aéreo russo após derrubar míssil",
+   "summary": "A Finlândia informou que uma aeronave militar russa suspeita foi detectada sobre o Golfo da Finlândia, perto de Porvoo. Isso ocorre após um incidente dois dias antes, quando a Finlândia teria abatido um míssil de cruzeiro russo suspeito. O Ministério da Defesa finlandês declarou que está levando a sério a suposta violação territorial e que uma investigação foi iniciada.",
+   "whyItMatters": "A OTAN declarou que continuará a reforçar suas defesas no leste após o suposto míssil russo abatido sobre a Finlândia.",
    "location": "Finlândia"
   },
-  "37dfb124dd29": {
-   "title": "Papa Leão XIV Fala ao Mundo na Véspera de Natal, Apela pela Paz e Aborda Riscos da IA",
-   "summary": "O Papa Leão XIV dirigiu-se aos fiéis na Basílica de São Pedro durante as celebrações de Natal. Em sua bênção tradicional, expressou esperança pela paz global e lamentou o sofrimento causado pelos conflitos em Gaza, Sudão e Ucrânia. Também emitiu alertas sobre os riscos associados à inteligência artificial.",
-   "whyItMatters": "O Papa pediu um despertar da consciência mundial em relação aos conflitos globais em curso e aos riscos tecnológicos.",
-   "location": "Global"
-  },
-  "7bfd88ead40b": {
-   "title": "Mísseis russos atingem Kiev após o fim do cessar-fogo de Natal de 48 horas",
-   "summary": "O prefeito Vitali Klitschko informou que mísseis russos atingiram instalações de infraestrutura em Kiev após o fim do cessar-fogo de Natal de 48 horas. Pelo menos duas explosões foram ouvidas na capital ucraniana cerca de uma hora após o término da trégua. Klitschko pediu aos moradores que permanecessem nos abrigos.",
+  "bd49079d331e": {
+   "title": "Mísseis russos atingem Kiev após o fim do cessar-fogo de Natal",
+   "summary": "Mísseis balísticos russos atingiram Kiev pouco depois de expirar o cessar-fogo de Natal de 48 horas. Relatos indicam que pelo menos uma pessoa morreu e entre 13 e 25 ficaram feridas em toda a Ucrânia. Os ataques ocorreram após o primeiro de três cessar-fogos festivos planejados entre Rússia e Ucrânia.",
    "whyItMatters": null,
    "location": "Ucrânia"
   },
-  "76879a56b1c0": {
-   "title": "Corrida Desenfreada em Evento Beneficente de Natal na Nigéria Mata Pelo Menos 19 Pessoas",
-   "summary": "Ocorreu uma debandada em um evento beneficente de Natal em Calabar, na Nigéria, onde multidões se reuniram para receber comida e pacotes. A polícia informou que pelo menos 19 pessoas morreram e outras 12 ficaram feridas no evento organizado por um senador.",
-   "whyItMatters": "A Anistia Nigéria pediu uma investigação sobre a debandada fatal em meio ao aumento da pobreza e da insegurança alimentar.",
-   "location": "Nigéria"
+  "bb1359b0a680": {
+   "title": "Pelo menos 14 mortos em incêndio em casa de repouso no sul do Brasil",
+   "summary": "Um incêndio em uma casa de repouso em Porto Belo, no estado de Santa Catarina, no sul do Brasil, resultou em pelo menos 14 mortes e deixou outras oito pessoas feridas. O corpo de bombeiros militar de Santa Catarina atendeu ao incêndio ocorrido no dia de Natal.",
+   "whyItMatters": null,
+   "location": "Brasil"
   },
-  "cb37b2c8741e": {
-   "title": "Paquistão fecha escritório da Al Jazeera em Islamabad devido a questões regulatórias",
-   "summary": "O Paquistão impediu a Al Jazeera de operar seu escritório em Islamabad. O Ministério da Informação paquistanês afirmou que a emissora não apresentou a documentação necessária nem atendeu aos requisitos operacionais. A Al Jazeera condenou veementemente essa medida.",
-   "whyItMatters": "O fechamento foi descrito por alguns como uma grave escalada contra a liberdade de imprensa.",
+  "35cb8314ecbc": {
+   "title": "Ataque do Boko Haram mata 56 soldados chadianos na região do Lago Chade",
+   "summary": "Um ataque de militantes do Boko Haram contra uma patrulha militar chadiana na região do Lago Chade resultou na morte de 56 soldados e no ferimento de 145, segundo o exército chadiano. O exército também afirmou que mais de 200 militantes foram mortos durante os combates. O presidente Mahamat Idriss Deby declarou que os militantes que mataram os soldados fugiram para o Níger.",
+   "whyItMatters": "O ataque ocorre em meio a um ressurgimento da violência jihadista que afeta várias nações da África Ocidental.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Paquistão proíbe a Al Jazeera de operar no país",
+   "summary": "O Paquistão suspendeu as operações da Al Jazeera e fechou sua redação em Islamabad. O Ministério da Informação paquistanês afirmou que a decisão se deveu ao fato de a emissora não ter cumprido as condições regulatórias, enquanto a Al Jazeera declarou que a medida mina a liberdade de imprensa.",
+   "whyItMatters": "O fechamento ocorreu após críticas do governo à cobertura da emissora sobre um ataque separatista a um projeto de mineração que resultou em oito mortes.",
    "location": "Paquistão"
   },
-  "0baad9b3d86a": {
-   "title": "Pelo menos 115 mortos em enchentes em Kinshasa",
-   "summary": "Dias de chuvas intensas causaram inundações em Kinshasa, capital da República Democrática do Congo. As autoridades relataram pelo menos 115 mortes, com algumas vítimas afogadas, eletrocutadas ou mortas por desabamentos de edifícios. As inundações afetaram pelo menos 5.600 domicílios, e 12 pessoas estão desaparecidas.",
-   "whyItMatters": "O evento expôs a vulnerabilidade de Kinshasa, uma megacidade densamente povoada, devido ao drenagem deficiente, aos canais de água entupidos e à infraestrutura inadequada.",
-   "location": "RDC"
+  "9dbcb4444398": {
+   "title": "Hezbollah realiza a maior ocupação até agora, bloqueando acesso ao Aeroporto de Beirute",
+   "summary": "Apoiadores do Hezbollah realizaram no sábado o mais longo protesto sentado de sua história em frente ao aeroporto de Beirute, bloqueando o acesso dos viajantes. Os protestos fazem parte de semanas de manifestações contra as autoridades libanesas. O grupo exige a libertação de pessoas detidas por explosivos apreendidos e a revogação da proibição, imposta em março, às suas atividades militares e de segurança.",
+   "whyItMatters": "O governo libanês está buscando desarmar o grupo, que se opõe a esse esforço.",
+   "location": "Líbano"
   },
-  "41ce0ec334f3": {
-   "title": "Ex-primeira-ministra Sheikh Hasina planeja retornar a Bangladesh em meio a sentença de morte",
-   "summary": "A ex-primeira-ministra Sheikh Hasina planeja retornar a Bangladesh do exílio na Índia na segunda-feira, segundo seu partido. O anúncio gerou temores de violência e protestos em todo o país. Hasina foi condenada à morte após ser considerada culpada de crimes contra a humanidade.",
-   "whyItMatters": "O retorno dela é visto como uma aposta arriscada por alguns, e o governo se opôs ao seu retorno a menos que certas condições sejam atendidas.",
-   "location": "Bangladesh"
-  },
-  "28d932dcdead": {
-   "title": "Trégua entre Rússia e Ucrânia termina em meio a acusações mútuas de violações",
-   "summary": "Uma trégua entre a Rússia e a Ucrânia foi concluída na noite de sexta-feira sem relatos de ataques significativos. Ambos os lados acusaram o outro de violar o cessar-fogo, e a Rússia rejeitou os pedidos de prorrogação.",
-   "whyItMatters": null,
-   "location": "Ucrânia"
+  "edc19583fd1c": {
+   "title": "Navio de Guerra dos EUA Avistado ao Largo da Costa Cubana em Meio ao Aumento das Tensões",
+   "summary": "O navio de guerra da Marinha dos EUA USS Hershel \"Woody\" Williams foi avistado ao largo da costa de Cuba na véspera de Natal. Passageiros de um navio de cruzeiro relataram ter visto a embarcação, que foi observada perto de Playa Covarrubias e transportava pelo menos quatro helicópteros MH-60.",
+   "whyItMatters": "O avistamento alimentou temores de um possível ataque militar dos EUA à ilha governada pelos comunistas, em meio ao aumento das tensões entre Washington e Havana.",
+   "location": "Cuba"
   }
  }
 }

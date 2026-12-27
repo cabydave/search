@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2026-12-27",
+ "overview": "Dagens globala händelser präglas av pågående militära spänningar i Mellanöstern, inklusive attacker i Libanon och protester i Israel. Andra betydande utvecklingar inkluderar en dödlig brand i Brasilien, ett ebolautbrott i Demokratiska republiken Kongo samt militär verksamhet som involverar Finland och Ryssland.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Regeringskritiska protester mot Israels nya regering blir våldsamma",
+   "summary": "Tusentals människor samlades för regeringskritiska protester mot Israels nya regering, ledd av premiärminister Gadi Eisenkot. Demonstrationerna, som ibland riktade sig mot den arabiska minoriteten, innebar sammandrabbningar med säkerhetsstyrkor i Tel Aviv. Polisen rapporterade om skador och gripanden under protesterna.",
+   "whyItMatters": "Protesterna innebar våld, och vissa personer greps för att ha hotat valda tjänstemän och planerat mord.",
+   "location": "Israel"
+  },
+  "ac5d935b4291": {
+   "title": "Israel hävdar att ett angrepp dödade Hizbollahs stabschef i Libanon",
+   "summary": "Den israeliska militären uppger att den genomförde ett luftangrepp i området Mount Lebanon nära Beirut på lördagen, riktat mot Bilal Abu Issa, som identifierats som Hizbollahs stabschef. Libanesiska säkerhetskällor rapporterade att minst en person dödades i angreppet, med möjlighet till ytterligare offer. Hizbollah har inte gett någon omedelbar kommentar.",
+   "whyItMatters": "Attacken noteras som den israeliska attacken som kommit närmast Libanons huvudstad på flera månader.",
+   "location": "Libanon"
+  },
+  "46fe00b99e57": {
+   "title": "Finland rapporterar misstänkta ryska intrång i luftrummet efter nedskjutning av missil",
+   "summary": "Finland rapporterade att ett misstänkt ryskt militärflygplan hade upptäckts över Finlands vik nära Porvoo. Detta följer på en händelse två dagar tidigare där Finland enligt uppgift sköt ner en misstänkt rysk kryssningsmissil. Finlands försvarsministerium uppger att man tar den misstänkta territoriöverträdelsen på allvar och att en utredning har inlemts.",
+   "whyItMatters": "NATO meddelade att det kommer att fortsätta stärka sina östra försvar efter den misstänkta ryska missilen som sköts ner över Finland.",
+   "location": "Finland"
+  },
+  "bd49079d331e": {
+   "title": "Ryska missiler slår mot Kiev efter att juldirektivet har upphört",
+   "summary": "Ryska ballistiska missiler träffade Kyiv kort efter att ett 48-timmars julfredsavtal löpt ut. Rapporter tyder på att minst en person dödades och att 13 till 25 personer sårades över hela Ukraina. Anfallen ägde rum efter det första av tre planerade helgfredsavtal mellan Ryssland och Ukraina.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "bb1359b0a680": {
+   "title": "Minst 14 döda i brand i äldreboende i södra Brasilien",
+   "summary": "En brand i ett äldreboende i Porto Belo, delstaten Santa Catarina, södra Brasilien, ledde till minst 14 dödsfall och att åtta andra skadades. Den militära brandkåren i Santa Catarina ingrep vid branden på julafton.",
+   "whyItMatters": null,
+   "location": "Brasilien"
+  },
+  "35cb8314ecbc": {
+   "title": "Boko Haram-attack dödar 56 tsjadiska soldater i Chade-sjöregionen",
+   "summary": "En attack av Boko Haram-militanter mot en tchadisk militärpatrull i Chadseesregionen resulterade i att 56 soldater dödades och 145 sårades, enligt den tchadiska armén. Armén uppgav också att mer än 200 militanter dödades under striderna. President Mahamat Idriss Deby uppgav att de militanter som dödade soldaterna flydde till Niger.",
+   "whyItMatters": "Anfallet kommer mitt i en återkomst av jihadistisk våld som drabbar flera västafrikanska länder.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistan förbjuder Al Jazeera att verka i landet",
+   "summary": "Pakistan har avbrutit Al Jaziras verksamhet och stängt dess byrå i Islamabad. Pakistans informationsministerium uppger att beslutet berodde på att nätverket inte uppfyllde tillsynskraven, medan Al Jazeera uppger att åtgärden undergräver pressfriheten.",
+   "whyItMatters": "Stängningen kom efter kritik från regeringen mot sändarens bevakning av en separatistattack mot ett gruvprojekt som resulterade i åtta dödsfall.",
+   "location": "Pakistan"
+  },
+  "b3b6b242df80": {
+   "title": "Ebola-dödssiffran överstiger 7 000 i utbrottet i Demokratiska republiken Kongo",
+   "summary": "Regeringsdata visar att ebolautbrottet i Demokratiska republiken Kongo har lett till mer än 7 000 dödsfall. Detta är Kongos 17:e utbrott, som har pågått sedan den 15 maj. Medicinska experter har uttryckt oro över övervakningen och tillgången till vård i provinsen Nord-Kivu.",
+   "whyItMatters": "Utbrottet orsakas av en ebolasyte som för närvarande inte har någon godkänd vaccin eller behandling.",
+   "location": "Demokratiska republiken Kongo"
+  },
+  "9dbcb4444398": {
+   "title": "Hezbollah genomför den längsta sit-insen hittills och blockerar tillgången till Beiruts flygplats",
+   "summary": "Hizbollah-anhängare genomförde på lördagen sin längsta sittstrejk hittills utanför Beiruts flygplats och blockerade resenärernas tillträde. Protesterna är en del av veckor långa demonstrationer mot libanesiska myndigheter. Gruppen kräver frigivning av personer som hålls frihetsberövade på grund av beslagtagna sprängämnen samt upphävande av ett förbud i mars mot dess militära och säkerhetsrelaterade verksamhet.",
+   "whyItMatters": "Den libanesiska regeringen försöker avväpna gruppen, som motsätter sig detta försök.",
+   "location": "Libanon"
+  },
+  "edc19583fd1c": {
+   "title": "Amerikansk krigsfartyg iakttaget utanför Kubas kust mitt i ökande spänningar",
+   "summary": "Det amerikanska flottans krigsfartyg USS Hershel \"Woody\" Williams spårades utanför Kubas kust på julafton. Passagerare ombord på ett kryssningsfartyg rapporterade att de hade sett fartyget, som observerades nära Playa Covarrubias och bar minst fyra MH-60-helikoptrar.",
+   "whyItMatters": "Iakttagelsen har förstärkt farhågorna för en potentiell amerikansk militärattack mot den kommunistiskt styrda ön i takt med ökande spänningar mellan Washington och Havanna.",
+   "location": "Kuba"
+  }
+ }
+}

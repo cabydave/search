@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "ro",
+ "date": "2026-12-27",
+ "overview": "Evenimentele globale de astăzi includ tensiuni militare continue în Orientul Mijlociu, inclusiv atacuri în Liban și proteste în Israel. Alte evoluții semnificative includ un incendiu mortal în Brazilia, o epidemie de Ebola în Republica Democratică Congo și activitate militară care implică Finlanda și Rusia.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Protestele anti-guvernamentale împotriva noului guvern al Israelului devin violente",
+   "summary": "Mii de oameni s-au adunat pentru proteste anti-guvernamentale împotriva noului guvern al Israelului, condus de prim-ministrul Gadi Eisenkot. Demonstratiile, care uneori au vizat minoritatea arabă, au implicat confruntări cu forțele de securitate în Tel Aviv. Poliția a raportat răniți și arestări în timpul protestelor.",
+   "whyItMatters": "Protestele au implicat violență, iar unele persoane au fost arestate pentru că au amenințat funcționari aleși și au conspirat pentru omor.",
+   "location": "Israel"
+  },
+  "ac5d935b4291": {
+   "title": "Israel susține că un atac a ucis șeful statului major al Hezbollah din Liban",
+   "summary": "Forțele armate israeliene au declarat că au efectuat sâmbătă un atac aerian în zona Muntelui Liban, lângă Beirut, vizându-l pe Bilal Abu Issa, identificat ca șeful de stat major al Hezbollahului. Surse din securitatea libaneză au raportat că cel puțin o persoană a fost ucisă în atac, existând posibilitatea unor victime suplimentare. Hezbollah nu a emis un comentariu imediat.",
+   "whyItMatters": "Atacul este menționat ca fiind cel mai apropiat atac israelian de capitala Libanului din ultimele luni.",
+   "location": "Liban"
+  },
+  "46fe00b99e57": {
+   "title": "Finlanda raportează presupuse încălcări ale spațiului aerian rus după doborârea unui rachetă",
+   "summary": "Finlanda a raportat că un avion militar rusesc suspect a fost detectat deasupra Golfului Finlandei, lângă Porvoo. Acest lucru urmează unui incident din două zile înainte, când Finlanda ar fi doborât o rachetă de croazieră rusă suspectă. Ministerul Apărării al Finlandei a declarat că tratează cu seriozitate presupusa încălcare teritorială și că a început o anchetă.",
+   "whyItMatters": "NATO a declarat că va continua să-și consolideze apărările din est în urma interceptării suspectate a unei rachete rusești deasupra Finlandei.",
+   "location": "Finlanda"
+  },
+  "bd49079d331e": {
+   "title": "Rachete rusești lovesc Kievul după ce încetarea focului de la Crăciun a expirat",
+   "summary": "Rachetele balistice rusești au lovit Kievul la scurt timp după ce a expirat încetarea focului de Crăciun de 48 de ore. Rapoartele indică faptul că cel puțin o persoană a fost ucisă și între 13 și 25 de persoane au fost rănite în întreaga Ucraină. Atacurile au avut loc după prima dintre cele trei încetări ale focului planificate pentru sărbători între Rusia și Ucraina.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "bb1359b0a680": {
+   "title": "Cel puțin 14 persoane ucise într-un incendiu la un cămin de bătrâni din sudul Braziliei",
+   "summary": "Un incendiu la un cămin de bătrâni din Porto Belo, statul Santa Catarina, sudul Braziliei, a provocat cel puțin 14 decese și a rănit alți opt oameni. Serviciul militar de pompieri din Santa Catarina a intervenit la incendiul din ziua de Crăciun.",
+   "whyItMatters": null,
+   "location": "Brazilia"
+  },
+  "35cb8314ecbc": {
+   "title": "Atacul Boko Haram ucide 56 de soldați chadiani în regiunea Lacului Chad",
+   "summary": "Un atac al militanților Boko Haram asupra unei patrule militare chadiene în regiunea Lacului Chad a avut ca rezultat uciderea a 56 de soldați și rănirea a 145, potrivit armatei chadiene. Armata a declarat, de asemenea, că peste 200 de militanți au fost uciși în timpul luptelor. Președintele Mahamat Idriss Deby a declarat că militanții care au ucis soldații au fugit în Niger.",
+   "whyItMatters": "Atacul survine în contextul unei reapariții a violenței jihadiste care afectează mai multe țări din Africa de Vest.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistanul interzice Al Jazeera să opereze în țară",
+   "summary": "Pakistanul a oprit activitatea Al Jazeera și a închis biroul său din Islamabad. Ministerul informațiilor pakistanez a declarat că decizia s-a datorat faptului că rețeaua nu a îndeplinit condițiile de reglementare, în timp ce Al Jazeera a afirmat că această măsură subminează libertatea presei.",
+   "whyItMatters": "Închiderea a urmat criticilor guvernamentale privind acoperirea de către postul de televiziune a unui atac separatist asupra unui proiect minier care a avut ca rezultat opt decese.",
+   "location": "Pakistan"
+  },
+  "b3b6b242df80": {
+   "title": "Numărul deceselor din epidemia de Ebola depășește 7.000 în Republica Democrată Congo",
+   "summary": "Datele guvernamentale indică faptul că focarul de Ebola din Republica Democrată Congo a dus la peste 7.000 de decese. Acesta este al 17-lea focar din Congo, care continuă din 15 mai. Experții medicali și-au exprimat îngrijorarea cu privire la supraveghere și accesul la îngrijiri medicale în provincia Nord Kivu.",
+   "whyItMatters": "Focarul este cauzat de o specie de Ebola pentru care în prezent nu există niciun vaccin sau tratament aprobat.",
+   "location": "RDC"
+  },
+  "9dbcb4444398": {
+   "title": "Hezbollah organizează cea mai lungă protestare prin ocuparea unui loc până acum, blocând accesul la aeroportul din Beirut",
+   "summary": "Susținătorii Hezbollah au organizat sâmbătă cea mai lungă protestare prin ocuparea unui spațiu din fața aeroportului din Beirut, blocând accesul călătorilor. Protestele fac parte din săptămâni întregi de demonstrații împotriva autorităților libaneze. Grupul cere eliberarea persoanelor reținute în legătură cu explozivii confiscați și revocarea interdicției din martie asupra activităților sale militare și de securitate.",
+   "whyItMatters": "Guvernul libanez încearcă să dezarmeze grupul, care se opune acestui efort.",
+   "location": "Liban"
+  },
+  "edc19583fd1c": {
+   "title": "Navă de război americană observată în largul coastei Cubei în contextul tensiunilor crescânde",
+   "summary": "Nava de război a Marinei SUA USS Hershel „Woody” Williams a fost observată în largul coastei Cubei în ajunul Crăciunului. Pasagerii de pe o navă de croazieră au raportat că au văzut nava, care a fost observată în apropierea Playa Covarrubias și transporta cel puțin patru elicoptere MH-60.",
+   "whyItMatters": "Observația a alimentat temerile privind o posibilă lovitură militară americană asupra insulei conduse de comuniști, în contextul tensiunilor crescânde dintre Washington și Havana.",
+   "location": "Cuba"
+  }
+ }
+}

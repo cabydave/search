@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-27",
+ "overview": "Los acontecimientos globales de hoy incluyen las tensiones militares en curso en Oriente Medio, con ataques en Líbano y protestas en Israel. Otros acontecimientos significativos son un incendio mortal en Brasil, un brote de ébola en la República Democrática del Congo y actividad militar que involucra a Finlandia y Rusia.",
+ "events": {
+  "b0db20b2bd1f": {
+   "title": "Las protestas antigubernamentales contra el nuevo gobierno de Israel se vuelven violentas",
+   "summary": "Miles de personas se reunieron para protestas contra el gobierno en contra del nuevo gobierno de Israel, liderado por el primer ministro Gadi Eisenkot. Las manifestaciones, que en ocasiones tenían como objetivo a la minoría árabe, incluyeron enfrentamientos con las fuerzas de seguridad en Tel Aviv. La policía informó de heridos y detenciones durante las protestas.",
+   "whyItMatters": "Las protestas incluyeron violencia, y algunas personas fueron arrestadas por amenazar a funcionarios electos y conspirar para cometer un asesinato.",
+   "location": "Israel"
+  },
+  "ac5d935b4291": {
+   "title": "Israel afirma que un ataque mató al jefe de Estado Mayor de Hezbolá en Líbano",
+   "summary": "El ejército israelí declaró que llevó a cabo un ataque aéreo el sábado en la zona del Monte Líbano, cerca de Beirut, contra Bilal Abu Issa, identificado como jefe de Estado Mayor de Hezbolá. Fuentes de seguridad libanesas informaron de que al menos una persona murió en el ataque, con posibilidad de más víctimas. Hezbolá no ha emitido un comentario inmediato.",
+   "whyItMatters": "El ataque se registra como el más cercano de Israel a la capital libanesa en varios meses.",
+   "location": "Líbano"
+  },
+  "46fe00b99e57": {
+   "title": "Finlandia informa de presuntas violaciones del espacio aéreo ruso tras derribar un misil",
+   "summary": "Finlandia informó de que se había detectado un presunto avión militar ruso sobre el golfo de Finlandia, cerca de Porvoo. Esto ocurre tras un incidente ocurrido dos días antes, en el que, según se informó, Finlandia derribó un presunto misil de crucero ruso. El Ministerio de Defensa finlandés declaró que toma en serio la presunta violación territorial y que se ha iniciado una investigación.",
+   "whyItMatters": "La OTAN declaró que seguirá reforzando sus defensas orientales tras el presunto misil ruso derribado sobre Finlandia.",
+   "location": "Finlandia"
+  },
+  "bd49079d331e": {
+   "title": "Misiles rusos atacan Kiev tras finalizar el alto el fuego navideño",
+   "summary": "Misiles balísticos rusos alcanzaron Kiev poco después de que expirara un alto el fuego navideño de 48 horas. Los informes indican que al menos una persona murió y entre 13 y 25 resultaron heridas en toda Ucrania. Los ataques se produjeron tras el primero de tres alto el fuegos festivos previstos entre Rusia y Ucrania.",
+   "whyItMatters": null,
+   "location": "Ucrania"
+  },
+  "bb1359b0a680": {
+   "title": "Al menos 14 muertos en un incendio en un asilo de ancianos en el sur de Brasil",
+   "summary": "Un incendio en un asilo de ancianos en Porto Belo, estado de Santa Catarina, en el sur de Brasil, dejó al menos 14 muertos y ocho heridos. El cuerpo de bomberos militar de Santa Catarina respondió al incendio ocurrido el Día de Navidad.",
+   "whyItMatters": null,
+   "location": "Brasil"
+  },
+  "35cb8314ecbc": {
+   "title": "Ataque de Boko Haram mata a 56 soldados chadianos en la región del lago Chad",
+   "summary": "Un ataque de militantes de Boko Haram contra una patrulla militar chadiana en la región del lago Chad dejó 56 soldados muertos y 145 heridos, según el ejército chadiano. El ejército también afirmó que más de 200 militantes murieron durante los combates. El presidente Mahamat Idriss Deby declaró que los militantes que mataron a los soldados huyeron a Níger.",
+   "whyItMatters": "El ataque se produce en medio de un resurgimiento de la violencia yihadista que afecta a varias naciones de África Occidental.",
+   "location": "Chad"
+  },
+  "c519a24ef0c1": {
+   "title": "Pakistán prohíbe a Al Jazeera operar en el país",
+   "summary": "Pakistán ha suspendido las operaciones de Al Jazeera y cerrado su oficina en Islamabad. El Ministerio de Información paquistaní declaró que la decisión se debió a que la cadena no cumplía las condiciones regulatorias, mientras que Al Jazeera afirmó que esta medida socava la libertad de prensa.",
+   "whyItMatters": "El cierre se produjo tras las críticas del gobierno respecto a la cobertura por parte de la emisora de un ataque separatista contra un proyecto minero que dejó ocho muertos.",
+   "location": "Pakistán"
+  },
+  "9dbcb4444398": {
+   "title": "Hezbolá lleva a cabo la protesta sentada más larga hasta la fecha y bloquea el acceso al aeropuerto de Beirut",
+   "summary": "Los partidarios de Hezbolá protagonizaron el sábado la manifestación sentada más larga hasta la fecha frente al aeropuerto de Beirut, bloqueando el acceso de los viajeros. Las protestas forman parte de semanas de manifestaciones contra las autoridades libanesas. El grupo exige la liberación de personas detenidas por explosivos incautados y la revocación de la prohibición de marzo sobre sus actividades militares y de seguridad.",
+   "whyItMatters": "El gobierno libanés busca desarmar al grupo, que se opone a este esfuerzo.",
+   "location": "Líbano"
+  },
+  "edc19583fd1c": {
+   "title": "Buque de guerra estadounidense avistado frente a la costa cubana en medio del aumento de las tensiones",
+   "summary": "El buque de guerra de la Marina de los Estados Unidos USS Hershel \"Woody\" Williams fue avistado frente a las costas de Cuba en vísperas de Navidad. Pasajeros de un crucero informaron haber visto el buque, que fue observado cerca de Playa Covarrubias y transportaba al menos cuatro helicópteros MH-60.",
+   "whyItMatters": "El avistamiento ha avivado los temores a un posible ataque militar estadounidense contra la isla gobernada por comunistas, en medio de las crecientes tensiones entre Washington y La Habana.",
+   "location": "Cuba"
+  }
+ }
+}
