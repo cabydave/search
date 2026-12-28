@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-27",
- "overview": "A mai globális események között szerepelnek a Közel-Keleten folyamatosan fennálló katonai feszültségek, beleértve a Libanonban elkövetett támadásokat és az Izraelben zajló tiltakozásokat. További jelentős események közé tartozik egy halálos tűz Brazíliában, egy ebola-járvány a Kongói Demokratikus Köztársaságban, valamint Oroszországot és Finnországot érintő katonai tevékenység.",
+ "date": "2026-12-28",
+ "overview": "A mai globális események közé tartoznak több ország politikai fejleményei, például egy elnökválasztás Szerbiában és tiltakozások Izraelben. A nemzetközi feszültségek szintén nyilvánvalóak: jelentések szólnak katonai műveletekről Ukrajnában és Libanonban, emellett az Egyesült Államok politikai bejelentései is napvilágot láttak.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Az Izrael új kormánya elleni kormányellenes tüntetések erőszakossá válnak",
-   "summary": "Több ezer ember gyűlt össze Izrael új kormánya elleni kormányellenes tüntetésekre, amelyet Gadi Eisenkot miniszterelnök vezet. A tüntetések, amelyek néha az arab kisebbséget célozták, összecsapásokkal jártak a biztonsági erőkkel Tel-Avivban. A rendőrség arról számolt be, hogy a tüntetések során sérülések és letartóztatások történtek.",
-   "whyItMatters": "A tiltakozások erőszakkal jártak; egyes személyeket letartóztattak választott tisztviselők fenyegetése és gyilkossági szándék szövésége miatt.",
+  "fa418385dfca": {
+   "title": "Legalább 21 ember halt meg tömegsűrűsödés következtében a francia rapperről szóló koncert előtt Kamerunban",
+   "summary": "Legalább 21 ember halt meg, és 31 ember sérült meg egy tömegsűrűsödés során egy stadionban Yaoundéban, Kamerunban, a francia rapperről Tiakoláról szóló koncert előtt. A tömegsűrűsödés akkor történt, amikor a rajongók megpróbáltak belépni a helyszínre. Egy kormányminiszter azt nyilatkozta, hogy több koncertlátogató érkezett, mint amennyi a stadion kapacitása volt.",
+   "whyItMatters": null,
+   "location": "Kamerun"
+  },
+  "015d7d585574": {
+   "title": "A diákok támogatta jelölt, Radomir Saicic győzelmet hirdet a szerb elnökválasztáson",
+   "summary": "Radomir Saicic, kémia professzor és a Diáklista mozgalom által támogatott jelölt vasárnap győzelmet hirdetett Szerbia elnökválasztásán. Saicic jelentős részt szerezte a szavazatokból; az előzetes adatok 83,7% és 86,6% közötti arányokat említenek. Ez a választás a Diáklista mozgalom októberi parlamenti győzelmét követte.",
+   "whyItMatters": "A választás a diákmozgalom történelmi politikai fordulatán épül, amely a hosszú ideig hatalmon lévő nacionalista párt megdöntéséhez vezetett.",
+   "location": "Szerbia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Netanjahu-párti támogatók összecsapnak a rendőrséggel a tel-avivi tiltakozásokon",
+   "summary": "Netanjahu-párti támogatók összecsaptak a rendőrséggel Tel-Avivban tartott tiltakozások során Gadi Eisenkot miniszterelnök által vezetett új izraeli kormány ellen. Az összecsapásokban tüntetők és rendőrök vettek részt, és egy jelentés szerint tucatnyian sérültek meg, köztük legalább 31 ember. Benjamin Netanjahu volt miniszterelnök arra szólította fel a támogatóit, hogy folytassák a tiltakozást addig, amíg az új kormányt nem fosztják meg hatalmától.",
+   "whyItMatters": "A tiltakozások rávilágítanak Izrael jelentős politikai megosztottságára az előző és a jelenlegi miniszterelnök támogatói között.",
    "location": "Izrael"
   },
-  "ac5d935b4291": {
-   "title": "Izrael állítása szerint a támadás megölte a Hezbollah főparancsnokát Libanonban",
-   "summary": "Az izraeli hadsereg közölte, hogy szombaton légitámadást hajtott végre Bejrút közelében, a Libanoni-hegység területén, Bilal Abu Issa ellen, akit a Hezbollah főparancsnokaként azonosítottak. Libanoni biztonsági források szerint a támadásban legalább egy ember halt meg, további áldozatok lehetőségével. A Hezbollah nem adott ki azonnali kommentárt.",
-   "whyItMatters": "A támadást Izrael több hónapja a libanoni fővárosnak legközelebbi támadásaként jegyezték fel.",
+  "2aab92a47578": {
+   "title": "Izrael támad egy magas rangú Hezbollah-parancsnokot Libanonban",
+   "summary": "Az izraeli hadsereg lépést tett Libanonban, amely során megölték Bilal Abu Issát, akiről az Izraeli Védelmi Erők szerint a Hezbollah katonai főparancsnoka volt. A Hezbollah azt nyilatkozta, hogy a parancsnok megölésének „veszélyes következményei” lennének Libanonra és a régióra.",
+   "whyItMatters": "A támadást Izrael új vezetése alatt történt első ilyen, Hezbollah magas rangú személyének meggyilkolásaként jelentették.",
    "location": "Libanon"
   },
-  "46fe00b99e57": {
-   "title": "Finnország jelentett gyanús orosz légtérbe való behatolásokat rakéta lelövése után",
-   "summary": "Finnország jelentette, hogy gyanús orosz katonai repülőgépet észleltek a Finn-öböl felett, Porvoo közelében. Ez egy két nappal korábbi esemény után történik, amikor Finnország szerint lelőtt egy gyanús orosz szállítórakétát. A finn védelmi minisztérium közölte, hogy komolyan veszi a gyanús területi megsértést, és vizsgálat indult.",
-   "whyItMatters": "A NATO közölte, hogy folytatni fogja keleti védelmének erősítését a Finnország felett lelőttnek vélt orosz rakéta után.",
-   "location": "Finnország"
+  "15d3620363f5": {
+   "title": "Trump nem írja alá a kínai chiptörvényt, de engedélyezi, hogy törvényerőre jusson",
+   "summary": "Az Egyesült Államok elnöke, Donald Trump vasárnap azt nyilatkozta, hogy nem írja alá a Kínára összpontosító chippiaci ellenőrzési törvényjavaslatot, de engedni fogja, hogy anélkül lépjen hatályba, hogy aláírta volna. A chipek kivitelére vonatkozó ellenőrzéseket szigorító törvényjavaslatot a Kongresszus e hónap elején fogadta el.",
+   "whyItMatters": "Trump azt nyilatkozta, hogy a jogszabály „rossz irányba mutató”, és „súlyos kárt” okozna az Egyesült Államok–Kína kapcsolatainak.",
+   "location": "Egyesült Államok"
   },
-  "bd49079d331e": {
-   "title": "Orosz rakéták csapnak le Kijevre a karácsonyi fegyverszünet vége után",
-   "summary": "Orosz ballisztikus rakéták csaptak le Kijevre röviddel azután, hogy lejárt a 48 órás karácsonyi fegyverszünet. Jelentések szerint Ukrajna területén legalább egy ember halt meg, és 13–25 ember sérült meg. A támadások a Oroszország és Ukrajna között tervezett három ünnepi fegyverszünet elsőjét követően történtek.",
+  "dd24afc0025e": {
+   "title": "Az amerikai törvényhozók figyelmeztetnek Kuba elleni katonai fellépés ellen a feszültségek közepette",
+   "summary": "Az amerikai törvényhozók figyelmeztettek arra, hogy Donald Trump elnök ne folytasson katonai akciót Kuba ellen fokozódó feszültségek közepette. Aggodalmak merültek fel egy amerikai hadihajó sziget partjaitól távoli jelenléte, valamint az amerikai erők nemrégiben végrehajtott katonai gyakorlatai miatt. Trump elnök kijelentette, hogy Washingtonnak van lehetősége Kuba felszabadítására, és aggodalmát fejezte ki Kuba növekvő drón- és rakétaparkja miatt.",
+   "whyItMatters": "A törvényhozók kijelentették, hogy a Kongresszus jóváhagyása nélküli támadás illegális lenne, és a Egyesült Államokat konfliktusba sodorhatná.",
+   "location": "Kuba"
+  },
+  "71e1401a7f58": {
+   "title": "Orosz támadások legalább 12 ember halálát okozták Ukrajnában drónbevetések közepette",
+   "summary": "Vasárnap tisztviselők szerint az Oroszország által Ukrajna területén végrehajtott támadások legalább 12 halálesettel jártak. A szomszédos országok, köztük Moldova és Lengyelország, drónbalesetekről és légtérbe való behatolásokról számoltak be. Volodimir Zelenszkij ukrán elnök azt nyilatkozta, hogy Oroszország az elmúlt héten több mint 1750 támadódrónnal és közel 1000 vezérelt légi bombával lőtt.",
    "whyItMatters": null,
    "location": "Ukrajna"
   },
-  "bb1359b0a680": {
-   "title": "Legalább 14 ember halt meg Dél-Brazíliában egy idősek otthonában történt tűzesetben",
-   "summary": "Tűz tört ki egy idősek otthonában Porto Belóban, Santa Catarina államban, Dél-Brazíliában; legalább 14 haláleset történt, és további nyolcan sérültek meg. A Santa Catarina katonai tűzoltósága reagált a karácsonnapi napon kitört tűzre.",
+  "3561173de750": {
+   "title": "Bangladesz azonnali letartóztatásra figyelmeztet, miután a hatalomból kiszorított Hasina miniszterelnök Indiaból történő visszatérését tervezi",
+   "summary": "A hatalomból kiszorított bangladesi miniszterelnök, Sheikh Hasina hétfőn tervezi, hogy Indiában töltött száműzetéséből visszatér Bangladesbe. Az ország főügyésze figyelmeztetett, hogy Hasinát visszatérésekor azonnal letartóztatják, annak ellenére, hogy pártja kijelentette: átlépni kívánja a határt.",
+   "whyItMatters": "Hasinát távollétében halálbüntetésre ítélték emberiség elleni bűncselekmények miatt, amelyek összefüggnek a 2024-es tüntetők elleni fellépéssel; ezeket az vádakat tagadja.",
+   "location": "Bangladesz"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump végrehajtási rendeletet tervez, amely betiltaná az Egyesült Államok szomáliai pénzátutalásait",
+   "summary": "Az Egyesült Államok elnöke, Donald Trump bejelentette, hogy végrehajtási rendeletet kíván kiadni, amely tilalmazza az Egyesült Államokból Somáliába irányuló pénzátutalásokat. Az elnök azt állította, hogy a somáliai bevándorlók által küldött pénz bűnözőkhöz, terroristákhoz és radikális dzsihádistákhoz jut, bár semmilyen bizonyítékot nem mutatott be.",
    "whyItMatters": null,
-   "location": "Brazília"
+   "location": "Szomália"
   },
-  "35cb8314ecbc": {
-   "title": "A Boko Haram támadása 56 csádi katonát ölt meg a Csád-tó régióban",
-   "summary": "A csádi hadsereg szerint a Boko Haram harcosainak csádi katonai őrörségre tett támadása következtében 56 katona halt meg, és 145 sebesült meg a Csád-tó régióban. A hadsereg azt is közölte, hogy a harcok során több mint 200 harcos halt meg. Mahamat Idriss Deby elnök azt nyilatkozta, hogy a katonákat megölő harcosok Nigériába menekültek.",
-   "whyItMatters": "A támadás olyan időben történik, amikor újra fellendül a dzsihádista erőszak, amely több nyugat-afrikai országot érint.",
-   "location": "Csád"
-  },
-  "c519a24ef0c1": {
-   "title": "Pakisztán betiltja, hogy az Al Jazeera a országban működjön",
-   "summary": "Pakisztán felfüggesztette az Al Jazeera működését, és bezárta annak iszlámábádi irodáját. A pakisztáni információs minisztérium azt közölte, hogy a döntés annak köszönhető, hogy a hálózat nem felelt meg a szabályozási feltételeknek, míg az Al Jazeera szerint a lépés aláássa a sajtószabadságot.",
-   "whyItMatters": "A bezárás a kormány kritikáját követte a műsorszolgáltató egy szeparatista támadásra vonatkozó beszámolása kapcsán, amely egy bányaprojekt ellen történt, és nyolc halálesettel járt.",
-   "location": "Pakisztán"
-  },
-  "b3b6b242df80": {
-   "title": "Az Ebola áldozatainak száma meghaladta a 7000-et a Kongói Demokratikus Köztársaságban tartó járványban",
-   "summary": "A kormányzati adatok szerint a kongói Demokratikus Köztársaságban kitört ebola-járvány több mint 7000 halálesethez vezetett. Ez Kongó 17. járványa, amely május 15 óta tart. Az orvosi szakértők aggodalmukat fejezték ki Északi Kivu tartományban a megfigyelés és az egészségügyi ellátáshoz való hozzáférés miatt.",
-   "whyItMatters": "A kitörést egy ebola-faj okozza, amelyre jelenleg nem létezik jóváhagyott védőoltás vagy kezelés.",
-   "location": "DK Kongó"
-  },
-  "9dbcb4444398": {
-   "title": "A Hezbollah eddigi leghosszabb tüntetőülést szervezi, blokkolva a bejrúti repülőtérhez való hozzáférést",
-   "summary": "A Hezbollah támogatói szombaton tartották eddigi leghosszabb ülősztrájkjukat Bejrút repülőterének előtt, megakadályozva az utazók bejutását. A tiltakozások hetek óta tartó tüntetések részei a libanoni hatóságok ellen. A csoport követeli azok szabadon bocsátását, akiket elkobzott robbanóanyagok miatt tartóztattak le, valamint márciusban elrendelt katonai és biztonsági tevékenységeire vonatkozó tilalom visszavonását.",
-   "whyItMatters": "A libanoni kormány arra törekszik, hogy felszámolja a csoport fegyverzetét, amely ellenzi ezt a törekvést.",
-   "location": "Libanon"
-  },
-  "edc19583fd1c": {
-   "title": "Egy amerikai hadihajót észleltek a kubai partoknál növekvő feszültség közepette",
-   "summary": "Az Egyesült Államok Haditengerészetének USS Hershel „Woody” Williams hadihajóját karácsonyeste a Kuba partjai előtt észlelték. Egy hajóúti hajón utazók jelentették, hogy látták a hajót, amelyet a Playa Covarrubias közelében figyeltek meg, és amely legalább négy MH-60 helikoptert szállított.",
-   "whyItMatters": "A látás megerősítette a félelmeket egy lehetséges amerikai katonai csapástól a kommunista uralom alatt álló szigeten, miközben nőnek a feszültségek Washington és Havana között.",
-   "location": "Kuba"
+  "4c4b1a5b6de0": {
+   "title": "Ukrajna azt állítja, hogy először támadta meg orosz létesítményt kizárólag hazai rakétákkal",
+   "summary": "Volodimir Zelenszkij elnök azt nyilatkozta, hogy az ukrán erők éjszaka orosz rakétakomponenseket gyártó létesítményt támadtak kizárólag hazai rakétatechnológiával. A jelentések szerint ez a művelet különféle rakétákat foglalt magában, többek között az FP-7 ballisztikus rakétát is.",
+   "whyItMatters": "Egyesek egy mérföldkőnek tekintik a támadást Ukrajna saját ballisztikus rakétáinak fejlesztésére irányuló erőfeszítésében és Oroszországgal szembeni lemaradásának csökkentésében.",
+   "location": "Ukrajna"
   }
  }
 }

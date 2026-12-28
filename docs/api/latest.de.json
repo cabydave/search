@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-27",
- "overview": "Zu den globalen Ereignissen des Tages gehören anhaltende militärische Spannungen im Nahen Osten, darunter Angriffe im Libanon und Proteste in Israel. Weitere bedeutende Entwicklungen umfassen ein tödliches Feuer in Brasilien, einen Ebola-Ausbruch in der Demokratischen Republik Kongo sowie militärische Aktivitäten mit Beteiligung Finnlands und Russlands.",
+ "date": "2026-12-28",
+ "overview": "Zu den globalen Ereignissen des Tages gehören politische Entwicklungen in mehreren Ländern, wie eine Präsidentschaftswahl in Serbien und Proteste in Israel. Auch die internationalen Spannungen sind deutlich erkennbar, mit Berichten über militärische Aktionen in der Ukraine und im Libanon sowie mit politischen Ankündigungen aus den Vereinigten Staaten.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Regierungsfeindliche Proteste gegen die neue israelische Regierung werden gewalttätig",
-   "summary": "Tausende Menschen versammelten sich zu regierungsfeindlichen Protesten gegen die neue Regierung Israels unter der Führung von Premierminister Gadi Eisenkot. Bei den Demonstrationen, die manchmal die arabische Minderheit ins Visier nahmen, kam es in Tel Aviv zu Zusammenstößen mit Sicherheitskräften. Die Polizei meldete Verletzte und Festnahmen während der Proteste.",
-   "whyItMatters": "Bei den Protesten kam es zu Gewalt; mehrere Personen wurden festgenommen, weil sie gewählte Amtsträger bedroht und einen Mord geplant hatten.",
+  "fa418385dfca": {
+   "title": "Mindestens 21 Tote bei Massenpanik vor Konzert eines französischen Rappers in Kamerun",
+   "summary": "Mindestens 21 Menschen wurden getötet und 31 verletzt, als es bei einem Konzert des französischen Rappers Tiakola in einem Stadion in Yaoundé, Kamerun, zu einer Massenpanik kam. Die Panik ereignete sich, als Fans versuchten, die Veranstaltungstätte zu betreten. Ein Regierungsminister erklärte, dass mehr Konzertbesucher eingetroffen seien als die Kapazität des Stadions.",
+   "whyItMatters": null,
+   "location": "Kamerun"
+  },
+  "015d7d585574": {
+   "title": "Von Studierenden unterstützter Kandidat Radomir Saicic erklärt sich im serbischen Präsidentschaftswahlkampf zum Sieger",
+   "summary": "Radomir Saicic, ein Chemieprofessor und Kandidat mit Unterstützung der Bewegung Studentenliste, erklärte am Sonntag seinen Sieg bei der Präsidentschaftswahl in Serbien. Saicic gewann einen beträchtlichen Teil der Stimmen; vorläufige Daten nennen Zahlen zwischen 83,7 % und 86,6 %. Diese Wahl folgte auf den parlamentarischen Sieg der Bewegung Studentenliste im Oktober.",
+   "whyItMatters": "Die Wahl baut auf der historischen politischen Wende der Studentenbewegung auf, die zum Sturz der lange regierenden nationalistischen Partei führte.",
+   "location": "Serbien"
+  },
+  "0cf5a5946d9e": {
+   "title": "Pro-Netanjahu-Anhänger geraten bei Protesten in Tel Aviv mit der Polizei aneinander",
+   "summary": "Anhänger von Netanjahu gerieten während Demonstrationen in Tel Aviv gegen die neue israelische Regierung unter der Führung von Premierminister Gadi Eisenkot mit der Polizei aneinander. Bei den Zusammenstößen waren Demonstranten und Polizisten beteiligt; laut einem Bericht wurden Dutzende verletzt, darunter mindestens 31 Personen. Der ehemalige Premierminister Benjamin Netanjahu hat seine Anhänger aufgerufen, weiter zu protestieren, bis die neue Regierung gestürzt ist.",
+   "whyItMatters": "Die Proteste unterstreichen die erhebliche politische Spaltung in Israel zwischen den Anhängern des ehemaligen und des amtierenden Premierministers.",
    "location": "Israel"
   },
-  "ac5d935b4291": {
-   "title": "Israel behauptet, ein Angriff habe den Stabschef der Hisbollah im Libanon getötet",
-   "summary": "Das israelische Militär erklärte, es habe am Samstag einen Luftangriff im Gebiet des Libanonbergs nahe Beirut durchgeführt, der Bilal Abu Issa zum Ziel hatte, der als Stabschef der Hisbollah identifiziert wird. Libanesische Sicherheitsquellen berichteten, dass bei dem Angriff mindestens eine Person getötet wurde, wobei weitere Todesopfer möglich seien. Die Hisbollah hat keine unmittelbare Stellungnahme abgegeben.",
-   "whyItMatters": "Der Angriff gilt als der dem libanesischen Hauptstadt am nächsten kommende israelische Angriff seit mehreren Monaten.",
+  "2aab92a47578": {
+   "title": "Israel greift hochrangigen Hisbollah-Kommandeur im Libanon an",
+   "summary": "Das israelische Militär führte einen Angriff im Libanon durch, bei dem Bilal Abu Issa getötet wurde; die israelischen Verteidigungsstreitkräfte identifizierten ihn als militärischen Stabschef der Hisbollah. Die Hisbollah erklärte, die Tötung des Kommandeurs werde „gefährliche Folgen“ für den Libanon und die Region haben.",
+   "whyItMatters": "Der Anschlag wurde als der erste solche Mord an einer hochrangigen Hezbollah-Figur unter der neuen israelischen Führung gemeldet.",
    "location": "Libanon"
   },
-  "46fe00b99e57": {
-   "title": "Finnland meldet mutmaßliche Verletzungen des russischen Luftraums nach Abschuss einer Rakete",
-   "summary": "Finnland meldete, dass ein mutmaßliches russisches Militärflugzeug über der Finnischen Bucht nahe Porvoo erfasst worden sei. Dies folgt auf einen Vorfall zwei Tage zuvor, bei dem Finnland Berichten zufolge eine mutmaßliche russische Marschflugkörper abgeschossen habe. Das finnische Verteidigungsministerium erklärte, es nehme die mutmaßliche territoriale Verletzung ernst, und eine Untersuchung sei eingeleitet worden.",
-   "whyItMatters": "Die NATO erklärte, sie werde ihre Verteidigung im Osten weiter ausbauen, nachdem ein mutmaßlicher russischer Raketenflug über Finnland abgeschossen wurde.",
-   "location": "Finnland"
+  "15d3620363f5": {
+   "title": "Trump wird den chinesischen Chip-Gesetzentwurf nicht unterzeichnen, wird aber zulassen, dass er Gesetz wird",
+   "summary": "US-Präsident Donald Trump erklärte am Sonntag, er werde das auf China ausgerichtete Gesetz zur Chipkontrolle nicht unterzeichnen, es aber ohne seine Unterschrift in Kraft treten lassen. Der Gesetzentwurf, der die Chipexportkontrollen verschärft, wurde Anfang dieses Monats vom Kongress verabschiedet.",
+   "whyItMatters": "Trump erklärte, die Gesetzgebung sei „falsch ausgerichtet“ und würde den US-chinesischen Beziehungen „ernsten Schaden“ zufügen.",
+   "location": "Vereinigte Staaten"
   },
-  "bd49079d331e": {
-   "title": "Russische Raketen treffen Kiew, nachdem der Waffenstillstand nach Weihnachten endet",
-   "summary": "Russische ballistische Raketen trafen Kiew kurz nach Ablauf einer 48-stündigen Weihnachtsfeuerpause. Berichten zufolge wurde mindestens eine Person getötet und 13 bis 25 Menschen in der gesamten Ukraine verletzt. Die Angriffe erfolgten nach der ersten von drei geplanten Feiertagswaffenruhen zwischen Russland und der Ukraine.",
+  "dd24afc0025e": {
+   "title": "US-Gesetzgeber warnen angesichts der Spannungen vor militärischen Maßnahmen gegen Kuba",
+   "summary": "US-Gesetzgeber haben davor gewarnt, dass Präsident Donald Trump angesichts verschärfter Spannungen militärische Maßnahmen gegen Kuba ergreift. Bedenken wurden wegen der Anwesenheit eines US-Kriegsschiffs vor der Küste der Insel sowie wegen jüngster Militärübungen der US-Streitkräfte geäußert. Präsident Trump hat erklärt, Washington habe die Chance, Kuba zu befreien, und Bedenken wegen Kubas wachsendem Arsenal an Drohnen und Raketen zum Ausdruck gebracht.",
+   "whyItMatters": "Gesetzgeber haben erklärt, dass ein Angriff ohne Zustimmung des Kongresses illegal wäre und die Vereinigten Staaten in einen Konflikt stürzen könnte.",
+   "location": "Kuba"
+  },
+  "71e1401a7f58": {
+   "title": "Russische Angriffe töten mindestens 12 Menschen in der Ukraine – während Drohnen eindringen",
+   "summary": "Russische Angriffe in der gesamten Ukraine führten laut Beamten am Sonntag zu mindestens 12 Todesfällen. Nachbarländer, darunter Moldau und Polen, meldeten Abstürze von Drohnen sowie Eindringungen in den Luftraum. Der ukrainische Präsident Wolodymyr Selenskyj erklärte, Russland habe in der vergangenen Woche mehr als 1.750 Angriffsdrohnen und fast 1.000 gelenkte Luftbomben eingesetzt.",
    "whyItMatters": null,
    "location": "Ukraine"
   },
-  "bb1359b0a680": {
-   "title": "Mindestens 14 Tote bei Brand in Altenheim im Süden Brasiliens",
-   "summary": "Ein Brand in einem Altenheim in Porto Belo im Bundesstaat Santa Catarina im Süden Brasiliens führte zu mindestens 14 Todesopfern und verletzte acht weitere Menschen. Die Feuerwehr der Streitkräfte von Santa Catarina rückte zum Brand am Weihnachtstag aus.",
+  "3561173de750": {
+   "title": "Bangladesch warnt vor sofortiger Verhaftung, da die abgesetzte Premierministerin Hasina ihre Rückkehr aus Indien plant",
+   "summary": "Die abgesetzte bangladeschische Premierministerin Sheikh Hasina plant, am Montag aus dem Exil in Indien nach Bangladesch zurückzukehren. Der Generalstaatsanwalt des Landes hat gewarnt, dass Hasina bei ihrer Rückkehr unverzüglich festgenommen werde, trotz der von ihrer Partei bekundeten Absicht, die Grenze zu überqueren.",
+   "whyItMatters": "Hasina wurde in Abwesenheit zum Tode verurteilt wegen Verbrechen gegen die Menschlichkeit im Zusammenhang mit einer Repression gegen Demonstranten im Jahr 2024; diese Anklage bestreitet sie.",
+   "location": "Bangladesch"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump plant eine Exekutivanordnung, um US-Überweisungen nach Somalia zu verbieten",
+   "summary": "Der US-Präsident Donald Trump kündigte Pläne an, eine Exekutivverordnung zu erlassen, die Geldüberweisungen aus den Vereinigten Staaten nach Somalia verbietet. Der Präsident behauptete, dass Geld, das von somalischen Einwanderern geschickt werde, Kriminelle, Terroristen und radikale Dschihadisten erreiche, obwohl keine Beweise vorgelegt wurden.",
    "whyItMatters": null,
-   "location": "Brasilien"
+   "location": "Somalia"
   },
-  "35cb8314ecbc": {
-   "title": "Angriff von Boko Haram tötet 56 tschadische Soldaten in der Region am Tschadsee",
-   "summary": "Ein Angriff von Boko-Haram-Kämpfern auf eine tschadische Militärpatrouille in der Region des Tschadsees führte laut der tschadischen Armee dazu, dass 56 Soldaten getötet und 145 verwundet wurden. Die Armee erklärte zudem, dass während der Kämpfe mehr als 200 Kämpfer getötet wurden. Präsident Mahamat Idriss Deby erklärte, die Kämpfer, die die Soldaten getötet hätten, seien nach Niger geflohen.",
-   "whyItMatters": "Der Angriff erfolgt vor dem Hintergrund eines Wiederaufflammens jihadistischer Gewalt, das mehrere westafrikanische Staaten betrifft.",
-   "location": "Chad"
-  },
-  "c519a24ef0c1": {
-   "title": "Pakistan verbietet Al Jazeera, im Land tätig zu sein",
-   "summary": "Pakistan hat die Aktivitäten von Al Jazeera eingestellt und sein Büro in Islamabad geschlossen. Das pakistanische Informationsministerium erklärte, die Entscheidung sei darauf zurückzuführen, dass das Netzwerk die regulatorischen Voraussetzungen nicht erfülle, während Al Jazeera erklärte, dieser Schritt untergrabe die Pressefreiheit.",
-   "whyItMatters": "Die Schließung erfolgte nach Kritik der Regierung an der Berichterstattung des Senders über einen Angriff Separatisten auf ein Bergbauvorhaben, bei dem acht Menschen ums Leben kamen.",
-   "location": "Pakistan"
-  },
-  "b3b6b242df80": {
-   "title": "Todesopfer durch Ebola überschreiten 7.000 bei Ausbruch in der Demokratischen Republik Kongo",
-   "summary": "Regierungsdaten deuten darauf hin, dass der Ebola-Ausbruch in der Demokratischen Republik Kongo zu mehr als 7.000 Todesfällen geführt hat. Dies ist der 17. Ausbruch in Kongo, der seit dem 15. Mai andauert. Medizinische Experten haben Bedenken hinsichtlich der Überwachung und des Zugangs zur Versorgung in der Provinz Nord-Kivu geäußert.",
-   "whyItMatters": "Der Ausbruch wird durch eine Ebola-Spezies verursacht, für die derzeit weder ein zugelassenes Impfstoff noch eine zugelassene Behandlung existiert.",
-   "location": "Demokratische Republik Kongo"
-  },
-  "9dbcb4444398": {
-   "title": "Hezbollah veranstaltet längsten Sit-in bisher und blockiert den Zugang zum Flughafen Beirut",
-   "summary": "Anhänger der Hisbollah veranstalteten am Samstag den längsten Sit-in ihrer Geschichte vor dem Flughafen Beirut und blockierten den Zugang für Reisende. Die Proteste sind Teil wochenlanger Demonstrationen gegen die libanesischen Behörden. Die Gruppe fordert die Freilassung von Personen, die wegen beschlagnahmter Sprengstoffe festgehalten werden, sowie die Aufhebung eines im März verhängten Verbots ihrer militärischen und sicherheitsrelevanten Aktivitäten.",
-   "whyItMatters": "Die libanesische Regierung versucht, die Gruppe zu entwaffnen, die sich diesem Vorhaben widersetzt.",
-   "location": "Libanon"
-  },
-  "edc19583fd1c": {
-   "title": "US-Kriegsschiff vor der Küste Kubas gesichtet – angesichts zunehmender Spannungen",
-   "summary": "Das Kriegsschiff der US-Marine USS Hershel „Woody“ Williams wurde an Heiligabend vor der Küste Kubas gesichtet. Passagiere eines Kreuzfahrtschiffs berichteten, das Schiff gesehen zu haben; es wurde in der Nähe von Playa Covarrubias beobachtet und beförderte mindestens vier MH-60-Hubschrauber.",
-   "whyItMatters": "Die Sichtung hat die Befürchtungen vor einem möglichen Militärschlag der USA auf die von Kommunisten regierte Insel befeuert, während die Spannungen zwischen Washington und Havanna zunehmen.",
-   "location": "Kuba"
+  "4c4b1a5b6de0": {
+   "title": "Ukraine behauptet ersten Angriff auf russischen Standort unter ausschließlicher Nutzung heimischer Raketen",
+   "summary": "Präsident Wolodymyr Selenskyj erklärte, ukrainische Streitkräfte hätten in der Nacht eine russische Anlage für Raketenkomponenten ausschließlich mit inländischer Raketentechnologie angegriffen. Bei diesem Einsatz seien Berichten zufolge verschiedene Raketen eingesetzt worden, darunter die ballistische Rakete FP-7.",
+   "whyItMatters": "Der Angriff wird von einigen als Meilenstein in der Bemühung der Ukraine angesehen, eigene ballistische Raketen zu entwickeln und die Lücke zu Russland zu verringern.",
+   "location": "Ukraine"
   }
  }
 }

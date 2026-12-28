@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-27",
- "overview": "Os eventos globais de hoje destacam as tensões militares contínuas no Oriente Médio, incluindo ataques no Líbano e protestos em Israel. Outros acontecimentos significativos incluem um incêndio mortal no Brasil, um surto de Ebola na República Democrática do Congo e atividade militar envolvendo a Finlândia e a Rússia.",
+ "date": "2026-12-28",
+ "overview": "Os eventos globais de hoje incluem desenvolvimentos políticos em várias nações, como uma eleição presidencial na Sérvia e protestos em Israel. As tensões internacionais também são evidentes, com ações militares relatadas na Ucrânia e no Líbano, além de anúncios de políticas dos Estados Unidos.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Protestos Antigovernamentais Contra o Novo Governo de Israel Tornam-se Violentos",
-   "summary": "Milhares de pessoas se reuniram para protestos antigovernamentais contra o novo governo de Israel, liderado pelo primeiro-ministro Gadi Eisenkot. As manifestações, que às vezes tinham como alvo a minoria árabe, envolveram confrontos com as forças de segurança em Tel Aviv. A polícia informou feridos e prisões durante os protestos.",
-   "whyItMatters": "Os protestos envolveram violência, com algumas pessoas presas por ameaçar autoridades eleitas e planejar assassinato.",
+  "fa418385dfca": {
+   "title": "Pelo menos 21 mortos em esmagamento de multidão antes do show de rapper francês no Camarões",
+   "summary": "Pelo menos 21 pessoas morreram e 31 ficaram feridas durante uma aglomeração fatal em um estádio em Yaoundé, Camarões, antes de um show do rapper francês Tiakola. A tragédia ocorreu quando os fãs tentavam entrar no local. Um ministro do governo declarou que mais pessoas compareceram ao show do que a capacidade do estádio.",
+   "whyItMatters": null,
+   "location": "Camarões"
+  },
+  "015d7d585574": {
+   "title": "Candidato apoiado por estudantes, Radomir Saicic, declara vitória na eleição presidencial sérvia",
+   "summary": "Radomir Saicic, professor de química e candidato apoiado pelo movimento Lista Estudantil, declarou vitória na eleição presidencial da Sérvia no domingo. Saicic obteve uma parcela significativa dos votos, com dados preliminares indicando cifras entre 83,7% e 86,6%. Essa eleição ocorreu após a vitória parlamentar do movimento Lista Estudantil em outubro.",
+   "whyItMatters": "A eleição se baseia na mudança política histórica do movimento estudantil que levou à derrubada do partido nacionalista que governava há muito tempo.",
+   "location": "Sérvia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Apoiadores de Netanyahu Entram em Confronto com a Polícia em Protestos em Tel Aviv",
+   "summary": "Apoiadores de Netanyahu entraram em confronto com a polícia durante manifestações em Tel Aviv contra o novo governo israelense liderado pelo primeiro-ministro Gadi Eisenkot. Os confrontos envolveram manifestantes e policiais e resultaram em ferimentos em dezenas de pessoas, incluindo pelo menos 31, segundo um relatório. O ex-primeiro-ministro Benjamin Netanyahu pediu aos apoiadores que continuem protestando até que o novo governo seja derrubado.",
+   "whyItMatters": "Os protestos destacam uma divisão política significativa em Israel entre os apoiadores dos ex-primeiros-ministros e do atual primeiro-ministro.",
    "location": "Israel"
   },
-  "ac5d935b4291": {
-   "title": "Israel afirma que ataque matou chefe do Estado-Maior do Hezbollah no Líbano",
-   "summary": "Os militares israelenses declararam que realizaram um ataque aéreo na região do Monte Líbano, perto de Beirute, no sábado, visando Bilal Abu Issa, identificado como chefe do Estado-Maior do Hezbollah. Fontes de segurança libanesas informaram que pelo menos uma pessoa morreu no ataque, com possibilidade de mais vítimas. O Hezbollah não emitiu comentário imediato.",
-   "whyItMatters": "O ataque é considerado o mais próximo da capital libanesa realizado por Israel em vários meses.",
+  "2aab92a47578": {
+   "title": "Israel atinge comandante sênior do Hezbollah no Líbano",
+   "summary": "Os militares israelenses realizaram um ataque no Líbano que matou Bilal Abu Issa, identificado pelas Forças de Defesa de Israel como chefe do Estado-Maior militar do Hezbollah. O Hezbollah afirmou que o assassinato do comandante teria \"consequências perigosas\" para o Líbano e a região.",
+   "whyItMatters": "O ataque foi relatado como o primeiro assassinato desse tipo de uma figura de alto escalão do Hezbollah sob a nova liderança de Israel.",
    "location": "Líbano"
   },
-  "46fe00b99e57": {
-   "title": "Finlândia relata suspeitas de violações do espaço aéreo russo após derrubar míssil",
-   "summary": "A Finlândia informou que uma aeronave militar russa suspeita foi detectada sobre o Golfo da Finlândia, perto de Porvoo. Isso ocorre após um incidente dois dias antes, quando a Finlândia teria abatido um míssil de cruzeiro russo suspeito. O Ministério da Defesa finlandês declarou que está levando a sério a suposta violação territorial e que uma investigação foi iniciada.",
-   "whyItMatters": "A OTAN declarou que continuará a reforçar suas defesas no leste após o suposto míssil russo abatido sobre a Finlândia.",
-   "location": "Finlândia"
+  "15d3620363f5": {
+   "title": "Trump não assinará o projeto de lei chinês sobre chips, mas permitirá que se torne lei",
+   "summary": "O presidente dos EUA, Donald Trump, declarou no domingo que não assinaria a legislação de controle de chips voltada para a China, mas permitiria que ela se tornasse lei sem sua assinatura. O projeto de lei, que endurece os controles de exportação de chips, foi aprovado pelo Congresso no início deste mês.",
+   "whyItMatters": "Trump afirmou que a legislação é \"equivocada\" e causaria \"danos graves\" às relações entre os EUA e a China.",
+   "location": "Estados Unidos"
   },
-  "bd49079d331e": {
-   "title": "Mísseis russos atingem Kiev após o fim do cessar-fogo de Natal",
-   "summary": "Mísseis balísticos russos atingiram Kiev pouco depois de expirar o cessar-fogo de Natal de 48 horas. Relatos indicam que pelo menos uma pessoa morreu e entre 13 e 25 ficaram feridas em toda a Ucrânia. Os ataques ocorreram após o primeiro de três cessar-fogos festivos planejados entre Rússia e Ucrânia.",
+  "dd24afc0025e": {
+   "title": "Legisladores dos EUA alertam contra ação militar contra Cuba em meio a tensões",
+   "summary": "Legisladores dos EUA alertaram contra a possibilidade do presidente Donald Trump tomar medidas militares contra Cuba em meio ao aumento das tensões. Surgiram preocupações com a presença de um navio de guerra dos EUA ao largo da costa da ilha e com os recentes exercícios militares realizados por forças norte-americanas. O presidente Trump afirmou que Washington tem a chance de libertar Cuba e expressou preocupação com o crescente arsenal de drones e mísseis de Cuba.",
+   "whyItMatters": "Os legisladores declararam que um ataque sem aprovação do Congresso seria ilegal e poderia mergulhar os Estados Unidos em conflito.",
+   "location": "Cuba"
+  },
+  "71e1401a7f58": {
+   "title": "Ataques russos matam pelo menos 12 pessoas na Ucrânia em meio a incursões de drones",
+   "summary": "Os ataques russos em toda a Ucrânia resultaram em pelo menos 12 mortes, segundo autoridades no domingo. Países vizinhos, incluindo Moldávia e Polônia, relataram quedas de drones e incursões no espaço aéreo. O presidente ucraniano, Volodymyr Zelenskyy, declarou que a Rússia lançou mais de 1.750 drones de ataque e quase 1.000 bombas aéreas guiadas na última semana.",
    "whyItMatters": null,
    "location": "Ucrânia"
   },
-  "bb1359b0a680": {
-   "title": "Pelo menos 14 mortos em incêndio em casa de repouso no sul do Brasil",
-   "summary": "Um incêndio em uma casa de repouso em Porto Belo, no estado de Santa Catarina, no sul do Brasil, resultou em pelo menos 14 mortes e deixou outras oito pessoas feridas. O corpo de bombeiros militar de Santa Catarina atendeu ao incêndio ocorrido no dia de Natal.",
+  "3561173de750": {
+   "title": "Bangladesh adverte de prisão imediata enquanto a primeira-ministra deposta Hasina planeja retorno da Índia",
+   "summary": "A primeira-ministra deposta de Bangladesh, Sheikh Hasina, planeja retornar a Bangladesh do exílio na Índia na segunda-feira. O procurador-chefe do país alertou que Hasina será presa imediatamente ao seu retorno, apesar da intenção declarada de seu partido de atravessar a fronteira.",
+   "whyItMatters": "Hasina foi condenada à morte in absentia por crimes contra a humanidade relacionados a uma repressão de 2024 contra manifestantes, acusações que ela nega.",
+   "location": "Bangladesh"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump planeja ordem executiva para proibir remessas dos EUA à Somália",
+   "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou planos para emitir uma ordem executiva proibindo transferências de dinheiro dos Estados Unidos para a Somália. O presidente alegou que o dinheiro enviado por imigrantes somalis estava chegando a criminosos, terroristas e jihadistas radicais, embora nenhuma evidência tenha sido apresentada.",
    "whyItMatters": null,
-   "location": "Brasil"
+   "location": "Somália"
   },
-  "35cb8314ecbc": {
-   "title": "Ataque do Boko Haram mata 56 soldados chadianos na região do Lago Chade",
-   "summary": "Um ataque de militantes do Boko Haram contra uma patrulha militar chadiana na região do Lago Chade resultou na morte de 56 soldados e no ferimento de 145, segundo o exército chadiano. O exército também afirmou que mais de 200 militantes foram mortos durante os combates. O presidente Mahamat Idriss Deby declarou que os militantes que mataram os soldados fugiram para o Níger.",
-   "whyItMatters": "O ataque ocorre em meio a um ressurgimento da violência jihadista que afeta várias nações da África Ocidental.",
-   "location": "Chad"
-  },
-  "c519a24ef0c1": {
-   "title": "Paquistão proíbe a Al Jazeera de operar no país",
-   "summary": "O Paquistão suspendeu as operações da Al Jazeera e fechou sua redação em Islamabad. O Ministério da Informação paquistanês afirmou que a decisão se deveu ao fato de a emissora não ter cumprido as condições regulatórias, enquanto a Al Jazeera declarou que a medida mina a liberdade de imprensa.",
-   "whyItMatters": "O fechamento ocorreu após críticas do governo à cobertura da emissora sobre um ataque separatista a um projeto de mineração que resultou em oito mortes.",
-   "location": "Paquistão"
-  },
-  "9dbcb4444398": {
-   "title": "Hezbollah realiza a maior ocupação até agora, bloqueando acesso ao Aeroporto de Beirute",
-   "summary": "Apoiadores do Hezbollah realizaram no sábado o mais longo protesto sentado de sua história em frente ao aeroporto de Beirute, bloqueando o acesso dos viajantes. Os protestos fazem parte de semanas de manifestações contra as autoridades libanesas. O grupo exige a libertação de pessoas detidas por explosivos apreendidos e a revogação da proibição, imposta em março, às suas atividades militares e de segurança.",
-   "whyItMatters": "O governo libanês está buscando desarmar o grupo, que se opõe a esse esforço.",
-   "location": "Líbano"
-  },
-  "edc19583fd1c": {
-   "title": "Navio de Guerra dos EUA Avistado ao Largo da Costa Cubana em Meio ao Aumento das Tensões",
-   "summary": "O navio de guerra da Marinha dos EUA USS Hershel \"Woody\" Williams foi avistado ao largo da costa de Cuba na véspera de Natal. Passageiros de um navio de cruzeiro relataram ter visto a embarcação, que foi observada perto de Playa Covarrubias e transportava pelo menos quatro helicópteros MH-60.",
-   "whyItMatters": "O avistamento alimentou temores de um possível ataque militar dos EUA à ilha governada pelos comunistas, em meio ao aumento das tensões entre Washington e Havana.",
-   "location": "Cuba"
+  "4c4b1a5b6de0": {
+   "title": "Ucrânia afirma ter realizado o primeiro ataque contra uma fábrica russa usando apenas mísseis nacionais",
+   "summary": "O presidente Volodymyr Zelensky declarou que as forças ucranianas atacaram durante a noite uma fábrica russa de componentes de mísseis, utilizando exclusivamente tecnologia nacional de mísseis. Segundo relatos, essa operação envolveu diversos mísseis, incluindo o míssil balístico FP-7.",
+   "whyItMatters": "O ataque é visto por alguns como um marco no esforço da Ucrânia para desenvolver seus próprios mísseis balísticos e reduzir a lacuna com a Rússia.",
+   "location": "Ucrânia"
   }
  }
 }

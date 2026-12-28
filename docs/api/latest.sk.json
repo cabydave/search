@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-27",
- "overview": "Medzi dnešné globálne udalosti patrí pretrvávajúce vojenské napätie na Blízkom východe, vrátane úderov v Libanone a protestov v Izraeli. K ďalším významným vývojom patria smrteľný požiar v Brazílii, výskyt eboly v Demokratickej republike Kongo a vojenská aktivita zahŕňajúca Fínsko a Rusko.",
+ "date": "2026-12-28",
+ "overview": "Medzi globálne udalosti dnes patria politické vývoje v niekoľkých krajinách, ako sú prezidentské voľby v Srbsku a protesty v Izraeli. Medzinárodné napätie je tiež zjavné prostredníctvom vojenských akcií hlásených na Ukrajine a v Libanone, spolu s oznámeniami o politike zo Spojených štátov.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Protivládne protesty proti novej izraelskej vláde sa zvrhli do násilia",
-   "summary": "Tisíce ľudí sa zhromaždili na protivládnych protestoch proti novej izraelskej vláde vedenej premiérom Gadim Eisenkotom. Počas demonstrácií, ktoré sa niekedy zamerali na arabskú menšinu, došlo v Tel Avive k stretom so silami bezpečnosti. Polícia oznámila zranenia a zatknutia počas protestov.",
-   "whyItMatters": "Protesty zahŕňali násilie, pričom niektoré osoby boli zatknuté za vyhrážanie sa zvoleným verejným činiteľom a plánovanie vraždy.",
+  "fa418385dfca": {
+   "title": "Aspoň 21 ľudí zahynulo pri zmätku v davoch pred koncertom francúzskeho rapera v Kamerune",
+   "summary": "Aspoň 21 ľudí zahynulo a 31 bolo zranených po tlačení davu na štadióne v Jaunde v Kamerune pred koncertom francúzskeho rappera Tiakolu. K tlačeniu došlo, keď sa fanúšikovia snažili dostať do priestoru. Minister vlády uviedol, že prichádzalo viac návštevníkov koncertu, než aká je kapacita štadióna.",
+   "whyItMatters": null,
+   "location": "Kamerun"
+  },
+  "015d7d585574": {
+   "title": "Kandidát podporovaný študentmi Radomir Saicic vyhlasuje víťazstvo vo srbských prezidentských voľbách",
+   "summary": "Radomir Saicic, profesor chémie a kandidát podporovaný hnutím Študentský zoznam, v nedeľu vyhlásil víťazstvo vo srbských prezidentských voľbách. Saicic získal významnú časť hlasov, pričom predbežné údaje uvádzajú čísla medzi 83,7 % a 86,6 %. Tieto voľby nasledovali po parlamentnom víťazstve hnutia Študentský zoznam v októbri.",
+   "whyItMatters": "Voľby vychádzajú z historického politického posunu študentského hnutia, ktorý viedol k svrhnutiu dlho vládnucej nacionalistickej strany.",
+   "location": "Srbsko"
+  },
+  "0cf5a5946d9e": {
+   "title": "Prívrženci Netanjahua sa v Tel Avive pri protestoch stretli s políciou",
+   "summary": "Prívrženci Netanjahua sa počas demonštrácií v Tel Avive proti novej izraelskej vláde vedenej premiérom Gadim Eisenkotom dostali do konfliktu s políciou. Do stretov boli zapojení protestujúci a policajti a podľa jednej správy viedli k zraneniam desiatok ľudí, vrátane aspoň 31 osôb. Bývalý premiér Benjamin Netanjahu vyzval prívržencov, aby pokračovali v protestoch, kým nebude nová vláda svrhnutá.",
+   "whyItMatters": "Protesty poukazujú na významné politické rozdelenie v Izraeli medzi podporovateľmi bývalého a súčasného premiéra.",
    "location": "Izrael"
   },
-  "ac5d935b4291": {
-   "title": "Izrael tvrdí, že úder zabil náčelníka štábu Hizballáhu v Libane",
-   "summary": "Izraelské vojsko uviedlo, že v sobotu uskutočnilo letecký úder v oblasti Hory Libanon blízko Bejrútu, ktorý bol namierený proti Bilalovi Abu Issovi, identifikovanému ako náčelník štábu Hizballáhu. Libanonské bezpečnostné zdroje informovali, že pri údere zahynula aspoň jedna osoba, pričom existuje možnosť ďalších obetí. Hizballáh zatiaľ nevydal okamžitý komentár.",
-   "whyItMatters": "Útok sa označuje za najbližší izraelský útok k libanonskému hlavnému mestu za niekoľko mesiacov.",
+  "2aab92a47578": {
+   "title": "Izrael zasiahne proti vysokému veliteľovi Hizballáhu v Libane",
+   "summary": "Izraelské ozbrojené sily uskutočnili úder v Libanone, pri ktorom zahynul Bilal Abu Issa, ktorého Izraelské obranné sily identifikovali ako vojenského náčelníka štábu Hizballáhu. Hizballáh uviedol, že zabitie veliteľa by malo „nebezpečné dôsledky“ pre Libanon a región.",
+   "whyItMatters": "O útoku sa informovalo ako o prvom takomto atentáte na vysokopostavenú osobnosť Hizballáhu za novej izraelskej vedenia.",
    "location": "Libanon"
   },
-  "46fe00b99e57": {
-   "title": "Fínsko hlási podozrenia z porušenia ruskej vzdušnej zóny po sestrelení rakety",
-   "summary": "Fínsko oznámilo, že nad Fínskym zálivom blízko Porvoo bolo zaznamenané podozrivé ruské vojenské lietadlo. Ide o pokračovanie incidentu dva dni predtým, keď Fínsko údajne srazilo podozrivú ruskú raketu s plochou dráhou letu. Fínske ministerstvo obrany uviedlo, že podozrivé porušenie územia berie vážne a začalo sa vyšetrovanie.",
-   "whyItMatters": "NATO uviedlo, že bude naďalej posilňovať svoju východnú obranu po tom, čo bol nad Fínskom svedčene sestrený ruský raketový projektil.",
-   "location": "Fínsko"
+  "15d3620363f5": {
+   "title": "Trump nepodpíše čínsky zákon o čipoch, ale dovolí, aby sa stal zákonom",
+   "summary": "Americký prezident Donald Trump v nedeľu uviedol, že nepodpíše legislatívu o kontrole čipov zameranú na Čínu, ale umožní, aby sa stala zákonom bez jeho podpisu. Návrh zákona, ktorý zaostruje kontroly vývozu čipov, schválil Kongres skôr tento mesiac.",
+   "whyItMatters": "Trump uviedol, že táto legislatíva je „mylná“ a spôsobila by „vážne škody“ vzťahom medzi USA a Čínou.",
+   "location": "Spojené štáty"
   },
-  "bd49079d331e": {
-   "title": "Ruské rakety zasiahli Kyjev po skončení prestávky vo výstreloch po Vianociach",
-   "summary": "Ruské balistické rakety zasiahli Kyjev krátko po vypršaní 48-hodinového vianočného prímieru. Správy naznačujú, že na celom území Ukrajiny zahynula aspoň jedna osoba a bolo zranených 13 až 25 ľudí. Údery nastali po prvom z troch plánovaných sviatočných prímierov medzi Ruskom a Ukrajinou.",
+  "dd24afc0025e": {
+   "title": "Americkí zákonodarcovia varujú pred vojenským zásahom proti Kube v čase napätia",
+   "summary": "Americkí zákonodarcovia varovali pred tým, aby prezident Donald Trump podnikol vojenské kroky proti Kube v čase zvýšených napätí. Vyvolali sa obavy z prítomnosti amerického vojnového plavidla pred pobrežím ostrova a z nedávnych vojenských cvičení amerických síl. Prezident Trump uviedol, že Washington má možnosť oslobodiť Kubu, a vyjadril obavy z rastúceho arzenálu dronov a raket Kuby.",
+   "whyItMatters": "Zákonodarcovia uviedli, že útok bez schválenia Kongresu by bol nezákonný a mohol by zatlačiť Spojené štáty do konfliktu.",
+   "location": "Kuba"
+  },
+  "71e1401a7f58": {
+   "title": "Ruské útoky zabili na Ukrajine najmenej 12 ľudí v súvislosti s vpádmi dronov",
+   "summary": "Ruské útoky po celej Ukrajine spôsobili podľa predstaviteľov v nedeľu aspoň 12 úmrtí. Susedné krajiny vrátane Moldavska a Poľska hlásili pády dronov a vniknutia do vzdušného priestoru. Ukrajinský prezident Volodymyr Zelenskyy uviedol, že Rusko za uplynulý týždeň vypustilo viac ako 1 750 útočných dronov a takmer 1 000 navádzaných leteckých bôm.",
    "whyItMatters": null,
    "location": "Ukrajina"
   },
-  "bb1359b0a680": {
-   "title": "Aspoň 14 zabitých pri požiari v domove pre dôchodcov na juhu Brazílie",
-   "summary": "Požiar v domove pre seniorov v Porto Belo vo štáte Santa Catarina na juhu Brazílie spôsobil aspoň 14 úmrtí a ďalších osem ľudí zranil. Vojenská hasičská služba Santa Catariny zasiahla pri požiari v deň Vianoc.",
+  "3561173de750": {
+   "title": "Bangladéš varuje pred okamžitým zatknutím, keďže odstavená premiérka Hasina plánuje návrat z Indie",
+   "summary": "Svrhnutá bangladéšská premiérka Šejk Hasína plánuje v pondelok vrátiť sa z exilu v Indii do Bangladéšska. Hlavný prokurátor krajiny varoval, že Hasína bude po svojom návrate okamžite zatknutá, napriek vyhlásenému zámeru jej strany prekročiť hranicu.",
+   "whyItMatters": "Hasina bola odsúdená k trestu smrti in absentia za zločiny proti ľudskosti súvisiace s represiami voči protestujúcim v roku 2024; obvinenia popiera.",
+   "location": "Bangladéš"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump plánuje výkonný nariadenie, ktoré zakáže americké remitencie do Somálska",
+   "summary": "Americký prezident Donald Trump oznámil plány vydať výkonný nariadenie, ktoré zakáže prevody peňazí zo Spojených štátov do Somálska. Prezident tvrdil, že peniaze posielané somálskymi imigrantmi sa dostávali k zločincom, teroristom a radikálnym džihadistom, hoci nebol predložený žiadny dôkaz.",
    "whyItMatters": null,
-   "location": "Brazília"
+   "location": "Somálsko"
   },
-  "35cb8314ecbc": {
-   "title": "Útok Boko Haram zabil 56 čadijských vojakov v regióne Jazero Čad",
-   "summary": "Útok militantov Boko Haram na čadijskú vojenskú hlídku v oblasti Jazera Čad mal podľa čadijskej armády za následok smrť 56 vojakov a zranenie 145. Armáda tiež uviedla, že počas bojov bolo zabitých viac ako 200 militantov. Prezident Mahamat Idriss Deby uviedol, že militanti, ktorí zabili vojakov, utiekli do Nigeru.",
-   "whyItMatters": "Útok prichádza v čase obnovenia džihádistického násilia, ktoré zasahuje niekoľko západoafrických krajín.",
-   "location": "Čad"
-  },
-  "c519a24ef0c1": {
-   "title": "Pákistán zakazuje Al Jazeera pôsobiť v krajine",
-   "summary": "Pakistán zastavil činnosť Al Jazeera a uzavrel jej kanceláriu v Islamevale. Pakistánske ministerstvo informácií uviedlo, že rozhodnutie bolo spôsobené tým, že sieť nespĺňa regulačné podmienky, zatiaľ čo Al Jazeera uviedla, že tento krok podkopáva slobodu tlače.",
-   "whyItMatters": "Zatvorenie nasledovalo po kritike vlády týkajúcej sa spravodajstva vysielateľa o separatistickom útoku na banský projekt, ktorý mal za následok osem úmrtí.",
-   "location": "Pakistán"
-  },
-  "b3b6b242df80": {
-   "title": "Počet úmrtí na ebolu v epidémii v Demokratickej republike Kongo prekročil 7 000",
-   "summary": "Údaje vlády naznačujú, že výskyt eboly v Demokratickej republike Kongo spôsobil viac ako 7 000 úmrtí. Ide o 17. výskyt eboly v Kongu, ktorý pretrváva od 15. mája. Lekárski odborníci vyjadrili obavy týkajúce sa monitorovania a prístupu k starostlivosti v provincii Severné Kivu.",
-   "whyItMatters": "Výskyt spôsobuje druh Eboly, pre ktorý v súčasnosti neexistuje schválená vakcína ani liečba.",
-   "location": "Demokratická republika Kongo"
-  },
-  "9dbcb4444398": {
-   "title": "Hezbollah usporadúva doteraz najdlhšie okupovanie priestoru, blokuje prístup k letisku v Bejrúte",
-   "summary": "Podporovatelia Hizballáhu v sobotu usporiadali najdlhšie doteraz trvajúce okupovanie priestoru pred letiskom v Bejrúte a zablokovali prístup cestujúcim. Protesty sú súčasťou týždňov demonštrácií proti libanonským úradom. Skupina požaduje prepustenie osôb zadržaných v súvislosti so zabavenými výbušninami a zrušenie marcového zákazu jej vojenských a bezpečnostných aktivít.",
-   "whyItMatters": "Libanonská vláda sa snaží odzbrojiť túto skupinu, ktorá sa tomuto úsiliu vzďaľuje.",
-   "location": "Libanon"
-  },
-  "edc19583fd1c": {
-   "title": "Americká vojnová loď spozorovaná pred kubánskym pobrežím v čase rastúcich napätí",
-   "summary": "Vojnová loď amerického námorníctva USS Hershel „Woody“ Williams bola spozorovaná pred pobrežím Kuby o Štedrovej noci. Cestujúci na výletnej lodi uviedli, že videli túto loď, ktorá bola pozorovaná poblíž Playa Covarrubias a niesla aspoň štyri vrtuľníky MH-60.",
-   "whyItMatters": "Toto pozorovanie podnietilo obavy z možného vojenského útoku USA na ostrov riadený komunistami v čase narastajúceho napätia medzi Washingtonom a Havánou.",
-   "location": "Kuba"
+  "4c4b1a5b6de0": {
+   "title": "Ukrajina tvrdí, že vykonala prvý úder na ruskú závod pomocou výlučne domácich raket",
+   "summary": "Prezident Volodymyr Zelensky uviedol, že ukrajinské sily v noci zaútočili na ruský závod na komponenty raket využívajúc výlučne domácu raketovú technológiu. Podľa správ sa tejto operácie zúčastnili rôzne rakety vrátane balistickej rakety FP-7.",
+   "whyItMatters": "Niektorí vnímajú útok ako milník v úsilí Ukrajiny vyvinúť vlastné balistické rakety a zmenšiť medzeru voči Rusku.",
+   "location": "Ukrajina"
   }
  }
 }

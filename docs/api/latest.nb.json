@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-27",
- "overview": "Verdenshendingane i dag omfattar vedvarande militære spenningar i Midtausten, inkludert angrep i Libanon og demonstrasjonar i Israel. Andre viktige utviklingstrekk er ein dødeleg brann i Brasil, ein ebolautbrudd i Den demokratiske republikken Kongo og militær aktivitet som involverer Finland og Russland.",
+ "date": "2026-12-28",
+ "overview": "Verdenshendingar i dag omfattar politiske utviklingstrekk i fleire land, som eit presidentval i Serbia og protestar i Israel. Internasjonale spenningar er òg tydelege, med militære handlingar rapportert i Ukraina og Libanon, saman med politiske kunngjeringar frå USA.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Regjeringskritiske demonstrasjonar mot Israels nye regjering blir voldsame",
-   "summary": "Tusenvis av menneske samla seg til regjeringskritiske demonstrasjonar mot Israels nye regjering, leia av statsminister Gadi Eisenkot. Demonstrasjonane, som av og til retta seg mot den arabiske minoriteten, førte til sammenstøyt med sikkerheitsstyrkar i Tel Aviv. Politiet rapporterte om skadar og gripingar under demonstrasjonane.",
-   "whyItMatters": "Protestane innebar vald, og nokre personar vart arresterte for å ha truga valgte embetspersonar og planlagt drap.",
+  "fa418385dfca": {
+   "title": "Minst 21 drepte i folkemengdemassakr før fransk rappar sin konsert i Kamerun",
+   "summary": "Minst 21 personar vart drepte og 31 skadde under ei folkemengdeskremling på ein stadion i Yaoundé i Kamerun, før eit konsertopptreden av den franske rapparen Tiakola. Skremlingen skjedde då fans prøvde å kome inn på arenaen. Ein regjeringsminister sa at fleire konsertgjengarar kom enn stadionets kapasitet.",
+   "whyItMatters": null,
+   "location": "Kamerun"
+  },
+  "015d7d585574": {
+   "title": "Studentstøtta kandidat Radomir Saicic kunngjer seier i den serbiske presidentvalget",
+   "summary": "Radomir Saicic, ein professor i kjemi og kandidat støtta av Studentlista-rørsla, kunngjorde seier i Serbias presidentval på sundag. Saicic fekk ein betydeleg del av stemmene, med foreløpige data som oppgir tall mellom 83,7 % og 86,6 %. Dette valet kom etter Studentlista-rørslas parlamentsseier i oktober.",
+   "whyItMatters": "Valget byggjer på den historiske politiske vendinga i studentrørsla som førte til at den lenge styrende nasjonalistpartiet vart styrta.",
+   "location": "Serbia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Støttespelarar til Netanyahu kommer i konflikt med politiet i protestane i Tel Aviv",
+   "summary": "Støttespelarar til Netanyahu kom i konflikt med politiet under demonstrasjonar i Tel Aviv mot den nye israelske regjeringa leia av statsminister Gadi Eisenkot. Konfliktane involverte demonstrantar og politi, og førte til skader på dusinvis av personar, inkludert minst 31 personar, ifølgje éin rapport. Den tidlegare statsministeren Benjamin Netanyahu har oppmoda støttespelarar om å halde fram med å protestere til den nye regjeringa blir styrtet.",
+   "whyItMatters": "Protestane framhevar ein betydeleg politisk splittelse i Israel mellom tilhengjarar av den tidlegare og den noverande statsministeren.",
    "location": "Israel"
   },
-  "ac5d935b4291": {
-   "title": "Israel hevdar at et angrep drepte Hizbollahs stabsjef i Libanon",
-   "summary": "Den israelske militæret oppgav at det gjennomførte ein luftangrep i området rundt Libanonfjellet nær Beirut på laurdag, retta mot Bilal Abu Issa, identifisert som sjef for staben til Hezbollah. Libanesiske sikkerheitskilder rapporterte at minst éin person ble drept i angrepet, med moglegheit for fleire ofre. Hezbollah har ikkje gitt umiddelbar kommentar.",
-   "whyItMatters": "Streiken blir merka som den nærmaste israelske angrepet på den libanesiske hovudstaden på fleire månader.",
+  "2aab92a47578": {
+   "title": "Israel treffer høytståande kommandør i Hizbollah i Libanon",
+   "summary": "Den israelske militæret gjennomførte ein angrep i Libanon som drepte Bilal Abu Issa, identifisert av Israel forsvarskrefter som Hizbollahs militære sjef for generalstaben. Hizbollah uttalte at drapet på kommandøren ville ha «farlege konsekvensar» for Libanon og regionen.",
+   "whyItMatters": "Streiken vart rapportert som den første slike drapet på ein høytståande Hezbollah-person under Israels nye ledelse.",
    "location": "Libanon"
   },
-  "46fe00b99e57": {
-   "title": "Finland rapporterer mistenkte russiske luftromskrenkingar etter nedskyting av missil",
-   "summary": "Finland rapporterte at eit mistenkt russisk militærfly var påvist over Finnmarka like ved Porvoo. Dette kjem etter ein hending to dagar tidlegare der Finland ifølgje rapportar skaut ned ein mistenkt russisk kryssermissil. Det finske forsvarsdepartementet sa at det tek den mistenkte territorielle overtrådinga alvorleg, og at ei gransking er starta.",
-   "whyItMatters": "NATO sa at det vil halde fram med å styrkje dei austlege forsvara etter den mistenkte russiske missilen som vart skoten ned over Finland.",
-   "location": "Finland"
+  "15d3620363f5": {
+   "title": "Trump vil ikkje signere lovforslaget om kinesiske chip, men vil la det bli lov",
+   "summary": "USAs president Donald Trump sa på sundag at han ikkje ville signere lovgjevinga om chipkontroll med særleg fokus på Kina, men at han ville la ho bli lov utan sin signatur. Lovforslaget, som strammer inn eksportkontrollane for chip, vart vedteke av Kongressen tidlegare denne måneden.",
+   "whyItMatters": "Trump sa at lovgjevinga er «feilretta» og ville gjere «alvorleg skade» på USA-Kina-forholda.",
+   "location": "USA"
   },
-  "bd49079d331e": {
-   "title": "Russiske missiler treffer Kyiv etter at julevapenhvilen er over",
-   "summary": "Russiske ballistiske missiler traff Kyiv kort tid etter at ein 48 timar lang julevåpenhvile utløp. Rapportar tyder på at minst éin person vart drept og 13 til 25 personar vart såra over heile Ukraina. Angrepene skjedde etter den første av tre planlagde høytidsvåpenhvilar mellom Russland og Ukraina.",
+  "dd24afc0025e": {
+   "title": "USAs lovgjevarar advarer mot militær handling mot Kuba midt i spenningane",
+   "summary": "USAs lovgjevarar har advart mot at president Donald Trump iverkset militære tiltak mot Cuba i lys av auka spenningar. Det er reist bekymring over førekomsten av eit amerikansk krigsskip utanfor øya sitt kystlandskap og nylege militære øvingar utførte av amerikanske styrkar. President Trump har uttalt at Washington har ei sjanse til å frigjere Cuba, og har uttrykt bekymring over Cuba si veksande arsenal av droner og missiler.",
+   "whyItMatters": "Lovgjevarar har uttalt at ein åtak utan godkjenning frå Kongressen ville vere ulovleg og kunne styrte USA inn i konflikt.",
+   "location": "Kuba"
+  },
+  "71e1401a7f58": {
+   "title": "Russiske angrep dreper minst 12 i Ukraina midt under droneinntrengingar",
+   "summary": "Russiske angrep over heile Ukraina førte til minst 12 dødsfall, ifølgje tilsynsmenn på sundag. Naboland, inkludert Moldova og Polen, rapporterte dronekrasjar og inntrengingar i luftrommet. Den ukrainske presidenten Volodymyr Zelenskyy sa at Russland sendte ut over 1 750 angrepsdroner og nesten 1 000 styrtede luftbomber i løpet av den siste veka.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "bb1359b0a680": {
-   "title": "Minst 14 drepte i brann i omsorgsbustad i sør-Brazil",
-   "summary": "Ein brann på eit omsorgshjem i Porto Belo i delstaten Santa Catarina, sør i Brasil, førte til minst 14 dødsfall og skadde åtte andre. Den militære brannvesenet i Santa Catarina rykte ut til brannen på julaften.",
+  "3561173de750": {
+   "title": "Bangladesh advarer om umiddelbar arrestasjon etter at den avsatte statsministeren Hasina planlegger å returnere frå India",
+   "summary": "Den avsatte bangladeshiske statsministeren Sheikh Hasina planlegg å vende tilbake til Bangladesh frå eksil i India på måndag. Landets hovudanklarer har advart om at Hasina vil bli arrestert umiddelbart ved tilbakekomsten, trass i partiet sitt uttrykte intensjon om å krysse grensa.",
+   "whyItMatters": "Hasina er dømd til døden in absentia for forbrytelser mot menneskeheten knytte til ei hardhandtering av demonstrantar i 2024, anklagningar ho nekter for.",
+   "location": "Bangladesh"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump planlegger eit eksekutivdekret som skal forby amerikanske pengesendingar til Somalia",
+   "summary": "USAs president Donald Trump kunngjorde planar om å gje ut ein eksekutivordre som forbyr pengoverfaringar frå USA til Somalia. Presidenten hevda at pengar sende av somaliske innvandrarar nådde kriminelle, terrorister og radikale jihadistar, sjølv om det ikkje vart lagt fram nokon bevis.",
    "whyItMatters": null,
-   "location": "Brasil"
+   "location": "Somalia"
   },
-  "35cb8314ecbc": {
-   "title": "Boko Haram-angrep dreper 56 tsjadiske soldatar i Sjø Chad-regionen",
-   "summary": "Ein åtak frå Boko Haram-kombattantar mot ein tsjadisk militærpatrulje i Chadsjøregionen førte til at 56 soldatar vart drepte og 145 sårde, ifølgje den tsjadiske hæren. Hæren oppgav òg at meir enn 200 kombattantar vart drepte under kampane. President Mahamat Idriss Deby sa at kombattantane som drepte soldatane, flykta til Niger.",
-   "whyItMatters": "Angrepet kjem i ein periode med ny oppblussing av jihadistisk vold som rår over fleire vestafrikanske land.",
-   "location": "Chad"
-  },
-  "c519a24ef0c1": {
-   "title": "Pakistan forbyr Al Jazeera å drive i landet",
-   "summary": "Pakistan har stanset driften til Al Jazeera og stengt byrået sitt i Islamabad. Det pakistanske informasjonsdepartementet sa at avgjerda kom av at nettverket ikkje oppfylte reguleringskrava, medan Al Jazeera sa at tiltaket undergraver pressefriheten.",
-   "whyItMatters": "Stenginga kom etter kritikk frå regjeringa om kringkastarane si dekking av ein separatistisk åtak på eit gruveprosjekt som førte til åtte dødsfall.",
-   "location": "Pakistan"
-  },
-  "b3b6b242df80": {
-   "title": "Dødstalet etter ebola overstiger 7 000 i utbrotet i Den demokratiske republikken Kongo",
-   "summary": "Regjeringsdata viser at ebolautbruddet i Den demokratiske republikken Kongo har ført til meir enn 7 000 dødsfall. Dette er Kongo si 17. utbrot, som har vart vedvarande sidan 15. mai. Medisinske ekspertar har uttrykt bekymring knytt til overvaking og tilgang til helsetjenester i provinsen Nord-Kivu.",
-   "whyItMatters": "Utbrotet blir forårsaka av ein ebolatype som det for tida ikkje finst noka godkjend vaksine eller behandling mot.",
-   "location": "Demokratisk Republikk Kongo"
-  },
-  "9dbcb4444398": {
-   "title": "Hezbollah arrangerer den lengste sittstreiken noensinne og blokkerer tilgangen til Beiruts lufthamn",
-   "summary": "Støttespelarar til Hezbollah arrangerte laurdag den lengste sittstreiken sin no til no utanfor lufthavna i Beirut og blokkerte tilgangen for reisande. Protestane er ein del av veker med demonstrasjonar mot libanesiske myndigheiter. Gruppa krev at personar som er holdne tilbake på grunnlag av beslaglagde eksplosivstoff, blir sleppte fri, og at ein forbod i mars mot militære og sikkerhetsmessige aktivitetar til gruppa blir oppheva.",
-   "whyItMatters": "Den libanesiske regjeringa søkjer å avvæpne gruppa, som er imot denne innsatsen.",
-   "location": "Libanon"
-  },
-  "edc19583fd1c": {
-   "title": "US-krigsskip sett utanfor Cuba-kysten midt i aukande spenningar",
-   "summary": "Krigsskipet USS Hershel «Woody» Williams i den amerikanske marinen vart sett utanfor kysten av Cuba på julaften. Passasjerar om bord på eit cruiseskip rapporterte at dei hadde sett fartøyet, som vart observert nær Playa Covarrubias og hadde minst fire MH-60-helikoptrar om bord.",
-   "whyItMatters": "Observasjonen har forsterka fryktene for ein mogleg amerikansk militærangrep på den kommunistisk styrte øya, midt i aukande spenningar mellom Washington og Havana.",
-   "location": "Kuba"
+  "4c4b1a5b6de0": {
+   "title": "Ukraina hevdar å ha gjennomført første slag mot russisk anlegg ved bruk av berre nasjonale missiler",
+   "summary": "President Volodymyr Zelensky sa at ukrainske styrkar gjennom natta slo til mot ein russisk fabrikk for missilkomponentar, og brukte berre innenlandsk missilteknologi. Denne operasjonen skal ifølgje rapportar ha involvert ulike missilar, inkludert den ballistiske missilen FP-7.",
+   "whyItMatters": "Streiken blir av nokre sett på som eit milepæl i Ukrainas arbeid med å utvikle sine eigne ballistiske missiler og kome nærare Russland.",
+   "location": "Ukraina"
   }
  }
 }

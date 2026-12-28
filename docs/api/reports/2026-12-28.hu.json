@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2026-12-28",
+ "overview": "A mai globális események közé tartoznak több ország politikai fejleményei, például egy elnökválasztás Szerbiában és tiltakozások Izraelben. A nemzetközi feszültségek szintén nyilvánvalóak: jelentések szólnak katonai műveletekről Ukrajnában és Libanonban, emellett az Egyesült Államok politikai bejelentései is napvilágot láttak.",
+ "events": {
+  "fa418385dfca": {
+   "title": "Legalább 21 ember halt meg tömegsűrűsödés következtében a francia rapperről szóló koncert előtt Kamerunban",
+   "summary": "Legalább 21 ember halt meg, és 31 ember sérült meg egy tömegsűrűsödés során egy stadionban Yaoundéban, Kamerunban, a francia rapperről Tiakoláról szóló koncert előtt. A tömegsűrűsödés akkor történt, amikor a rajongók megpróbáltak belépni a helyszínre. Egy kormányminiszter azt nyilatkozta, hogy több koncertlátogató érkezett, mint amennyi a stadion kapacitása volt.",
+   "whyItMatters": null,
+   "location": "Kamerun"
+  },
+  "015d7d585574": {
+   "title": "A diákok támogatta jelölt, Radomir Saicic győzelmet hirdet a szerb elnökválasztáson",
+   "summary": "Radomir Saicic, kémia professzor és a Diáklista mozgalom által támogatott jelölt vasárnap győzelmet hirdetett Szerbia elnökválasztásán. Saicic jelentős részt szerezte a szavazatokból; az előzetes adatok 83,7% és 86,6% közötti arányokat említenek. Ez a választás a Diáklista mozgalom októberi parlamenti győzelmét követte.",
+   "whyItMatters": "A választás a diákmozgalom történelmi politikai fordulatán épül, amely a hosszú ideig hatalmon lévő nacionalista párt megdöntéséhez vezetett.",
+   "location": "Szerbia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Netanjahu-párti támogatók összecsapnak a rendőrséggel a tel-avivi tiltakozásokon",
+   "summary": "Netanjahu-párti támogatók összecsaptak a rendőrséggel Tel-Avivban tartott tiltakozások során Gadi Eisenkot miniszterelnök által vezetett új izraeli kormány ellen. Az összecsapásokban tüntetők és rendőrök vettek részt, és egy jelentés szerint tucatnyian sérültek meg, köztük legalább 31 ember. Benjamin Netanjahu volt miniszterelnök arra szólította fel a támogatóit, hogy folytassák a tiltakozást addig, amíg az új kormányt nem fosztják meg hatalmától.",
+   "whyItMatters": "A tiltakozások rávilágítanak Izrael jelentős politikai megosztottságára az előző és a jelenlegi miniszterelnök támogatói között.",
+   "location": "Izrael"
+  },
+  "2aab92a47578": {
+   "title": "Izrael támad egy magas rangú Hezbollah-parancsnokot Libanonban",
+   "summary": "Az izraeli hadsereg lépést tett Libanonban, amely során megölték Bilal Abu Issát, akiről az Izraeli Védelmi Erők szerint a Hezbollah katonai főparancsnoka volt. A Hezbollah azt nyilatkozta, hogy a parancsnok megölésének „veszélyes következményei” lennének Libanonra és a régióra.",
+   "whyItMatters": "A támadást Izrael új vezetése alatt történt első ilyen, Hezbollah magas rangú személyének meggyilkolásaként jelentették.",
+   "location": "Libanon"
+  },
+  "15d3620363f5": {
+   "title": "Trump nem írja alá a kínai chiptörvényt, de engedélyezi, hogy törvényerőre jusson",
+   "summary": "Az Egyesült Államok elnöke, Donald Trump vasárnap azt nyilatkozta, hogy nem írja alá a Kínára összpontosító chippiaci ellenőrzési törvényjavaslatot, de engedni fogja, hogy anélkül lépjen hatályba, hogy aláírta volna. A chipek kivitelére vonatkozó ellenőrzéseket szigorító törvényjavaslatot a Kongresszus e hónap elején fogadta el.",
+   "whyItMatters": "Trump azt nyilatkozta, hogy a jogszabály „rossz irányba mutató”, és „súlyos kárt” okozna az Egyesült Államok–Kína kapcsolatainak.",
+   "location": "Egyesült Államok"
+  },
+  "dd24afc0025e": {
+   "title": "Az amerikai törvényhozók figyelmeztetnek Kuba elleni katonai fellépés ellen a feszültségek közepette",
+   "summary": "Az amerikai törvényhozók figyelmeztettek arra, hogy Donald Trump elnök ne folytasson katonai akciót Kuba ellen fokozódó feszültségek közepette. Aggodalmak merültek fel egy amerikai hadihajó sziget partjaitól távoli jelenléte, valamint az amerikai erők nemrégiben végrehajtott katonai gyakorlatai miatt. Trump elnök kijelentette, hogy Washingtonnak van lehetősége Kuba felszabadítására, és aggodalmát fejezte ki Kuba növekvő drón- és rakétaparkja miatt.",
+   "whyItMatters": "A törvényhozók kijelentették, hogy a Kongresszus jóváhagyása nélküli támadás illegális lenne, és a Egyesült Államokat konfliktusba sodorhatná.",
+   "location": "Kuba"
+  },
+  "71e1401a7f58": {
+   "title": "Orosz támadások legalább 12 ember halálát okozták Ukrajnában drónbevetések közepette",
+   "summary": "Vasárnap tisztviselők szerint az Oroszország által Ukrajna területén végrehajtott támadások legalább 12 halálesettel jártak. A szomszédos országok, köztük Moldova és Lengyelország, drónbalesetekről és légtérbe való behatolásokról számoltak be. Volodimir Zelenszkij ukrán elnök azt nyilatkozta, hogy Oroszország az elmúlt héten több mint 1750 támadódrónnal és közel 1000 vezérelt légi bombával lőtt.",
+   "whyItMatters": null,
+   "location": "Ukrajna"
+  },
+  "3561173de750": {
+   "title": "Bangladesz azonnali letartóztatásra figyelmeztet, miután a hatalomból kiszorított Hasina miniszterelnök Indiaból történő visszatérését tervezi",
+   "summary": "A hatalomból kiszorított bangladesi miniszterelnök, Sheikh Hasina hétfőn tervezi, hogy Indiában töltött száműzetéséből visszatér Bangladesbe. Az ország főügyésze figyelmeztetett, hogy Hasinát visszatérésekor azonnal letartóztatják, annak ellenére, hogy pártja kijelentette: átlépni kívánja a határt.",
+   "whyItMatters": "Hasinát távollétében halálbüntetésre ítélték emberiség elleni bűncselekmények miatt, amelyek összefüggnek a 2024-es tüntetők elleni fellépéssel; ezeket az vádakat tagadja.",
+   "location": "Bangladesz"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump végrehajtási rendeletet tervez, amely betiltaná az Egyesült Államok szomáliai pénzátutalásait",
+   "summary": "Az Egyesült Államok elnöke, Donald Trump bejelentette, hogy végrehajtási rendeletet kíván kiadni, amely tilalmazza az Egyesült Államokból Somáliába irányuló pénzátutalásokat. Az elnök azt állította, hogy a somáliai bevándorlók által küldött pénz bűnözőkhöz, terroristákhoz és radikális dzsihádistákhoz jut, bár semmilyen bizonyítékot nem mutatott be.",
+   "whyItMatters": null,
+   "location": "Szomália"
+  },
+  "4c4b1a5b6de0": {
+   "title": "Ukrajna azt állítja, hogy először támadta meg orosz létesítményt kizárólag hazai rakétákkal",
+   "summary": "Volodimir Zelenszkij elnök azt nyilatkozta, hogy az ukrán erők éjszaka orosz rakétakomponenseket gyártó létesítményt támadtak kizárólag hazai rakétatechnológiával. A jelentések szerint ez a művelet különféle rakétákat foglalt magában, többek között az FP-7 ballisztikus rakétát is.",
+   "whyItMatters": "Egyesek egy mérföldkőnek tekintik a támadást Ukrajna saját ballisztikus rakétáinak fejlesztésére irányuló erőfeszítésében és Oroszországgal szembeni lemaradásának csökkentésében.",
+   "location": "Ukrajna"
+  }
+ }
+}

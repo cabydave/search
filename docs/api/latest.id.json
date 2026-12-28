@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-27",
- "overview": "Peristiwa global hari ini menyoroti ketegangan militer yang berlangsung di Timur Tengah, termasuk serangan di Lebanon dan protes di Israel. Perkembangan penting lainnya meliputi kebakaran mematikan di Brasil, wabah Ebola di Republik Demokratik Kongo, serta aktivitas militer yang melibatkan Finlandia dan Rusia.",
+ "date": "2026-12-28",
+ "overview": "Peristiwa global hari ini mencakup perkembangan politik di beberapa negara, seperti pemilihan presiden di Serbia dan protes di Israel. Ketegangan internasional juga terlihat jelas dengan tindakan militer yang dilaporkan di Ukraina dan Lebanon, disertai pengumuman kebijakan dari Amerika Serikat.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Protes Anti-Pemerintah Terhadap Pemerintahan Baru Israel Berubah Menjadi Kekerasan",
-   "summary": "Ribuan orang berkumpul untuk aksi protes anti-pemerintah terhadap pemerintahan baru Israel yang dipimpin oleh Perdana Menteri Gadi Eisenkot. Aksi demonstrasi, yang kadang menargetkan minoritas Arab, berujung pada bentrokan dengan pasukan keamanan di Tel Aviv. Polisi melaporkan adanya korban luka dan penangkapan selama aksi protes.",
-   "whyItMatters": "Protes-protes tersebut melibatkan kekerasan, dengan sejumlah individu ditangkap karena mengancam pejabat terpilih dan merencanakan pembunuhan.",
+  "fa418385dfca": {
+   "title": "Setidaknya 21 Orang Tewas dalam Insiden Tertindih Massa Sebelum Konser Rapper Prancis di Kamerun",
+   "summary": "Setidaknya 21 orang tewas dan 31 orang terluka dalam insiden saling berdesakan di sebuah stadion di Yaoundé, Kamerun, sebelum konser rapper Prancis Tiakola. Insiden saling berdesakan itu terjadi saat para penggemar berusaha memasuki lokasi acara. Seorang menteri pemerintah menyatakan bahwa jumlah pengunjung konser lebih banyak daripada kapasitas stadion.",
+   "whyItMatters": null,
+   "location": "Kamerun"
+  },
+  "015d7d585574": {
+   "title": "Kandidat yang Didukung Mahasiswa, Radomir Saicic, Mengumumkan Kemenangan dalam Pemilihan Presiden Serbia",
+   "summary": "Radomir Saicic, seorang profesor kimia dan kandidat yang didukung oleh gerakan Daftar Mahasiswa, menyatakan kemenangan dalam pemilihan presiden Serbia pada hari Minggu. Saicic memperoleh sebagian besar suara, dengan data awal mencatat angka antara 83,7% hingga 86,6%. Pemilihan ini menyusul kemenangan parlemen gerakan Daftar Mahasiswa pada bulan Oktober.",
+   "whyItMatters": "Pemilihan ini dibangun di atas pergeseran politik bersejarah gerakan mahasiswa yang mengarah pada jatuhnya partai nasionalis yang telah lama berkuasa.",
+   "location": "Serbia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Pendukung Pro-Netanyahu Bentrok dengan Polisi dalam Aksi Protes di Tel Aviv",
+   "summary": "Para pendukung Pro-Netanyahu bentrok dengan polisi selama demonstrasi di Tel Aviv menentang pemerintah Israel baru yang dipimpin Perdana Menteri Gadi Eisenkot. Bentrokan itu melibatkan para pengunjuk rasa dan polisi, serta menyebabkan puluhan orang terluka, termasuk setidaknya 31 orang, menurut satu laporan. Mantan Perdana Menteri Benjamin Netanyahu telah menyerukan para pendukungnya untuk terus melakukan protes hingga pemerintah baru digulingkan.",
+   "whyItMatters": "Protes-protes tersebut menyoroti perpecahan politik yang signifikan di Israel antara pendukung perdana menteri sebelumnya dan saat ini.",
    "location": "Israel"
   },
-  "ac5d935b4291": {
-   "title": "Israel mengklaim serangan menewaskan kepala staf Hizbullah di Lebanon",
-   "summary": "Militer Israel menyatakan telah melakukan serangan udara di kawasan Gunung Lebanon dekat Beirut pada hari Sabtu, yang menargetkan Bilal Abu Issa, yang diidentifikasi sebagai kepala staf Hizbullah. Sumber keamanan Lebanon melaporkan setidaknya satu orang tewas dalam serangan tersebut, dengan kemungkinan adanya korban jiwa lebih lanjut. Hizbullah belum mengeluarkan komentar secara langsung.",
-   "whyItMatters": "Serangan itu dicatat sebagai serangan Israel paling dekat dengan ibu kota Lebanon dalam beberapa bulan terakhir.",
-   "location": "Libanon"
+  "2aab92a47578": {
+   "title": "Israel Menyerang Komandan Senior Hizbullah di Lebanon",
+   "summary": "Militer Israel melakukan serangan di Lebanon yang menewaskan Bilal Abu Issa, yang diidentifikasi oleh Pasukan Pertahanan Israel sebagai kepala staf militer Hizbullah. Hizbullah menyatakan bahwa pembunuhan komandan tersebut akan berdampak \"berbahaya\" bagi Lebanon dan kawasan.",
+   "whyItMatters": "Serangan itu dilaporkan sebagai pembunuhan pertama terhadap tokoh senior Hizbullah di bawah kepemimpinan baru Israel.",
+   "location": "Lebanon"
   },
-  "46fe00b99e57": {
-   "title": "Finlandia melaporkan dugaan pelanggaran ruang udara Rusia setelah menembak jatuh rudal",
-   "summary": "Finlandia melaporkan bahwa pesawat militer Rusia yang diduga terdeteksi di atas Teluk Finlandia dekat Porvoo. Hal ini menyusul insiden dua hari sebelumnya ketika Finlandia dilaporkan menembak jatuh rudal jelajah Rusia yang diduga. Kementerian Pertahanan Finlandia menyatakan bahwa pihaknya menanggapi dengan serius dugaan pelanggaran wilayah tersebut dan penyelidikan telah dimulai.",
-   "whyItMatters": "NATO menyatakan akan terus memperkuat pertahanan di sektor timurnya setelah dugaan rudal Rusia ditembak jatuh di atas Finlandia.",
-   "location": "Finlandia"
+  "15d3620363f5": {
+   "title": "Trump Tidak Akan Menandatangani RUU Chip Tiongkok, Tetapi Akan Membiarkannya Menjadi Undang-Undang",
+   "summary": "Presiden AS Donald Trump pada hari Minggu menyatakan bahwa ia tidak akan menandatangani undang-undang pengendalian chip yang berfokus pada Tiongkok, tetapi akan membiarkannya menjadi undang-undang tanpa tanda tangannya. Rancangan undang-undang tersebut, yang memperketat pengendalian ekspor chip, telah disahkan oleh Kongres awal bulan ini.",
+   "whyItMatters": "Trump menyatakan bahwa undang-undang tersebut \"salah arah\" dan akan menimbulkan \"kerusakan serius\" terhadap hubungan AS-Tiongkok.",
+   "location": "Amerika Serikat"
   },
-  "bd49079d331e": {
-   "title": "Rudal Rusia Menyerang Kyiv Setelah Gencatan Senjata Natal Berakhir",
-   "summary": "Rudal balistik Rusia menyerang Kyiv tak lama setelah gencatan senjata Natal selama 48 jam berakhir. Laporan menunjukkan setidaknya satu orang tewas dan 13 hingga 25 orang terluka di seluruh Ukraina. Serangan-serangan itu terjadi setelah gencatan senjata pertama dari tiga gencatan senjata liburan yang direncanakan antara Rusia dan Ukraina.",
+  "dd24afc0025e": {
+   "title": "Anggota Parlemen AS Memperingatkan Terhadap Tindakan Militer terhadap Kuba di Tengah Ketegangan",
+   "summary": "Para pembuat undang-undang AS telah memperingatkan agar Presiden Donald Trump tidak melakukan tindakan militer terhadap Kuba di tengah meningkatnya ketegangan. Kekhawatiran telah muncul terkait keberadaan kapal perang AS di lepas pantai pulau tersebut dan latihan militer terbaru yang dilakukan pasukan AS. Presiden Trump menyatakan bahwa Washington memiliki peluang untuk membebaskan Kuba dan menyampaikan kekhawatiran atas semakin bertambahnya persenjataan Kuba berupa drone dan rudal.",
+   "whyItMatters": "Para anggota legislatif menyatakan bahwa serangan tanpa persetujuan kongres akan ilegal dan dapat menjerumuskan Amerika Serikat ke dalam konflik.",
+   "location": "Kuba"
+  },
+  "71e1401a7f58": {
+   "title": "Serangan Rusia Menewaskan Setidaknya 12 Orang di Ukraina di Tengah Invasi Drone",
+   "summary": "Serangan Rusia di seluruh Ukraina menyebabkan setidaknya 12 orang tewas, menurut pejabat pada hari Minggu. Negara-negara tetangga, termasuk Moldova dan Polandia, melaporkan jatuhnya drone dan pelanggaran wilayah udara. Presiden Ukraina Volodymyr Zelenskyy menyatakan bahwa Rusia meluncurkan lebih dari 1.750 drone serang dan hampir 1.000 bom udara berpemandu selama sepekan terakhir.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "bb1359b0a680": {
-   "title": "Setidaknya 14 orang tewas dalam kebakaran panti jompo di Brasil selatan",
-   "summary": "Kebakaran di panti jompo di Porto Belo, negara bagian Santa Catarina, Brasil selatan, menyebabkan sedikitnya 14 orang tewas dan delapan orang lainnya terluka. Dinas Pemadam Kebakaran Militer Santa Catarina merespons kebakaran pada Hari Natal tersebut.",
+  "3561173de750": {
+   "title": "Bangladesh Memperingatkan Penangkapan Segera Setelah Perdana Menteri yang Digulingkan, Hasina, Berencana Kembali dari India",
+   "summary": "Perdana Menteri Bangladesh yang digulingkan, Sheikh Hasina, berencana kembali ke Bangladesh dari pengasingan di India pada hari Senin. Jaksa Agung negara itu telah memperingatkan bahwa Hasina akan langsung ditangkap setelah kembali, meskipun partainya menyatakan niat untuk menyeberangi perbatasan.",
+   "whyItMatters": "Hasina telah dijatuhi hukuman mati secara in absentia atas kejahatan terhadap kemanusiaan yang terkait dengan tindakan keras terhadap para pengunjuk rasa pada tahun 2024, tuduhan yang dibantahnya.",
+   "location": "Bangladesh"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump Merencanakan Perintah Eksekutif untuk Melarang Kiriman Dana AS ke Somalia",
+   "summary": "Presiden AS Donald Trump mengumumkan rencana untuk mengeluarkan perintah eksekutif yang melarang transfer uang dari Amerika Serikat ke Somalia. Presiden tersebut menyatakan bahwa uang yang dikirim oleh imigran Somalia justru sampai ke tangan pelaku kejahatan, teroris, dan jihadis radikal, meskipun tidak ada bukti yang disertakan.",
    "whyItMatters": null,
-   "location": "Brasil"
+   "location": "Somalia"
   },
-  "35cb8314ecbc": {
-   "title": "Serangan Boko Haram Menewaskan 56 Tentara Tchad di Wilayah Danau Chad",
-   "summary": "Serangan oleh militan Boko Haram terhadap patroli militer Chad di wilayah Danau Chad mengakibatkan 56 tentara tewas dan 145 terluka, menurut tentara Chad. Tentara juga menyatakan bahwa lebih dari 200 militan tewas selama pertempuran. Presiden Mahamat Idriss Deby menyatakan bahwa para militan yang membunuh tentara-tentara tersebut melarikan diri ke Niger.",
-   "whyItMatters": "Serangan itu terjadi di tengah munculnya kembali kekerasan jihadis yang memengaruhi sejumlah negara Afrika Barat.",
-   "location": "Chad"
-  },
-  "c519a24ef0c1": {
-   "title": "Pakistan Melarang Al Jazeera Beroperasi di Negara Ini",
-   "summary": "Pakistan telah menghentikan operasi Al Jazeera dan menutup kantor beritanya di Islamabad. Kementerian Informasi Pakistan menyatakan keputusan tersebut diambil karena jaringan berita itu gagal memenuhi persyaratan regulasi, sementara Al Jazeera menyatakan langkah itu merusak kebebasan pers.",
-   "whyItMatters": "Penutupan tersebut menyusul kritik pemerintah terhadap liputan penyiar atas serangan separatis terhadap proyek pertambangan yang mengakibatkan delapan orang tewas.",
-   "location": "Pakistan"
-  },
-  "b3b6b242df80": {
-   "title": "Jumlah Korban Tewas Ebola Melampaui 7.000 dalam Wabah di DR Kongo",
-   "summary": "Data pemerintah menunjukkan bahwa wabah Ebola di Republik Demokratik Kongo telah menyebabkan lebih dari 7.000 kematian. Ini adalah wabah ke-17 di Kongo, yang telah berlangsung sejak 15 Mei. Para ahli medis telah menyatakan kekhawatiran terkait pemantauan dan akses layanan kesehatan di Provinsi Kivu Utara.",
-   "whyItMatters": "Wabah disebabkan oleh spesies Ebola yang saat ini belum memiliki vaksin atau pengobatan yang telah disetujui.",
-   "location": "Kongo DR"
-  },
-  "9dbcb4444398": {
-   "title": "Hezbollah Melakukan Aksi Duduk Terpanjang Sejauh Ini, Memblokir Akses Bandara Beirut",
-   "summary": "Pendukung Hezbollah menggelar aksi duduk terpanjang sejauh ini di luar bandara Beirut pada Sabtu, memblokir akses para pelancong. Protes-protes tersebut merupakan bagian dari rangkaian demonstrasi selama berminggu-minggu terhadap otoritas Lebanon. Kelompok itu menuntut pembebasan orang-orang yang ditahan terkait penyitaan bahan peledak serta pembatalan larangan pada Maret terhadap aktivitas militer dan keamanannya.",
-   "whyItMatters": "Pemerintah Lebanon berupaya melucuti senjata kelompok tersebut, yang menentang upaya ini.",
-   "location": "Libanon"
-  },
-  "edc19583fd1c": {
-   "title": "Kapal Perang AS Terlihat di Lepas Pantai Kuba di Tengah Meningkatnya Ketegangan",
-   "summary": "Kapal perang Angkatan Laut AS USS Hershel \"Woody\" Williams terlihat di lepas pantai Kuba pada Malam Natal. Penumpang kapal pesiar melaporkan melihat kapal tersebut, yang teramati di dekat Playa Covarrubias dan membawa setidaknya empat helikopter MH-60.",
-   "whyItMatters": "Pengamatan tersebut memperkuat kekhawatiran akan kemungkinan serangan militer AS terhadap pulau yang dikelola komunis, di tengah meningkatnya ketegangan antara Washington dan Havana.",
-   "location": "Kuba"
+  "4c4b1a5b6de0": {
+   "title": "Ukraina mengklaim serangan pertama terhadap pabrik Rusia dengan hanya menggunakan rudal dalam negeri",
+   "summary": "Presiden Volodymyr Zelensky menyatakan bahwa pasukan Ukraina menyerang pabrik komponen rudal Rusia pada malam hari dengan menggunakan semata-mata teknologi rudal dalam negeri. Operasi ini dilaporkan melibatkan berbagai jenis rudal, termasuk rudal balistik FP-7.",
+   "whyItMatters": "Serangan tersebut dipandang oleh sebagian orang sebagai tonggak penting dalam upaya Ukraina untuk mengembangkan rudal balistiknya sendiri dan mempersempit kesenjangan dengan Rusia.",
+   "location": "Ukraina"
   }
  }
 }

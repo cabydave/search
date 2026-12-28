@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-27",
- "overview": "Gli eventi globali di oggi riguardano le tensioni militari in corso nel Medio Oriente, tra cui attacchi in Libano e proteste in Israele. Altri sviluppi significativi includono un incendio mortale in Brasile, un'epidemia di Ebola nella Repubblica Democratica del Congo e attività militari che coinvolgono Finlandia e Russia.",
+ "date": "2026-12-28",
+ "overview": "Gli eventi globali di oggi includono sviluppi politici in diverse nazioni, come un'elezione presidenziale in Serbia e proteste in Israele. Sono evidenti anche le tensioni internazionali, con azioni militari segnalate in Ucraina e in Libano, insieme ad annunci politici degli Stati Uniti.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Le proteste antigovernative contro il nuovo governo israeliano degenerano in violenza",
-   "summary": "Migliaia di persone si sono radunate per proteste antigovernative contro il nuovo governo israeliano, guidato dal primo ministro Gadi Eisenkot. Le manifestazioni, che talvolta hanno preso di mira la minoranza araba, hanno visto scontri con le forze di sicurezza a Tel Aviv. La polizia ha segnalato feriti e arresti durante le proteste.",
-   "whyItMatters": "Le proteste hanno coinvolto violenza, con alcune persone arrestate per aver minacciato funzionari eletti e cospirato per commettere omicidio.",
+  "fa418385dfca": {
+   "title": "Almeno 21 morti nella calca prima del concerto di un rapper francese in Camerun",
+   "summary": "Almeno 21 persone sono morte e 31 sono rimaste ferite durante una calca in uno stadio di Yaoundé, in Camerun, prima di un concerto del rapper francese Tiakola. La calca si è verificata mentre i fan tentavano di entrare nel luogo. Un ministro del governo ha dichiarato che sono arrivati più partecipanti al concerto rispetto alla capienza dello stadio.",
+   "whyItMatters": null,
+   "location": "Camerun"
+  },
+  "015d7d585574": {
+   "title": "Il candidato sostenuto dagli studenti Radomir Saicic dichiara la vittoria alle elezioni presidenziali serbe",
+   "summary": "Radomir Saicic, professore di chimica e candidato sostenuto dal movimento Lista degli Studenti, ha dichiarato la vittoria nelle elezioni presidenziali serbe domenica. Saicic ha ottenuto una quota significativa dei voti; i dati preliminari indicano percentuali comprese tra l'83,7% e l'86,6%. Queste elezioni sono seguite alla vittoria parlamentare del movimento Lista degli Studenti nell'ottobre scorso.",
+   "whyItMatters": "Le elezioni si basano sul cambiamento politico storico del movimento studentesco che ha portato alla caduta del partito nazionalista al potere da lungo tempo.",
+   "location": "Serbia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Sostenitori di Netanyahu si scontrano con la polizia durante le proteste a Tel Aviv",
+   "summary": "I sostenitori di Netanyahu si sono scontrati con la polizia durante le manifestazioni a Tel Aviv contro il nuovo governo israeliano guidato dal primo ministro Gadi Eisenkot. Gli scontri hanno coinvolto manifestanti e forze dell'ordine e hanno provocato ferite a decine di persone, tra cui almeno 31, secondo un rapporto. L'ex primo ministro Benjamin Netanyahu ha esortato i sostenitori a continuare a protestare fino all'allontanamento del nuovo governo.",
+   "whyItMatters": "Le proteste evidenziano una significativa divisione politica in Israele tra i sostenitori dell'ex primo ministro e quelli dell'attuale.",
    "location": "Israele"
   },
-  "ac5d935b4291": {
-   "title": "Israele afferma che un attacco ha ucciso il capo di stato maggiore di Hezbollah in Libano",
-   "summary": "L'esercito israeliano ha dichiarato di aver effettuato sabato un attacco aereo nell'area del Monte Libano vicino a Beirut, prendendo di mira Bilal Abu Issa, identificato come capo di stato maggiore di Hezbollah. Fonti della sicurezza libanesi hanno riferito che almeno una persona è rimasta uccisa nell'attacco, con la possibilità di ulteriori vittime. Hezbollah non ha rilasciato subito commenti.",
-   "whyItMatters": "L'attacco è considerato il più vicino alla capitale libanese da parte di Israele negli ultimi mesi.",
+  "2aab92a47578": {
+   "title": "Israele colpisce un alto comandante di Hezbollah in Libano",
+   "summary": "L'esercito israeliano ha effettuato un attacco in Libano che ha ucciso Bilal Abu Issa, identificato dalle Forze di difesa israeliane come capo di stato maggiore militare di Hezbollah. Hezbollah ha affermato che l'uccisione del comandante avrebbe \"conseguenze pericolose\" per il Libano e la regione.",
+   "whyItMatters": "L'attacco è stato segnalato come il primo assassinio di questo tipo di un esponente di alto rango di Hezbollah sotto la nuova guida israeliana.",
    "location": "Libano"
   },
-  "46fe00b99e57": {
-   "title": "La Finlandia segnala presunte violazioni dello spazio aereo russo dopo l'abbattimento di un missile",
-   "summary": "La Finlandia ha riferito che è stato individuato, sopra il Golfo di Finlandia vicino a Porvoo, un presunto aereo militare russo. Ciò segue un incidente avvenuto due giorni prima, durante il quale la Finlandia avrebbe abbattuto un presunto missile da crociera russo. Il Ministero della Difesa finlandese ha dichiarato di prendere sul serio la presunta violazione territoriale e che è stata avviata un'indagine.",
-   "whyItMatters": "La NATO ha dichiarato che continuerà a rafforzare le proprie difese orientali in seguito al presunto missile russo abbattuto sopra la Finlandia.",
-   "location": "Finlandia"
+  "15d3620363f5": {
+   "title": "Trump non firmerà il disegno di legge cinese sui chip, ma lo permetterà di diventare legge",
+   "summary": "Domenica il presidente degli Stati Uniti Donald Trump ha dichiarato che non avrebbe firmato la legge sul controllo dei chip incentrata sulla Cina, ma che l'avrebbe lasciata diventare legge senza la sua firma. Il disegno di legge, che inasprisce i controlli sull'esportazione di chip, è stato approvato dal Congresso all'inizio di questo mese.",
+   "whyItMatters": "Trump ha affermato che la legislazione è \"fuorviante\" e arrecherebbe \"gravi danni\" alle relazioni tra Stati Uniti e Cina.",
+   "location": "Stati Uniti"
   },
-  "bd49079d331e": {
-   "title": "Missili russi colpiscono Kiev dopo la fine del cessate il fuoco natalizio",
-   "summary": "Missili balistici russi hanno colpito Kiev poco dopo la scadenza di una tregua natalizia di 48 ore. Secondo i resoconti, almeno una persona è morta e tra 13 e 25 persone sono rimaste ferite in tutta l'Ucraina. I raid sono avvenuti dopo la prima delle tre tregue festive previste tra Russia e Ucraina.",
+  "dd24afc0025e": {
+   "title": "Legislatori statunitensi avvertono contro un'azione militare contro Cuba tra le tensioni",
+   "summary": "I legislatori statunitensi hanno messo in guardia contro l'eventualità che il presidente Donald Trump intraprenda un'azione militare contro Cuba in un contesto di crescenti tensioni. Sono state sollevate preoccupazioni per la presenza di una nave da guerra statunitense al largo delle coste dell'isola e per i recenti esercitazioni militari condotte dalle forze statunitensi. Il presidente Trump ha affermato che Washington ha l'opportunità di liberare Cuba ed ha espresso preoccupazione per l'aumento dell'arsenale cubano di droni e missili.",
+   "whyItMatters": "I legislatori hanno dichiarato che un attacco senza l'approvazione del Congresso sarebbe illegale e potrebbe trascinare gli Stati Uniti in un conflitto.",
+   "location": "Cuba"
+  },
+  "71e1401a7f58": {
+   "title": "Gli attacchi russi uccidono almeno 12 persone in Ucraina tra incursioni di droni",
+   "summary": "Gli attacchi russi in tutta l'Ucraina hanno causato almeno 12 morti, secondo quanto riferito domenica da funzionari. Paesi confinanti, tra cui Moldavia e Polonia, hanno segnalato cadute di droni e intrusioni nello spazio aereo. Il presidente ucraino Volodymyr Zelenskyy ha dichiarato che la Russia ha lanciato oltre 1.750 droni d'attacco e quasi 1.000 bombe aeree guidate nell'ultima settimana.",
    "whyItMatters": null,
    "location": "Ucraina"
   },
-  "bb1359b0a680": {
-   "title": "Almeno 14 morti nell'incendio in una casa di riposo nel Brasile meridionale",
-   "summary": "Un incendio in una casa di riposo a Porto Belo, nello stato di Santa Catarina, nel sud del Brasile, ha causato almeno 14 morti e ha ferito altre otto persone. Il corpo dei vigili del fuoco militare di Santa Catarina è intervenuto sull'incendio avvenuto il giorno di Natale.",
+  "3561173de750": {
+   "title": "Il Bangladesh avverte di arresto immediato mentre la premier deposta Hasina prevede il ritorno dall'India",
+   "summary": "La premier del Bangladesh deposta Sheikh Hasina intende tornare in Bangladesh dall'esilio in India lunedì. Il procuratore capo del Paese ha avvertito che Hasina sarà arrestata immediatamente al suo ritorno, nonostante l'intenzione dichiarata del suo partito di attraversare il confine.",
+   "whyItMatters": "Hasina è stata condannata a morte in contumacia per crimini contro l'umanità legati a una repressione del 2024 contro i manifestanti, accuse che nega.",
+   "location": "Bangladesh"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump pianifica un ordine esecutivo per vietare i trasferimenti statunitensi in Somalia",
+   "summary": "Il presidente degli Stati Uniti Donald Trump ha annunciato piani per emanare un ordine esecutivo che vieti i trasferimenti di denaro dagli Stati Uniti alla Somalia. Il presidente ha sostenuto che il denaro inviato da immigrati somali arrivasse a criminali, terroristi e jihadisti radicali, sebbene non sia stata fornita alcuna prova.",
    "whyItMatters": null,
-   "location": "Brasile"
+   "location": "Somalia"
   },
-  "35cb8314ecbc": {
-   "title": "Attacco di Boko Haram uccide 56 soldati ciadiani nella regione del Lago Ciad",
-   "summary": "Un attacco dei militanti di Boko Haram contro una pattuglia militare ciadiana nella regione del Lago Ciad ha causato la morte di 56 soldati e il ferimento di 145, secondo l'esercito ciadiano. L'esercito ha inoltre dichiarato che più di 200 militanti sono stati uccisi durante gli scontri. Il presidente Mahamat Idriss Deby ha affermato che i militanti che hanno ucciso i soldati sono fuggiti in Niger.",
-   "whyItMatters": "L'attacco avviene in un contesto di ripresa della violenza jihadista che colpisce diverse nazioni dell'Africa occidentale.",
-   "location": "Chad"
-  },
-  "c519a24ef0c1": {
-   "title": "Il Pakistan vieta ad Al Jazeera di operare nel Paese",
-   "summary": "Il Pakistan ha sospeso le attività di Al Jazeera e chiuso il suo ufficio a Islamabad. Il ministero dell'Informazione pakistano ha dichiarato che la decisione è dovuta al fatto che il network non ha rispettato le condizioni normative, mentre Al Jazeera ha affermato che questa mossa mina la libertà di stampa.",
-   "whyItMatters": "La chiusura è avvenuta in seguito alle critiche del governo riguardo al servizio dell'emittente su un attacco separatista contro un progetto minerario che ha causato otto morti.",
-   "location": "Pakistan"
-  },
-  "b3b6b242df80": {
-   "title": "Il bilancio delle vittime dell'Ebola supera le 7.000 nell'epidemia in Repubblica Democratica del Congo",
-   "summary": "I dati governativi indicano che l'epidemia di Ebola nella Repubblica Democratica del Congo ha causato più di 7.000 decessi. Si tratta della 17ª epidemia in Congo, in corso dal 15 maggio. Gli esperti medici hanno espresso preoccupazione riguardo al monitoraggio e all'accesso alle cure nella provincia del Kivu Settentrionale.",
-   "whyItMatters": "L'epidemia è causata da una specie di Ebola per la quale al momento non esiste alcun vaccino o trattamento approvato.",
-   "location": "RC del Congo"
-  },
-  "9dbcb4444398": {
-   "title": "Hezbollah organizza la più lunga protesta seduta mai avvenuta, bloccando l'accesso all'aeroporto di Beirut",
-   "summary": "Sabato i sostenitori di Hezbollah hanno organizzato la più lunga protesta con occupazione del suolo finora davanti all'aeroporto di Beirut, bloccando l'accesso ai viaggiatori. Le proteste fanno parte di settimane di manifestazioni contro le autorità libanesi. Il gruppo chiede la liberazione delle persone detenute in relazione agli esplosivi sequestrati e l'annullamento del divieto, imposto a marzo, sulle sue attività militari e di sicurezza.",
-   "whyItMatters": "Il governo libanese cerca di disarmare il gruppo, che si oppone a questo sforzo.",
-   "location": "Libano"
-  },
-  "edc19583fd1c": {
-   "title": "Nave da guerra statunitense avvistata al largo della costa cubana tra crescenti tensioni",
-   "summary": "La nave da guerra della Marina statunitense USS Hershel \"Woody\" Williams è stata avvistata al largo delle coste di Cuba la vigilia di Natale. I passeggeri di una nave da crociera hanno riferito di aver visto la nave, osservata vicino a Playa Covarrubias e dotata di almeno quattro elicotteri MH-60.",
-   "whyItMatters": "L'avvistamento ha alimentato i timori di un possibile attacco militare statunitense sull'isola governata dai comunisti, in un contesto di crescenti tensioni tra Washington e L'Avana.",
-   "location": "Cuba"
+  "4c4b1a5b6de0": {
+   "title": "L'Ucraina rivendica il primo attacco a una fabbrica russa utilizzando solo missili nazionali",
+   "summary": "Il presidente Volodymyr Zelensky ha dichiarato che le forze ucraine hanno colpito durante la notte una fabbrica russa di componenti per missili utilizzando esclusivamente tecnologia missilistica nazionale. Si riferisce che questa operazione abbia coinvolto diversi tipi di missili, tra cui il missile balistico FP-7.",
+   "whyItMatters": "Lo strike è considerato da alcuni un traguardo nello sforzo dell'Ucraina di sviluppare i propri missili balistici e di ridurre il divario con la Russia.",
+   "location": "Ucraina"
   }
  }
 }

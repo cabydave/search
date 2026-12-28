@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-28",
+ "overview": "Los acontecimientos globales de hoy incluyen novedades políticas en varias naciones, como unas elecciones presidenciales en Serbia y protestas en Israel. También son evidentes las tensiones internacionales, con acciones militares reportadas en Ucrania y el Líbano, junto con anuncios de política procedentes de Estados Unidos.",
+ "events": {
+  "fa418385dfca": {
+   "title": "Al menos 21 muertos en aplastamiento de multitud antes del concierto de un rapero francés en Camerún",
+   "summary": "Al menos 21 personas murieron y 31 resultaron heridas durante una aplastamiento de multitud en un estadio de Yaundé, Camerún, antes de un concierto del rapero francés Tiakola. El aplastamiento ocurrió cuando los aficionados intentaban entrar al recinto. Un ministro del Gobierno declaró que llegaron más asistentes al concierto de lo que permitía la capacidad del estadio.",
+   "whyItMatters": null,
+   "location": "Camerún"
+  },
+  "015d7d585574": {
+   "title": "El candidato respaldado por estudiantes, Radomir Saicic, declara su victoria en las elecciones presidenciales de Serbia",
+   "summary": "Radomir Saicic, profesor de química y candidato respaldado por el movimiento Lista Estudiantil, declaró la victoria en las elecciones presidenciales de Serbia el domingo. Saicic obtuvo una parte significativa del voto; los datos preliminares indican cifras entre el 83,7 % y el 86,6 %. Esta elección se produjo tras la victoria parlamentaria del movimiento Lista Estudiantil en octubre.",
+   "whyItMatters": "Las elecciones se basan en el histórico giro político del movimiento estudiantil que condujo a la caída del partido nacionalista que había gobernado durante mucho tiempo.",
+   "location": "Serbia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Seguidores pro-Netanyahu se enfrentan a la policía en protestas en Tel Aviv",
+   "summary": "Los partidarios de Netanyahu se enfrentaron a la policía durante manifestaciones en Tel Aviv contra el nuevo gobierno israelí liderado por el primer ministro Gadi Eisenkot. Los enfrentamientos involucraron a manifestantes y a la policía, y dejaron heridas a decenas de personas, incluidas al menos 31, según un informe. El ex primer ministro Benjamin Netanyahu ha instado a sus partidarios a seguir protestando hasta que el nuevo gobierno sea derrocado.",
+   "whyItMatters": "Las protestas ponen de relieve una importante división política en Israel entre los partidarios del ex primer ministro y del actual.",
+   "location": "Israel"
+  },
+  "2aab92a47578": {
+   "title": "Israel ataca a un alto comandante de Hezbolá en Líbano",
+   "summary": "El ejército israelí llevó a cabo un ataque en Líbano que mató a Bilal Abu Issa, identificado por las Fuerzas de Defensa de Israel como jefe del Estado Mayor militar de Hezbolá. Hezbolá afirmó que el asesinato del comandante tendría \"consecuencias peligrosas\" para Líbano y la región.",
+   "whyItMatters": "El atentado fue reportado como el primer asesinato de este tipo de una figura de alto rango de Hezbolá bajo el nuevo liderazgo de Israel.",
+   "location": "Líbano"
+  },
+  "15d3620363f5": {
+   "title": "Trump no firmará el proyecto de ley chino sobre chips, pero permitirá que se convierta en ley",
+   "summary": "El presidente de Estados Unidos, Donald Trump, declaró el domingo que no firmaría la legislación de control de chips centrada en China, pero permitiría que se convirtiera en ley sin su firma. El proyecto de ley, que endurece los controles de exportación de chips, fue aprobado por el Congreso a principios de este mes.",
+   "whyItMatters": "Trump afirmó que la legislación es \"equivocada\" y causaría \"daños graves\" a las relaciones entre Estados Unidos y China.",
+   "location": "Estados Unidos"
+  },
+  "dd24afc0025e": {
+   "title": "Legisladores estadounidenses advierten contra una acción militar contra Cuba en medio de las tensiones",
+   "summary": "Legisladores estadounidenses han advertido contra que el presidente Donald Trump tome medidas militares contra Cuba en medio de crecientes tensiones. Se han planteado preocupaciones por la presencia de un buque de guerra estadounidense frente a la costa de la isla y por los recientes ejercicios militares de las fuerzas estadounidenses. El presidente Trump ha afirmado que Washington tiene la oportunidad de liberar a Cuba y ha expresado su preocupación por el creciente arsenal de drones y misiles de Cuba.",
+   "whyItMatters": "Los legisladores han declarado que un ataque sin la aprobación del Congreso sería ilegal y podría sumir a Estados Unidos en un conflicto.",
+   "location": "Cuba"
+  },
+  "71e1401a7f58": {
+   "title": "Ataques rusos matan al menos a 12 personas en Ucrania en medio de incursiones con drones",
+   "summary": "Los ataques rusos en toda Ucrania causaron al menos 12 muertes, según funcionarios el domingo. Países vecinos, incluidos Moldavia y Polonia, informaron de caídas de drones e incursiones en el espacio aéreo. El presidente ucraniano, Volodímir Zelenski, declaró que Rusia lanzó más de 1.750 drones de ataque y casi 1.000 bombas aéreas guiadas durante la última semana.",
+   "whyItMatters": null,
+   "location": "Ucrania"
+  },
+  "3561173de750": {
+   "title": "Bangladés advierte de arresto inmediato mientras la primera ministra derrocada Hasina planea regresar desde la India",
+   "summary": "La primera ministra de Bangladés, Sheikh Hasina, destituida, planea regresar a Bangladés desde el exilio en la India el lunes. El fiscal jefe del país ha advertido de que Hasina será detenida de inmediato a su regreso, pese a la intención declarada de su partido de cruzar la frontera.",
+   "whyItMatters": "Hasina ha sido condenada a muerte en ausencia por crímenes de lesa humanidad relacionados con una represión contra manifestantes en 2024, cargos que niega.",
+   "location": "Bangladés"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump planea una orden ejecutiva para prohibir las remesas estadounidenses a Somalia",
+   "summary": "El presidente de Estados Unidos, Donald Trump, anunció planes para emitir un decreto ejecutivo que prohíba las transferencias de dinero desde Estados Unidos a Somalia. El presidente alegó que el dinero enviado por inmigrantes somalíes llegaba a delincuentes, terroristas y yihadistas radicales, aunque no se presentó ninguna prueba.",
+   "whyItMatters": null,
+   "location": "Somalia"
+  },
+  "4c4b1a5b6de0": {
+   "title": "Ucrania afirma haber realizado el primer ataque contra una planta rusa utilizando únicamente misiles nacionales",
+   "summary": "El presidente Volodímir Zelenski declaró que las fuerzas ucranianas atacaron durante la noche una planta rusa de componentes para misiles utilizando únicamente tecnología nacional de misiles. Según se informa, esta operación implicó diversos misiles, incluido el misil balístico FP-7.",
+   "whyItMatters": "Algunos consideran que el ataque supone un hito en los esfuerzos de Ucrania por desarrollar sus propios misiles balísticos y reducir la brecha con Rusia.",
+   "location": "Ucrania"
+  }
+ }
+}

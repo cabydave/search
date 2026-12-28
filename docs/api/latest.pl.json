@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-27",
- "overview": "Dzisiejsze wydarzenia globalne dotyczą utrzymujących się napięć wojskowych na Bliskim Wschodzie, w tym ataków w Libanie i protestów w Izraelu. Inne istotne wydarzenia to śmiertelny pożar w Brazylii, wybuch epidemii Ebola w Demokratycznej Republice Konga oraz działalność wojskowa obejmująca Finlandię i Rosję.",
+ "date": "2026-12-28",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują rozwój sytuacji politycznej w kilku krajach, takich jak wybory prezydenckie w Serbii i protesty w Izraelu. Widoczne są również napięcia międzynarodowe, wraz z doniesieniami o działaniach wojskowych na Ukrainie i w Libanie, a także ogłoszeniami politycznymi ze Stanów Zjednoczonych.",
  "events": {
-  "b0db20b2bd1f": {
-   "title": "Antyrządowe protesty przeciwko nowemu rządowi Izraela przeradzają się w przemoc",
-   "summary": "Tysiące ludzi zebrały się na antyrządowych protestach przeciwko nowemu rządowi Izraela, kierowanemu przez premiera Gadi'ego Eisenkota. Podczas demonstracji, które czasami były skierowane przeciwko mniejszości arabskiej, doszło w Tel Awiwie do starć z siłami bezpieczeństwa. Policja poinformowała o obrażeniach i aresztowaniach podczas protestów.",
-   "whyItMatters": "Protesty wiązały się z przemocą, a niektóre osoby zostały aresztowane za grożenie wybranym urzędnikom i spiskowanie w celu popełnienia morderstwa.",
+  "fa418385dfca": {
+   "title": "Co najmniej 21 osób zginęło w tłoczni przed koncertem francuskiego rapera w Kamerunie",
+   "summary": "Co najmniej 21 osób zginęło, a 31 zostało rannych podczas tłoków na stadionie w Jaunde w Kamerunie przed koncertem francuskiego rapera Tiakoli. Do tłoku doszło, gdy fani próbowali wejść na obiekt. Minister rządu oświadczył, że przybyło więcej osób na koncert niż stadion pomieścił.",
+   "whyItMatters": null,
+   "location": "Kamerun"
+  },
+  "015d7d585574": {
+   "title": "Kandydat popierany przez studentów Radomir Saicic ogłasza zwycięstwo w serbskich wyborach prezydenckich",
+   "summary": "Radomir Saicic, profesor chemii i kandydat popierany przez ruch Lista Studentów, ogłosił w niedzielę zwycięstwo w wyborach prezydenckich w Serbii. Saicic zdobył znaczną część głosów; wstępne dane podają wyniki w przedziale od 83,7% do 86,6%. Wybory te nastąpiły po parlamentarnym zwycięstwie ruchu Lista Studentów w październiku.",
+   "whyItMatters": "Wybory opierają się na historycznym przesunięciu politycznym ruchu studenckiego, które doprowadziło do obalenia długo rządzącej partii nacjonalistycznej.",
+   "location": "Serbia"
+  },
+  "0cf5a5946d9e": {
+   "title": "Zwolennicy Netanjahu starli się z policją podczas protestów w Tel Awiwie",
+   "summary": "Przywódcy zwolenników Netanjahu starli się z policją podczas demonstracji w Tel Awiwie przeciwko nowemu rządowi Izraela kierowanemu przez premiera Gadi’ego Eisenkota. W starciach uczestniczyli protestujący i policja; według jednego doniesienia spowodowały one obrażenia u dziesiątek osób, w tym co najmniej 31. Były premier Benjamin Netanjahu wezwał zwolenników do kontynuowania protestów, dopóki nowy rząd nie zostanie obalony.",
+   "whyItMatters": "Protesty uwidaczniają znaczny podział polityczny w Izraelu między zwolennikami byłego i obecnego premiera.",
    "location": "Izrael"
   },
-  "ac5d935b4291": {
-   "title": "Izrael twierdzi, że atak zabił szefa sztabu Hezbollahu w Libanie",
-   "summary": "Wojsko izraelskie poinformowało, że w sobotę przeprowadziło uderzenie lotnicze w rejonie Góry Libanu w pobliżu Bejrutu, wymierzając je w Bilala Abu Issę, zidentyfikowanego jako szef sztabu Hezbollahu. Źródła bezpieczeństwa libańskie poinformowały, że w wyniku uderzenia zginęła co najmniej jedna osoba, przy możliwości dalszych ofiar. Hezbollah nie wydał jeszcze natychmiastowego komentarza.",
-   "whyItMatters": "Atak jest odnotowywany jako najbliższy izraelski atak wobec stolicy Libanu od kilku miesięcy.",
+  "2aab92a47578": {
+   "title": "Izrael uderza w wysokiego rangą dowódcę Hezbollahu w Libanie",
+   "summary": "Wojsko izraelskie przeprowadziło uderzenie w Libanie, w wyniku którego zginął Bilal Abu Issa, identyfikowany przez Siły Obronne Izraela jako szef sztabu wojskowego Hezbollahu. Hezbollah oświadczył, że zabójstwo dowódcy będzie miało „niebezpieczne konsekwencje” dla Libanu i regionu.",
+   "whyItMatters": "Doniesiono, że zamach był pierwszym tego rodzaju zabójstwem wysokiej rangi postaci Hezbollahu pod nowym kierownictwem Izraela.",
    "location": "Liban"
   },
-  "46fe00b99e57": {
-   "title": "Finlandia zgłasza podejrzewane naruszenia przestrzeni powietrznej przez Rosję po zestrzeleniu pocisku",
-   "summary": "Finlandia poinformowała, że nad Zatoką Fińską w pobliżu Porvoo wykryto podejrzany rosyjski statek powietrzny. Ma to miejsce po incydencie sprzed dwóch dni, gdy Finlandia miała zestrzelić podejrzany rosyjski pocisk manewrujący. Ministerstwo Obrony Finlandii oświadczyło, że poważnie traktuje podejrzenie naruszenia terytorium i że rozpoczęto śledztwo.",
-   "whyItMatters": "NATO oświadczyło, że będzie nadal wzmacniać swoją obronę wschodnią po domniemanym zestrzeleniu rosyjskiej rakiety nad Finlandią.",
-   "location": "Finlandia"
+  "15d3620363f5": {
+   "title": "Trump nie podpisze chińskiej ustawy o chipach, ale pozwoli jej wejść w życie",
+   "summary": "Prezydent USA Donald Trump oświadczył w niedzielę, że nie podpisze ustawy o kontroli chipów skupionej na Chinach, ale pozwoli jej wejść w życie bez jego podpisu. Ustawa, która zaostrza kontrole eksportu chipów, została przyjęta przez Kongres wcześniej w tym miesiącu.",
+   "whyItMatters": "Trump stwierdził, że ustawa jest „błędnie ukierunkowana” i wyrządziłaby „poważne szkody” stosunkom USA-Chiny.",
+   "location": "Stany Zjednoczone"
   },
-  "bd49079d331e": {
-   "title": "Rosyjskie pociski uderzają w Kijów po zakończeniu rozejmu świątecznego",
-   "summary": "Rosyjskie pociski balistyczne uderzyły w Kijów krótko po wygaśnięciu 48-godzinnego rocznicowego zawieszenia broni. Doniesienia wskazują, że co najmniej jedna osoba zginęła, a od 13 do 25 osób zostało rannych na terenie całej Ukrainy. Uderzenia nastąpiły po pierwszym z trzech zaplanowanych świątecznych rozejmów między Rosją a Ukrainą.",
+  "dd24afc0025e": {
+   "title": "Amerykańscy ustawodawcy ostrzegają przed działaniami wojskowymi przeciwko Kubie w obliczu napięć",
+   "summary": "Ustawodawcy USA ostrzegli przed podjęciem przez prezydenta Donalda Trumpa działań wojskowych przeciwko Kubie w obliczu zaostrzenia napięć. Wyrażono obawy z powodu obecności amerykańskiego okrętu wojennego u wybrzeży wyspy oraz niedawnych ćwiczeń wojskowych sił USA. Prezydent Trump oświadczył, że Waszyngton ma szansę uwolnić Kubę, i wyraził zaniepokojenie rosnącym arsenałem dronów i pocisków Kuby.",
+   "whyItMatters": "Ustawodawcy oświadczyli, że atak bez zgody Kongresu byłby nielegalny i mógłby pogrążyć Stany Zjednoczone w konflikcie.",
+   "location": "Kuba"
+  },
+  "71e1401a7f58": {
+   "title": "Rosyjskie ataki zabijają co najmniej 12 osób na Ukrainie w obliczu incydentów z dronami",
+   "summary": "Rosyjskie ataki na terenie całej Ukrainy spowodowały co najmniej 12 ofiar śmiertelnych – poinformowali w niedzielę urzędnicy. Kraje sąsiednie, w tym Mołdawia i Polska, zgłosiły katastrofy dronów oraz naruszenia przestrzeni powietrznej. Prezydent Ukrainy Wołodymyr Zełenski oświadczył, że w ciągu ostatniego tygodnia Rosja wystrzeliła ponad 1750 dronów bojowych i prawie 1000 naprowadzanych bomb lotniczych.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "bb1359b0a680": {
-   "title": "Co najmniej 14 osób zginęło w pożarze domu opieki na południu Brazylii",
-   "summary": "Pożar w domu opieki w Porto Belo w stanie Santa Catarina, w południowej Brazylii, spowodował co najmniej 14 ofiar śmiertelnych i ranił osiem innych osób. Wojskowy oddział straży pożarnej Santa Catariny przybył na miejsce pożaru w Boże Narodzenie.",
+  "3561173de750": {
+   "title": "Bangladesz ostrzega przed natychmiastowym aresztowaniem, gdy usunięta z urzędu premiera Hasina planuje powrót z Indii",
+   "summary": "Usunięta ze stanowiska premier Bangladeszu Sheikh Hasina planuje w poniedziałek powrócić do Bangladeszu z wygnania w Indiach. Główny prokurator kraju ostrzegł, że Hasina zostanie natychmiast aresztowana po powrocie, mimo że jej partia deklaruje zamiar przekroczenia granicy.",
+   "whyItMatters": "Hasina została skazana zaocznie na karę śmierci za zbrodnie przeciwko ludzkości związane z represjami wobec protestujących w 2024 roku; zaprzecza tym zarzutom.",
+   "location": "Bangladesz"
+  },
+  "ca7bbb7fdb2f": {
+   "title": "Trump planuje rozporządzenie wykonawcze zakazujące amerykańskich przekazów pieniężnych do Somalii",
+   "summary": "Prezydent USA Donald Trump ogłosił plany wydania rozporządzenia wykonawczego zakazującego przekazów pieniężnych ze Stanów Zjednoczonych do Somalii. Prezydent twierdził, że pieniądze wysyłane przez somalijskich imigrantów trafiają do przestępców, terrorystów i radykalnych dżihadystów, choć nie przedstawiono żadnych dowodów.",
    "whyItMatters": null,
-   "location": "Brazylia"
+   "location": "Somalia"
   },
-  "35cb8314ecbc": {
-   "title": "Atak Boko Haram zabija 56 czadzkich żołnierzy w regionie jeziora Czad",
-   "summary": "Atak bojowników Boko Haram na czadyjską patroli wojskową w regionie Jeziora Czad doprowadził do śmierci 56 żołnierzy i rannych 145, według armii Czadu. Armia poinformowała również, że podczas walk zginęło ponad 200 bojowników. Prezydent Mahamat Idriss Deby oświadczył, że bojownicy, którzy zabili żołnierzy, uciekli do Nigeru.",
-   "whyItMatters": "Atak następuje w obliczu ponownego nasilenia przemocy dżihadystycznej, która dotyka kilku państw Afryki Zachodniej.",
-   "location": "Chad"
-  },
-  "c519a24ef0c1": {
-   "title": "Pakistan zakazuje Al Jazeera działalności w kraju",
-   "summary": "Pakistan wstrzymał działalność Al Jazeery i zamknął jej biuro w Islamabadzie. Pakistańskie ministerstwo informacji oświadczyło, że decyzja wynikała z tego, iż stacja nie spełniała warunków regulacyjnych, natomiast Al Jazeera stwierdziła, że ten krok podważa wolność prasy.",
-   "whyItMatters": "Zamknięcie nastąpiło po krytyce ze strony rządu dotyczącej relacjonowania przez nadawcę ataku separatystów na projekt górniczy, w wyniku którego zginęło osiem osób.",
-   "location": "Pakistan"
-  },
-  "b3b6b242df80": {
-   "title": "Liczba ofiar śmiertelnych epidemii Ebola w Demokratycznej Republice Konga przekroczyła 7000",
-   "summary": "Dane rządowe wskazują, że wybuch epidemii Eboli w Demokratycznej Republice Konga spowodował ponad 7000 zgonów. Jest to 17. wybuch epidemii w Kongu, który trwa od 15 maja. Eksperci medyczni wyrazili zaniepokojenie nadzorem oraz dostępem do opieki zdrowotnej w prowincji Północne Kivu.",
-   "whyItMatters": "Wybuch epidemii jest spowodowany gatunkiem Ebola, dla którego obecnie nie istnieje zatwierdzona szczepionka ani leczenie.",
-   "location": "Demokratyczna Republika Konga"
-  },
-  "9dbcb4444398": {
-   "title": "Hezbollah organizuje najdłuższy jak dotąd protest siedzący, blokując dostęp do lotniska w Bejrucie",
-   "summary": "W sobotę zwolennicy Hezbollahu zorganizowali najdłuższy jak dotąd protest siedzący przed lotniskiem w Bejrucie, blokując dostęp podróżnym. Protesty są częścią tygodni trwających demonstracji przeciwko władzom Libanu. Grupa domaga się uwolnienia osób zatrzymanych w związku z przejętymi materiałami wybuchowymi oraz odwołania wprowadzonego w marcu zakazu jej działalności wojskowej i bezpieczeństwa.",
-   "whyItMatters": "Rząd Libanu dąży do rozbrojenia grupy, która sprzeciwia się temu wysiłkowi.",
-   "location": "Liban"
-  },
-  "edc19583fd1c": {
-   "title": "Amerykański okręt wojenny zauważony u wybrzeży Kuby w obliczu narastających napięć",
-   "summary": "Okręt wojenny Marynarki Wojennej USA USS Hershel „Woody” Williams został zauważony u wybrzeży Kuby w Wigilię Bożego Narodzenia. Pasażerowie statku wycieczkowego zgłosili, że widzieli ten okręt, który obserwowano w pobliżu Playa Covarrubias i który przewoził co najmniej cztery śmigłowce MH-60.",
-   "whyItMatters": "To zdarzenie wzmogło obawy przed potencjalnym amerykańskim uderzeniem wojskowym na kierowaną przez komunistów wyspę w obliczu narastających napięć między Waszyngtonem a Hawaną.",
-   "location": "Kuba"
+  "4c4b1a5b6de0": {
+   "title": "Ukraina twierdzi, że przeprowadziła pierwszy atak na rosyjską fabrykę, używając wyłącznie krajowych pocisków",
+   "summary": "Prezydent Wołodymyr Zełenski oświadczył, że siły ukraińskie uderzyły w nocy w rosyjską fabrykę komponentów rakietowych, wykorzystując wyłącznie krajową technologię rakietową. Według doniesień operacja ta obejmowała różne rakiety, w tym rakietę balistyczną FP-7.",
+   "whyItMatters": "Niektórzy postrzegają ten cios jako kamień milowy w wysiłkach Ukrainy na rzecz opracowania własnych pocisków balistycznych i zmniejszenia dystansu do Rosji.",
+   "location": "Ukraina"
   }
  }
 }
