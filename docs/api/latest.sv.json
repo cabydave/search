@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sv",
- "date": "2026-12-28",
- "overview": "Dagens globala händelser inkluderar politiska utvecklingar i flera länder, såsom ett presidentval i Serbien och protester i Israel. Internationella spänningar är också tydliga med rapporterade militära insatser i Ukraina och Libanon, tillsammans med policyanknutna meddelanden från USA.",
+ "date": "2026-12-29",
+ "overview": "Dagens globala händelser präglas av diplomatiska spänningar, bland annat ett misslyckat försök från den avsatta premiärministern Sheikh Hasina att återvända till Bangladesh, samt internationell fördömelse av en amerikansk militärattack mot Kuba. Andra betydande utvecklingar inkluderar att Sudan anklagar Etiopien för aggression och rapporter från Gaza om dödssiffrorna.",
  "events": {
-  "fa418385dfca": {
-   "title": "Minst 21 dödade i folkträngsel före fransk rappares konsert i Kamerun",
-   "summary": "Minst 21 personer dödades och 31 skadades vid en trängselolycka på en stadion i Yaoundé, Kamerun, inför en konsert av den franske rapparen Tiakola. Trängselolyckan inträffade när fans försökte ta sig in på platsen. En regeringsminister uppger att fler koncertbesökare anlände än stadions kapacitet.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Avsatt premiärminister Sheikh Hasina försöker återvända till Bangladesh från Indien",
+   "summary": "Den avsatta premiärministern Sheikh Hasina anlände på måndagen till gränsen mellan Indien och Bangladesh och planerar att återvända till Bangladesh från ett självålagt exil i Indien. Hennes försök att korsa gränsen uppges ha misslyckats, och Bangladesh har skickat en ny begäran om hennes utlämning.",
+   "whyItMatters": "Hasina står inför dödsstraff i Bangladesh, och hennes försök till återkomst har satt prov på relationerna mellan Indien och Bangladesh.",
+   "location": "Indien/Bangladesh"
   },
-  "015d7d585574": {
-   "title": "Av studenter stödd kandidat Radomir Saicic uttalar sig om seger i Serbiens presidentval",
-   "summary": "Radomir Saicic, en professor i kemi och kandidat med stöd från Studentlistans rörelse, utropade seger i Serbiens presidentval på söndagen. Saicic vann en betydande andel av rösterna, och preliminära data anger siffror mellan 83,7 % och 86,6 %. Detta val följde Studentlistans rörelses parlamentsseger i oktober.",
-   "whyItMatters": "Valet bygger på studentrörelsens historiska politiska omställning som ledde till att den länge styrande nationalistiska partiet störtades.",
+  "15f38b00d8b4": {
+   "title": "Studentledt rörelse utropar seger i Serbiens presidentval",
+   "summary": "Radomir Saičić, professor i kemi och kandidat för Studentlistan, har utropat segern i Serbiens presidentval. Preliminära uppgifter tyder på att han har tagit en betydande ledning, med rapporterade siffror på cirka 82–85 procent av rösterna. De officiella resultaten har ännu inte offentliggjorts.",
+   "whyItMatters": "Segern understryker den studenterledda rörelsens överhöghet i landet efter dess parlamentariska triumf i oktober.",
    "location": "Serbien"
   },
-  "0cf5a5946d9e": {
-   "title": "Pro-Netanyahus anhängare stöter samman med polisen vid protester i Tel Aviv",
-   "summary": "Pro-Netanyahu-anhängare kom i konflikt med polisen under demonstrationer i Tel Aviv mot den nya israeliska regeringen ledd av premiärminister Gadi Eisenkot. Konfrontationerna involverade demonstranter och polis och resulterade i skador på dussintals personer, inklusive minst 31 personer, enligt en rapport. Den tidigare premiärministern Benjamin Netanyahu har uppmanat anhängare att fortsätta protestera tills den nya regeringen störtas.",
-   "whyItMatters": "Protesterna belyser en betydande politisk splittring i Israel mellan anhängare av den tidigare och den nuvarande premiärministern.",
-   "location": "Israel"
-  },
-  "2aab92a47578": {
-   "title": "Israel slår mot en högt uppsatt Hizbollah-kommandör i Libanon",
-   "summary": "Den israeliska militären genomförde ett angrepp i Libanon som dödade Bilal Abu Issa, som Israeliska försvarsmakten identifierat som Hizbollahs militära stabschef. Hizbollah uppger att dödandet av befälhavaren skulle få \"farliga konsekvenser\" för Libanon och regionen.",
-   "whyItMatters": "Attacken rapporterades som det första sådana mordet på en högt uppsatt figur inom Hizbollah under Israels nya ledarskap.",
-   "location": "Libanon"
-  },
-  "15d3620363f5": {
-   "title": "Trump kommer inte att underteckna Kinas chiplag, men kommer att låta den bli lag",
-   "summary": "USA:s president Donald Trump sade på söndagen att han inte skulle underteckna lagstiftningen om chipkontroll med fokus på Kina, men att han skulle låta den bli lag utan hans underskrift. Lagförslaget, som stramar åt exportkontrollerna för chip, antogs av kongressen tidigare denna månad.",
-   "whyItMatters": "Trump sade att lagstiftningen är \"felriktad\" och skulle orsaka \"allvarlig skada\" för USA:s relationer med Kina.",
-   "location": "Förenta staterna"
-  },
-  "dd24afc0025e": {
-   "title": "Amerikanska lagstiftare varnar för militära åtgärder mot Kuba mitt i spänningarna",
-   "summary": "Amerikanska lagstiftare har varnat för att president Donald Trump vidtar militära åtgärder mot Kuba i en tid av ökade spänningar. Funderingar har väckts över närvaron av ett amerikanskt krigsfartyg utanför ön kust samt nyliga militära övningar av amerikanska styrkor. President Trump har uttalat att Washington har en chans att befria Kuba och uttryckt oro över Kubas växande arsenal av drönare och missiler.",
-   "whyItMatters": "Lagstiftare har uttalat att ett angrepp utan kongressens godkännande skulle vara olagligt och kunna störtta USA in i konflikt.",
+  "48678f2a6d6c": {
+   "title": "USA slår mot kubansk militäranläggning; Trump varnar: \"Vi är inte färdiga",
+   "summary": "Trump-administrationen tillkännagav en attack före gryningen mot en militär anläggning i Havanna och uppger att åtgärden vidtogs för att eliminera Kubas offensiva drönar- och missilprogram. President Trump sade också att USA \"inte är klara\" med landet.",
+   "whyItMatters": "Åtgärden är en del av en pågående amerikansk kampanj mot Havanna.",
    "location": "Kuba"
   },
-  "71e1401a7f58": {
-   "title": "Ryska attacker dödar minst 12 i Ukraina mitt under drönarintrång",
-   "summary": "Ryska attacker över hela Ukraina har lett till minst 12 dödsfall, enligt tjänstemän på söndagen. Grannländer, inklusive Moldavien och Polen, rapporterade drönarkrascher och intrång i luftrummet. Ukrainas president Volodymyr Zelenskyy uppger att Ryssland under den senaste veckan har skjutit upp över 1 750 attackdrönare och nästan 1 000 styrd luftbomber.",
+  "6dab0d0b5d36": {
+   "title": "Putin skyller tekniskt fel på den ryska missilintrången i Finland",
+   "summary": "Den ryske presidenten Vladimir Putin sade till den finske presidenten Alexander Stubb att en rysk kryssningsmissil som förra veckan inträdde i finskt luftrum berodde på ett \"tekniskt fel\". Putin sade också att han beklagade luftrumsintrånget under ett telefonsamtal med Stubb.",
+   "whyItMatters": "Händelsen utlöste diplomatisk upprördhet bland NATO och europeiska allierade.",
+   "location": "Finland"
+  },
+  "bd42b45fe3af": {
+   "title": "Världsledare fördömer USA:s militära attack mot Kuba som ett brott mot internationell rätt",
+   "summary": "Världsledare, inklusive Sydafrika, Frankrike och Storbritannien, har uttryckt oro eller fördömande beträffande ett amerikanskt militärt angrepp mot Kuba. Olika källor uppger att angreppen av vissa betraktas som en överträdelse av internationell rätt. Demokrater i kongressen har också lovat att agera.",
+   "whyItMatters": "Den internationella reaktionen tyder på att händelsen är tillräckligt betydelsefull för att väcka uppmaningar om återhållsamhet och diplomatiska åtgärder för att förhindra ett vidare konflikt.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan uttalar att Etiopien är ett aggressorstat på grund av gränsöverskridande attacker",
+   "summary": "Sudan har utsett Etiopien till aggressorsstat och anklagat landet för att underlätta gränsöverskridande attacker från RSF-kämpar in i Sudan. Sudan har återkallat sin sändebud från Etiopien och begärt ett extraordinärt möte i FN:s säkerhetsråd. Strider har fått tusentals människor att fly från gränsen.",
+   "whyItMatters": "Escalationen väcker farhågor för ett nytt front i Sudans nästan fyra år långa krig, vilket hotar över 55 000 flyktingar och 150 000 fördrivna personer.",
+   "location": "Sudan och Etiopien"
+  },
+  "9205b6fc66d7": {
+   "title": "En död, fem skadade i skjutningen vid en sikhisk tempel i Kalifornien",
+   "summary": "En skjutning inträffade på en sikhisk tempel i French Camp, norra Kalifornien, på söndagen. Myndigheterna rapporterade att en man omkom och fem andra skadades efter ett bråk på platsen. Polisen uppger att händelsen var isolerad och fann inga bevis för religiös partiskhet.",
    "whyItMatters": null,
-   "location": "Ukraina"
+   "location": "Kalifornien"
   },
-  "3561173de750": {
-   "title": "Bangladesh varnar för omedelbar arrestering medan den avsatta premiärministern Hasina planerar att återvända från Indien",
-   "summary": "Den avsatta bangladeshiske premiärministern Sheikh Hasina planerar att återvända till Bangladesh från exil i Indien på måndag. Landets chefsåklagare har varnat för att Hasina kommer att gripas omedelbart vid sin återkomst, trots hennes partis uttalade avsikt att korsa gränsen.",
-   "whyItMatters": "Hasina har dömts till döden in absentia för brott mot mänskligheten i samband med en insats mot demonstranter 2024, anklagelser som hon förnekar.",
-   "location": "Bangladesh"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump planerar ett verkställningsdekret för att förbjuda amerikanska pengöverföringar till Somalia",
-   "summary": "USA:s president Donald Trump tillkännagav planer på att utfärda ett verkställighetsdekret som förbjuder pengöverföringar från USA till Somalia. Presidenten hävdade att pengar som skickades av somaliska invandrare nådde brottslingar, terrorister och radikala jihadister, även om ingen bevisning lämnades.",
+  "3545441bbd06": {
+   "title": "Gazas hälsoministerium rapporterar att det palestinska dödssiffran har nått 75 000",
+   "summary": "Gazas hälsoministerium meddelade i måndags att dödssiffran i Gazaremsan har nått 75 000. Siffrorna hänger samman med militära operationer som Israel genomför. Tusentals människor försvinner fortfarande under ruiner.",
    "whyItMatters": null,
-   "location": "Somalia"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukraina hävdar första attacken mot en rysk anläggning med endast inhemska missiler",
-   "summary": "President Volodymyr Zelensky uppger att ukrainska styrkor under natten slog mot en rysk anläggning för missilkomponenter med uteslutande inhemsk missilteknik. Denna operation ska enligt uppgift ha involverat olika typer av missiler, inklusive den ballistiska missilen FP-7.",
-   "whyItMatters": "Strejken ses av vissa som en milstolpe i Ukrainas strävan att utveckla egna ballistiska missiler och minska klyftan till Ryssland.",
-   "location": "Ukraina"
+  "91b7b2d11ce8": {
+   "title": "Singapur åtalar Megaspeed för påstådd smuggling av Nvidia-chip",
+   "summary": "Singapur har blivit det första landet som åtalat Megaspeed i en sak som rör påstådda olagliga överföringar av Nvidia:s AI-chip. USA:s myndigheter har utrett Megaspeed sedan 2024 i samband med potentiella överträdelser av exportkontroller.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump vägrar underteckna USA:s lagförslag om exportkontroll av AI-chips",
+   "summary": "Donald Trump sade att han inte skulle underteckna ett lagförslag som inför strängare begränsningar för exporten av AI-chip, och hävdade att det skulle skada USA:s relation med Kina. Trots detta indikerade han att lagstiftningen skulle gå vidare utan hans underteckning. Den nya amerikanska lagen om kontroll av chipexport förväntas väcka protester från Peking.",
+   "whyItMatters": "Den nya exportkontrolllagen ses av analytiker som ett prov på den kinesisk-amerikanska strategiska stabiliteten.",
+   "location": "Förenta staterna"
   }
  }
 }

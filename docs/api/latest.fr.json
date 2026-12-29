@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-28",
- "overview": "Les événements mondiaux d'aujourd'hui comprennent des développements politiques dans plusieurs pays, tels qu'une élection présidentielle en Serbie et des manifestations en Israël. Les tensions internationales sont également manifestes, avec des actions militaires signalées en Ukraine et au Liban, ainsi que des annonces politiques des États-Unis.",
+ "date": "2026-12-29",
+ "overview": "Les événements mondiaux de la journée mettent en avant des tensions diplomatiques, notamment une tentative avortée de la Première ministre déchue Sheikh Hasina de retourner au Bangladesh, ainsi qu'une condamnation internationale d'une frappe militaire américaine à Cuba. Parmi les autres développements majeurs figurent l'accusation par le Soudan de l'Éthiopie d'agression et des rapports en provenance de Gaza concernant le bilan humain.",
  "events": {
-  "fa418385dfca": {
-   "title": "Au moins 21 morts dans une bousculade avant le concert d'un rappeur français au Cameroun",
-   "summary": "Au moins 21 personnes ont été tuées et 31 blessées lors d'une bousculade dans un stade de Yaoundé, au Cameroun, avant un concert du rappeur français Tiakola. La bousculade s'est produite alors que des fans tentaient d'entrer dans l'enceinte. Un ministre du gouvernement a déclaré que davantage de spectateurs étaient arrivés que la capacité du stade.",
-   "whyItMatters": null,
-   "location": "Cameroun"
+  "d983e6804254": {
+   "title": "L'ancienne Première ministre Sheikh Hasina, déchue de son poste, tente de retourner au Bangladesh depuis l'Inde",
+   "summary": "La Première ministre déchue Sheikh Hasina est arrivée lundi à la frontière entre l'Inde et le Bangladesh, avec l'intention de retourner au Bangladesh depuis son exil auto-imposé en Inde. Son tentative de franchir la frontière aurait échoué, et le Bangladesh a adressé une nouvelle demande d'extradition à son encontre.",
+   "whyItMatters": "Hasina fait face à une peine de mort au Bangladesh, et sa tentative de retour a mis à l'épreuve les relations entre l'Inde et le Bangladesh.",
+   "location": "Inde/Bangladesh"
   },
-  "015d7d585574": {
-   "title": "Le candidat soutenu par les étudiants, Radomir Saicic, proclame sa victoire à l'élection présidentielle serbe",
-   "summary": "Radomir Saicic, professeur de chimie et candidat soutenu par le mouvement Liste étudiante, a proclamé sa victoire dimanche lors de l'élection présidentielle en Serbie. Saicic a obtenu une part significative des voix, les données préliminaires indiquant des chiffres compris entre 83,7 % et 86,6 %. Cette élection a suivi la victoire parlementaire du mouvement Liste étudiante en octobre.",
-   "whyItMatters": "Cette élection s'inscrit dans le prolongement du tournant politique historique du mouvement étudiant, qui a conduit à la chute du parti nationaliste au pouvoir depuis longtemps.",
+  "15f38b00d8b4": {
+   "title": "Mouvement étudiant proclame sa victoire à l'élection présidentielle en Serbie",
+   "summary": "Radomir Saičić, professeur de chimie et candidat à la Liste étudiante, a déclaré sa victoire à l'élection présidentielle en Serbie. Les données préliminaires suggèrent qu'il a obtenu un avantage significatif, avec des chiffres rapportés autour de 82 % à 85 % des voix. Les résultats officiels n'ont pas encore été publiés.",
+   "whyItMatters": "Cette victoire souligne la suprématie du mouvement étudiant du pays, à la suite de son triomphe parlementaire en octobre.",
    "location": "Serbie"
   },
-  "0cf5a5946d9e": {
-   "title": "Soutiens pro-Nétanyahou en affrontement avec la police lors de manifestations à Tel-Aviv",
-   "summary": "Des partisans de Netanyahou ont affronté la police lors de manifestations à Tel-Aviv contre le nouveau gouvernement israélien dirigé par le Premier ministre Gadi Eisenkot. Les affrontements ont impliqué des manifestants et la police, et ont entraîné des blessures chez des dizaines de personnes, dont au moins 31, selon un rapport. L'ancien Premier ministre Benjamin Netanyahou a appelé ses partisans à poursuivre les manifestations jusqu'à la chute du nouveau gouvernement.",
-   "whyItMatters": "Les manifestations mettent en évidence une profonde division politique en Israël entre les partisans de l'ancien et du actuel Premier ministre.",
-   "location": "Israël"
-  },
-  "2aab92a47578": {
-   "title": "Israël frappe un haut commandant du Hezbollah au Liban",
-   "summary": "Les forces armées israéliennes ont mené une frappe au Liban qui a tué Bilal Abou Issa, identifié par les Forces de défense israéliennes comme le chef d'état-major militaire du Hezbollah. Le Hezbollah a déclaré que la mort de ce commandant aurait des « conséquences dangereuses » pour le Liban et la région.",
-   "whyItMatters": "Cet attentat a été signalé comme le premier assassinat d'un haut responsable du Hezbollah sous la nouvelle direction israélienne.",
-   "location": "Liban"
-  },
-  "15d3620363f5": {
-   "title": "Trump ne signera pas le projet de loi chinois sur les puces, mais autorisera son entrée en vigueur",
-   "summary": "Le président américain Donald Trump a déclaré dimanche qu'il ne signerait pas la législation sur le contrôle des puces axée sur la Chine, mais qu'il autoriserait son entrée en vigueur sans sa signature. Le projet de loi, qui renforce les contrôles sur les exportations de puces, a été adopté par le Congrès plus tôt ce mois-ci.",
-   "whyItMatters": "Trump a déclaré que cette législation était « mal orientée » et causerait « de graves dommages » aux relations entre les États-Unis et la Chine.",
-   "location": "États-Unis"
-  },
-  "dd24afc0025e": {
-   "title": "Des parlementaires américains mettent en garde contre une action militaire contre Cuba dans un contexte de tensions",
-   "summary": "Des législateurs américains ont mis en garde contre toute action militaire du président Donald Trump contre Cuba, dans un contexte de tensions accrues. Des inquiétudes ont été exprimées quant à la présence d'un navire de guerre américain au large des côtes de l'île et aux récents exercices militaires menés par les forces américaines. Le président Trump a déclaré que Washington avait une chance de libérer Cuba et a exprimé son inquiétude face à l'arsenal croissant de drones et de missiles de Cuba.",
-   "whyItMatters": "Les législateurs ont déclaré qu'une attaque sans l'approbation du Congrès serait illégale et pourrait plonger les États-Unis dans un conflit.",
+  "48678f2a6d6c": {
+   "title": "Les États-Unis frappent une installation militaire cubaine ; Trump avertit : « Nous n’en avons pas fini ",
+   "summary": "L'administration Trump a annoncé une frappe avant l'aube contre une installation militaire à La Havane, affirmant que cette action avait été menée pour éliminer le programme cubain offensif de drones et de missiles. Le président Trump a également déclaré que les États-Unis n'avaient « pas fini » avec ce pays.",
+   "whyItMatters": "Cette mesure s'inscrit dans le cadre d'une campagne américaine en cours contre La Havane.",
    "location": "Cuba"
   },
-  "71e1401a7f58": {
-   "title": "Des attaques russes font au moins 12 morts en Ukraine alors que des drones pénètrent le territoire",
-   "summary": "Les attaques russes à travers l'Ukraine ont fait au moins 12 morts, selon des responsables dimanche. Des pays voisins, dont la Moldavie et la Pologne, ont signalé des écrasements de drones et des intrusions dans leur espace aérien. Le président ukrainien Volodymyr Zelenskyy a déclaré que la Russie avait lancé plus de 1 750 drones d'attaque et près de 1 000 bombes aériennes guidées au cours de la dernière semaine.",
+  "6dab0d0b5d36": {
+   "title": "Poutine attribue une incursion de missile russe en Finlande à un dysfonctionnement technique",
+   "summary": "Le président russe Vladimir Poutine a déclaré au président finlandais Alexander Stubb qu'un missile de croisière russe entré dans l'espace aérien finlandais la semaine dernière était dû à un « dysfonctionnement technique ». Poutine a également indiqué regretter cette violation de l'espace aérien lors d'un appel téléphonique avec Stubb.",
+   "whyItMatters": "L'incident a provoqué une vive indignation diplomatique au sein de l'OTAN et des alliés européens.",
+   "location": "Finlande"
+  },
+  "bd42b45fe3af": {
+   "title": "Les dirigeants mondiaux condamnent la frappe militaire américaine contre Cuba comme une violation du droit international",
+   "summary": "Des dirigeants mondiaux, dont l'Afrique du Sud, la France et le Royaume-Uni, ont exprimé leur inquiétude ou leur condamnation concernant une frappe militaire américaine contre Cuba. Diverses sources indiquent que certaines personnes considèrent ces frappes comme une violation du droit international. Des démocrates au Congrès ont également promis d'agir.",
+   "whyItMatters": "La réaction internationale suggère que cet événement est suffisamment important pour susciter des appels à la retenue et à des actions diplomatiques afin d'éviter un conflit plus large.",
+   "location": "Cuba"
+  },
+  "9540d6ad4685": {
+   "title": "Le Soudan déclare l'Éthiopie État agresseur en raison d'attaques transfrontalières",
+   "summary": "Le Soudan a déclaré l'Éthiopie État agresseur, l'accusant de faciliter des attaques transfrontalières menées par les combattants des RSF vers le Soudan. Le Soudan a rappelé son envoyé en Éthiopie et demandé une réunion d'urgence du Conseil de sécurité de l'ONU. Les combats ont contraint des milliers de personnes à fuir la frontière.",
+   "whyItMatters": "L'escalade suscite des craintes quant à l'émergence d'un nouveau front dans la guerre soudanaise qui dure depuis près de quatre ans, menaçant plus de 55 000 réfugiés et 150 000 personnes déplacées.",
+   "location": "Soudan et Éthiopie"
+  },
+  "9205b6fc66d7": {
+   "title": "Un mort, cinq blessés dans une fusillade au temple sikh en Californie",
+   "summary": "Un tir a eu lieu dimanche dans un temple sikh à French Camp, dans le nord de la Californie. Les autorités ont indiqué qu'un homme était mort et que cinq autres avaient été blessés à la suite d'une altercation sur les lieux. La police a déclaré que l'incident était isolé et n'avait trouvé aucune preuve de préjugé religieux.",
    "whyItMatters": null,
-   "location": "Ukraine"
+   "location": "Californie"
   },
-  "3561173de750": {
-   "title": "Le Bangladesh met en garde contre une arrestation immédiate alors que la Première ministre déchue Hasina prévoit de revenir d'Inde",
-   "summary": "La Première ministre bangladaise déchue, Sheikh Hasina, prévoit de retourner au Bangladesh depuis son exil en Inde lundi. Le procureur en chef du pays a averti que Hasina ferait l'objet d'une arrestation immédiate à son retour, malgré l'intention déclarée de son parti de franchir la frontière.",
-   "whyItMatters": "Hasina a été condamnée à mort par contumace pour crimes contre l'humanité liés à une répression de manifestants en 2024, des accusations qu'elle nie.",
-   "location": "Bangladesh"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump prévoit un décret exécutif interdisant les envois de fonds américains vers la Somalie",
-   "summary": "Le président américain Donald Trump a annoncé son intention de promulguer un décret interdisant les transferts d'argent des États-Unis vers la Somalie. Le président a allégué que l'argent envoyé par des immigrants somaliens parvenait à des criminels, des terroristes et des djihadistes radicaux, sans toutefois fournir de preuves.",
+  "3545441bbd06": {
+   "title": "Le ministère de la Santé de Gaza annonce que le bilan palestinien atteint 75 000 morts",
+   "summary": "Le ministère de la Santé de Gaza a déclaré lundi que le bilan des morts dans la bande de Gaza avait atteint 75 000. Ces chiffres sont liés aux opérations militaires menées par Israël. Des milliers de personnes restent portées disparues sous les décombres.",
    "whyItMatters": null,
-   "location": "Somalie"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "L'Ukraine affirme avoir porté le premier coup contre une usine russe en utilisant uniquement des missiles nationaux",
-   "summary": "Le président Volodymyr Zelensky a déclaré que les forces ukrainiennes avaient frappé, durant la nuit, une usine russe de composants de missiles en utilisant exclusivement une technologie de missiles nationale. Cette opération aurait impliqué divers missiles, dont le missile balistique FP-7.",
-   "whyItMatters": "Cette frappe est considérée par certains comme une étape importante dans les efforts de l'Ukraine pour développer ses propres missiles balistiques et réduire l'écart avec la Russie.",
-   "location": "Ukraine"
+  "91b7b2d11ce8": {
+   "title": "Singapour inculpe Megaspeed pour trafic présumé de puces Nvidia",
+   "summary": "Singapour est devenu le premier pays à engager des poursuites contre Megaspeed dans une affaire portant sur des transferts présumés illégaux de puces d'intelligence artificielle Nvidia. Les autorités américaines enquêtent sur Megaspeed depuis 2024 au sujet de potentielles violations des contrôles à l'exportation.",
+   "whyItMatters": null,
+   "location": "Singapour"
+  },
+  "1f228bb96aea": {
+   "title": "Trump refuse de signer le projet de loi américain sur le contrôle des exportations de puces d'IA",
+   "summary": "Donald Trump a déclaré qu'il ne signerait pas un projet de loi imposant des restrictions plus strictes sur l'exportation de puces d'IA, arguant que cela nuirait aux relations des États-Unis avec la Chine. Malgré cela, il a indiqué que la législation avancerait sans sa signature. La nouvelle loi américaine sur le contrôle des exportations de puces devrait susciter des protestations de Pékin.",
+   "whyItMatters": "La nouvelle loi sur le contrôle des exportations est perçue par les analystes comme un test de la stabilité stratégique sino-américaine.",
+   "location": "États-Unis"
   }
  }
 }

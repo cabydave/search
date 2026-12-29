@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2026-12-28",
- "overview": "Gli eventi globali di oggi includono sviluppi politici in diverse nazioni, come un'elezione presidenziale in Serbia e proteste in Israele. Sono evidenti anche le tensioni internazionali, con azioni militari segnalate in Ucraina e in Libano, insieme ad annunci politici degli Stati Uniti.",
+ "date": "2026-12-29",
+ "overview": "Gli eventi globali di oggi includono tensioni diplomatiche, tra cui un tentativo fallito della Prima Ministra deposta Sheikh Hasina di tornare in Bangladesh, e la condanna internazionale di un attacco militare statunitense a Cuba. Altri sviluppi significativi comprendono l'accusa da parte del Sudan all'Etiopia di aggressione e rapporti provenienti da Gaza riguardo al bilancio delle vittime.",
  "events": {
-  "fa418385dfca": {
-   "title": "Almeno 21 morti nella calca prima del concerto di un rapper francese in Camerun",
-   "summary": "Almeno 21 persone sono morte e 31 sono rimaste ferite durante una calca in uno stadio di Yaoundé, in Camerun, prima di un concerto del rapper francese Tiakola. La calca si è verificata mentre i fan tentavano di entrare nel luogo. Un ministro del governo ha dichiarato che sono arrivati più partecipanti al concerto rispetto alla capienza dello stadio.",
-   "whyItMatters": null,
-   "location": "Camerun"
+  "d983e6804254": {
+   "title": "La premier deposta Sheikh Hasina tenta di tornare in Bangladesh dall'India",
+   "summary": "La premier deposta Sheikh Hasina è arrivata lunedì al confine tra India e Bangladesh, con l'intenzione di tornare in Bangladesh dall'esilio autoimposto in India. Secondo quanto riportato, il suo tentativo di attraversare il confine non ha avuto successo, e il Bangladesh ha inviato una nuova richiesta di estradizione nei suoi confronti.",
+   "whyItMatters": "Hasina rischia la pena di morte in Bangladesh, e il suo tentativo di rientro ha messo alla prova le relazioni tra India e Bangladesh.",
+   "location": "India/Bangladesh"
   },
-  "015d7d585574": {
-   "title": "Il candidato sostenuto dagli studenti Radomir Saicic dichiara la vittoria alle elezioni presidenziali serbe",
-   "summary": "Radomir Saicic, professore di chimica e candidato sostenuto dal movimento Lista degli Studenti, ha dichiarato la vittoria nelle elezioni presidenziali serbe domenica. Saicic ha ottenuto una quota significativa dei voti; i dati preliminari indicano percentuali comprese tra l'83,7% e l'86,6%. Queste elezioni sono seguite alla vittoria parlamentare del movimento Lista degli Studenti nell'ottobre scorso.",
-   "whyItMatters": "Le elezioni si basano sul cambiamento politico storico del movimento studentesco che ha portato alla caduta del partito nazionalista al potere da lungo tempo.",
+  "15f38b00d8b4": {
+   "title": "Movimento guidato dagli studenti dichiara la vittoria alle elezioni presidenziali in Serbia",
+   "summary": "Radomir Saičić, professore di chimica e candidato alla Lista degli Studenti, ha dichiarato la vittoria alle elezioni presidenziali della Serbia. I dati preliminari indicano che abbia ottenuto un vantaggio significativo, con percentuali riportate intorno all'82% e all'85% dei voti. I risultati ufficiali non sono ancora stati resi noti.",
+   "whyItMatters": "La vittoria sottolinea la supremazia del movimento guidato dagli studenti del paese, a seguito del suo trionfo parlamentare di ottobre.",
    "location": "Serbia"
   },
-  "0cf5a5946d9e": {
-   "title": "Sostenitori di Netanyahu si scontrano con la polizia durante le proteste a Tel Aviv",
-   "summary": "I sostenitori di Netanyahu si sono scontrati con la polizia durante le manifestazioni a Tel Aviv contro il nuovo governo israeliano guidato dal primo ministro Gadi Eisenkot. Gli scontri hanno coinvolto manifestanti e forze dell'ordine e hanno provocato ferite a decine di persone, tra cui almeno 31, secondo un rapporto. L'ex primo ministro Benjamin Netanyahu ha esortato i sostenitori a continuare a protestare fino all'allontanamento del nuovo governo.",
-   "whyItMatters": "Le proteste evidenziano una significativa divisione politica in Israele tra i sostenitori dell'ex primo ministro e quelli dell'attuale.",
-   "location": "Israele"
-  },
-  "2aab92a47578": {
-   "title": "Israele colpisce un alto comandante di Hezbollah in Libano",
-   "summary": "L'esercito israeliano ha effettuato un attacco in Libano che ha ucciso Bilal Abu Issa, identificato dalle Forze di difesa israeliane come capo di stato maggiore militare di Hezbollah. Hezbollah ha affermato che l'uccisione del comandante avrebbe \"conseguenze pericolose\" per il Libano e la regione.",
-   "whyItMatters": "L'attacco è stato segnalato come il primo assassinio di questo tipo di un esponente di alto rango di Hezbollah sotto la nuova guida israeliana.",
-   "location": "Libano"
-  },
-  "15d3620363f5": {
-   "title": "Trump non firmerà il disegno di legge cinese sui chip, ma lo permetterà di diventare legge",
-   "summary": "Domenica il presidente degli Stati Uniti Donald Trump ha dichiarato che non avrebbe firmato la legge sul controllo dei chip incentrata sulla Cina, ma che l'avrebbe lasciata diventare legge senza la sua firma. Il disegno di legge, che inasprisce i controlli sull'esportazione di chip, è stato approvato dal Congresso all'inizio di questo mese.",
-   "whyItMatters": "Trump ha affermato che la legislazione è \"fuorviante\" e arrecherebbe \"gravi danni\" alle relazioni tra Stati Uniti e Cina.",
-   "location": "Stati Uniti"
-  },
-  "dd24afc0025e": {
-   "title": "Legislatori statunitensi avvertono contro un'azione militare contro Cuba tra le tensioni",
-   "summary": "I legislatori statunitensi hanno messo in guardia contro l'eventualità che il presidente Donald Trump intraprenda un'azione militare contro Cuba in un contesto di crescenti tensioni. Sono state sollevate preoccupazioni per la presenza di una nave da guerra statunitense al largo delle coste dell'isola e per i recenti esercitazioni militari condotte dalle forze statunitensi. Il presidente Trump ha affermato che Washington ha l'opportunità di liberare Cuba ed ha espresso preoccupazione per l'aumento dell'arsenale cubano di droni e missili.",
-   "whyItMatters": "I legislatori hanno dichiarato che un attacco senza l'approvazione del Congresso sarebbe illegale e potrebbe trascinare gli Stati Uniti in un conflitto.",
+  "48678f2a6d6c": {
+   "title": "Gli Stati Uniti colpiscono una struttura militare cubana; Trump avverte: \"Non abbiamo finito",
+   "summary": "L'amministrazione Trump ha annunciato un attacco prima dell'alba contro una struttura militare all'Avana, affermando che l'azione è stata intrapresa per eliminare il programma offensivo di droni e missili di Cuba. Il presidente Trump ha inoltre dichiarato che gli Stati Uniti \"non hanno finito\" con il paese.",
+   "whyItMatters": "La mossa fa parte di una campagna in corso degli Stati Uniti contro L'Avana.",
    "location": "Cuba"
   },
-  "71e1401a7f58": {
-   "title": "Gli attacchi russi uccidono almeno 12 persone in Ucraina tra incursioni di droni",
-   "summary": "Gli attacchi russi in tutta l'Ucraina hanno causato almeno 12 morti, secondo quanto riferito domenica da funzionari. Paesi confinanti, tra cui Moldavia e Polonia, hanno segnalato cadute di droni e intrusioni nello spazio aereo. Il presidente ucraino Volodymyr Zelenskyy ha dichiarato che la Russia ha lanciato oltre 1.750 droni d'attacco e quasi 1.000 bombe aeree guidate nell'ultima settimana.",
+  "6dab0d0b5d36": {
+   "title": "Putin attribuisce un malfunzionamento tecnico all'incursione missilistica russa in Finlandia",
+   "summary": "Il presidente russo Vladimir Putin ha detto al presidente finlandese Alexander Stubb che un missile da crociera russo entrato nello spazio aereo finlandese la scorsa settimana era dovuto a un \"malfunzionamento tecnico\". Putin ha inoltre dichiarato di rammaricarsi per la violazione dello spazio aereo durante una telefonata con Stubb.",
+   "whyItMatters": "L'incidente ha scatenato indignazione diplomatica tra la NATO e gli alleati europei.",
+   "location": "Finlandia"
+  },
+  "bd42b45fe3af": {
+   "title": "I leader mondiali condannano il colpo militare statunitense a Cuba come violazione del diritto internazionale",
+   "summary": "I leader mondiali, tra cui il Sudafrica, la Francia e il Regno Unito, hanno espresso preoccupazione o condanna riguardo a un attacco militare statunitense a Cuba. Varie fonti affermano che alcuni considerano gli attacchi una violazione del diritto internazionale. Anche i democratici del Congresso hanno minacciato di intervenire.",
+   "whyItMatters": "La reazione internazionale suggerisce che l'evento sia abbastanza significativo da spingere a sollecitare moderazione e azioni diplomatiche per prevenire un conflitto più ampio.",
+   "location": "Cuba"
+  },
+  "9540d6ad4685": {
+   "title": "Il Sudan dichiara l'Etiopia uno Stato aggressore per gli attacchi transfrontalieri",
+   "summary": "Il Sudan ha dichiarato l'Etiopia uno Stato aggressore, accusandola di facilitare attacchi transfrontalieri da parte dei combattenti delle RSF in Sudan. Il Sudan ha richiamato il proprio inviato dall'Etiopia e ha chiesto una riunione d'emergenza del Consiglio di sicurezza dell'ONU. I combattimenti hanno costretto migliaia di persone a fuggire dal confine.",
+   "whyItMatters": "L'escalation alimenta timori di un nuovo fronte nella guerra sudanese durata quasi quattro anni, minacciando oltre 55.000 rifugiati e 150.000 persone sfollate.",
+   "location": "Sudan ed Etiopia"
+  },
+  "9205b6fc66d7": {
+   "title": "Un morto e cinque feriti nella sparatoria in un tempio sikh in California",
+   "summary": "Domenica si è verificato uno sparo in un tempio sikh a French Camp, nella California settentrionale. Le autorità hanno riferito che un uomo è morto e altri cinque sono rimasti feriti in seguito a una colluttazione sul posto. La polizia ha dichiarato che l'episodio è isolato e non ha trovato prove di pregiudizio religioso.",
    "whyItMatters": null,
-   "location": "Ucraina"
+   "location": "California"
   },
-  "3561173de750": {
-   "title": "Il Bangladesh avverte di arresto immediato mentre la premier deposta Hasina prevede il ritorno dall'India",
-   "summary": "La premier del Bangladesh deposta Sheikh Hasina intende tornare in Bangladesh dall'esilio in India lunedì. Il procuratore capo del Paese ha avvertito che Hasina sarà arrestata immediatamente al suo ritorno, nonostante l'intenzione dichiarata del suo partito di attraversare il confine.",
-   "whyItMatters": "Hasina è stata condannata a morte in contumacia per crimini contro l'umanità legati a una repressione del 2024 contro i manifestanti, accuse che nega.",
-   "location": "Bangladesh"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump pianifica un ordine esecutivo per vietare i trasferimenti statunitensi in Somalia",
-   "summary": "Il presidente degli Stati Uniti Donald Trump ha annunciato piani per emanare un ordine esecutivo che vieti i trasferimenti di denaro dagli Stati Uniti alla Somalia. Il presidente ha sostenuto che il denaro inviato da immigrati somali arrivasse a criminali, terroristi e jihadisti radicali, sebbene non sia stata fornita alcuna prova.",
+  "3545441bbd06": {
+   "title": "Il Ministero della Salute di Gaza riferisce che il bilancio delle vittime palestinesi raggiunge i 75.000",
+   "summary": "Il ministero della Salute di Gaza ha dichiarato lunedì che il bilancio delle vittime nella Striscia di Gaza ha raggiunto le 75.000 unità. Le cifre sono legate alle operazioni militari condotte da Israele. Migliaia di persone restano disperse sotto le macerie.",
    "whyItMatters": null,
-   "location": "Somalia"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "L'Ucraina rivendica il primo attacco a una fabbrica russa utilizzando solo missili nazionali",
-   "summary": "Il presidente Volodymyr Zelensky ha dichiarato che le forze ucraine hanno colpito durante la notte una fabbrica russa di componenti per missili utilizzando esclusivamente tecnologia missilistica nazionale. Si riferisce che questa operazione abbia coinvolto diversi tipi di missili, tra cui il missile balistico FP-7.",
-   "whyItMatters": "Lo strike è considerato da alcuni un traguardo nello sforzo dell'Ucraina di sviluppare i propri missili balistici e di ridurre il divario con la Russia.",
-   "location": "Ucraina"
+  "91b7b2d11ce8": {
+   "title": "Singapore accusa Megaspeed per presunto contrabbando di chip Nvidia",
+   "summary": "Singapore è diventato il primo Paese ad avviare un procedimento contro Megaspeed in un caso relativo a presunti trasferimenti illegali di chip AI di Nvidia. Le autorità statunitensi indagano su Megaspeed dal 2024 per possibili violazioni dei controlli sull'esportazione.",
+   "whyItMatters": null,
+   "location": "Singapore"
+  },
+  "1f228bb96aea": {
+   "title": "Trump rifiuta di firmare il disegno di legge statunitense sul controllo delle esportazioni di chip per l'IA",
+   "summary": "Donald Trump ha dichiarato che non avrebbe firmato un disegno di legge che impone limiti più severi all'esportazione di chip per intelligenza artificiale, sostenendo che ciò danneggerebbe i rapporti degli Stati Uniti con la Cina. Nonostante ciò, ha indicato che la legislazione procederebbe comunque senza la sua firma. Si prevede che la nuova legge statunitense sui controlli all'esportazione di chip susciti proteste da Pechino.",
+   "whyItMatters": "La nuova legge sui controlli alle esportazioni è considerata dagli analisti una prova della stabilità strategica tra Cina e Stati Uniti.",
+   "location": "Stati Uniti"
   }
  }
 }

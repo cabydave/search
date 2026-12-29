@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-28",
- "overview": "A mai globális események közé tartoznak több ország politikai fejleményei, például egy elnökválasztás Szerbiában és tiltakozások Izraelben. A nemzetközi feszültségek szintén nyilvánvalóak: jelentések szólnak katonai műveletekről Ukrajnában és Libanonban, emellett az Egyesült Államok politikai bejelentései is napvilágot láttak.",
+ "date": "2026-12-29",
+ "overview": "A nap globális eseményei között szerepelnek diplomáciai feszültségek, többek között az eltávolított miniszterelnök, Sheikh Hasina kudarcos kísérlete arra, hogy visszatérjen Bangladesbe, valamint az Egyesült Államok Kuba elleni katonai csapásának nemzetközi elítélése. További jelentős fejlemények közé tartozik, hogy Szudán agresszióval vádolja Etiópiát, és Gázából érkező jelentések a halálos áldozatok számáról.",
  "events": {
-  "fa418385dfca": {
-   "title": "Legalább 21 ember halt meg tömegsűrűsödés következtében a francia rapperről szóló koncert előtt Kamerunban",
-   "summary": "Legalább 21 ember halt meg, és 31 ember sérült meg egy tömegsűrűsödés során egy stadionban Yaoundéban, Kamerunban, a francia rapperről Tiakoláról szóló koncert előtt. A tömegsűrűsödés akkor történt, amikor a rajongók megpróbáltak belépni a helyszínre. Egy kormányminiszter azt nyilatkozta, hogy több koncertlátogató érkezett, mint amennyi a stadion kapacitása volt.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Elmozdított miniszterelnök, Sheikh Hasina megpróbálja India felől Bangladesbe való visszatérését",
+   "summary": "A hatalomból kiszorított miniszterelnök, Sheikh Hasina hétfőn megérkezett az India–Bangladesz határára, és tervezi, hogy Indiai önként vállalt száműzetéséből visszatér Bangladeszbe. Azt jelentik, kísérlete a határ átlépésére nem sikerült, és Bangladesz új kérést küldött kiadatása iránt.",
+   "whyItMatters": "Hasina halálos ítélettel néz szembe Bangladesben, és visszatérési kísérlete megpróbáltatta az India és Bangladesz közötti kapcsolatokat.",
+   "location": "India/Bangladesz"
   },
-  "015d7d585574": {
-   "title": "A diákok támogatta jelölt, Radomir Saicic győzelmet hirdet a szerb elnökválasztáson",
-   "summary": "Radomir Saicic, kémia professzor és a Diáklista mozgalom által támogatott jelölt vasárnap győzelmet hirdetett Szerbia elnökválasztásán. Saicic jelentős részt szerezte a szavazatokból; az előzetes adatok 83,7% és 86,6% közötti arányokat említenek. Ez a választás a Diáklista mozgalom októberi parlamenti győzelmét követte.",
-   "whyItMatters": "A választás a diákmozgalom történelmi politikai fordulatán épül, amely a hosszú ideig hatalmon lévő nacionalista párt megdöntéséhez vezetett.",
+  "15f38b00d8b4": {
+   "title": "A diákok által vezetett mozgalom győzelmet hirdet a szerb elnökválasztáson",
+   "summary": "Radomir Saičić, kémiaprofesszor és a Diákok Listája jelöltje, győzelmet hirdetett Szerbia elnökválasztásán. Az előzetes adatok arra utalnak, hogy jelentős előnyre tett szert, a bejelentett számok szerint a szavazatok mintegy 82–85%-át kapta meg. A hivatalos eredményeket még nem tették közzé.",
+   "whyItMatters": "A győzelem rávilágít az ország diákok által vezetett mozgalma fölényére októberi parlamenti diadala után.",
    "location": "Szerbia"
   },
-  "0cf5a5946d9e": {
-   "title": "Netanjahu-párti támogatók összecsapnak a rendőrséggel a tel-avivi tiltakozásokon",
-   "summary": "Netanjahu-párti támogatók összecsaptak a rendőrséggel Tel-Avivban tartott tiltakozások során Gadi Eisenkot miniszterelnök által vezetett új izraeli kormány ellen. Az összecsapásokban tüntetők és rendőrök vettek részt, és egy jelentés szerint tucatnyian sérültek meg, köztük legalább 31 ember. Benjamin Netanjahu volt miniszterelnök arra szólította fel a támogatóit, hogy folytassák a tiltakozást addig, amíg az új kormányt nem fosztják meg hatalmától.",
-   "whyItMatters": "A tiltakozások rávilágítanak Izrael jelentős politikai megosztottságára az előző és a jelenlegi miniszterelnök támogatói között.",
-   "location": "Izrael"
-  },
-  "2aab92a47578": {
-   "title": "Izrael támad egy magas rangú Hezbollah-parancsnokot Libanonban",
-   "summary": "Az izraeli hadsereg lépést tett Libanonban, amely során megölték Bilal Abu Issát, akiről az Izraeli Védelmi Erők szerint a Hezbollah katonai főparancsnoka volt. A Hezbollah azt nyilatkozta, hogy a parancsnok megölésének „veszélyes következményei” lennének Libanonra és a régióra.",
-   "whyItMatters": "A támadást Izrael új vezetése alatt történt első ilyen, Hezbollah magas rangú személyének meggyilkolásaként jelentették.",
-   "location": "Libanon"
-  },
-  "15d3620363f5": {
-   "title": "Trump nem írja alá a kínai chiptörvényt, de engedélyezi, hogy törvényerőre jusson",
-   "summary": "Az Egyesült Államok elnöke, Donald Trump vasárnap azt nyilatkozta, hogy nem írja alá a Kínára összpontosító chippiaci ellenőrzési törvényjavaslatot, de engedni fogja, hogy anélkül lépjen hatályba, hogy aláírta volna. A chipek kivitelére vonatkozó ellenőrzéseket szigorító törvényjavaslatot a Kongresszus e hónap elején fogadta el.",
-   "whyItMatters": "Trump azt nyilatkozta, hogy a jogszabály „rossz irányba mutató”, és „súlyos kárt” okozna az Egyesült Államok–Kína kapcsolatainak.",
-   "location": "Egyesült Államok"
-  },
-  "dd24afc0025e": {
-   "title": "Az amerikai törvényhozók figyelmeztetnek Kuba elleni katonai fellépés ellen a feszültségek közepette",
-   "summary": "Az amerikai törvényhozók figyelmeztettek arra, hogy Donald Trump elnök ne folytasson katonai akciót Kuba ellen fokozódó feszültségek közepette. Aggodalmak merültek fel egy amerikai hadihajó sziget partjaitól távoli jelenléte, valamint az amerikai erők nemrégiben végrehajtott katonai gyakorlatai miatt. Trump elnök kijelentette, hogy Washingtonnak van lehetősége Kuba felszabadítására, és aggodalmát fejezte ki Kuba növekvő drón- és rakétaparkja miatt.",
-   "whyItMatters": "A törvényhozók kijelentették, hogy a Kongresszus jóváhagyása nélküli támadás illegális lenne, és a Egyesült Államokat konfliktusba sodorhatná.",
+  "48678f2a6d6c": {
+   "title": "Az Egyesült Államok támadja a kubai katonai létesítményt; Trump figyelmeztet: „Nem fejeztük be",
+   "summary": "A Trump-adminisztráció hajnali előtti támadást jelentett be Havannában egy katonai létesítmény ellen, és azt közölte, hogy a lépést annak érdekében tették, hogy megszüntessék Kuba offenzív drón- és rakétaprogramját. Trump elnök azt is megjegyezte, hogy az Egyesült Államok „nem fejezte be” a dolgot ezzel az országgal.",
+   "whyItMatters": "A lépés az Egyesült Államok Havanával szembeni folyamatban lévő kampányának része.",
    "location": "Kuba"
   },
-  "71e1401a7f58": {
-   "title": "Orosz támadások legalább 12 ember halálát okozták Ukrajnában drónbevetések közepette",
-   "summary": "Vasárnap tisztviselők szerint az Oroszország által Ukrajna területén végrehajtott támadások legalább 12 halálesettel jártak. A szomszédos országok, köztük Moldova és Lengyelország, drónbalesetekről és légtérbe való behatolásokról számoltak be. Volodimir Zelenszkij ukrán elnök azt nyilatkozta, hogy Oroszország az elmúlt héten több mint 1750 támadódrónnal és közel 1000 vezérelt légi bombával lőtt.",
+  "6dab0d0b5d36": {
+   "title": "Putin technikai hibára hárítja Oroszország rakétáinak Finnországba történő behatolását",
+   "summary": "Oroszország elnöke, Vlagyimir Putyin azt mondta Finnország elnökének, Alexander Stubbnak, hogy az elmúlt héten Finnország légtérébe belépett orosz körzetrepülő rakéta „technikai hiba” miatt történt. Putyin azt is megjegyezte, hogy sajnálja a légtérbe való behatolást egy telefonbeszélgetés során Stubbal.",
+   "whyItMatters": "Az esemény diplomáciai felháborodást váltott ki a NATO és az európai szövetségesek körében.",
+   "location": "Finnország"
+  },
+  "bd42b45fe3af": {
+   "title": "A világ vezetői elítélik az Egyesült Államok kubai katonai csapását nemzetközi jog megsértéseként",
+   "summary": "A világ vezetői, köztük Dél-Afrika, Franciaország és az Egyesült Királyság, aggodalmukat vagy elítélésüket fejezték ki az Egyesült Államok Kuba elleni katonai csapása miatt. Különböző források szerint egyesek az ilyen csapásokat nemzetközi jog megsértéseként tekintik. A Kongresszus demokratái is intézkedést ígértek.",
+   "whyItMatters": "A nemzetközi reakció arra utal, hogy az esemény elég jelentős ahhoz, hogy visszafogásra és diplomáciai lépésekre szóló felhívásokat váltson ki a szélesebb körű konfliktus megelőzése érdekében.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Szudán Etiópiát agresszorállamnak nyilvánítja a határon átnyúló támadások miatt",
+   "summary": "Szudán agresszorállamnak nyilvánította Etiópiát, és azt vádolta, hogy elősegíti az RSF harcosainak Szudánba irányuló határon átnyúló támadásait. Szudán visszahívta küldöttét Etiópiából, és sürgősségi ülést kérett az ENSZ Biztonsági Tanácsától. A harcok miatt ezrek menekültek el a határról.",
+   "whyItMatters": "A fokozódás félelmet kelt egy új front lehetőségétől Szudán közel négy éve tartó háborújában, amely több mint 55 000 menekültet és 150 000 elszármaztatott embert fenyeget.",
+   "location": "Szudán és Etiópia"
+  },
+  "9205b6fc66d7": {
+   "title": "Egy halott, öt sebesült Kaliforniai szikita templomban történt lőtámadásban",
+   "summary": "Vasárnap lőszerszóródás történt egy szikhi templomban French Campben, Észak-Kaliforniában. A hatóságok jelentették, hogy egy férfi meghalt, és öten megsebesültek a helyszínen történt verekedés után. A rendőrség szerint az eset egyedi volt, és nem talált bizonyítékot vallási előítéletre.",
    "whyItMatters": null,
-   "location": "Ukrajna"
+   "location": "Kalifornia"
   },
-  "3561173de750": {
-   "title": "Bangladesz azonnali letartóztatásra figyelmeztet, miután a hatalomból kiszorított Hasina miniszterelnök Indiaból történő visszatérését tervezi",
-   "summary": "A hatalomból kiszorított bangladesi miniszterelnök, Sheikh Hasina hétfőn tervezi, hogy Indiában töltött száműzetéséből visszatér Bangladesbe. Az ország főügyésze figyelmeztetett, hogy Hasinát visszatérésekor azonnal letartóztatják, annak ellenére, hogy pártja kijelentette: átlépni kívánja a határt.",
-   "whyItMatters": "Hasinát távollétében halálbüntetésre ítélték emberiség elleni bűncselekmények miatt, amelyek összefüggnek a 2024-es tüntetők elleni fellépéssel; ezeket az vádakat tagadja.",
-   "location": "Bangladesz"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump végrehajtási rendeletet tervez, amely betiltaná az Egyesült Államok szomáliai pénzátutalásait",
-   "summary": "Az Egyesült Államok elnöke, Donald Trump bejelentette, hogy végrehajtási rendeletet kíván kiadni, amely tilalmazza az Egyesült Államokból Somáliába irányuló pénzátutalásokat. Az elnök azt állította, hogy a somáliai bevándorlók által küldött pénz bűnözőkhöz, terroristákhoz és radikális dzsihádistákhoz jut, bár semmilyen bizonyítékot nem mutatott be.",
+  "3545441bbd06": {
+   "title": "A Gázai Egészségügyi Minisztérium jelenti: a palesztin halálos áldozatok száma elérte a 75 000-et",
+   "summary": "Gaza egészségügyi minisztériuma hétfőn bejelentette, hogy a halálos áldozatok száma a Gázai övezetben elérte a 75 000-et. Az adatok Izrael által végrehajtott katonai műveletekhez kapcsolódnak. Több ezer ember továbbra is eltűntnek számít a romok alatt.",
    "whyItMatters": null,
-   "location": "Szomália"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukrajna azt állítja, hogy először támadta meg orosz létesítményt kizárólag hazai rakétákkal",
-   "summary": "Volodimir Zelenszkij elnök azt nyilatkozta, hogy az ukrán erők éjszaka orosz rakétakomponenseket gyártó létesítményt támadtak kizárólag hazai rakétatechnológiával. A jelentések szerint ez a művelet különféle rakétákat foglalt magában, többek között az FP-7 ballisztikus rakétát is.",
-   "whyItMatters": "Egyesek egy mérföldkőnek tekintik a támadást Ukrajna saját ballisztikus rakétáinak fejlesztésére irányuló erőfeszítésében és Oroszországgal szembeni lemaradásának csökkentésében.",
-   "location": "Ukrajna"
+  "91b7b2d11ce8": {
+   "title": "Szingapúr megvádolja a Megaspeedet az Nvidia-chipek állítólagos csempészésével kapcsolatban",
+   "summary": "Szingapúr lett az első ország, amely Megaspeed ellen büntetőeljárást indított egy olyan ügyben, amely Nvidia AI-chipek állítólagos jogellenes átutalásait érinti. Az amerikai hatóságok 2024 óta vizsgálják a Megaspeedet a kiviteli korlátozások lehetséges megsértéseivel kapcsolatban.",
+   "whyItMatters": null,
+   "location": "Szingapúr"
+  },
+  "1f228bb96aea": {
+   "title": "Trump megtagadja az Egyesült Államok mesterséges intelligencia-chip-export-ellenőrzési törvényjavaslatának aláírását",
+   "summary": "Donald Trump kijelentette, hogy nem ír alá olyan törvényjavaslatot, amely szigorúbb korlátozásokat vezet be az AI-chipek kivitelére, és azt érveltette, hogy ez károsítaná az Egyesült Államok és Kína kapcsolatait. Ennek ellenére jelezte, hogy a jogszabály előrehalad anélkül, hogy aláírta volna. Várható, hogy az új amerikai chipkiviteli ellenőrzési törvény tiltakozásokat vált ki Pekingből.",
+   "whyItMatters": "Az új kiviteli ellenőrzési törvényt az elemzők a kínai–amerikai stratégiai stabilitás próbájaként tekintik.",
+   "location": "Egyesült Államok"
   }
  }
 }

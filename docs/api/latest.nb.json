@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-28",
- "overview": "Verdenshendingar i dag omfattar politiske utviklingstrekk i fleire land, som eit presidentval i Serbia og protestar i Israel. Internasjonale spenningar er òg tydelege, med militære handlingar rapportert i Ukraina og Libanon, saman med politiske kunngjeringar frå USA.",
+ "date": "2026-12-29",
+ "overview": "Verdenshendingar i dag omfattar diplomatiske spenningar, mellom anna eit mislykka forsøk frå den avsatte statsministeren Sheikh Hasina på å returnere til Bangladesh, og internasjonal fordømming av ein amerikansk militærangrep mot Cuba. Andre viktige utviklingstrekk er at Sudan beskylder Etiopia for aggresjon, og rapportar frå Gaza om dødstalet.",
  "events": {
-  "fa418385dfca": {
-   "title": "Minst 21 drepte i folkemengdemassakr før fransk rappar sin konsert i Kamerun",
-   "summary": "Minst 21 personar vart drepte og 31 skadde under ei folkemengdeskremling på ein stadion i Yaoundé i Kamerun, før eit konsertopptreden av den franske rapparen Tiakola. Skremlingen skjedde då fans prøvde å kome inn på arenaen. Ein regjeringsminister sa at fleire konsertgjengarar kom enn stadionets kapasitet.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Styrtet statsminister Sheikh Hasina prøver å returnere til Bangladesh frå India",
+   "summary": "Den avsatte statsministeren Sheikh Hasina kom til grensa mellom India og Bangladesh på måndag, med planar om å vende tilbake til Bangladesh frå eit sjølvpålagt eksil i India. Forsøket hennar på å krysse grensa skal ifølgje rapportar ikkje ha lykka, og Bangladesh har sendt ein ny framgangsmelding om utleveringa hennar.",
+   "whyItMatters": "Hasina står overfor dødsdom i Bangladesh, og hennar forsøk på å vende tilbake har prøvd relasjonane mellom India og Bangladesh.",
+   "location": "India/Bangladesh"
   },
-  "015d7d585574": {
-   "title": "Studentstøtta kandidat Radomir Saicic kunngjer seier i den serbiske presidentvalget",
-   "summary": "Radomir Saicic, ein professor i kjemi og kandidat støtta av Studentlista-rørsla, kunngjorde seier i Serbias presidentval på sundag. Saicic fekk ein betydeleg del av stemmene, med foreløpige data som oppgir tall mellom 83,7 % og 86,6 %. Dette valet kom etter Studentlista-rørslas parlamentsseier i oktober.",
-   "whyItMatters": "Valget byggjer på den historiske politiske vendinga i studentrørsla som førte til at den lenge styrende nasjonalistpartiet vart styrta.",
+  "15f38b00d8b4": {
+   "title": "Studentledt rørsle kunngjer seier i presidentvalget i Serbia",
+   "summary": "Radomir Saičić, professor i kjemi og kandidat på Studentlista, har erklært seg som vinnar i Serbias presidentvalg. Foreløpige data tyder på at han har sikra seg eit betydeleg føremon, med oppgjevne tall på om lag 82 % til 85 % av røystene. Offisielle resultat er enno ikkje offentleggjorde.",
+   "whyItMatters": "Seieren understrekar overherredømet til landets studentleia rørsle etter parlamentarisk triumf i oktober.",
    "location": "Serbia"
   },
-  "0cf5a5946d9e": {
-   "title": "Støttespelarar til Netanyahu kommer i konflikt med politiet i protestane i Tel Aviv",
-   "summary": "Støttespelarar til Netanyahu kom i konflikt med politiet under demonstrasjonar i Tel Aviv mot den nye israelske regjeringa leia av statsminister Gadi Eisenkot. Konfliktane involverte demonstrantar og politi, og førte til skader på dusinvis av personar, inkludert minst 31 personar, ifølgje éin rapport. Den tidlegare statsministeren Benjamin Netanyahu har oppmoda støttespelarar om å halde fram med å protestere til den nye regjeringa blir styrtet.",
-   "whyItMatters": "Protestane framhevar ein betydeleg politisk splittelse i Israel mellom tilhengjarar av den tidlegare og den noverande statsministeren.",
-   "location": "Israel"
-  },
-  "2aab92a47578": {
-   "title": "Israel treffer høytståande kommandør i Hizbollah i Libanon",
-   "summary": "Den israelske militæret gjennomførte ein angrep i Libanon som drepte Bilal Abu Issa, identifisert av Israel forsvarskrefter som Hizbollahs militære sjef for generalstaben. Hizbollah uttalte at drapet på kommandøren ville ha «farlege konsekvensar» for Libanon og regionen.",
-   "whyItMatters": "Streiken vart rapportert som den første slike drapet på ein høytståande Hezbollah-person under Israels nye ledelse.",
-   "location": "Libanon"
-  },
-  "15d3620363f5": {
-   "title": "Trump vil ikkje signere lovforslaget om kinesiske chip, men vil la det bli lov",
-   "summary": "USAs president Donald Trump sa på sundag at han ikkje ville signere lovgjevinga om chipkontroll med særleg fokus på Kina, men at han ville la ho bli lov utan sin signatur. Lovforslaget, som strammer inn eksportkontrollane for chip, vart vedteke av Kongressen tidlegare denne måneden.",
-   "whyItMatters": "Trump sa at lovgjevinga er «feilretta» og ville gjere «alvorleg skade» på USA-Kina-forholda.",
-   "location": "USA"
-  },
-  "dd24afc0025e": {
-   "title": "USAs lovgjevarar advarer mot militær handling mot Kuba midt i spenningane",
-   "summary": "USAs lovgjevarar har advart mot at president Donald Trump iverkset militære tiltak mot Cuba i lys av auka spenningar. Det er reist bekymring over førekomsten av eit amerikansk krigsskip utanfor øya sitt kystlandskap og nylege militære øvingar utførte av amerikanske styrkar. President Trump har uttalt at Washington har ei sjanse til å frigjere Cuba, og har uttrykt bekymring over Cuba si veksande arsenal av droner og missiler.",
-   "whyItMatters": "Lovgjevarar har uttalt at ein åtak utan godkjenning frå Kongressen ville vere ulovleg og kunne styrte USA inn i konflikt.",
+  "48678f2a6d6c": {
+   "title": "USA slår til mot kubansk militæranlegg; Trump advarer: «Vi er ikkje ferdige",
+   "summary": "Trump-administrasjonen kunngjorde ein angrep før daggry mot ei militærinstallasjon i Havana og sa at tiltaket vart sett i verk for å fjerne Kuba sitt offensive drone- og missilprogram. President Trump sa òg at USA «ikke er ferdige» med landet.",
+   "whyItMatters": "Bevegelsen er ein del av ei pågåande amerikansk kampanje mot Havana.",
    "location": "Kuba"
   },
-  "71e1401a7f58": {
-   "title": "Russiske angrep dreper minst 12 i Ukraina midt under droneinntrengingar",
-   "summary": "Russiske angrep over heile Ukraina førte til minst 12 dødsfall, ifølgje tilsynsmenn på sundag. Naboland, inkludert Moldova og Polen, rapporterte dronekrasjar og inntrengingar i luftrommet. Den ukrainske presidenten Volodymyr Zelenskyy sa at Russland sendte ut over 1 750 angrepsdroner og nesten 1 000 styrtede luftbomber i løpet av den siste veka.",
+  "6dab0d0b5d36": {
+   "title": "Putin skyldar teknisk feil på innbruddet av russiske missiler i Finland",
+   "summary": "Den russiske presidenten Vladimir Putin sa til den finske presidenten Alexander Stubb at ein russisk kryssermissil som gjekk inn i finsk luftrom forrige veke, var årsaka av ein «teknisk feil». Putin sa òg at han beklaget brotet på luftrommet under eit telefonsamtale med Stubb.",
+   "whyItMatters": "Hendinga utløyste diplomatisk opprør blant NATO og europeiske allierte.",
+   "location": "Finland"
+  },
+  "bd42b45fe3af": {
+   "title": "Verdensleiarar fordømer den amerikanske militære angrepet på Kuba som ei brot på internasjonal rett",
+   "summary": "Verdensleiarar, mellom anna Sør-Afrika, Frankrike og Storbritannia, har uttrykt bekymring eller fordømming knytt til ein amerikansk militærangrep mot Cuba. Ulike kjelder hevdar at angrepa av nokre blir sett på som ei krenking av internasjonal lov. Demokratar i Kongressen har òg lova å gripe til handling.",
+   "whyItMatters": "Den internasjonale reaksjonen tyder på at hendinga er betydeleg nok til å føre til oppfordringar om måtehold og diplomatisk handling for å hindre vidare konflikt.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan erklærer Etiopia for ein aggressorstat på grunn av grenseoverskridande angrep",
+   "summary": "Sudan har erklært Etiopia for ein aggressiv stat og beskyldt landet for å leggje til rette for grenseoverskridande angrep frå RSF-kombattantar inn i Sudan. Sudan har kalla tilbake sendemannen sin frå Etiopia og bede om eit nødmøte i FN-sikkerhetsrådet. Kampane har ført til at tusenvis av menneske har flyktet frå grensa.",
+   "whyItMatters": "Eskaleringa vekkar frykt for eit nytt front i Sudans nesten fire år lange krig, og truar meir enn 55 000 flyktningar og 150 000 forflytta personar.",
+   "location": "Sudan og Etiopia"
+  },
+  "9205b6fc66d7": {
+   "title": "Ei person død, fem skadde i skytinga ved ein sikhisk tempel i California",
+   "summary": "Det skjedde ei skyting ved ein sikhisk tempel i French Camp i Nord-California på sundag. Myndigheitene meldte at éin mann døydde og fem andre vart såra etter eit opprør ved staden. Politiet sa at hendinga var isolert og fann ingen bevis for religiøs partiskap.",
    "whyItMatters": null,
-   "location": "Ukraina"
+   "location": "Kalifornia"
   },
-  "3561173de750": {
-   "title": "Bangladesh advarer om umiddelbar arrestasjon etter at den avsatte statsministeren Hasina planlegger å returnere frå India",
-   "summary": "Den avsatte bangladeshiske statsministeren Sheikh Hasina planlegg å vende tilbake til Bangladesh frå eksil i India på måndag. Landets hovudanklarer har advart om at Hasina vil bli arrestert umiddelbart ved tilbakekomsten, trass i partiet sitt uttrykte intensjon om å krysse grensa.",
-   "whyItMatters": "Hasina er dømd til døden in absentia for forbrytelser mot menneskeheten knytte til ei hardhandtering av demonstrantar i 2024, anklagningar ho nekter for.",
-   "location": "Bangladesh"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump planlegger eit eksekutivdekret som skal forby amerikanske pengesendingar til Somalia",
-   "summary": "USAs president Donald Trump kunngjorde planar om å gje ut ein eksekutivordre som forbyr pengoverfaringar frå USA til Somalia. Presidenten hevda at pengar sende av somaliske innvandrarar nådde kriminelle, terrorister og radikale jihadistar, sjølv om det ikkje vart lagt fram nokon bevis.",
+  "3545441bbd06": {
+   "title": "Helsedepartementet i Gaza rapporterer at det palestinske dødstalet har nådd 75 000",
+   "summary": "Helsedepartementet i Gaza sa på måndag at dødstalet i Gazastripen har nådd 75 000. Talla er knytte til militære operasjonar som Israel har utført. Tusenvis av menneske er framleis savna under rusk.",
    "whyItMatters": null,
-   "location": "Somalia"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukraina hevdar å ha gjennomført første slag mot russisk anlegg ved bruk av berre nasjonale missiler",
-   "summary": "President Volodymyr Zelensky sa at ukrainske styrkar gjennom natta slo til mot ein russisk fabrikk for missilkomponentar, og brukte berre innenlandsk missilteknologi. Denne operasjonen skal ifølgje rapportar ha involvert ulike missilar, inkludert den ballistiske missilen FP-7.",
-   "whyItMatters": "Streiken blir av nokre sett på som eit milepæl i Ukrainas arbeid med å utvikle sine eigne ballistiske missiler og kome nærare Russland.",
-   "location": "Ukraina"
+  "91b7b2d11ce8": {
+   "title": "Singapur reiser sak mot Megaspeed for påstått smugling av Nvidia-chipar",
+   "summary": "Singapore har blitt det første landet som har pålagt Megaspeed bot i ein sak som gjeld påståtte ulovlege overføringer av Nvidia-AI-chipar. USAs myndigheiter har undersøkt Megaspeed sidan 2024 med omsyn til mogelege brot på eksportkontrollar.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump nekter å signere lovforslaget om eksportkontroll for KI-chipar frå USA",
+   "summary": "Donald Trump sa at han ikkje ville signere eit lovforslag som innfører strengare avgrensingar på eksporten av KI-chip, og hevda at det ville skade USA sitt forhold til Kina. Trass i dette gav han uttrykk for at lovgjevinga ville gå vidare utan hans signatur. Den nye amerikanske lova om kontroll med chipeksport ventast å skape protestar frå Beijing.",
+   "whyItMatters": "Den nye eksportkontrolllova blir av analytikarar sett på som eit prøvepunkt for den strategiske stabiliteten mellom Kina og USA.",
+   "location": "USA"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "da",
- "date": "2026-12-28",
- "overview": "Dagens globale begivenheder omfatter politiske udviklinger i flere lande, såsom et præsidentvalg i Serbien og protester i Israel. Internationale spændinger er også tydelige med rapporterede militære handlinger i Ukraine og Libanon, sammen med politiske meddelelser fra USA.",
+ "date": "2026-12-29",
+ "overview": "Verdensbegivenheder i dag omfatter diplomatiske spændinger, herunder et mislykket forsøg fra den afsatte premierminister Sheikh Hasina på at vende tilbage til Bangladesh, samt international fordømmelse af et amerikansk militært angreb på Cuba. Andre betydningsfulde udviklinger omfatter Sudan, der beskylder Etiopien for aggression, og rapporter fra Gaza vedrørende dødstallet.",
  "events": {
-  "fa418385dfca": {
-   "title": "Mindst 21 dræbt i folkemængdeknusning før fransk rappers koncert i Kamerun",
-   "summary": "Mindst 21 personer blev dræbt og 31 såret under en folkemængdeknusning på et stadion i Yaoundé, Cameroun, før en koncert med den franske rapper Tiakola. Knusningen fandt sted, da fans forsøgte at komme ind på stedet. En regeringsminister udtalte, at der ankom flere koncertgængere, end stadionets kapacitet tillod.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Den afsatte premierminister Sheikh Hasina forsøger at vende tilbage til Bangladesh fra Indien",
+   "summary": "Den afsatte premierminister Sheikh Hasina ankom på mandag til grænsen mellem Indien og Bangladesh og planlægger at vende tilbage til Bangladesh fra et selvvalgt eksil i Indien. Hendes forsøg på at krydse grænsen var ifølge rapporter mislykket, og Bangladesh har sendt en ny anmodning om hendes udlevering.",
+   "whyItMatters": "Hasina står over for dødsdom i Bangladesh, og hendes forsøg på at vende tilbage har sat relationerne mellem Indien og Bangladesh på prøve.",
+   "location": "Indien/Bangladesh"
   },
-  "015d7d585574": {
-   "title": "Af studerende støttede kandidat Radomir Saicic erklærer sejr i Serbiens præsidentvalg",
-   "summary": "Radomir Saicic, en professor i kemi og kandidat støttet af Bevægelsen Studenterlisten, erklærede sejr ved Serbiens præsidentvalg på søndag. Saicic vandt en betydelig del af stemmerne, idet foreløbige data angiver tal mellem 83,7 % og 86,6 %. Dette valg fulgte Bevægelsen Studenterlistens parlamentariske sejr i oktober.",
-   "whyItMatters": "Valget bygger på den historiske politiske skifte i studenterbevægelsen, som førte til faldet af den længe regerende nationalistiske parti.",
+  "15f38b00d8b4": {
+   "title": "Studentskabt bevægelse erklærer sejr i Serbiens præsidentvalg",
+   "summary": "Radomir Saičić, en professor i kemi og kandidat til Studentlisten, har erklæret sig sejrende i Serbiens præsidentvalg. Foreløbige data tyder på, at han har opnået et betydeligt forspring, med opgivne tal på omkring 82% til 85% af stemmerne. De officielle resultater er endnu ikke offentliggjort.",
+   "whyItMatters": "Sejren understreger den studerendeledede bevægelses overherredømme i landet efter dens parlamentariske triumf i oktober.",
    "location": "Serbien"
   },
-  "0cf5a5946d9e": {
-   "title": "Støtter af Netanyahu kommer i konflikt med politiet ved protester i Tel Aviv",
-   "summary": "Pro-Netanyahu-støtter kom i konfrontation med politiet under demonstrationer i Tel Aviv mod den nye israelske regering ledet af premierminister Gadi Eisenkot. Konfrontationerne involverede demonstranter og politi og resulterede i skader på dusinvis af personer, herunder mindst 31 personer, ifølge en rapport. Den tidligere premierminister Benjamin Netanyahu har opfordret støtterne til at fortsætte med at protestere, indtil den nye regering væltes.",
-   "whyItMatters": "Protesterne fremhæver en betydelig politisk splittelse i Israel mellem tilhængere af den tidligere og den nuværende premierminister.",
-   "location": "Israel"
-  },
-  "2aab92a47578": {
-   "title": "Israel angriber en højtstående Hizbollah-kommandør i Libanon",
-   "summary": "Det israelske militær udførte et angreb i Libanon, som dræbte Bilal Abu Issa, som de israelske forsvarsstyrker identificerede som Hizbollahs militære generalstabschef. Hizbollah udtalte, at drabet på kommandøren ville have \"farlige konsekvenser\" for Libanon og regionen.",
-   "whyItMatters": "Lønningstiltagelsen blev rapporteret som det første sådanne mord på en højtstående Hezbollah-person under Israels nye ledelse.",
-   "location": "Libanon"
-  },
-  "15d3620363f5": {
-   "title": "Trump vil ikke underskrive lovforslaget om kinesiske chip, men vil tillade, at det bliver lov",
-   "summary": "USA's præsident Donald Trump udtalte på søndag, at han ikke ville underskrive lovgivningen om chipkontrol med fokus på Kina, men ville lade den blive lov uden hans underskrift. Lovforslaget, som strammer eksportkontrollen af chips, blev vedtaget i Kongressen tidligere denne måned.",
-   "whyItMatters": "Trump udtalte, at lovgivningen er \"fejlrettet\" og ville forvolde \"alvorlig skade\" på USA's forhold til Kina.",
-   "location": "Forenede Stater"
-  },
-  "dd24afc0025e": {
-   "title": "USAs lovgivere advarer mod militær handling mod Cuba midt under spændinger",
-   "summary": "USAs lovgivere har advaret mod, at præsident Donald Trump iværksætter militære handlinger mod Cuba midt i øgede spændinger. Der er blevet rejst bekymringer over tilstedeværelsen af et amerikansk krigsskib ud for øens kyst og over nylige militære øvelser af amerikanske styrker. Præsident Trump har udtalt, at Washington har en chance for at befri Cuba, og har udtrykt bekymring over Cubas voksende arsenal af droner og missiler.",
-   "whyItMatters": "Lovgivere har udtalt, at et angreb uden Kongressens godkendelse ville være ulovligt og kunne styrte USA ud i konflikt.",
+  "48678f2a6d6c": {
+   "title": "USA angriber kubansk militæranlæg; Trump advarer: \"Vi er ikke færdige",
+   "summary": "Trump-administrationen meddelte et angreb før daggry mod en militær anlæg i Havana og udtalte, at handlingen blev iværksat for at eliminere Cubas offensive drone- og missilprogram. Præsident Trump udtalte også, at USA 'ikke er færdige' med landet.",
+   "whyItMatters": "Trinnet er en del af en pågående amerikansk kampagne mod Havana.",
    "location": "Cuba"
   },
-  "71e1401a7f58": {
-   "title": "Russiske angreb dræber mindst 12 i Ukraine midt under droneindtrængninger",
-   "summary": "Russiske angreb på tværs af Ukraine har resulteret i mindst 12 dødsfald, oplyste embedsmænd på søndag. Nabolande, herunder Moldova og Polen, rapporterede dronekrash og indtrængninger i luftrummet. Den ukrainske præsident Volodymyr Zelenskyy udtalte, at Rusland i løbet af den seneste uge har affyret over 1.750 angrebsdroner og næsten 1.000 guidede luftbomber.",
+  "6dab0d0b5d36": {
+   "title": "Putin skylder en teknisk fejl på den russiske missilindtrængen til Finland",
+   "summary": "Den russiske præsident Vladimir Putin sagde til den finske præsident Alexander Stubb, at en russisk krydsermissil, der forrige uge trådte ind i finsk luftrum, skyldtes en \"teknisk fejl\". Putin udtalte også under et telefonsamtale med Stubb, at han beklagede overtrædelsen af luftrummet.",
+   "whyItMatters": "Hændelsen udløste diplomatisk vrede blandt NATO og europæiske allierede.",
+   "location": "Finland"
+  },
+  "bd42b45fe3af": {
+   "title": "Verdensledere fordømmer den amerikanske militære angreb på Cuba som en overtrædelse af international ret",
+   "summary": "Verdensledere, herunder Sydafrika, Frankrig og Storbritannien, har udtrykt bekymring eller fordømmelse over for et amerikansk militært angreb på Cuba. Forskellige kilder oplyser, at angrebene af nogle betragtes som en overtrædelse af international ret. Demokrater i Kongressen har også truet med at handle.",
+   "whyItMatters": "Den internationale reaktion tyder på, at begivenheden er betydningsfuld nok til at føre til opfordringer om tilbageholdenhed og diplomatisk handling for at forebygge en bredere konflikt.",
+   "location": "Cuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan erklærer Etiopien for en aggressorstat på grund af grænseoverskridende angreb",
+   "summary": "Sudan har erklæret Etiopien for en aggressorstat og beskyldt landet for at lette grænseoverskridende angreb fra RSF-kæmpere ind i Sudan. Sudan har kaldt sin sendemand tilbage fra Etiopien og anmodet om et nødmøde i FN's Sikkerhedsråd. Kampene har fået tusindvis af mennesker til at flygte fra grænsen.",
+   "whyItMatters": "Eskalationen vækker frygt for et nyt front i Sudans næsten fire år lange krig og truer over 55.000 flygtninge og 150.000 fordrevne personer.",
+   "location": "Sudan og Etiopien"
+  },
+  "9205b6fc66d7": {
+   "title": "Én død, fem sårede i skyderiet i en sikhisk tempel i Californien",
+   "summary": "Der fandt en skudhændelse sted ved et sikhisk tempel i French Camp i Nordkalifornien på søndag. Myndighederne rapporterede, at én mand døde og fem andre blev såret efter en sammenstød på stedet. Politiet udtalte, at hændelsen var isoleret, og fandt ingen beviser for religiøs partiskhed.",
    "whyItMatters": null,
-   "location": "Ukraina"
+   "location": "Kalifornien"
   },
-  "3561173de750": {
-   "title": "Bangladesh advarer om øjeblikkelig anholdelse, mens den afsatte premierminister Hasina planlægger at vende tilbage fra Indien",
-   "summary": "Den afsatte bangladeshiske premierminister Sheikh Hasina planlægger at vende tilbage til Bangladesh fra eksil i Indien på mandag. Landets højeste anklager har advaret om, at Hasina vil blive anholdt øjeblikkeligt ved sin tilbagevenden, selvom hendes parti har erklæret sin hensigt om at krydse grænsen.",
-   "whyItMatters": "Hasina er blevet idømt dødsstraf in absentia for forbrydelser mod menneskeheden i forbindelse med et hårdehændet indgreb mod demonstranter i 2024, anklager hun benægter.",
-   "location": "Bangladesh"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump planlægger en eksekutivordre, der forbyder amerikanske overførsler til Somalia",
-   "summary": "Den amerikanske præsident Donald Trump annoncerede planer om at udstede en eksekutivordre, der forbyder pengeoverførsler fra USA til Somalia. Præsidenten hævdede, at penge sendt af somaliske indvandrere nåede kriminelle, terrorister og radikale jihadister, men der blev ikke fremlagt nogen beviser.",
+  "3545441bbd06": {
+   "title": "Gazas sundhedsministerium rapporterer, at det palæstinensiske dødstal nåer 75.000",
+   "summary": "Gazas sundhedsministerium udtalte på mandag, at dødstallet i Gazastriben er nået op på 75.000. Talene hænger sammen med militære operationer, som Israel har gennemført. Tusindvis af mennesker forbliver savnede under ruinerne.",
    "whyItMatters": null,
-   "location": "Somalia"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukraina påstår første slag mod russisk anlæg ved brug af udelukkende hjemmelavede missiler",
-   "summary": "Præsident Volodymyr Zelensky udtalte, at ukrainske styrker om natten slog til mod en russisk fabrik for missilkomponenter og anvendte udelukkende hjemmemæssig missilteknologi. Denne operation involverede ifølge rapporter forskellige missiler, herunder den ballistiske FP-7-missil.",
-   "whyItMatters": "Strejken betragtes af nogle som et milepæl i Ukraines bestræbelser på at udvikle egne ballistiske missiler og mindske klyngen til Rusland.",
-   "location": "Ukraine"
+  "91b7b2d11ce8": {
+   "title": "Singapur anklager Megaspeed for påstået smugling af Nvidia-chipper",
+   "summary": "Singapore er blevet det første land, der har rejst sigtelse mod Megaspeed i en sag vedrørende påståede ulovlige overførsler af Nvidia AI-chipper. De amerikanske myndigheder har undersøgt Megaspeed siden 2024 med hensyn til mulige overtrædelser af eksportkontroller.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump nægter at underskrive lovforslaget om eksportkontrol med amerikanske AI-chipper",
+   "summary": "Donald Trump udtalte, at han ikke ville underskrive et lovforslag, der indfører strengere begrænsninger for eksporten af AI-chipper, og hævdede, at det ville skade USA's forhold til Kina. På trods heraf gav han til kende, at lovgivningen ville gå videre uden hans underskrift. Den nye amerikanske lov om kontrol med chipeksport forventes at udløse protester fra Beijing.",
+   "whyItMatters": "Den nye eksportkontrollov betragtes af analytikere som en prøve af den strategiske stabilitet mellem Kina og USA.",
+   "location": "Forenede Stater"
   }
  }
 }

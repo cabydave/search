@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-28",
- "overview": "Dzisiejsze wydarzenia globalne obejmują rozwój sytuacji politycznej w kilku krajach, takich jak wybory prezydenckie w Serbii i protesty w Izraelu. Widoczne są również napięcia międzynarodowe, wraz z doniesieniami o działaniach wojskowych na Ukrainie i w Libanie, a także ogłoszeniami politycznymi ze Stanów Zjednoczonych.",
+ "date": "2026-12-29",
+ "overview": "Dzisiejsze wydarzenia na świecie obejmują napięcia dyplomatyczne, w tym nieudną próbę usuniętej ze stanowiska premier Sheikh Hasiny powrotu do Bangladeszu, oraz międzynarodowe potępienie amerykańskiego uderzenia wojskowego na Kubę. Inne istotne wydarzenia to oskarżenie Sudanu Etiopii o agresję oraz doniesienia z Gazy dotyczące liczby ofiar śmiertelnych.",
  "events": {
-  "fa418385dfca": {
-   "title": "Co najmniej 21 osób zginęło w tłoczni przed koncertem francuskiego rapera w Kamerunie",
-   "summary": "Co najmniej 21 osób zginęło, a 31 zostało rannych podczas tłoków na stadionie w Jaunde w Kamerunie przed koncertem francuskiego rapera Tiakoli. Do tłoku doszło, gdy fani próbowali wejść na obiekt. Minister rządu oświadczył, że przybyło więcej osób na koncert niż stadion pomieścił.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Usunięta ze stanowiska premier Sheikh Hasina próbuje wrócić do Bangladeszu z Indii",
+   "summary": "Obalona premier Sheikh Hasina przybyła w poniedziałek na granicę Indii i Bangladeszu, planując powrót do Bangladeszu z samowolnie narzuconej egzilu w Indiach. Jej próba przekroczenia granicy miała nie powieść się, a Bangladesz wysłał nowy wniosek o jej ekstradycję.",
+   "whyItMatters": "Hasina grozi wyrok śmierci w Bangladeszu, a jej próba powrotu wystawiła na próbę stosunki między Indiami a Bangladeszem.",
+   "location": "Indie/Bangladesz"
   },
-  "015d7d585574": {
-   "title": "Kandydat popierany przez studentów Radomir Saicic ogłasza zwycięstwo w serbskich wyborach prezydenckich",
-   "summary": "Radomir Saicic, profesor chemii i kandydat popierany przez ruch Lista Studentów, ogłosił w niedzielę zwycięstwo w wyborach prezydenckich w Serbii. Saicic zdobył znaczną część głosów; wstępne dane podają wyniki w przedziale od 83,7% do 86,6%. Wybory te nastąpiły po parlamentarnym zwycięstwie ruchu Lista Studentów w październiku.",
-   "whyItMatters": "Wybory opierają się na historycznym przesunięciu politycznym ruchu studenckiego, które doprowadziło do obalenia długo rządzącej partii nacjonalistycznej.",
+  "15f38b00d8b4": {
+   "title": "Ruch kierowany przez studentów ogłasza zwycięstwo w wyborach prezydenckich w Serbii",
+   "summary": "Radomir Saičić, profesor chemii i kandydat na Liście Studentów, ogłosił zwycięstwo w wyborach prezydenckich w Serbii. Wstępne dane wskazują, że uzyskał znaczną przewagę, a podawane liczby wynoszą około 82–85% głosów. Oficjalne wyniki nie zostały jeszcze opublikowane.",
+   "whyItMatters": "To zwycięstwo podkreśla dominację kierowanego przez studentów ruchu w tym kraju po jego październikowym triumfie parlamentarnym.",
    "location": "Serbia"
   },
-  "0cf5a5946d9e": {
-   "title": "Zwolennicy Netanjahu starli się z policją podczas protestów w Tel Awiwie",
-   "summary": "Przywódcy zwolenników Netanjahu starli się z policją podczas demonstracji w Tel Awiwie przeciwko nowemu rządowi Izraela kierowanemu przez premiera Gadi’ego Eisenkota. W starciach uczestniczyli protestujący i policja; według jednego doniesienia spowodowały one obrażenia u dziesiątek osób, w tym co najmniej 31. Były premier Benjamin Netanjahu wezwał zwolenników do kontynuowania protestów, dopóki nowy rząd nie zostanie obalony.",
-   "whyItMatters": "Protesty uwidaczniają znaczny podział polityczny w Izraelu między zwolennikami byłego i obecnego premiera.",
-   "location": "Izrael"
-  },
-  "2aab92a47578": {
-   "title": "Izrael uderza w wysokiego rangą dowódcę Hezbollahu w Libanie",
-   "summary": "Wojsko izraelskie przeprowadziło uderzenie w Libanie, w wyniku którego zginął Bilal Abu Issa, identyfikowany przez Siły Obronne Izraela jako szef sztabu wojskowego Hezbollahu. Hezbollah oświadczył, że zabójstwo dowódcy będzie miało „niebezpieczne konsekwencje” dla Libanu i regionu.",
-   "whyItMatters": "Doniesiono, że zamach był pierwszym tego rodzaju zabójstwem wysokiej rangi postaci Hezbollahu pod nowym kierownictwem Izraela.",
-   "location": "Liban"
-  },
-  "15d3620363f5": {
-   "title": "Trump nie podpisze chińskiej ustawy o chipach, ale pozwoli jej wejść w życie",
-   "summary": "Prezydent USA Donald Trump oświadczył w niedzielę, że nie podpisze ustawy o kontroli chipów skupionej na Chinach, ale pozwoli jej wejść w życie bez jego podpisu. Ustawa, która zaostrza kontrole eksportu chipów, została przyjęta przez Kongres wcześniej w tym miesiącu.",
-   "whyItMatters": "Trump stwierdził, że ustawa jest „błędnie ukierunkowana” i wyrządziłaby „poważne szkody” stosunkom USA-Chiny.",
-   "location": "Stany Zjednoczone"
-  },
-  "dd24afc0025e": {
-   "title": "Amerykańscy ustawodawcy ostrzegają przed działaniami wojskowymi przeciwko Kubie w obliczu napięć",
-   "summary": "Ustawodawcy USA ostrzegli przed podjęciem przez prezydenta Donalda Trumpa działań wojskowych przeciwko Kubie w obliczu zaostrzenia napięć. Wyrażono obawy z powodu obecności amerykańskiego okrętu wojennego u wybrzeży wyspy oraz niedawnych ćwiczeń wojskowych sił USA. Prezydent Trump oświadczył, że Waszyngton ma szansę uwolnić Kubę, i wyraził zaniepokojenie rosnącym arsenałem dronów i pocisków Kuby.",
-   "whyItMatters": "Ustawodawcy oświadczyli, że atak bez zgody Kongresu byłby nielegalny i mógłby pogrążyć Stany Zjednoczone w konflikcie.",
+  "48678f2a6d6c": {
+   "title": "USA uderzają w kubańską instalację wojskową; Trump ostrzega: „Nie skończyliśmy",
+   "summary": "Administracja Trumpa ogłosiła uderzenie przed świtem na obiekt wojskowy w Hawanie, stwierdzając, że działanie podjęto, aby wyeliminować kubański ofensywny program dronów i pocisków. Prezydent Trump oświadczył również, że USA „nie skończyły” z tym krajem.",
+   "whyItMatters": "Ten ruch jest częścią trwającej kampanii USA przeciwko Hawanie.",
    "location": "Kuba"
   },
-  "71e1401a7f58": {
-   "title": "Rosyjskie ataki zabijają co najmniej 12 osób na Ukrainie w obliczu incydentów z dronami",
-   "summary": "Rosyjskie ataki na terenie całej Ukrainy spowodowały co najmniej 12 ofiar śmiertelnych – poinformowali w niedzielę urzędnicy. Kraje sąsiednie, w tym Mołdawia i Polska, zgłosiły katastrofy dronów oraz naruszenia przestrzeni powietrznej. Prezydent Ukrainy Wołodymyr Zełenski oświadczył, że w ciągu ostatniego tygodnia Rosja wystrzeliła ponad 1750 dronów bojowych i prawie 1000 naprowadzanych bomb lotniczych.",
+  "6dab0d0b5d36": {
+   "title": "Putin obwinia awarię techniczną za wtargnięcie rosyjskiej rakiety na terytorium Finlandii",
+   "summary": "Prezydent Rosji Władimir Putin powiedział prezydentowi Finlandii Aleksandrowi Stubbowi, że rosyjska rakieta manewrująca, która w zeszłym tygodniu weszła w przestrzeń powietrzną Finlandii, była wynikiem „awarii technicznej”. Putin oświadczył również, że ubolewa nad naruszeniem przestrzeni powietrznej podczas rozmowy telefonicznej ze Stubbem.",
+   "whyItMatters": "Incydent wywołał oburzenie dyplomatyczne wśród sojuszników z NATO i Europy.",
+   "location": "Finlandia"
+  },
+  "bd42b45fe3af": {
+   "title": "Liderzy światowi potępiają amerykański atak wojskowy na Kubę jako naruszenie prawa międzynarodowego",
+   "summary": "Przywódcy światowi, w tym RPA, Francja i Wielka Brytania, wyrazili zaniepokojenie lub potępienie w związku z amerykańskim uderzeniem wojskowym na Kubę. Różne źródła podają, że niektórzy postrzegają te uderzenia jako naruszenie prawa międzynarodowego. Demokraci w Kongresie również zapowiedzieli działania.",
+   "whyItMatters": "Międzynarodowa reakcja wskazuje, że wydarzenie jest wystarczająco istotne, by skłonić do wezwań o powściągliwość i działania dyplomatycznego, mającego zapobiec szerszemu konfliktowi.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan ogłasza Etiopię państwem agresorem z powodu ataków transgranicznych",
+   "summary": "Sudan ogłosił Etiopię państwem agresorem, oskarżając ją o ułatwianie przekraczania granicy przez bojowników RSF w celu atakowania Sudanu. Sudan wycofał swojego wysłannika z Etiopii i poprosił o nadzwyczajne posiedzenie Rady Bezpieczeństwa ONZ. Walki spowodowały, że tysiące ludzi uciekły za granicę.",
+   "whyItMatters": "Eskalacja budzi obawy przed nowym frontem w trwającej niemal cztery lata wojnie w Sudanie, zagrażając ponad 55 000 uchodźcom i 150 000 przesiedlonym osobom.",
+   "location": "Sudan i Etiopia"
+  },
+  "9205b6fc66d7": {
+   "title": "Jedna osoba zabita, pięć rannych w strzelaninie w świątyni sikhijskiej w Kalifornii",
+   "summary": "W niedzielę w świątyni sikhijskiej w French Camp w północnej Kalifornii doszło do strzelaniny. Władze poinformowały, że jedna osoba zginęła, a pięć innych zostało rannych w wyniku awantury w tym miejscu. Policja stwierdziła, że incydent był odosobniony i nie znalazła dowodów na uprzedzenia religijne.",
    "whyItMatters": null,
-   "location": "Ukraina"
+   "location": "Kalifornia"
   },
-  "3561173de750": {
-   "title": "Bangladesz ostrzega przed natychmiastowym aresztowaniem, gdy usunięta z urzędu premiera Hasina planuje powrót z Indii",
-   "summary": "Usunięta ze stanowiska premier Bangladeszu Sheikh Hasina planuje w poniedziałek powrócić do Bangladeszu z wygnania w Indiach. Główny prokurator kraju ostrzegł, że Hasina zostanie natychmiast aresztowana po powrocie, mimo że jej partia deklaruje zamiar przekroczenia granicy.",
-   "whyItMatters": "Hasina została skazana zaocznie na karę śmierci za zbrodnie przeciwko ludzkości związane z represjami wobec protestujących w 2024 roku; zaprzecza tym zarzutom.",
-   "location": "Bangladesz"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump planuje rozporządzenie wykonawcze zakazujące amerykańskich przekazów pieniężnych do Somalii",
-   "summary": "Prezydent USA Donald Trump ogłosił plany wydania rozporządzenia wykonawczego zakazującego przekazów pieniężnych ze Stanów Zjednoczonych do Somalii. Prezydent twierdził, że pieniądze wysyłane przez somalijskich imigrantów trafiają do przestępców, terrorystów i radykalnych dżihadystów, choć nie przedstawiono żadnych dowodów.",
+  "3545441bbd06": {
+   "title": "Ministerstwo Zdrowia Gazy podaje, że liczba ofiar śmiertelnych wśród Palestyńczyków osiągnęła 75 000",
+   "summary": "Ministerstwo Zdrowia Gazy poinformowało w poniedziałek, że liczba ofiar śmiertelnych na Strefie Gazy osiągnęła 75 000. Dane te wiążą się z operacjami wojskowymi prowadzonymi przez Izrael. Tysiące osób wciąż uważa się za zaginione pod gruzami.",
    "whyItMatters": null,
-   "location": "Somalia"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukraina twierdzi, że przeprowadziła pierwszy atak na rosyjską fabrykę, używając wyłącznie krajowych pocisków",
-   "summary": "Prezydent Wołodymyr Zełenski oświadczył, że siły ukraińskie uderzyły w nocy w rosyjską fabrykę komponentów rakietowych, wykorzystując wyłącznie krajową technologię rakietową. Według doniesień operacja ta obejmowała różne rakiety, w tym rakietę balistyczną FP-7.",
-   "whyItMatters": "Niektórzy postrzegają ten cios jako kamień milowy w wysiłkach Ukrainy na rzecz opracowania własnych pocisków balistycznych i zmniejszenia dystansu do Rosji.",
-   "location": "Ukraina"
+  "91b7b2d11ce8": {
+   "title": "Singapur oskarża Megaspeed o domniemany przemyt chipów Nvidia",
+   "summary": "Singapur stał się pierwszym krajem, który nałożył sankcje na Megaspeed w sprawie dotyczącej domniemanych nielegalnych transferów chipów AI firmy Nvidia. Władze USA prowadzą dochodzenie wobec Megaspeed od 2024 r. w związku z potencjalnym naruszeniem kontroli eksportu.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump odmawia podpisania amerykańskiej ustawy o kontroli eksportu chipów AI",
+   "summary": "Donald Trump oświadczył, że nie podpisze ustawy nakładającej surowsze ograniczenia na eksport chipów AI, argumentując, że zaszkodziłaby ona stosunkom USA z Chinami. Mimo to dał do zrozumienia, że ustawa będzie procedowana bez jego podpisu. Oczekuje się, że nowa amerykańska ustawa o kontroli eksportu chipów wywoła protesty w Pekinie.",
+   "whyItMatters": "Nowa ustawa o kontroli eksportu jest postrzegana przez analityków jako test chińsko-amerykańskiej stabilności strategicznej.",
+   "location": "Stany Zjednoczone"
   }
  }
 }

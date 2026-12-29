@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-28",
- "overview": "Zu den globalen Ereignissen des Tages gehören politische Entwicklungen in mehreren Ländern, wie eine Präsidentschaftswahl in Serbien und Proteste in Israel. Auch die internationalen Spannungen sind deutlich erkennbar, mit Berichten über militärische Aktionen in der Ukraine und im Libanon sowie mit politischen Ankündigungen aus den Vereinigten Staaten.",
+ "date": "2026-12-29",
+ "overview": "Zu den globalen Ereignissen an diesem Tag gehören diplomatische Spannungen, darunter ein gescheiterter Versuch der abgesetzten Premierministerin Sheikh Hasina, nach Bangladesch zurückzukehren, sowie die internationale Verurteilung eines US-Militärschlags auf Kuba. Weitere bedeutende Entwicklungen sind, dass der Sudan Äthiopien der Aggression beschuldigt, und Berichte aus Gaza zur Opferzahl.",
  "events": {
-  "fa418385dfca": {
-   "title": "Mindestens 21 Tote bei Massenpanik vor Konzert eines französischen Rappers in Kamerun",
-   "summary": "Mindestens 21 Menschen wurden getötet und 31 verletzt, als es bei einem Konzert des französischen Rappers Tiakola in einem Stadion in Yaoundé, Kamerun, zu einer Massenpanik kam. Die Panik ereignete sich, als Fans versuchten, die Veranstaltungstätte zu betreten. Ein Regierungsminister erklärte, dass mehr Konzertbesucher eingetroffen seien als die Kapazität des Stadions.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Entmachtete Premierministerin Sheikh Hasina versucht, von Indien aus nach Bangladesch zurückzukehren",
+   "summary": "Die abgesetzte Premierministerin Sheikh Hasina ist am Montag an der Grenze zwischen Indien und Bangladesch eingetroffen und plant, aus dem selbst auferlegten Exil in Indien nach Bangladesch zurückzukehren. Ihr Versuch, die Grenze zu überqueren, sei Berichten zufolge gescheitert, und Bangladesch hat erneut einen Antrag auf ihre Auslieferung gestellt.",
+   "whyItMatters": "Hasina droht in Bangladesch die Todesstrafe, und ihr Versuch der Rückkehr hat die Beziehungen zwischen Indien und Bangladesch auf die Probe gestellt.",
+   "location": "Indien/Bangladesch"
   },
-  "015d7d585574": {
-   "title": "Von Studierenden unterstützter Kandidat Radomir Saicic erklärt sich im serbischen Präsidentschaftswahlkampf zum Sieger",
-   "summary": "Radomir Saicic, ein Chemieprofessor und Kandidat mit Unterstützung der Bewegung Studentenliste, erklärte am Sonntag seinen Sieg bei der Präsidentschaftswahl in Serbien. Saicic gewann einen beträchtlichen Teil der Stimmen; vorläufige Daten nennen Zahlen zwischen 83,7 % und 86,6 %. Diese Wahl folgte auf den parlamentarischen Sieg der Bewegung Studentenliste im Oktober.",
-   "whyItMatters": "Die Wahl baut auf der historischen politischen Wende der Studentenbewegung auf, die zum Sturz der lange regierenden nationalistischen Partei führte.",
+  "15f38b00d8b4": {
+   "title": "Von Studierenden geführte Bewegung verkündet Sieg bei der Präsidentschaftswahl in Serbien",
+   "summary": "Radomir Saičić, ein Chemieprofessor und Kandidat für die Studentenliste, hat den Sieg bei der Präsidentschaftswahl in Serbien erklärt. Vorläufige Daten deuten darauf hin, dass er einen deutlichen Vorsprung erzielt hat; gemeldete Zahlen liegen bei rund 82 bis 85 Prozent der Stimmen. Die offiziellen Ergebnisse sind noch nicht veröffentlicht worden.",
+   "whyItMatters": "Der Sieg unterstreicht die Vorherrschaft der vom Studierendentum getragenen Bewegung des Landes nach ihrem parlamentarischen Triumph im Oktober.",
    "location": "Serbien"
   },
-  "0cf5a5946d9e": {
-   "title": "Pro-Netanjahu-Anhänger geraten bei Protesten in Tel Aviv mit der Polizei aneinander",
-   "summary": "Anhänger von Netanjahu gerieten während Demonstrationen in Tel Aviv gegen die neue israelische Regierung unter der Führung von Premierminister Gadi Eisenkot mit der Polizei aneinander. Bei den Zusammenstößen waren Demonstranten und Polizisten beteiligt; laut einem Bericht wurden Dutzende verletzt, darunter mindestens 31 Personen. Der ehemalige Premierminister Benjamin Netanjahu hat seine Anhänger aufgerufen, weiter zu protestieren, bis die neue Regierung gestürzt ist.",
-   "whyItMatters": "Die Proteste unterstreichen die erhebliche politische Spaltung in Israel zwischen den Anhängern des ehemaligen und des amtierenden Premierministers.",
-   "location": "Israel"
-  },
-  "2aab92a47578": {
-   "title": "Israel greift hochrangigen Hisbollah-Kommandeur im Libanon an",
-   "summary": "Das israelische Militär führte einen Angriff im Libanon durch, bei dem Bilal Abu Issa getötet wurde; die israelischen Verteidigungsstreitkräfte identifizierten ihn als militärischen Stabschef der Hisbollah. Die Hisbollah erklärte, die Tötung des Kommandeurs werde „gefährliche Folgen“ für den Libanon und die Region haben.",
-   "whyItMatters": "Der Anschlag wurde als der erste solche Mord an einer hochrangigen Hezbollah-Figur unter der neuen israelischen Führung gemeldet.",
-   "location": "Libanon"
-  },
-  "15d3620363f5": {
-   "title": "Trump wird den chinesischen Chip-Gesetzentwurf nicht unterzeichnen, wird aber zulassen, dass er Gesetz wird",
-   "summary": "US-Präsident Donald Trump erklärte am Sonntag, er werde das auf China ausgerichtete Gesetz zur Chipkontrolle nicht unterzeichnen, es aber ohne seine Unterschrift in Kraft treten lassen. Der Gesetzentwurf, der die Chipexportkontrollen verschärft, wurde Anfang dieses Monats vom Kongress verabschiedet.",
-   "whyItMatters": "Trump erklärte, die Gesetzgebung sei „falsch ausgerichtet“ und würde den US-chinesischen Beziehungen „ernsten Schaden“ zufügen.",
-   "location": "Vereinigte Staaten"
-  },
-  "dd24afc0025e": {
-   "title": "US-Gesetzgeber warnen angesichts der Spannungen vor militärischen Maßnahmen gegen Kuba",
-   "summary": "US-Gesetzgeber haben davor gewarnt, dass Präsident Donald Trump angesichts verschärfter Spannungen militärische Maßnahmen gegen Kuba ergreift. Bedenken wurden wegen der Anwesenheit eines US-Kriegsschiffs vor der Küste der Insel sowie wegen jüngster Militärübungen der US-Streitkräfte geäußert. Präsident Trump hat erklärt, Washington habe die Chance, Kuba zu befreien, und Bedenken wegen Kubas wachsendem Arsenal an Drohnen und Raketen zum Ausdruck gebracht.",
-   "whyItMatters": "Gesetzgeber haben erklärt, dass ein Angriff ohne Zustimmung des Kongresses illegal wäre und die Vereinigten Staaten in einen Konflikt stürzen könnte.",
+  "48678f2a6d6c": {
+   "title": "USA greifen kubanische Militäranlage an; Trump warnt: „Wir sind noch nicht fertig",
+   "summary": "Die Trump-Regierung kündigte einen Angriff vor der Morgendämmerung auf eine Militäranlage in Havanna an und erklärte, die Maßnahme sei ergriffen worden, um Kubas offensives Drohnen- und Raketenprogramm zu beseitigen. Präsident Trump erklärte zudem, die USA seien mit dem Land „noch nicht fertig“.",
+   "whyItMatters": "Der Schritt ist Teil einer laufenden US-Kampagne gegen Havanna.",
    "location": "Kuba"
   },
-  "71e1401a7f58": {
-   "title": "Russische Angriffe töten mindestens 12 Menschen in der Ukraine – während Drohnen eindringen",
-   "summary": "Russische Angriffe in der gesamten Ukraine führten laut Beamten am Sonntag zu mindestens 12 Todesfällen. Nachbarländer, darunter Moldau und Polen, meldeten Abstürze von Drohnen sowie Eindringungen in den Luftraum. Der ukrainische Präsident Wolodymyr Selenskyj erklärte, Russland habe in der vergangenen Woche mehr als 1.750 Angriffsdrohnen und fast 1.000 gelenkte Luftbomben eingesetzt.",
+  "6dab0d0b5d36": {
+   "title": "Putin macht technischen Defekt für russischen Raketenvorstoß in Finnland verantwortlich",
+   "summary": "Der russische Präsident Wladimir Putin sagte dem finnischen Präsidenten Alexander Stubb, ein russisches Marschflugkörper, der vergangene Woche in den finnischen Luftraum eingedrungen sei, sei auf einen „technischen Defekt“ zurückzuführen. Putin erklärte außerdem, er bedauere die Verletzung des Luftraums, während eines Telefonats mit Stubb.",
+   "whyItMatters": "Der Vorfall löste diplomatische Empörung unter der NATO und den europäischen Verbündeten aus.",
+   "location": "Finnland"
+  },
+  "bd42b45fe3af": {
+   "title": "Weltführer verurteilen den US-Militärschlag gegen Kuba als Verletzung des Völkerrechts",
+   "summary": "Weltführer, darunter Südafrika, Frankreich und das Vereinigte Königreich, haben Besorgnis oder Verurteilung über einen US-Militärschlag gegen Kuba geäußert. Verschiedene Quellen geben an, dass einige die Angriffe als Verletzung des Völkerrechts betrachten. Auch Demokraten im Kongress haben Maßnahmen angekündigt.",
+   "whyItMatters": "Die internationale Reaktion deutet darauf hin, dass das Ereignis ausreichend bedeutsam ist, um Forderungen nach Zurückhaltung und diplomatischem Handeln anzustoßen, um einen größeren Konflikt zu verhindern.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan erklärt Äthiopien zum Aggressorsstaat wegen grenzüberschreitender Angriffe",
+   "summary": "Der Sudan hat Äthiopien zum Aggressorstaat erklärt und ihm vorgeworfen, grenzüberschreitende Angriffe der RSF-Kämpfer auf den Sudan zu erleichtern. Der Sudan hat seinen Gesandten aus Äthiopien abberufen und eine Dringlichkeitssitzung des UN-Sicherheitsrates beantragt. Die Kämpfe haben dazu geführt, dass Tausende Menschen die Grenze verlassen haben.",
+   "whyItMatters": "Die Eskalation schürt Befürchtungen vor einer neuen Front im fast vierjährigen Krieg in Sudan, die über 55.000 Flüchtlinge und 150.000 Vertriebene bedroht.",
+   "location": "Sudan und Äthiopien"
+  },
+  "9205b6fc66d7": {
+   "title": "Ein Toter, fünf Verletzte bei Schießerei in Sikh-Tempel in Kalifornien",
+   "summary": "Am Sonntag ereignete sich ein Schussvorfall in einem Sikh-Tempel in French Camp im Norden Kaliforniens. Die Behörden berichteten, dass ein Mann starb und fünf weitere verletzt wurden, nachdem es am Ort zu einer Auseinandersetzung gekommen war. Die Polizei erklärte, der Vorfall sei isoliert gewesen, und fand keine Hinweise auf religiöse Voreingenommenheit.",
    "whyItMatters": null,
-   "location": "Ukraine"
+   "location": "Kalifornien"
   },
-  "3561173de750": {
-   "title": "Bangladesch warnt vor sofortiger Verhaftung, da die abgesetzte Premierministerin Hasina ihre Rückkehr aus Indien plant",
-   "summary": "Die abgesetzte bangladeschische Premierministerin Sheikh Hasina plant, am Montag aus dem Exil in Indien nach Bangladesch zurückzukehren. Der Generalstaatsanwalt des Landes hat gewarnt, dass Hasina bei ihrer Rückkehr unverzüglich festgenommen werde, trotz der von ihrer Partei bekundeten Absicht, die Grenze zu überqueren.",
-   "whyItMatters": "Hasina wurde in Abwesenheit zum Tode verurteilt wegen Verbrechen gegen die Menschlichkeit im Zusammenhang mit einer Repression gegen Demonstranten im Jahr 2024; diese Anklage bestreitet sie.",
-   "location": "Bangladesch"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump plant eine Exekutivanordnung, um US-Überweisungen nach Somalia zu verbieten",
-   "summary": "Der US-Präsident Donald Trump kündigte Pläne an, eine Exekutivverordnung zu erlassen, die Geldüberweisungen aus den Vereinigten Staaten nach Somalia verbietet. Der Präsident behauptete, dass Geld, das von somalischen Einwanderern geschickt werde, Kriminelle, Terroristen und radikale Dschihadisten erreiche, obwohl keine Beweise vorgelegt wurden.",
+  "3545441bbd06": {
+   "title": "Gesundheitsministerium in Gaza meldet: Palästinensische Todesopferzahl erreicht 75.000",
+   "summary": "Das Gesundheitsministerium Gazas erklärte am Montag, die Zahl der Todesopfer im Gazastreifen habe 75.000 erreicht. Die Zahlen hängen mit Militäroperationen Israels zusammen. Tausende Menschen liegen weiterhin unter den Trümmern vermisst.",
    "whyItMatters": null,
-   "location": "Somalia"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukraine behauptet ersten Angriff auf russischen Standort unter ausschließlicher Nutzung heimischer Raketen",
-   "summary": "Präsident Wolodymyr Selenskyj erklärte, ukrainische Streitkräfte hätten in der Nacht eine russische Anlage für Raketenkomponenten ausschließlich mit inländischer Raketentechnologie angegriffen. Bei diesem Einsatz seien Berichten zufolge verschiedene Raketen eingesetzt worden, darunter die ballistische Rakete FP-7.",
-   "whyItMatters": "Der Angriff wird von einigen als Meilenstein in der Bemühung der Ukraine angesehen, eigene ballistische Raketen zu entwickeln und die Lücke zu Russland zu verringern.",
-   "location": "Ukraine"
+  "91b7b2d11ce8": {
+   "title": "Singapur erhebt Strafzölle wegen angeblicher Schmuggelaktion von Nvidia-Chips",
+   "summary": "Singapur ist das erste Land, das gegen Megaspeed in einem Fall wegen mutmaßlicher illegaler Übertragungen von Nvidia-KI-Chips vorgegangen ist. Die US-Behörden ermitteln seit 2024 gegen Megaspeed wegen möglicher Verstöße gegen Exportkontrollen.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump weigert sich, den US-Gesetzentwurf zur Kontrolle der KI-Chip-Exporte zu unterzeichnen",
+   "summary": "Donald Trump erklärte, er werde keinen Gesetzentwurf unterzeichnen, der strengere Beschränkungen für den Export von KI-Chips vorsieht, und argumentierte, dies würde die Beziehungen der USA zu China schädigen. Trotzdem deutete er an, dass das Gesetz ohne seine Unterschrift vorangetrieben werde. Das neue US-Gesetz zur Kontrolle des Chipexports dürfte in Peking Proteste auslösen.",
+   "whyItMatters": "Das neue Exportkontrollgesetz wird von Analysten als Test der strategischen Stabilität zwischen China und den USA angesehen.",
+   "location": "Vereinigte Staaten"
   }
  }
 }

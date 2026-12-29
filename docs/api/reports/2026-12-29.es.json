@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-29",
+ "overview": "Los acontecimientos globales de hoy incluyen tensiones diplomáticas, como el intento fallido de la expremier Sheikh Hasina de regresar a Bangladés, y la condena internacional de un ataque militar estadounidense contra Cuba. Otros avances significativos son que Sudán acusa a Etiopía de agresión y los informes procedentes de Gaza sobre el número de muertos.",
+ "events": {
+  "d983e6804254": {
+   "title": "La primera ministra destituida, Sheikh Hasina, intenta regresar a Bangladés desde la India",
+   "summary": "La primera ministra destituida, Sheikh Hasina, llegó el lunes a la frontera entre India y Bangladés con planes de regresar a Bangladés desde su exilio autoimpuesto en India. Según se informa, su intento de cruzar la frontera no tuvo éxito, y Bangladés ha enviado una nueva solicitud de su extradición.",
+   "whyItMatters": "Hasina se enfrenta a una sentencia de muerte en Bangladés, y su intento de regreso ha puesto a prueba las relaciones entre India y Bangladés.",
+   "location": "India/Bangladés"
+  },
+  "15f38b00d8b4": {
+   "title": "Movimiento liderado por estudiantes declara victoria en las elecciones presidenciales de Serbia",
+   "summary": "Radomir Saičić, profesor de química y candidato a la Lista Estudiantil, ha declarado su victoria en las elecciones presidenciales de Serbia. Los datos preliminares sugieren que ha logrado una ventaja significativa, con cifras reportadas alrededor del 82 % al 85 % de los votos. Los resultados oficiales aún no se han publicado.",
+   "whyItMatters": "La victoria subraya el predominio del movimiento estudiantil del país tras su triunfo parlamentario de octubre.",
+   "location": "Serbia"
+  },
+  "48678f2a6d6c": {
+   "title": "EE. UU. ataca una instalación militar cubana; Trump advierte: \"No hemos terminado",
+   "summary": "La administración Trump anunció un ataque antes del amanecer contra una instalación militar en La Habana, y afirmó que la acción se llevó a cabo para eliminar el programa ofensivo de drones y misiles de Cuba. El presidente Trump también declaró que Estados Unidos \"no ha terminado\" con el país.",
+   "whyItMatters": "La medida forma parte de una campaña en curso de EE. UU. contra La Habana.",
+   "location": "Cuba"
+  },
+  "6dab0d0b5d36": {
+   "title": "Putin culpa de la incursión de un misil ruso en Finlandia a una avería técnica",
+   "summary": "El presidente ruso, Vladímir Putin, dijo al presidente finlandés, Alexander Stubb, que un misil de crucero ruso que entró en el espacio aéreo finlandés la semana pasada se debió a una \"falla técnica\". Putin también declaró que lamentaba la violación del espacio aéreo durante una llamada telefónica con Stubb.",
+   "whyItMatters": "El incidente provocó indignación diplomática entre la OTAN y los aliados europeos.",
+   "location": "Finlandia"
+  },
+  "bd42b45fe3af": {
+   "title": "Líderes mundiales condenan el ataque militar de EE. UU. contra Cuba como violación del derecho internacional",
+   "summary": "Líderes mundiales, entre ellos Sudáfrica, Francia y el Reino Unido, han expresado preocupación o condena respecto a un ataque militar estadounidense contra Cuba. Diversas fuentes señalan que algunos consideran que los ataques constituyen una violación del derecho internacional. Los demócratas del Congreso también han prometido tomar medidas.",
+   "whyItMatters": "La reacción internacional sugiere que el acontecimiento es lo suficientemente significativo como para impulsar llamamientos a la moderación y a la acción diplomática con el fin de evitar un conflicto más amplio.",
+   "location": "Cuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudán declara a Etiopía Estado agresor por los ataques transfronterizos",
+   "summary": "Sudán ha declarado a Etiopía un Estado agresor, acusándola de facilitar ataques transfronterizos de los combatientes de las Fuerzas de Apoyo Rápido hacia Sudán. Sudán ha retirado a su enviado de Etiopía y ha solicitado una reunión de emergencia del Consejo de Seguridad de la ONU. Los combates han provocado que miles de personas huyan de la frontera.",
+   "whyItMatters": "La escalada genera temores de un nuevo frente en la guerra de Sudán, que lleva casi cuatro años, y amenaza a más de 55.000 refugiados y a 150.000 personas desplazadas.",
+   "location": "Sudán y Etiopía"
+  },
+  "9205b6fc66d7": {
+   "title": "Un muerto y cinco heridos en el tiroteo en un templo sij de California",
+   "summary": "El domingo se produjo un tiroteo en un templo sij de French Camp, en el norte de California. Las autoridades informaron de que un hombre murió y otros cinco resultaron heridos tras una altercado en el lugar. La policía declaró que el incidente fue aislado y no encontró indicios de prejuicio religioso.",
+   "whyItMatters": null,
+   "location": "California"
+  },
+  "3545441bbd06": {
+   "title": "El Ministerio de Salud de Gaza informa que el número de muertos palestinos alcanza las 75.000",
+   "summary": "El Ministerio de Salud de Gaza declaró el lunes que el número de muertos en la Franja de Gaza ha alcanzado las 75.000 personas. Las cifras están relacionadas con las operaciones militares llevadas a cabo por Israel. Miles de personas siguen desaparecidas bajo los escombros.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "91b7b2d11ce8": {
+   "title": "Singapur acusa a Megaspeed por presunto contrabando de chips de Nvidia",
+   "summary": "Singapur se ha convertido en el primer país en imputar cargos a Megaspeed en un caso que involucra presuntas transferencias ilegales de chips de IA de Nvidia. Las autoridades estadounidenses investigan a Megaspeed desde 2024 por posibles violaciones de los controles de exportación.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump se niega a firmar el proyecto de ley estadounidense de control de exportaciones de chips de IA",
+   "summary": "Donald Trump declaró que no firmaría un proyecto de ley que imponga límites más estrictos a la exportación de chips de IA, argumentando que dañaría las relaciones de EE. UU. con China. A pesar de ello, indicó que la legislación avanzaría sin su firma. Se espera que la nueva ley estadounidense de control de exportaciones de chips genere protestas desde Pekín.",
+   "whyItMatters": "Los analistas consideran que la nueva ley de control de exportaciones es una prueba de la estabilidad estratégica entre China y Estados Unidos.",
+   "location": "Estados Unidos"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pl",
+ "date": "2026-12-29",
+ "overview": "Dzisiejsze wydarzenia na świecie obejmują napięcia dyplomatyczne, w tym nieudną próbę usuniętej ze stanowiska premier Sheikh Hasiny powrotu do Bangladeszu, oraz międzynarodowe potępienie amerykańskiego uderzenia wojskowego na Kubę. Inne istotne wydarzenia to oskarżenie Sudanu Etiopii o agresję oraz doniesienia z Gazy dotyczące liczby ofiar śmiertelnych.",
+ "events": {
+  "d983e6804254": {
+   "title": "Usunięta ze stanowiska premier Sheikh Hasina próbuje wrócić do Bangladeszu z Indii",
+   "summary": "Obalona premier Sheikh Hasina przybyła w poniedziałek na granicę Indii i Bangladeszu, planując powrót do Bangladeszu z samowolnie narzuconej egzilu w Indiach. Jej próba przekroczenia granicy miała nie powieść się, a Bangladesz wysłał nowy wniosek o jej ekstradycję.",
+   "whyItMatters": "Hasina grozi wyrok śmierci w Bangladeszu, a jej próba powrotu wystawiła na próbę stosunki między Indiami a Bangladeszem.",
+   "location": "Indie/Bangladesz"
+  },
+  "15f38b00d8b4": {
+   "title": "Ruch kierowany przez studentów ogłasza zwycięstwo w wyborach prezydenckich w Serbii",
+   "summary": "Radomir Saičić, profesor chemii i kandydat na Liście Studentów, ogłosił zwycięstwo w wyborach prezydenckich w Serbii. Wstępne dane wskazują, że uzyskał znaczną przewagę, a podawane liczby wynoszą około 82–85% głosów. Oficjalne wyniki nie zostały jeszcze opublikowane.",
+   "whyItMatters": "To zwycięstwo podkreśla dominację kierowanego przez studentów ruchu w tym kraju po jego październikowym triumfie parlamentarnym.",
+   "location": "Serbia"
+  },
+  "48678f2a6d6c": {
+   "title": "USA uderzają w kubańską instalację wojskową; Trump ostrzega: „Nie skończyliśmy",
+   "summary": "Administracja Trumpa ogłosiła uderzenie przed świtem na obiekt wojskowy w Hawanie, stwierdzając, że działanie podjęto, aby wyeliminować kubański ofensywny program dronów i pocisków. Prezydent Trump oświadczył również, że USA „nie skończyły” z tym krajem.",
+   "whyItMatters": "Ten ruch jest częścią trwającej kampanii USA przeciwko Hawanie.",
+   "location": "Kuba"
+  },
+  "6dab0d0b5d36": {
+   "title": "Putin obwinia awarię techniczną za wtargnięcie rosyjskiej rakiety na terytorium Finlandii",
+   "summary": "Prezydent Rosji Władimir Putin powiedział prezydentowi Finlandii Aleksandrowi Stubbowi, że rosyjska rakieta manewrująca, która w zeszłym tygodniu weszła w przestrzeń powietrzną Finlandii, była wynikiem „awarii technicznej”. Putin oświadczył również, że ubolewa nad naruszeniem przestrzeni powietrznej podczas rozmowy telefonicznej ze Stubbem.",
+   "whyItMatters": "Incydent wywołał oburzenie dyplomatyczne wśród sojuszników z NATO i Europy.",
+   "location": "Finlandia"
+  },
+  "bd42b45fe3af": {
+   "title": "Liderzy światowi potępiają amerykański atak wojskowy na Kubę jako naruszenie prawa międzynarodowego",
+   "summary": "Przywódcy światowi, w tym RPA, Francja i Wielka Brytania, wyrazili zaniepokojenie lub potępienie w związku z amerykańskim uderzeniem wojskowym na Kubę. Różne źródła podają, że niektórzy postrzegają te uderzenia jako naruszenie prawa międzynarodowego. Demokraci w Kongresie również zapowiedzieli działania.",
+   "whyItMatters": "Międzynarodowa reakcja wskazuje, że wydarzenie jest wystarczająco istotne, by skłonić do wezwań o powściągliwość i działania dyplomatycznego, mającego zapobiec szerszemu konfliktowi.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan ogłasza Etiopię państwem agresorem z powodu ataków transgranicznych",
+   "summary": "Sudan ogłosił Etiopię państwem agresorem, oskarżając ją o ułatwianie przekraczania granicy przez bojowników RSF w celu atakowania Sudanu. Sudan wycofał swojego wysłannika z Etiopii i poprosił o nadzwyczajne posiedzenie Rady Bezpieczeństwa ONZ. Walki spowodowały, że tysiące ludzi uciekły za granicę.",
+   "whyItMatters": "Eskalacja budzi obawy przed nowym frontem w trwającej niemal cztery lata wojnie w Sudanie, zagrażając ponad 55 000 uchodźcom i 150 000 przesiedlonym osobom.",
+   "location": "Sudan i Etiopia"
+  },
+  "9205b6fc66d7": {
+   "title": "Jedna osoba zabita, pięć rannych w strzelaninie w świątyni sikhijskiej w Kalifornii",
+   "summary": "W niedzielę w świątyni sikhijskiej w French Camp w północnej Kalifornii doszło do strzelaniny. Władze poinformowały, że jedna osoba zginęła, a pięć innych zostało rannych w wyniku awantury w tym miejscu. Policja stwierdziła, że incydent był odosobniony i nie znalazła dowodów na uprzedzenia religijne.",
+   "whyItMatters": null,
+   "location": "Kalifornia"
+  },
+  "3545441bbd06": {
+   "title": "Ministerstwo Zdrowia Gazy podaje, że liczba ofiar śmiertelnych wśród Palestyńczyków osiągnęła 75 000",
+   "summary": "Ministerstwo Zdrowia Gazy poinformowało w poniedziałek, że liczba ofiar śmiertelnych na Strefie Gazy osiągnęła 75 000. Dane te wiążą się z operacjami wojskowymi prowadzonymi przez Izrael. Tysiące osób wciąż uważa się za zaginione pod gruzami.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "91b7b2d11ce8": {
+   "title": "Singapur oskarża Megaspeed o domniemany przemyt chipów Nvidia",
+   "summary": "Singapur stał się pierwszym krajem, który nałożył sankcje na Megaspeed w sprawie dotyczącej domniemanych nielegalnych transferów chipów AI firmy Nvidia. Władze USA prowadzą dochodzenie wobec Megaspeed od 2024 r. w związku z potencjalnym naruszeniem kontroli eksportu.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump odmawia podpisania amerykańskiej ustawy o kontroli eksportu chipów AI",
+   "summary": "Donald Trump oświadczył, że nie podpisze ustawy nakładającej surowsze ograniczenia na eksport chipów AI, argumentując, że zaszkodziłaby ona stosunkom USA z Chinami. Mimo to dał do zrozumienia, że ustawa będzie procedowana bez jego podpisu. Oczekuje się, że nowa amerykańska ustawa o kontroli eksportu chipów wywoła protesty w Pekinie.",
+   "whyItMatters": "Nowa ustawa o kontroli eksportu jest postrzegana przez analityków jako test chińsko-amerykańskiej stabilności strategicznej.",
+   "location": "Stany Zjednoczone"
+  }
+ }
+}

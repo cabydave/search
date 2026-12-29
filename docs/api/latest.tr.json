@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "tr",
- "date": "2026-12-28",
- "overview": "Bugünkü küresel gelişmeler arasında Sırbistan'da bir cumhurbaşkanlığı seçimi ve İsrail'de protestolar gibi çeşitli ülkelerdeki siyasi gelişmeler yer alıyor. Ukrayna ve Lübnan'da bildirilen askeri harekâtlar ile ABD'den gelen politika açıklamalarının yanı sıra uluslararası gerilimler de kendini gösteriyor.",
+ "date": "2026-12-29",
+ "overview": "Bugünkü küresel gelişmeler arasında görevden alınan Başbakan Şeyh Hasina'nın Bangladeş'e dönme girişiminin başarısız olması ve Küba'ya yönelik ABD askeri saldırısının uluslararası alanda kınanması da dahil olmak üzere diplomatik gerilimler yer alıyor. Diğer önemli gelişmeler arasında Sudan'ın Etiyopya'yı saldırganlıkla suçlaması ve Gazze'den gelen can kaybı raporları bulunuyor.",
  "events": {
-  "fa418385dfca": {
-   "title": "Fransız Rapçinin Kamerun'daki Konserinden Önce Kalabalık Ezilmesinde En Az 21 Kişi Öldü",
-   "summary": "Fransız rapçi Tiakola'nın konserinden önce Kamerun'un Yaoundé kentindeki bir stadyumda yaşanan kalabalık ezilmesi sonucunda en az 21 kişi hayatını kaybetti, 31 kişi yaralandı. Ezilme olayı, hayranlar mekâna girmeye çalışırken meydana geldi. Bir hükümet bakanı, stadyumun kapasitesinden fazla konser izleyicisinin geldiğini belirtti.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Görevden alınan Başbakan Şeyh Hasina, Hindistan'dan Bangladeş'e dönmeye çalışıyor",
+   "summary": "Görevden alınan Başbakan Şeyh Hasina, Pazartesi günü Hindistan-Bangladeş sınırına ulaştı; Hindistan'daki kendi isteğiyle üstlendiği sürgünden Bangladeş'e dönmeyi planlıyor. Sınırı geçme girişiminin başarısız olduğu bildirildi ve Bangladeş, onun iadesi için yeni bir talepte bulundu.",
+   "whyItMatters": "Hasina, Bangladeş'te ölüm cezasıyla karşı karşıya ve geri dönme girişimi Hindistan ile Bangladeş arasındaki ilişkileri sınadı.",
+   "location": "Hindistan/Bangladeş"
   },
-  "015d7d585574": {
-   "title": "Öğrencilerin Desteklediği Aday Radomir Saicic, Sırbistan Cumhurbaşkanlığı Seçiminde Zaferini İlan Etti",
-   "summary": "Kimya profesörü ve Öğrenci Listesi hareketinin desteklediği aday Radomir Saicic, Pazar günü Sırbistan'ın cumhurbaşkanlığı seçiminde zaferini ilan etti. Saicic oyların önemli bir kısmını kazandı; ön veriler %83,7 ile %86,6 arasında rakamlar gösteriyor. Bu seçim, Öğrenci Listesi hareketinin Ekim ayındaki parlamento zaferinin ardından geldi.",
-   "whyItMatters": "Seçim, uzun süre iktidarda olan milliyetçi partinin devrilmesine yol açan öğrenci hareketinin tarihi siyasi dönüşümünün üzerine inşa edilmektedir.",
+  "15f38b00d8b4": {
+   "title": "Öğrenci Liderliğindeki Hareket, Sırbistan Cumhurbaşkanlığı Seçiminde Zafer İlan Etti",
+   "summary": "Kimya profesörü ve Öğrenci Listesi adayı Radomir Saičić, Sırbistan'ın cumhurbaşkanlığı seçiminde zaferini ilan etti. İlk veriler, önemli bir farkla öne geçtiğini gösteriyor; oy oranlarının yaklaşık %82 ile %85 arasında olduğu bildiriliyor. Resmî sonuçlar henüz açıklanmadı.",
+   "whyItMatters": "Bu zafer, ülkenin öğrenci öncülüğündeki hareketinin Ekim'deki parlamento zaferinin ardından elde ettiği üstünlüğü vurgulamaktadır.",
    "location": "Sırbistan"
   },
-  "0cf5a5946d9e": {
-   "title": "Tel Aviv protestolarında Netanyahu yanlısı destekçiler polisle çatıştı",
-   "summary": "Netanyahu yanlısı destekçiler, Başbakan Gadi Eisenkot liderliğindeki yeni İsrail hükümetine karşı Tel Aviv'de düzenlenen gösteriler sırasında polisle çatıştı. Çatışmalara protestocular ve polis katıldı; bir rapora göre olaylar sonucunda en az 31 kişi de dahil olmak üzere onlarca kişi yaralandı. Eski Başbakan Benjamin Netanyahu, destekçilerini yeni hükümet devrilene kadar protestolara devam etmeye çağırdı.",
-   "whyItMatters": "Protestolar, İsrail'de eski ve mevcut başbakanların destekçileri arasındaki önemli siyasi bölünmeyi gözler önüne seriyor.",
-   "location": "İsrail"
-  },
-  "2aab92a47578": {
-   "title": "İsrail, Lübnan'da Hizbullah'ın Kıdemli Komutanına Saldırdı",
-   "summary": "İsrail ordusu, İsrail Savunma Kuvvetleri tarafından Hizbullah'ın askeri genelkurmay başkanı olarak tanımlanan Bilal Abu Issa'nın öldürüldüğü bir saldırı gerçekleştirdi. Hizbullah, komutanın öldürülmesinin Lübnan ve bölge için \"tehlikeli sonuçlar\" doğuracağını açıkladı.",
-   "whyItMatters": "Saldırı, İsrail'in yeni liderliği altında Hizbullah'ın üst düzey bir isminin gerçekleşen ilk bu tür suikastı olarak bildirildi.",
-   "location": "Lübnan"
-  },
-  "15d3620363f5": {
-   "title": "Trump Çin Çip Yasasını İmzalamayacak, Ancak Yasalaşmasına İzin Verecek",
-   "summary": "ABD Başkanı Donald Trump Pazar günü, Çin'e odaklanan çip kontrol yasasını imzalamayacağını, ancak yasanın imzasız olarak yürürlüğe girmesine izin vereceğini açıkladı. Çip ihracat kontrollerini sıkılaştıran yasa tasarısı bu ayın başlarında Kongre tarafından kabul edilmişti.",
-   "whyItMatters": "Trump, yasanın \"yanlış yönlendirilmiş\" olduğunu ve ABD-Çin ilişkilerine \"ciddi zarar\" vereceğini belirtti.",
-   "location": "Amerika Birleşik Devletleri"
-  },
-  "dd24afc0025e": {
-   "title": "ABD Milletvekilleri, Gerilimler Arasında Küba'ya Karşı Askeri Harekete Karşı Uyardı",
-   "summary": "ABD'li milletvekilleri, artan gerilimler ortamında Başkan Donald Trump'ın Küba'ya karşı askeri harekât başlatmasına karşı uyarıda bulundu. Adanın kıyıları açığında bir ABD savaş gemisinin bulunması ve ABD güçlerinin son askeri tatbikatları nedeniyle endişeler dile getirildi. Başkan Trump, Washington'ın Küba'yı özgürleştirme şansı olduğunu belirtti ve Küba'nın giderek büyüyen insansız hava aracı ve füze envanteri konusunda endişesini ifade etti.",
-   "whyItMatters": "Milletvekilleri, Kongre onayı olmadan gerçekleştirilecek bir saldırının yasa dışı olacağını ve Amerika Birleşik Devletleri'ni çatışmaya sürükleyebileceğini belirtti.",
+  "48678f2a6d6c": {
+   "title": "ABD, Küba Askeri Tesisine Saldırdı; Trump, \"İşimiz Bitmedi\" Diye Uyardı",
+   "summary": "Trump yönetimi, Havana'daki bir askeri tesisin şafaktan önce vurulduğunu açıkladı ve bu hareketin Küba'nın saldırı insansız hava aracı ve füze programını ortadan kaldırmak için yapıldığını belirtti. Başkan Trump ayrıca ABD'nin ülkeyle işinin 'bitmediğini' ifade etti.",
+   "whyItMatters": "Bu hamle, Havana'ya karşı süregelen ABD kampanyasının bir parçasıdır.",
    "location": "Küba"
   },
-  "71e1401a7f58": {
-   "title": "Rus Saldırıları, İHA Saldırıları Arasında Ukrayna'da En Az 12 Kişiyi Öldürdü",
-   "summary": "Pazar günü yetkililere göre, Rusya'nın Ukrayna genelindeki saldırıları en az 12 ölüme yol açtı. Moldova ve Polonya da dahil olmak üzere komşu ülkeler, insansız hava aracı düşüşleri ve hava sahası ihlalleri bildirdi. Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rusya'nın son bir hafta içinde 1.750'den fazla saldırı insansız hava aracı ve yaklaşık 1.000 güdümlü hava bombası fırlattığını açıkladı.",
+  "6dab0d0b5d36": {
+   "title": "Putin, Rus füzesinin Finlandiya'ya sızmasından teknik arızayı sorumlu tuttu",
+   "summary": "Rusya Devlet Başkanı Vladimir Putin, Finlandiya Devlet Başkanı Alexander Stubb'a geçen hafta Finlandiya hava sahasına giren bir Rus seyir füzesinin \"teknik arıza\" nedeniyle meydana geldiğini söyledi. Putin ayrıca Stubb ile yaptığı telefon görüşmesinde hava sahası ihlalinden dolayı üzüntü duyduğunu belirtti.",
+   "whyItMatters": "Olay, NATO ve Avrupalı müttefikler arasında diplomatik öfkeye yol açtı.",
+   "location": "Finlandiya"
+  },
+  "bd42b45fe3af": {
+   "title": "Dünya Liderleri, Küba'ya Yönelik ABD Askeri Saldırısını Uluslararası Hukuka Aykırılık Olarak Kınadı",
+   "summary": "Güney Afrika, Fransa ve Birleşik Krallık da dahil olmak üzere dünya liderleri, ABD'nin Küba'ya yönelik askeri saldırısıyla ilgili endişe veya kınama dile getirdi. Çeşitli kaynaklar, bazı çevrelerce bu saldırıların uluslararası hukuka aykırı görüldüğünü belirtiyor. Kongre'deki Demokratlar da harekete geçme sözü verdi.",
+   "whyItMatters": "Uluslararası tepkiler, olayın daha geniş çaplı bir çatışmayı önlemek amacıyla itidal ve diplomatik adım çağrılarına yol açacak kadar önemli olduğunu gösteriyor.",
+   "location": "Küba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan, Sınır Ötesi Saldırılar Nedeniyle Etiyopya'yı Saldırgan Devlet İlan Etti",
+   "summary": "Sudan, Etiyopya'yı saldırgan bir devlet ilan ederek onu RSF savaşçılarının Sudan'a yönelik sınır ötesi saldırılarını kolaylaştırmakla suçladı. Sudan, Etiyopya'daki temsilcisini geri çağırdı ve BM Güvenlik Konseyi'nde acil bir toplantı talep etti. Çatışmalar, binlerce kişinin sınırı terk etmesine neden oldu.",
+   "whyItMatters": "Tırmanış, Sudan'ın neredeyse dört yıldır süren savaşında yeni bir cephe oluşacağına dair endişeleri artırıyor; bu durum 55.000'den fazla mülteciyi ve 150.000 yerinden edilmiş kişiyi tehdit ediyor.",
+   "location": "Sudan ve Etiyopya"
+  },
+  "9205b6fc66d7": {
+   "title": "Kaliforniya'daki Sih Tapınağı Silahlı Saldırısında Bir Kişi Öldü, Beş Kişi Yaralandı",
+   "summary": "Pazar günü Kuzey Kaliforniya'daki French Camp'ta bir Sih tapınağında silahlı saldırı meydana geldi. Yetkililer, olay yerinde yaşanan bir tartışmanın ardından bir kişinin hayatını kaybettiğini ve beş kişinin yaralandığını bildirdi. Polis, olayın tekil olduğunu belirterek dini önyargıya dair herhangi bir kanıt bulunmadığını açıkladı.",
    "whyItMatters": null,
-   "location": "Ukrayna"
+   "location": "Kaliforniya"
   },
-  "3561173de750": {
-   "title": "Bangladeş, görevden alınan Başbakan Hasina Hindistan'dan dönmeyi planlarken derhal tutuklanma uyarısında bulundu",
-   "summary": "Görevden alınan Bangladeş Başbakanı Şeyh Hasina, Pazartesi günü Hindistan'daki sürgünden Bangladeş'e dönmeyi planlıyor. Ülkenin baş savcısı, Hasina'nın partisinin sınırı geçme niyetini açıklamasına rağmen dönüşünde derhal tutuklanacağı uyarısında bulundu.",
-   "whyItMatters": "Hasina, 2024'te protestoculara yönelik baskıyla bağlantılı insanlığa karşı suçlar nedeniyle gıyabında ölüm cezasına çarptırıldı; Hasina bu suçlamaları reddediyor.",
-   "location": "Bangladeş"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump, Somali'ye ABD Para Gönderimlerini Yasaklayacak İcra Emri Planlıyor",
-   "summary": "ABD Başkanı Donald Trump, Amerika Birleşik Devletleri'nden Somalya'ya para transferlerini yasaklayan bir başkanlık kararnamesi çıkarma planlarını açıkladı. Başkan, Somali göçmenleri tarafından gönderilen paranın suçlulara, teröristlere ve radikal cihatçılara ulaştığını iddia etti; ancak herhangi bir kanıt sunulmadı.",
+  "3545441bbd06": {
+   "title": "Gazze Sağlık Bakanlığı, Filistinli ölü sayısının 75.000'e ulaştığını bildirdi",
+   "summary": "Gazze Sağlık Bakanlığı Pazartesi günü Gazze Şeridi'ndeki ölü sayısının 75.000'e ulaştığını açıkladı. Rakamlar İsrail tarafından yürütülen askeri operasyonlarla bağlantılı. Binlerce kişi hâlâ enkaz altında kayıp.",
    "whyItMatters": null,
-   "location": "Somalya"
+   "location": "Gazze"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukrayna, yalnızca yerli füzeler kullanarak Rus tesisine ilk saldırıyı gerçekleştirdiğini iddia ediyor",
-   "summary": "Cumhurbaşkanı Volodimir Zelenski, Ukrayna güçlerinin yalnızca yerli füze teknolojisi kullanarak gece boyunca bir Rus füze bileşenleri fabrikasına saldırdığını açıkladı. Haberlere göre bu operasyonda FP-7 balistik füzesi de dahil olmak üzere çeşitli füzeler kullanıldı.",
-   "whyItMatters": "Bu saldırı, bazıları tarafından Ukrayna'nın kendi balistik füzelerini geliştirme ve Rusya ile arasındaki açığı daraltma çabasında bir dönüm noktası olarak görülüyor.",
-   "location": "Ukrayna"
+  "91b7b2d11ce8": {
+   "title": "Singapur, İddia Edilen Nvidia Çipi Kaçakçılığı Gerekçesiyle Megaspeed'e Para Cezası Koydu",
+   "summary": "Singapur, Nvidia yapay zeka çiplerinin iddia edilen yasa dışı transferlerine ilişkin bir davada Megaspeed'e para cezası uygulayan ilk ülke oldu. ABD makamları, ihracat kontrollerinin olası ihlalleri nedeniyle 2024'ten beri Megaspeed'i soruşturuyor.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump, ABD Yapay Zeka Çipi İhracat Kontrolü Yasa Tasarısını İmzalamayı Reddetti",
+   "summary": "Donald Trump, yapay zeka çiplerinin ihracatına daha sıkı kısıtlamalar getiren bir yasa tasarısını imzalamayacağını belirterek bunun ABD'nin Çin ile ilişkilerine zarar vereceğini savundu. Buna rağmen, mevzuatın onun imzası olmadan ilerleyeceğini işaret etti. Yeni ABD çip ihracat kontrol yasasının Pekin'den protestolara yol açması bekleniyor.",
+   "whyItMatters": "Yeni ihracat kontrol yasası, analistler tarafından Çin-ABD stratejik istikrarının bir sınavı olarak görülüyor.",
+   "location": "Amerika Birleşik Devletleri"
   }
  }
 }

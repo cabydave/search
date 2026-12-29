@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-28",
- "overview": "Medzi globálne udalosti dnes patria politické vývoje v niekoľkých krajinách, ako sú prezidentské voľby v Srbsku a protesty v Izraeli. Medzinárodné napätie je tiež zjavné prostredníctvom vojenských akcií hlásených na Ukrajine a v Libanone, spolu s oznámeniami o politike zo Spojených štátov.",
+ "date": "2026-12-29",
+ "overview": "Medzi globálne udalosti dňa patria diplomatické napätie, vrátane neúspešného pokusu odstavenej premiérky šejky Hasiny vrátiť sa do Bangladéša, a medzinárodné odsúdenie amerického vojenského útoku na Kubu. Ďalšie významné udalosti zahŕňajú obvinenie Súdánu Etiópie z agresie a správy z Gazy o počte obetí.",
  "events": {
-  "fa418385dfca": {
-   "title": "Aspoň 21 ľudí zahynulo pri zmätku v davoch pred koncertom francúzskeho rapera v Kamerune",
-   "summary": "Aspoň 21 ľudí zahynulo a 31 bolo zranených po tlačení davu na štadióne v Jaunde v Kamerune pred koncertom francúzskeho rappera Tiakolu. K tlačeniu došlo, keď sa fanúšikovia snažili dostať do priestoru. Minister vlády uviedol, že prichádzalo viac návštevníkov koncertu, než aká je kapacita štadióna.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Svrhnutá premiérka šejka Hasina sa snaží vrátiť do Bangladéšu z Indie",
+   "summary": "Svrhnutá premiérka šejka Hasina v pondelok dorazila na hranicu medzi Indiou a Bangladéšom s plánom vrátiť sa do Bangladéšu z dobrovoľného exilu v Indii. Jej pokus prekročiť hranicu mal podľa správ neuspieť a Bangladéš poslal novú žiadosť o jej vydanie.",
+   "whyItMatters": "Hasina čelí v Bangladéši trestu smrti a jej pokus o návrat skúšal vzťahy medzi Indiou a Bangladéšom.",
+   "location": "India/Bangladéš"
   },
-  "015d7d585574": {
-   "title": "Kandidát podporovaný študentmi Radomir Saicic vyhlasuje víťazstvo vo srbských prezidentských voľbách",
-   "summary": "Radomir Saicic, profesor chémie a kandidát podporovaný hnutím Študentský zoznam, v nedeľu vyhlásil víťazstvo vo srbských prezidentských voľbách. Saicic získal významnú časť hlasov, pričom predbežné údaje uvádzajú čísla medzi 83,7 % a 86,6 %. Tieto voľby nasledovali po parlamentnom víťazstve hnutia Študentský zoznam v októbri.",
-   "whyItMatters": "Voľby vychádzajú z historického politického posunu študentského hnutia, ktorý viedol k svrhnutiu dlho vládnucej nacionalistickej strany.",
+  "15f38b00d8b4": {
+   "title": "Hnutie vedené študentmi vyhlasuje víťazstvo vo prezidentských voľbách v Srbsku",
+   "summary": "Radomir Saičić, profesor chémie a kandidát na Študentský zoznam, vyhlásil víťazstvo vo voľbách prezidenta Srbska. Predbežné údaje naznačujú, že získal výrazný náskok, pričom uvádzané čísla siahajú približne k 82 % až 85 % hlasov. Oficiálne výsledky ešte neboli zverejnené.",
+   "whyItMatters": "Tento víazstvo podčiarkuje prevahu študentského hnutia v krajine po jeho októbrovom parlamentnom triumfe.",
    "location": "Srbsko"
   },
-  "0cf5a5946d9e": {
-   "title": "Prívrženci Netanjahua sa v Tel Avive pri protestoch stretli s políciou",
-   "summary": "Prívrženci Netanjahua sa počas demonštrácií v Tel Avive proti novej izraelskej vláde vedenej premiérom Gadim Eisenkotom dostali do konfliktu s políciou. Do stretov boli zapojení protestujúci a policajti a podľa jednej správy viedli k zraneniam desiatok ľudí, vrátane aspoň 31 osôb. Bývalý premiér Benjamin Netanjahu vyzval prívržencov, aby pokračovali v protestoch, kým nebude nová vláda svrhnutá.",
-   "whyItMatters": "Protesty poukazujú na významné politické rozdelenie v Izraeli medzi podporovateľmi bývalého a súčasného premiéra.",
-   "location": "Izrael"
-  },
-  "2aab92a47578": {
-   "title": "Izrael zasiahne proti vysokému veliteľovi Hizballáhu v Libane",
-   "summary": "Izraelské ozbrojené sily uskutočnili úder v Libanone, pri ktorom zahynul Bilal Abu Issa, ktorého Izraelské obranné sily identifikovali ako vojenského náčelníka štábu Hizballáhu. Hizballáh uviedol, že zabitie veliteľa by malo „nebezpečné dôsledky“ pre Libanon a región.",
-   "whyItMatters": "O útoku sa informovalo ako o prvom takomto atentáte na vysokopostavenú osobnosť Hizballáhu za novej izraelskej vedenia.",
-   "location": "Libanon"
-  },
-  "15d3620363f5": {
-   "title": "Trump nepodpíše čínsky zákon o čipoch, ale dovolí, aby sa stal zákonom",
-   "summary": "Americký prezident Donald Trump v nedeľu uviedol, že nepodpíše legislatívu o kontrole čipov zameranú na Čínu, ale umožní, aby sa stala zákonom bez jeho podpisu. Návrh zákona, ktorý zaostruje kontroly vývozu čipov, schválil Kongres skôr tento mesiac.",
-   "whyItMatters": "Trump uviedol, že táto legislatíva je „mylná“ a spôsobila by „vážne škody“ vzťahom medzi USA a Čínou.",
-   "location": "Spojené štáty"
-  },
-  "dd24afc0025e": {
-   "title": "Americkí zákonodarcovia varujú pred vojenským zásahom proti Kube v čase napätia",
-   "summary": "Americkí zákonodarcovia varovali pred tým, aby prezident Donald Trump podnikol vojenské kroky proti Kube v čase zvýšených napätí. Vyvolali sa obavy z prítomnosti amerického vojnového plavidla pred pobrežím ostrova a z nedávnych vojenských cvičení amerických síl. Prezident Trump uviedol, že Washington má možnosť oslobodiť Kubu, a vyjadril obavy z rastúceho arzenálu dronov a raket Kuby.",
-   "whyItMatters": "Zákonodarcovia uviedli, že útok bez schválenia Kongresu by bol nezákonný a mohol by zatlačiť Spojené štáty do konfliktu.",
+  "48678f2a6d6c": {
+   "title": "USA zaútočili na kubánsku vojenskú základňu; Trump varuje: „Ešte sme neskončili",
+   "summary": "Administratíva Trumpa oznámila úder pred úsvitom na vojenskú základňu v Have, pričom uviedla, že k tomuto kroku došlo s cieľom zlikvidovať kubánsky ofenzívny program dronov a raket. Prezident Trump tiež uviedol, že USA s touto krajinou „nekončia“.",
+   "whyItMatters": "Tento krok je súčasťou prebiehajúcej kampane USA proti Haveane.",
    "location": "Kuba"
   },
-  "71e1401a7f58": {
-   "title": "Ruské útoky zabili na Ukrajine najmenej 12 ľudí v súvislosti s vpádmi dronov",
-   "summary": "Ruské útoky po celej Ukrajine spôsobili podľa predstaviteľov v nedeľu aspoň 12 úmrtí. Susedné krajiny vrátane Moldavska a Poľska hlásili pády dronov a vniknutia do vzdušného priestoru. Ukrajinský prezident Volodymyr Zelenskyy uviedol, že Rusko za uplynulý týždeň vypustilo viac ako 1 750 útočných dronov a takmer 1 000 navádzaných leteckých bôm.",
+  "6dab0d0b5d36": {
+   "title": "Putin obviňuje technickú poruchu z ruského vniknutia rakietou do Fínska",
+   "summary": "Ruský prezident Vladimir Putin povedal fínskemu prezidentovi Alexandrovi Stubbovi, že ruská raketová strela na krúženie, ktorá minulý týždeň vstúpila do fínskeho vzdušného priestoru, bola spôsobená „technickou poruchou“. Putin tiež uviedol, že ľutuje porušenie vzdušného priestoru, počas telefónneho hovoru so Stubbom.",
+   "whyItMatters": "Incident vyvolal diplomatické pobúrenie medzi spojencami NATO a Európy.",
+   "location": "Fínsko"
+  },
+  "bd42b45fe3af": {
+   "title": "Svetoví lídri odsudzujú americký vojenský úder na Kubu ako porušenie medzinárodného práva",
+   "summary": "Svetoví lídri vrátane Južnej Afriky, Francúzska a Spojeného kráľovstva vyjadrili obavy alebo odsúdenie vo vzťahu k americkému vojenskému útoku na Kubu. Rôzne zdroje uvádzajú, že niektorí považujú tieto útoky za porušenie medzinárodného práva. Demokrati v Kongrese sa tiež zaviazali k konaniu.",
+   "whyItMatters": "Medzinárodná reakcia naznačuje, že udalosť je dostatočne významná na to, aby vyvolala výzvy k zdržanlivosti a diplomatickému konaniu s cieľom zabrániť rozšíreniu konfliktu.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Súdán vyhlási Etiópiu za agresívny štát kvôli cezhraničným útokom",
+   "summary": "Súdán vyhlásil Etiópiu za agresívny štát a obvinil ju z toho, že uľahčuje cezhraničné útoky bojovníkov RSF do Súdánu. Súdán stiahol svojho vyslanca z Etiópie a požiadal o núdzové zasadnutie Bezpečnostnej rady OSN. Boje spôsobili, že tisíce ľudí utekli za hranicu.",
+   "whyItMatters": "Eskalácia vyvoláva obavy z novej fronty v takmer štyroch rokoch trvajúcej vojne v Sudáne, ktorá ohrozuje viac ako 55 000 utečencov a 150 000 vysídlených osôb.",
+   "location": "Sudán a Etiópia"
+  },
+  "9205b6fc66d7": {
+   "title": "Jeden mŕtvy, päť zranených pri streľbe v sikhskom chráme v Kalifornii",
+   "summary": "V nedeľu došlo k streľbe v sikhskom chráme vo French Camp v Severnej Kalifornii. Úrady uviedli, že po sporu na tomto mieste zomrel jeden muž a ďalších päť bolo zranených. Polícia uviedla, že incident bol izolovaný, a nenašla žiadne dôkazy o náboženskej predsudčivosti.",
    "whyItMatters": null,
-   "location": "Ukrajina"
+   "location": "Kalifornia"
   },
-  "3561173de750": {
-   "title": "Bangladéš varuje pred okamžitým zatknutím, keďže odstavená premiérka Hasina plánuje návrat z Indie",
-   "summary": "Svrhnutá bangladéšská premiérka Šejk Hasína plánuje v pondelok vrátiť sa z exilu v Indii do Bangladéšska. Hlavný prokurátor krajiny varoval, že Hasína bude po svojom návrate okamžite zatknutá, napriek vyhlásenému zámeru jej strany prekročiť hranicu.",
-   "whyItMatters": "Hasina bola odsúdená k trestu smrti in absentia za zločiny proti ľudskosti súvisiace s represiami voči protestujúcim v roku 2024; obvinenia popiera.",
-   "location": "Bangladéš"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump plánuje výkonný nariadenie, ktoré zakáže americké remitencie do Somálska",
-   "summary": "Americký prezident Donald Trump oznámil plány vydať výkonný nariadenie, ktoré zakáže prevody peňazí zo Spojených štátov do Somálska. Prezident tvrdil, že peniaze posielané somálskymi imigrantmi sa dostávali k zločincom, teroristom a radikálnym džihadistom, hoci nebol predložený žiadny dôkaz.",
+  "3545441bbd06": {
+   "title": "Gazské ministerstvo zdravotníctva oznamuje, že počet palestínskych obetí dosiahol 75 000",
+   "summary": "Ministerstvo zdravotníctva Gazy v pondelok uviedlo, že počet obetí na Pásme Gazy dosiahol 75 000. Tieto údaje sú spojené s vojenskými operáciami uskutočňovanými Izraelom. Tisíce ľudí zostávajú nezvestné pod troskami.",
    "whyItMatters": null,
-   "location": "Somálsko"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukrajina tvrdí, že vykonala prvý úder na ruskú závod pomocou výlučne domácich raket",
-   "summary": "Prezident Volodymyr Zelensky uviedol, že ukrajinské sily v noci zaútočili na ruský závod na komponenty raket využívajúc výlučne domácu raketovú technológiu. Podľa správ sa tejto operácie zúčastnili rôzne rakety vrátane balistickej rakety FP-7.",
-   "whyItMatters": "Niektorí vnímajú útok ako milník v úsilí Ukrajiny vyvinúť vlastné balistické rakety a zmenšiť medzeru voči Rusku.",
-   "location": "Ukrajina"
+  "91b7b2d11ce8": {
+   "title": "Singapur obvinil Megaspeed z údajného pašovania čipov Nvidia",
+   "summary": "Singapur sa stal prvou krajinou, ktorá vznesla obvinenia voči Megaspeed v prípade týkajúcom sa údajných nezákonných prevodov čipov Nvidia AI. Americké orgány vyšetrujú Megaspeed od roku 2024 v súvislosti s možným porušením vývozných kontrol.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump odmietne podpísať americký zákon o kontrole vývozu čipov pre umelej inteligencie",
+   "summary": "Donald Trump uviedol, že nepodpíše návrh zákona, ktorý ukladá prísnejšie obmedzenia na vývoz čipov pre umeleú inteligenciu, s tým, že by to poškodilo vzťahy USA s Čínou. Napriek tomu naznačil, že legislatíva pôjde ďalej bez jeho podpisu. Očakáva sa, že nový americký zákon o kontrole vývozu čipov vyvolá protesty Pekingu.",
+   "whyItMatters": "Nový zákon o vývoznom kontrole vnímajú analytici ako skúšku čínsko-americkej stratégickej stability.",
+   "location": "Spojené štáty"
   }
  }
 }

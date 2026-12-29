@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-28",
- "overview": "Os eventos globais de hoje incluem desenvolvimentos políticos em várias nações, como uma eleição presidencial na Sérvia e protestos em Israel. As tensões internacionais também são evidentes, com ações militares relatadas na Ucrânia e no Líbano, além de anúncios de políticas dos Estados Unidos.",
+ "date": "2026-12-29",
+ "overview": "Os eventos globais de hoje incluem tensões diplomáticas, como uma tentativa fracassada da primeira-ministra deposta Sheikh Hasina de retornar ao Bangladesh, e condenação internacional a um ataque militar dos EUA contra Cuba. Outros acontecimentos significativos incluem o Sudão acusando a Etiópia de agressão e relatos de Gaza sobre o número de mortos.",
  "events": {
-  "fa418385dfca": {
-   "title": "Pelo menos 21 mortos em esmagamento de multidão antes do show de rapper francês no Camarões",
-   "summary": "Pelo menos 21 pessoas morreram e 31 ficaram feridas durante uma aglomeração fatal em um estádio em Yaoundé, Camarões, antes de um show do rapper francês Tiakola. A tragédia ocorreu quando os fãs tentavam entrar no local. Um ministro do governo declarou que mais pessoas compareceram ao show do que a capacidade do estádio.",
-   "whyItMatters": null,
-   "location": "Camarões"
+  "d983e6804254": {
+   "title": "Primeira-ministra deposta Sheikh Hasina tenta retornar a Bangladesh vinda da Índia",
+   "summary": "A primeira-ministra deposta, Sheikh Hasina, chegou à fronteira entre Índia e Bangladesh na segunda-feira, planejando retornar ao Bangladesh de seu exílio autoimposto na Índia. Segundo relatos, sua tentativa de atravessar a fronteira não foi bem-sucedida, e Bangladesh enviou um novo pedido de extradição dela.",
+   "whyItMatters": "Hasina enfrenta uma sentença de morte em Bangladesh, e sua tentativa de retorno testou as relações entre a Índia e Bangladesh.",
+   "location": "Índia/Bangladesh"
   },
-  "015d7d585574": {
-   "title": "Candidato apoiado por estudantes, Radomir Saicic, declara vitória na eleição presidencial sérvia",
-   "summary": "Radomir Saicic, professor de química e candidato apoiado pelo movimento Lista Estudantil, declarou vitória na eleição presidencial da Sérvia no domingo. Saicic obteve uma parcela significativa dos votos, com dados preliminares indicando cifras entre 83,7% e 86,6%. Essa eleição ocorreu após a vitória parlamentar do movimento Lista Estudantil em outubro.",
-   "whyItMatters": "A eleição se baseia na mudança política histórica do movimento estudantil que levou à derrubada do partido nacionalista que governava há muito tempo.",
+  "15f38b00d8b4": {
+   "title": "Movimento Liderado por Estudantes Declara Vitória na Eleição Presidencial da Sérvia",
+   "summary": "Radomir Saičić, professor de química e candidato à Lista Estudantil, declarou vitória na eleição presidencial da Sérvia. Dados preliminares indicam que ele obteve uma vantagem significativa, com números reportados em torno de 82% a 85% dos votos. Os resultados oficiais ainda não foram divulgados.",
+   "whyItMatters": "A vitória ressalta a ascensão do movimento liderado por estudantes do país após seu triunfo parlamentar em outubro.",
    "location": "Sérvia"
   },
-  "0cf5a5946d9e": {
-   "title": "Apoiadores de Netanyahu Entram em Confronto com a Polícia em Protestos em Tel Aviv",
-   "summary": "Apoiadores de Netanyahu entraram em confronto com a polícia durante manifestações em Tel Aviv contra o novo governo israelense liderado pelo primeiro-ministro Gadi Eisenkot. Os confrontos envolveram manifestantes e policiais e resultaram em ferimentos em dezenas de pessoas, incluindo pelo menos 31, segundo um relatório. O ex-primeiro-ministro Benjamin Netanyahu pediu aos apoiadores que continuem protestando até que o novo governo seja derrubado.",
-   "whyItMatters": "Os protestos destacam uma divisão política significativa em Israel entre os apoiadores dos ex-primeiros-ministros e do atual primeiro-ministro.",
-   "location": "Israel"
-  },
-  "2aab92a47578": {
-   "title": "Israel atinge comandante sênior do Hezbollah no Líbano",
-   "summary": "Os militares israelenses realizaram um ataque no Líbano que matou Bilal Abu Issa, identificado pelas Forças de Defesa de Israel como chefe do Estado-Maior militar do Hezbollah. O Hezbollah afirmou que o assassinato do comandante teria \"consequências perigosas\" para o Líbano e a região.",
-   "whyItMatters": "O ataque foi relatado como o primeiro assassinato desse tipo de uma figura de alto escalão do Hezbollah sob a nova liderança de Israel.",
-   "location": "Líbano"
-  },
-  "15d3620363f5": {
-   "title": "Trump não assinará o projeto de lei chinês sobre chips, mas permitirá que se torne lei",
-   "summary": "O presidente dos EUA, Donald Trump, declarou no domingo que não assinaria a legislação de controle de chips voltada para a China, mas permitiria que ela se tornasse lei sem sua assinatura. O projeto de lei, que endurece os controles de exportação de chips, foi aprovado pelo Congresso no início deste mês.",
-   "whyItMatters": "Trump afirmou que a legislação é \"equivocada\" e causaria \"danos graves\" às relações entre os EUA e a China.",
-   "location": "Estados Unidos"
-  },
-  "dd24afc0025e": {
-   "title": "Legisladores dos EUA alertam contra ação militar contra Cuba em meio a tensões",
-   "summary": "Legisladores dos EUA alertaram contra a possibilidade do presidente Donald Trump tomar medidas militares contra Cuba em meio ao aumento das tensões. Surgiram preocupações com a presença de um navio de guerra dos EUA ao largo da costa da ilha e com os recentes exercícios militares realizados por forças norte-americanas. O presidente Trump afirmou que Washington tem a chance de libertar Cuba e expressou preocupação com o crescente arsenal de drones e mísseis de Cuba.",
-   "whyItMatters": "Os legisladores declararam que um ataque sem aprovação do Congresso seria ilegal e poderia mergulhar os Estados Unidos em conflito.",
+  "48678f2a6d6c": {
+   "title": "EUA Atacam Instalação Militar Cubana; Trump Adverte: \"Ainda Não Acabamos",
+   "summary": "O governo Trump anunciou um ataque antes do amanhecer contra uma instalação militar em Havana, afirmando que a ação foi tomada para eliminar o programa ofensivo de drones e mísseis de Cuba. O presidente Trump também declarou que os EUA \"não terminaram\" com o país.",
+   "whyItMatters": "A ação faz parte de uma campanha contínua dos EUA contra Havana.",
    "location": "Cuba"
   },
-  "71e1401a7f58": {
-   "title": "Ataques russos matam pelo menos 12 pessoas na Ucrânia em meio a incursões de drones",
-   "summary": "Os ataques russos em toda a Ucrânia resultaram em pelo menos 12 mortes, segundo autoridades no domingo. Países vizinhos, incluindo Moldávia e Polônia, relataram quedas de drones e incursões no espaço aéreo. O presidente ucraniano, Volodymyr Zelenskyy, declarou que a Rússia lançou mais de 1.750 drones de ataque e quase 1.000 bombas aéreas guiadas na última semana.",
+  "6dab0d0b5d36": {
+   "title": "Putin culpa falha técnica por incursão de míssil russo na Finlândia",
+   "summary": "O presidente russo, Vladimir Putin, disse ao presidente finlandês, Alexander Stubb, que um míssil de cruzeiro russo que entrou no espaço aéreo finlandês na semana passada foi causado por um \"defeito técnico\". Putin também afirmou que lamentava a violação do espaço aéreo durante uma ligação telefônica com Stubb.",
+   "whyItMatters": "O incidente provocou indignação diplomática entre a OTAN e os aliados europeus.",
+   "location": "Finlândia"
+  },
+  "bd42b45fe3af": {
+   "title": "Líderes mundiais condenam ataque militar dos EUA a Cuba como violação do direito internacional",
+   "summary": "Líderes mundiais, incluindo a África do Sul, a França e o Reino Unido, expressaram preocupação ou condenação em relação a um ataque militar dos EUA contra Cuba. Várias fontes afirmam que alguns consideram os ataques uma violação do direito internacional. Democratas do Congresso também prometeram agir.",
+   "whyItMatters": "A reação internacional sugere que o evento é significativo o suficiente para gerar apelos por moderação e ação diplomática, a fim de evitar um conflito mais amplo.",
+   "location": "Cuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudão declara Etiópia um Estado Agressor por ataques transfronteiriços",
+   "summary": "O Sudão declarou a Etiópia um Estado agressor, acusando-a de facilitar ataques transfronteiriços de combatentes das RSF contra o Sudão. O Sudão retirou seu enviado da Etiópia e solicitou uma reunião de emergência do Conselho de Segurança da ONU. Os combates fizeram milhares de pessoas fugirem da fronteira.",
    "whyItMatters": null,
-   "location": "Ucrânia"
+   "location": "Sudão e Etiópia"
   },
-  "3561173de750": {
-   "title": "Bangladesh adverte de prisão imediata enquanto a primeira-ministra deposta Hasina planeja retorno da Índia",
-   "summary": "A primeira-ministra deposta de Bangladesh, Sheikh Hasina, planeja retornar a Bangladesh do exílio na Índia na segunda-feira. O procurador-chefe do país alertou que Hasina será presa imediatamente ao seu retorno, apesar da intenção declarada de seu partido de atravessar a fronteira.",
-   "whyItMatters": "Hasina foi condenada à morte in absentia por crimes contra a humanidade relacionados a uma repressão de 2024 contra manifestantes, acusações que ela nega.",
-   "location": "Bangladesh"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump planeja ordem executiva para proibir remessas dos EUA à Somália",
-   "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou planos para emitir uma ordem executiva proibindo transferências de dinheiro dos Estados Unidos para a Somália. O presidente alegou que o dinheiro enviado por imigrantes somalis estava chegando a criminosos, terroristas e jihadistas radicais, embora nenhuma evidência tenha sido apresentada.",
+  "9205b6fc66d7": {
+   "title": "Um morto e cinco feridos em tiroteio em templo sikh na Califórnia",
+   "summary": "Um tiroteio ocorreu em um templo sikh em French Camp, no norte da Califórnia, no domingo. As autoridades informaram que um homem morreu e outros cinco ficaram feridos após uma briga no local. A polícia afirmou que o incidente foi isolado e não encontrou evidências de preconceito religioso.",
    "whyItMatters": null,
-   "location": "Somália"
+   "location": "Califórnia"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ucrânia afirma ter realizado o primeiro ataque contra uma fábrica russa usando apenas mísseis nacionais",
-   "summary": "O presidente Volodymyr Zelensky declarou que as forças ucranianas atacaram durante a noite uma fábrica russa de componentes de mísseis, utilizando exclusivamente tecnologia nacional de mísseis. Segundo relatos, essa operação envolveu diversos mísseis, incluindo o míssil balístico FP-7.",
-   "whyItMatters": "O ataque é visto por alguns como um marco no esforço da Ucrânia para desenvolver seus próprios mísseis balísticos e reduzir a lacuna com a Rússia.",
-   "location": "Ucrânia"
+  "3545441bbd06": {
+   "title": "Ministério da Saúde de Gaza informa que número de mortos palestinos chega a 75.000",
+   "summary": "O Ministério da Saúde de Gaza declarou na segunda-feira que o número de mortos na Faixa de Gaza chegou a 75.000. Os números estão ligados às operações militares conduzidas por Israel. Milhares de pessoas continuam desaparecidas sob os escombros.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "91b7b2d11ce8": {
+   "title": "Cingapura cobra multa por velocidade excessiva por suposto contrabando de chip da Nvidia",
+   "summary": "Cingapura tornou-se o primeiro país a processar a Megaspeed em um caso envolvendo supostas transferências ilegais de chips de IA da Nvidia. As autoridades dos EUA investigam a Megaspeed desde 2024 em relação a possíveis violações dos controles de exportação.",
+   "whyItMatters": null,
+   "location": "Cingapura"
+  },
+  "1f228bb96aea": {
+   "title": "Trump se recusa a assinar projeto de lei dos EUA sobre controle de exportação de chips de IA",
+   "summary": "Donald Trump declarou que não assinaria um projeto de lei que imporia limites mais rígidos à exportação de chips de IA, alegando que isso prejudicaria as relações dos EUA com a China. Apesar disso, indicou que a legislação seguiria adiante sem sua assinatura. Espera-se que a nova lei dos EUA de controle de exportação de chips provoque protestos em Pequim.",
+   "whyItMatters": "A nova lei de controle de exportações é vista por analistas como um teste da estabilidade estratégica sino-americana.",
+   "location": "Estados Unidos"
   }
  }
 }

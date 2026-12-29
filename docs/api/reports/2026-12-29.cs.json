@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2026-12-29",
+ "overview": "Mezinárodní události tohoto dne zahrnují diplomatické napětí, včetně neúspěšného pokusu sesazené premiérky Šejch Hasiny vrátit se do Bangladéše, a mezinárodní odsouzení amerického vojenského úderu na Kubu. Mezi další významné vývoje patří obvinění Súdánu z agrese vůči Etiopii a zprávy z Gazy o počtu obětí.",
+ "events": {
+  "d983e6804254": {
+   "title": "Svržená premiérka Šejch Hasína se pokouší vrátit do Bangladéše z Indie",
+   "summary": "Svržená premiérka šejcha Hasina v pondělí dorazila na hranici mezi Indií a Bangladéšem s plánem vrátit se do Bangladéše z dobrovolného exilu v Indii. Její pokus překročit hranici údajně neuspěl a Bangladéš vyslal novou žádost o její vydání.",
+   "whyItMatters": "Hasina čelí v Bangladéši trestu smrti a její pokus o návrat otestoval vztahy mezi Indií a Bangladéšem.",
+   "location": "Indie/Bangladéš"
+  },
+  "15f38b00d8b4": {
+   "title": "Hnutí vedené studenty vyhlašuje vítězství v prezidentských volbách v Srbsku",
+   "summary": "Radomir Saičić, profesor chemie a kandidát na studentské kandidátce, vyhlásil vítězství v srbských prezidentských volbách. Předběžná data naznačují, že získal výrazný náskok, přičemž uváděné čísla se pohybují kolem 82 % až 85 % hlasů. Oficiální výsledky dosud nebyly zveřejněny.",
+   "whyItMatters": "Toto vítězství podtrhuje nadvládu studentského hnutí v zemi po jeho říjnovém parlamentním triumfu.",
+   "location": "Srbsko"
+  },
+  "48678f2a6d6c": {
+   "title": "USA zaútočily na kubánskou vojenskou instalaci; Trump varuje: „Ještě jsme neskončili",
+   "summary": "Administrativa Trumpa oznámila úder před úsvitem na vojenskou instalaci v Havaně a uvedla, že k tomuto kroku došlo s cílem zlikvidovat kubánský ofenzivní program dronů a raket. Prezident Trump také prohlásil, že USA s touto zemí „neskončily“.",
+   "whyItMatters": "Tento krok je součástí probíhající americké kampaně proti Havaně.",
+   "location": "Kuba"
+  },
+  "6dab0d0b5d36": {
+   "title": "Putin svaluje technickou závadu na ruský raketový vnik do Finska",
+   "summary": "Ruský prezident Vladimir Putin řekl finskému prezidentovi Alexandru Stubbovi, že ruská raketová střela na palubě plavidla, která minulý týden vstoupila do finského vzdušného prostoru, byla způsobena „technickou poruchou“. Putin také během telefonátu se Stubbem uvedl, že lituje porušení vzdušného prostoru.",
+   "whyItMatters": "Incident vyvolal diplomatické pobouření mezi spojenci NATO a evropskými spojenci.",
+   "location": "Finsko"
+  },
+  "bd42b45fe3af": {
+   "title": "Světoví vůdci odsuzují americký vojenský úder na Kubu jako porušení mezinárodního práva",
+   "summary": "Světoví lídři, včetně Jihoafrické republiky, Francie a Spojeného království, vyjádřili obavy nebo odsouzení ohledně amerického vojenského úderu na Kubu. Různé zdroje uvádějí, že někteří tyto údery považují za porušení mezinárodního práva. Demokraté v Kongresu také přislíbili kroky.",
+   "whyItMatters": "Mezinárodní reakce naznačují, že tato událost je dostatečně významná na to, aby vyvolala výzvy k zdrženlivosti a diplomatickému jednání s cílem zabránit širšímu konfliktu.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Súdán prohlašuje Etiopii za agresorský stát kvůli přeshraničním útokům",
+   "summary": "Súdán prohlásil Etiopii za agresorský stát a obvinil ji, že usnadňuje přeshraniční útoky bojovníků RSF do Súdánu. Súdán odvolal svého vyslance z Etiopie a požádal o mimořádné zasedání Rady bezpečnosti OSN. Boje přiměly tisíce lidí uprchnout přes hranici.",
+   "whyItMatters": "Eskalace vyvolává obavy z nové fronty v téměř čtyřleté válce v Súdánu, která ohrožuje více než 55 000 uprchlíků a 150 000 vysídlených osob.",
+   "location": "Súdán a Etiopie"
+  },
+  "9205b6fc66d7": {
+   "title": "Jeden mrtvý, pět zraněných při střelbě v sikhském chrámu v Kalifornii",
+   "summary": "V neděli došlo ve francouzském městečku Camp v severní Kalifornii ke střelbě v sikhském chrámu. Úřady uvedly, že po potyčce na tomto místě zemřel jeden muž a dalších pět bylo zraněno. Policie uvedla, že incident byl ojedinělý, a nenašla žádné důkazy o náboženské předpojatosti.",
+   "whyItMatters": null,
+   "location": "Kalifornie"
+  },
+  "3545441bbd06": {
+   "title": "Gazské ministerstvo zdravotnictví uvádí, že počet palestinských obětí dosáhl 75 000",
+   "summary": "Gazské ministerstvo zdravotnictví v pondělí uvedlo, že počet obětí na Pásmu Gazy dosáhl 75 000. Tyto údaje souvisejí s vojenskými operacemi prováděnými Izraelem. Tisíce lidí zůstávají pohřbeny pod troskami.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "91b7b2d11ce8": {
+   "title": "Singapur obviňuje Megaspeed z údajného pašování čipů Nvidia",
+   "summary": "Singapur se stal první zemí, která uvalila sankce na Megaspeed v případu týkajícím se údajných nezákonných převodů čipů pro umělou inteligenci od Nvidia. Americké úřady vyšetřují Megaspeed od roku 2024 kvůli možným porušením vývozních kontrol.",
+   "whyItMatters": null,
+   "location": "Singapur"
+  },
+  "1f228bb96aea": {
+   "title": "Trump odmítá podepsat americký zákon o kontrole vývozu čipů pro umělou inteligenci",
+   "summary": "Donald Trump prohlásil, že nepodepíše návrh zákona, který by uvalil přísnější omezení na vývoz čipů pro umělou inteligenci, a argumentoval, že by to poškodilo vztahy USA s Čínou. Přesto naznačil, že legislativa bude postupovat dál bez jeho podpisu. Očekává se, že nový americký zákon o kontrole vývozu čipů vyvolá protesty Pekingu.",
+   "whyItMatters": "Nový zákon o vývozní kontrole jsou analytici vnímají jako zkoušku strategické stability mezi Čínou a USA.",
+   "location": "Spojené státy"
+  }
+ }
+}

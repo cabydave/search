@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fi",
- "date": "2026-12-28",
- "overview": "Nykyiset globaalit tapahtumat käsittävät useiden maiden poliittisia kehityskulkuja, kuten presidentinvaalit Serbiassa ja mielenosoitukset Israellissa. Kansainväliset jännitteet ovat myös ilmeisiä Ukrainassa ja Libanonissa raportoituine sotilaallisin toiminnoin sekä Yhdysvaltojen politiikkailmoituksineen.",
+ "date": "2026-12-29",
+ "overview": "Tänään maailmalla tapahtuvat asiat sisältävät diplomaattista jännitettä, mukaan lukien kaatetun pääministerin Sheikh Hasinan epäonnistuneen yrityksen palata Bangladeshiin, sekä kansainvälistä tuomitsemista Yhdysvaltojen sotilasiskusta Kuubaan. Muihin merkittäviin kehityskulkuihin kuuluvat Sudanin syyttäminen Etiopiata aggressiosta ja Gazasta tulevat raportit kuolleiden lukumäärästä.",
  "events": {
-  "fa418385dfca": {
-   "title": "Vähintään 21 kuollut väkijoukkoon puristumisessa ennen ranskalaisen rapparin konserttia Kamerunissa",
-   "summary": "Vähintään 21 ihmistä kuoli ja 31 loukkaantui väkijoukkoturmassa Yaoundén stadionilla Kamerunissa ennen ranskalaisen rappari Tiakolan konserttia. Turma tapahtui, kun faneja yritti päästä tilaisuuspaikalle. Yksi hallituksen ministeri ilmoitti, että paikalle saapui enemmän konserttikävijöitä kuin stadionin kapasiteetti oli.",
-   "whyItMatters": null,
-   "location": "Kamerun"
+  "d983e6804254": {
+   "title": "Kansanedustajainhuoneesta syrjäytetty pääministeri Sheikh Hasina yrittää palata Bangladeshiin Intiasta",
+   "summary": "Karkotettu pääministeri Sheikh Hasina saapui maanantaina Intian ja Bangladeshin rajalle aikoen palata Bangladeshiin itse asettamastaan karkotuksesta Intiassa. Hänen yrittämänsä rajan ylitys ei raporttien mukaan onnistunut, ja Bangladesh on lähettänyt uuden pyynnön hänen luovuttamisestaan.",
+   "whyItMatters": "Hasina kohtaa Bangladeshissa kuolemantuomion, ja hänen yrittämänsä paluu on koetellut Intian ja Bangladeshin välisiä suhteita.",
+   "location": "Intia/Bangladeshi"
   },
-  "015d7d585574": {
-   "title": "Opiskelijoiden tukema ehdokas Radomir Saicic julistaa voittonsa Serbian presidentinvaaleissa",
-   "summary": "Radomir Saicic, kemianprofessori ja Student List -liikkeen tukema ehdokas, julisti sunnuntaina voittonsa Serbian presidentinvaaleissa. Saicic sai merkittävän osan äänistä, ja alustavat tiedot mainitsevat luvut 83,7 %:n ja 86,6 %:n välillä. Nämä vaalit seurasivat Student List -liikkeen parlamentaarista voittoa lokakuussa.",
-   "whyItMatters": "Vaalit perustuvat opiskelijaliikkeen historialliseen poliittiseen käänteeseen, joka johti pitkään vallassa olleen nationalistisen puolueen kaatamiseen.",
+  "15f38b00d8b4": {
+   "title": "Opiskelijoiden johtama liike julistaa voiton Serbian presidentinvaaleissa",
+   "summary": "Radomir Saičić, kemianprofessori ja Opiskelijaluettelon ehdokas, on julistanut voittonsa Serbian presidentinvaaleissa. Alustavat tiedot viittaavat siihen, että hän on saavuttanut merkittävän edun, ja ilmoitetut luvut ovat noin 82–85 % äänistä. Viralliset tulokset eivät ole vielä julkaistu.",
+   "whyItMatters": "Voitto korostaa maan opiskelijoiden johtaman liikkeen ylivoimaa sen lokakuun parlamentaarisen voiton jälkeen.",
    "location": "Serbia"
   },
-  "0cf5a5946d9e": {
-   "title": "Netanjahun kannattajat törmäävät poliisiin Tel Avivin mielenosoituksissa",
-   "summary": "Netanjahun kannattajat törmäsivät poliisiin Tel Avivissa järjestetyissä mielenosoituksissa pääministeri Gadi Eisenkotin johtamaa uutta Israelin hallitusta vastaan. Törmäykset koskivat mielenosoittajia ja poliisia, ja yhden raportin mukaan niistä seurasi loukkaantumisia kymmenille ihmisille, mukaan lukien vähintään 31 henkilöä. Entinen pääministeri Benjamin Netanyahu on kehottanut kannattajia jatkamaan mielenosoituksia, kunnes uusi hallitus kaadetaan.",
-   "whyItMatters": "Mielenosoitukset korostavat merkittävää poliittista jakautumista Israelissa entisen ja nykyisen pääministerin tukijoiden välillä.",
-   "location": "Israel"
-  },
-  "2aab92a47578": {
-   "title": "Israel iskee Libanonissa Hezbollahin korkeaan komentajaan",
-   "summary": "Israelin puolustusvoimat suoritti iskun Libanonissa, jossa tappettiin Bilal Abu Issa, jonka Israelin puolustusvoimat tunnisti Hizbollan sotilasoperaatioiden päälliköksi. Hizbolla ilmoitti, että komentajan tappaminen olisi \"vaarallisia seurauksia\" Libanonille ja alueelle.",
-   "whyItMatters": "Isku raportoitiin ensimmäiseksi tällaiseksi korkean tason Hizbollah-hahmon murhaksi Israelin uuden johtajuuden aikana.",
-   "location": "Libanon"
-  },
-  "15d3620363f5": {
-   "title": "Trump ei allekirjoita Kiinan piirileikkauslakiesitystä, mutta sallii sen tulla laiksi",
-   "summary": "Yhdysvaltojen presidentti Donald Trump ilmoitti sunnuntaina, ettei hän allekirjoittaisi Kiinaan keskittyvää piirien valvontalakia, mutta sallisi sen tulla laiksi ilman hänen allekirjoitustaan. Lakiesitys, joka kiristää piirien vientivalvontaa, hyväksyi Kongressi tämän kuun alussa.",
-   "whyItMatters": "Trump sanoi, että lainsäädäntö on \"väärin suuntautunutta\" ja aiheuttaisi \"vakavaa vahinkoa\" Yhdysvaltojen ja Kiinan välisille suhteille.",
-   "location": "Yhdysvallat"
-  },
-  "dd24afc0025e": {
-   "title": "Yhdysvaltain lainsäätäjät varoittavat sotilaallista toimintaa Kuubaa vastaan jännitteiden keskellä",
-   "summary": "Yhdysvaltain lainsäätäjät ovat varoittaneet presidentti Donald Trumpia ryhtymästä sotilaallisiin toimiin Kuubaa vastaan kiristyneiden jännitteiden keskellä. Huolta on herättänyt Yhdysvaltain sotalaivan läsnäolo saaren rannikolla sekä Yhdysvaltain joukkojen äskettäiset sotaharjoitukset. Presidentti Trump on todennut, että Washingtonilla on mahdollisuus vapauttaa Kuuba, ja on ilmaissut huolensa Kuuban kasvavasta droonien ja ohjusten arsenaalista.",
-   "whyItMatters": "Lainsäätäjät ovat todenneet, että hyökkäys ilman kongressin hyväksyntää olisi laitonta ja voisi upottaa Yhdysvallat konfliktiin.",
+  "48678f2a6d6c": {
+   "title": "Yhdysvallat iskee Kuuban sotilaslaitokseen; Trump varoittaa: \"Emme ole vielä valmiita",
+   "summary": "Trumpin hallinto ilmoitti aamunkoitteessa tapahtuneesta iskusta sotilaslaitokseen Havannassa ja totesi, että toimenpide toteutettiin Kuban hyökkäysdrooni- ja -ohjusohjelman poistamiseksi. Presidentti Trump totesi myös, että Yhdysvallat ei ole \"valmis\" maan kanssa.",
+   "whyItMatters": "Toimi on osa Yhdysvaltojen jatkuvaa kampanjaa Havanan vastaan.",
    "location": "Kuba"
   },
-  "71e1401a7f58": {
-   "title": "Venäjän hyökkäykset tappavat Ukrainassa vähintään 12 ihmistä droonien tunkeutumisten keskellä",
-   "summary": "Venäjän hyökkäykset koko Ukrainan alueella johtivat vähintään 12 kuolemaan, viranomaiset ilmoittivat sunnuntaina. Naapurimaat, mukaan lukien Moldova ja Puola, raportoivat droonien romahduksista ja ilmatilan loukkauksista. Ukrainan presidentti Volodymyr Zelenskyy totesi, että Venäjä lähetti viime viikon aikana yli 1 750 hyökkäysdroonia ja lähes 1 000 ohjattua ilmapommia.",
+  "6dab0d0b5d36": {
+   "title": "Putin syyttää teknistä vikaa Venäjän ohjusten tunkeutumisesta Suomeen",
+   "summary": "Venäjän presidentti Vladimir Putin sanoi Suomen presidentille Alexander Stubbille, että viime viikolla Suomen ilmatilaan tullut venäläinen ohjuksenohjausohjuksella varustettu risteilyohjuks oli johtunut \"teknisestä toimintahäiriöstä\". Putin myös ilmoitti pahoittelevansa ilmatilan loukkausta puhelussaan Stubbin kanssa.",
+   "whyItMatters": "Tapaus herätti diplomaattista raivoa Naton ja Euroopan liittolaisten keskuudessa.",
+   "location": "Suomi"
+  },
+  "bd42b45fe3af": {
+   "title": "Maailman johtajat tuomitsevat Yhdysvaltojen sotilaallisen iskun Kuubaan kansainvälisen oikeuden loukkauksena",
+   "summary": "Maailman johtajat, mukaan lukien Etelä-Afrikka, Ranska ja Yhdistynyt kuningaskunta, ovat ilmaisseet huolta tai tuomitsevansa Yhdysvaltojen sotilasiskun Kuubaan. Useat lähteet ilmoittavat, että jotkut pitävät iskuja kansainvälisen oikeuden loukkauksena. Kongressin demokraatit ovat myös lupautuneet toimiin.",
+   "whyItMatters": "Kansainvälinen reaktio viittaa siihen, että tapahtuma on riittävän merkittävä herättääkseen vaatimuksia pidättyvyydestä ja diplomaattisesta toiminnasta laajemman konfliktin estämiseksi.",
+   "location": "Kuba"
+  },
+  "9540d6ad4685": {
+   "title": "Sudan julistaa Etiopian hyökkääjävaltioksi rajat ylittävien hyökkäysten vuoksi",
+   "summary": "Sudan on julistanut Etiopian hyökkääjävaltioksi ja syyttänyt sitä siitä, että se helpottaa RSF:n taistelijoiden rajan yli suuntautuvia hyökkäyksiä Sudaniin. Sudan on kutsunut lähettilänsä takaisin Etiopiasta ja pyytänyt YK:n turvallisuusneuvoston hätäkokousta. Taistelut ovat saaneet tuhansia ihmisiä paenneeksi rajalta.",
+   "whyItMatters": "Kiihtyminen herättää pelkoa uudesta rintamasta Sudanin lähes neljän vuoden sodassa, mikä uhkaa yli 55 000 pakolaista ja 150 000 siirtynyttä henkilöä.",
+   "location": "Sudan ja Etiopia"
+  },
+  "9205b6fc66d7": {
+   "title": "Yksi kuollut, viisi haavoittunutta Kalifornian sikh-temppeleissä tapahtuneessa ammuskelussa",
+   "summary": "Sunnuntaina tapahtui ampuminen sikhien temppelissä French Campissa Pohjois-Kaliforniassa. Viranomaiset ilmoittivat, että yksi mies kuoli ja viisi muuta loukkaantui paikalla tapahtuneen riidan jälkeen. Poliisi totesi tapauksen olevan yksittäinen eikä löytänyt todisteita uskonnollisesta ennakkoluulosta.",
    "whyItMatters": null,
-   "location": "Ukraina"
+   "location": "Kalifornia"
   },
-  "3561173de750": {
-   "title": "Bangladeshi varoittaa välitöntä pidätystä, kun kaatettu pääministeri Hasina suunnittelee paluuta Intiasta",
-   "summary": "Karkotettu Bangladeshin pääministeri Sheikh Hasina aikoo palata Bangladeshiin Intian pakolaisuudesta maanantaina. Maan pääsyyttäjä on varoittanut, että Hasinaa odottaa välitön pidätys palattuaan, vaikka hänen puolueensa on ilmoittanut aikovansa ylittää rajan.",
-   "whyItMatters": "Hasina on tuomittu poissa ollessaan kuolemaan ihmisyyttä vastaan tehdyistä rikoksista, jotka liittyvät vuoden 2024 protestoijia vastaiseen kurinpitotoimenpiteeseen; hän kiistää syytteet.",
-   "location": "Bangladeshi"
-  },
-  "ca7bbb7fdb2f": {
-   "title": "Trump suunnittelee täytäntöönpanoasetusta, jolla kielletään Yhdysvaltojen rahansiirrot Somalian puolelle",
-   "summary": "Yhdysvaltojen presidentti Donald Trump ilmoitti suunnitelmista antaa täytäntöönpanoasetus, jolla kiellettäisiin rahansiirrot Yhdysvalloista Somalian puolelle. Presidentti väitti, että somalialaisten maahanmuuttajien lähettämä raha päätyi rikollisten, terroristien ja radikaalien džihadistien käsiin, vaikka hän ei esittänyt mitään todisteita.",
+  "3545441bbd06": {
+   "title": "Gazan terveysministeriö raportoi, että palestiinalaisten kuolleiden määrä on noussut 75 000:een",
+   "summary": "Gazan terveysministeriö ilmoitti maanantaina, että kuolleiden määrä Gazan kaistalla on noussut 75 000:een. Luvut liittyvät Israelin toteuttamiin sotilasoperaatioihin. Tuhansia ihmisiä on edelleen kadonneina raunioissa.",
    "whyItMatters": null,
-   "location": "Somaaliassa"
+   "location": "Gaza"
   },
-  "4c4b1a5b6de0": {
-   "title": "Ukraina väittää iskeneensä ensimmäisenä Venäjän laitokseen käyttäen vain kotimaisia ohjuksia",
-   "summary": "Presidentti Volodymyr Zelensky ilmoitti, että Ukrainan joukot iskivät yön aikana Venäjän ohjuskomponenttitehtaaseen käyttäen ainoastaan kotimaista ohjusteknologiaa. Tämän toiminnan olisi raporttien mukaan kohdistunut erilaisiin ohjuksiin, mukaan lukien FP-7-pallistusohjus.",
-   "whyItMatters": "Jotkut näkevät iskun merkkipaaluna Ukrainan pyrinnössä kehittää omia ballistisia ohjuksiaan ja kaventaa eroa Venäjään.",
-   "location": "Ukraina"
+  "91b7b2d11ce8": {
+   "title": "Singapur syyttää Megaspeediä väitetystä Nvidian piirien salakuljettamisesta",
+   "summary": "Singapur on tullut ensimmäiseksi maaksi, joka on asettanut Megaspeedille sakon tapauksessa, joka koskee väitettyjä laittomia Nvidia-tekoälypiirien siirtoja. Yhdysvaltain viranomaiset ovat tutkineet Megaspeediä vuodesta 2024 lähtien mahdollisten vientivalvonnan rikkomusten osalta.",
+   "whyItMatters": null,
+   "location": "Singapuri"
+  },
+  "1f228bb96aea": {
+   "title": "Trump kieltäytyy allekirjoittamasta Yhdysvaltain tekoälypiirien vientivalvontalakiesitystä",
+   "summary": "Donald Trump ilmoitti, ettei hän allekirjoittaisi lakiehdotusta, joka asettaisi tiukempia rajoituksia tekoälypiirien viennille, ja perusteli sitä sillä, että se vahingoittaisi Yhdysvaltojen suhteita Kiinaan. Tästä huolimatta hän vihjasi, että lainsäädäntö etenisi ilman hänen allekirjoitustaan. Uuden Yhdysvaltain piirivientivalvonnalain odotetaan herättävän Pekingin protesteja.",
+   "whyItMatters": "Analytikot näkevät uuden vientivalvontalain Kiinan ja Yhdysvaltojen strategisen vakauden koetuksena.",
+   "location": "Yhdysvallat"
   }
  }
 }

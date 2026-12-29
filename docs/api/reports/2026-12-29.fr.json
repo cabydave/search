@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2026-12-29",
+ "overview": "Les événements mondiaux de la journée mettent en avant des tensions diplomatiques, notamment une tentative avortée de la Première ministre déchue Sheikh Hasina de retourner au Bangladesh, ainsi qu'une condamnation internationale d'une frappe militaire américaine à Cuba. Parmi les autres développements majeurs figurent l'accusation par le Soudan de l'Éthiopie d'agression et des rapports en provenance de Gaza concernant le bilan humain.",
+ "events": {
+  "d983e6804254": {
+   "title": "L'ancienne Première ministre Sheikh Hasina, déchue de son poste, tente de retourner au Bangladesh depuis l'Inde",
+   "summary": "La Première ministre déchue Sheikh Hasina est arrivée lundi à la frontière entre l'Inde et le Bangladesh, avec l'intention de retourner au Bangladesh depuis son exil auto-imposé en Inde. Son tentative de franchir la frontière aurait échoué, et le Bangladesh a adressé une nouvelle demande d'extradition à son encontre.",
+   "whyItMatters": "Hasina fait face à une peine de mort au Bangladesh, et sa tentative de retour a mis à l'épreuve les relations entre l'Inde et le Bangladesh.",
+   "location": "Inde/Bangladesh"
+  },
+  "15f38b00d8b4": {
+   "title": "Mouvement étudiant proclame sa victoire à l'élection présidentielle en Serbie",
+   "summary": "Radomir Saičić, professeur de chimie et candidat à la Liste étudiante, a déclaré sa victoire à l'élection présidentielle en Serbie. Les données préliminaires suggèrent qu'il a obtenu un avantage significatif, avec des chiffres rapportés autour de 82 % à 85 % des voix. Les résultats officiels n'ont pas encore été publiés.",
+   "whyItMatters": "Cette victoire souligne la suprématie du mouvement étudiant du pays, à la suite de son triomphe parlementaire en octobre.",
+   "location": "Serbie"
+  },
+  "48678f2a6d6c": {
+   "title": "Les États-Unis frappent une installation militaire cubaine ; Trump avertit : « Nous n’en avons pas fini ",
+   "summary": "L'administration Trump a annoncé une frappe avant l'aube contre une installation militaire à La Havane, affirmant que cette action avait été menée pour éliminer le programme cubain offensif de drones et de missiles. Le président Trump a également déclaré que les États-Unis n'avaient « pas fini » avec ce pays.",
+   "whyItMatters": "Cette mesure s'inscrit dans le cadre d'une campagne américaine en cours contre La Havane.",
+   "location": "Cuba"
+  },
+  "6dab0d0b5d36": {
+   "title": "Poutine attribue une incursion de missile russe en Finlande à un dysfonctionnement technique",
+   "summary": "Le président russe Vladimir Poutine a déclaré au président finlandais Alexander Stubb qu'un missile de croisière russe entré dans l'espace aérien finlandais la semaine dernière était dû à un « dysfonctionnement technique ». Poutine a également indiqué regretter cette violation de l'espace aérien lors d'un appel téléphonique avec Stubb.",
+   "whyItMatters": "L'incident a provoqué une vive indignation diplomatique au sein de l'OTAN et des alliés européens.",
+   "location": "Finlande"
+  },
+  "bd42b45fe3af": {
+   "title": "Les dirigeants mondiaux condamnent la frappe militaire américaine contre Cuba comme une violation du droit international",
+   "summary": "Des dirigeants mondiaux, dont l'Afrique du Sud, la France et le Royaume-Uni, ont exprimé leur inquiétude ou leur condamnation concernant une frappe militaire américaine contre Cuba. Diverses sources indiquent que certaines personnes considèrent ces frappes comme une violation du droit international. Des démocrates au Congrès ont également promis d'agir.",
+   "whyItMatters": "La réaction internationale suggère que cet événement est suffisamment important pour susciter des appels à la retenue et à des actions diplomatiques afin d'éviter un conflit plus large.",
+   "location": "Cuba"
+  },
+  "9540d6ad4685": {
+   "title": "Le Soudan déclare l'Éthiopie État agresseur en raison d'attaques transfrontalières",
+   "summary": "Le Soudan a déclaré l'Éthiopie État agresseur, l'accusant de faciliter des attaques transfrontalières menées par les combattants des RSF vers le Soudan. Le Soudan a rappelé son envoyé en Éthiopie et demandé une réunion d'urgence du Conseil de sécurité de l'ONU. Les combats ont contraint des milliers de personnes à fuir la frontière.",
+   "whyItMatters": "L'escalade suscite des craintes quant à l'émergence d'un nouveau front dans la guerre soudanaise qui dure depuis près de quatre ans, menaçant plus de 55 000 réfugiés et 150 000 personnes déplacées.",
+   "location": "Soudan et Éthiopie"
+  },
+  "9205b6fc66d7": {
+   "title": "Un mort, cinq blessés dans une fusillade au temple sikh en Californie",
+   "summary": "Un tir a eu lieu dimanche dans un temple sikh à French Camp, dans le nord de la Californie. Les autorités ont indiqué qu'un homme était mort et que cinq autres avaient été blessés à la suite d'une altercation sur les lieux. La police a déclaré que l'incident était isolé et n'avait trouvé aucune preuve de préjugé religieux.",
+   "whyItMatters": null,
+   "location": "Californie"
+  },
+  "3545441bbd06": {
+   "title": "Le ministère de la Santé de Gaza annonce que le bilan palestinien atteint 75 000 morts",
+   "summary": "Le ministère de la Santé de Gaza a déclaré lundi que le bilan des morts dans la bande de Gaza avait atteint 75 000. Ces chiffres sont liés aux opérations militaires menées par Israël. Des milliers de personnes restent portées disparues sous les décombres.",
+   "whyItMatters": null,
+   "location": "Gaza"
+  },
+  "91b7b2d11ce8": {
+   "title": "Singapour inculpe Megaspeed pour trafic présumé de puces Nvidia",
+   "summary": "Singapour est devenu le premier pays à engager des poursuites contre Megaspeed dans une affaire portant sur des transferts présumés illégaux de puces d'intelligence artificielle Nvidia. Les autorités américaines enquêtent sur Megaspeed depuis 2024 au sujet de potentielles violations des contrôles à l'exportation.",
+   "whyItMatters": null,
+   "location": "Singapour"
+  },
+  "1f228bb96aea": {
+   "title": "Trump refuse de signer le projet de loi américain sur le contrôle des exportations de puces d'IA",
+   "summary": "Donald Trump a déclaré qu'il ne signerait pas un projet de loi imposant des restrictions plus strictes sur l'exportation de puces d'IA, arguant que cela nuirait aux relations des États-Unis avec la Chine. Malgré cela, il a indiqué que la législation avancerait sans sa signature. La nouvelle loi américaine sur le contrôle des exportations de puces devrait susciter des protestations de Pékin.",
+   "whyItMatters": "La nouvelle loi sur le contrôle des exportations est perçue par les analystes comme un test de la stabilité stratégique sino-américaine.",
+   "location": "États-Unis"
+  }
+ }
+}
