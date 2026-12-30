@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2026-12-29",
- "overview": "Les événements mondiaux de la journée mettent en avant des tensions diplomatiques, notamment une tentative avortée de la Première ministre déchue Sheikh Hasina de retourner au Bangladesh, ainsi qu'une condamnation internationale d'une frappe militaire américaine à Cuba. Parmi les autres développements majeurs figurent l'accusation par le Soudan de l'Éthiopie d'agression et des rapports en provenance de Gaza concernant le bilan humain.",
+ "date": "2026-12-30",
+ "overview": "Les événements mondiaux de la journée incluent des tensions internationales autour d'une frappe américaine contre Cuba ainsi que des développements militaires en cours au Moyen-Orient. D'autres actualités importantes portent sur des missions spatiales, des changements politiques en Mongolie et des échanges diplomatiques entre nations.",
  "events": {
-  "d983e6804254": {
-   "title": "L'ancienne Première ministre Sheikh Hasina, déchue de son poste, tente de retourner au Bangladesh depuis l'Inde",
-   "summary": "La Première ministre déchue Sheikh Hasina est arrivée lundi à la frontière entre l'Inde et le Bangladesh, avec l'intention de retourner au Bangladesh depuis son exil auto-imposé en Inde. Son tentative de franchir la frontière aurait échoué, et le Bangladesh a adressé une nouvelle demande d'extradition à son encontre.",
-   "whyItMatters": "Hasina fait face à une peine de mort au Bangladesh, et sa tentative de retour a mis à l'épreuve les relations entre l'Inde et le Bangladesh.",
-   "location": "Inde/Bangladesh"
-  },
-  "15f38b00d8b4": {
-   "title": "Mouvement étudiant proclame sa victoire à l'élection présidentielle en Serbie",
-   "summary": "Radomir Saičić, professeur de chimie et candidat à la Liste étudiante, a déclaré sa victoire à l'élection présidentielle en Serbie. Les données préliminaires suggèrent qu'il a obtenu un avantage significatif, avec des chiffres rapportés autour de 82 % à 85 % des voix. Les résultats officiels n'ont pas encore été publiés.",
-   "whyItMatters": "Cette victoire souligne la suprématie du mouvement étudiant du pays, à la suite de son triomphe parlementaire en octobre.",
-   "location": "Serbie"
-  },
-  "48678f2a6d6c": {
-   "title": "Les États-Unis frappent une installation militaire cubaine ; Trump avertit : « Nous n’en avons pas fini ",
-   "summary": "L'administration Trump a annoncé une frappe avant l'aube contre une installation militaire à La Havane, affirmant que cette action avait été menée pour éliminer le programme cubain offensif de drones et de missiles. Le président Trump a également déclaré que les États-Unis n'avaient « pas fini » avec ce pays.",
-   "whyItMatters": "Cette mesure s'inscrit dans le cadre d'une campagne américaine en cours contre La Havane.",
+  "7a7c07a24308": {
+   "title": "Frappe américaine à Cuba suscite des critiques au Conseil de sécurité de l'ONU",
+   "summary": "Les États-Unis ont mené une frappe contre Cuba, ce qui a conduit à une session d'urgence du Conseil de sécurité de l'ONU mardi. Lors de la réunion, les États-Unis ont défendu leur action, tandis que la Chine accusait les États-Unis de formuler des allégations infondées concernant des sites militaires à Cuba. Plusieurs membres, dont la Chine et la Russie, ont averti que l'action des États-Unis menace l'ordre international et pourrait enfreindre le droit international.",
+   "whyItMatters": "L'événement a vu de grandes puissances mondiales débattre de la légalité et des conséquences d'une action militaire américaine contre une nation souveraine.",
    "location": "Cuba"
   },
-  "6dab0d0b5d36": {
-   "title": "Poutine attribue une incursion de missile russe en Finlande à un dysfonctionnement technique",
-   "summary": "Le président russe Vladimir Poutine a déclaré au président finlandais Alexander Stubb qu'un missile de croisière russe entré dans l'espace aérien finlandais la semaine dernière était dû à un « dysfonctionnement technique ». Poutine a également indiqué regretter cette violation de l'espace aérien lors d'un appel téléphonique avec Stubb.",
-   "whyItMatters": "L'incident a provoqué une vive indignation diplomatique au sein de l'OTAN et des alliés européens.",
-   "location": "Finlande"
+  "0921cafe67ed": {
+   "title": "Pompe de refroidissement de réparation d'astronaute sur la Station spatiale internationale",
+   "summary": "Les astronautes de la NASA Anil Menon et Joshua Kutryk, de l'Agence spatiale canadienne, ont effectué un troisième sortie extravéhiculaire mardi afin de remplacer une pompe de refroidissement endommagée sur la Station spatiale internationale. Le centre de contrôle de la mission à Houston a indiqué que la pompe fonctionne et que les premiers contrôles sont positifs.",
+   "whyItMatters": "La réparation a rétabli le fonctionnement complet de l'un des deux circuits de refroidissement externes de la station spatiale.",
+   "location": null
   },
-  "bd42b45fe3af": {
-   "title": "Les dirigeants mondiaux condamnent la frappe militaire américaine contre Cuba comme une violation du droit international",
-   "summary": "Des dirigeants mondiaux, dont l'Afrique du Sud, la France et le Royaume-Uni, ont exprimé leur inquiétude ou leur condamnation concernant une frappe militaire américaine contre Cuba. Diverses sources indiquent que certaines personnes considèrent ces frappes comme une violation du droit international. Des démocrates au Congrès ont également promis d'agir.",
-   "whyItMatters": "La réaction internationale suggère que cet événement est suffisamment important pour susciter des appels à la retenue et à des actions diplomatiques afin d'éviter un conflit plus large.",
-   "location": "Cuba"
-  },
-  "9540d6ad4685": {
-   "title": "Le Soudan déclare l'Éthiopie État agresseur en raison d'attaques transfrontalières",
-   "summary": "Le Soudan a déclaré l'Éthiopie État agresseur, l'accusant de faciliter des attaques transfrontalières menées par les combattants des RSF vers le Soudan. Le Soudan a rappelé son envoyé en Éthiopie et demandé une réunion d'urgence du Conseil de sécurité de l'ONU. Les combats ont contraint des milliers de personnes à fuir la frontière.",
-   "whyItMatters": "L'escalade suscite des craintes quant à l'émergence d'un nouveau front dans la guerre soudanaise qui dure depuis près de quatre ans, menaçant plus de 55 000 réfugiés et 150 000 personnes déplacées.",
-   "location": "Soudan et Éthiopie"
-  },
-  "9205b6fc66d7": {
-   "title": "Un mort, cinq blessés dans une fusillade au temple sikh en Californie",
-   "summary": "Un tir a eu lieu dimanche dans un temple sikh à French Camp, dans le nord de la Californie. Les autorités ont indiqué qu'un homme était mort et que cinq autres avaient été blessés à la suite d'une altercation sur les lieux. La police a déclaré que l'incident était isolé et n'avait trouvé aucune preuve de préjugé religieux.",
+  "aac61f3615a0": {
+   "title": "Le pape Léon accueille au Vatican un chiot Chow Chow nommé Max",
+   "summary": "Le pape Léon a accueilli au Palais apostolique un chiot Chow Chow âgé de six mois nommé Max. Le chiot a été offert anonymement au pape en cadeau. Le Vatican a déclaré que Max n'est pas l'animal de compagnie personnel du pontife et qu'il sera pris en charge par des membres du foyer pontifical.",
    "whyItMatters": null,
-   "location": "Californie"
+   "location": "Vatican"
   },
-  "3545441bbd06": {
-   "title": "Le ministère de la Santé de Gaza annonce que le bilan palestinien atteint 75 000 morts",
-   "summary": "Le ministère de la Santé de Gaza a déclaré lundi que le bilan des morts dans la bande de Gaza avait atteint 75 000. Ces chiffres sont liés aux opérations militaires menées par Israël. Des milliers de personnes restent portées disparues sous les décombres.",
+  "6772cafbfed9": {
+   "title": "La Mongolie intronne un enfant de 11 ans comme nouveau chef spirituel bouddhiste",
+   "summary": "Un garçon de 11 ans a été intronisé nouveau chef spirituel du bouddhisme tibétain en Mongolie, connu sous le nom de Bogd. Le Dalaï-lama a reconnu publiquement l'enfant comme le dernier membre de la lignée des Bogd en 2023. Le processus de sélection est associé à des tensions géopolitiques impliquant la Chine.",
+   "whyItMatters": "La sélection des dirigeants dans le bouddhisme tibétain est une question politique très contestée impliquant la Chine et le Dalaï-lama.",
+   "location": "Mongolie"
+  },
+  "70332d4a3ab5": {
+   "title": "Les Houthis revendiquent des attaques contre des sites énergétiques saoudiens dans un contexte de tensions dans la mer Rouge",
+   "summary": "Les Houthis yéménites affirment avoir attaqué des installations énergétiques dans le sud de l'Arabie saoudite, dont une station de pompage d'Aramco près de Yanbu. Les Houthis revendiquent également des attaques contre des sites énergétiques saoudiens, avertissant les ports de la mer Rouge. L'Arabie saoudite n'a pas commenté ces affirmations.",
    "whyItMatters": null,
+   "location": "Yémen et Arabie saoudite"
+  },
+  "78f60fb7024d": {
+   "title": "Le bilan des morts à Gaza dépasserait 75 000, selon les informations rapportées",
+   "summary": "Le ministère de la Santé de Gaza rapporte que le bilan des morts à Gaza a dépassé 75 000. Ce chiffre est cité par l'autorité sanitaire, qui note également que ce décompte n'inclut pas les décès dus au froid, à la malnutrition, aux maladies, aux conditions météorologiques extrêmes ou aux effondrements de bâtiments.",
+   "whyItMatters": "Ce jalon marque un moment important dans le conflit en cours entre Israël et le Hamas.",
    "location": "Gaza"
   },
-  "91b7b2d11ce8": {
-   "title": "Singapour inculpe Megaspeed pour trafic présumé de puces Nvidia",
-   "summary": "Singapour est devenu le premier pays à engager des poursuites contre Megaspeed dans une affaire portant sur des transferts présumés illégaux de puces d'intelligence artificielle Nvidia. Les autorités américaines enquêtent sur Megaspeed depuis 2024 au sujet de potentielles violations des contrôles à l'exportation.",
-   "whyItMatters": null,
-   "location": "Singapour"
+  "3e76380dd8e0": {
+   "title": "Trump annonce des « entretiens extrêmement positifs » entre les États-Unis et Cuba",
+   "summary": "Le président américain Donald Trump a déclaré que le secrétaire d'État Marco Rubio tenait des discussions avec des responsables cubains. Trump a qualifié ces échanges de « très bons » lors d'un dîner réunissant des dirigeants latino-américains.",
+   "whyItMatters": "Trump a affirmé que l'attaque américaine était justifiée, car les armes cubaines représentaient une « menace nouvelle et mortelle » pour les États-Unis.",
+   "location": "Cuba"
   },
-  "1f228bb96aea": {
-   "title": "Trump refuse de signer le projet de loi américain sur le contrôle des exportations de puces d'IA",
-   "summary": "Donald Trump a déclaré qu'il ne signerait pas un projet de loi imposant des restrictions plus strictes sur l'exportation de puces d'IA, arguant que cela nuirait aux relations des États-Unis avec la Chine. Malgré cela, il a indiqué que la législation avancerait sans sa signature. La nouvelle loi américaine sur le contrôle des exportations de puces devrait susciter des protestations de Pékin.",
-   "whyItMatters": "La nouvelle loi sur le contrôle des exportations est perçue par les analystes comme un test de la stabilité stratégique sino-américaine.",
-   "location": "États-Unis"
+  "3caea26c20f3": {
+   "title": "Poutine s'excuse pour l'entrée d'un missile russe dans l'espace aérien finlandais",
+   "summary": "Le président russe Vladimir Poutine a déclaré qu'un missile russe était entré dans l'espace aérien finlandais en raison d'un \"dysfonctionnement technique\". Le président finlandais Alexander Stubb a indiqué que Poutine avait présenté des excuses rares concernant l'incident.",
+   "whyItMatters": "L'événement s'est produit alors que l'Europe serait tendue.",
+   "location": "Finlande"
+  },
+  "5ef4370e3045": {
+   "title": "Tensions au Bangladesh après l'échec de la tentative de retour de Sheikh Hasina",
+   "summary": "La violence a éclaté dans un quart des 64 districts du Bangladesh après l'annonce du retour prévu de l'ancienne Première ministre Sheikh Hasina depuis l'Inde. Les autorités ont indiqué que le bilan des morts causés par les troubles était monté à au moins 17 personnes au cours des trois derniers jours, avec des affrontements, des incendies criminels et des actes de vandalisme.",
+   "whyItMatters": "Cet incident a suscité des interrogations quant aux calculs politiques de l'Inde au Bangladesh et a conduit à des appels en faveur de l'extradition formelle de Hasina afin qu'elle soit traduite en justice.",
+   "location": "Bangladesh"
+  },
+  "ff01b838a9d4": {
+   "title": "La Russie et l'Ukraine vont échanger des prisonniers de guerre",
+   "summary": "La Russie et l'Ukraine s'apprêtent à échanger des prisonniers de guerre. Selon les rapports, entre 700 et 1 400 personnes seraient échangées les 30 et 31 décembre.",
+   "whyItMatters": null,
+   "location": "Ukraine"
   }
  }
 }

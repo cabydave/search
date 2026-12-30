@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-29",
- "overview": "A nap globális eseményei között szerepelnek diplomáciai feszültségek, többek között az eltávolított miniszterelnök, Sheikh Hasina kudarcos kísérlete arra, hogy visszatérjen Bangladesbe, valamint az Egyesült Államok Kuba elleni katonai csapásának nemzetközi elítélése. További jelentős fejlemények közé tartozik, hogy Szudán agresszióval vádolja Etiópiát, és Gázából érkező jelentések a halálos áldozatok számáról.",
+ "date": "2026-12-30",
+ "overview": "A mai globális események közé tartoznak az Egyesült Államok Kuba elleni támadását körülvevő nemzetközi feszültségek, valamint a Közel-Keleten folyamatban lévő katonai fejlemények. A többi jelentős hír között szerepelnek a űrmissziók, a mongóliai politikai változások és az országok közötti diplomáciai kapcsolatok.",
  "events": {
-  "d983e6804254": {
-   "title": "Elmozdított miniszterelnök, Sheikh Hasina megpróbálja India felől Bangladesbe való visszatérését",
-   "summary": "A hatalomból kiszorított miniszterelnök, Sheikh Hasina hétfőn megérkezett az India–Bangladesz határára, és tervezi, hogy Indiai önként vállalt száműzetéséből visszatér Bangladeszbe. Azt jelentik, kísérlete a határ átlépésére nem sikerült, és Bangladesz új kérést küldött kiadatása iránt.",
-   "whyItMatters": "Hasina halálos ítélettel néz szembe Bangladesben, és visszatérési kísérlete megpróbáltatta az India és Bangladesz közötti kapcsolatokat.",
-   "location": "India/Bangladesz"
-  },
-  "15f38b00d8b4": {
-   "title": "A diákok által vezetett mozgalom győzelmet hirdet a szerb elnökválasztáson",
-   "summary": "Radomir Saičić, kémiaprofesszor és a Diákok Listája jelöltje, győzelmet hirdetett Szerbia elnökválasztásán. Az előzetes adatok arra utalnak, hogy jelentős előnyre tett szert, a bejelentett számok szerint a szavazatok mintegy 82–85%-át kapta meg. A hivatalos eredményeket még nem tették közzé.",
-   "whyItMatters": "A győzelem rávilágít az ország diákok által vezetett mozgalma fölényére októberi parlamenti diadala után.",
-   "location": "Szerbia"
-  },
-  "48678f2a6d6c": {
-   "title": "Az Egyesült Államok támadja a kubai katonai létesítményt; Trump figyelmeztet: „Nem fejeztük be",
-   "summary": "A Trump-adminisztráció hajnali előtti támadást jelentett be Havannában egy katonai létesítmény ellen, és azt közölte, hogy a lépést annak érdekében tették, hogy megszüntessék Kuba offenzív drón- és rakétaprogramját. Trump elnök azt is megjegyezte, hogy az Egyesült Államok „nem fejezte be” a dolgot ezzel az országgal.",
-   "whyItMatters": "A lépés az Egyesült Államok Havanával szembeni folyamatban lévő kampányának része.",
+  "7a7c07a24308": {
+   "title": "Az Egyesült Államok kubai támadása bírálatot vált ki az ENSZ Biztonsági Tanácsában",
+   "summary": "Az Egyesült Államok támadást hajtott végre Kubán, ami kedden az ENSZ Biztonsági Tanácsa vészhelyzeti üléséhez vezetett. Az ülés során az Egyesült Államok védelmezte intézkedését, míg Kína azt vádolta az Egyesült Államokat, hogy alaptalan állításokat tesz Kubában található katonai létesítményekkel kapcsolatban. Több tag, köztük Kína és Oroszország, figyelmeztetett, hogy az Egyesült Államok intézkedése fenyegeti a nemzetközi rendet, és megsértheti a nemzetközi jogot.",
+   "whyItMatters": "Az esemény során a fő globális hatalmak vitatták meg egy amerikai katonai akció jogszerűségét és következményeit egy szuverén nemzet ellen.",
    "location": "Kuba"
   },
-  "6dab0d0b5d36": {
-   "title": "Putin technikai hibára hárítja Oroszország rakétáinak Finnországba történő behatolását",
-   "summary": "Oroszország elnöke, Vlagyimir Putyin azt mondta Finnország elnökének, Alexander Stubbnak, hogy az elmúlt héten Finnország légtérébe belépett orosz körzetrepülő rakéta „technikai hiba” miatt történt. Putyin azt is megjegyezte, hogy sajnálja a légtérbe való behatolást egy telefonbeszélgetés során Stubbal.",
-   "whyItMatters": "Az esemény diplomáciai felháborodást váltott ki a NATO és az európai szövetségesek körében.",
+  "0921cafe67ed": {
+   "title": "Űrhajós-javító hűtőszivattyú a Nemzetközi Űrállomáson",
+   "summary": "A NASA-asztronauták, Anil Menon és Joshua Kutryk, a Kanadai Űrügynökségtől, kedden harmadik űrsétát végeztek az Nemzetközi Űrállomáson egy törött hűtőszivattyú cseréjére. A Houstonban működő küldetésirányító központ közölte, hogy a szivattyú működik, és az első ellenőrzések kedvezőek.",
+   "whyItMatters": "A javítás visszaállította a teljes működőképességet a űrállomás két külső hűtőköri egyikében.",
+   "location": null
+  },
+  "aac61f3615a0": {
+   "title": "II. Leó pápa fogadja a Max nevű csau-csau kölyköt a Vatikánban",
+   "summary": "X. Leó pápa a Six Months-old Chow Chow-cuccot, Maxet fogadta be az Apostoli Palotába. A cuccot anonim módon ajándékba adták a pápának. A Vatikán közölte, hogy Max nem a pápa személyes kedvence, és a pápai háztartás tagjai gondoskodnak róla.",
+   "whyItMatters": null,
+   "location": "Vatikán"
+  },
+  "6772cafbfed9": {
+   "title": "Mongólia 11 éves gyermeket ültet trónra új buddhista szellemi vezetőként",
+   "summary": "Egy 11 éves fiút ültettek trónra Mongóliában a tibeti buddhizmus új spirituális vezetőjeként, akit Bogdnak neveznek. A Dalai Láma 2023-ban nyilvánosan elismerte a gyermeket a Bogd-ágon belüli legújabb tagként. A kiválasztási folyamat Kínát érintő geopolitikai feszültséggel jár együtt.",
+   "whyItMatters": "A vezetők kiválasztása a tibeti buddhizmusban szoros vitát kiváltó politikai kérdés, amely Kínát és a dalait lámát érinti.",
+   "location": "Mongólia"
+  },
+  "70332d4a3ab5": {
+   "title": "A hútik támadásokat állítanak saúdi energialétesítmények ellen a Vörös-tengeri feszültségek közepette",
+   "summary": "A jemeni húsziak azt állítják, hogy támadtak energiailletőségeket Szaúd-Arábia déli régióiban, köztük egy Yanbu melletti Aramco-szivattyúállomást. A húsziak azt is állítják, hogy támadásokat hajtottak végre szaúdi energiailletőségeken, figyelmeztetve a Vörös-tengeri kikötőket. Szaúd-Arábia nem kommentálta az állításokat.",
+   "whyItMatters": null,
+   "location": "Jemen és Szaúd-Arábia"
+  },
+  "78f60fb7024d": {
+   "title": "A Gázában jelentett halálos áldozatok száma meghaladhatja a 75 000-et",
+   "summary": "A Gázai Egészségügyi Minisztérium jelenti, hogy a halálos áldozatok száma Gázában meghaladta a 75 000-et. Ezt az adatot az egészségügyi hatóság is idézi, amely azt is megjegyzi, hogy a számítás nem tartalmazza a hideg, a táplálkozási elégtelenség, a betegség, a súlyos időjárás vagy a épületek összeomlása miatti haláleseteket.",
+   "whyItMatters": "A mérföldkő jelentős pontot jelent az Izrael és a Hamász között folyó konfliktusban.",
+   "location": "Gázai övezet"
+  },
+  "3e76380dd8e0": {
+   "title": "Trump „rendkívül jó tárgyalásokról” számol be az Egyesült Államok és Kuba között",
+   "summary": "Az Egyesült Államok elnöke, Donald Trump azt nyilatkozta, hogy Marco Rubio külügyminiszter tárgyalásokat folytat kubai tisztviselőkkel. Trump „rendkívül jóknak” nevezte a megbeszéléseket egy latin-amerikai vezetők részvételével tartott vacsoraülésen.",
+   "whyItMatters": "Trump azt állította, hogy az Egyesült Államok támadása igazolható volt, mert a kubai fegyverek „új és halálos fenyegetést” jelentettek az Egyesült Államok számára.",
+   "location": "Kuba"
+  },
+  "3caea26c20f3": {
+   "title": "Putyin bocsánatot kér azért, hogy orosz rakéta belépett a finn légtérbe",
+   "summary": "Oroszország elnöke, Vlagyimir Putyin azt nyilatkozta, hogy egy orosz rakéta „technikai hiba” miatt belépett a finn légtérbe. Finnország elnöke, Alexander Stubb azt nyilatkozta, hogy Putyin ritka bocsánatkérést tett közzé az esemény kapcsán.",
+   "whyItMatters": "Az esemény akkor történt, amikor Európa állítólag feszült.",
    "location": "Finnország"
   },
-  "bd42b45fe3af": {
-   "title": "A világ vezetői elítélik az Egyesült Államok kubai katonai csapását nemzetközi jog megsértéseként",
-   "summary": "A világ vezetői, köztük Dél-Afrika, Franciaország és az Egyesült Királyság, aggodalmukat vagy elítélésüket fejezték ki az Egyesült Államok Kuba elleni katonai csapása miatt. Különböző források szerint egyesek az ilyen csapásokat nemzetközi jog megsértéseként tekintik. A Kongresszus demokratái is intézkedést ígértek.",
-   "whyItMatters": "A nemzetközi reakció arra utal, hogy az esemény elég jelentős ahhoz, hogy visszafogásra és diplomáciai lépésekre szóló felhívásokat váltson ki a szélesebb körű konfliktus megelőzése érdekében.",
-   "location": "Kuba"
+  "5ef4370e3045": {
+   "title": "Zavargások Bangladesben Sheikh Hasina kudarcot vallott visszatérési kísérlete után",
+   "summary": "Erőszak tört ki Bangladesz 64 járata közül egy negyedében azután, hogy bejelentették a korábbi miniszterelnök, Sheikh Hasina tervezett visszatérését Indiából. A hatóságok jelentették, hogy a zavargások áldozatainak száma az elmúlt három napban legalább 17-re nőtt, és összetűzések, tüzet okozó cselekmények, valamint vandálizmus történt.",
+   "whyItMatters": "Az esemény kritikai vizsgálatot váltott ki India bangladesi politikai számításaival kapcsolatban, és ahhoz vezetett, hogy felhívások hangzottak el Hasina hivatalos kiadatására, hogy bíróság elé álljon.",
+   "location": "Bangladesz"
   },
-  "9540d6ad4685": {
-   "title": "Szudán Etiópiát agresszorállamnak nyilvánítja a határon átnyúló támadások miatt",
-   "summary": "Szudán agresszorállamnak nyilvánította Etiópiát, és azt vádolta, hogy elősegíti az RSF harcosainak Szudánba irányuló határon átnyúló támadásait. Szudán visszahívta küldöttét Etiópiából, és sürgősségi ülést kérett az ENSZ Biztonsági Tanácsától. A harcok miatt ezrek menekültek el a határról.",
-   "whyItMatters": "A fokozódás félelmet kelt egy új front lehetőségétől Szudán közel négy éve tartó háborújában, amely több mint 55 000 menekültet és 150 000 elszármaztatott embert fenyeget.",
-   "location": "Szudán és Etiópia"
-  },
-  "9205b6fc66d7": {
-   "title": "Egy halott, öt sebesült Kaliforniai szikita templomban történt lőtámadásban",
-   "summary": "Vasárnap lőszerszóródás történt egy szikhi templomban French Campben, Észak-Kaliforniában. A hatóságok jelentették, hogy egy férfi meghalt, és öten megsebesültek a helyszínen történt verekedés után. A rendőrség szerint az eset egyedi volt, és nem talált bizonyítékot vallási előítéletre.",
+  "ff01b838a9d4": {
+   "title": "Oroszország és Ukrajna hadifoglyokat cserélnek",
+   "summary": "Oroszország és Ukrajna háborús foglyokat készül cserélni. Jelentések szerint december 30-án és 31-én 700-től 1400 főig terjedő számú személyt cserélnek át.",
    "whyItMatters": null,
-   "location": "Kalifornia"
-  },
-  "3545441bbd06": {
-   "title": "A Gázai Egészségügyi Minisztérium jelenti: a palesztin halálos áldozatok száma elérte a 75 000-et",
-   "summary": "Gaza egészségügyi minisztériuma hétfőn bejelentette, hogy a halálos áldozatok száma a Gázai övezetben elérte a 75 000-et. Az adatok Izrael által végrehajtott katonai műveletekhez kapcsolódnak. Több ezer ember továbbra is eltűntnek számít a romok alatt.",
-   "whyItMatters": null,
-   "location": "Gaza"
-  },
-  "91b7b2d11ce8": {
-   "title": "Szingapúr megvádolja a Megaspeedet az Nvidia-chipek állítólagos csempészésével kapcsolatban",
-   "summary": "Szingapúr lett az első ország, amely Megaspeed ellen büntetőeljárást indított egy olyan ügyben, amely Nvidia AI-chipek állítólagos jogellenes átutalásait érinti. Az amerikai hatóságok 2024 óta vizsgálják a Megaspeedet a kiviteli korlátozások lehetséges megsértéseivel kapcsolatban.",
-   "whyItMatters": null,
-   "location": "Szingapúr"
-  },
-  "1f228bb96aea": {
-   "title": "Trump megtagadja az Egyesült Államok mesterséges intelligencia-chip-export-ellenőrzési törvényjavaslatának aláírását",
-   "summary": "Donald Trump kijelentette, hogy nem ír alá olyan törvényjavaslatot, amely szigorúbb korlátozásokat vezet be az AI-chipek kivitelére, és azt érveltette, hogy ez károsítaná az Egyesült Államok és Kína kapcsolatait. Ennek ellenére jelezte, hogy a jogszabály előrehalad anélkül, hogy aláírta volna. Várható, hogy az új amerikai chipkiviteli ellenőrzési törvény tiltakozásokat vált ki Pekingből.",
-   "whyItMatters": "Az új kiviteli ellenőrzési törvényt az elemzők a kínai–amerikai stratégiai stabilitás próbájaként tekintik.",
-   "location": "Egyesült Államok"
+   "location": "Ukrajna"
   }
  }
 }

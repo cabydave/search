@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-29",
- "generatedAt": "2026-12-29T03:45:20Z",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T03:33:04Z",
  "summarizer": "local-llm",
- "overview": "Global events this day feature diplomatic tensions, including a failed attempt by ousted Prime Minister Sheikh Hasina to return to Bangladesh and international condemnation of a U.S. military strike on Cuba. Other significant developments include Sudan accusing Ethiopia of aggression and reports from Gaza regarding the death toll.",
+ "overview": "Global events this day include international tensions surrounding a US strike on Cuba and ongoing military developments in the Middle East. Other significant news covers space missions, political shifts in Mongolia, and diplomatic exchanges between nations.",
  "stats": {
   "sources": 25,
-  "articles": 498,
-  "clusters": 344
+  "articles": 521,
+  "clusters": 386
  },
  "languages": [
   "ar",
@@ -42,49 +42,491 @@
  ],
  "events": [
   {
-   "id": "d983e6804254",
+   "id": "7a7c07a24308",
    "rank": 1,
-   "score": 8.941,
-   "category": "politika",
-   "title": "Ousted PM Sheikh Hasina Attempts Return to Bangladesh from India",
-   "summary": "Ousted prime minister Sheikh Hasina arrived at the India-Bangladesh border on Monday, planning to return to Bangladesh from self-imposed exile in India. Her attempt to cross the border was reportedly unsuccessful, and Bangladesh has sent a fresh request for her extradition.",
-   "whyItMatters": "Hasina faces a death sentence in Bangladesh, and her attempted return has tested relations between India and Bangladesh.",
-   "location": "India/Bangladesh",
-   "sourceCount": 8,
+   "score": 10.528,
+   "category": "konflikt",
+   "title": "US Strike on Cuba Draws Criticism at UN Security Council",
+   "summary": "The United States conducted a strike on Cuba, leading to an emergency session of the UN Security Council on Tuesday. During the meeting, the US defended its action while China accused the US of making groundless claims regarding military sites in Cuba. Several members, including China and Russia, warned that the US action threatens international order and may breach international law.",
+   "whyItMatters": "The event involved major global powers debating the legality and implications of a US military action against a sovereign nation.",
+   "location": "Cuba",
+   "sourceCount": 10,
    "regions": [
+    "asia",
     "europe",
     "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-29T06:59:49Z",
+   "lastSeen": "2026-12-30T01:21:28Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "US and China clash at UN Security Council over strikes on Cuba",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+     "publishedAt": "2026-12-29T17:48:20Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+     "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+     "publishedAt": "2026-12-29T18:50:03Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+     "publishedAt": "2026-12-29T19:15:05Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "US isolated as UN security council members condemn attack on Cuba",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "publishedAt": "2026-12-29T21:44:29Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+     "publishedAt": "2026-12-29T22:45:09Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+     "publishedAt": "2026-12-30T00:19:55Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-30T01:21:28Z"
+    },
+    {
+     "source": "NPR",
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "publishedAt": "2026-12-29T11:20:54Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "UN chief calls for restraint at Security Council meeting on Cuba strikes",
+     "url": "https://www.straitstimes.com/world/united-states/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes",
+     "publishedAt": "2026-12-29T15:29:49Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+     "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+     "publishedAt": "2026-12-29T06:59:49Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. attack on Cuba updates on December 29, 2026: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+     "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+     "publishedAt": "2026-12-30T00:11:03Z"
+    },
+    {
+     "source": "Los Angeles Times",
+     "title": "Global condemnation of Cuba strikes leaves Trump isolated",
+     "url": "https://www.latimes.com/politics/story/2026-12-29/global-condemnation-of-cuba-strikes-leaves-trump-isolated",
+     "publishedAt": "2026-12-29T19:50:14Z"
+    }
+   ]
+  },
+  {
+   "id": "0921cafe67ed",
+   "rank": 2,
+   "score": 6.199,
+   "category": "veda",
+   "title": "Astronaut Repair Cooling Pump on International Space Station",
+   "summary": "NASA astronauts Anil Menon and Joshua Kutryk of the Canadian Space Agency conducted a third spacewalk on Tuesday to replace a broken cooling pump on the International Space Station. Mission Control in Houston stated the pump is operational and initial checks are positive.",
+   "whyItMatters": "The repair restored full functionality to one of the space station's two external cooling loops.",
+   "location": null,
+   "sourceCount": 6,
+   "regions": [
+    "europe",
     "asia",
     "mideast"
    ],
-   "firstSeen": "2026-12-27T23:12:36Z",
-   "lastSeen": "2026-12-29T00:11:45Z",
+   "firstSeen": "2026-12-29T12:49:24Z",
+   "lastSeen": "2026-12-29T23:58:34Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+     "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
+     "publishedAt": "2026-12-29T12:49:24Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Astronauts successfully replace cooling pump on International Space Station, Nasa says",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says",
+     "publishedAt": "2026-12-29T19:05:18Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+     "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+     "publishedAt": "2026-12-29T21:03:34Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Astronauts complete spacewalk to repair ISS cooling system",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+     "publishedAt": "2026-12-29T23:58:34Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Astronauts complete cooling pump installation in third ISS spacewalk: NASA",
+     "url": "https://www.straitstimes.com/world/united-states/astronauts-complete-cooling-pump-installation-in-third-iss-spacewalk-nasa",
+     "publishedAt": "2026-12-29T18:46:06Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Two astronauts successfully replace International Space Station cooling pump",
+     "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+     "publishedAt": "2026-12-29T13:55:30Z"
+    }
+   ]
+  },
+  {
+   "id": "aac61f3615a0",
+   "rank": 3,
+   "score": 5.685,
+   "category": "spolecnost",
+   "title": "Pope Leo Welcomes Chow Chow Puppy Named Max to Vatican",
+   "summary": "Pope Leo has welcomed a six-month-old Chow Chow puppy named Max to the Apostolic Palace. The puppy was given to the Pope anonymously as a gift. The Vatican stated that Max is not the pontiff's personal pet and will be cared for by members of the papal household.",
+   "whyItMatters": null,
+   "location": "Vatican",
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-29T11:19:52Z",
+   "lastSeen": "2026-12-29T22:46:05Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+     "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-29T11:19:52Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Pope Leo welcomes new puppy with lion-like mane Max into his household",
+     "url": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
+     "publishedAt": "2026-12-29T12:33:07Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Vatican releases photos of the new papal pup, Max",
+     "url": "https://www.washingtonpost.com/world/2026/12/29/photos-released-max-new-papal-chow-chow/",
+     "publishedAt": "2026-12-29T16:30:00Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "The Pope Got a Surprise Present: A Puppy",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+     "publishedAt": "2026-12-29T22:46:05Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Pope Leo welcomes chow chow puppy named Max",
+     "url": "https://www.cbsnews.com/video/pope-leo-welcomes-chow-chow-puppy-named-max/",
+     "publishedAt": "2026-12-29T13:53:56Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Pope Leo welcomes new puppy Max into his household",
+     "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/",
+     "publishedAt": "2026-12-29T13:55:20Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+     "url": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+     "publishedAt": "2026-12-29T14:02:21Z"
+    }
+   ]
+  },
+  {
+   "id": "6772cafbfed9",
+   "rank": 4,
+   "score": 5.124,
+   "category": "spolecnost",
+   "title": "Mongolia Enthrones 11-Year-Old as New Buddhist Spiritual Leader",
+   "summary": "An 11-year-old boy has been enthroned as the new spiritual leader of Tibetan Buddhism in Mongolia, known as the Bogd. The Dalai Lama publicly recognized the child as the latest in the Bogd lineage in 2023. The selection process is associated with geopolitical tension involving China.",
+   "whyItMatters": "The selection of leaders in Tibetan Buddhism is a closely contested political issue involving China and the Dalai Lama.",
+   "location": "Mongolia",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-29T09:38:05Z",
+   "lastSeen": "2026-12-30T02:07:07Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-30T02:07:07Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "publishedAt": "2026-12-29T17:36:55Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "An 11-year-old boy is Mongolia's new spiritual leader",
+     "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+     "publishedAt": "2026-12-29T09:38:05Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
+     "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
+     "publishedAt": "2026-12-29T11:14:20Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Mongolia enthrones boy as Buddhist leader, risking China ire",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+     "publishedAt": "2026-12-30T01:20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "70332d4a3ab5",
+   "rank": 5,
+   "score": 4.732,
+   "category": "konflikt",
+   "title": "Houthis Claim Attacks on Saudi Energy Sites Amid Red Sea Tensions",
+   "summary": "Yemeni Houthis claim to have attacked energy facilities in southern Saudi regions, including an Aramco pumping station near Yanbu. The Houthis also claim attacks on Saudi energy sites warning Red Sea ports. Saudi Arabia has not commented on the claims.",
+   "whyItMatters": null,
+   "location": "Yemen and Saudi Arabia",
+   "sourceCount": 4,
+   "regions": [
+    "asia",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-29T16:47:42Z",
+   "lastSeen": "2026-12-30T03:08:48Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+     "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+     "publishedAt": "2026-12-29T16:47:42Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+     "publishedAt": "2026-12-30T02:30:36Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+     "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+     "publishedAt": "2026-12-29T23:41:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+     "url": "https://www.straitstimes.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+     "publishedAt": "2026-12-30T03:08:48Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "28 people killed by strike in Yemeni port: Health Ministry",
+     "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece",
+     "publishedAt": "2026-12-29T18:12:27Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece",
+     "publishedAt": "2026-12-29T23:52:09Z"
+    }
+   ]
+  },
+  {
+   "id": "78f60fb7024d",
+   "rank": 6,
+   "score": 4.544,
+   "category": "konflikt",
+   "title": "Gaza Death Toll Reported to Exceed 75,000",
+   "summary": "The Gaza Health Ministry reports that the death toll in Gaza has surpassed 75,000. This figure is cited by the health authority, which also notes that the count does not include deaths from cold, malnutrition, disease, severe weather, or building collapses.",
+   "whyItMatters": "The milestone marks a significant point in the ongoing Israel-Hamas conflict.",
+   "location": "Gaza",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "americas",
+    "africa"
+   ],
+   "firstSeen": "2026-12-29T12:14:48Z",
+   "lastSeen": "2026-12-29T21:16:47Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Gaza death toll passes 75,000, Health Ministry says",
+     "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
+     "publishedAt": "2026-12-29T15:00:00Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+     "publishedAt": "2026-12-29T21:16:47Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+     "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+     "publishedAt": "2026-12-29T12:14:48Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Gaza’s death toll hits 75,000 as humanitarian crisis deepens",
+     "url": "http://www.africanews.com/2026/12/29/gazas-death-toll-hits-75000-as-humanitarian-crisis-deepens/",
+     "publishedAt": "2026-12-29T15:45:25Z"
+    }
+   ]
+  },
+  {
+   "id": "3e76380dd8e0",
+   "rank": 7,
+   "score": 4.312,
+   "category": "politika",
+   "title": "Trump Reports 'Extremely Good Talks' Between US and Cuba",
+   "summary": "U.S. President Donald Trump stated that Secretary of State Marco Rubio is holding talks with Cuban officials. Trump described the discussions as 'extremely good' during a dinner meeting of Latin American leaders.",
+   "whyItMatters": "Trump asserted that the U.S. attack was justified because Cuban weapons posed a 'new and deadly threat' to the U.S.",
+   "location": "Cuba",
+   "sourceCount": 4,
+   "regions": [
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-30T01:19:19Z",
+   "lastSeen": "2026-12-30T02:59:33Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+     "publishedAt": "2026-12-30T02:59:33Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+     "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
+     "publishedAt": "2026-12-30T01:19:19Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
+     "publishedAt": "2026-12-30T02:31:00Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "publishedAt": "2026-12-30T02:58:23Z"
+    }
+   ]
+  },
+  {
+   "id": "3caea26c20f3",
+   "rank": 8,
+   "score": 4.223,
+   "category": "konflikt",
+   "title": "Putin Apologizes for Russian Missile Entering Finnish Airspace",
+   "summary": "Russian President Vladimir Putin stated that a Russian missile crossed into Finnish airspace due to a \"technical malfunction.\" Finnish President Alexander Stubb stated that Putin issued a rare apology regarding the incident.",
+   "whyItMatters": "The event occurred while Europe is reportedly on edge.",
+   "location": "Finland",
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "europe"
+   ],
+   "firstSeen": "2026-12-29T00:50:14Z",
+   "lastSeen": "2026-12-30T01:22:47Z",
    "aiSummary": true,
    "articles": [
     {
      "source": "The Guardian",
-     "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
-     "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-     "publishedAt": "2026-12-28T06:27:01Z"
+     "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+     "publishedAt": "2026-12-29T12:08:45Z"
     },
     {
-     "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-     "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-     "publishedAt": "2026-12-28T13:06:30Z"
+     "source": "BBC News",
+     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-29T16:44:33Z"
     },
     {
      "source": "The New York Times",
-     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-     "publishedAt": "2026-12-28T13:12:47Z"
+     "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+     "publishedAt": "2026-12-29T19:39:46Z"
     },
     {
-     "source": "Al Jazeera",
-     "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-     "publishedAt": "2026-12-28T20:28:14Z"
+     "source": "ABC News",
+     "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
+     "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+     "publishedAt": "2026-12-29T00:50:14Z"
     },
+    {
+     "source": "CBS News",
+     "title": "Putin says Russian missile crossed into Finland unintentionally",
+     "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+     "publishedAt": "2026-12-29T08:19:35Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+     "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+     "publishedAt": "2026-12-30T01:22:47Z"
+    }
+   ]
+  },
+  {
+   "id": "5ef4370e3045",
+   "rank": 9,
+   "score": 4.042,
+   "category": "politika",
+   "title": "Unrest in Bangladesh Following Sheikh Hasina's Failed Return Attempt",
+   "summary": "Violence erupted across a quarter of Bangladesh's 64 districts following the announcement of former Prime Minister Sheikh Hasina's planned return from India. Authorities reported that the death toll from the unrest had risen to at least 17 people over the past three days, with clashes, arson, and vandalism occurring.",
+   "whyItMatters": "The incident has drawn scrutiny regarding India's political calculations in Bangladesh and has led to calls for Hasina's formal extradition to face justice.",
+   "location": "Bangladesh",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-29T00:02:30Z",
+   "lastSeen": "2026-12-30T01:38:00Z",
+   "aiSummary": true,
+   "articles": [
     {
      "source": "BBC News",
      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
@@ -92,683 +534,115 @@
      "publishedAt": "2026-12-29T00:02:30Z"
     },
     {
-     "source": "The Hindu",
-     "title": "Bangladesh sends fresh request for Hasina's extradition",
-     "url": "https://www.thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece",
-     "publishedAt": "2026-12-27T23:12:36Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Bangladesh on edge amid unrest ahead of Hasina’s planned return",
-     "url": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece",
-     "publishedAt": "2026-12-27T23:20:19Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Alleged BNP leader among three held with firearms ahead of Hasina’s planned Bangladesh return",
-     "url": "https://www.thehindu.com/news/international/alleged-bnp-leader-among-three-held-with-firearms-ahead-of-hasinas-planned-bangladesh-return/article71864056.ece",
-     "publishedAt": "2026-12-28T05:21:39Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
-     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
-     "publishedAt": "2026-12-28T06:25:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Denied entry to Bangladesh, Sheikh Hasina says she will attempt again next month | As it happened",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
-     "publishedAt": "2026-12-28T11:14:29Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
-     "publishedAt": "2026-12-28T11:20:31Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
-     "publishedAt": "2026-12-28T11:25:31Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
-     "url": "https://abcnews.com/International/wireStory/ousted-bangladesh-prime-minister-sheikh-hasina-turned-back-139204143",
-     "publishedAt": "2026-12-28T11:46:15Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-     "publishedAt": "2026-12-28T16:11:47Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
-     "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
-     "publishedAt": "2026-12-28T16:29:21Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
-     "url": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
-     "publishedAt": "2026-12-28T16:56:49Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "Bangladesh parties ask PM to demand explanation from India on facilitating Hasina’s actions",
-     "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-parties-ask-pm-to-demand-explanation-from-india-on-facilitating-hasinas-actions/articleshow/137124615.cms",
-     "publishedAt": "2026-12-29T00:11:45Z"
-    }
-   ]
-  },
-  {
-   "id": "15f38b00d8b4",
-   "rank": 2,
-   "score": 7.381,
-   "category": "politika",
-   "title": "Student-Led Movement Declares Victory in Serbia Presidential Election",
-   "summary": "Radomir Saičić, a chemistry professor and candidate for the Student List, has declared victory in Serbia's presidential election. Preliminary data suggests he secured a significant lead, with figures reported around 82% to 85% of the vote. Official results have not yet been released.",
-   "whyItMatters": "The win underscores the ascendancy of the country's student-led movement following its October parliamentary triumph.",
-   "location": "Serbia",
-   "sourceCount": 9,
-   "regions": [
-    "europe",
-    "asia",
-    "africa",
-    "americas"
-   ],
-   "firstSeen": "2026-12-27T22:33:48Z",
-   "lastSeen": "2026-12-28T18:33:49Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The Guardian",
-     "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-     "publishedAt": "2026-12-27T22:33:48Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Serbia's student-led movement declares victory in presidential election",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-28T03:10:33Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
-     "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
-     "publishedAt": "2026-12-28T15:06:04Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
-     "url": "https://www.straitstimes.com/world/europe/landslide-win-in-serbias-presidential-vote-underlines-student-movements-ascendancy",
-     "publishedAt": "2026-12-28T11:07:16Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-     "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
-     "publishedAt": "2026-12-27T23:02:59Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Radomir Saicic, from chemistry professor to Serbia's President",
-     "url": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
-     "publishedAt": "2026-12-28T02:08:37Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-     "publishedAt": "2026-12-28T04:51:20Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-     "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
-     "publishedAt": "2026-12-28T08:26:14Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Serbia's Student List candidate Radomir Saičić wins presidential election",
-     "url": "http://www.africanews.com/2026/12/28/serbias-student-list-candidate-radomir-saicic-wins-presidential-election/",
-     "publishedAt": "2026-12-28T09:03:27Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Who is Radomir Saicic, the chemistry professor who will be Serbia's new president?",
-     "url": "https://www.rfi.fr/en/international/20261228-who-is-radomir-saicic-the-chemistry-professor-who-will-be-serbia-s-new-president",
-     "publishedAt": "2026-12-28T15:45:15Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
-     "url": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685",
-     "publishedAt": "2026-12-28T18:33:49Z"
-    }
-   ]
-  },
-  {
-   "id": "48678f2a6d6c",
-   "rank": 3,
-   "score": 7.104,
-   "category": "konflikt",
-   "title": "US Strikes Cuban Military Facility; Trump Warns 'We're Not Finished'",
-   "summary": "The Trump administration announced a predawn strike on a military facility in Havana, stating the action was taken to eliminate Cuba's offensive drone and missile program. President Trump also stated that the US is 'not finished' with the country.",
-   "whyItMatters": "The move is part of an ongoing US campaign against Havana.",
-   "location": "Cuba",
-   "sourceCount": 5,
-   "regions": [
-    "americas",
-    "europe",
-    "mideast",
-    "asia"
-   ],
-   "firstSeen": "2026-12-28T08:20:42Z",
-   "lastSeen": "2026-12-29T02:58:07Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Why did Trump strike Cuba now?",
-     "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-     "publishedAt": "2026-12-28T22:34:25Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-     "publishedAt": "2026-12-28T22:42:55Z"
-    },
-    {
-     "source": "The New York Times",
-     "title": "What to Know About the U.S. Military Strikes on Cuba",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-     "publishedAt": "2026-12-28T23:45:02Z"
-    },
-    {
-     "source": "BBC News",
-     "title": "Why has the US struck Cuba and what do we know so far?",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-29T02:58:07Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-     "publishedAt": "2026-12-28T08:20:42Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "What we know so far about US strikes on Cuba",
-     "url": "https://www.straitstimes.com/world/us-strikes-on-cuba-what-we-know-so-far",
-     "publishedAt": "2026-12-28T11:01:36Z"
-    },
-    {
-     "source": "NPR",
-     "title": "Cuba vows defiance after U.S. military strikes",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-     "publishedAt": "2026-12-28T21:59:07Z"
-    }
-   ]
-  },
-  {
-   "id": "6dab0d0b5d36",
-   "rank": 4,
-   "score": 6.955,
-   "category": "konflikt",
-   "title": "Putin Blames Technical Malfunction for Russian Missile Incursion into Finland",
-   "summary": "Russian President Vladimir Putin told Finnish President Alexander Stubb that a Russian cruise missile entering Finnish airspace last week was due to a \"technical malfunction.\" Putin also stated that he regretted the airspace violation during a phone call with Stubb.",
-   "whyItMatters": "The incident triggered diplomatic outrage among NATO and European allies.",
-   "location": "Finland",
-   "sourceCount": 8,
-   "regions": [
-    "europe",
-    "asia",
-    "americas"
-   ],
-   "firstSeen": "2026-12-28T16:01:00Z",
-   "lastSeen": "2026-12-29T00:12:00Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "France 24",
-     "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-     "publishedAt": "2026-12-28T16:27:24Z"
+     "source": "Deutsche Welle",
+     "title": "Hasina's failed return poses a dilemma for India",
+     "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-29T12:24:00Z"
     },
     {
      "source": "South China Morning Post",
-     "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
-     "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
-     "publishedAt": "2026-12-28T16:34:36Z"
+     "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
+     "publishedAt": "2026-12-29T14:51:06Z"
     },
     {
-     "source": "The Washington Post",
-     "title": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
-     "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
-     "publishedAt": "2026-12-28T21:00:01Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Russia’s Putin admits Finland missile incursion, blames technical fault",
-     "url": "https://www.straitstimes.com/world/europe/russias-putin-admits-finland-missile-incursion-blames-technical-fault",
-     "publishedAt": "2026-12-28T16:01:00Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
-     "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
-     "publishedAt": "2026-12-28T18:26:21Z"
+     "source": "Deutsche Welle",
+     "title": "What did Hasina achieve by trying to enter Bangladesh?",
+     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
+     "publishedAt": "2026-12-29T15:51:00Z"
     },
     {
      "source": "The Hindu",
-     "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
-     "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
-     "publishedAt": "2026-12-28T18:26:46Z"
+     "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+     "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+     "publishedAt": "2026-12-29T07:09:31Z"
     },
     {
-     "source": "Sky News",
-     "title": "Putin admits Russian missile crossed into Finland",
-     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
-     "publishedAt": "2026-12-28T18:39:00Z"
+     "source": "The Hindu",
+     "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+     "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
+     "publishedAt": "2026-12-29T07:35:56Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "The Petrapole moment and what it means for India-Bangladesh ties",
+     "url": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece",
+     "publishedAt": "2026-12-29T13:30:15Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-condemns-killings-of-awami-league-activists-blames-bangladesh-security-forces/article71868965.ece",
+     "publishedAt": "2026-12-29T13:50:05Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, MEA pushes back",
+     "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+     "publishedAt": "2026-12-29T17:12:39Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+     "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+     "publishedAt": "2026-12-29T19:19:25Z"
     },
     {
      "source": "The Japan Times",
-     "title": "Russia’s Putin admits Finland missile incursion, blames technical fault",
-     "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
-     "publishedAt": "2026-12-29T00:12:00Z"
-    },
-    {
-     "source": "Kyiv Independent",
-     "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
-     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
-     "publishedAt": "2026-12-28T16:45:20Z"
-    },
-    {
-     "source": "Kyiv Independent",
-     "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
-     "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
-     "publishedAt": "2026-12-28T19:17:30Z"
+     "title": "Bangladesh lashes out at India over ex-leader’s return bid",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+     "publishedAt": "2026-12-30T01:38:00Z"
     }
    ]
   },
   {
-   "id": "bd42b45fe3af",
-   "rank": 5,
-   "score": 6.559,
-   "category": "konflikt",
-   "title": "World Leaders Condemn U.S. Military Strike on Cuba as Violation of International Law",
-   "summary": "World leaders, including South Africa, France, and the UK, have expressed concern or condemnation regarding a U.S. military strike on Cuba. Various sources state that the strikes are viewed by some as a violation of international law. Congressional Democrats have also vowed action.",
-   "whyItMatters": "The international reaction suggests the event is significant enough to prompt calls for restraint and diplomatic action to prevent wider conflict.",
-   "location": "Cuba",
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "americas",
-    "mideast",
-    "asia"
-   ],
-   "firstSeen": "2026-12-28T08:07:34Z",
-   "lastSeen": "2026-12-28T20:02:11Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "The New York Times",
-     "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-     "publishedAt": "2026-12-28T16:07:58Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-     "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-     "publishedAt": "2026-12-28T19:41:14Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Experts say US strike on Cuba violates domestic and international law",
-     "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-     "publishedAt": "2026-12-28T20:02:11Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
-     "url": "https://www.straitstimes.com/world/south-africa-condemns-us-military-strikes-against-cuba-foreign-ministry-says",
-     "publishedAt": "2026-12-28T10:14:04Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Experts see US attack on Cuba as a violation of international law",
-     "url": "https://www.straitstimes.com/world/experts-see-us-attack-on-cuba-as-a-violation-of-international-law",
-     "publishedAt": "2026-12-28T15:25:00Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Macron calls US strikes on Cuba a violation of international law",
-     "url": "https://www.straitstimes.com/world/europe/macron-calls-us-strikes-on-cuba-a-violation-of-international-law",
-     "publishedAt": "2026-12-28T19:29:04Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Macron condemns US military strike on Cuba as a violation of international law",
-     "url": "https://www.rfi.fr/en/international/20261228-french-left-calls-for-action-as-trump-launches-military-strike-on-cuba",
-     "publishedAt": "2026-12-28T08:07:34Z"
-    }
-   ]
-  },
-  {
-   "id": "9540d6ad4685",
-   "rank": 6,
-   "score": 6.528,
-   "category": "konflikt",
-   "title": "Sudan Declares Ethiopia an Aggressor State Over Cross-Border Attacks",
-   "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border attacks by the RSF fighters into Sudan. Sudan has recalled its envoy from Ethiopia and requested an emergency meeting of the UN Security Council. Fighting has caused thousands of people to flee the border.",
-   "whyItMatters": "The escalation raises fears of a new front in Sudan's nearly four-year war, threatening over 55,000 refugees and 150,000 displaced people.",
-   "location": "Sudan and Ethiopia",
-   "sourceCount": 5,
-   "regions": [
-    "europe",
-    "mideast",
-    "africa",
-    "asia"
-   ],
-   "firstSeen": "2026-12-28T07:03:34Z",
-   "lastSeen": "2026-12-29T02:11:39Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-     "publishedAt": "2026-12-28T19:57:42Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
-     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-     "publishedAt": "2026-12-29T00:38:49Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-     "publishedAt": "2026-12-29T02:11:39Z"
-    },
-    {
-     "source": "RFI",
-     "title": "Sudan declares Ethiopia 'aggressor state', calls for emergency UN meeting",
-     "url": "https://www.rfi.fr/en/africa/20261228-mon-8am-sudan-declares-ethiopia-aggressor-state-calls-for-emergency-un-meetingy",
-     "publishedAt": "2026-12-28T07:03:34Z"
-    },
-    {
-     "source": "Africanews",
-     "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
-     "url": "http://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/",
-     "publishedAt": "2026-12-28T07:32:35Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
-     "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
-     "publishedAt": "2026-12-28T16:43:36Z"
-    }
-   ]
-  },
-  {
-   "id": "9205b6fc66d7",
-   "rank": 7,
-   "score": 5.571,
-   "category": "spolecnost",
-   "title": "One Dead, Five Wounded in California Sikh Temple Shooting",
-   "summary": "A shooting occurred at a Sikh temple in French Camp, Northern California, on Sunday. Authorities reported one man died and five others were wounded following an altercation at the location. Police stated the incident was isolated and found no evidence of religious bias.",
-   "whyItMatters": null,
-   "location": "California",
-   "sourceCount": 6,
-   "regions": [
-    "asia",
-    "mideast",
-    "europe"
-   ],
-   "firstSeen": "2026-12-28T06:07:36Z",
-   "lastSeen": "2026-12-29T02:29:20Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "South China Morning Post",
-     "title": "1 dead, 5 wounded, after shooting at Sikh temple in California",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised",
-     "publishedAt": "2026-12-28T17:14:18Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
-     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-     "publishedAt": "2026-12-28T20:28:00Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "One person killed and others injured in California Sikh temple shooting",
-     "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-     "publishedAt": "2026-12-29T00:34:30Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "One dead, five wounded, after shooting at Sikh temple in California",
-     "url": "https://www.straitstimes.com/world/six-people-wounded-in-shooting-at-sikh-place-of-worship-in-california",
-     "publishedAt": "2026-12-28T12:16:55Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Six injured in shooting at gurdwara in California; one arrested",
-     "url": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece",
-     "publishedAt": "2026-12-28T06:07:36Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-     "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
-     "publishedAt": "2026-12-29T02:29:20Z"
-    },
-    {
-     "source": "The Times of India",
-     "title": "California gurdwara shooting: One succumbs to injuries, five hurt; police rules out religious bias",
-     "url": "https://timesofindia.indiatimes.com/world/us/california-gurdwara-shooting-one-succumbs-to-injuries-five-hurt-police-rules-out-religious-bias/articleshow/137124859.cms",
-     "publishedAt": "2026-12-29T00:49:50Z"
-    }
-   ]
-  },
-  {
-   "id": "3545441bbd06",
-   "rank": 8,
-   "score": 5.135,
-   "category": "konflikt",
-   "title": "Gaza Health Ministry Reports Palestinian Death Toll Reaches 75,000",
-   "summary": "Gaza's health ministry stated on Monday that the death toll in the Gaza Strip has reached 75,000. The figures are linked to military operations conducted by Israel. Thousands of people remain missing under rubble.",
-   "whyItMatters": null,
-   "location": "Gaza",
-   "sourceCount": 5,
-   "regions": [
-    "asia",
-    "mideast",
-    "europe"
-   ],
-   "firstSeen": "2026-12-28T17:05:27Z",
-   "lastSeen": "2026-12-29T00:47:40Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-     "publishedAt": "2026-12-28T21:59:32Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Morocco’s Israel ties face public opposition over Gaza war",
-     "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-     "publishedAt": "2026-12-29T00:11:14Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-     "publishedAt": "2026-12-29T00:47:40Z"
-    },
-    {
-     "source": "The Straits Times",
-     "title": "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says",
-     "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
-     "publishedAt": "2026-12-28T17:07:52Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-     "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-     "publishedAt": "2026-12-28T17:05:27Z"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Number of deaths in Gaza since start of war reaches 75,000, health ministry says",
-     "url": "https://www.japantimes.co.jp/news/2026/12/29/world/gaza-war-death-toll-75000/",
-     "publishedAt": "2026-12-29T00:25:00Z"
-    }
-   ]
-  },
-  {
-   "id": "91b7b2d11ce8",
-   "rank": 9,
-   "score": 5.092,
-   "category": "pravo",
-   "title": "Singapore Charges Megaspeed Over Alleged Nvidia Chip Smuggling",
-   "summary": "Singapore has become the first country to charge Megaspeed in a case involving alleged illegal transfers of Nvidia AI chips. U.S. authorities have been investigating Megaspeed since 2024 regarding potential violations of export controls.",
-   "whyItMatters": null,
-   "location": "Singapore",
-   "sourceCount": 7,
-   "regions": [
-    "americas",
-    "europe",
-    "asia"
-   ],
-   "firstSeen": "2026-12-28T03:37:58Z",
-   "lastSeen": "2026-12-28T20:00:00Z",
-   "aiSummary": true,
-   "articles": [
-    {
-     "source": "BBC News",
-     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-28T03:37:58Z"
-    },
-    {
-     "source": "The Washington Post",
-     "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling",
-     "url": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/",
-     "publishedAt": "2026-12-28T20:00:00Z"
-    },
-    {
-     "source": "NPR",
-     "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-     "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-     "publishedAt": "2026-12-28T12:24:34Z"
-    },
-    {
-     "source": "CBS News",
-     "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
-     "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
-     "publishedAt": "2026-12-28T06:47:00Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
-     "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
-     "publishedAt": "2026-12-28T06:47:17Z"
-    },
-    {
-     "source": "ABC News",
-     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-     "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
-     "publishedAt": "2026-12-28T09:06:19Z"
-    },
-    {
-     "source": "CNBC",
-     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-     "publishedAt": "2026-12-28T17:16:45Z"
-    }
-   ]
-  },
-  {
-   "id": "1f228bb96aea",
+   "id": "ff01b838a9d4",
    "rank": 10,
-   "score": 5.071,
-   "category": "politika",
-   "title": "Trump Refuses to Sign US AI Chip Export Control Bill",
-   "summary": "Donald Trump stated he would not sign a bill imposing tighter limits on the export of AI chips, arguing it would damage the US relationship with China. Despite this, he indicated the legislation would move forward without his signature. The new US chip export control law is expected to draw protests from Beijing.",
-   "whyItMatters": "The new export control law is viewed by analysts as a test of Sino-US strategic stability.",
-   "location": "United States",
-   "sourceCount": 7,
+   "score": 3.879,
+   "category": "konflikt",
+   "title": "Russia and Ukraine to Exchange Prisoners of War",
+   "summary": "Russia and Ukraine are set to exchange prisoners of war. Reports indicate figures ranging from 700 to 1,400 individuals will be swapped over December 30 and 31.",
+   "whyItMatters": null,
+   "location": "Ukraine",
+   "sourceCount": 5,
    "regions": [
-    "europe",
+    "americas",
     "asia",
-    "americas"
+    "europe"
    ],
-   "firstSeen": "2026-12-28T00:24:00Z",
-   "lastSeen": "2026-12-28T16:18:27Z",
+   "firstSeen": "2026-12-29T12:02:25Z",
+   "lastSeen": "2026-12-29T18:22:00Z",
    "aiSummary": true,
    "articles": [
     {
-     "source": "BBC News",
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "2026-12-28T08:29:23Z"
+     "source": "The Washington Post",
+     "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+     "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+     "publishedAt": "2026-12-29T18:00:00Z"
     },
     {
-     "source": "South China Morning Post",
-     "title": "US chip bill poised to test China ties, with or without Trump’s signature: analysts",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
-     "publishedAt": "2026-12-28T14:00:07Z"
-    },
-    {
-     "source": "South China Morning Post",
-     "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
-     "url": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
-     "publishedAt": "2026-12-28T15:00:08Z"
-    },
-    {
-     "source": "Sky News",
-     "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-     "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-     "publishedAt": "2026-12-28T00:24:00Z"
-    },
-    {
-     "source": "Euronews",
-     "title": "Trump refuses to sign chip export controls but lets them become law",
-     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-     "publishedAt": "2026-12-28T05:39:33Z"
-    },
-    {
-     "source": "The Hindu",
-     "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
-     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
-     "publishedAt": "2026-12-28T06:24:03Z"
+     "source": "The Straits Times",
+     "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
+     "url": "https://www.straitstimes.com/world/europe/russia-ukraine-to-exchange-1400-prisoners-of-war-on-december-30-to-31",
+     "publishedAt": "2026-12-29T17:06:36Z"
     },
     {
      "source": "ABC News",
-     "title": "What to know about how new US chip export curbs would impact China and the world",
-     "url": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
-     "publishedAt": "2026-12-28T16:18:27Z"
+     "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+     "publishedAt": "2026-12-29T12:02:25Z"
     },
     {
-     "source": "CNBC",
-     "title": "Trump says he will let export control bill become law without his signature",
-     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-     "publishedAt": "2026-12-28T14:21:13Z"
+     "source": "Fox News",
+     "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
+     "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+     "publishedAt": "2026-12-29T12:50:34Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says",
+     "url": "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/",
+     "publishedAt": "2026-12-29T18:22:00Z"
     }
    ]
   }

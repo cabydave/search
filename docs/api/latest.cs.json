@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-29",
- "overview": "Mezinárodní události tohoto dne zahrnují diplomatické napětí, včetně neúspěšného pokusu sesazené premiérky Šejch Hasiny vrátit se do Bangladéše, a mezinárodní odsouzení amerického vojenského úderu na Kubu. Mezi další významné vývoje patří obvinění Súdánu z agrese vůči Etiopii a zprávy z Gazy o počtu obětí.",
+ "date": "2026-12-30",
+ "overview": "Mezinárodní události tohoto dne zahrnují napětí kolem amerického úderu na Kubu a pokračující vojenský vývoj na Blízkém východě. Další významné zprávy se týkají vesmírných misí, politických změn v Mongolsku a diplomatických výměn mezi státy.",
  "events": {
-  "d983e6804254": {
-   "title": "Svržená premiérka Šejch Hasína se pokouší vrátit do Bangladéše z Indie",
-   "summary": "Svržená premiérka šejcha Hasina v pondělí dorazila na hranici mezi Indií a Bangladéšem s plánem vrátit se do Bangladéše z dobrovolného exilu v Indii. Její pokus překročit hranici údajně neuspěl a Bangladéš vyslal novou žádost o její vydání.",
-   "whyItMatters": "Hasina čelí v Bangladéši trestu smrti a její pokus o návrat otestoval vztahy mezi Indií a Bangladéšem.",
-   "location": "Indie/Bangladéš"
-  },
-  "15f38b00d8b4": {
-   "title": "Hnutí vedené studenty vyhlašuje vítězství v prezidentských volbách v Srbsku",
-   "summary": "Radomir Saičić, profesor chemie a kandidát na studentské kandidátce, vyhlásil vítězství v srbských prezidentských volbách. Předběžná data naznačují, že získal výrazný náskok, přičemž uváděné čísla se pohybují kolem 82 % až 85 % hlasů. Oficiální výsledky dosud nebyly zveřejněny.",
-   "whyItMatters": "Toto vítězství podtrhuje nadvládu studentského hnutí v zemi po jeho říjnovém parlamentním triumfu.",
-   "location": "Srbsko"
-  },
-  "48678f2a6d6c": {
-   "title": "USA zaútočily na kubánskou vojenskou instalaci; Trump varuje: „Ještě jsme neskončili",
-   "summary": "Administrativa Trumpa oznámila úder před úsvitem na vojenskou instalaci v Havaně a uvedla, že k tomuto kroku došlo s cílem zlikvidovat kubánský ofenzivní program dronů a raket. Prezident Trump také prohlásil, že USA s touto zemí „neskončily“.",
-   "whyItMatters": "Tento krok je součástí probíhající americké kampaně proti Havaně.",
+  "7a7c07a24308": {
+   "title": "Úder USA na Kubu vzbuzuje kritiku v Radě bezpečnosti OSN",
+   "summary": "Spojené státy provedly úder na Kubu, což v úterý vedlo k mimořádnému zasedání Rady bezpečnosti OSN. Během jednání USA obhajovaly svůj krok, zatímco Čína obvinila USA, že vznesly neopodstatněná tvrzení týkající se vojenských objektů na Kubě. Několik členů včetně Číny a Ruska varovalo, že krok USA ohrožuje mezinárodní řád a může porušovat mezinárodní právo.",
+   "whyItMatters": "Tato událost zahrnovala velmoci světa, které diskutovaly o zákonnosti a důsledcích vojenské akce USA proti suverénnímu státu.",
    "location": "Kuba"
   },
-  "6dab0d0b5d36": {
-   "title": "Putin svaluje technickou závadu na ruský raketový vnik do Finska",
-   "summary": "Ruský prezident Vladimir Putin řekl finskému prezidentovi Alexandru Stubbovi, že ruská raketová střela na palubě plavidla, která minulý týden vstoupila do finského vzdušného prostoru, byla způsobena „technickou poruchou“. Putin také během telefonátu se Stubbem uvedl, že lituje porušení vzdušného prostoru.",
-   "whyItMatters": "Incident vyvolal diplomatické pobouření mezi spojenci NATO a evropskými spojenci.",
-   "location": "Finsko"
+  "0921cafe67ed": {
+   "title": "Astronaut opravuje chladicí čerpadlo na Mezinárodní vesmírné stanici",
+   "summary": "Astronauti NASA Anil Menon a Joshua Kutryk z Kanadské vesmírné agentury provedli v úterý třetí výstup do volného vesmíru, aby vyměnili poškozenou chladicí pumpu na Mezinárodní vesmírné stanici. Řídicí středisko mise v Houstonu uvedlo, že pumpa funguje a počáteční kontroly jsou pozitivní.",
+   "whyItMatters": "Oprava obnovila plnou funkčnost jedné ze dvou vnějších chladicích smyček vesmírné stanice.",
+   "location": null
   },
-  "bd42b45fe3af": {
-   "title": "Světoví vůdci odsuzují americký vojenský úder na Kubu jako porušení mezinárodního práva",
-   "summary": "Světoví lídři, včetně Jihoafrické republiky, Francie a Spojeného království, vyjádřili obavy nebo odsouzení ohledně amerického vojenského úderu na Kubu. Různé zdroje uvádějí, že někteří tyto údery považují za porušení mezinárodního práva. Demokraté v Kongresu také přislíbili kroky.",
-   "whyItMatters": "Mezinárodní reakce naznačují, že tato událost je dostatečně významná na to, aby vyvolala výzvy k zdrženlivosti a diplomatickému jednání s cílem zabránit širšímu konfliktu.",
-   "location": "Kuba"
-  },
-  "9540d6ad4685": {
-   "title": "Súdán prohlašuje Etiopii za agresorský stát kvůli přeshraničním útokům",
-   "summary": "Súdán prohlásil Etiopii za agresorský stát a obvinil ji, že usnadňuje přeshraniční útoky bojovníků RSF do Súdánu. Súdán odvolal svého vyslance z Etiopie a požádal o mimořádné zasedání Rady bezpečnosti OSN. Boje přiměly tisíce lidí uprchnout přes hranici.",
-   "whyItMatters": "Eskalace vyvolává obavy z nové fronty v téměř čtyřleté válce v Súdánu, která ohrožuje více než 55 000 uprchlíků a 150 000 vysídlených osob.",
-   "location": "Súdán a Etiopie"
-  },
-  "9205b6fc66d7": {
-   "title": "Jeden mrtvý, pět zraněných při střelbě v sikhském chrámu v Kalifornii",
-   "summary": "V neděli došlo ve francouzském městečku Camp v severní Kalifornii ke střelbě v sikhském chrámu. Úřady uvedly, že po potyčce na tomto místě zemřel jeden muž a dalších pět bylo zraněno. Policie uvedla, že incident byl ojedinělý, a nenašla žádné důkazy o náboženské předpojatosti.",
+  "aac61f3615a0": {
+   "title": "Papež Lev vítá štěně čau-čau jménem Max ve Vatikánu",
+   "summary": "Papež Lev přivítal v Apoštolském paláci šestiměsíčního štěněte plemene čau-čau jménem Max. Štěně bylo papeži anonymně darováno jako dárek. Vatikán uvedl, že Max není osobním mazlíčkem pontifika a o něj se budou starat členové papežské domácnosti.",
    "whyItMatters": null,
-   "location": "Kalifornie"
+   "location": "Vatikán"
   },
-  "3545441bbd06": {
-   "title": "Gazské ministerstvo zdravotnictví uvádí, že počet palestinských obětí dosáhl 75 000",
-   "summary": "Gazské ministerstvo zdravotnictví v pondělí uvedlo, že počet obětí na Pásmu Gazy dosáhl 75 000. Tyto údaje souvisejí s vojenskými operacemi prováděnými Izraelem. Tisíce lidí zůstávají pohřbeny pod troskami.",
+  "70332d4a3ab5": {
+   "title": "Húsíové tvrdí, že zaútočili na saúdské energetické objekty uprostřed napětí v Rudém moři",
+   "summary": "Jemenskí Húsíové tvrdí, že zaútočili na energetická zařízení v jižních saúdských regionech, včetně čerpací stanice Aramco poblíž Yanbu. Húsíové také tvrdí, že zaútočili na saúdská energetická zařízení a varují přístavy Rudého moře. Saúdská Arábie se k těmto tvrzením nevyjádřila.",
    "whyItMatters": null,
+   "location": "Jemen a Saúdská Arábie"
+  },
+  "78f60fb7024d": {
+   "title": "Počet obětí v Gaze podle zpráv přesahuje 75 000",
+   "summary": "Gazské ministerstvo zdravotnictví uvádí, že počet úmrtí v Gaze přesáhl 75 000. Tuto číslici cituje zdravotnický úřad, který také poznamenává, že tento součet nezahrnuje úmrtí na podchlazení, podvýživu, nemoci, extrémní počasí ani zřícení budov.",
+   "whyItMatters": "Tento milník představuje významný bod v probíhajícím konfliktu mezi Izraelem a Hamásem.",
    "location": "Gaza"
   },
-  "91b7b2d11ce8": {
-   "title": "Singapur obviňuje Megaspeed z údajného pašování čipů Nvidia",
-   "summary": "Singapur se stal první zemí, která uvalila sankce na Megaspeed v případu týkajícím se údajných nezákonných převodů čipů pro umělou inteligenci od Nvidia. Americké úřady vyšetřují Megaspeed od roku 2024 kvůli možným porušením vývozních kontrol.",
-   "whyItMatters": null,
-   "location": "Singapur"
+  "3e76380dd8e0": {
+   "title": "Trump hlásí „mimořádně dobrá jednání“ mezi USA a Kubou",
+   "summary": "Americký prezident Donald Trump uvedl, že ministr zahraničí Marco Rubio vede jednání s kubánskými představiteli. Trump označil tyto rozhovory za „mimořádně dobré“ během večeře s latinskoamerickými lídry.",
+   "whyItMatters": "Trump tvrdil, že americký útok byl oprávněný, protože kubánské zbraně představovaly pro USA „novou a smrtící hrozbu“.",
+   "location": "Kuba"
   },
-  "1f228bb96aea": {
-   "title": "Trump odmítá podepsat americký zákon o kontrole vývozu čipů pro umělou inteligenci",
-   "summary": "Donald Trump prohlásil, že nepodepíše návrh zákona, který by uvalil přísnější omezení na vývoz čipů pro umělou inteligenci, a argumentoval, že by to poškodilo vztahy USA s Čínou. Přesto naznačil, že legislativa bude postupovat dál bez jeho podpisu. Očekává se, že nový americký zákon o kontrole vývozu čipů vyvolá protesty Pekingu.",
-   "whyItMatters": "Nový zákon o vývozní kontrole jsou analytici vnímají jako zkoušku strategické stability mezi Čínou a USA.",
-   "location": "Spojené státy"
+  "3caea26c20f3": {
+   "title": "Putin se omlouvá za vstup ruské rakety do finského vzdušného prostoru",
+   "summary": "Ruský prezident Vladimir Putin uvedl, že ruská raketa vstoupila do finského vzdušného prostoru kvůli „technické závadě“. Finský prezident Alexander Stubb uvedl, že Putin k incidentu vydal vzácnou omluvu.",
+   "whyItMatters": "K události došlo v době, kdy je Evropa podle zpráv ve střehu.",
+   "location": "Finsko"
+  },
+  "5ef4370e3045": {
+   "title": "Nevole v Bangladéši po neúspěšném pokusu šejky Hasiny o návrat",
+   "summary": "Po oznámení plánovaného návratu bývalé premiérky Šejch Hasiny z Indie propuklo násilí ve čtvrtině ze 64 okresů Bangladéše. Úřady uvedly, že počet obětí nepokojů za poslední tři dny vzrostl na nejméně 17 lidí, přičemž docházelo ke střetům, žhářství a vandalismu.",
+   "whyItMatters": "Tento incident vyvolal pozornost v souvislosti s indickými politickými kalkulacemi v Bangladéši a vedl k výzvám po formální vydání Hasiny, aby stanula před spravedlností.",
+   "location": "Bangladéš"
+  },
+  "ff01b838a9d4": {
+   "title": "Rusko a Ukrajina si vymění válečné zajatce",
+   "summary": "Rusko a Ukrajina se chystají vyměnit válečné zajatce. Zprávy naznačují, že dne 30. a 31. prosince bude vyměněno od 700 do 1 400 osob.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
   }
  }
 }

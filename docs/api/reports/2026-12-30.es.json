@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-30",
+ "overview": "Los acontecimientos globales de hoy incluyen las tensiones internacionales en torno a un ataque estadounidense contra Cuba y los avances militares continuos en Oriente Medio. Otras noticias relevantes abarcan misiones espaciales, cambios políticos en Mongolia e intercambios diplomáticos entre naciones.",
+ "events": {
+  "7a7c07a24308": {
+   "title": "Ataque estadounidense contra Cuba genera críticas en el Consejo de Seguridad de la ONU",
+   "summary": "Estados Unidos llevó a cabo un ataque contra Cuba, lo que provocó el martes una sesión de emergencia del Consejo de Seguridad de la ONU. Durante la reunión, EE. UU. defendió su acción, mientras que China acusó a EE. UU. de formular afirmaciones infundadas sobre instalaciones militares en Cuba. Varios miembros, entre ellos China y Rusia, advirtieron de que la acción de EE. UU. amenaza el orden internacional y podría vulnerar el derecho internacional.",
+   "whyItMatters": "El evento consistió en que las principales potencias mundiales debatieran la legalidad y las implicaciones de una acción militar estadounidense contra una nación soberana.",
+   "location": "Cuba"
+  },
+  "0921cafe67ed": {
+   "title": "Bomba de refrigeración de reparación de astronauta en la Estación Espacial Internacional",
+   "summary": "Los astronautas de la NASA Anil Menon y Joshua Kutryk, de la Agencia Espacial Canadiense, realizaron el martes una tercera caminata espacial para sustituir una bomba de refrigeración averiada en la Estación Espacial Internacional. El Centro de Control de Misiones de Houston indicó que la bomba está operativa y que las comprobaciones iniciales son positivas.",
+   "whyItMatters": "La reparación restauró la plena funcionalidad a uno de los dos circuitos externos de refrigeración de la estación espacial.",
+   "location": null
+  },
+  "aac61f3615a0": {
+   "title": "El papa León da la bienvenida a un cachorro de chow chow llamado Max en el Vaticano",
+   "summary": "El papa León ha recibido en el Palacio Apostólico a un cachorro de chow chow de seis meses llamado Max. El cachorro fue entregado al papa de forma anónima como regalo. El Vaticano ha declarado que Max no es la mascota personal del pontífice y que será cuidado por miembros del servicio doméstico papal.",
+   "whyItMatters": null,
+   "location": "Vaticano"
+  },
+  "6772cafbfed9": {
+   "title": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual budista",
+   "summary": "Un niño de 11 años ha sido entronizado como el nuevo líder espiritual del budismo tibetano en Mongolia, conocido como Bogd. El Dalái Lama reconoció públicamente al niño como el más reciente del linaje Bogd en 2023. El proceso de selección está asociado a la tensión geopolítica que involucra a China.",
+   "whyItMatters": "La selección de líderes en el budismo tibetano es una cuestión política muy controvertida que involucra a China y al Dalái Lama.",
+   "location": "Mongolia"
+  },
+  "70332d4a3ab5": {
+   "title": "Los hutíes afirman haber atacado instalaciones energéticas saudíes en medio de las tensiones en el Mar Rojo",
+   "summary": "Los hutíes yemeníes afirman haber atacado instalaciones energéticas en regiones del sur de Arabia Saudí, incluida una estación de bombeo de Aramco cerca de Yanbu. Los hutíes también afirman haber atacado sitios energéticos saudíes y advierten a los puertos del Mar Rojo. Arabia Saudí no ha comentado estas afirmaciones.",
+   "whyItMatters": null,
+   "location": "Yemen y Arabia Saudí"
+  },
+  "78f60fb7024d": {
+   "title": "Se informa que el número de muertos en Gaza supera los 75.000",
+   "summary": "El Ministerio de Salud de Gaza informa que el número de muertos en Gaza ha superado los 75.000. Esta cifra es citada por la autoridad sanitaria, que también señala que el recuento no incluye las muertes por frío, desnutrición, enfermedad, condiciones meteorológicas extremas ni derrumbes de edificios.",
+   "whyItMatters": "Este hito marca un punto significativo en el conflicto en curso entre Israel y Hamás.",
+   "location": "Gaza"
+  },
+  "3e76380dd8e0": {
+   "title": "Trump informa de \"hablar extremadamente bien\" entre EE. UU. y Cuba",
+   "summary": "El presidente de Estados Unidos, Donald Trump, declaró que el secretario de Estado, Marco Rubio, mantiene conversaciones con funcionarios cubanos. Trump calificó las discusiones como \"extremadamente buenas\" durante una cena con líderes latinoamericanos.",
+   "whyItMatters": "Trump afirmó que el ataque de EE. UU. estaba justificado porque las armas cubanas representaban una \"nueva y letal amenaza\" para EE. UU.",
+   "location": "Cuba"
+  },
+  "3caea26c20f3": {
+   "title": "Putin se disculpa por el misil ruso que entró en el espacio aéreo finlandés",
+   "summary": "El presidente ruso, Vladímir Putin, declaró que un misil ruso entró en el espacio aéreo finlandés debido a una \"falla técnica\". El presidente finlandés, Alexander Stubb, declaró que Putin emitió una rara disculpa respecto al incidente.",
+   "whyItMatters": "El evento ocurrió mientras, según se informa, Europa está en tensión.",
+   "location": "Finlandia"
+  },
+  "5ef4370e3045": {
+   "title": "Inestabilidad en Bangladés tras el fallido intento de regreso de Sheikh Hasina",
+   "summary": "Estalló la violencia en una cuarta parte de los 64 distritos de Bangladés tras el anuncio del previsto regreso desde la India de la ex primera ministra Sheikh Hasina. Las autoridades informaron de que el número de muertos a causa de los disturbios había ascendido a al menos 17 personas en los últimos tres días, con enfrentamientos, incendios provocados y actos de vandalismo.",
+   "whyItMatters": "El incidente ha suscitado escrutinio en torno a los cálculos políticos de la India en Bangladés y ha dado lugar a llamamientos para la extradición formal de Hasina a fin de que enfrente la justicia.",
+   "location": "Bangladés"
+  },
+  "ff01b838a9d4": {
+   "title": "Rusia y Ucrania intercambiarán prisioneros de guerra",
+   "summary": "Rusia y Ucrania están a punto de intercambiar prisioneros de guerra. Los informes indican que entre el 30 y el 31 de diciembre se intercambiarán entre 700 y 1.400 personas.",
+   "whyItMatters": null,
+   "location": "Ucrania"
+  }
+ }
+}

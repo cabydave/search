@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "ro",
- "date": "2026-12-29",
- "overview": "Evenimentele globale din această zi includ tensiuni diplomatice, printre care o tentativă eșuată a prim-ministrului înlăturat Sheikh Hasina de a se întoarce în Bangladesh, și condamnarea internațională a unui atac militar al SUA asupra Cubei. Alte evoluții semnificative includ acuzația Sudanului că Etiopia a comis agresiune și rapoartele din Gaza privind numărul deceselor.",
+ "date": "2026-12-30",
+ "overview": "Evenimentele globale din această zi includ tensiunile internaționale legate de un atac al SUA asupra Cubei și evoluțiile militare în curs din Orientul Mijlociu. Alte știri semnificative acoperă misiunile spațiale, schimbările politice din Mongolia și schimburile diplomatice între națiuni.",
  "events": {
-  "d983e6804254": {
-   "title": "Prim-ministrul înlăturat Sheikh Hasina încearcă să se întoarcă în Bangladesh din India",
-   "summary": "Prim-ministrul înlăturat, Sheikh Hasina, a ajuns luni la granița dintre India și Bangladesh, intenționând să se întoarcă în Bangladesh din exilul autoimpus în India. Se pare că încercarea sa de a traversa granița nu a avut succes, iar Bangladeshul a trimis o nouă cerere de extrădare a sa.",
-   "whyItMatters": "Hasina se confruntă cu o sentință de moarte în Bangladesh, iar încercarea ei de întoarcere a pus la încercare relațiile dintre India și Bangladesh.",
-   "location": "India/Bangladesh"
-  },
-  "15f38b00d8b4": {
-   "title": "Mișcarea condusă de studenți declară victorie în alegerile prezidențiale din Serbia",
-   "summary": "Radomir Saičić, profesor de chimie și candidat pentru Lista Studenților, a declarat victoria în alegerile prezidențiale din Serbia. Datele preliminare sugerează că a obținut un avans semnificativ, cu cifre raportate în jur de 82%–85% din voturi. Rezultatele oficiale nu au fost încă publicate.",
-   "whyItMatters": "Victoria subliniază hegemonia mișcării țării conduse de studenți, după triumful său parlamentar din octombrie.",
-   "location": "Serbia"
-  },
-  "48678f2a6d6c": {
-   "title": "Statele Unite atacă o instalație militară cubaneză; Trump avertizează: „Nu am terminat",
-   "summary": "Administrația Trump a anunțat un atac înainte de zori asupra unei instalații militare din Havana, afirmând că acțiunea a fost întreprinsă pentru a elimina programul ofensiv al Cubei privind dronele și rachetele. Președintele Trump a declarat, de asemenea, că SUA „nu au terminat” cu țara.",
-   "whyItMatters": "Măsura face parte dintr-o campanie în desfășurare a SUA împotriva Havanei.",
+  "7a7c07a24308": {
+   "title": "Atacul SUA asupra Cubei stârnește critici în Consiliul de Securitate al ONU",
+   "summary": "Statele Unite au efectuat o lovitură asupra Cubei, ceea ce a dus marți la o ședință de urgență a Consiliului de Securitate al ONU. În timpul întâlnirii, SUA și-au apărat acțiunea, în timp ce China i-a acuzat pe SUA că fac afirmații nefondate privind obiective militare din Cuba. Mai mulți membri, inclusiv China și Rusia, au avertizat că acțiunea SUA amenință ordinea internațională și ar putea încălca dreptul internațional.",
+   "whyItMatters": "Evenimentul a implicat marile puteri globale care dezbăteau legalitatea și implicațiile unei acțiuni militare americane împotriva unei națiuni suverane.",
    "location": "Cuba"
   },
-  "6dab0d0b5d36": {
-   "title": "Putin atribuie o defecțiune tehnică incursiunii rachetelor rusești în Finlanda",
-   "summary": "Președintele Rusiei, Vladimir Putin, i-a spus președintelui Finlandei, Alexander Stubb, că un rachetă de croazieră rusă care a intrat săptămâna trecută în spațiul aerian finlandez s-a datorat unei „defecțiuni tehnice“. Putin a declarat, de asemenea, că își regretă încălcarea spațiului aerian în timpul unui apel telefonic cu Stubb.",
-   "whyItMatters": "Incidentul a declanșat indignare diplomatică în rândul aliaților NATO și europeni.",
-   "location": "Finlanda"
+  "0921cafe67ed": {
+   "title": "Pompă de răcire pentru reparații a astronauților pe Stația Spațială Internațională",
+   "summary": "Astronauții NASA Anil Menon și Joshua Kutryk, de la Agenția Spațială Canadiană, au efectuat marți o a treia plimbare în spațiu pentru a înlocui o pompă de răcire defectă de pe Stația Spațială Internațională. Centrul de Control al Misiunii din Houston a declarat că pompa este operabilă și că verificările inițiale sunt pozitive.",
+   "whyItMatters": "Repararea a restabilit funcționalitatea deplină a uneia dintre cele două circuite externe de răcire ale stației spațiale.",
+   "location": null
   },
-  "bd42b45fe3af": {
-   "title": "Liderii mondiali condamnă atacul militar al SUA asupra Cubei ca încălcare a dreptului internațional",
-   "summary": "Liderii mondiali, inclusiv Africa de Sud, Franța și Regatul Unit, au exprimat îngrijorare sau condamnare cu privire la un atac militar al SUA asupra Cubei. Diverse surse afirmă că unele persoane consideră că atacurile reprezintă o încălcare a dreptului internațional. Democrații din Congres au promis, de asemenea, acțiuni.",
-   "whyItMatters": "Reacția internațională sugerează că evenimentul este suficient de semnificativ încât să determine apeluri la reținere și acțiune diplomatică pentru a preveni un conflict mai amplu.",
-   "location": "Cuba"
-  },
-  "9540d6ad4685": {
-   "title": "Sudanul declară Etiopia stat agresor din cauza atacurilor transfrontaliere",
-   "summary": "Sudanul a declarat Etiopia stat agresor, acuzând-o că facilitează atacurile transfrontaliere ale luptătorilor RSF în Sudan. Sudanul și-a retras trimisul din Etiopia și a solicitat o ședință de urgență a Consiliului de Securitate al ONU. Luptele au determinat mii de persoane să fugă de la graniță.",
-   "whyItMatters": "Escaladarea ridică temeri privind o nouă linie de front în războiul din Sudan, care durează aproape patru ani, amenințând peste 55.000 de refugiați și 150.000 de persoane strămutate.",
-   "location": "Sudanul și Etiopia"
-  },
-  "9205b6fc66d7": {
-   "title": "Un mort, cinci răniți în atacul cu armă de foc la un templu sikh din California",
-   "summary": "Duminică, a avut loc o împușcare la un templu sikh din French Camp, California de Nord. Autoritățile au raportat că un bărbat a murit și alți cinci au fost răniți în urma unei altercații la fața locului. Poliția a declarat că incidentul a fost izolat și nu a găsit dovezi ale unei prejudecăți religioase.",
+  "aac61f3615a0": {
+   "title": "Papa Leon primește la Vatican un cățeluș Chow Chow numit Max",
+   "summary": "Papa Leon l-a primit în Palatul Apostolic pe un cățeluș Chow Chow în vârstă de șase luni, pe nume Max. Cățelușul i-a fost oferit Papei în mod anonim ca cadou. Vaticanul a declarat că Max nu este animalul de companie personal al pontifului și că va fi îngrijit de membrii gospodăriei papale.",
    "whyItMatters": null,
-   "location": "California"
+   "location": "Vatican"
   },
-  "3545441bbd06": {
-   "title": "Ministerul Sănătății din Gaza raportează că numărul deceselor palestiniene ajunge la 75.000",
-   "summary": "Ministerul Sănătății din Gaza a declarat luni că numărul deceselor din Fâșia Gaza a ajuns la 75.000. Cifrele sunt legate de operațiunile militare desfășurate de Israel. Mii de persoane rămân dispărute sub dărâmături.",
+  "6772cafbfed9": {
+   "title": "Mongolia îl înalță pe un copil de 11 ani pe tron ca nou lider spiritual budist",
+   "summary": "Un băiat de 11 ani a fost întronat ca noul lider spiritual al budismului tibetan din Mongolia, cunoscut sub numele de Bogd. Dalai Lama l-a recunoscut public pe copil ca fiind cel mai recent din linia Bogd în 2023. Procesul de selecție este asociat cu tensiuni geopolitice care implică China.",
+   "whyItMatters": "Selectarea liderilor în budismul tibetan este o problemă politică extrem de disputată, care implică China și Dalai Lama.",
+   "location": "Mongolia"
+  },
+  "70332d4a3ab5": {
+   "title": "Houthii susțin că au atacat obiective energetice saudite în contextul tensiunilor din Marea Roșie",
+   "summary": "Houthii yemeniți susțin că au atacat instalații energetice din regiunile sudice ale Arabiei Saudite, inclusiv o stație de pompare Aramco în apropiere de Yanbu. Houthii susțin, de asemenea, atacuri asupra obiectivelor energetice saudite, avertizând porturile din Marea Roșie. Arabia Saudită nu a comentat aceste afirmații.",
    "whyItMatters": null,
+   "location": "Yemen și Arabia Saudită"
+  },
+  "78f60fb7024d": {
+   "title": "Se raportează că numărul deceselor din Gaza depășește 75.000",
+   "summary": "Ministerul Sănătății din Gaza raportează că numărul deceselor din Gaza a depășit 75.000. Această cifră este menționată de autoritatea sanitară, care precizează de asemenea că acest bilanț nu include decesele cauzate de frig, subnutriție, boală, vreme severă sau prăbușiri de clădiri.",
+   "whyItMatters": "Reperul marchează un moment semnificativ în conflictul în curs dintre Israel și Hamas.",
    "location": "Gaza"
   },
-  "91b7b2d11ce8": {
-   "title": "Singapur acuză Megaspeed pentru presupusa contrabandă de cipuri Nvidia",
-   "summary": "Singapore a devenit prima țară care a aplicat o taxă Megaspeed într-un caz ce implică transferuri presupuse ilegale de cipuri AI Nvidia. Autoritățile din SUA investighează Megaspeed din 2024 în legătură cu posibile încălcări ale controalelor asupra exporturilor.",
-   "whyItMatters": null,
-   "location": "Singapur"
+  "3e76380dd8e0": {
+   "title": "Trump raportează „discuții extrem de bune” între SUA și Cuba",
+   "summary": "Președintele SUA, Donald Trump, a declarat că secretarul de stat Marco Rubio purtă discuții cu oficiali cubanezi. Trump a descris discuțiile drept „extrem de bune” în timpul unei întâlniri la cină cu lideri din America Latină.",
+   "whyItMatters": "Trump a afirmat că atacul SUA era justificat, deoarece armele cubaneze reprezentau o „amenințare nouă și mortală” pentru SUA.",
+   "location": "Cuba"
   },
-  "1f228bb96aea": {
-   "title": "Trump refuză să semneze proiectul de lege american privind controlul exporturilor de cipuri AI",
-   "summary": "Donald Trump a declarat că nu va semna un proiect de lege care impune limite mai stricte privind exportul de cipuri AI, susținând că acesta ar dăuna relației SUA cu China. În ciuda acestui fapt, el a indicat că legislația va merge mai departe fără semnătura sa. Se preconizează că noua lege americană privind controlul exportului de cipuri va stârni proteste din partea Beijingului.",
-   "whyItMatters": "Noua lege privind controlul exporturilor este privită de analiști ca o probă pentru stabilitatea strategică sino-americană.",
-   "location": "Statele Unite"
+  "3caea26c20f3": {
+   "title": "Putin își cere scuze pentru intrarea rachetei rusești în spațiul aerian finlandez",
+   "summary": "Președintele Rusiei, Vladimir Putin, a declarat că o rachetă rusă a pătruns în spațiul aerian finlandez din cauza unei „defecțiuni tehnice“. Președintele Finlandei, Alexander Stubb, a declarat că Putin a emis o scuză rară cu privire la incident.",
+   "whyItMatters": "Evenimentul a avut loc într-un moment în care Europa se află, potrivit relatărilor, într-o stare de tensiune.",
+   "location": "Finlanda"
+  },
+  "5ef4370e3045": {
+   "title": "Agitații în Bangladesh după încercarea eșuată de întoarcere a lui Sheikh Hasina",
+   "summary": "Violențele au izbucnit într-un sfert din cele 64 de districte ale Bangladeshului după anunțarea întoarcerii planificate din India a fostei prim-ministre Sheikh Hasina. Autoritățile au raportat că numărul victimelor morților din tulburări a crescut la cel puțin 17 persoane în ultimele trei zile, producându-se confruntări, incendii provocate și acte de vandalism.",
+   "whyItMatters": "Incidentul a stârnit atenție asupra calculelor politice ale Indiei în Bangladesh și a dus la apeluri pentru extrădarea formală a lui Hasina, ca aceasta să fie adusă în fața justiției.",
+   "location": "Bangladesh"
+  },
+  "ff01b838a9d4": {
+   "title": "Rusia și Ucraina vor schimba prizonierii de război",
+   "summary": "Rusia și Ucraina urmează să schimbe prizonieri de război. Rapoartele indică faptul că vor fi schimbați între 700 și 1.400 de persoane pe 30 și 31 decembrie.",
+   "whyItMatters": null,
+   "location": "Ucraina"
   }
  }
 }

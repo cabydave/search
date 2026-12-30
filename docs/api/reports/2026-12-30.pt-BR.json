@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2026-12-30",
+ "overview": "Os eventos globais de hoje incluem tensões internacionais em torno de um ataque dos EUA a Cuba e desenvolvimentos militares contínuos no Oriente Médio. Outras notícias importantes abordam missões espaciais, mudanças políticas na Mongólia e trocas diplomáticas entre nações.",
+ "events": {
+  "7a7c07a24308": {
+   "title": "Ataque dos EUA a Cuba gera críticas no Conselho de Segurança da ONU",
+   "summary": "Os Estados Unidos realizaram um ataque a Cuba, o que levou a uma sessão de emergência do Conselho de Segurança da ONU na terça-feira. Durante a reunião, os EUA defenderam sua ação, enquanto a China acusou os EUA de fazer alegações infundadas sobre instalações militares em Cuba. Vários membros, incluindo a China e a Rússia, alertaram que a ação dos EUA ameaça a ordem internacional e pode violar o direito internacional.",
+   "whyItMatters": "O evento envolveu as principais potências globais debatendo a legalidade e as implicações de uma ação militar dos EUA contra uma nação soberana.",
+   "location": "Cuba"
+  },
+  "0921cafe67ed": {
+   "title": "Bombas de Resfriamento de Reparo de Astronauta na Estação Espacial Internacional",
+   "summary": "Os astronautas da NASA Anil Menon e Joshua Kutryk, da Agência Espacial Canadense, realizaram uma terceira caminhada espacial na terça-feira para substituir uma bomba de resfriamento quebrada na Estação Espacial Internacional. O Controle de Missão em Houston informou que a bomba está operacional e que as verificações iniciais são positivas.",
+   "whyItMatters": "O reparo restaurou a funcionalidade total de um dos dois circuitos externos de resfriamento da estação espacial.",
+   "location": null
+  },
+  "aac61f3615a0": {
+   "title": "Papa Leão Recebe Filhote de Chow Chow Chamado Max no Vaticano",
+   "summary": "O Papa Leão acolheu no Palácio Apostólico um filhote de Chow Chow com seis meses de idade chamado Max. O filhote foi dado ao Papa de forma anônima como presente. O Vaticano declarou que Max não é o animal de estimação pessoal do pontífice e será cuidado por membros da casa papal.",
+   "whyItMatters": null,
+   "location": "Vaticano"
+  },
+  "6772cafbfed9": {
+   "title": "Mongólia entroniza criança de 11 anos como novo líder espiritual budista",
+   "summary": "Um menino de 11 anos foi entronizado como o novo líder espiritual do budismo tibetano na Mongólia, conhecido como Bogd. O Dalai Lama reconheceu publicamente a criança como o mais recente da linhagem dos Bogds em 2023. O processo de seleção está associado à tensão geopolítica envolvendo a China.",
+   "whyItMatters": "A seleção de líderes no budismo tibetano é uma questão política altamente disputada que envolve a China e o Dalai Lama.",
+   "location": "Mongólia"
+  },
+  "70332d4a3ab5": {
+   "title": "Houthis Afirmam Ataques a Instalações de Energia da Arábia Saudita em Meio a Tensões no Mar Vermelho",
+   "summary": "Os houthis iemenitas afirmam ter atacado instalações de energia em regiões do sul da Arábia Saudita, incluindo uma estação de bombeamento da Aramco perto de Yanbu. Os houthis também afirmam ter realizado ataques a locais de energia sauditas, alertando portos no Mar Vermelho. A Arábia Saudita não comentou as alegações.",
+   "whyItMatters": null,
+   "location": "Iêmen e Arábia Saudita"
+  },
+  "3e76380dd8e0": {
+   "title": "Trump relata 'conversas extremamente boas' entre EUA e Cuba",
+   "summary": "O presidente dos EUA, Donald Trump, declarou que o secretário de Estado, Marco Rubio, está mantendo conversas com autoridades cubanas. Trump descreveu as discussões como \"extremamente boas\" durante um jantar com líderes latino-americanos.",
+   "whyItMatters": "Trump afirmou que o ataque dos EUA era justificado porque as armas cubanas representavam uma \"nova e mortal ameaça\" aos EUA.",
+   "location": "Cuba"
+  },
+  "3caea26c20f3": {
+   "title": "Putin se desculpa por míssil russo entrar no espaço aéreo finlandês",
+   "summary": "O presidente russo, Vladimir Putin, declarou que um míssil russo entrou no espaço aéreo finlandês devido a uma \"falha técnica\". O presidente finlandês, Alexander Stubb, afirmou que Putin fez um pedido raro de desculpas em relação ao incidente.",
+   "whyItMatters": "O evento ocorreu enquanto a Europa estaria tensa, segundo relatos.",
+   "location": "Finlândia"
+  },
+  "5ef4370e3045": {
+   "title": "Inquietação em Bangladesh após tentativa fracassada de retorno de Sheikh Hasina",
+   "summary": "A violência eclodiu em um quarto dos 64 distritos de Bangladesh após o anúncio do retorno planejado da ex-primeira-ministra Sheikh Hasina da Índia. As autoridades informaram que o número de mortos nos tumultos havia subido para pelo menos 17 pessoas nos últimos três dias, com confrontos, incêndios criminosos e atos de vandalismo ocorrendo.",
+   "whyItMatters": "O incidente gerou escrutínio sobre os cálculos políticos da Índia em Bangladesh e levou a apelos pela extradição formal de Hasina para que ela enfrente a justiça.",
+   "location": "Bangladesh"
+  },
+  "ff01b838a9d4": {
+   "title": "Rússia e Ucrânia vão trocar prisioneiros de guerra",
+   "summary": "Rússia e Ucrânia estão prestes a trocar prisioneiros de guerra. Relatos indicam que entre 700 e 1.400 pessoas serão trocadas nos dias 30 e 31 de dezembro.",
+   "whyItMatters": null,
+   "location": "Ucrânia"
+  }
+ }
+}
