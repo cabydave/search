@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-30",
- "overview": "A mai globális események közé tartoznak az Egyesült Államok Kuba elleni támadását körülvevő nemzetközi feszültségek, valamint a Közel-Keleten folyamatban lévő katonai fejlemények. A többi jelentős hír között szerepelnek a űrmissziók, a mongóliai politikai változások és az országok közötti diplomáciai kapcsolatok.",
+ "date": "2026-12-31",
+ "overview": "A mai globális események közé tartoznak Oroszország és Ukrajna közötti folyamatban lévő katonai műveletek, valamint az Egyesült Államokban és Észak-Koreában zajló politikai fejlemények. A jelentések részletesen ismertetik a New Mexicóban történt korábbi visszaélésekkel kapcsolatos vizsgálatokat, valamint Kaliforniát érintő súlyos időjárási viszonyokat. Több magas rangú személy nyilatkozatot tett a nemzetközi kapcsolatokról és a belügyekről.",
  "events": {
-  "7a7c07a24308": {
-   "title": "Az Egyesült Államok kubai támadása bírálatot vált ki az ENSZ Biztonsági Tanácsában",
-   "summary": "Az Egyesült Államok támadást hajtott végre Kubán, ami kedden az ENSZ Biztonsági Tanácsa vészhelyzeti üléséhez vezetett. Az ülés során az Egyesült Államok védelmezte intézkedését, míg Kína azt vádolta az Egyesült Államokat, hogy alaptalan állításokat tesz Kubában található katonai létesítményekkel kapcsolatban. Több tag, köztük Kína és Oroszország, figyelmeztetett, hogy az Egyesült Államok intézkedése fenyegeti a nemzetközi rendet, és megsértheti a nemzetközi jogot.",
-   "whyItMatters": "Az esemény során a fő globális hatalmak vitatták meg egy amerikai katonai akció jogszerűségét és következményeit egy szuverén nemzet ellen.",
-   "location": "Kuba"
-  },
-  "0921cafe67ed": {
-   "title": "Űrhajós-javító hűtőszivattyú a Nemzetközi Űrállomáson",
-   "summary": "A NASA-asztronauták, Anil Menon és Joshua Kutryk, a Kanadai Űrügynökségtől, kedden harmadik űrsétát végeztek az Nemzetközi Űrállomáson egy törött hűtőszivattyú cseréjére. A Houstonban működő küldetésirányító központ közölte, hogy a szivattyú működik, és az első ellenőrzések kedvezőek.",
-   "whyItMatters": "A javítás visszaállította a teljes működőképességet a űrállomás két külső hűtőköri egyikében.",
-   "location": null
-  },
-  "aac61f3615a0": {
-   "title": "II. Leó pápa fogadja a Max nevű csau-csau kölyköt a Vatikánban",
-   "summary": "X. Leó pápa a Six Months-old Chow Chow-cuccot, Maxet fogadta be az Apostoli Palotába. A cuccot anonim módon ajándékba adták a pápának. A Vatikán közölte, hogy Max nem a pápa személyes kedvence, és a pápai háztartás tagjai gondoskodnak róla.",
-   "whyItMatters": null,
-   "location": "Vatikán"
-  },
-  "6772cafbfed9": {
-   "title": "Mongólia 11 éves gyermeket ültet trónra új buddhista szellemi vezetőként",
-   "summary": "Egy 11 éves fiút ültettek trónra Mongóliában a tibeti buddhizmus új spirituális vezetőjeként, akit Bogdnak neveznek. A Dalai Láma 2023-ban nyilvánosan elismerte a gyermeket a Bogd-ágon belüli legújabb tagként. A kiválasztási folyamat Kínát érintő geopolitikai feszültséggel jár együtt.",
-   "whyItMatters": "A vezetők kiválasztása a tibeti buddhizmusban szoros vitát kiváltó politikai kérdés, amely Kínát és a dalait lámát érinti.",
-   "location": "Mongólia"
-  },
-  "70332d4a3ab5": {
-   "title": "A hútik támadásokat állítanak saúdi energialétesítmények ellen a Vörös-tengeri feszültségek közepette",
-   "summary": "A jemeni húsziak azt állítják, hogy támadtak energiailletőségeket Szaúd-Arábia déli régióiban, köztük egy Yanbu melletti Aramco-szivattyúállomást. A húsziak azt is állítják, hogy támadásokat hajtottak végre szaúdi energiailletőségeken, figyelmeztetve a Vörös-tengeri kikötőket. Szaúd-Arábia nem kommentálta az állításokat.",
-   "whyItMatters": null,
-   "location": "Jemen és Szaúd-Arábia"
-  },
-  "78f60fb7024d": {
-   "title": "A Gázában jelentett halálos áldozatok száma meghaladhatja a 75 000-et",
-   "summary": "A Gázai Egészségügyi Minisztérium jelenti, hogy a halálos áldozatok száma Gázában meghaladta a 75 000-et. Ezt az adatot az egészségügyi hatóság is idézi, amely azt is megjegyzi, hogy a számítás nem tartalmazza a hideg, a táplálkozási elégtelenség, a betegség, a súlyos időjárás vagy a épületek összeomlása miatti haláleseteket.",
-   "whyItMatters": "A mérföldkő jelentős pontot jelent az Izrael és a Hamász között folyó konfliktusban.",
-   "location": "Gázai övezet"
-  },
-  "3e76380dd8e0": {
-   "title": "Trump „rendkívül jó tárgyalásokról” számol be az Egyesült Államok és Kuba között",
-   "summary": "Az Egyesült Államok elnöke, Donald Trump azt nyilatkozta, hogy Marco Rubio külügyminiszter tárgyalásokat folytat kubai tisztviselőkkel. Trump „rendkívül jóknak” nevezte a megbeszéléseket egy latin-amerikai vezetők részvételével tartott vacsoraülésen.",
-   "whyItMatters": "Trump azt állította, hogy az Egyesült Államok támadása igazolható volt, mert a kubai fegyverek „új és halálos fenyegetést” jelentettek az Egyesült Államok számára.",
-   "location": "Kuba"
-  },
-  "3caea26c20f3": {
-   "title": "Putyin bocsánatot kér azért, hogy orosz rakéta belépett a finn légtérbe",
-   "summary": "Oroszország elnöke, Vlagyimir Putyin azt nyilatkozta, hogy egy orosz rakéta „technikai hiba” miatt belépett a finn légtérbe. Finnország elnöke, Alexander Stubb azt nyilatkozta, hogy Putyin ritka bocsánatkérést tett közzé az esemény kapcsán.",
-   "whyItMatters": "Az esemény akkor történt, amikor Európa állítólag feszült.",
-   "location": "Finnország"
-  },
-  "5ef4370e3045": {
-   "title": "Zavargások Bangladesben Sheikh Hasina kudarcot vallott visszatérési kísérlete után",
-   "summary": "Erőszak tört ki Bangladesz 64 járata közül egy negyedében azután, hogy bejelentették a korábbi miniszterelnök, Sheikh Hasina tervezett visszatérését Indiából. A hatóságok jelentették, hogy a zavargások áldozatainak száma az elmúlt három napban legalább 17-re nőtt, és összetűzések, tüzet okozó cselekmények, valamint vandálizmus történt.",
-   "whyItMatters": "Az esemény kritikai vizsgálatot váltott ki India bangladesi politikai számításaival kapcsolatban, és ahhoz vezetett, hogy felhívások hangzottak el Hasina hivatalos kiadatására, hogy bíróság elé álljon.",
-   "location": "Bangladesz"
-  },
-  "ff01b838a9d4": {
-   "title": "Oroszország és Ukrajna hadifoglyokat cserélnek",
-   "summary": "Oroszország és Ukrajna háborús foglyokat készül cserélni. Jelentések szerint december 30-án és 31-én 700-től 1400 főig terjedő számú személyt cserélnek át.",
+  "331a0b3ad15a": {
+   "title": "Orosz csapások érik Ukrajnát az újévi fegyverszünet kezdete előtt",
+   "summary": "Egy orosz tűzzápor több ukrán régiót ért, széles körű áramkimaradásokat okozva, köztük a fővárosban, Kijevben is. A támadások néhány órával azelőtt történtek, hogy az Oroszország és Ukrajna közötti rövid újévi fegyverszünet a foglyok kicserélését követően hatályba lépett. Mindkét fél a fegyverszünet előtt támadásokat indított.",
    "whyItMatters": null,
    "location": "Ukrajna"
+  },
+  "0bf7306794a8": {
+   "title": "Férfit gyilkossággal vádolnak miután egy épület összeomlása nyolc embert ölt Németországban",
+   "summary": "A német rendőrség gyilkossággal vádolta meg egy 56 éves lakost miután egy tűz okozta egy négyemeletes lakóépület összeomlását Leverkusenben. A hatóságok vizsgálják azt a lehetőséget, hogy a gyanúsított szándékosan okozott robbanást, és sérült állapotban találták meg a helyszín közelében.",
+   "whyItMatters": "Az esemény halálos épületösszeomlást és azt követő, lehetséges szándékos cselekményekre irányuló vizsgálatot foglalt magában.",
+   "location": "Németország"
+  },
+  "0381af071c6a": {
+   "title": "Kim Dzsong Un összekapcsolja az Egyesült Államok kubai lépéseit Észak-Korea katonai terjeszkedésével",
+   "summary": "Észak-Korea vezetője, Kim Dzsong Un bírálta az Egyesült Államok kubai lépéseit, beleértve a szigeten végrehajtott támadásokat is. A Legfelsőbb Népi Gyűlés előtt tartott beszédében Kim azt mondta, hogy az Egyesült Államok politikája okot adott Észak-Koreának arra, hogy bővítse nukleáris arzenálját. Pozitív érzelmeket is kifejezett Donald Trump elnök iránt.",
+   "whyItMatters": "Kim Dzsong Un az eseményt arra használta, hogy igazolja Észak-Korea katonai terjeszkedését, és bírálta az Egyesült Államokat azért, mert destabilizálja a nemzetközi rendet.",
+   "location": "Észak-Korea"
+  },
+  "e2fb81111904": {
+   "title": "A New Mexico jelentés elítéli, hogy nem vizsgálták az Epstein ranchján történt visszaéléseket",
+   "summary": "A New Mexico Survivors Truth Commission közzétett egy jelentést, amely részletesen ismerteti a helyi hatóságok kudarcait abban, hogy vizsgálják a Jeffrey Epstein Zorro Ranch-ján feltételezett emberkereskedelemet és szexuális visszaélést. A vizsgálat megállapította, hogy a munkatársak fiatal nőket láttak a ranchon, de nem hitték, hogy bajban vannak, és egy nyomozó, aki 2011-ben egy olyan lányt talált, aki szerinte még nem érte el a serdülőkorhatárt, nem kapott választ az FBI-tól.",
+   "whyItMatters": "A jelentés elítéli a tisztviselőket azért, mert nem léptek tovább a kereskedelemmel és a szexuális visszaéléssel kapcsolatos bejelentésekkel kapcsolatban, rámutatva arra, hogy sem Epstein, sem vádolt társbűnözői nem lettek büntetőeljárás alá vontak New Mexikóban elkövetett állítólagos szexuális visszaélés miatt.",
+   "location": "Új-Mexikó"
+  },
+  "1f5688cfa46f": {
+   "title": "Trump védi az Egyesült Államok kubai támadását, miközben „rendkívül jó tárgyalásokra” hivatkozik",
+   "summary": "Donald Trump elnök védelmezte az Egyesült Államok kubai hajógyár elleni támadását, és azt mondta, hogy a támadás indokolt volt, mert a létesítmény „nagyon erőteljes” fegyvereket gyártott. Trump azt is megjegyezte, hogy Marco Rubio külügyminiszter „rendkívül jó tárgyalásokat” folytat nevük nem említett kubai tisztviselőkkel.",
+   "whyItMatters": "Az amerikai elnök ragaszkodott ahhoz, hogy a támadás szükséges volt Kuba katonai fenyegetése miatt, nemzetközi elítélése ellenére.",
+   "location": "Kuba"
+  },
+  "9bdfc9c0d663": {
+   "title": "Philomena Lee, akinek fiáért folytatott keresése film ihletet adott, 93 éves korában elhal",
+   "summary": "Philomena Lee, egy ír anya 93 éves korában elhunyt. A fiú utáni keresése, akiről az adósság miatt kénytelen volt lemondani az örökbeadás érdekében, egy Oscar-jelölt filmet ihletett.",
+   "whyItMatters": "Lee története hozzájárult ahhoz, hogy számonkérés induljon Írország kényszerelhelyezéseiről, és valós változásokhoz vezetett.",
+   "location": "Anglia"
+  },
+  "36492c2b0448": {
+   "title": "A Kreml szerint januárban lehetségesek az Egyesült Államok által koordinált új békétárgyalások Ukrajnával",
+   "summary": "Egy kremli tanácsadó azt nyilatkozta, hogy az Oroszország és Ukrajna közötti, az Egyesült Államok által koordinált béketárgyalások új fordulója januárban megtörténhet Vlagyimir Putyin elnök és Donald Trump elnök telefonbeszélgetése után. Az Egyesült Államok által közvetített tárgyalások első fordulója novemberben Abu-Dzabiban zajlott, de nem vezetett áttöréshez, és a harcok folytatódtak.",
+   "whyItMatters": null,
+   "location": "Ukrajna"
+  },
+  "4c05a9917392": {
+   "title": "Erős téli vihar árvizeket és hóviharokat hoz Kaliforniába",
+   "summary": "Egy erős, többnapos viharszisztéma érinti Kaliforniát, hóviharokat hozva a Sierra Nevada-hegységbe, és árvizeket okozva Észak-Kalifornia városaiban. A vihar miatt autók maradtak útközben, üzletek sérültek meg, ami árvízi és lavinavédelmi figyelmeztetésekhez vezetett.",
+   "whyItMatters": "A vihar miatt megszüntették Los Angeles fő újévi esti ünnepségét.",
+   "location": "Kalifornia"
+  },
+  "1eb759b1ad8f": {
+   "title": "A Gucci vezérigazgatója elnézést kér amiatt, hogy a legfontosabb ügyfeleket „őrülteknek” nevezte és azt mondta, hogy „tehenekként tejet szopnak belőlük”",
+   "summary": "A Kering vezérigazgatója, Luca de Meo bocsánatot kért miután a Gucci munkavállalóihoz intézett kijelentéseiiben a nagy pénzeket költeni szokott luxusfogyasztókat „őrülteknek” nevezte, akiket a cég „tehenekként megfejett”. A kijelentéseket egy, nemrég tartott munkavállalói találkozón felvett, kiszivárgott videóban tette.",
+   "whyItMatters": "A vita miatt a Kering részvényei zuhantak, és fenyegeti a márkáéletre keltésére irányuló erőfeszítéseket.",
+   "location": "Franciaország"
+  },
+  "7dc9045969ad": {
+   "title": "A brazil Legfelsőbb Bíróság bírája elutasítja Bolsonaro büntetésének csökkentését",
+   "summary": "A brazil Legfelsőbb Bíróság egyik bírája, Alexandre de Moraes elutasította Jair Bolsonaro volt elnök azt a kérelmét, hogy csökkentsék 27 éves börtönbüntetését államcsíny tervezése miatt. A döntést szerdán hozták meg, és a teljes büntetést fenntartották, annak ellenére, hogy jóváhagytak egy olyan törvényt, amelynek célja az ilyen büntetések csökkentése volt.",
+   "whyItMatters": null,
+   "location": "Brazília"
   }
  }
 }

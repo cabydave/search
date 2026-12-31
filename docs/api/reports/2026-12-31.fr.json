@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2026-12-31",
+ "overview": "Les événements mondiaux de la journée comprennent des actions militaires en cours entre la Russie et l'Ukraine, ainsi que des développements politiques aux États-Unis et en Corée du Nord. Des rapports détaillent des enquêtes sur d'anciens abus au Nouveau-Mexique et des conditions météorologiques extrêmes touchant la Californie. Plusieurs personnalités de premier plan ont fait des déclarations concernant les relations internationales et les affaires intérieures.",
+ "events": {
+  "331a0b3ad15a": {
+   "title": "Des frappes russes touchent l'Ukraine avant le début du cessez-le-feu de fin d'année",
+   "summary": "Un barrage russe a frappé plusieurs régions de l'Ukraine, provoquant des coupures d'électricité généralisées, y compris dans la capitale, Kyiv. Les frappes ont eu lieu quelques heures avant l'entrée en vigueur d'une brève trêve du Nouvel An entre la Russie et l'Ukraine, après un échange de prisonniers. Les deux parties ont lancé des frappes en vue du cessez-le-feu.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "0bf7306794a8": {
+   "title": "Un homme accusé de meurtre après l'effondrement d'un bâtiment ayant fait huit morts en Allemagne",
+   "summary": "La police allemande a inculpé un résident de 56 ans pour meurtre, après qu'un incendie a provoqué l'effondrement d'un immeuble d'appartements de quatre étages à Leverkusen. Les autorités enquêtent sur la possibilité que le suspect ait délibérément provoqué une explosion ; il a été retrouvé blessé près du site.",
+   "whyItMatters": "L'incident a impliqué l'effondrement fatal d'un bâtiment, suivi d'une enquête sur d'éventuels actes intentionnels.",
+   "location": "Allemagne"
+  },
+  "0381af071c6a": {
+   "title": "Kim Jong Un relie les actions des États-Unis à Cuba à l'expansion militaire de la Corée du Nord",
+   "summary": "Le dirigeant nord-coréen Kim Jong Un a critiqué les actions des États-Unis à Cuba, y compris les frappes contre l'île. Dans un discours devant l'Assemblée populaire suprême, Kim a déclaré que la politique américaine fournissait une raison à la Corée du Nord d'étendre son arsenal nucléaire. Il a également exprimé des sentiments positifs envers le président Donald Trump.",
+   "whyItMatters": "Kim Jong Un a utilisé cet événement pour justifier l'expansion militaire de la Corée du Nord et a critiqué les États-Unis pour avoir déstabilisé l'ordre international.",
+   "location": "Corée du Nord"
+  },
+  "e2fb81111904": {
+   "title": "Rapport du Nouveau-Mexique condamne l'absence d'enquête sur les abus au ranch d'Epstein",
+   "summary": "Une commission de vérité sur les survivants du Nouveau-Mexique a publié un rapport détaillant les manquements des autorités locales à enquêter sur des allégations de traite et d'abus sexuels au ranch Zorro de Jeffrey Epstein. L'enquête a révélé que le personnel avait vu de jeunes femmes au ranch mais ne pensait pas qu'elles étaient en difficulté, et qu'un détective qui avait rencontré une fille qu'il estimait mineure en 2011 n'avait reçu aucune réponse du FBI.",
+   "whyItMatters": "Le rapport condamne les responsables pour ne pas avoir donné suite aux signalements de traite et d'abus sexuels, soulignant que ni Epstein ni ses co-conspirateurs accusés n'ont été poursuivis pour des présumés abus sexuels au Nouveau-Mexique.",
+   "location": "Nouveau-Mexique"
+  },
+  "1f5688cfa46f": {
+   "title": "Trump défend la frappe américaine contre Cuba tout en évoquant des « entretiens extrêmement positifs ",
+   "summary": "Le président Donald Trump a défendu une frappe américaine contre un chantier naval cubain, affirmant que l'attaque était justifiée car le site produisait des armes « très puissantes ». Trump a également déclaré que le secrétaire d'État Marco Rubio tenait des « discussions extrêmement positives » avec des responsables cubains non nommés.",
+   "whyItMatters": "Le président américain a insisté sur le fait que l'attaque était nécessaire en raison d'une menace militaire de la part de Cuba, malgré la condamnation internationale.",
+   "location": "Cuba"
+  },
+  "9bdfc9c0d663": {
+   "title": "Philomena Lee, dont la quête de son fils a inspiré un film, meurt à 93 ans",
+   "summary": "Philomena Lee, une mère irlandaise, est décédée à l'âge de 93 ans. Sa quête du fils qu'elle avait été contrainte de donner en adoption a inspiré un film nominé aux Oscars.",
+   "whyItMatters": "L'histoire de Lee a contribué à déclencher un examen critique des adoptions forcées en Irlande et a entraîné des changements concrets dans la réalité.",
+   "location": "Angleterre"
+  },
+  "36492c2b0448": {
+   "title": "Le Kremlin affirme que de nouvelles négociations de paix coordonnées par les États-Unis avec l'Ukraine pourraient avoir lieu en janvier",
+   "summary": "Un collaborateur du Kremlin a déclaré qu'un nouveau cycle de pourparlers de paix entre la Russie et l'Ukraine, coordonnés par les États-Unis, pourrait avoir lieu en janvier, à la suite d'un appel téléphonique entre le président Vladimir Poutine et le président Donald Trump. Le premier cycle de pourparlers facilités par les États-Unis s'est tenu à Abou Dabi en novembre, mais n'a pas abouti à une percée, et les combats se sont poursuivis.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "4c05a9917392": {
+   "title": "Une puissante tempête hivernale provoque des inondations et des tempêtes de neige en Californie",
+   "summary": "Un puissant système orageux de plusieurs jours affecte la Californie, apportant des tempêtes de neige dans les montagnes de la Sierra Nevada et inondant des villes du nord de la Californie. La tempête a entraîné des voitures bloquées et endommagé des entreprises, ce qui a donné lieu à des alertes aux inondations et aux avalanches.",
+   "whyItMatters": "La tempête a entraîné l'annulation de la principale célébration du réveillon du Nouvel An à Los Angeles.",
+   "location": "Californie"
+  },
+  "1eb759b1ad8f": {
+   "title": "Le PDG de Gucci s'excuse d'avoir qualifié ses meilleurs clients de « fous » et de « les traire comme des vaches ",
+   "summary": "Le PDG de Kering, Luca de Meo, s'est excusé après des propos tenus devant les employés de Gucci, dans lesquels il qualifiait les consommateurs de luxe dépensiers de « fous » que l'entreprise aurait « traînés comme des vaches ». Ces propos figuraient dans une vidéo fuite, filmée lors d'une récente réunion d'employés.",
+   "whyItMatters": "La controverse a entraîné une baisse des actions de Kering et menace les efforts visant à relancer la marque.",
+   "location": "France"
+  },
+  "7dc9045969ad": {
+   "title": "Juge de la Cour suprême du Brésil rejette la réduction de peine pour Bolsonaro",
+   "summary": "Un juge de la Cour suprême brésilienne, Alexandre de Moraes, a rejeté une demande de l'ancien président Jair Bolsonaro visant à réduire sa peine de 27 ans pour complot visant à renverser le gouvernement. La décision a été rendue mercredi, confirmant la peine intégrale malgré l'adoption d'une loi destinée à réduire de telles sanctions.",
+   "whyItMatters": null,
+   "location": "Brésil"
+  }
+ }
+}

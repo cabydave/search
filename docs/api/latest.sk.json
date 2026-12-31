@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2026-12-30",
- "overview": "Medzi globálne udalosti dňa patrí medzinárodné napätie okolo amerického útoku na Kubu a pokračujúce vojenské vývoje na Blízkom východe. Ďalšie významné správy sa zaoberajú vesmírnymi misiami, politickými zmenami v Mongolsku a diplomatickými výmenami medzi krajinami.",
+ "date": "2026-12-31",
+ "overview": "Medzi globálne udalosti tohto dňa patria prebiehajúce vojenské akcie medzi Ruskom a Ukrajinou spolu s politickým vývojom v Spojených štátoch a Severnej Kórei. Správy podrobne opisujú vyšetrovania minulých zneužívaní v Novom Mexiku a extrémnych poveternostných podmienok ovplyvňujúcich Kaliforniu. Niekoľko významných osobností sa vyjadrilo k medzinárodným vzťahom a domácim záležitostiam.",
  "events": {
-  "7a7c07a24308": {
-   "title": "Úder USA na Kubu vyvoláva kritiku v Bezpečnostnej rade OSN",
-   "summary": "Spojené štáty uskutočnili úder na Kubu, čo viedlo v utorok k mimoriadnemu zasadnutiu Bezpečnostnej rady OSN. Počas stretnutia USA obhajovali svoj čin, zatiaľ čo Čína obvinila USA, že vznášajú neopodstatnené tvrdenia týkajúce sa vojenských objektov na Kube. Niekoľko členov vrátane Číny a Ruska varovalo, že čin USA ohrozuje medzinárodný poriadok a môže porušiť medzinárodné právo.",
-   "whyItMatters": "Podujatie zahŕňalo veľké svetové mocnosti, ktoré diskutovali o zákonnosti a dôsledkoch vojenskej akcie USA proti suverénnej krajine.",
-   "location": "Kuba"
-  },
-  "0921cafe67ed": {
-   "title": "Astronautská opravná chladiaca pumpa na Medzinárodnej vesmírnej stanici",
-   "summary": "Astronauti NASA Anil Menon a Joshua Kutryk z Kanadskej vesmírnej agentúry uskutočnili v utorok tretiu výstup do vesmíru s cieľom vymeniť poškodenú chladiacu pumpu na Medzinárodnej vesmírnej stanici. Riadenie misie v Houstone uviedlo, že pumpa funguje a počiatočné kontroly sú pozitívne.",
-   "whyItMatters": "Oprava obnovila plnú funkčnosť jedného z dvoch vonkajších chladiacich okruhov vesmírnej stanice.",
-   "location": null
-  },
-  "aac61f3615a0": {
-   "title": "Pápež Lev privíta šteniatko čau-čau menom Max vo Vatikáne",
-   "summary": "Pápež Lev privítal v Apoštolskom paláci šesťmesačné šteniatko plemena čau-čau menom Max. Šteniatko bolo pápežovi anonymne darované ako dar. Vatikán uviedol, že Max nie je osobným miláčikom pontifika a oňho sa budú starať členovia pápežskej domácnosti.",
-   "whyItMatters": null,
-   "location": "Vatikán"
-  },
-  "70332d4a3ab5": {
-   "title": "Húsíti tvrdia, že zaútočili na saudské energetické objekty v čase napätia v Červenom mori",
-   "summary": "Jemenskí Húsí tvrdia, že zaútočili na energetické zariadenia v južných regiónoch Saudskej Arábie, vrátane čerpacej stanice Aramco blízko Yanbu. Húsí tiež tvrdia, že zaútočili na saudské energetické objekty a varujú prístavy v Červenom mori. Saudská Arábia sa k týmto tvrdeniam nevyjadrila.",
-   "whyItMatters": null,
-   "location": "Jemen a Saudská Arábia"
-  },
-  "78f60fb7024d": {
-   "title": "Počet obetí v Gaze podľa správ presahuje 75 000",
-   "summary": "Ministerstvo zdravotníctva v Gaze hlásí, že počet úmrtí v Gaze prekročil 75 000. Toto číslo uvádza zdravotný orgán, ktorý tiež poznamenáva, že tento počet nezahŕňa úmrtia spôsobené chladom, podvýživou, chorobami, extrémnym počasím alebo zrútením budov.",
-   "whyItMatters": "Táto milníková udalosť predstavuje významný bod v prebiehajúcom konflikte medzi Izraelom a Hamásom.",
-   "location": "Gaza"
-  },
-  "3e76380dd8e0": {
-   "title": "Trump hlásí „veľmi dobré rokovania“ medzi USA a Kubou",
-   "summary": "Americký prezident Donald Trump uviedol, že minister zahraničných vecí Marco Rubio vedie rokovania s kubánskymi predstaviteľmi. Trump označil tieto diskusie za „veľmi dobré“ počas večere s lídrami Latinskej Ameriky.",
-   "whyItMatters": "Trump tvrdil, že americký útok bol oprávnený, pretože kubánske zbrane predstavovali „novú a smrteľnú hrozbu“ pre USA.",
-   "location": "Kuba"
-  },
-  "3caea26c20f3": {
-   "title": "Putin sa ospravedlňuje za vstup ruskej rakety do fínskeho vzdušného priestoru",
-   "summary": "Ruský prezident Vladimir Putin uviedol, že ruská raketa vstúpila do fínskeho vzdušného priestoru v dôsledku „technického zlyhania“. Fínsky prezident Alexander Stubb uviedol, že Putin v súvislosti s incidentom vyjadril zriedkavú ospravedlnenosť.",
-   "whyItMatters": "K udalosti došlo v čase, keď je Európa podľa správ v napätí.",
-   "location": "Fínsko"
-  },
-  "5ef4370e3045": {
-   "title": "Nevravy v Bangladéši po neúspešnom pokuse šejky Hasiny o návrat",
-   "summary": "Po oznámení plánovaného návratu bývalej premiérky Sheikh Hasiny z Indie vypuklo násilie vo štvrtine z 64 okresov Bangladéša. Úrady uviedli, že počet obetí nepokojov za posledné tri dni vzrástol na aspoň 17 ľudí, pričom dochádzalo k stretnutiam, žhárom a vandalizmu.",
-   "whyItMatters": "Tento incident vyvolal pozornosť voči indickým politickým výpočtom v Bangladéši a viedol k výzvam na formálne vydanie Hasiny, aby stanula pred spravodlivosťou.",
-   "location": "Bangladéš"
-  },
-  "ff01b838a9d4": {
-   "title": "Rusko a Ukrajina si vymenia vojnových zajatcov",
-   "summary": "Rusko a Ukrajina sa chystajú vymeniť vojnových zajatcov. Správy naznačujú, že 30. a 31. decembra bude vymenených od 700 do 1 400 osôb.",
+  "331a0b3ad15a": {
+   "title": "Ruské údery zasiahli Ukrajinu pred začiatkom novoročného prímieria",
+   "summary": "Ruská salvová útok zasiahla viacero regiónov Ukrajiny, čo spôsobilo rozsiahle výpadky elektrickej energie vrátane v hlavnom meste Kyjeve. Útoky sa uskutočnili niekoľko hodín predtým, ako nadobudol účinnosť krátky novoročný prímier medzi Ruskom a Ukrajinou po výmene vojnových zajatcov. Obe strany podnikli útoky v období pred prestávkou vo výstreloch.",
    "whyItMatters": null,
    "location": "Ukrajina"
+  },
+  "0bf7306794a8": {
+   "title": "Muž obvinený z vraždy po zrútení budovy, pri ktorom v Nemecku zahynulo osem ľudí",
+   "summary": "Nemecká polícia obvinila 56-ročného obyvateľa z vraždy potom, čo požiar spôsobil zrútenie štvorpodlažnej bytovej budovy v Leverkusene. Úrady skúmajú možnosť, že podozrivý úmyselne spôsobil výbuch, a v blízkosti miesta nálezu bol zistený zranený.",
+   "whyItMatters": "K incidentu došlo v dôsledku smrteľného zrútenia budovy a následného vyšetrovania možných úmyselných činov.",
+   "location": "Nemecko"
+  },
+  "0381af071c6a": {
+   "title": "Kim Čong Un spája kroky USA na Kube s vojenskou expanziou Severnej Kórey",
+   "summary": "Severokórejský vodca Kim Čong Un kritizoval kroky USA na Kube, vrátane úderov na ostrov. V prejave pred Najvyššou ľudovou snemovňou Kim uviedol, že politika USA poskytla Severnej Kórei dôvod rozšíriť jej jadrový arzenál. Vyjadril tiež pozitívne pocity voči prezidentovi Donaldovi Trumpovi.",
+   "whyItMatters": "Kim Čong Un využil túto udalosť na ospravedlnenie vojenskej expanzie Severnej Kórey a kritizoval USA za destabilizovanie medzinárodného poriadku.",
+   "location": "Severná Kórea"
+  },
+  "e2fb81111904": {
+   "title": "Správa z Nového Mexika odsudzuje nevyšetrovanie zneužívania na Epsteinhovej ranči",
+   "summary": "Komisia pre pravdu pre preživší v Novom Mexiku zverejnila správu, ktorá podrobne opisuje nedostatky miestnych orgánov pri vyšetrovaní údajného obchodovania s ľuďmi a sexuálneho zneužívania na ranči Zorro Jeffreyho Epsteina. Vyšetrovanie zistilo, že zamestnanci videli na ranči mladé ženy, ale nemysleli si, že sú v núdzi, a detektív, ktorý sa v roku 2011 stretol so dievčaťom, o ktorom sa domnieval, že je neplnoleté, nedostal od FBI žiadnu odpoveď.",
+   "whyItMatters": "Správa odsudzuje úradníkov za to, že nevykonali ďalšie kroky v súvislosti so správami o obchodovaní s ľuďmi a sexuálnom zneužívaní, pričom poznamenáva, že ani Epstein, ani jeho obvinení spoluspiklenci neboli stíhaní za údajné sexuálne zneužívanie v Novom Mexiku.",
+   "location": "Nové Mexiko"
+  },
+  "1f5688cfa46f": {
+   "title": "Trump obhajuje americký úder na Kubu, pričom uvádza „veľmi dobré rokovania",
+   "summary": "Prezident Donald Trump obhajoval americký úder na kubánsku lodenicu a uviedol, že útok bol oprávnený, pretože táto lokalita vyrábala „veľmi mocné“ zbrane. Trump tiež uviedol, že minister zahraničných vecí Marco Rubio vedie „extrémne dobré rozhovory“ s nemenovanými kubánskymi predstaviteľmi.",
+   "whyItMatters": "Americký prezident trval na tom, že úder bol nevyhnutný v dôsledku vojenskej hrozby zo strany Kuby, napriek medzinárodnej odsúdeniu.",
+   "location": "Kuba"
+  },
+  "9bdfc9c0d663": {
+   "title": "Philomena Lee, ktorej hľadanie syna inšpirovalo film, zomrela vo veku 93 rokov",
+   "summary": "Philomena Lee, írska matka, zomrela vo veku 93 rokov. Jej hľadanie syna, ktorého bola nútená odovzdať na adopciu, inšpirovalo film nominovaný na Oscara.",
+   "whyItMatters": "Leeho príbeh pomohol vyvolať zisťovanie skutočností ohľadom nútených adopcií v Írsku a viedol k zmene v reálnom svete.",
+   "location": "Anglicko"
+  },
+  "36492c2b0448": {
+   "title": "Kremeľ uvádza, že nové mierové rokovania s Ukrajinou koordinované USA by boli možné v januári",
+   "summary": "Pomocník Kremľa uviedol, že nové kolo mierových rokovaní medzi Ruskom a Ukrajinou koordinovaných USA by sa mohlo uskutočniť v januári po telefónnom rozhovore medzi prezidentom Vladimírom Putinom a prezidentom Donaldom Trumpom. Prvé kolo rokovaní zprostredkovaných USA sa konalo v novembri v Abú Zabí, ale neprinieslo prelom a boje pokračujú.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "4c05a9917392": {
+   "title": "Silná zimná búrka prináša do Kalifornie povodne a snehové búrky",
+   "summary": "Silný viacdňový búrkový systém ovplyvňuje Kaliforniu, prináša snehové búrky do pohorí Sierra Nevada a zaplavuje mestá v severnej Kalifornii. Búrka spôsobila uväznené autá a poškodené podniky, čo viedlo k varovaniam pred povodňami a lavínami.",
+   "whyItMatters": "Búrka spôsobila zrušenie hlavnej oslavy Silvestra v Los Angeles.",
+   "location": "Kalifornia"
+  },
+  "1eb759b1ad8f": {
+   "title": "Generálny riaditeľ Gucci sa ospravedlňuje za to, že nazval najlepších zákazníkov „bláznami“ a „dojil ich ako kravy",
+   "summary": "Generálny riaditeľ Keringu Luca de Meo sa ospravedlnil po komentároch adresovaných zamestnancom Gucci, v ktorých opísal luxusných spotrebiteľov s veľkými výdavkami ako „šílencov“, ktorých spoločnosť „dojila ako kravy“. Komentáre zazneli vo uniknutom videu natočenom na nedávnom stretnutí zamestnancov.",
+   "whyItMatters": "Kontroverzia spôsobila pokles akcií Kering a ohrozuje snahy o oživenie značky.",
+   "location": "Francúzsko"
+  },
+  "7dc9045969ad": {
+   "title": "Sudca Najvyššieho súdu Brazílie odmietol zníženie trestu pre Bolsonara",
+   "summary": "Sudca brazílskeho Najvyššieho súdu Alexandre de Moraes zamietol žiadosť bývalého prezidenta Jaira Bolsonara o zmiernenie jeho 27-ročného trestu za spiknutie s cieľom uskutočniť prevrat. Rozhodnutie padlo v stredu a potvrdilo plný trest napriek schváleniu zákona, ktorý mal takéto tresty zmierniť.",
+   "whyItMatters": null,
+   "location": "Brazília"
   }
  }
 }

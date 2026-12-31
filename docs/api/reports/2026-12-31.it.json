@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2026-12-31",
+ "overview": "Gli eventi globali di oggi includono le continue azioni militari tra Russia e Ucraina, insieme agli sviluppi politici negli Stati Uniti e in Corea del Nord. I rapporti dettagliano indagini su abusi passati nel Nuovo Messico e condizioni meteorologiche avverse che colpiscono la California. Diverse personalità di spicco hanno rilasciato dichiarazioni sulle relazioni internazionali e sulle questioni interne.",
+ "events": {
+  "331a0b3ad15a": {
+   "title": "I raid russi colpiscono l'Ucraina prima dell'inizio della tregua di Capodanno",
+   "summary": "Un bombardamento russo ha colpito diverse regioni dell'Ucraina, causando ampi blackout, compresi nella capitale, Kiev. Gli attacchi sono avvenuti ore prima che entrasse in vigore una breve tregua di Capodanno tra Russia e Ucraina, dopo uno scambio di prigionieri. Entrambe le parti hanno lanciato attacchi in vista del cessate il fuoco.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "0bf7306794a8": {
+   "title": "Uomo accusato di omicidio dopo il crollo di un edificio che ha ucciso otto persone in Germania",
+   "summary": "La polizia tedesca ha accusato un residente di 56 anni di omicidio dopo che un incendio ha provocato il crollo di un edificio residenziale di quattro piani a Leverkusen. Le autorità stanno indagando sulla possibilità che il sospettato abbia causato deliberatamente un'esplosione; egli è stato trovato ferito nei pressi del luogo.",
+   "whyItMatters": "L'incidente ha coinvolto il crollo fatale di un edificio e una successiva indagine su possibili atti deliberati.",
+   "location": "Germania"
+  },
+  "0381af071c6a": {
+   "title": "Kim Jong Un collega le azioni degli Stati Uniti a Cuba all'espansione militare della Corea del Nord",
+   "summary": "Il leader nordcoreano Kim Jong Un ha criticato le azioni degli Stati Uniti a Cuba, compresi i bombardamenti sull'isola. In un discorso all'Assemblea Suprema del Popolo, Kim ha affermato che la politica statunitense forniva una ragione alla Corea del Nord per ampliare il proprio arsenale nucleare. Ha inoltre espresso sentimenti positivi nei confronti del presidente Donald Trump.",
+   "whyItMatters": "Kim Jong Un ha usato l'evento per giustificare l'espansione militare della Corea del Nord e ha criticato gli Stati Uniti per aver destabilizzato l'ordine internazionale.",
+   "location": "Corea del Nord"
+  },
+  "e2fb81111904": {
+   "title": "Rapporto del New Mexico condanna la mancata indagine sugli abusi al ranch di Epstein",
+   "summary": "Una Commissione per la verità dei sopravvissuti del New Mexico ha pubblicato un rapporto che illustra le carenze delle autorità locali nell'indagare su presunti traffici e abusi sessuali presso lo Zorro Ranch di Jeffrey Epstein. L'indagine ha rilevato che il personale ha visto giovani donne al ranch ma non riteneva che fossero in pericolo, e un detective che nel 2011 ha incontrato una ragazza che riteneva minorenne non ha ricevuto alcuna risposta dall'FBI.",
+   "whyItMatters": "Il rapporto condanna i funzionari per non aver dato seguito alle segnalazioni di traffico e abusi sessuali, osservando che né Epstein né i suoi presunti complici accusati sono stati perseguiti per gli presunti abusi sessuali in Nuovo Messico.",
+   "location": "Nuovo Messico"
+  },
+  "1f5688cfa46f": {
+   "title": "Trump difende il raid statunitense a Cuba citando \"colloqui estremamente positivi",
+   "summary": "Il presidente Donald Trump ha difeso un attacco statunitense contro un cantiere navale cubano, affermando che l'offensiva era giustificata perché il sito produceva armi \"molto potenti\". Trump ha inoltre dichiarato che il segretario di Stato Marco Rubio stava avendo \"colloqui estremamente positivi\" con funzionari cubani non identificati.",
+   "whyItMatters": "Il presidente degli Stati Uniti ha insistito sul fatto che il colpo fosse necessario a causa di una minaccia militare da parte di Cuba, nonostante la condanna internazionale.",
+   "location": "Cuba"
+  },
+  "9bdfc9c0d663": {
+   "title": "Philomena Lee, la cui ricerca del figlio ha ispirato un film, muore all'età di 93 anni",
+   "summary": "Philomena Lee, una madre irlandese, è morta all'età di 93 anni. La sua ricerca del figlio che era stata costretta a dare in adozione ha ispirato un film candidato all'Oscar.",
+   "whyItMatters": "La storia di Lee ha contribuito a far emergere una riflessione sulle adozioni forzate in Irlanda e ha portato a un cambiamento concreto nella realtà.",
+   "location": "Inghilterra"
+  },
+  "36492c2b0448": {
+   "title": "Il Cremlino afferma che nuovi colloqui di pace coordinati dagli Stati Uniti con l'Ucraina potrebbero tenersi a gennaio",
+   "summary": "Un collaboratore del Cremlino ha dichiarato che un nuovo ciclo di colloqui di pace coordinati dagli Stati Uniti tra Russia e Ucraina potrebbe svolgersi a gennaio, in seguito a una telefonata tra il presidente Vladimir Putin e il presidente Donald Trump. Il primo ciclo di colloqui mediati dagli Stati Uniti si è tenuto ad Abu Dhabi a novembre, ma non ha prodotto un risultato decisivo, e i combattimenti sono proseguiti.",
+   "whyItMatters": null,
+   "location": "Ucraina"
+  },
+  "4c05a9917392": {
+   "title": "Potente tempesta invernale porta alluvioni e bufe di neve in California",
+   "summary": "Un potente sistema temporalesco pluridimensionale sta interessando la California, portando bufere di neve sulle montagne della Sierra Nevada e allagamenti nelle città del nord della California. La tempesta ha causato auto bloccate e danni alle attività commerciali, dando origine a avvisi di alluvione e valanghe.",
+   "whyItMatters": "La tempesta ha provocato l'annullamento della principale celebrazione di Capodanno di Los Angeles.",
+   "location": "California"
+  },
+  "1eb759b1ad8f": {
+   "title": "Amministratore delegato di Gucci si scusa per aver definito \"pazzi\" i clienti più importanti e per aver detto che \"li munge come mucche",
+   "summary": "Il CEO di Kering, Luca de Meo, si è scusato dopo che i commenti rivolti ai dipendenti di Gucci avevano definito i consumatori del lusso spendaccioni \"pazzi\", che l'azienda avrebbe \"munto come mucche\". I commenti sono stati fatti in un video trapelato, girato durante una recente riunione dei dipendenti.",
+   "whyItMatters": "La controversia ha causato il calo delle azioni di Kering e minaccia gli sforzi per rilanciare il marchio.",
+   "location": "Francia"
+  },
+  "7dc9045969ad": {
+   "title": "Giudice della Corte Suprema del Brasile respinge la riduzione della pena per Bolsonaro",
+   "summary": "Un giudice della Corte Suprema brasiliana, Alexandre de Moraes, ha respinto la richiesta dell'ex presidente Jair Bolsonaro di ridurre la sua condanna a 27 anni per cospirazione golpista. La decisione è stata presa mercoledì, confermando l'intera pena nonostante l'approvazione di una legge volta a ridurre tali pene.",
+   "whyItMatters": null,
+   "location": "Brasile"
+  }
+ }
+}

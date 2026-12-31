@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2026-12-31",
+ "overview": "Los acontecimientos globales de hoy incluyen las continuas acciones militares entre Rusia y Ucrania, junto con los avances políticos en Estados Unidos y Corea del Norte. Los informes detallan investigaciones sobre abusos pasados en Nuevo México y condiciones meteorológicas adversas que afectan a California. Varias personalidades de alto perfil han hecho declaraciones sobre relaciones internacionales y asuntos internos.",
+ "events": {
+  "331a0b3ad15a": {
+   "title": "Los ataques rusos golpean Ucrania antes de que comience la tregua de Año Nuevo",
+   "summary": "Un bombardeo ruso alcanzó varias regiones de Ucrania, provocando amplios apagones, incluido en la capital, Kiev. Los ataques se produjeron horas antes de que entrara en vigor una breve tregua de Año Nuevo entre Rusia y Ucrania tras un intercambio de prisioneros. Ambas partes lanzaron ataques previos al alto el fuego.",
+   "whyItMatters": null,
+   "location": "Ucrania"
+  },
+  "0bf7306794a8": {
+   "title": "Hombre acusado de asesinato tras el derrumbe de un edificio que mata a ocho personas en Alemania",
+   "summary": "La policía alemana ha acusado de asesinato a un residente de 56 años tras un incendio que provocó el derrumbe de un edificio de apartamentos de cuatro plantas en Leverkusen. Las autoridades investigan la posibilidad de que el sospechoso haya provocado deliberadamente una explosión, y fue encontrado herido cerca del lugar.",
+   "whyItMatters": "El incidente involucró un derrumbe mortal de un edificio y una posterior investigación sobre posibles actos deliberados.",
+   "location": "Alemania"
+  },
+  "0381af071c6a": {
+   "title": "Kim Jong Un vincula las acciones de EE. UU. en Cuba con la expansión militar de Corea del Norte",
+   "summary": "El líder norcoreano Kim Jong Un criticó las acciones de EE. UU. en Cuba, incluidos los ataques contra la isla. En un discurso ante la Asamblea Popular Suprema, Kim afirmó que la política estadounidense proporcionaba un motivo para que Corea del Norte ampliara su arsenal nuclear. También expresó sentimientos positivos hacia el presidente Donald Trump.",
+   "whyItMatters": "Kim Jong Un utilizó el evento para justificar la expansión militar de Corea del Norte y criticó a Estados Unidos por desestabilizar el orden internacional.",
+   "location": "Corea del Norte"
+  },
+  "e2fb81111904": {
+   "title": "Informe de Nuevo México condena la falta de investigación sobre los abusos en el rancho de Epstein",
+   "summary": "Una Comisión de la Verdad para los Supervivientes de Nuevo México publicó un informe que detalla las fallas de las autoridades locales al investigar presuntos casos de trata y abuso sexual en el rancho Zorro de Jeffrey Epstein. La investigación determinó que el personal veía a mujeres jóvenes en el rancho, pero no creía que estuvieran en apuros, y que un detective que se encontró con una niña que él creía menor de edad en 2011 no recibió respuesta alguna del FBI.",
+   "whyItMatters": "El informe condena a los funcionarios por no dar seguimiento a las denuncias de trata y abuso sexual, y señala que ni Epstein ni sus presuntos cómplices acusados han sido procesados por el presunto abuso sexual en Nuevo México.",
+   "location": "Nuevo México"
+  },
+  "1f5688cfa46f": {
+   "title": "Trump defiende el ataque de EE. UU. contra Cuba mientras menciona \"hablas extremadamente buenas",
+   "summary": "El presidente Donald Trump defendió un ataque estadounidense contra un astillero cubano, afirmando que el ataque estaba justificado porque el sitio producía armas \"muy potentes\". Trump también declaró que el secretario de Estado, Marco Rubio, mantenía \"hablaciones extremadamente buenas\" con funcionarios cubanos no identificados.",
+   "whyItMatters": "El presidente de EE. UU. insistió en que el ataque era necesario debido a una amenaza militar procedente de Cuba, a pesar de la condena internacional.",
+   "location": "Cuba"
+  },
+  "9bdfc9c0d663": {
+   "title": "Philomena Lee, cuya búsqueda de su hijo inspiró una película, fallece a los 93 años",
+   "summary": "Philomena Lee, una madre irlandesa, ha fallecido a los 93 años. Su búsqueda del hijo al que se vio obligada a entregar en adopción inspiró una película nominada al Óscar.",
+   "whyItMatters": "La historia de Lee contribuyó a impulsar un enfrentamiento con las adopciones forzadas en Irlanda y dio lugar a cambios reales.",
+   "location": "Inglaterra"
+  },
+  "36492c2b0448": {
+   "title": "El Kremlin dice que son posibles en enero nuevas conversaciones de paz con Ucrania coordinadas por EE. UU",
+   "summary": "Un asistente del Kremlin declaró que una nueva ronda de conversaciones de paz coordinadas por Estados Unidos entre Rusia y Ucrania podría celebrarse en enero, tras una llamada telefónica entre el presidente Vladímir Putin y el presidente Donald Trump. La primera ronda de conversaciones mediadas por Estados Unidos tuvo lugar en Abu Dabi en noviembre, pero no produjo un avance, y los combates han continuado.",
+   "whyItMatters": null,
+   "location": "Ucrania"
+  },
+  "4c05a9917392": {
+   "title": "Una potente tormenta invernal provoca inundaciones y ventiscas en California",
+   "summary": "Un potente sistema de tormentas de varios días está afectando a California, provocando ventiscas en las montañas de Sierra Nevada e inundaciones en localidades del norte del estado. La tormenta ha dejado coches varados y dañado negocios, lo que ha dado lugar a avisos de inundación y avalancha.",
+   "whyItMatters": "La tormenta ha provocado la cancelación de la principal celebración de Nochevieja de Los Ángeles.",
+   "location": "California"
+  },
+  "1eb759b1ad8f": {
+   "title": "El consejero delegado de Gucci se disculpa por llamar \"locos\" a sus clientes más importantes y por \"ordeñarlos como vacas",
+   "summary": "El consejero delegado de Kering, Luca de Meo, se disculpó tras los comentarios realizados ante empleados de Gucci en los que describía a los consumidores de lujo que gastan mucho como \"locos\" a quienes la compañía ha \"ordeñado como vacas\". Los comentarios se hicieron en un vídeo filtrado grabado en una reciente reunión con empleados.",
+   "whyItMatters": "La polémica ha provocado la caída de las acciones de Kering y amenaza los esfuerzos por reactivar la marca.",
+   "location": "Francia"
+  },
+  "7dc9045969ad": {
+   "title": "Magistrado del Tribunal Supremo de Brasil rechaza la reducción de la condena para Bolsonaro",
+   "summary": "Un magistrado del Tribunal Supremo brasileño, Alexandre de Moraes, rechazó una solicitud del expresidente Jair Bolsonaro para reducir su condena de 27 años por conspirar para dar un golpe de Estado. La decisión se tomó el miércoles y mantuvo la condena íntegra pese a la aprobación de una ley destinada a reducir ese tipo de penas.",
+   "whyItMatters": null,
+   "location": "Brasil"
+  }
+ }
+}

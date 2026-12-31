@@ -1,0 +1,651 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T03:43:32Z",
+ "summarizer": "local-llm",
+ "overview": "Global events this day include ongoing military actions between Russia and Ukraine, alongside political developments in the United States and North Korea. Reports detail investigations into past abuses in New Mexico and severe weather impacting California. Several high-profile figures have made statements regarding international relations and domestic matters.",
+ "stats": {
+  "sources": 25,
+  "articles": 499,
+  "clusters": 372
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "331a0b3ad15a",
+   "rank": 1,
+   "score": 13.539,
+   "category": "konflikt",
+   "title": "Russian Strikes Hit Ukraine Before New Year Truce Begins",
+   "summary": "A Russian barrage struck multiple regions of Ukraine, causing widespread power outages, including in the capital, Kyiv. The strikes occurred hours before a brief New Year truce between Russia and Ukraine took effect after an exchange of prisoners. Both sides launched strikes leading up to the ceasefire.",
+   "whyItMatters": null,
+   "location": "Ukraine",
+   "sourceCount": 13,
+   "regions": [
+    "europe",
+    "americas",
+    "asia",
+    "mideast",
+    "africa"
+   ],
+   "firstSeen": "2026-12-29T23:18:46Z",
+   "lastSeen": "2026-12-31T02:25:41Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Russian barrage hits Ukraine hours before New Year truce",
+     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+     "publishedAt": "2026-12-30T11:37:23Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+     "publishedAt": "2026-12-30T14:12:25Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "New Year ceasefire goes into effect after Ukraine and Russia swap POWs",
+     "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+     "publishedAt": "2026-12-30T15:53:31Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+     "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
+     "publishedAt": "2026-12-30T16:20:24Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-30T21:03:27Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "publishedAt": "2026-12-30T21:07:10Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+     "publishedAt": "2026-12-31T02:25:41Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Russia, Ukraine swop more prisoners before brief New Year ceasefire begins",
+     "url": "https://www.straitstimes.com/world/europe/trump-says-he-speaks-to-putin-about-prisoner-swap-as-russia-pounds-ukraine",
+     "publishedAt": "2026-12-30T14:18:20Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Most of Kyiv without electricity after Russian strikes, Ukraine officials say",
+     "url": "https://www.straitstimes.com/world/europe/most-of-kyiv-without-electricity-after-russian-strikes-officials-say",
+     "publishedAt": "2026-12-30T19:25:04Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+     "url": "https://www.straitstimes.com/world/europe/new-year-ceasefire-between-russia-and-ukraine-begins-after-deadly-strikes",
+     "publishedAt": "2026-12-30T23:01:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia fires missiles on Kyiv, hours before New Year truce",
+     "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
+     "publishedAt": "2026-12-30T00:50:29Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "Russia and Ukraine to swap hundreds more prisoners of war",
+     "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
+     "publishedAt": "2026-12-30T09:30:11Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+     "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+     "publishedAt": "2026-12-30T13:30:27Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+     "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+     "publishedAt": "2026-12-30T13:33:00Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Fresh strikes cloud hopes for peace as Russia-Ukraine truce begins tonight",
+     "url": "https://www.rfi.fr/en/international/20261230-fresh-strikes-cloud-hopes-for-peace-as-russia-ukraine-truce-begins-tonight",
+     "publishedAt": "2026-12-30T13:45:42Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
+     "publishedAt": "2026-12-30T14:25:11Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+     "publishedAt": "2026-12-31T00:36:15Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "publishedAt": "2026-12-31T00:56:20Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+     "publishedAt": "2026-12-31T01:26:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece",
+     "publishedAt": "2026-12-31T02:12:54Z"
+    }
+   ]
+  },
+  {
+   "id": "0bf7306794a8",
+   "rank": 2,
+   "score": 5.937,
+   "category": "katastrofa",
+   "title": "Man Charged with Murder After Building Collapse Kills Eight in Germany",
+   "summary": "German police have charged a 56-year-old resident with murder after a fire triggered the collapse of a four-storey apartment building in Leverkusen. Authorities are investigating the possibility that the suspect deliberately caused an explosion, and he was found injured near the site.",
+   "whyItMatters": "The incident involved a fatal building collapse and a subsequent investigation into potential deliberate acts.",
+   "location": "Germany",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-30T07:04:00Z",
+   "lastSeen": "2026-12-30T23:14:59Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Resident investigated after eight killed in German building collapse",
+     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-30T11:30:30Z"
+    },
+    {
+     "source": "France 24",
+     "title": "German police charge man with murder after fire triggers apartment collapse",
+     "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+     "publishedAt": "2026-12-30T17:56:06Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "German police charge man with murder after 8 die in building blast",
+     "url": "https://www.straitstimes.com/world/europe/police-charge-man-with-murder-after-building-blast-kills-8-in-germany",
+     "publishedAt": "2026-12-30T18:05:21Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Resident suspected of causing deliberate blast in fatal building collapse",
+     "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+     "publishedAt": "2026-12-30T07:04:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Germany building collapse: seven killed; police suspect deliberate explosion",
+     "url": "https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece",
+     "publishedAt": "2026-12-30T07:35:20Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "German police seek man over explosion at building collapse that killed 8",
+     "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+     "publishedAt": "2026-12-30T11:49:47Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Leverkusen building collapse: crews clear debris after eight killed",
+     "url": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+     "publishedAt": "2026-12-30T23:14:59Z"
+    }
+   ]
+  },
+  {
+   "id": "0381af071c6a",
+   "rank": 3,
+   "score": 5.441,
+   "category": "konflikt",
+   "title": "Kim Jong Un links US actions in Cuba to North Korea's military expansion",
+   "summary": "North Korean leader Kim Jong Un criticized U.S. actions in Cuba, including strikes on the island. In a speech to the Supreme People's Assembly, Kim stated that U.S. policy provided a reason for North Korea to expand its nuclear arsenal. He also expressed positive feelings toward President Donald Trump.",
+   "whyItMatters": "Kim Jong Un used the event to justify North Korea's military expansion and criticized the U.S. for destabilizing the international order.",
+   "location": "North Korea",
+   "sourceCount": 6,
+   "regions": [
+    "americas",
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-30T03:40:54Z",
+   "lastSeen": "2026-12-30T21:25:28Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+     "url": "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/",
+     "publishedAt": "2026-12-30T15:00:00Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+     "publishedAt": "2026-12-30T21:25:28Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
+     "url": "https://www.thehindu.com/news/international/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports/article71870432.ece",
+     "publishedAt": "2026-12-30T03:40:54Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
+     "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+     "publishedAt": "2026-12-30T04:58:20Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "North Korea’s Kim calls Japan ‘most serious’ regional threat and offers Trump olive branch",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+     "publishedAt": "2026-12-30T05:28:00Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+     "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+     "publishedAt": "2026-12-30T16:04:25Z"
+    }
+   ]
+  },
+  {
+   "id": "e2fb81111904",
+   "rank": 4,
+   "score": 5.085,
+   "category": "pravo",
+   "title": "New Mexico Report Condemns Failures to Investigate Abuse at Epstein's Ranch",
+   "summary": "A New Mexico Survivors Truth Commission released a report detailing failures by local authorities to investigate alleged trafficking and sexual abuse at Jeffrey Epstein's Zorro Ranch. The investigation found that staff saw young women at the ranch but did not believe they were in trouble, and a detective who encountered a girl she believed was underage in 2011 received no FBI response.",
+   "whyItMatters": "The report condemns officials for not following up on reports of trafficking and sexual abuse, noting that neither Epstein nor his accused co-conspirators have been prosecuted for alleged sexual abuse in New Mexico.",
+   "location": "New Mexico",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-30T21:50:20Z",
+   "lastSeen": "2026-12-31T02:54:44Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+     "publishedAt": "2026-12-31T01:09:30Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+     "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+     "publishedAt": "2026-12-31T02:26:07Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
+     "url": "https://www.straitstimes.com/world/new-mexico-epstein-report-exposes-missed-chances-to-investigate-abuse",
+     "publishedAt": "2026-12-30T21:50:20Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/crime-legal/new-mexico-epstein-report-abuse/",
+     "publishedAt": "2026-12-30T22:16:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+     "url": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece",
+     "publishedAt": "2026-12-30T23:39:01Z"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Epstein abused 9 women at New Mexico ranch; law enforcement 'ignored warnings'",
+     "url": "https://timesofindia.indiatimes.com/world/us/epstein-abused-at-least-9-women-including-minors-at-new-mexico-ranch-law-enforcement-ignored-warnings-report/articleshow/137186149.cms",
+     "publishedAt": "2026-12-31T02:54:44Z"
+    }
+   ]
+  },
+  {
+   "id": "1f5688cfa46f",
+   "rank": 5,
+   "score": 4.883,
+   "category": "politika",
+   "title": "Trump Defends US Strike on Cuba While Citing 'Extremely Good Talks'",
+   "summary": "President Donald Trump defended a US strike on a Cuban shipyard, stating the attack was justified because the site produced \"very powerful\" weapons. Trump also stated that Secretary of State Marco Rubio was having \"extremely good talks\" with unnamed Cuban officials.",
+   "whyItMatters": "The US president insisted the strike was necessary due to a military threat from Cuba, despite international condemnation.",
+   "location": "Cuba",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-30T01:19:19Z",
+   "lastSeen": "2026-12-31T00:55:08Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+     "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+     "publishedAt": "2026-12-30T11:35:36Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
+     "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+     "publishedAt": "2026-12-30T11:38:11Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+     "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+     "publishedAt": "2026-12-30T11:46:40Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+     "publishedAt": "2026-12-30T16:48:18Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+     "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
+     "publishedAt": "2026-12-30T01:19:19Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+     "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+     "publishedAt": "2026-12-30T07:55:19Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "publishedAt": "2026-12-31T00:55:08Z"
+    }
+   ]
+  },
+  {
+   "id": "9bdfc9c0d663",
+   "rank": 6,
+   "score": 4.686,
+   "category": "spolecnost",
+   "title": "Philomena Lee, whose search for son inspired film, dies at 93",
+   "summary": "Philomena Lee, an Irish mother, has died at age 93. Her search for the son she was forced to give up for adoption inspired an Oscar-nominated film.",
+   "whyItMatters": "Lee's story helped drive a reckoning over Ireland’s forced adoptions and led to real-world change.",
+   "location": "England",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-30T11:45:00Z",
+   "lastSeen": "2026-12-30T17:50:01Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+     "publishedAt": "2026-12-30T14:12:45Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Philomena Lee, Irish mother whose search for son inspired Oscar-nominated film, dies at 93",
+     "url": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93",
+     "publishedAt": "2026-12-30T16:58:19Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+     "publishedAt": "2026-12-30T17:00:40Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-30T17:50:01Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+     "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+     "publishedAt": "2026-12-30T11:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "36492c2b0448",
+   "rank": 7,
+   "score": 3.837,
+   "category": "konflikt",
+   "title": "Kremlin says new US-coordinated peace talks with Ukraine possible in January",
+   "summary": "A Kremlin aide stated that a new round of US-coordinated peace talks between Russia and Ukraine could occur in January, following a phone call between President Vladimir Putin and President Donald Trump. The first round of US-brokered talks took place in Abu Dhabi in November but did not result in a breakthrough, and fighting has continued.",
+   "whyItMatters": null,
+   "location": "Ukraine",
+   "sourceCount": 4,
+   "regions": [
+    "asia",
+    "mideast",
+    "europe"
+   ],
+   "firstSeen": "2026-12-30T17:16:16Z",
+   "lastSeen": "2026-12-30T20:26:15Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "New Ukraine peace talks possible in January, Kremlin says",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+     "publishedAt": "2026-12-30T20:26:15Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+     "url": "https://www.straitstimes.com/world/europe/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says",
+     "publishedAt": "2026-12-30T17:16:16Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+     "url": "https://www.thehindu.com/news/international/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/article71874046.ece",
+     "publishedAt": "2026-12-30T19:13:02Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
+     "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
+     "publishedAt": "2026-12-30T18:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": "4c05a9917392",
+   "rank": 8,
+   "score": 3.78,
+   "category": "katastrofa",
+   "title": "Powerful Winter Storm Brings Floods and Blizzards to California",
+   "summary": "A powerful, multi-day storm system is affecting California, bringing blizzards to the Sierra Nevada mountains and flooding northern California towns. The storm has caused stranded cars and damaged businesses, leading to flood and avalanche warnings.",
+   "whyItMatters": "The storm has prompted the cancellation of Los Angeles' main New Year's Eve celebration.",
+   "location": "California",
+   "sourceCount": 3,
+   "regions": [
+    "mideast",
+    "asia",
+    "europe"
+   ],
+   "firstSeen": "2026-12-30T20:11:45Z",
+   "lastSeen": "2026-12-31T00:30:02Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "California hit with record breaking storm, impacting millions",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+     "publishedAt": "2026-12-31T00:30:02Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Flood, avalanche warnings posted as California braces for year-end storms",
+     "url": "https://www.straitstimes.com/world/flash-floods-and-avalanches-possible-as-california-braces-for-multi-day-storm-system-through-new",
+     "publishedAt": "2026-12-30T20:11:45Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Powerful winter storm unleashes floods across northern California",
+     "url": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+     "publishedAt": "2026-12-30T22:12:44Z"
+    }
+   ]
+  },
+  {
+   "id": "1eb759b1ad8f",
+   "rank": 9,
+   "score": 3.475,
+   "category": "spolecnost",
+   "title": "Gucci CEO Apologizes for Calling Top Customers 'Crazies' and 'Milking Them Like Cows'",
+   "summary": "Kering CEO Luca de Meo apologized after comments made to Gucci employees described big-spending luxury consumers as \"crazies\" whom the company has \"milked like cows.\" The comments were made in a leaked video filmed at a recent employee meeting.",
+   "whyItMatters": "The controversy has caused Kering's shares to fall and threatens efforts to revive the brand.",
+   "location": "France",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "asia"
+   ],
+   "firstSeen": "2026-12-30T15:54:02Z",
+   "lastSeen": "2026-12-30T21:09:19Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+     "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
+     "publishedAt": "2026-12-30T15:54:02Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-30T16:27:31Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+     "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+     "publishedAt": "2026-12-30T17:57:32Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+     "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+     "publishedAt": "2026-12-30T18:02:05Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Boss of Gucci owner sorry for saying top spenders were milked ‘like cows’",
+     "url": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
+     "publishedAt": "2026-12-30T21:09:19Z"
+    }
+   ]
+  },
+  {
+   "id": "7dc9045969ad",
+   "rank": 10,
+   "score": 3.048,
+   "category": "pravo",
+   "title": "Brazil Supreme Court Justice Rejects Sentence Reduction for Bolsonaro",
+   "summary": "A Brazilian Supreme Court justice, Alexandre de Moraes, rejected a request from former President Jair Bolsonaro to reduce his 27-year sentence for plotting a coup. The decision was made on Wednesday, upholding the full sentence despite the approval of a law intended to reduce such punishments.",
+   "whyItMatters": null,
+   "location": "Brazil",
+   "sourceCount": 3,
+   "regions": [
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-30T19:04:04Z",
+   "lastSeen": "2026-12-31T02:27:02Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Brazil top court justice rejects sentence reduction for Bolsonaro over coup plot",
+     "url": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
+     "publishedAt": "2026-12-30T23:30:00Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+     "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+     "publishedAt": "2026-12-31T02:27:02Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Brazil's top court justice denies request to lower ex-President Bolsonaro's sentence",
+     "url": "https://www.straitstimes.com/world/brazils-top-court-justice-denies-request-to-lower-ex-president-bolsonaros-sentence",
+     "publishedAt": "2026-12-30T19:04:04Z"
+    }
+   ]
+  }
+ ]
+}

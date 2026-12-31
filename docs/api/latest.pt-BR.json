@@ -1,62 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pt-BR",
- "date": "2026-12-30",
- "overview": "Os eventos globais de hoje incluem tensões internacionais em torno de um ataque dos EUA a Cuba e desenvolvimentos militares contínuos no Oriente Médio. Outras notícias importantes abordam missões espaciais, mudanças políticas na Mongólia e trocas diplomáticas entre nações.",
+ "date": "2026-12-31",
+ "overview": "Os eventos globais deste dia incluem ações militares em curso entre a Rússia e a Ucrânia, além de desenvolvimentos políticos nos Estados Unidos e na Coreia do Norte. Relatórios detalham investigações sobre abusos passados no Novo México e condições climáticas severas que afetam a Califórnia. Várias personalidades de destaque fizeram declarações sobre relações internacionais e questões domésticas.",
  "events": {
-  "7a7c07a24308": {
-   "title": "Ataque dos EUA a Cuba gera críticas no Conselho de Segurança da ONU",
-   "summary": "Os Estados Unidos realizaram um ataque a Cuba, o que levou a uma sessão de emergência do Conselho de Segurança da ONU na terça-feira. Durante a reunião, os EUA defenderam sua ação, enquanto a China acusou os EUA de fazer alegações infundadas sobre instalações militares em Cuba. Vários membros, incluindo a China e a Rússia, alertaram que a ação dos EUA ameaça a ordem internacional e pode violar o direito internacional.",
-   "whyItMatters": "O evento envolveu as principais potências globais debatendo a legalidade e as implicações de uma ação militar dos EUA contra uma nação soberana.",
-   "location": "Cuba"
-  },
-  "0921cafe67ed": {
-   "title": "Bombas de Resfriamento de Reparo de Astronauta na Estação Espacial Internacional",
-   "summary": "Os astronautas da NASA Anil Menon e Joshua Kutryk, da Agência Espacial Canadense, realizaram uma terceira caminhada espacial na terça-feira para substituir uma bomba de resfriamento quebrada na Estação Espacial Internacional. O Controle de Missão em Houston informou que a bomba está operacional e que as verificações iniciais são positivas.",
-   "whyItMatters": "O reparo restaurou a funcionalidade total de um dos dois circuitos externos de resfriamento da estação espacial.",
-   "location": null
-  },
-  "aac61f3615a0": {
-   "title": "Papa Leão Recebe Filhote de Chow Chow Chamado Max no Vaticano",
-   "summary": "O Papa Leão acolheu no Palácio Apostólico um filhote de Chow Chow com seis meses de idade chamado Max. O filhote foi dado ao Papa de forma anônima como presente. O Vaticano declarou que Max não é o animal de estimação pessoal do pontífice e será cuidado por membros da casa papal.",
-   "whyItMatters": null,
-   "location": "Vaticano"
-  },
-  "6772cafbfed9": {
-   "title": "Mongólia entroniza criança de 11 anos como novo líder espiritual budista",
-   "summary": "Um menino de 11 anos foi entronizado como o novo líder espiritual do budismo tibetano na Mongólia, conhecido como Bogd. O Dalai Lama reconheceu publicamente a criança como o mais recente da linhagem dos Bogds em 2023. O processo de seleção está associado à tensão geopolítica envolvendo a China.",
-   "whyItMatters": "A seleção de líderes no budismo tibetano é uma questão política altamente disputada que envolve a China e o Dalai Lama.",
-   "location": "Mongólia"
-  },
-  "70332d4a3ab5": {
-   "title": "Houthis Afirmam Ataques a Instalações de Energia da Arábia Saudita em Meio a Tensões no Mar Vermelho",
-   "summary": "Os houthis iemenitas afirmam ter atacado instalações de energia em regiões do sul da Arábia Saudita, incluindo uma estação de bombeamento da Aramco perto de Yanbu. Os houthis também afirmam ter realizado ataques a locais de energia sauditas, alertando portos no Mar Vermelho. A Arábia Saudita não comentou as alegações.",
-   "whyItMatters": null,
-   "location": "Iêmen e Arábia Saudita"
-  },
-  "3e76380dd8e0": {
-   "title": "Trump relata 'conversas extremamente boas' entre EUA e Cuba",
-   "summary": "O presidente dos EUA, Donald Trump, declarou que o secretário de Estado, Marco Rubio, está mantendo conversas com autoridades cubanas. Trump descreveu as discussões como \"extremamente boas\" durante um jantar com líderes latino-americanos.",
-   "whyItMatters": "Trump afirmou que o ataque dos EUA era justificado porque as armas cubanas representavam uma \"nova e mortal ameaça\" aos EUA.",
-   "location": "Cuba"
-  },
-  "3caea26c20f3": {
-   "title": "Putin se desculpa por míssil russo entrar no espaço aéreo finlandês",
-   "summary": "O presidente russo, Vladimir Putin, declarou que um míssil russo entrou no espaço aéreo finlandês devido a uma \"falha técnica\". O presidente finlandês, Alexander Stubb, afirmou que Putin fez um pedido raro de desculpas em relação ao incidente.",
-   "whyItMatters": "O evento ocorreu enquanto a Europa estaria tensa, segundo relatos.",
-   "location": "Finlândia"
-  },
-  "5ef4370e3045": {
-   "title": "Inquietação em Bangladesh após tentativa fracassada de retorno de Sheikh Hasina",
-   "summary": "A violência eclodiu em um quarto dos 64 distritos de Bangladesh após o anúncio do retorno planejado da ex-primeira-ministra Sheikh Hasina da Índia. As autoridades informaram que o número de mortos nos tumultos havia subido para pelo menos 17 pessoas nos últimos três dias, com confrontos, incêndios criminosos e atos de vandalismo ocorrendo.",
-   "whyItMatters": "O incidente gerou escrutínio sobre os cálculos políticos da Índia em Bangladesh e levou a apelos pela extradição formal de Hasina para que ela enfrente a justiça.",
-   "location": "Bangladesh"
-  },
-  "ff01b838a9d4": {
-   "title": "Rússia e Ucrânia vão trocar prisioneiros de guerra",
-   "summary": "Rússia e Ucrânia estão prestes a trocar prisioneiros de guerra. Relatos indicam que entre 700 e 1.400 pessoas serão trocadas nos dias 30 e 31 de dezembro.",
+  "331a0b3ad15a": {
+   "title": "Ataques russos atingem a Ucrânia antes do início da trégua de Ano Novo",
+   "summary": "Uma salva russa atingiu várias regiões da Ucrânia, causando apagões generalizados, incluindo na capital, Kiev. Os ataques ocorreram horas antes de entrar em vigor uma breve trégua de Ano Novo entre a Rússia e a Ucrânia, após uma troca de prisioneiros. Ambos os lados lançaram ataques antes do cessar-fogo.",
    "whyItMatters": null,
    "location": "Ucrânia"
+  },
+  "0bf7306794a8": {
+   "title": "Homem é acusado de assassinato após desabamento de construção matar oito pessoas na Alemanha",
+   "summary": "A polícia alemã acusou um morador de 56 anos de homicídio após um incêndio provocar o desabamento de um prédio residencial de quatro andares em Leverkusen. As autoridades investigam a possibilidade de o suspeito ter causado deliberadamente uma explosão, e ele foi encontrado ferido perto do local.",
+   "whyItMatters": "O incidente envolveu o colapso fatal de um prédio e uma investigação subsequente sobre possíveis atos deliberados.",
+   "location": "Alemanha"
+  },
+  "0381af071c6a": {
+   "title": "Kim Jong Un relaciona ações dos EUA em Cuba à expansão militar da Coreia do Norte",
+   "summary": "O líder norte-coreano Kim Jong Un criticou as ações dos EUA em Cuba, incluindo os ataques à ilha. Em um discurso na Assembleia Popular Suprema, Kim afirmou que a política dos EUA fornecia um motivo para a Coreia do Norte expandir seu arsenal nuclear. Ele também expressou sentimentos positivos em relação ao presidente Donald Trump.",
+   "whyItMatters": "Kim Jong Un usou o evento para justificar a expansão militar da Coreia do Norte e criticou os EUA por desestabilizar a ordem internacional.",
+   "location": "Coreia do Norte"
+  },
+  "e2fb81111904": {
+   "title": "Relatório do Novo México condena falhas na investigação de abusos no rancho de Epstein",
+   "summary": "Uma Comissão da Verdade dos Sobreviventes do Novo México divulgou um relatório detalhando falhas das autoridades locais na investigação de suposto tráfico e abuso sexual no Rancho Zorro, de Jeffrey Epstein. A investigação constatou que funcionários viram jovens mulheres no rancho, mas não acreditaram que estivessem em apuros, e um detetive que encontrou uma menina que ele acreditava ser menor de idade em 2011 não recebeu resposta do FBI.",
+   "whyItMatters": "O relatório condena as autoridades por não darem seguimento a denúncias de tráfico e abuso sexual, observando que nem Epstein nem seus acusados cúmplices foram processados pelos supostos abusos sexuais no Novo México.",
+   "location": "Novo México"
+  },
+  "1f5688cfa46f": {
+   "title": "Trump defende ataque dos EUA a Cuba enquanto cita 'negociações extremamente boas'",
+   "summary": "O presidente Donald Trump defendeu um ataque dos EUA contra um estaleiro cubano, afirmando que o ataque era justificado porque o local produzia armas \"muito poderosas\". Trump também declarou que o secretário de Estado, Marco Rubio, estava tendo \"conversas extremamente boas\" com autoridades cubanas não identificadas.",
+   "whyItMatters": "O presidente dos EUA insistiu que o ataque era necessário devido a uma ameaça militar vinda de Cuba, apesar da condenação internacional.",
+   "location": "Cuba"
+  },
+  "9bdfc9c0d663": {
+   "title": "Philomena Lee, cuja busca pelo filho inspirou um filme, morre aos 93 anos",
+   "summary": "Philomena Lee, uma mãe irlandesa, morreu aos 93 anos. Sua busca pelo filho que foi forçada a entregar para adoção inspirou um filme indicado ao Oscar.",
+   "whyItMatters": "A história de Lee ajudou a impulsionar uma tomada de consciência sobre as adoções forçadas na Irlanda e resultou em mudanças no mundo real.",
+   "location": "Inglaterra"
+  },
+  "36492c2b0448": {
+   "title": "Kremlin diz que novas conversações de paz coordenadas pelos EUA com a Ucrânia podem ocorrer em janeiro",
+   "summary": "Um assessor do Kremlin afirmou que uma nova rodada de conversas de paz coordenadas pelos EUA entre Rússia e Ucrânia poderá ocorrer em janeiro, após uma ligação telefônica entre o presidente Vladimir Putin e o presidente Donald Trump. A primeira rodada de conversas mediadas pelos EUA aconteceu em Abu Dhabi, em novembro, mas não resultou em avanço, e os combates continuaram.",
+   "whyItMatters": null,
+   "location": "Ucrânia"
+  },
+  "4c05a9917392": {
+   "title": "Tempestade de Inverno Poderosa Traz Inundações e Nevascas para a Califórnia",
+   "summary": "Um poderoso sistema de tempestade que se estende por vários dias está afetando a Califórnia, trazendo nevascas para as montanhas da Sierra Nevada e inundações para cidades do norte da Califórnia. A tempestade deixou carros presos e danificou estabelecimentos comerciais, levando a alertas de inundação e avalanche.",
+   "whyItMatters": "A tempestade fez com que a principal celebração de Réveillon de Los Angeles fosse cancelada.",
+   "location": "Califórnia"
+  },
+  "1eb759b1ad8f": {
+   "title": "CEO da Gucci se desculpa por chamar clientes importantes de \"loucos\" e por \"ordenhá-los como vacas",
+   "summary": "O CEO da Kering, Luca de Meo, pediu desculpas após comentários feitos a funcionários da Gucci que descreveram consumidores de luxo que gastam muito como \"loucos\", os quais a empresa teria \"ordenhado como vacas\". Os comentários foram feitos em um vídeo vazado, gravado em uma reunião recente com funcionários.",
+   "whyItMatters": "A controvérsia fez as ações da Kering caírem e ameaça os esforços para reavivar a marca.",
+   "location": "França"
+  },
+  "7dc9045969ad": {
+   "title": "Juiz do Supremo Tribunal Federal do Brasil rejeita redução de pena para Bolsonaro",
+   "summary": "Um juiz do Supremo Tribunal Federal brasileiro, Alexandre de Moraes, rejeitou um pedido do ex-presidente Jair Bolsonaro para reduzir sua sentença de 27 anos por conspirar para dar um golpe. A decisão foi tomada na quarta-feira, mantendo a pena integral apesar da aprovação de uma lei destinada a reduzir tais punições.",
+   "whyItMatters": null,
+   "location": "Brasil"
   }
  }
 }
