@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2027-01-01",
+ "overview": "Os eventos globais de hoje destacam o aumento das tensões comerciais entre os EUA e o Canadá, juntamente com avanços significativos no Oriente Médio envolvendo o Irã e os EUA. As preocupações humanitárias são evidenciadas por uma avalanche na Caxemira administrada pela Índia e um tiroteio fatal na Hungria.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Avalanche na Caxemira administrada pela Índia mata dezenas; muitos desaparecidos",
+   "summary": "Uma enorme avalanche atingiu uma aldeia na Caxemira administrada pela Índia, em meio a uma das piores tempestades de inverno da região em mais de meio século. Relatos indicam que 28 corpos foram recuperados, com números variando entre 34 e pelo menos 65 pessoas consideradas mortas. Os esforços de resgate continuaram no Vale de Gurez.",
+   "whyItMatters": null,
+   "location": "Caxemira administrada pela Índia"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump Eleva Tarifas dos EUA sobre Carros Canadenses para 35%",
+   "summary": "Na quinta-feira, o presidente Donald Trump elevou as tarifas sobre veículos de passageiros e peças automotivas canadenses de 25% para 35%. A Casa Branca afirmou que essa medida reacendeu as tensões comerciais entre os EUA e o Canadá.",
+   "whyItMatters": "Especialistas sugerem que as novas taxas poderiam prejudicar o setor automotivo da América do Norte, que é o segundo maior do mundo, atrás da China.",
+   "location": "América do Norte"
+  },
+  "771b83a44ac7": {
+   "title": "Trump nomeia o chefe da EPA, Lee Zeldin, como embaixador interino dos EUA na ONU",
+   "summary": "O presidente Donald Trump anunciou que o administrador da Agência de Proteção Ambiental, Lee Zeldin, atuará como embaixador interino dos EUA nas Nações Unidas. Zeldin substitui Mike Waltz, que foi nomeado secretário de Imprensa da Casa Branca.",
+   "whyItMatters": null,
+   "location": "Estados Unidos"
+  },
+  "3a986889b168": {
+   "title": "Rússia e Ucrânia trocam prisioneiros em meio a cessar-fogo de Ano Novo",
+   "summary": "Rússia e Ucrânia trocaram prisioneiros de guerra na quinta-feira, com a entrada em vigor de um cessar-fogo de 48 horas para o Ano Novo. Ambos os lados acusaram o outro de violar a trégua, e a Ucrânia informou que um ataque com drone russo matou um motorista em Kharkiv.",
+   "whyItMatters": null,
+   "location": "Ucrânia"
+  },
+  "5996cc172060": {
+   "title": "Cinegrafista da Al Jazeera morto em ataque com drone contra hotel no Sudão",
+   "summary": "A Al Jazeera informa que Al-Tayeb Hassan, um cinegrafista, foi morto em um ataque com drone contra um hotel na cidade de Gedaref, no Sudão. O ataque ocorreu em meio a relatos de múltiplas explosões por toda a cidade. O porta-voz da ONU condenou o ataque com drone.",
+   "whyItMatters": "Os confrontos entre o Sudão e a Etiópia correm o risco de desencadear um conflito mais amplo entre os dois países.",
+   "location": "Sudão"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump assina legislação que proíbe vendas de carros chineses nos EUA até pelo menos 2042",
+   "summary": "O presidente Donald Trump assinou, na quarta-feira, uma legislação que proíbe a venda de automóveis chineses nos Estados Unidos até pelo menos 2042. A medida é descrita como uma das maiores ações de Washington no setor automotivo em décadas.",
+   "whyItMatters": "A proibição foi apresentada como um esforço para proteger o setor automotivo americano de veículos elétricos baratos e para abordar preocupações de segurança nacional, incluindo a coleta de dados de motoristas americanos.",
+   "location": "Estados Unidos"
+  },
+  "8b8a16896da2": {
+   "title": "Irã afirma estar \"pronto e armado\" em meio a relatos de possíveis ataques dos EUA",
+   "summary": "O ministro das Relações Exteriores do Irã, Abbas Araghchi, declarou que o país está \"pronto e armado\" e preparado para a guerra. Esses comentários vieram após relatos de que o presidente dos EUA, Donald Trump, estava considerando novos ataques militares contra o Irã.",
+   "whyItMatters": "As declarações surgem em um momento em que Trump estaria considerando uma nova rodada de ataques militares, após um período de ações limitadas no Golfo.",
+   "location": "Irã"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Presidente francês Macron usa discurso de Ano Novo final para defender seu histórico",
+   "summary": "Na quinta-feira, o presidente francês Emmanuel Macron fez seu último discurso de véspera de Ano Novo à nação. No discurso, ele afirmou que a história julgaria seus dez anos no cargo, que descreveu como tendo tanto conquistas quanto retrocessos.",
+   "whyItMatters": "O cargo é o último desse tipo que ele ocupa, enquanto se prepara para deixar o posto em maio.",
+   "location": "França"
+  },
+  "1ea9664633c0": {
+   "title": "Colisão de ônibus turístico na Turquia mata 23 e fere 25",
+   "summary": "Um ônibus de turismo que transportava visitantes se envolveu em um acidente no leste da Turquia enquanto seguia para a Geórgia para as celebrações de Ano Novo. O veículo perdeu o controle em uma rodovia montanhosa e gelada e despencou de um talude, resultando em pelo menos 23 mortes e 25 feridos.",
+   "whyItMatters": null,
+   "location": "Turquia"
+  },
+  "66c5209b5e7b": {
+   "title": "Homem é preso após atirar e matar menina rom de nove anos na Hungria",
+   "summary": "Um homem de 56 anos suspeito de fazer ameaças racistas na internet atirou e matou uma menina rom de nove anos em uma aldeia no oeste da Hungria. A polícia húngara prendeu o suspeito após o incidente.",
+   "whyItMatters": "Os ciganos constituem a maior minoria étnica da Hungria e enfrentaram pobreza e discriminação documentadas.",
+   "location": "Hungria"
+  }
+ }
+}

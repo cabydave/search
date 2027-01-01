@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2026-12-31",
- "overview": "Peristiwa global hari ini mencakup operasi militer yang masih berlangsung antara Rusia dan Ukraina, bersamaan dengan perkembangan politik di Amerika Serikat dan Korea Utara. Laporan-laporan merinci penyelidikan terhadap pelanggaran di masa lalu di New Mexico serta cuaca ekstrem yang memengaruhi California. Sejumlah tokoh terkemuka telah mengeluarkan pernyataan mengenai hubungan internasional dan urusan domestik.",
+ "date": "2027-01-01",
+ "overview": "Peristiwa global hari ini menyoroti meningkatnya ketegangan perdagangan antara AS dan Kanada, seiring dengan perkembangan signifikan di Timur Tengah yang melibatkan Iran dan AS. Keprihatinan kemanusiaan ditekankan oleh longsoran salju di Kashmir yang dikelola India dan insiden penembakan mematikan di Hungaria.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Serangan Rusia Menghantam Ukraina Sebelum Gencatan Senjata Tahun Baru Dimulai",
-   "summary": "Serangan rudal Rusia menghantam sejumlah wilayah di Ukraina, menyebabkan pemadaman listrik luas, termasuk di ibu kota, Kyiv. Serangan-serangan itu terjadi beberapa jam sebelum gencatan senjata singkat Tahun Baru antara Rusia dan Ukraina mulai berlaku setelah pertukaran tawanan. Kedua pihak melancarkan serangan menjelang gencatan senjata.",
+  "e01712fd1885": {
+   "title": "Longsor di Kashmir yang Diperintah India Menewaskan Puluhan Orang, Banyak yang Hilang",
+   "summary": "Longsor salju raksasa menghantam sebuah desa di Kashmir yang dikelola India, di tengah salah satu badai musim dingin terburuk di wilayah tersebut dalam lebih dari setengah abad. Laporan menunjukkan bahwa 28 jenazah telah ditemukan, dengan angka korban tewas diperkirakan berkisar antara 34 hingga setidaknya 65 orang. Upaya penyelamatan terus berlanjut di Lembah Gurez.",
+   "whyItMatters": null,
+   "location": "Kashmir yang diperintah India"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump Menaikkan Tarif AS atas Mobil Kanada menjadi 35 Persen",
+   "summary": "Presiden Donald Trump pada hari Kamis menaikkan tarif atas kendaraan penumpang dan suku cadang otomotif Kanada menjadi 35 persen dari 25 persen. Gedung Putih menyatakan bahwa tindakan ini memicu kembali ketegangan perdagangan antara AS dan Kanada.",
+   "whyItMatters": "Para ahli menyarankan bahwa bea baru tersebut dapat mengganggu sektor otomotif Amerika Utara, yang merupakan sektor terbesar kedua di dunia setelah Tiongkok.",
+   "location": "Amerika Utara"
+  },
+  "771b83a44ac7": {
+   "title": "Trump Menunjuk Kepala EPA Lee Zeldin sebagai Duta Besar AS untuk PBB Sementara",
+   "summary": "Presiden Donald Trump mengumumkan bahwa Pengelola Badan Perlindungan Lingkungan Lee Zeldin akan menjabat sebagai duta besar sementara AS untuk Perserikatan Bangsa-Bangsa. Zeldin menggantikan Mike Waltz, yang ditunjuk menjadi sekretaris pers Gedung Putih.",
+   "whyItMatters": null,
+   "location": "Amerika Serikat"
+  },
+  "3a986889b168": {
+   "title": "Rusia dan Ukraina Bertukar Tawanan di Tengah Gencatan Senjata Tahun Baru",
+   "summary": "Rusia dan Ukraina bertukar tawanan perang pada hari Kamis ketika gencatan senjata Tahun Baru selama 48 jam mulai berlaku. Kedua pihak saling menuduh melanggar gencatan senjata, dengan Ukraina melaporkan bahwa serangan drone Rusia menewaskan seorang pengemudi di Kharkiv.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "0bf7306794a8": {
-   "title": "Pria Didakwa Pembunuhan Setelah Runtuhnya Bangunan Menewaskan Delapan Orang di Jerman",
-   "summary": "Polisi Jerman telah menuduh seorang warga berusia 56 tahun atas tindak pembunuhan setelah kebakaran memicu runtuhnya gedung apartemen empat lantai di Leverkusen. Pihak berwenang sedang menyelidiki kemungkinan tersangka sengaja menyebabkan ledakan, dan ia ditemukan terluka di dekat lokasi kejadian.",
-   "whyItMatters": "Insiden tersebut melibatkan runtuhnya sebuah bangunan yang menyebabkan kematian, serta penyelidikan selanjutnya terhadap kemungkinan adanya tindakan sengaja.",
-   "location": "Jerman"
+  "5996cc172060": {
+   "title": "Kameramen Al Jazeera Tewas dalam Serangan Drone di Hotel Sudan",
+   "summary": "Al Jazeera melaporkan bahwa Al-Tayeb Hassan, seorang juru kamera, tewas dalam serangan drone terhadap sebuah hotel di kota Gedaref, Sudan. Serangan itu terjadi di tengah laporan adanya beberapa ledakan di seluruh kota. Juru bicara PBB mengecam serangan drone tersebut.",
+   "whyItMatters": "Bentrokan antara Sudan dan Etiopia berisiko memicu konflik yang lebih luas antara kedua negara.",
+   "location": "Sudan"
   },
-  "0381af071c6a": {
-   "title": "Kim Jong Un mengaitkan tindakan AS di Kuba dengan ekspansi militer Korea Utara",
-   "summary": "Pemimpin Korea Utara Kim Jong Un mengkritik tindakan AS di Kuba, termasuk serangan terhadap pulau tersebut. Dalam pidato di Majelis Rakyat Tertinggi, Kim menyatakan bahwa kebijakan AS memberikan alasan bagi Korea Utara untuk memperluas arsenal nuklirnya. Ia juga menyampaikan perasaan positif terhadap Presiden Donald Trump.",
-   "whyItMatters": "Kim Jong Un menggunakan acara tersebut untuk membenarkan ekspansi militer Korea Utara dan mengkritik AS karena mendestabilisasi tatanan internasional.",
-   "location": "Korea Utara"
+  "2a9c0bcfe629": {
+   "title": "Trump Menandatangani Undang-Undang yang Melarang Penjualan Mobil Tiongkok di AS Hingga Setidaknya 2042",
+   "summary": "Presiden Donald Trump menandatangani undang-undang pada hari Rabu yang melarang penjualan mobil Tiongkok di Amerika Serikat hingga setidaknya tahun 2042. Langkah tersebut digambarkan sebagai salah satu tindakan terbesar yang dilakukan Washington di industri otomotif dalam beberapa dekade terakhir.",
+   "whyItMatters": "Larangan tersebut diposisikan sebagai upaya untuk melindungi sektor otomotif Amerika dari kendaraan listrik murah dan untuk menangani kekhawatiran keamanan nasional, termasuk pengumpulan data dari pengemudi Amerika.",
+   "location": "Amerika Serikat"
   },
-  "e2fb81111904": {
-   "title": "Laporan New Mexico Mengutuk Kegagalan Menyelidiki Penyalahgunaan di Peternakan Epstein",
-   "summary": "Komisi Kebenaran Para Penyintas New Mexico merilis laporan yang merinci kegagalan otoritas setempat dalam menyelidiki dugaan perdagangan manusia dan pelecehan seksual di Zorro Ranch milik Jeffrey Epstein. Penyelidikan menemukan bahwa staf melihat perempuan muda di peternakan tersebut tetapi tidak mengira mereka sedang dalam masalah, dan seorang detektif yang pada tahun 2011 bertemu dengan seorang gadis yang ia yakini masih di bawah umur tidak mendapat tanggapan dari FBI.",
-   "whyItMatters": "Laporan tersebut mengutuk para pejabat karena tidak menindaklanjuti laporan tentang perdagangan manusia dan pelecehan seksual, dengan mencatat bahwa baik Epstein maupun rekan konspiratornya yang dituduh belum dituntut atas dugaan pelecehan seksual di New Mexico.",
-   "location": "New Mexico"
+  "8b8a16896da2": {
+   "title": "Iran Menyatakan Siap Tempur 'Sudah Terkunci dan Siap Tembak' di Tengah Laporan Kemungkinan Serangan AS",
+   "summary": "Menteri Luar Negeri Iran, Abbas Araghchi, menyatakan bahwa negara tersebut \"siap tempur\" dan sudah bersiap menghadapi perang. Pernyataan ini muncul setelah laporan bahwa Presiden AS Donald Trump sedang mempertimbangkan serangan militer baru terhadap Iran.",
+   "whyItMatters": "Pernyataan-pernyataan tersebut muncul saat Trump dilaporkan sedang mempertimbangkan serangan militer baru setelah periode tindakan terbatas di Teluk.",
+   "location": "Iran"
   },
-  "1f5688cfa46f": {
-   "title": "Trump Membela Serangan AS ke Kuba Sambil Menyebut 'Pembicaraan yang Sangat Baik'",
-   "summary": "Presiden Donald Trump membela serangan AS terhadap galangan kapal Kuba, dengan menyatakan bahwa serangan tersebut wajar karena lokasi itu memproduksi senjata yang \"sangat kuat\". Trump juga menyatakan bahwa Menteri Luar Negeri Marco Rubio sedang melakukan \"pembicaraan yang sangat baik\" dengan pejabat Kuba yang tidak disebutkan namanya.",
-   "whyItMatters": "Presiden AS bersikeras bahwa serangan itu diperlukan karena ancaman militer dari Kuba, meskipun mendapat kecaman internasional.",
-   "location": "Kuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, yang pencariannya terhadap putranya menginspirasi sebuah film, meninggal dunia pada usia 93 tahun",
-   "summary": "Philomena Lee, seorang ibu asal Irlandia, telah meninggal dunia pada usia 93 tahun. Pencariannya terhadap putranya yang terpaksa ia serahkan untuk diadopsi menginspirasi sebuah film yang dinominasikan untuk Oscar.",
-   "whyItMatters": "Cerita Lee membantu memicu proses pertanggungjawaban atas adopsi paksa di Irlandia dan menghasilkan perubahan di dunia nyata.",
-   "location": "Inggris"
-  },
-  "36492c2b0448": {
-   "title": "Kremlin mengatakan pembicaraan damai baru yang dikoordinasikan AS dengan Ukraina mungkin berlangsung pada Januari",
-   "summary": "Seorang ajudan Kremlin menyatakan bahwa putaran baru pembicaraan perdamaian antara Rusia dan Ukraina yang dikoordinasikan AS dapat berlangsung pada Januari, setelah panggilan telepon antara Presiden Vladimir Putin dan Presiden Donald Trump. Putaran pertama pembicaraan yang dimediasi AS berlangsung di Abu Dhabi pada November tetapi tidak menghasilkan terobosan, dan pertempuran terus berlanjut.",
-   "whyItMatters": null,
-   "location": "Ukraina"
-  },
-  "4c05a9917392": {
-   "title": "Badai Musim Dingin Kuat Membawa Banjir dan Badai Salju ke California",
-   "summary": "Sistem badai kuat yang berlangsung selama beberapa hari sedang memengaruhi California, membawa badai salju ke pegunungan Sierra Nevada dan menyebabkan banjir di kota-kota di California utara. Badai ini telah menyebabkan mobil-mobil terdampar dan usaha-usaha rusak, sehingga muncul peringatan banjir dan longsor salju.",
-   "whyItMatters": "Badai telah menyebabkan pembatalan perayaan Malam Tahun Baru utama di Los Angeles.",
-   "location": "California"
-  },
-  "1eb759b1ad8f": {
-   "title": "CEO Gucci Minta Maaf karena Menyebut Pelanggan Utama sebagai 'Orang Gila' dan 'Memeras Mereka Seperti Sapi'",
-   "summary": "CEO Kering, Luca de Meo, meminta maaf setelah komentarnya kepada karyawan Gucci yang menyebut konsumen mewah yang boros sebagai \"orang gila\" yang telah \"disusu seperti sapi\" oleh perusahaan. Komentar tersebut muncul dalam video bocoran yang direkam pada pertemuan karyawan baru-baru ini.",
-   "whyItMatters": "Kontroversi tersebut telah menyebabkan saham Kering turun dan mengancam upaya untuk menghidupkan kembali merek tersebut.",
+  "efd1c5c7f5ae": {
+   "title": "Presiden Prancis Macron menggunakan pidato Tahun Baru terakhir untuk membela rekam jejaknya",
+   "summary": "Presiden Prancis Emmanuel Macron menyampaikan pidato Tahun Baru Malam terakhirnya kepada bangsa pada hari Kamis. Dalam pidato tersebut, ia menyatakan bahwa sejarah akan menilai sepuluh tahun masa jabatannya, yang ia gambarkan sebagai masa yang memiliki kemenangan sekaligus kemunduran.",
+   "whyItMatters": "Alamat ini adalah yang terakhir semacamnya karena ia bersiap meninggalkan jabatannya pada bulan Mei.",
    "location": "Prancis"
   },
-  "7dc9045969ad": {
-   "title": "Hakim Mahkamah Agung Brasil Menolak Pengurangan Hukuman untuk Bolsonaro",
-   "summary": "Hakim Mahkamah Agung Brasil, Alexandre de Moraes, menolak permintaan mantan Presiden Jair Bolsonaro untuk mengurangi hukuman 27 tahunnya atas konspirasi kudeta. Keputusan itu diambil pada hari Rabu, mempertahankan seluruh hukuman meskipun ada persetujuan terhadap undang-undang yang dimaksudkan untuk mengurangi hukuman semacam itu.",
+  "1ea9664633c0": {
+   "title": "Bus Wisata Tabrak di Turki, 23 Tewas, 25 Luka-luka",
+   "summary": "Bus wisata yang membawa para turis mengalami kecelakaan di Turki timur saat dalam perjalanan menuju Georgia untuk perayaan Tahun Baru. Kendaraan tersebut kehilangan kendali di jalan pegunungan yang licin karena es dan terjatuh dari tanggul, menyebabkan setidaknya 23 orang tewas dan 25 orang luka-luka.",
    "whyItMatters": null,
-   "location": "Brasil"
+   "location": "Turki"
+  },
+  "66c5209b5e7b": {
+   "title": "Pria ditangkap setelah menembak dan membunuh gadis Roma berusia sembilan tahun di Hungaria",
+   "summary": "Seorang pria berusia 56 tahun yang diduga membuat ancaman rasis di internet menembak dan membunuh seorang gadis Roma berusia sembilan tahun di sebuah desa di Hungaria barat. Polisi Hungaria telah menangkap tersangka setelah insiden tersebut.",
+   "whyItMatters": "Orang Roma merupakan kelompok minoritas etnis terbesar di Hungaria dan telah menghadapi kemiskinan serta diskriminasi yang terdokumentasi.",
+   "location": "Hongaria"
   }
  }
 }

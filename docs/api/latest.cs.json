@@ -1,68 +1,62 @@
 {
  "schemaVersion": 1,
  "language": "cs",
- "date": "2026-12-31",
- "overview": "Mezi globální události tohoto dne patří pokračující vojenské akce mezi Ruskem a Ukrajinou spolu s politickým vývojem ve Spojených státech a Severní Koreji. Zprávy podrobně popisují vyšetřování minulých zneužití v Novém Mexiku a extrémní počasí ovlivňující Kalifornii. Několik významných osobností učinilo prohlášení týkající se mezinárodních vztahů a domácích záležitostí.",
+ "date": "2027-01-01",
+ "overview": "Dnešní globální události zahrnují eskalující obchodní napětí mezi USA a Kanadou spolu s významnými vývoji na Blízkém východě zahrnujícími Írán a USA. Humanitární obavy zdůrazňuje lavina v Kašmíru spravovaném Indií a smrtelná střelba v Maďarsku.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Ruské údery zasáhly Ukrajinu před začátkem novoročního příměří",
-   "summary": "Ruská palba zasáhla několik regionů Ukrajiny a způsobila rozsáhlé výpadky elektřiny, včetně hlavního města Kyjeva. Údery proběhly několik hodin předtím, než po výměně vězňů vstoupilo v platnost krátké novoroční příměří mezi Ruskem a Ukrajinou. Obě strany před příměřím provedly údery.",
+  "e01712fd1885": {
+   "title": "Lavina v Kašmíru spravovaném Indií zabila desítky lidí, mnoho je pohřešováno",
+   "summary": "Masivní lavina zasáhla vesnici v Kašmíru spravovaném Indií uprostřed jedné z nejhorších zimních bouří v regionu za více než půl století. Zprávy uvádějí, že bylo nalezeno 28 těl, přičemž počet obětí se odhaduje mezi 34 a nejméně 65 lidmi, u nichž se obávají, že zahynuli. Záchranné práce pokračují v údolí Gurez.",
+   "whyItMatters": null,
+   "location": "Kašmír spravovaný Indií"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump zvyšuje americká cla na kanadská auta na 35 procent",
+   "summary": "Prezident Donald Trump ve čtvrtek zvýšil cla na kanadská osobní vozidla a automobilové díly z 25 procent na 35 procent. Bílý dům uvedl, že tento krok znovu rozdmýchal obchodní napětí mezi USA a Kanadou.",
+   "whyItMatters": "Odborníci naznačují, že nové poplatky by mohly narušit automobilový sektor Severní Ameriky, který je druhým největším na světě hned po Číně.",
+   "location": "Severní Amerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump jmenuje šéfa EPA Leeho Zeldina úřadujícím americkým velvyslancem při OSN",
+   "summary": "Prezident Donald Trump oznámil, že ředitel Agentury pro ochranu životního prostředí Lee Zeldin bude působit jako úřadující velvyslanec USA při Organizaci spojených národů. Zeldin nahrazuje Mikea Walze, který byl jmenován tiskovým mluvčím Bílého domu.",
+   "whyItMatters": null,
+   "location": "Spojené státy"
+  },
+  "3a986889b168": {
+   "title": "Rusko a Ukrajina si vymění vězně v rámci novoročního příměří",
+   "summary": "Rusko a Ukrajina ve čtvrtek vyměnily válečné zajatce poté, co vstoupilo v platnost 48hodinové novoroční příměří. Obě strany obvinily druhou ze porušení příměří, přičemž Ukrajina uvedla, že ruský útok dronem zabil řidiče v Charkově.",
    "whyItMatters": null,
    "location": "Ukrajina"
   },
-  "0bf7306794a8": {
-   "title": "Muž obviněn z vraždy poté, co zřícení budovy zabilo v Německu osm lidí",
-   "summary": "Německá policie obvinila 56letého obyvatele z vraždy poté, co požár způsobil zřícení čtyřpodlažního bytového domu v Leverkusenu. Úřady vyšetřují možnost, že podezřelý úmyslně způsobil výbuch, a poblíž místa byl nalezen zraněný.",
-   "whyItMatters": "Incident zahrnoval smrtelný zřícení budovy a následné vyšetřování možných úmyslných činů.",
-   "location": "Německo"
+  "5996cc172060": {
+   "title": "Kameraman Al-Džazíry zabit při útoku dronu na hotel v Súdánu",
+   "summary": "Al-Džazíra informuje, že kameraman Al-Tajeb Hassan byl zabit při útoku dronu na hotel ve městě Gedaref v Súdánu. K útoku došlo uprostřed zpráv o několika výbuchech po celém městě. Mluvčí OSN odsoudil útok dronu.",
+   "whyItMatters": "Střety mezi Súdánem a Etiopií hrozí širším konfliktem mezi oběma zeměmi.",
+   "location": "Súdán"
   },
-  "0381af071c6a": {
-   "title": "Kim Čong-un spojuje kroky USA na Kubě s vojenskou expanzí Severní Koreje",
-   "summary": "Severokorejský vůdce Kim Čong-un kritizoval kroky USA na Kubě, včetně úderů na ostrov. Ve projevu před Nejvyšším lidovým shromážděním Kim uvedl, že politika USA poskytuje Severní Koreji důvod k rozšíření jejího jaderného arzenálu. Také vyjádřil pozitivní postoj k prezidentovi Donaldu Trumpovi.",
-   "whyItMatters": "Kim Čong-un využil tuto událost k ospravedlnění vojenské expanze Severní Koreje a kritizoval USA za destabilizaci mezinárodního řádu.",
-   "location": "Severní Korea"
+  "2a9c0bcfe629": {
+   "title": "Trump podepsal legislativu zakazující prodej čínských aut v USA alespoň do roku 2042",
+   "summary": "Prezident Donald Trump ve středu podepsal legislativu, která zakazuje prodej čínských automobilů ve Spojených státech alespoň do roku 2042. Toto opatření je označováno za jednu z největších akcí Washingtonu v automobilovém průmyslu za desetiletí.",
+   "whyItMatters": "Zákaz byl prezentován jako snaha ochránit americký automobilový sektor před levnými elektrickými vozidly a řešit obavy z národní bezpečnosti, včetně shromažďování údajů od amerických řidičů.",
+   "location": "Spojené státy"
   },
-  "e2fb81111904": {
-   "title": "Zpráva z Nového Mexika odsuzuje selhání při vyšetřování zneužívání na Epsteinově ranči",
-   "summary": "Komise pro pravdu přeživších v Novém Mexiku zveřejnila zprávu, která podrobně popisuje selhání místních úřadů při vyšetřování údajného obchodování s lidmi a sexuálního zneužívání na ranči Zorro patřícím Jeffreymu Epsteinovi. Vyšetřování zjistilo, že zaměstnanci na ranči viděli mladé ženy, ale nepovažovali je za ohrožené, a detektiv, který se v roce 2011 setkal s dívkou, o níž se domníval, že je nezletilá, nedostal od FBI žádnou odpověď.",
-   "whyItMatters": "Zpráva odsuzuje úředníky za to, že nevyhodnocovali hlášení o obchodování s lidmi a sexuálním zneužívání, a poukazuje na to, že ani Epstein, ani jeho obvinění spoluspiklenci nebyli stíháni za údajné sexuální zneužívání v Novém Mexiku.",
-   "location": "Nové Mexiko"
+  "8b8a16896da2": {
+   "title": "Írán prohlašuje, že je „připraven a nabité“, uprostřed zpráv o možných úderech USA",
+   "summary": "Íránský ministr zahraničí Abbas Araghchi uvedl, že země je „připravena a nabita“ a připravena na válku. Tyto výroky přišly po zprávách, že americký prezident Donald Trump zvažuje nové vojenské údery proti Íránu.",
+   "whyItMatters": "Tato prohlášení přicházejí v době, kdy se Trump údajně zvažuje k nové vlně vojenských úderů po období omezených akcí v Zálivu.",
+   "location": "Írán"
   },
-  "1f5688cfa46f": {
-   "title": "Trump obhajuje americký úder na Kubu a zároveň uvádí „mimořádně dobrá jednání",
-   "summary": "Prezident Donald Trump obhajoval americký úder na kubánskou loděnici a uvedl, že útok byl oprávněný, protože toto zařízení vyrábělo „velmi mocné“ zbraně. Trump také prohlásil, že ministr zahraničí Marco Rubio vede „mimořádně dobrá jednání“ s nejmenovanými kubánskými představiteli.",
-   "whyItMatters": "Americký prezident trval na tom, že úder byl nutný kvůli vojenské hrozbě ze strany Kuby, navzdory mezinárodnímu odsouzení.",
-   "location": "Kuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, jejíž pátrání po synovi inspirovalo film, zemřela ve věku 93 let",
-   "summary": "Philomena Lee, irská matka, zemřela ve věku 93 let. Její hledání syna, kterého byla nucena dát k adopci, inspirovalo film nominovaný na Oscara.",
-   "whyItMatters": "Leeův příběh pomohl nastolit vyrovnání se s otázkou nucených adopcí v Irsku a vedl ke skutečným změnám v reálném světě.",
-   "location": "Anglie"
-  },
-  "36492c2b0448": {
-   "title": "Kreml uvádí, že v lednu jsou možné nové mírové rozhovory s Ukrajinou koordinované USA",
-   "summary": "Pomocník Kremlu uvedl, že nové kolo mírových rozhovorů mezi Ruskem a Ukrajinou koordinovaných Spojenými státy by se mohlo uskutečnit v lednu po telefonátu mezi prezidentem Vladimirem Putinem a prezidentem Donaldem Trumpem. První kolo rozhovorů zprostředkovaných Spojenými státy se konalo v listopadu v Abú Zabí, ale nevedlo k průlomu a boje pokračují.",
-   "whyItMatters": null,
-   "location": "Ukrajina"
-  },
-  "4c05a9917392": {
-   "title": "Silná zimní bouře přináší do Kalifornie povodně a vánice",
-   "summary": "Silný více denní bouřkový systém ovlivňuje Kalifornii, přináší sněhové bouře do pohoří Sierra Nevada a zaplavuje města v severní Kalifornii. Bouře způsobila uvízlá auta a poškozené podniky, což vedlo k výstrahám před povodněmi a lavinami.",
-   "whyItMatters": "Bouře vedla ke zrušení hlavního oslavování Silvestra v Los Angeles.",
-   "location": "Kalifornie"
-  },
-  "1eb759b1ad8f": {
-   "title": "Generální ředitel Gucci se omlouvá za to, že nazval hlavní zákazníky „blázny“ a „dojil je jako krávy",
-   "summary": "Generální ředitel Keringu Luca de Meo se omluvil poté, co v komentářích adresovaných zaměstnancům Gucci označil luxusní spotřebitele s velkými výdaji za „šílence“, které společnost „dojila jako krávy“. Komentáře zazněly ve uniklém videu natočeném na nedávném setkání zaměstnanců.",
-   "whyItMatters": "Kontroverze způsobila pokles akcií společnosti Kering a ohrožuje snahy o oživení značky.",
+  "efd1c5c7f5ae": {
+   "title": "Francouzský prezident Macron využívá poslední novoroční projev k obhajobě svého působení",
+   "summary": "Francouzský prezident Emmanuel Macron ve čtvrtek pronesl svůj poslední projev k národu na Silvestra. Ve projevu uvedl, že jeho deset let ve funkci posoudí dějiny, které podle něj zahrnovaly jak úspěchy, tak neúspěchy.",
+   "whyItMatters": "Tato funkce je jeho poslední svého druhu, neboť se chystá v květnu opustit úřad.",
    "location": "Francie"
   },
-  "7dc9045969ad": {
-   "title": "Soudce Nejvyššího soudu Brazílie odmítá snížení trestu pro Bolsonara",
-   "summary": "Soudce brazilského Nejvyššího soudu Alexandre de Moraes zamítl žádost bývalého prezidenta Jaira Bolsonara o snížení jeho trestu 27 let za spiknutí s cílem uskutečnit převrat. Rozhodnutí padlo ve středu a potvrdilo plný trest, navzdory schválení zákona zaměřeného na snížení takových trestů.",
+  "1ea9664633c0": {
+   "title": "Nehoda turistického autobusu v Turecku si vyžádala 23 mrtvých a 25 zraněných",
+   "summary": "Turistický autobus převážející turisty se zapletl do nehody ve východním Turecku během cesty do Gruzie na novoroční oslavy. Vozidlo ztratilo kontrolu na ledové horské dálnici a spadlo z náspu, což mělo za následek nejméně 23 úmrtí a 25 zranění.",
    "whyItMatters": null,
-   "location": "Brazílie"
+   "location": "Turecko"
   }
  }
 }

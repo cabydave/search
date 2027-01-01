@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2026-12-31",
- "overview": "Verdenshendingar i dag omfattar pågåande militære aksjonar mellom Russland og Ukraina, saman med politiske utviklingstrekk i USA og Nord-Korea. Rapportar gir detaljar om etterforskingar av tidlegare krenkingar i New Mexico og alvorleg vær som påverkar California. Fleire profilerte personar har gitt uttalelser om internasjonale relasjoner og innenlandske spørsmål.",
+ "date": "2027-01-01",
+ "overview": "Verdenshendingane i dag kjenneteiknes av aukande handelsspenningar mellom USA og Canada, saman med betydelege utviklingstrekk i Midtausten som involverer Iran og USA. Humanitære bekymringar blir framheva av ein lavin i det av India styrte Kasjmir og eit dødelig skuddattentat i Ungarn.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Russiske angrep treffer Ukraina før nyttårsvilkåret tek til",
-   "summary": "Ein russisk barrage traff fleire regionar i Ukraina og førte til utbreidde strømbrudd, også i hovudstaden Kyiv. Angrepene skjedde timar før ei kort nyttårsvilje mellom Russland og Ukraina tok til å gjelde etter ein utveksling av fanger. Begge sider gjennomførte angrep rett før våpenhvilen.",
+  "e01712fd1885": {
+   "title": "Lavinskred i indiskstyrt Kashmir dreper dusinvis, mange savnes",
+   "summary": "Ein massiv snøskred ramma eit landsby i Kashmir som blir styrt av India, midt i ein av dei verste vinterstormane i regionen på meir enn halvannan hundre år. Rapportar tyder på at 28 lik er funne, med tal som varierer mellom 34 og minst 65 personar som fryktes døde. Redningsinnsatsen har halde fram i Gurez-dalen.",
+   "whyItMatters": null,
+   "location": "Kashmir styrt av India"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump hevar amerikanske tollar på kanadiske bilar til 35 prosent",
+   "summary": "President Donald Trump heva tollen på kanadiske personbilar og bildelar til 35 prosent frå 25 prosent torsdag. Det hvite huset sa at denne handlinga gjenopptente handelsspenningane mellom USA og Canada.",
+   "whyItMatters": "Ekspertar meiner at dei nye avgiftene kan forstyrre Nord-Amerikas bilsektor, som er den nest største i verda etter Kina.",
+   "location": "Nord-Amerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump utpeikar EPA-sjefen Lee Zeldin som verkeleg ambassadør for USA til FN",
+   "summary": "President Donald Trump kunngjorde at administratøren i Environmental Protection Agency, Lee Zeldin, vil fungere som USA sin varamannambassadør ved Dei sameinte nasjonane. Zeldin erstattar Mike Waltz, som vart utnemnd til å bli pressesekretær i Det hvite huset.",
+   "whyItMatters": null,
+   "location": "USA"
+  },
+  "3a986889b168": {
+   "title": "Russland og Ukraina bytter fanger i kjølvannet av nyttårsvilkårlig våpenhvile",
+   "summary": "Russland og Ukraina utveksla krigsfanger på torsdag då ei 48-timers våpenhvile til nyttår tok til å gjelde. Begge sider skulda den andre for å bryte våpenhvilen, og Ukraina rapporterte at ein russisk dronearrangement drepte ein sjåfør i Kharkiv.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "0bf7306794a8": {
-   "title": "Mann tiltalt for drap etter at bygningskollaps drepte åtte i Tyskland",
-   "summary": "Den tyske politiet har beskyldt ein 56 år gammal innbyggjar for drap etter at ein brann førte til at eit fireetasjes leilegheitsbygg i Leverkusen kollapset. Myndigheitene granskar moglegheita for at den mistenkte med vilje framkalla ei eksplosjon, og han vart funnen skadd nær staden.",
-   "whyItMatters": "Hendinga omfatta ein dødeleg bygningskollaps og ei etterfølgjande gransking av mogelege viljestyrt handlingar.",
-   "location": "Tyskland"
+  "5996cc172060": {
+   "title": "Al Jazeera-kameramann drept i droneangrep på Sudan Hotel",
+   "summary": "Al Jazeera rapporterer at Al-Tayeb Hassan, ein kameramann, vart drepen i eit dronetrekk mot eit hotell i byen Gedaref i Sudan. Angrepet skjedde midt i meldingar om fleire eksplosjonar over heile byen. Talspersonen for FN fordømde dronetrekket.",
+   "whyItMatters": "Konfrontasjonar mellom Sudan og Etiopia utgjer ein risiko for eit breiare konflikt mellom dei to landa.",
+   "location": "Sudan"
   },
-  "0381af071c6a": {
-   "title": "Kim Jong Un knyter USA sine handlingar i Cuba til Nord-Koreas militære ekspansjon",
-   "summary": "Den nordkoreanske lederen Kim Jong Un kritiserte USA sine handlingar i Cuba, inkludert angrep på øya. I ein tale til Det øverste folkets forsamling sa Kim at USA-politikken gav Nord-Korea grunn til å utvide sitt atomarsenal. Han uttrykte også positive kjensler overfor president Donald Trump.",
-   "whyItMatters": "Kim Jong Un brukte arrangementet til å rettferdiggjere Nord-Koreas militære ekspansjon og kritiserte USA for å destabilisere den internasjonale ordenen.",
-   "location": "Nord-Korea"
+  "2a9c0bcfe629": {
+   "title": "Trump underskriv lovgjeving som forbyr sal av kinesiske bilar i USA til minst 2042",
+   "summary": "President Donald Trump signerte lovgjeving på onsdag som forbyr salget av kinesiske bilar i USA fram til i det minste 2042. Tiltaket blir omtalt som ein av dei største handlingane Washington har sett i verk i bilindustrien på tiår.",
+   "whyItMatters": "Forbodet vart framstilt som eit forsøk på å verne den amerikanske bilsektoren mot billige elektriske køyretøy og på å ta tak i nasjonaltryggleikshensyn, inkludert innsamling av data frå amerikanske førarar.",
+   "location": "USA"
   },
-  "e2fb81111904": {
-   "title": "Rapport frå New Mexico fordømer manglande etterforsking av misbruk på Epsteins ranch",
-   "summary": "Ein Survivors Truth Commission i New Mexico la fram ein rapport som detaljert skildrar svik fra lokale myndigheiter når det gjeld å etterforske påstått menneskehandel og seksuell misbruk på Zorro Ranch til Jeffrey Epstein. Etterforskninga fann at personalet såg unge kvinner på ranchen, men ikkje trudde at dei var i trøbbel, og ein detektiv som i 2011 møtte ei jente han meinte var under aldersgrensa, fekk ingen svar frå FBI.",
-   "whyItMatters": "Rapporten fordømer tjenestemenn for ikkje å følge opp rapportar om menneskehandel og seksuell misbruk, og merkar seg at verken Epstein eller dei anklaga medkonspiratørane hans er blitt tiltalt for påstått seksuell misbruk i New Mexico.",
-   "location": "New Mexico"
+  "8b8a16896da2": {
+   "title": "Iran hevdar at det er «låst og klar» midt i rapportar om mogelege amerikanske angrep",
+   "summary": "Irans utanriksminister Abbas Araghchi sa at landet er «låst og klar» og klart til krig. Desse kommentarane kom etter rapportar om at USA-president Donald Trump vurderte nye militære angrep mot Iran.",
+   "whyItMatters": "Utsegnene kjem medan Trump ifølgje rapportar vurderer ein ny runde med militære angrep etter ei periode med avgrensa handling i Golfen.",
+   "location": "Iran"
   },
-  "1f5688cfa46f": {
-   "title": "Trump forsvarer den amerikanske angrepet på Kuba mens han viser til «svært gode samtalar",
-   "summary": "President Donald Trump forsvarte ein amerikansk angrep på eit kubansk verft og sa at angrepet var berettiget fordi anlegget produserte «svært kraftige» våpen. Trump sa òg at utrikesminister Marco Rubio hadde «svært gode samtalar» med ukjente kubanske tjenestemenn.",
-   "whyItMatters": "USAs president insisterte på at angrepet var nødvendig på grunn av ein militær trussel frå Kuba, trass i internasjonal fordømming.",
-   "location": "Kuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, som sin søkning etter sonen inspirerte til ein film, døyr i 93 år",
-   "summary": "Philomena Lee, ein irsk mor, er død i 93 år. Søket hennar etter sønnen ho var tvinga til å gi bort til adopsjon, inspirerte ein Oscar-nominert film.",
-   "whyItMatters": "Lies historie bidrog til å setje i gang ei gjennomgang av Irlands tvungne adopteringar og førte til endring i verkelegheita.",
-   "location": "England"
-  },
-  "36492c2b0448": {
-   "title": "Kreml seier at nye fredssamtalar med Ukraina, koordinerte av USA, kan bli aktuelle i januar",
-   "summary": "Ein medarbeidar i Kreml sa at ein ny runde med fredssamtalar mellom Russland og Ukraina, koordinert av USA, kunne finne stad i januar, etter eit telefonoppring mellom president Vladimir Putin og president Donald Trump. Den første runden med samtalar forhandla fram av USA fann stad i Abu Dhabi i november, men førte ikkje til gjennombrudd, og kampane har halde fram.",
-   "whyItMatters": null,
-   "location": "Ukraina"
-  },
-  "4c05a9917392": {
-   "title": "Kraftig vinterstorm fører flom og snøstormar til California",
-   "summary": "Eit kraftig, fleirdagers stormsystem påverkar California og fører snøstormar til Sierra Nevada-fjella og flom i byar i nord-California. Stormen har ført til at bilar har vore strandet og at næringsdrivande har fått skader, noko som har gitt flom- og snøskredvarsel.",
-   "whyItMatters": "Stormen har ført til at Los Angeles’ hovudfeiring på nyttårsaften er avlyst.",
-   "location": "California"
-  },
-  "1eb759b1ad8f": {
-   "title": "Gucci-sjefen beklager at han kalla toppkundane «galne» og «melka dei som kyr",
-   "summary": "Kering-sjefen Luca de Meo ba om orsaking etter at kommentarar han gav til Gucci-ansatte, skildra luksuskonsumentar som brukte mykje penger som «galningar» som selskapet har «melka som kyr». Kommentarane kom i ein lekket video filma på eit nyleg ansattemøte.",
-   "whyItMatters": "Denne kontroversen har ført til at aksjene i Kering har falt, og truer innsatsane for å gjenopplive merket.",
+  "efd1c5c7f5ae": {
+   "title": "Den franske presidenten Macron brukar sitt siste nyttårstale til å forsvare rekorden sin",
+   "summary": "Den franske presidenten Emmanuel Macron holdt torsdag sin siste nyttårstale til nasjonen. I talen sa han at historia ville dømme dei ti åra hans i embete, som han skildra som både seierer og tilbakeslag.",
+   "whyItMatters": "Adresse er hans siste av sitt slag, medan han forbereder seg på å gå av som embetsperson i mai.",
    "location": "Frankrike"
   },
-  "7dc9045969ad": {
-   "title": "Dommar i Brasils Høyste domstol avviser straffreduksjon for Bolsonaro",
-   "summary": "Ein dommar i Brasils Høyste domstol, Alexandre de Moraes, avviste ei framgangsmelding frå tidlegare president Jair Bolsonaro om å redusere den 27 år lange straffen hans for å ha planlagt eit statskupp. Avgjerda vart teken onsdag, og han stadfesta heile straffen trass i godkjenninga av ein lov som skulle redusere slike straffar.",
+  "1ea9664633c0": {
+   "title": "Turistbussulykke i Tyrkia: 23 drepte, 25 skadde",
+   "summary": "Ein turistbuss som frakta turistar, vart involvert i ein ulykke i austlege Tyrkia medan han var på veg til Georgia for nyttårshøgtider. køyretøyet mista kontrollen på ein isete fjellveg og stupte nedover ei skråning, noko som førte til minst 23 dødsfall og 25 skadelege.",
    "whyItMatters": null,
-   "location": "Brasil"
+   "location": "Tyrkia"
+  },
+  "66c5209b5e7b": {
+   "title": "Mann blir arrestert etter å ha skote og drepe ei ni år gammal romaj jente i Ungarn",
+   "summary": "Ein 56 år gammal mann som var mistenkt for å ha gitt rasistiske trugsmål på nettet, skaut og drepte ei ni år gammal romani jente i eit landsby i vestleg Ungarn. Ungarsk politi har arrestert den mistenkte etter hendinga.",
+   "whyItMatters": "Romane utgjer Ungarns største etniske minoritet og har vore utsette for dokumentert fattigdom og diskriminering.",
+   "location": "Ungarn"
   }
  }
 }

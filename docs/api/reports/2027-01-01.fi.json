@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fi",
+ "date": "2027-01-01",
+ "overview": "Tänään maailmanlaajuisissa uutisissa korostuvat Yhdysvaltojen ja Kanadan väliset kiihtyvät kauppajännitteet sekä merkittävät kehityskulut Lähi-idässä, joissa ovat mukana Iran ja Yhdysvallat. Humanitaariset huolenaiheet nousevat esiin Intian hallinnoiman Kašmirin lumivyöryllä ja kuolemaan johtaneella ampumisella Unkarissa.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Lavina Intian hallinnoimassa Kašmirissa tappaa kymmeniä, monet kadonneina",
+   "summary": "Valtava lumivyöry iski kylään Intian hallinnoimassa Kashmirissa alueen yhden puolen vuosisadan pahimmista talvimyrskyistä keskellä. Raporttien mukaan 28 ruumista on löydetty, ja kuolleiksi epäiltyjen lukumäärä vaihtelee 34:n ja vähintään 65 henkilön välillä. Pelastustoimet ovat jatkuneet Gurezin laaksossa.",
+   "whyItMatters": null,
+   "location": "Intian hallinnoima Kashmir"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump korottaa Yhdysvaltojen tulleja kanadalaisille autoille 35 prosenttiin",
+   "summary": "Presidentti Donald Trump nosti torstaina Kanadan matkailuautojen ja autonosien tulleja 25 prosentista 35 prosenttiin. Valkoinen talo ilmoitti, että tämä toimenpide sytytti uudelleen kauppajännitteet Yhdysvaltojen ja Kanadan välillä.",
+   "whyItMatters": "Asiantuntijat arvioivat, että uudet maksut voivat häiritä Pohjois-Amerikan autoteollisuutta, joka on maailman toiseksi suurin Kiinan jälkeen.",
+   "location": "Pohjois-Amerikka"
+  },
+  "771b83a44ac7": {
+   "title": "Trump nimittää EPA:n johtajan Lee Zeldinin Yhdysvaltojen väliaikaiseksi suurlähettilääksi YK:ssa",
+   "summary": "Presidentti Donald Trump ilmoitti, että Ympäristönsuojeluviraston johtaja Lee Zeldin toimii Yhdysvaltojen väliaikaisena suurlähettiläänä Yhdistyneissä Kansakunnissa. Zeldin korvaa Mike Waltzin, joka nimettiin Valkoisen talon tiedottajaksi.",
+   "whyItMatters": null,
+   "location": "Yhdysvallat"
+  },
+  "3a986889b168": {
+   "title": "Venäjä ja Ukraina vaihtavat vangeja uudenvuoden aselepon aikana",
+   "summary": "Venäjä ja Ukraina vaihtoivat sotavangeja torstaina, kun 48 tunnin uudenvuoden aselepo tuli voimaan. Molemmat osapuolet syyttivät toistaan aselepon rikkomisesta, ja Ukraina ilmoitti, että venäläinen droonihyökkäys tappoi Kharkivissa kuljettajan.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "5996cc172060": {
+   "title": "Al Jazeeran kuvaaja surmattu droonihyökkäyksessä Sudania hotelliin",
+   "summary": "Al Jazeera raportoi, että kameramies Al-Tayeb Hassan kuoli droonihyökkäyksessä hotelliin Gedarefin kaupungissa Sudaanissa. Hyökkäys tapahtui samalla kun kaupungin eri puolilla ilmoitettiin useista räjähdyksistä. YK:n tiedottaja tuomitsi droonihyökkäyksen.",
+   "whyItMatters": "Sudanin ja Etiopian väliset yhteenottojen riski uhkaa laajempaa konfliktia näiden kahden maan välillä.",
+   "location": "Sudan"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump allekirjoittaa lainsäädännön, joka kieltää kiinalaisten autojen myynnin Yhdysvalloissa ainakin vuoteen 2042 asti",
+   "summary": "Presidentti Donald Trump allekirjoitti keskiviikkona lainsäädännön, joka kieltää kiinalaisten autojen myynnin Yhdysvalloissa ainakin vuoteen 2042 asti. Toimenpidettä kuvataan yhdeksi Washingtonin suurimmista toimista autoteollisuudessa vuosikymmeniin.",
+   "whyItMatters": "Kieltömuotoiltiin pyrkimyksenä suojella Yhdysvaltojen autoteollisuutta halpoilta sähköautoilta ja käsitellä kansallisen turvallisuuden huolia, mukaan lukien tietojen kerääminen yhdysvaltalaisilta kuljettajilta.",
+   "location": "Yhdysvallat"
+  },
+  "8b8a16896da2": {
+   "title": "Iran ilmoittaa olevansa \"lukittu ja valmis\" Yhdysvaltojen mahdollisista iskuista raportoitessa",
+   "summary": "Iranin ulkoministeri Abbas Araghchi ilmoitti, että maa on \"lukittu ja valmis\" ja sodan varalta valmistautunut. Nämä kommentit seurasivat raportteja, joiden mukaan Yhdysvaltojen presidentti Donald Trump harkitsi uusia sotilasiskuja Irania vastaan.",
+   "whyItMatters": "Lausunnot tulevat hetkellä, jolloin Trumpin kerrotaan harkitsevan uutta sarjaa sotilasiskuja Persianlahdella tapahtuneen rajatun toiminnan jakson jälkeen.",
+   "location": "Iran"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Ranskan presidentti Macron käyttää viimeistä uudenvuodenpuheensa puolustaakseen omaa toimintaansa",
+   "summary": "Ranskan presidentti Emmanuel Macron piti torstaina viimeisen uudenvuodenilta-puheensa kansalle. Puheessaan hän totesi, että historia arvioi hänen kymmenen vuottaan virassa, joita hän kuvasi sekä voittoihin että takaiskuihin täyttyneiksi.",
+   "whyItMatters": "Osoite on hänen viimeinenlaistansa, kun hän valmistautuu jättämään virkansa toukokuussa.",
+   "location": "Ranska"
+  },
+  "1ea9664633c0": {
+   "title": "Turkin matkabussin onnettomuudessa kuoli 23 ja loukkaantui 25",
+   "summary": "Turisteja kuljettanut kierrosbussi osui onnettomuuteen Turkin itäosassa matkalla Georgiaan uudenvuoden juhliin. Ajoneuvo menetti hallinnan jääisellä vuoristoisella moottoritiellä ja putosi penkereeltä alas, minkä seurauksena ainakin 23 henkilöä kuoli ja 25 loukkaantui.",
+   "whyItMatters": null,
+   "location": "Turkki"
+  },
+  "66c5209b5e7b": {
+   "title": "Mies pidätetään Unkarissa yhdeksänvuotiaan romatytön ampumisen ja tappamisen jälkeen",
+   "summary": "56-vuotias mies, jota epäillään rasististen uhkailujen tekemisestä verkossa, ammensi ja tappoi yhdeksänvuotiaan romatytön lännessä Unkarissa sijaitsevassa kylässä. Unkarin poliisi on pidättänyt epäillyn tapahtuman jälkeen.",
+   "whyItMatters": "Romat muodostavat Unkarin suurimman etnisen vähemmistön, ja he ovat kohdanneet dokumentoitua köyhyyttä ja syrjintää.",
+   "location": "Unkari"
+  }
+ }
+}

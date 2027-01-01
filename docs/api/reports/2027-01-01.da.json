@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2027-01-01",
+ "overview": "Verdensbegivenhederne i dag omfatter eskalerende handelsspændinger mellem USA og Canada samt betydelige udviklinger i Mellemøsten, der involverer Iran og USA. Humanitære bekymringer fremhæves af en lavine i det af Indien administrerede Kashmir og et dødeligt skyderi i Ungarn.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Lavine i det af Indien administrerede Kasjmir dræber dusinvis, mange savnes",
+   "summary": "En massiv lavine ramte et landsby i det af Indien administrerede Kashmir midt i en af regionens værste vinterstorme i mere end halvandet århundrede. Beretninger indikerer, at 28 lig er fundet, idet tallene varierer mellem 34 og mindst 65 personer, som frygtes døde. Redningsindsatsen har fortsat i Gurez-dalen.",
+   "whyItMatters": null,
+   "location": "Af Indien administreret Kasjmir"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump hæver USA's told på canadiske biler til 35 procent",
+   "summary": "Præsident Donald Trump hævede torsdag tolden på canadiske personbiler og bildele fra 25 procent til 35 procent. Det Hvide Hus udtalte, at denne handling genantændte handelsspændingerne mellem USA og Canada.",
+   "whyItMatters": "Eksperter antyder, at de nye afgifter kan forstyrre Nordamerikas bilsektor, som er den anden største i verden efter Kina.",
+   "location": "Nordamerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump udpeger EPA-chefen Lee Zeldin som USA's varende ambassadør ved FN",
+   "summary": "Præsident Donald Trump meddelte, at lederen af Environmental Protection Agency, Lee Zeldin, vil fungere som USA's vikarierende ambassadør ved De Forenede Nationer. Zeldin erstatter Mike Waltz, som blev udpeget til at blive pressesekretær i Det Hvide Hus.",
+   "whyItMatters": null,
+   "location": "Forenede Stater"
+  },
+  "3a986889b168": {
+   "title": "Russland og Ukraine udveksler fanger midt i nyårs våbenhvile",
+   "summary": "Russland og Ukraine udvekslede krigsfanger på torsdag, da en 48-timers nyårs våbenhvile trådte i kraft. Begge sider beskyldte den anden for at bryde våbenhvilen, idet Ukraine rapporterede, at et russisk droneanfald havde dræbt en chauffør i Kharkiv.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "5996cc172060": {
+   "title": "Al Jazeera-kameraoperatør dræbt i droneangreb på hotel i Sudan",
+   "summary": "Al Jazeera rapporterer, at Al-Tayeb Hassan, en kameramand, blev dræbt i et dronestrik mod et hotel i byen Gedaref i Sudan. Angrebet fandt sted midt under rapporter om flere eksplosioner i hele byen. FN's talsperson fordømte dronestrikket.",
+   "whyItMatters": "Konfrontationer mellem Sudan og Etiopien risikerer en bredere konflikt mellem de to lande.",
+   "location": "Sudan"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump underskriver lovgivning, der forbyder salg af kinesiske biler i USA indtil mindst 2042",
+   "summary": "Præsident Donald Trump underskrev onsdag lovgivning, der forbyder salg af kinesiske biler i USA indtil mindst 2042. Foranstaltningen beskrives som en af Washingtons største handlinger i bilindustrien i årtier.",
+   "whyItMatters": "Forbuddet blev præsenteret som et forsøg på at beskytte den amerikanske bilsektor mod billige elbiler og på at håndtere sikkerhedsmæssige bekymringer af national karakter, herunder dataindsamling fra amerikanske bilister.",
+   "location": "Forenede Stater"
+  },
+  "8b8a16896da2": {
+   "title": "Iran siger, at landet er \"låst og klar\", midt i rapporter om potentielle amerikanske angreb",
+   "summary": "Irans udenrigsminister Abbas Araghchi udtalte, at landet er \"låst og klar\" og forberedt på krig. Disse kommentarer kom efter rapporter om, at USA's præsident Donald Trump overvejede nye militære angreb mod Iran.",
+   "whyItMatters": "Udtalelserne kommer, mens Trump ifølge rapporter overvejer en ny runde militære angreb efter en periode med begrænset handling i Golfen.",
+   "location": "Iran"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Den franske præsident Macron bruger sin sidste nytårstale til at forsvare sit regnskab",
+   "summary": "Den franske præsident Emmanuel Macron holdt torsdag sin sidste nytårstale til nationen. I talen udtalte han, at historien ville dømme hans ti år i embedet, som han beskrev som både præget af sejre og tilbageslag.",
+   "whyItMatters": "Adresse er hans sidste af sin slags, da han forbereder sig på at træde af fra embedet i maj.",
+   "location": "Frankrig"
+  },
+  "1ea9664633c0": {
+   "title": "Turistbusulykke i Tyrkiet dræber 23 og sårer 25",
+   "summary": "En turistbus med turister var involveret i en ulykke i østlig Tyrkiet, mens den var på vej til Georgien til nytårskalender. køretøjet mistede kontrol på en iset bjergvej og styrtede ned ad en skråning, hvilket resulterede i mindst 23 dødsfald og 25 personskader.",
+   "whyItMatters": null,
+   "location": "Tyrkiet"
+  },
+  "66c5209b5e7b": {
+   "title": "Mand anholdes efter at have skudt og dræbt en ni år gammel romatisk pige i Ungarn",
+   "summary": "En 56-årig mand, der mistænkes for at have udsendt racistiske trusler på nettet, skød og dræbte en ni år gammel romatisk pige i et landsby i vestligt Ungarn. Den ungarske politi har anholdt den mistænkte efter hændelsen.",
+   "whyItMatters": "Roma udgør Ungarns største etniske minoritet og har været udsat for dokumenteret fattigdom og diskrimination.",
+   "location": "Ungarn"
+  }
+ }
+}

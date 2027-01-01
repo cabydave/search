@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "hu",
- "date": "2026-12-31",
- "overview": "A mai globális események közé tartoznak Oroszország és Ukrajna közötti folyamatban lévő katonai műveletek, valamint az Egyesült Államokban és Észak-Koreában zajló politikai fejlemények. A jelentések részletesen ismertetik a New Mexicóban történt korábbi visszaélésekkel kapcsolatos vizsgálatokat, valamint Kaliforniát érintő súlyos időjárási viszonyokat. Több magas rangú személy nyilatkozatot tett a nemzetközi kapcsolatokról és a belügyekről.",
+ "date": "2027-01-01",
+ "overview": "A mai globális események között szerepel az Egyesült Államok és Kanada között fokozódó kereskedelmi feszültség, valamint jelentős fejlemények a Közel-Keleten, amelyekbe Irán és az Egyesült Államok is bevonva van. A humanitárius aggodalmakat egy lavina az indiai uralom alatt álló Kaszmirben, valamint egy halálos lövöldözés Magyarországon emeli ki.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Orosz csapások érik Ukrajnát az újévi fegyverszünet kezdete előtt",
-   "summary": "Egy orosz tűzzápor több ukrán régiót ért, széles körű áramkimaradásokat okozva, köztük a fővárosban, Kijevben is. A támadások néhány órával azelőtt történtek, hogy az Oroszország és Ukrajna közötti rövid újévi fegyverszünet a foglyok kicserélését követően hatályba lépett. Mindkét fél a fegyverszünet előtt támadásokat indított.",
+  "e01712fd1885": {
+   "title": "Lavina az indiai ellenőrzés alatt álló Kaszmirben tucatnyi embert ölt, sokan eltűntek",
+   "summary": "Hatalmas lavina sújtotta egy falut az indiai uralom alatt álló Kaszmirben, a régió több mint fél évszázad óta legrosszabb téli viharainak egyike közepette. Jelentések szerint 28 holttestet találtak, miközben az elhunytak száma 34 és legalább 65 között változik; tartják attól, hogy ezek a számok a halottakét jelentik. A mentési műveletek folytatódtak a Gurez-völgyben.",
+   "whyItMatters": null,
+   "location": "India által irányított Kaszmir"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump 35 százalékra emeli az Egyesült Államok kanadai autókra kivetett vámjait",
+   "summary": "Donald Trump elnök csütörtökön a kanadai személygépkocsik és autóipari alkatrészek vámját 25 százalékról 35 százalékra emelte. A Fehér Ház közölte, hogy ez az intézkedés újra felgyújtotta az Egyesült Államok és Kanada közötti kereskedelmi feszültségeket.",
+   "whyItMatters": "A szakértők szerint az új adók zavart okozhatnak Észak-Amerika autóiparában, amely a világ második legnagyobb autóipara Kína után.",
+   "location": "Észak-Amerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump az EPA-elnökét, Lee Zeldint az Egyesült Államok ideiglenes ENSZ-nagykövetévé nevezi ki",
+   "summary": "Donald Trump elnök bejelentette, hogy a Környezetvédelmi Ügynökség igazgatója, Lee Zeldin az Egyesült Államok ideiglenes nagyköveteként fog szolgálni az Egyesült Nemzeteknél. Zeldin Mike Waltzt váltja, akit a Fehér Ház sajtótitkárává neveztek ki.",
+   "whyItMatters": null,
+   "location": "Egyesült Államok"
+  },
+  "3a986889b168": {
+   "title": "Oroszország és Ukrajna foglyokat cserélnek újévi fegyverszünet közepette",
+   "summary": "Oroszország és Ukrajna csütörtökön hadifoglyokat cserélt ki, miután hatályba lépett a 48 órás újévi fegyverszünet. Mindkét fél azt vádolta a másikkal, hogy megsérti a fegyverszünetet; Ukrajna arról számolt be, hogy orosz drón támadás ölte meg egy sofőrt Harkivban.",
    "whyItMatters": null,
    "location": "Ukrajna"
   },
-  "0bf7306794a8": {
-   "title": "Férfit gyilkossággal vádolnak miután egy épület összeomlása nyolc embert ölt Németországban",
-   "summary": "A német rendőrség gyilkossággal vádolta meg egy 56 éves lakost miután egy tűz okozta egy négyemeletes lakóépület összeomlását Leverkusenben. A hatóságok vizsgálják azt a lehetőséget, hogy a gyanúsított szándékosan okozott robbanást, és sérült állapotban találták meg a helyszín közelében.",
-   "whyItMatters": "Az esemény halálos épületösszeomlást és azt követő, lehetséges szándékos cselekményekre irányuló vizsgálatot foglalt magában.",
-   "location": "Németország"
+  "5996cc172060": {
+   "title": "Az Al Jazeera operatőrét megölték egy drón támadásban a Sudan Hotelben",
+   "summary": "Az Al Jazeera arról számol be, hogy Al-Tayeb Hassan, operatőr egy drón támadásban halt meg egy szudáni Gedaref városában található szállodán. A támadás akkor történt, amikor jelentések érkeztek a város szerte történt több robbanásról. Az ENSZ szóvivő elítélte a drón támadást.",
+   "whyItMatters": "A Szudán és Etiópia közötti összecsapások kockázatát jelentik a két ország közötti szélesebb körű konfliktusnak.",
+   "location": "Szudán"
   },
-  "0381af071c6a": {
-   "title": "Kim Dzsong Un összekapcsolja az Egyesült Államok kubai lépéseit Észak-Korea katonai terjeszkedésével",
-   "summary": "Észak-Korea vezetője, Kim Dzsong Un bírálta az Egyesült Államok kubai lépéseit, beleértve a szigeten végrehajtott támadásokat is. A Legfelsőbb Népi Gyűlés előtt tartott beszédében Kim azt mondta, hogy az Egyesült Államok politikája okot adott Észak-Koreának arra, hogy bővítse nukleáris arzenálját. Pozitív érzelmeket is kifejezett Donald Trump elnök iránt.",
-   "whyItMatters": "Kim Dzsong Un az eseményt arra használta, hogy igazolja Észak-Korea katonai terjeszkedését, és bírálta az Egyesült Államokat azért, mert destabilizálja a nemzetközi rendet.",
-   "location": "Észak-Korea"
+  "2a9c0bcfe629": {
+   "title": "Trump aláírja azt a törvényt, amely betiltja a kínai autók értékesítését az Egyesült Államokban legalább 2042-ig",
+   "summary": "Donald Trump elnök szerdán aláírt egy törvényt, amely betiltja a kínai autók értékesítését az Egyesült Államokban legalább 2042-ig. A lépést Washington évtizedek óta a gépjárműiparban tett legnagyobb intézkedéseinek egyikének nevezik.",
+   "whyItMatters": "A tilalmat úgy ábrázolták, mint az amerikai autóipar olcsó elektromos járművektől való védelmére irányuló erőfeszítést, valamint a nemzeti biztonsági aggodalmak kezelését, beleértve az amerikai sofőröktől származó adatgyűjtést is.",
+   "location": "Egyesült Államok"
   },
-  "e2fb81111904": {
-   "title": "A New Mexico jelentés elítéli, hogy nem vizsgálták az Epstein ranchján történt visszaéléseket",
-   "summary": "A New Mexico Survivors Truth Commission közzétett egy jelentést, amely részletesen ismerteti a helyi hatóságok kudarcait abban, hogy vizsgálják a Jeffrey Epstein Zorro Ranch-ján feltételezett emberkereskedelemet és szexuális visszaélést. A vizsgálat megállapította, hogy a munkatársak fiatal nőket láttak a ranchon, de nem hitték, hogy bajban vannak, és egy nyomozó, aki 2011-ben egy olyan lányt talált, aki szerinte még nem érte el a serdülőkorhatárt, nem kapott választ az FBI-tól.",
-   "whyItMatters": "A jelentés elítéli a tisztviselőket azért, mert nem léptek tovább a kereskedelemmel és a szexuális visszaéléssel kapcsolatos bejelentésekkel kapcsolatban, rámutatva arra, hogy sem Epstein, sem vádolt társbűnözői nem lettek büntetőeljárás alá vontak New Mexikóban elkövetett állítólagos szexuális visszaélés miatt.",
-   "location": "Új-Mexikó"
+  "8b8a16896da2": {
+   "title": "Irán azt állítja, hogy „készen áll és célba vette”, miközben jelentések szólnak lehetséges amerikai csapásokról",
+   "summary": "Irán külügyminisztere, Abbas Araghchi azt nyilatkozta, hogy az ország „fegyverrel és lőszerekkel felkészült”, és háborúra kész. Ezek a megjegyzések olyan jelentések után hangzottak el, amelyek szerint az Egyesült Államok elnöke, Donald Trump új katonai csapásokat fontolgat Irán ellen.",
+   "whyItMatters": "A kijelentések akkor hangzanak el, amikor Trump szerint újabb körű katonai támadásokat fontolgat a Perzsa-öbölben tapasztalt korlátozott lépésszámú műveletek után.",
+   "location": "Irán"
   },
-  "1f5688cfa46f": {
-   "title": "Trump védi az Egyesült Államok kubai támadását, miközben „rendkívül jó tárgyalásokra” hivatkozik",
-   "summary": "Donald Trump elnök védelmezte az Egyesült Államok kubai hajógyár elleni támadását, és azt mondta, hogy a támadás indokolt volt, mert a létesítmény „nagyon erőteljes” fegyvereket gyártott. Trump azt is megjegyezte, hogy Marco Rubio külügyminiszter „rendkívül jó tárgyalásokat” folytat nevük nem említett kubai tisztviselőkkel.",
-   "whyItMatters": "Az amerikai elnök ragaszkodott ahhoz, hogy a támadás szükséges volt Kuba katonai fenyegetése miatt, nemzetközi elítélése ellenére.",
-   "location": "Kuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, akinek fiáért folytatott keresése film ihletet adott, 93 éves korában elhal",
-   "summary": "Philomena Lee, egy ír anya 93 éves korában elhunyt. A fiú utáni keresése, akiről az adósság miatt kénytelen volt lemondani az örökbeadás érdekében, egy Oscar-jelölt filmet ihletett.",
-   "whyItMatters": "Lee története hozzájárult ahhoz, hogy számonkérés induljon Írország kényszerelhelyezéseiről, és valós változásokhoz vezetett.",
-   "location": "Anglia"
-  },
-  "36492c2b0448": {
-   "title": "A Kreml szerint januárban lehetségesek az Egyesült Államok által koordinált új békétárgyalások Ukrajnával",
-   "summary": "Egy kremli tanácsadó azt nyilatkozta, hogy az Oroszország és Ukrajna közötti, az Egyesült Államok által koordinált béketárgyalások új fordulója januárban megtörténhet Vlagyimir Putyin elnök és Donald Trump elnök telefonbeszélgetése után. Az Egyesült Államok által közvetített tárgyalások első fordulója novemberben Abu-Dzabiban zajlott, de nem vezetett áttöréshez, és a harcok folytatódtak.",
-   "whyItMatters": null,
-   "location": "Ukrajna"
-  },
-  "4c05a9917392": {
-   "title": "Erős téli vihar árvizeket és hóviharokat hoz Kaliforniába",
-   "summary": "Egy erős, többnapos viharszisztéma érinti Kaliforniát, hóviharokat hozva a Sierra Nevada-hegységbe, és árvizeket okozva Észak-Kalifornia városaiban. A vihar miatt autók maradtak útközben, üzletek sérültek meg, ami árvízi és lavinavédelmi figyelmeztetésekhez vezetett.",
-   "whyItMatters": "A vihar miatt megszüntették Los Angeles fő újévi esti ünnepségét.",
-   "location": "Kalifornia"
-  },
-  "1eb759b1ad8f": {
-   "title": "A Gucci vezérigazgatója elnézést kér amiatt, hogy a legfontosabb ügyfeleket „őrülteknek” nevezte és azt mondta, hogy „tehenekként tejet szopnak belőlük”",
-   "summary": "A Kering vezérigazgatója, Luca de Meo bocsánatot kért miután a Gucci munkavállalóihoz intézett kijelentéseiiben a nagy pénzeket költeni szokott luxusfogyasztókat „őrülteknek” nevezte, akiket a cég „tehenekként megfejett”. A kijelentéseket egy, nemrég tartott munkavállalói találkozón felvett, kiszivárgott videóban tette.",
-   "whyItMatters": "A vita miatt a Kering részvényei zuhantak, és fenyegeti a márkáéletre keltésére irányuló erőfeszítéseket.",
+  "efd1c5c7f5ae": {
+   "title": "Macron francia elnök utolsó újévi beszédében védi teljesítményét",
+   "summary": "Franciaország elnöke, Emmanuel Macron csütörtökön tartotta az utolsó újévi beszédét a nemzetnek. A beszédében kijelentette, hogy a történelem megítéli hivatali tíz évét, amelyet olyannak írt le, amelynek voltak győzelmei és visszaesései egyaránt.",
+   "whyItMatters": "A cím az utolsó ilyen jellegű, mielőtt májusban hivatalából kilép.",
    "location": "Franciaország"
   },
-  "7dc9045969ad": {
-   "title": "A brazil Legfelsőbb Bíróság bírája elutasítja Bolsonaro büntetésének csökkentését",
-   "summary": "A brazil Legfelsőbb Bíróság egyik bírája, Alexandre de Moraes elutasította Jair Bolsonaro volt elnök azt a kérelmét, hogy csökkentsék 27 éves börtönbüntetését államcsíny tervezése miatt. A döntést szerdán hozták meg, és a teljes büntetést fenntartották, annak ellenére, hogy jóváhagytak egy olyan törvényt, amelynek célja az ilyen büntetések csökkentése volt.",
+  "1ea9664633c0": {
+   "title": "Turistaautó-baleset Törökországban: 23 halott, 25 sebesült",
+   "summary": "Egy turistákat szállító kirándulóbusszal baleset történt Törökország keleti részén, miközben az újévi ünneplésre Gruziába tartott. A jármű elszakadt a vezérléstől egy jégesővel borított hegyvidéki autópályán, és lezuhanva egy töltésről legalább 23 halálesetet és 25 sérülést okozott.",
    "whyItMatters": null,
-   "location": "Brazília"
+   "location": "Törökország"
+  },
+  "66c5209b5e7b": {
+   "title": "Férfit letartóztatnak Magyarországon egy kilencéves román lány lelövése és megölése után",
+   "summary": "Egy 56 éves, online rasszista fenyegetéseket tettnek gyanúsított férfi lelőtte és megölte egy kilenc éves román lányt Nyugat-Magyarországon egy faluban. A magyar rendőrség a incidens után letartóztatta a gyanúsítottat.",
+   "whyItMatters": "A romák Magyarország legnagyobb etnikai kisebbségét alkotják, és dokumentált szegénységgel és diszkriminációval néztek szembe.",
+   "location": "Magyarország"
   }
  }
 }

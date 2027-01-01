@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2027-01-01",
+ "overview": "Los acontecimientos globales de hoy destacan la escalada de las tensiones comerciales entre EE. UU. y Canadá, junto con avances significativos en Oriente Medio que involucran a Irán y a EE. UU. Las preocupaciones humanitarias se ven puestas de relieve por una avalancha en Cachemira administrada por la India y un tiroteo mortal en Hungría.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Aludes en Cachemira administrada por India matan a decenas; muchos desaparecidos",
+   "summary": "Una enorme avalancha azotó una aldea en Cachemira administrada por la India, en medio de una de las peores tormentas invernales de la región en más de medio siglo. Los informes indican que se han recuperado 28 cuerpos, con cifras que oscilan entre 34 y al menos 65 personas presuntamente fallecidas. Los esfuerzos de rescate han continuado en el valle de Gurez.",
+   "whyItMatters": null,
+   "location": "Cachemira administrada por la India"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump eleva los aranceles estadounidenses a los automóviles canadienses al 35 por ciento",
+   "summary": "El presidente Donald Trump elevó el jueves los aranceles a los vehículos de pasajeros y a las piezas automotrices canadienses del 25 % al 35 %. La Casa Blanca declaró que esta medida reavivó las tensiones comerciales entre Estados Unidos y Canadá.",
+   "whyItMatters": "Los expertos sugieren que los nuevos gravámenes podrían perturbar el sector automovilístico de Norteamérica, que es el segundo más grande del mundo, solo por detrás de China.",
+   "location": "América del Norte"
+  },
+  "771b83a44ac7": {
+   "title": "Trump nombra al jefe de la EPA, Lee Zeldin, como embajador interino de EE. UU. ante la ONU",
+   "summary": "El presidente Donald Trump anunció que el administrador de la Agencia de Protección Ambiental, Lee Zeldin, actuará como embajador interino de Estados Unidos ante las Naciones Unidas. Zeldin sustituye a Mike Waltz, quien fue nombrado secretario de Prensa de la Casa Blanca.",
+   "whyItMatters": null,
+   "location": "Estados Unidos"
+  },
+  "3a986889b168": {
+   "title": "Rusia y Ucrania intercambian prisioneros en medio de un alto el fuego de Año Nuevo",
+   "summary": "Rusia y Ucrania intercambiaron prisioneros de guerra el jueves, cuando entró en vigor un alto el fuego de Año Nuevo de 48 horas. Ambas partes acusaron a la otra de violar la tregua, y Ucrania informó de que un ataque con dron ruso mató a un conductor en Járkov.",
+   "whyItMatters": null,
+   "location": "Ucrania"
+  },
+  "5996cc172060": {
+   "title": "Cameraman de Al Jazeera muerto en ataque con dron contra un hotel en Sudán",
+   "summary": "Al Jazeera informa de que Al-Tayeb Hassan, un camarógrafo, fue asesinado en un ataque con dron contra un hotel en la ciudad de Gedaref, Sudán. El ataque se produjo en medio de informes de múltiples explosiones por toda la ciudad. El portavoz de la ONU condenó el ataque con dron.",
+   "whyItMatters": "Los enfrentamientos entre Sudán y Etiopía amenazan con desencadenar un conflicto más amplio entre ambos países.",
+   "location": "Sudán"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump firma legislación que prohíbe las ventas de automóviles chinos en EE. UU. hasta al menos 2042",
+   "summary": "El presidente Donald Trump firmó el miércoles una legislación que prohíbe la venta de automóviles chinos en Estados Unidos al menos hasta 2042. La medida se describe como una de las acciones más importantes emprendidas por Washington en la industria automotriz en décadas.",
+   "whyItMatters": "La prohibición se presentó como un esfuerzo por proteger al sector automovilístico estadounidense de los vehículos eléctricos baratos y para abordar preocupaciones de seguridad nacional, incluida la recopilación de datos de conductores estadounidenses.",
+   "location": "Estados Unidos"
+  },
+  "8b8a16896da2": {
+   "title": "Irán afirma estar \"listo y preparado\" ante informes de posibles ataques estadounidenses",
+   "summary": "El ministro de Asuntos Exteriores de Irán, Abbas Araghchi, declaró que el país está \"listo y preparado\" y dispuesto para la guerra. Estos comentarios se produjeron tras informes de que el presidente de Estados Unidos, Donald Trump, estaba considerando nuevos ataques militares contra Irán.",
+   "whyItMatters": "Las declaraciones se producen mientras, según se informa, Trump está considerando una nueva ronda de ataques militares tras un período de acción limitada en el Golfo.",
+   "location": "Irán"
+  },
+  "efd1c5c7f5ae": {
+   "title": "El presidente francés Macron utiliza su último discurso de Año Nuevo para defender su trayectoria",
+   "summary": "El presidente francés, Emmanuel Macron, pronunció el jueves su último discurso de Nochevieja ante la nación. En el discurso, afirmó que la historia juzgaría sus diez años en el cargo, que describió como una etapa con tanto éxitos como contratiempos.",
+   "whyItMatters": "Esta dirección es su última de su tipo, ya que se prepara para dejar el cargo en mayo.",
+   "location": "Francia"
+  },
+  "1ea9664633c0": {
+   "title": "Choque de autobús turístico en Turquía deja 23 muertos y 25 heridos",
+   "summary": "Un autobús turístico que transportaba a turistas se vio implicado en un accidente en el este de Turquía mientras viajaba a Georgia para las celebraciones de Año Nuevo. El vehículo perdió el control en una carretera montañosa helada y se precipitó por un talud, lo que provocó al menos 23 muertes y 25 heridos.",
+   "whyItMatters": null,
+   "location": "Turquía"
+  },
+  "66c5209b5e7b": {
+   "title": "Un hombre es arrestado tras disparar y matar a una niña gitana de nueve años en Hungría",
+   "summary": "Un hombre de 56 años sospechoso de hacer amenazas racistas en internet disparó y mató a una niña gitana de nueve años en un pueblo del oeste de Hungría. La policía húngara ha detenido al sospechoso tras el incidente.",
+   "whyItMatters": "Los romaníes constituyen la mayor minoría étnica de Hungría y han afrontado pobreza y discriminación documentadas.",
+   "location": "Hungría"
+  }
+ }
+}

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "vi",
- "date": "2026-12-31",
- "overview": "Các sự kiện toàn cầu trong hôm nay bao gồm các hoạt động quân sự đang diễn ra giữa Nga và Ukraine, cùng với những diễn biến chính trị tại Hoa Kỳ và Triều Tiên. Các báo cáo nêu chi tiết các cuộc điều tra về những hành vi lạm dụng trong quá khứ tại New Mexico và thời tiết khắc nghiệt ảnh hưởng đến California. Một số nhân vật nổi bật đã đưa ra tuyên bố liên quan đến quan hệ quốc tế và các vấn đề trong nước.",
+ "date": "2027-01-01",
+ "overview": "Các sự kiện toàn cầu hôm nay nổi bật tình trạng căng thẳng thương mại gia tăng giữa Mỹ và Canada, cùng với những diễn biến quan trọng ở Trung Đông liên quan đến Iran và Mỹ. Các mối lo ngại nhân đạo được làm nổi bật bởi tình trạng lở tuyết ở Kashmir do Ấn Độ quản lý và vụ nổ súng gây tử vong ở Hungary.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Các cuộc tấn công của Nga giáng vào Ukraine trước khi lệnh ngừng bắn dịp năm mới bắt đầu",
-   "summary": "Một loạt đòn pháo kích của Nga đã giáng vào nhiều khu vực của Ukraine, gây mất điện trên diện rộng, bao gồm cả thủ đô Kyiv. Các cuộc tấn công diễn ra vài giờ trước khi lệnh ngừng bắn ngắn hạn nhân dịp Năm Mới giữa Nga và Ukraine có hiệu lực sau việc trao đổi tù binh. Cả hai bên đều tiến hành các cuộc tấn công trước thời điểm ngừng bắn.",
+  "e01712fd1885": {
+   "title": "Lở tuyết ở Kashmir do Ấn Độ quản lý khiến hàng chục người thiệt mạng, nhiều người mất tích",
+   "summary": "Một trận lở tuyết khổng lồ đã ập vào một ngôi làng ở Kashmir do Ấn Độ quản lý, trong bối cảnh đây là một trong những cơn bão mùa đông tồi tệ nhất của khu vực trong hơn nửa thế kỷ. Các báo cáo cho thấy 28 thi thể đã được thu hồi, với con số người thiệt mạng được lo ngại dao động từ 34 đến ít nhất 65 người. Các nỗ lực cứu hộ vẫn tiếp tục tại Thung lũng Gurez.",
    "whyItMatters": null,
-   "location": "Ukraina"
+   "location": "Kashmir do Ấn Độ quản lý"
   },
-  "0bf7306794a8": {
-   "title": "Người đàn ông bị buộc tội giết người sau vụ sập công trình khiến tám người thiệt mạng ở Đức",
-   "summary": "Cảnh sát Đức đã buộc tội giết người đối với một cư dân 56 tuổi sau khi một vụ cháy khiến tòa nhà chung cư bốn tầng ở Leverkusen sập đổ. Các nhà chức trách đang điều tra khả năng nghi phạm cố ý gây ra vụ nổ, và người này được phát hiện bị thương gần hiện trường.",
-   "whyItMatters": "Vụ việc liên quan đến sự sập tòa nhà gây tử vong và cuộc điều tra sau đó về các hành vi có thể là cố ý.",
-   "location": "Đức"
+  "ba2cda04fabd": {
+   "title": "Trump tăng thuế quan của Mỹ đối với ô tô Canada lên 35%",
+   "summary": "Tổng thống Donald Trump đã nâng thuế quan đối với ô tô chở khách và phụ tùng ô tô của Canada lên 35% từ mức 25% vào thứ Năm. Nhà Trắng cho biết hành động này đã làm bùng phát trở lại căng thẳng thương mại giữa Mỹ và Canada.",
+   "whyItMatters": "Các chuyên gia cho rằng các khoản thuế mới có thể làm xáo trộn ngành ô tô Bắc Mỹ, ngành lớn thứ hai trên thế giới sau Trung Quốc.",
+   "location": "Bắc Mỹ"
   },
-  "0381af071c6a": {
-   "title": "Kim Jong Un liên hệ các hành động của Mỹ tại Cuba với việc Triều Tiên mở rộng quân sự",
-   "summary": "Lãnh đạo Triều Tiên Kim Jong Un đã chỉ trích các hành động của Mỹ tại Cuba, bao gồm các cuộc không kích vào hòn đảo này. Trong bài phát biểu tại Đại hội đồng Nhân dân Tối cao, Kim cho rằng chính sách của Mỹ đã tạo ra lý do để Triều Tiên mở rộng kho vũ khí hạt nhân của mình. Ông cũng bày tỏ thái độ tích cực đối với Tổng thống Donald Trump.",
-   "whyItMatters": "Kim Jong Un đã lợi dụng sự kiện này để biện minh cho việc mở rộng quân sự của Triều Tiên và chỉ trích Mỹ vì làm mất ổn định trật tự quốc tế.",
-   "location": "Triều Tiên"
+  "771b83a44ac7": {
+   "title": "Trump bổ nhiệm Giám đốc EPA Lee Zeldin làm Đại sứ Hoa Kỳ tạm quyền tại Liên Hợp Quốc",
+   "summary": "Tổng thống Donald Trump thông báo rằng Giám đốc Cơ quan Bảo vệ Môi trường Lee Zeldin sẽ đảm nhiệm chức Đại sứ Hoa Kỳ tạm quyền tại Liên Hợp Quốc. Zeldin thay thế Mike Waltz, người được bổ nhiệm làm Thư ký Báo chí Nhà Trắng.",
+   "whyItMatters": null,
+   "location": "Hoa Kỳ"
   },
-  "e2fb81111904": {
-   "title": "Báo cáo New Mexico lên án việc không điều tra các hành vi lạm dụng tại trang trại của Epstein",
-   "summary": "Ủy ban Sự thật dành cho Những người Sống sót tại New Mexico đã công bố một báo cáo nêu chi tiết những thiếu sót của chính quyền địa phương trong việc điều tra các cáo buộc buôn người và lạm dụng tình dục tại Trang trại Zorro của Jeffrey Epstein. Cuộc điều tra xác định rằng nhân viên đã nhìn thấy những phụ nữ trẻ tại trang trại nhưng không cho rằng họ đang gặp rắc rối, và một thám tử từng gặp một cô gái mà ông cho là chưa thành niên vào năm 2011 đã không nhận được phản hồi nào từ FBI.",
-   "whyItMatters": "Báo cáo lên án các quan chức vì không theo dõi các báo cáo về buôn người và xâm hại tình dục, đồng thời lưu ý rằng cả Epstein lẫn những đồng phạm bị cáo buộc của ông ta đều chưa bị truy tố vì cáo buộc xâm hại tình dục tại New Mexico.",
-   "location": "New Mexico"
-  },
-  "1f5688cfa46f": {
-   "title": "Trump bảo vệ cuộc không kích của Mỹ vào Cuba trong khi dẫn chứng 'cuộc đàm phán cực kỳ tốt'",
-   "summary": "Tổng thống Donald Trump bảo vệ cuộc tấn công của Mỹ vào một xưởng đóng tàu ở Cuba, cho rằng cuộc tấn công là chính đáng vì cơ sở này sản xuất vũ khí \"rất mạnh\". Trump cũng cho biết Ngoại trưởng Marco Rubio đang có \"cuộc trao đổi cực kỳ tốt\" với các quan chức Cuba không được nêu tên.",
-   "whyItMatters": "Tổng thống Mỹ khẳng định cuộc tấn công là cần thiết do mối đe dọa quân sự từ Cuba, bất chấp sự lên án của quốc tế.",
-   "location": "Cuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, người có hành trình tìm kiếm con trai đã truyền cảm hứng cho bộ phim, qua đời ở tuổi 93",
-   "summary": "Philomena Lee, một người mẹ người Ireland, đã qua đời ở tuổi 93. Cuộc tìm kiếm người con trai mà bà buộc phải giao cho người khác nhận nuôi của bà đã truyền cảm hứng cho một bộ phim được đề cử Oscar.",
-   "whyItMatters": "Câu chuyện của Lee đã góp phần thúc đẩy việc làm sáng tỏ những vụ nhận con nuôi cưỡng bức ở Ireland và dẫn đến những thay đổi trong thực tế.",
-   "location": "Anh"
-  },
-  "36492c2b0448": {
-   "title": "Điện Kremlin cho biết các cuộc đàm phán hòa bình mới với Ukraine do Mỹ điều phối có thể diễn ra vào tháng 1",
-   "summary": "Một trợ lý của Điện Kremlin cho biết một vòng đàm phán hòa bình mới do Mỹ điều phối giữa Nga và Ukraine có thể diễn ra vào tháng 1, sau cuộc điện đàm giữa Tổng thống Vladimir Putin và Tổng thống Donald Trump. Vòng đàm phán đầu tiên do Mỹ làm trung gian đã diễn ra tại Abu Dhabi vào tháng 11 nhưng không mang lại bước đột phá, và giao tranh vẫn tiếp diễn.",
+  "3a986889b168": {
+   "title": "Nga và Ukraine trao đổi tù nhân trong lúc ngừng bắn dịp năm mới",
+   "summary": "Nga và Ukraine đã trao đổi tù binh chiến tranh vào thứ Năm khi lệnh ngừng bắn dịp Năm Mới kéo dài 48 giờ có hiệu lực. Cả hai bên đều cáo buộc phía bên kia vi phạm lệnh ngừng bắn, trong khi Ukraine thông báo rằng một cuộc tấn công bằng máy bay không người lái của Nga đã khiến một tài xế thiệt mạng tại Kharkiv.",
    "whyItMatters": null,
    "location": "Ukraine"
   },
-  "4c05a9917392": {
-   "title": "Cơn bão mùa đông mạnh gây lũ lụt và bão tuyết ở California",
-   "summary": "Một hệ thống bão mạnh kéo dài nhiều ngày đang ảnh hưởng đến California, mang những trận bão tuyết đến dãy núi Sierra Nevada và gây lũ lụt ở các thị trấn miền bắc California. Cơn bão đã khiến xe cộ bị mắc kẹt và các doanh nghiệp bị hư hại, dẫn đến cảnh báo lũ lụt và lở tuyết.",
-   "whyItMatters": "Cơn bão đã khiến buổi lễ chào mừng đêm Giao thừa chính của Los Angeles bị hủy bỏ.",
-   "location": "California"
+  "5996cc172060": {
+   "title": "Phóng viên quay phim Al Jazeera thiệt mạng trong cuộc tấn công bằng máy bay không người lái nhằm vào khách sạn ở Sudan",
+   "summary": "Al Jazeera đưa tin rằng Al-Tayeb Hassan, một phóng viên quay phim, đã thiệt mạng trong một cuộc tấn công bằng máy bay không người lái nhằm vào một khách sạn ở thành phố Gedaref, Sudan. Vụ tấn công xảy ra trong bối cảnh có thông tin về nhiều vụ nổ trên khắp thành phố. Người phát ngôn Liên Hợp Quốc lên án cuộc tấn công bằng máy bay không người lái.",
+   "whyItMatters": "Các cuộc đụng độ giữa Sudan và Ethiopia có nguy cơ dẫn đến xung đột rộng hơn giữa hai nước.",
+   "location": "Sudan"
   },
-  "1eb759b1ad8f": {
-   "title": "Giám đốc điều hành Gucci xin lỗi vì gọi khách hàng hàng đầu là \"kẻ điên\" và \"vắt kiệt họ như bò",
-   "summary": "Giám đốc điều hành Kering Luca de Meo đã xin lỗi sau khi những phát ngôn dành cho nhân viên Gucci mô tả những người tiêu dùng hàng xa xỉ chi tiêu hoang phí là \"những kẻ điên\", những người mà công ty đã \"vắt kiệt như bò\". Những phát ngôn này xuất hiện trong một đoạn video bị rò rỉ được quay tại cuộc họp nhân viên gần đây.",
-   "whyItMatters": "Cuộc tranh cãi đã khiến cổ phiếu của Kering giảm và đe dọa các nỗ lực hồi sinh thương hiệu.",
+  "2a9c0bcfe629": {
+   "title": "Trump ký dự luật cấm bán xe Trung Quốc tại Mỹ ít nhất đến năm 2042",
+   "summary": "Tổng thống Donald Trump đã ký dự luật hôm thứ Tư cấm bán ô tô Trung Quốc tại Hoa Kỳ ít nhất đến năm 2042. Biện pháp này được mô tả là một trong những hành động lớn nhất của Washington trong ngành ô tô trong nhiều thập kỷ qua.",
+   "whyItMatters": "Lệnh cấm được đưa ra như một nỗ lực nhằm bảo vệ ngành ô tô Mỹ khỏi xe điện giá rẻ và giải quyết các mối lo an ninh quốc gia, bao gồm việc thu thập dữ liệu từ tài xế Mỹ.",
+   "location": "Hoa Kỳ"
+  },
+  "8b8a16896da2": {
+   "title": "Iran tuyên bố đã \"sẵn sàng và chờ lệnh\" giữa lúc có thông tin về khả năng Mỹ tiến hành các cuộc tấn công",
+   "summary": "Bộ trưởng Ngoại giao Iran Abbas Araghchi tuyên bố rằng nước này đã \"sẵn sàng hết mức\" và sẵn sàng cho chiến tranh. Những phát biểu này được đưa ra sau các báo cáo rằng Tổng thống Mỹ Donald Trump đang cân nhắc các cuộc tấn công quân sự mới nhằm vào Iran.",
+   "whyItMatters": "Những tuyên bố này được đưa ra trong bối cảnh Trump được cho là đang cân nhắc một đợt tấn công quân sự mới sau một giai đoạn hành động hạn chế ở Vùng Vịnh.",
+   "location": "Iran"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Tổng thống Pháp Macron dùng bài phát biểu năm mới cuối cùng để bảo vệ thành tích của mình",
+   "summary": "Tổng thống Pháp Emmanuel Macron đã có bài phát biểu cuối cùng nhân đêm giao thừa gửi tới quốc dân vào thứ Năm. Trong bài phát biểu, ông nói rằng lịch sử sẽ phán xét mười năm ông tại vị, mà ông mô tả là có cả những thành công lẫn những thất bại.",
+   "whyItMatters": "Địa chỉ này là địa chỉ cuối cùng thuộc loại này của ông khi ông chuẩn bị rời nhiệm sở vào tháng Năm.",
    "location": "Pháp"
   },
-  "7dc9045969ad": {
-   "title": "Thẩm phán Tòa án Tối cao Brazil bác đề nghị giảm án cho Bolsonaro",
-   "summary": "Thẩm phán Tòa án Tối cao Brazil Alexandre de Moraes đã bác đề nghị của cựu Tổng thống Jair Bolsonaro về việc giảm bản án 27 năm tù của ông vì âm mưu đảo chính. Quyết định được đưa ra hôm thứ Tư, giữ nguyên toàn bộ bản án bất chấp việc một đạo luật nhằm giảm các hình phạt như vậy đã được thông qua.",
+  "1ea9664633c0": {
+   "title": "Xe buýt du lịch lao xuống hố tại Thổ Nhĩ Kỳ khiến 23 người thiệt mạng, 25 người bị thương",
+   "summary": "Một xe buýt du lịch chở khách du lịch đã gặp tai nạn ở miền đông Thổ Nhĩ Kỳ trong lúc đang di chuyển tới Gruzia để dự lễ hội Năm Mới. Phương tiện mất kiểm soát trên một tuyến đường cao tốc vùng núi có băng và lao xuống bờ taluy, khiến ít nhất 23 người thiệt mạng và 25 người bị thương.",
    "whyItMatters": null,
-   "location": "Brazil"
+   "location": "Thổ Nhĩ Kỳ"
+  },
+  "66c5209b5e7b": {
+   "title": "Người đàn ông bị bắt sau khi bắn chết một bé gái người Roma 9 tuổi tại Hungary",
+   "summary": "Một người đàn ông 56 tuổi bị nghi đe dọa phân biệt chủng tộc trên mạng đã bắn chết một bé gái Roma 9 tuổi tại một ngôi làng ở miền tây Hungary. Cảnh sát Hungary đã bắt giữ nghi phạm sau vụ việc.",
+   "whyItMatters": "Người Roma là nhóm dân tộc thiểu số lớn nhất ở Hungary và đã phải đối mặt với tình trạng nghèo đói cùng sự phân biệt đối xử được ghi nhận.",
+   "location": "Hungary"
   }
  }
 }

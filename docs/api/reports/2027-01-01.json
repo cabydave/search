@@ -1,0 +1,769 @@
+{
+ "schemaVersion": 1,
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T03:49:52Z",
+ "summarizer": "local-llm",
+ "overview": "Global events today feature escalating trade tensions between the US and Canada, alongside significant developments in the Middle East involving Iran and the US. Humanitarian concerns are highlighted by an avalanche in Indian-administered Kashmir and a fatal shooting in Hungary.",
+ "stats": {
+  "sources": 25,
+  "articles": 484,
+  "clusters": 342
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "e01712fd1885",
+   "rank": 1,
+   "score": 11.362,
+   "category": "katastrofa",
+   "title": "Avalanche in Indian-Administered Kashmir Kills Dozens, Many Missing",
+   "summary": "A massive avalanche struck a village in Indian-administered Kashmir, amid one of the region's worst winter storms in over half a century. Reports indicate that 28 bodies have been recovered, with figures varying between 34 and at least 65 people feared dead. Rescue efforts have continued in the Gurez Valley.",
+   "whyItMatters": null,
+   "location": "Indian-administered Kashmir",
+   "sourceCount": 13,
+   "regions": [
+    "americas",
+    "europe",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-31T08:36:00Z",
+   "lastSeen": "2027-01-01T01:43:18Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+     "publishedAt": "2026-12-31T10:23:12Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "publishedAt": "2026-12-31T14:46:28Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+     "publishedAt": "2026-12-31T16:41:17Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "publishedAt": "2026-12-31T20:02:29Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Gurez avalanche in Kashmir region reported days after it struck",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+     "publishedAt": "2026-12-31T20:28:53Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+     "publishedAt": "2026-12-31T23:11:08Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "At least 60 dead after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2027-01-01T01:43:18Z"
+    },
+    {
+     "source": "NPR",
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "publishedAt": "2026-12-31T11:13:35Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
+     "publishedAt": "2026-12-31T08:36:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+     "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+     "publishedAt": "2026-12-31T08:37:20Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Avalanche kills at least 65 people in India's Kashmir region",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "publishedAt": "2026-12-31T11:28:51Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+     "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+     "publishedAt": "2026-12-31T13:22:16Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "New Year celebrations LIVE: India rings in 2027",
+     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "publishedAt": "2027-01-01T00:19:36Z"
+    }
+   ]
+  },
+  {
+   "id": "ba2cda04fabd",
+   "rank": 2,
+   "score": 9.633,
+   "category": "ekonomika",
+   "title": "Trump Raises US Tariffs on Canadian Autos to 35 Percent",
+   "summary": "President Donald Trump raised tariffs on Canadian passenger vehicles and automotive parts to 35 percent from 25 percent on Thursday. The White House stated this action reignited trade tensions between the US and Canada.",
+   "whyItMatters": "Experts suggest the new levies could disrupt North America's automotive sector, which is the second largest in the world behind China.",
+   "location": "North America",
+   "sourceCount": 9,
+   "regions": [
+    "asia",
+    "europe",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-31T22:50:16Z",
+   "lastSeen": "2027-01-01T00:27:41Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
+     "publishedAt": "2026-12-31T22:50:16Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "publishedAt": "2026-12-31T23:20:27Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T23:49:15Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "publishedAt": "2027-01-01T00:17:15Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+     "publishedAt": "2027-01-01T00:21:33Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
+     "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
+     "publishedAt": "2027-01-01T00:10:00Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+     "publishedAt": "2026-12-31T23:43:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+     "publishedAt": "2027-01-01T00:27:41Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "publishedAt": "2026-12-31T23:22:08Z"
+    }
+   ]
+  },
+  {
+   "id": "771b83a44ac7",
+   "rank": 3,
+   "score": 7.84,
+   "category": "politika",
+   "title": "Trump Names EPA Chief Lee Zeldin as Acting US Ambassador to UN",
+   "summary": "President Donald Trump announced that Environmental Protection Agency Administrator Lee Zeldin will serve as acting US ambassador to the United Nations. Zeldin is replacing Mike Waltz, who was appointed to become White House press secretary.",
+   "whyItMatters": null,
+   "location": "United States",
+   "sourceCount": 6,
+   "regions": [
+    "asia",
+    "americas",
+    "mideast",
+    "europe"
+   ],
+   "firstSeen": "2026-12-31T22:27:48Z",
+   "lastSeen": "2026-12-31T23:28:26Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+     "publishedAt": "2026-12-31T22:27:48Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Trump taps EPA chief Zeldin as acting US ambassador to UN, replacing Waltz",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz",
+     "publishedAt": "2026-12-31T22:28:08Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Trump names Lee Zeldin acting United Nations ambassador",
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-names-lee-zeldin-acting-united-nations-ambassador/",
+     "publishedAt": "2026-12-31T22:38:20Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+     "publishedAt": "2026-12-31T22:48:10Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+     "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+     "publishedAt": "2026-12-31T23:28:26Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+     "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+     "publishedAt": "2026-12-31T22:58:21Z"
+    }
+   ]
+  },
+  {
+   "id": "3a986889b168",
+   "rank": 4,
+   "score": 7.243,
+   "category": "konflikt",
+   "title": "Russia and Ukraine Exchange Prisoners Amid New Year Ceasefire",
+   "summary": "Russia and Ukraine exchanged prisoners of war on Thursday as a 48-hour New Year ceasefire took effect. Both sides accused the other of violating the truce, with Ukraine reporting that a Russian drone attack killed a driver in Kharkiv.",
+   "whyItMatters": null,
+   "location": "Ukraine",
+   "sourceCount": 10,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-31T00:36:15Z",
+   "lastSeen": "2027-01-01T01:01:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T20:15:31Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+     "publishedAt": "2026-12-31T21:51:20Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "publishedAt": "2026-12-31T09:56:52Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+     "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged",
+     "publishedAt": "2026-12-31T10:37:55Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+     "publishedAt": "2026-12-31T00:36:15Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukraine, Russia begin New Year's ceasefire after deadly strikes",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "publishedAt": "2026-12-31T00:56:00Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+     "publishedAt": "2026-12-31T02:02:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+     "publishedAt": "2026-12-31T08:29:55Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+     "publishedAt": "2026-12-31T13:06:15Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Russia and Ukraine swap more prisoners as New Year's ceasefire starts",
+     "url": "https://www.cbsnews.com/video/russia-and-ukraine-swap-more-prisoners-as-new-years-ceasefire-starts/",
+     "publishedAt": "2026-12-31T14:34:13Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+     "publishedAt": "2026-12-31T15:02:57Z"
+    },
+    {
+     "source": "RFI",
+     "title": "Who benefits most from the holiday ceasefires between Russia and Ukraine?",
+     "url": "https://www.rfi.fr/en/international/20261231-who-benefits-most-from-the-holiday-ceasefires-between-russia-and-ukraine",
+     "publishedAt": "2026-12-31T20:34:36Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+     "publishedAt": "2026-12-31T23:37:08Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+     "publishedAt": "2027-01-01T01:01:00Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire",
+     "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+     "publishedAt": "2026-12-31T13:34:51Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "If the Red Cross can't say who hit its office, who will speak for Ukraine's prisoners",
+     "url": "https://kyivindependent.com/if-the-red-cross-cant-say-who-hit-its-office-who-will-speak-for-ukraines-prisoners/",
+     "publishedAt": "2026-12-31T15:40:45Z"
+    }
+   ]
+  },
+  {
+   "id": "5996cc172060",
+   "rank": 5,
+   "score": 5.957,
+   "category": "konflikt",
+   "title": "Al Jazeera Cameraman Killed in Drone Strike on Sudan Hotel",
+   "summary": "Al Jazeera reports that Al-Tayeb Hassan, a cameraman, was killed in a drone strike on a hotel in Gedaref city, Sudan. The attack occurred amid reports of multiple explosions across the city. The UN spokesperson condemned the drone strike.",
+   "whyItMatters": "Clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
+   "location": "Sudan",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "americas",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2026-12-31T02:28:08Z",
+   "lastSeen": "2026-12-31T21:17:56Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T10:52:37Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+     "publishedAt": "2026-12-31T19:18:08Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+     "publishedAt": "2026-12-31T21:17:56Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
+     "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece",
+     "publishedAt": "2026-12-31T02:28:08Z"
+    }
+   ]
+  },
+  {
+   "id": "2a9c0bcfe629",
+   "rank": 6,
+   "score": 5.942,
+   "category": "politika",
+   "title": "Trump Signs Legislation Banning Chinese Car Sales in US Until At Least 2042",
+   "summary": "President Donald Trump signed legislation on Wednesday banning the sale of Chinese automobiles in the United States until at least 2042. The measure is described as one of the largest actions by Washington in the motor industry in decades.",
+   "whyItMatters": "The ban was framed as an effort to protect the American automotive sector from cheap electric vehicles and to address national security concerns, including data collection from American drivers.",
+   "location": "United States",
+   "sourceCount": 6,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2026-12-31T04:16:21Z",
+   "lastSeen": "2026-12-31T20:39:45Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T07:20:23Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+     "publishedAt": "2026-12-31T10:27:05Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
+     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+     "publishedAt": "2026-12-31T13:48:04Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Trump signs bill banning Chinese car sales until at least 2042",
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/",
+     "publishedAt": "2026-12-31T15:00:00Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Why has the US banned Chinese cars?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T15:16:36Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+     "publishedAt": "2026-12-31T20:39:45Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
+     "publishedAt": "2026-12-31T04:16:21Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+     "publishedAt": "2026-12-31T06:37:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+     "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+     "publishedAt": "2026-12-31T09:45:03Z"
+    }
+   ]
+  },
+  {
+   "id": "8b8a16896da2",
+   "rank": 7,
+   "score": 5.273,
+   "category": "konflikt",
+   "title": "Iran States It Is 'Locked and Loaded' Amid Reports of Potential US Strikes",
+   "summary": "Iran's foreign minister, Abbas Araghchi, stated that the country is 'locked and loaded' and prepared for war. These comments followed reports that US President Donald Trump was considering new military strikes against Iran.",
+   "whyItMatters": "The statements come as Trump reportedly weighs a fresh round of military strikes after a period of limited action in the Gulf.",
+   "location": "Iran",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-31T11:43:09Z",
+   "lastSeen": "2026-12-31T16:00:50Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+     "publishedAt": "2026-12-31T11:43:09Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T12:33:17Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+     "publishedAt": "2026-12-31T14:47:30Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+     "publishedAt": "2026-12-31T15:08:32Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Iran’s foreign minister says country is primed for more war in 2027",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
+     "publishedAt": "2026-12-31T15:30:00Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Iran says ‘loaded, locked’ against threat of renewed US attacks",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-says-loaded-locked-against-threat-of-renewed-us-attacks",
+     "publishedAt": "2026-12-31T11:54:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+     "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
+     "publishedAt": "2026-12-31T13:32:48Z"
+    },
+    {
+     "source": "Fox News",
+     "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+     "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+     "publishedAt": "2026-12-31T16:00:50Z"
+    }
+   ]
+  },
+  {
+   "id": "efd1c5c7f5ae",
+   "rank": 8,
+   "score": 5.079,
+   "category": "politika",
+   "title": "French President Macron uses final New Year's address to defend his record",
+   "summary": "French President Emmanuel Macron delivered his final New Year's Eve address to the nation on Thursday. In the speech, he stated that history would judge his ten years in office, which he described as having both wins and setbacks.",
+   "whyItMatters": "The address is his last of its kind as he prepares to leave office in May.",
+   "location": "France",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-31T12:28:09Z",
+   "lastSeen": "2026-12-31T23:25:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "France's Macron prepares for his final New Year’s address after two tumultuous terms",
+     "url": "https://www.france24.com/en/video/20261231-france-s-macron-prepares-for-his-final-new-year-s-address-after-two-tumultuous-terms",
+     "publishedAt": "2026-12-31T12:28:09Z"
+    },
+    {
+     "source": "France 24",
+     "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+     "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+     "publishedAt": "2026-12-31T18:58:36Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
+     "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
+     "publishedAt": "2026-12-31T21:15:29Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "'History shall judge': Macron defends his record in last New Year speech",
+     "url": "https://www.straitstimes.com/world/europe/history-shall-judge-macron-defends-his-record-in-last-new-year-speech",
+     "publishedAt": "2026-12-31T20:49:47Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+     "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
+     "publishedAt": "2026-12-31T21:09:20Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Macron says in his farewell New Year’s Eve address that ’history will judge’ his 10 years in power",
+     "url": "https://www.thehindu.com/news/international/macron-says-in-his-farewell-new-years-eve-address-that-history-will-judge-his-10-years-in-power/article71878014.ece",
+     "publishedAt": "2026-12-31T23:25:00Z"
+    }
+   ]
+  },
+  {
+   "id": "1ea9664633c0",
+   "rank": 9,
+   "score": 4.901,
+   "category": "katastrofa",
+   "title": "Tour Bus Crash in Turkey Kills 23, Injures 25",
+   "summary": "A tour bus carrying tourists was involved in a crash in eastern Turkey while traveling to Georgia for New Year's celebrations. The vehicle lost control on an icy mountainous highway and plunged down an embankment, resulting in at least 23 deaths and 25 injuries.",
+   "whyItMatters": null,
+   "location": "Turkey",
+   "sourceCount": 7,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-31T05:57:18Z",
+   "lastSeen": "2026-12-31T13:54:58Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T11:08:35Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Tour Bus Crash in Turkey Kills at Least 23",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+     "publishedAt": "2026-12-31T13:00:22Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Bus crash on highway in northeast Turkey kills 23 people",
+     "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+     "publishedAt": "2026-12-31T13:54:58Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "23 dead, more than two dozen injured in Turkey bus accident",
+     "url": "https://www.straitstimes.com/world/europe/23-dead-more-than-two-dozen-injured-in-turkey-bus-accident",
+     "publishedAt": "2026-12-31T05:57:18Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "23 dead as New Year tour bus plunges off road in north-east Turkey",
+     "url": "https://www.straitstimes.com/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey",
+     "publishedAt": "2026-12-31T07:59:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
+     "url": "https://www.thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece",
+     "publishedAt": "2026-12-31T06:38:25Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+     "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+     "publishedAt": "2026-12-31T07:02:15Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+     "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+     "publishedAt": "2026-12-31T12:58:21Z"
+    }
+   ]
+  },
+  {
+   "id": "66c5209b5e7b",
+   "rank": 10,
+   "score": 4.824,
+   "category": "spolecnost",
+   "title": "Man is arrested after shooting and killing nine-year-old Roma girl in Hungary",
+   "summary": "A 56-year-old man suspected of making racist threats online shot and killed a nine-year-old Roma girl in a village in western Hungary. Hungarian police have arrested the suspect following the incident.",
+   "whyItMatters": "The Roma constitute Hungary's largest ethnic minority and have faced documented poverty and discrimination.",
+   "location": "Hungary",
+   "sourceCount": 5,
+   "regions": [
+    "asia",
+    "europe",
+    "americas"
+   ],
+   "firstSeen": "2026-12-31T07:20:02Z",
+   "lastSeen": "2026-12-31T19:09:08Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "South China Morning Post",
+     "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
+     "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
+     "publishedAt": "2026-12-31T12:34:45Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+     "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+     "publishedAt": "2026-12-31T13:41:41Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Man shoots dead Roma girl aged 9 in Hungary, shocking nation",
+     "url": "https://www.straitstimes.com/world/europe/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
+     "publishedAt": "2026-12-31T07:20:02Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing",
+     "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing",
+     "publishedAt": "2026-12-31T12:45:23Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+     "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
+     "publishedAt": "2026-12-31T13:06:14Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Hungarian police to probe possible racist motive in fatal shooting of Roma girl",
+     "url": "https://abcnews.com/International/wireStory/hungarian-police-probe-racist-motive-fatal-shooting-9-139285524",
+     "publishedAt": "2026-12-31T19:09:08Z"
+    }
+   ]
+  }
+ ]
+}

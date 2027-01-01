@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "date": "2027-01-01",
+ "overview": "Zu den globalen Ereignissen des Tages zählen eskalierende Handelsspannungen zwischen den USA und Kanada sowie bedeutende Entwicklungen im Nahen Osten mit Beteiligung des Iran und der USA. Humanitäre Bedenken werden durch eine Lawine im von Indien verwalteten Kaschmir und eine tödliche Schießerei in Ungarn hervorgehoben.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Lawine im von Indien verwalteten Kaschmir tötet Dutzende, viele vermisst",
+   "summary": "Eine gewaltige Lawine traf ein Dorf im von Indien verwalteten Kaschmir, während einer der schlimmsten Winterstürme der Region seit mehr als einem halben Jahrhundert tobte. Berichten zufolge wurden 28 Leichen geborgen; die Zahl der vermutlich Toten wird auf zwischen 34 und mindestens 65 Personen geschätzt. Die Rettungsarbeiten im Gurez-Tal dauern an.",
+   "whyItMatters": null,
+   "location": "Von Indien verwaltetes Kaschmir"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump erhöht US-Zölle auf kanadische Autos auf 35 Prozent",
+   "summary": "Präsident Donald Trump erhöhte am Donnerstag die Zölle auf kanadische Personenkraftwagen und Automobilteile von 25 Prozent auf 35 Prozent. Das Weiße Haus erklärte, diese Maßnahme habe die Handelsspannungen zwischen den USA und Kanada wieder angefacht.",
+   "whyItMatters": "Experten vermuten, dass die neuen Abgaben den Automobilsektor Nordamerikas stören könnten, der nach China der zweitgrößte der Welt ist.",
+   "location": "Nordamerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump ernennt EPA-Chef Lee Zeldin zum amtierenden US-Botschafter bei den Vereinten Nationen",
+   "summary": "Präsident Donald Trump kündigte an, dass der Leiter der Umweltschutzbehörde, Lee Zeldin, als amtierender US-Botschafter bei den Vereinten Nationen fungieren wird. Zeldin ersetzt Mike Waltz, der zum Pressesprecher des Weißen Hauses ernannt wurde.",
+   "whyItMatters": null,
+   "location": "Vereinigte Staaten"
+  },
+  "3a986889b168": {
+   "title": "Russland und Ukraine tauschen Gefangene im Rahmen eines Neujahrswaffenstillstands aus",
+   "summary": "Russland und die Ukraine tauschten am Donnerstag Kriegsgefangene aus, als ein 48-stündiger Waffenstillstand zum Jahreswechsel in Kraft trat. Beide Seiten warfen der anderen Seite vor, den Waffenstillstand zu verletzen; die Ukraine berichtete, dass ein russischer Drohnenangriff in Charkiw einen Fahrer getötet habe.",
+   "whyItMatters": null,
+   "location": "Ukraine"
+  },
+  "5996cc172060": {
+   "title": "Al-Jazeera-Kameramann bei Drohnenangriff auf ein Hotel im Sudan getötet",
+   "summary": "Al Jazeera berichtet, dass der Kameramann Al-Tayeb Hassan bei einem Drohnenangriff auf ein Hotel in der Stadt Gedaref im Sudan getötet wurde. Der Angriff ereignete sich vor dem Hintergrund von Berichten über mehrere Explosionen in der gesamten Stadt. Der Sprecher der Vereinten Nationen verurteilte den Drohnenangriff.",
+   "whyItMatters": "Auseinandersetzungen zwischen dem Sudan und Äthiopien bergen das Risiko eines umfassenderen Konflikts zwischen den beiden Ländern.",
+   "location": "Sudan"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump unterzeichnet Gesetz, das chinesische Autoverkäufe in den USA mindestens bis 2042 verbietet",
+   "summary": "Präsident Donald Trump unterzeichnete am Mittwoch ein Gesetz, das den Verkauf chinesischer Automobile in den Vereinigten Staaten bis mindestens 2042 verbietet. Die Maßnahme wird als eine der größten Aktionen Washingtons in der Automobilindustrie seit Jahrzehnten bezeichnet.",
+   "whyItMatters": "Das Verbot wurde als Bemühung dargestellt, den US-amerikanischen Automobilsektor vor billigen Elektrofahrzeugen zu schützen und nationale Sicherheitsbedenken anzugehen, einschließlich der Datenerhebung bei amerikanischen Fahrern.",
+   "location": "Vereinigte Staaten"
+  },
+  "8b8a16896da2": {
+   "title": "Iran erklärt, er sei „geladen und bereit“, angesichts Berichten über mögliche US-Angriffe",
+   "summary": "Der iranische Außenminister Abbas Araghchi erklärte, das Land sei „geladen und bereit“ und für den Krieg vorbereitet. Diese Äußerungen folgten auf Berichte, wonach der US-Präsident Donald Trump neue Militärschläge gegen den Iran erwäge.",
+   "whyItMatters": "Die Aussagen kommen zu einem Zeitpunkt, da Trump Berichten zufolge eine neue Runde militärischer Angriffe erwägt, nach einer Phase begrenzter Aktionen im Golf.",
+   "location": "Iran"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Der französische Präsident Macron nutzt seine letzte Neujahrsansprache, um seine Bilanz zu verteidigen",
+   "summary": "Der französische Präsident Emmanuel Macron hielt am Donnerstag seine letzte Neujahrsansprache an die Nation. In der Rede erklärte er, die Geschichte werde seine zehn Jahre im Amt beurteilen, die er als von Erfolgen und Rückschlägen geprägt beschrieb.",
+   "whyItMatters": "Die Adresse ist seine letzte ihrer Art, da er sich darauf vorbereitet, im Mai sein Amt niederzulegen.",
+   "location": "Frankreich"
+  },
+  "1ea9664633c0": {
+   "title": "Busunfall während Tour in der Türkei: 23 Tote, 25 Verletzte",
+   "summary": "Ein Reisebus mit Touristen verunglückte im Osten der Türkei auf dem Weg nach Georgien zu Neujahrsfeierlichkeiten. Das Fahrzeug geriet auf einer vereisten Bergstraße außer Kontrolle und stürzte von einem Damm, wodurch mindestens 23 Menschen ums Leben kamen und 25 verletzt wurden.",
+   "whyItMatters": null,
+   "location": "Truthahn"
+  },
+  "66c5209b5e7b": {
+   "title": "Mann wird festgenommen, nachdem er in Ungarn ein neunjähriges Roma-Mädchen erschossen und getötet hat",
+   "summary": "Ein 56-jähriger Mann, dem vorgeworfen wird, im Internet rassistische Drohungen ausgesprochen zu haben, hat ein neunjähriges Roma-Mädchen in einem Dorf im Westen Ungarn erschossen. Die ungarische Polizei hat den Verdächtigen nach dem Vorfall festgenommen.",
+   "whyItMatters": "Die Roma bilden die größte ethnische Minderheit Ungarns und waren dokumentierter Armut sowie Diskriminierung ausgesetzt.",
+   "location": "Ungarn"
+  }
+ }
+}

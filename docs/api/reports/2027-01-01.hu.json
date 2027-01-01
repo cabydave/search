@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2027-01-01",
+ "overview": "A mai globális események között szerepel az Egyesült Államok és Kanada között fokozódó kereskedelmi feszültség, valamint jelentős fejlemények a Közel-Keleten, amelyekbe Irán és az Egyesült Államok is bevonva van. A humanitárius aggodalmakat egy lavina az indiai uralom alatt álló Kaszmirben, valamint egy halálos lövöldözés Magyarországon emeli ki.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Lavina az indiai ellenőrzés alatt álló Kaszmirben tucatnyi embert ölt, sokan eltűntek",
+   "summary": "Hatalmas lavina sújtotta egy falut az indiai uralom alatt álló Kaszmirben, a régió több mint fél évszázad óta legrosszabb téli viharainak egyike közepette. Jelentések szerint 28 holttestet találtak, miközben az elhunytak száma 34 és legalább 65 között változik; tartják attól, hogy ezek a számok a halottakét jelentik. A mentési műveletek folytatódtak a Gurez-völgyben.",
+   "whyItMatters": null,
+   "location": "India által irányított Kaszmir"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump 35 százalékra emeli az Egyesült Államok kanadai autókra kivetett vámjait",
+   "summary": "Donald Trump elnök csütörtökön a kanadai személygépkocsik és autóipari alkatrészek vámját 25 százalékról 35 százalékra emelte. A Fehér Ház közölte, hogy ez az intézkedés újra felgyújtotta az Egyesült Államok és Kanada közötti kereskedelmi feszültségeket.",
+   "whyItMatters": "A szakértők szerint az új adók zavart okozhatnak Észak-Amerika autóiparában, amely a világ második legnagyobb autóipara Kína után.",
+   "location": "Észak-Amerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump az EPA-elnökét, Lee Zeldint az Egyesült Államok ideiglenes ENSZ-nagykövetévé nevezi ki",
+   "summary": "Donald Trump elnök bejelentette, hogy a Környezetvédelmi Ügynökség igazgatója, Lee Zeldin az Egyesült Államok ideiglenes nagyköveteként fog szolgálni az Egyesült Nemzeteknél. Zeldin Mike Waltzt váltja, akit a Fehér Ház sajtótitkárává neveztek ki.",
+   "whyItMatters": null,
+   "location": "Egyesült Államok"
+  },
+  "3a986889b168": {
+   "title": "Oroszország és Ukrajna foglyokat cserélnek újévi fegyverszünet közepette",
+   "summary": "Oroszország és Ukrajna csütörtökön hadifoglyokat cserélt ki, miután hatályba lépett a 48 órás újévi fegyverszünet. Mindkét fél azt vádolta a másikkal, hogy megsérti a fegyverszünetet; Ukrajna arról számolt be, hogy orosz drón támadás ölte meg egy sofőrt Harkivban.",
+   "whyItMatters": null,
+   "location": "Ukrajna"
+  },
+  "5996cc172060": {
+   "title": "Az Al Jazeera operatőrét megölték egy drón támadásban a Sudan Hotelben",
+   "summary": "Az Al Jazeera arról számol be, hogy Al-Tayeb Hassan, operatőr egy drón támadásban halt meg egy szudáni Gedaref városában található szállodán. A támadás akkor történt, amikor jelentések érkeztek a város szerte történt több robbanásról. Az ENSZ szóvivő elítélte a drón támadást.",
+   "whyItMatters": "A Szudán és Etiópia közötti összecsapások kockázatát jelentik a két ország közötti szélesebb körű konfliktusnak.",
+   "location": "Szudán"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump aláírja azt a törvényt, amely betiltja a kínai autók értékesítését az Egyesült Államokban legalább 2042-ig",
+   "summary": "Donald Trump elnök szerdán aláírt egy törvényt, amely betiltja a kínai autók értékesítését az Egyesült Államokban legalább 2042-ig. A lépést Washington évtizedek óta a gépjárműiparban tett legnagyobb intézkedéseinek egyikének nevezik.",
+   "whyItMatters": "A tilalmat úgy ábrázolták, mint az amerikai autóipar olcsó elektromos járművektől való védelmére irányuló erőfeszítést, valamint a nemzeti biztonsági aggodalmak kezelését, beleértve az amerikai sofőröktől származó adatgyűjtést is.",
+   "location": "Egyesült Államok"
+  },
+  "8b8a16896da2": {
+   "title": "Irán azt állítja, hogy „készen áll és célba vette”, miközben jelentések szólnak lehetséges amerikai csapásokról",
+   "summary": "Irán külügyminisztere, Abbas Araghchi azt nyilatkozta, hogy az ország „fegyverrel és lőszerekkel felkészült”, és háborúra kész. Ezek a megjegyzések olyan jelentések után hangzottak el, amelyek szerint az Egyesült Államok elnöke, Donald Trump új katonai csapásokat fontolgat Irán ellen.",
+   "whyItMatters": "A kijelentések akkor hangzanak el, amikor Trump szerint újabb körű katonai támadásokat fontolgat a Perzsa-öbölben tapasztalt korlátozott lépésszámú műveletek után.",
+   "location": "Irán"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Macron francia elnök utolsó újévi beszédében védi teljesítményét",
+   "summary": "Franciaország elnöke, Emmanuel Macron csütörtökön tartotta az utolsó újévi beszédét a nemzetnek. A beszédében kijelentette, hogy a történelem megítéli hivatali tíz évét, amelyet olyannak írt le, amelynek voltak győzelmei és visszaesései egyaránt.",
+   "whyItMatters": "A cím az utolsó ilyen jellegű, mielőtt májusban hivatalából kilép.",
+   "location": "Franciaország"
+  },
+  "1ea9664633c0": {
+   "title": "Turistaautó-baleset Törökországban: 23 halott, 25 sebesült",
+   "summary": "Egy turistákat szállító kirándulóbusszal baleset történt Törökország keleti részén, miközben az újévi ünneplésre Gruziába tartott. A jármű elszakadt a vezérléstől egy jégesővel borított hegyvidéki autópályán, és lezuhanva egy töltésről legalább 23 halálesetet és 25 sérülést okozott.",
+   "whyItMatters": null,
+   "location": "Törökország"
+  },
+  "66c5209b5e7b": {
+   "title": "Férfit letartóztatnak Magyarországon egy kilencéves román lány lelövése és megölése után",
+   "summary": "Egy 56 éves, online rasszista fenyegetéseket tettnek gyanúsított férfi lelőtte és megölte egy kilenc éves román lányt Nyugat-Magyarországon egy faluban. A magyar rendőrség a incidens után letartóztatta a gyanúsítottat.",
+   "whyItMatters": "A romák Magyarország legnagyobb etnikai kisebbségét alkotják, és dokumentált szegénységgel és diszkriminációval néztek szembe.",
+   "location": "Magyarország"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2027-01-01",
+ "overview": "Dagens globala händelser präglas av eskalerande handelsspänningar mellan USA och Kanada, tillsammans med betydande utvecklingar i Mellanöstern som involverar Iran och USA. Humanitära farhågor belyses av en lavin i Indienstyrt Kashmir och ett dödligt skottlossningstillfälle i Ungern.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Lavin i indiskt administrerat Kasjmir dödar dussintals, många saknas",
+   "summary": "En massiv lavin drabbade en by i indiskt administrerat Kashmir, mitt under en av regionens värsta vinterstormar på över ett halvt sekel. Rapporter tyder på att 28 kroppar har återfunnits, med siffror som varierar mellan 34 och minst 65 personer som misstänks vara döda. Räddningsinsatserna har fortsatt i Gurezdalen.",
+   "whyItMatters": null,
+   "location": "Indienadministrerat Kasjmir"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump höjer USA:s tullar på kanadensiska bilar till 35 procent",
+   "summary": "President Donald Trump höjde tullarna på kanadensiska personbilar och fordonsdelar till 35 procent från 25 procent på torsdagen. Vita huset uppger att detta åtgärd återuppväckte handelsspänningar mellan USA och Kanada.",
+   "whyItMatters": "Experter menar att de nya avgifterna kan störa Nordamerikas bilsektor, som är den näst största i världen efter Kina.",
+   "location": "Nordamerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump utser EPA-chefen Lee Zeldin till USA:s tillförordnade ambassadör vid FN",
+   "summary": "President Donald Trump meddelade att chefen för Environmental Protection Agency, Lee Zeldin, kommer att tjäna som tillförordnad amerikansk ambassadör vid Förenta nationerna. Zeldin ersätter Mike Waltz, som utsetts till presssekreterare i Vita huset.",
+   "whyItMatters": null,
+   "location": "Förenta staterna"
+  },
+  "3a986889b168": {
+   "title": "Ryssland och Ukraina utbyter fångar mitt under nyårsvapenvila",
+   "summary": "Ryssland och Ukraina utbytte krigsfångar på torsdagen när en 48-timmars vapenvila till nyår trädde i kraft. Båda sidor anklagade den andra för att bryta vapenvilan, varvid Ukraina rapporterade att ett ryskt drönarangrepp dödade en förare i Charkiv.",
+   "whyItMatters": null,
+   "location": "Ukraina"
+  },
+  "5996cc172060": {
+   "title": "Al Jaziras kameraman dödad i drönarattack mot ett hotell i Sudan",
+   "summary": "Al Jazeera rapporterar att Al-Tayeb Hassan, en kameraman, dödades i ett drönarangrepp mot ett hotell i staden Gedaref, Sudan. Attacken ägde rum mitt under rapporter om flera explosioner över hela staden. FN:s talesperson fördömde drönarangreppet.",
+   "whyItMatters": "Sammandrabbningar mellan Sudan och Etiopien riskerar en bredare konflikt mellan de två länderna.",
+   "location": "Sudan"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump undertecknar lagstiftning som förbjuder kinesiska bilsåterförsäljningar i USA fram till åtminstone 2042",
+   "summary": "President Donald Trump undertecknade på onsdagen lagstiftning som förbjuder försäljningen av kinesiska bilar i USA fram till åtminstone 2042. Åtgärden beskrivs som en av Washingtons största insatser inom bilindustrin på decennier.",
+   "whyItMatters": "Förbudet formulerades som ett försök att skydda den amerikanska bilsektorn från billiga elbilar och att ta itu med säkerhetspolitiska farhågor, inklusive insamling av data från amerikanska förare.",
+   "location": "Förenta staterna"
+  },
+  "8b8a16896da2": {
+   "title": "Iran säger att landet är \"låst och laddat\" mitt i rapporter om möjliga amerikanska attacker",
+   "summary": "Irans utrikesminister Abbas Araghchi sade att landet är \"låst och laddat\" och redo för krig. Dessa kommentarer kom efter rapporter om att USA:s president Donald Trump övervägde nya militära attacker mot Iran.",
+   "whyItMatters": "Utsagorna kommer samtidigt som Trump enligt uppgift överväger en ny omgång militära attacker efter en period av begränsade insatser i Persiska viken.",
+   "location": "Iran"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Frankrikes president Macron använder sitt sista nyårstal för att försvara sitt arbete",
+   "summary": "Frankrikes president Emmanuel Macron höll på torsdagen sitt sista nyårstal till nationen. I talet sade han att historien skulle döma hans tio år vid makten, vilka han beskrev som både framgångar och bakslag.",
+   "whyItMatters": "Adressen är hans sista av sitt slag när han förbereder sig för att lämna sin post i maj.",
+   "location": "Frankrike"
+  },
+  "1ea9664633c0": {
+   "title": "Turistbussolycka i Turkiet dödar 23, skadar 25",
+   "summary": "En turistbuss som transporterade turister var inblandad i en olycka i östra Turkiet medan den reste till Georgien för nyårshögtider. Fordonet tappade kontrollen på en isig bergsväg och störtade nerför en sluttning, vilket ledde till minst 23 dödsfall och 25 skadade.",
+   "whyItMatters": null,
+   "location": "Turkiet"
+  },
+  "66c5209b5e7b": {
+   "title": "Man arresteras efter att ha skjutit och dödat en nioårig romtjej i Ungern",
+   "summary": "En 56-årig man som misstänks ha gjort rasistiska hot på nätet sköt och dödade en nioårig romtjej i en by i västra Ungern. Den ungerska polisen har gripit den misstänkte efter händelsen.",
+   "whyItMatters": "Romerna utgör Ungerns största etniska minoritet och har ställts inför dokumenterad fattigdom och diskriminering.",
+   "location": "Ungern"
+  }
+ }
+}

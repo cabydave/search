@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "language": "cs",
+ "date": "2027-01-01",
+ "overview": "Dnešní globální události zahrnují eskalující obchodní napětí mezi USA a Kanadou spolu s významnými vývoji na Blízkém východě zahrnujícími Írán a USA. Humanitární obavy zdůrazňuje lavina v Kašmíru spravovaném Indií a smrtelná střelba v Maďarsku.",
+ "events": {
+  "e01712fd1885": {
+   "title": "Lavina v Kašmíru spravovaném Indií zabila desítky lidí, mnoho je pohřešováno",
+   "summary": "Masivní lavina zasáhla vesnici v Kašmíru spravovaném Indií uprostřed jedné z nejhorších zimních bouří v regionu za více než půl století. Zprávy uvádějí, že bylo nalezeno 28 těl, přičemž počet obětí se odhaduje mezi 34 a nejméně 65 lidmi, u nichž se obávají, že zahynuli. Záchranné práce pokračují v údolí Gurez.",
+   "whyItMatters": null,
+   "location": "Kašmír spravovaný Indií"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump zvyšuje americká cla na kanadská auta na 35 procent",
+   "summary": "Prezident Donald Trump ve čtvrtek zvýšil cla na kanadská osobní vozidla a automobilové díly z 25 procent na 35 procent. Bílý dům uvedl, že tento krok znovu rozdmýchal obchodní napětí mezi USA a Kanadou.",
+   "whyItMatters": "Odborníci naznačují, že nové poplatky by mohly narušit automobilový sektor Severní Ameriky, který je druhým největším na světě hned po Číně.",
+   "location": "Severní Amerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump jmenuje šéfa EPA Leeho Zeldina úřadujícím americkým velvyslancem při OSN",
+   "summary": "Prezident Donald Trump oznámil, že ředitel Agentury pro ochranu životního prostředí Lee Zeldin bude působit jako úřadující velvyslanec USA při Organizaci spojených národů. Zeldin nahrazuje Mikea Walze, který byl jmenován tiskovým mluvčím Bílého domu.",
+   "whyItMatters": null,
+   "location": "Spojené státy"
+  },
+  "3a986889b168": {
+   "title": "Rusko a Ukrajina si vymění vězně v rámci novoročního příměří",
+   "summary": "Rusko a Ukrajina ve čtvrtek vyměnily válečné zajatce poté, co vstoupilo v platnost 48hodinové novoroční příměří. Obě strany obvinily druhou ze porušení příměří, přičemž Ukrajina uvedla, že ruský útok dronem zabil řidiče v Charkově.",
+   "whyItMatters": null,
+   "location": "Ukrajina"
+  },
+  "5996cc172060": {
+   "title": "Kameraman Al-Džazíry zabit při útoku dronu na hotel v Súdánu",
+   "summary": "Al-Džazíra informuje, že kameraman Al-Tajeb Hassan byl zabit při útoku dronu na hotel ve městě Gedaref v Súdánu. K útoku došlo uprostřed zpráv o několika výbuchech po celém městě. Mluvčí OSN odsoudil útok dronu.",
+   "whyItMatters": "Střety mezi Súdánem a Etiopií hrozí širším konfliktem mezi oběma zeměmi.",
+   "location": "Súdán"
+  },
+  "2a9c0bcfe629": {
+   "title": "Trump podepsal legislativu zakazující prodej čínských aut v USA alespoň do roku 2042",
+   "summary": "Prezident Donald Trump ve středu podepsal legislativu, která zakazuje prodej čínských automobilů ve Spojených státech alespoň do roku 2042. Toto opatření je označováno za jednu z největších akcí Washingtonu v automobilovém průmyslu za desetiletí.",
+   "whyItMatters": "Zákaz byl prezentován jako snaha ochránit americký automobilový sektor před levnými elektrickými vozidly a řešit obavy z národní bezpečnosti, včetně shromažďování údajů od amerických řidičů.",
+   "location": "Spojené státy"
+  },
+  "8b8a16896da2": {
+   "title": "Írán prohlašuje, že je „připraven a nabité“, uprostřed zpráv o možných úderech USA",
+   "summary": "Íránský ministr zahraničí Abbas Araghchi uvedl, že země je „připravena a nabita“ a připravena na válku. Tyto výroky přišly po zprávách, že americký prezident Donald Trump zvažuje nové vojenské údery proti Íránu.",
+   "whyItMatters": "Tato prohlášení přicházejí v době, kdy se Trump údajně zvažuje k nové vlně vojenských úderů po období omezených akcí v Zálivu.",
+   "location": "Írán"
+  },
+  "efd1c5c7f5ae": {
+   "title": "Francouzský prezident Macron využívá poslední novoroční projev k obhajobě svého působení",
+   "summary": "Francouzský prezident Emmanuel Macron ve čtvrtek pronesl svůj poslední projev k národu na Silvestra. Ve projevu uvedl, že jeho deset let ve funkci posoudí dějiny, které podle něj zahrnovaly jak úspěchy, tak neúspěchy.",
+   "whyItMatters": "Tato funkce je jeho poslední svého druhu, neboť se chystá v květnu opustit úřad.",
+   "location": "Francie"
+  },
+  "1ea9664633c0": {
+   "title": "Nehoda turistického autobusu v Turecku si vyžádala 23 mrtvých a 25 zraněných",
+   "summary": "Turistický autobus převážející turisty se zapletl do nehody ve východním Turecku během cesty do Gruzie na novoroční oslavy. Vozidlo ztratilo kontrolu na ledové horské dálnici a spadlo z náspu, což mělo za následek nejméně 23 úmrtí a 25 zranění.",
+   "whyItMatters": null,
+   "location": "Turecko"
+  }
+ }
+}

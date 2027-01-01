@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2026-12-31",
- "overview": "Do globalnych wydarzeń tego dnia należą trwające działania wojskowe między Rosją a Ukrainą, obok wydarzeń politycznych w Stanach Zjednoczonych i Korei Północnej. Raporty szczegółowo opisują śledztwa dotyczące wcześniejszych nadużyć w Nowym Meksyku oraz ekstremalne warunki pogodowe wpływające na Kalifornię. Kilka znanych osobistości wydało oświadczenia dotyczące stosunków międzynarodowych i spraw krajowych.",
+ "date": "2027-01-01",
+ "overview": "Dzisiejsze wydarzenia globalne obejmują narastające napięcia handlowe między USA a Kanadą, a także istotne wydarzenia na Bliskim Wschodzie z udziałem Iranu i USA. Kwestie humanitarne uwypukla lawina w Kaszmirze administrowanym przez Indie oraz śmiertelny strzał w Węgrzech.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Rosyjskie ataki uderzają w Ukrainę przed rozpoczęciem rocznicowego rozejmu",
-   "summary": "Rosyjski ostrzał artyleryjski uderzył w kilka regionów Ukrainy, powodując szeroko zakrojone przerwy w dostawie prądu, m.in. w stolicy, Kijowie. Uderzenia nastąpiły kilka godzin przed wejściem w życie krótkiego rocznicowego zawieszenia broni między Rosją a Ukrainą po wymianie jeńców. Obie strony przeprowadziły ataki tuż przed zawieszeniem broni.",
+  "e01712fd1885": {
+   "title": "Lawina w Kaszmirze pod administracją indyjską zabija dziesiątki osób, wiele osób uznaje się za zaginione",
+   "summary": "Ogromna lawina uderzyła w wieś w Kaszmirze pod administracją indyjską, w trakcie jednej z najgorszych zimowych burz w regionie od ponad pół wieku. Doniesienia wskazują, że odnaleziono 28 ciał, a liczba osób, u których przypuszcza się śmierć, waha się od 34 do co najmniej 65. Akcje ratunkowe trwają nadal w dolinie Gurez.",
+   "whyItMatters": null,
+   "location": "Kaszmir pod administracją indyjską"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump podnosi amerykańskie cła na kanadyjskie samochody do 35 procent",
+   "summary": "Prezydent Donald Trump podniósł w czwartek cła na kanadyjskie pojazdy osobowe i części samochodowe z 25 do 35 procent. Biały Dom oświadczył, że ten krok ponownie rozpalił napięcia handlowe między USA a Kanadą.",
+   "whyItMatters": "Eksperci sugerują, że nowe opłaty mogłyby zakłócić funkcjonowanie sektora motoryzacyjnego Ameryki Północnej, który jest drugim co do wielkości na świecie, ustępując jedynie Chinom.",
+   "location": "Ameryka Północna"
+  },
+  "771b83a44ac7": {
+   "title": "Trump mianuje szefa EPA Lee Zeldina pełniącym obowiązki ambasadora USA przy ONZ",
+   "summary": "Prezydent Donald Trump ogłosił, że administrator Agencji Ochrony Środowiska Lee Zeldin będzie pełnić funkcję pełniącego obowiązki ambasadora USA przy Organizacji Narodów Zjednoczonych. Zeldin zastępuje Mike'a Waltza, który został mianowany sekretarzem prasowym Białego Domu.",
+   "whyItMatters": null,
+   "location": "Stany Zjednoczone"
+  },
+  "3a986889b168": {
+   "title": "Rosja i Ukraina wymieniają jeńców w ramach noworocznego rozejmu",
+   "summary": "Rosja i Ukraina wymieniły w czwartek jeńców wojennych, gdy weszło w życie 48-godzinne zawieszenie broni na Nowy Rok. Obie strony oskarżyły drugą o naruszenie rozejmu, a Ukraina poinformowała, że rosyjski atak dronem zabił kierowcę w Charkowie.",
    "whyItMatters": null,
    "location": "Ukraina"
   },
-  "0bf7306794a8": {
-   "title": "Mężczyzna oskarżony o morderstwo po tym, jak zawalenie się budynku zabiło osiem osób w Niemczech",
-   "summary": "Policja niemiecka postawiła zarzut morderstwa 56-letniemu mieszkańcowi po tym, jak pożar spowodował zawalenie czteropiętrowego budynku mieszkalnego w Leverkusen. Władze badają możliwość, że podejrzany celowo wywołał eksplozję, a on sam został znaleziony ranny w pobliżu miejsca zdarzenia.",
-   "whyItMatters": "Do zdarzenia doszło w wyniku śmiertelnego zawalenia się budynku, a następnie przeprowadzono dochodzenie w sprawie możliwych umyślnych działań.",
-   "location": "Niemcy"
+  "5996cc172060": {
+   "title": "Operator Al Jazeery zabity w ataku dronem na hotel w Sudanie",
+   "summary": "Al Jazeera donosi, że Al-Tayeb Hassan, operator kamery, zginął w ataku dronem na hotel w mieście Gedaref w Sudanie. Atak miał miejsce w obliczu doniesień o licznych eksplozjach w całym mieście. Rzecznik ONZ potępił atak dronem.",
+   "whyItMatters": "Starcia między Sudanem a Etiopią grożą szerszym konfliktem między tymi dwoma krajami.",
+   "location": "Sudan"
   },
-  "0381af071c6a": {
-   "title": "Kim Dzong Un łączy działania USA na Kubie z ekspansją militarną Korei Północnej",
-   "summary": "Przywódca Korei Północnej Kim Dzong Un skrytykował działania USA na Kubie, w tym uderzenia na wyspie. W przemówieniu do Najwyższej Zgromadzenia Ludowego Kim stwierdził, że polityka USA dawała Korei Północnej powód do rozszerzania jej arsenału nuklearnego. Wyraził również pozytywne odczucia wobec prezydenta Donalda Trumpa.",
-   "whyItMatters": "Kim Dzong Un wykorzystał to wydarzenie, aby uzasadnić ekspansję militarną Korei Północnej, i skrytykował USA za destabilizowanie porządku międzynarodowego.",
-   "location": "Korea Północna"
+  "2a9c0bcfe629": {
+   "title": "Trump podpisuje ustawę zakazującą sprzedaży chińskich samochodów w USA przynajmniej do 2042 roku",
+   "summary": "Prezydent Donald Trump podpisał w środę ustawę zakazującą sprzedaży chińskich samochodów w Stanach Zjednoczonych co najmniej do 2042 roku. Środek ten określa się jako jedną z największych działań Waszyngtonu w branży motoryzacyjnej od dziesięcioleci.",
+   "whyItMatters": "Zakaz przedstawiono jako działanie mające na celu ochronę amerykańskiego sektora motoryzacyjnego przed tanimi pojazdami elektrycznymi oraz rozwiązanie kwestii związanych z bezpieczeństwem narodowym, w tym gromadzenia danych od amerykańskich kierowców.",
+   "location": "Stany Zjednoczone"
   },
-  "e2fb81111904": {
-   "title": "Raport z Nowego Meksyku potępia zaniedbania w badaniu nadużyć na ranczu Epsteina",
-   "summary": "Komisja Prawdy ds. Ocalałych z Nowego Meksyku opublikowała raport szczegółowo opisujący niepowodzenia władz lokalnych w prowadzeniu śledztwa w sprawie domniemanego handlu ludźmi i wykorzystywania seksualnego na ranczu Zorro Jeffreya Epsteina. Śledztwo wykazało, że pracownicy widzieli młode kobiety na ranczu, ale nie sądzili, że mają kłopoty, a detektyw, który w 2011 r. spotkał dziewczynę, którą uznał za nieletnią, nie otrzymał żadnej odpowiedzi od FBI.",
-   "whyItMatters": "Raport potępia urzędników za to, że nie podjęli działań w następstwie doniesień o handlu ludźmi i wykorzystywaniu seksualnym, zauważając, że ani Epstein, ani jego oskarżeni współspiskowcy nie zostali pociągnięci do odpowiedzialności karnej za domniemane wykorzystywanie seksualne w Nowym Meksyku.",
-   "location": "Nowy Meksyk"
+  "8b8a16896da2": {
+   "title": "Iran twierdzi, że jest „gotowy do strzału”, w obliczu doniesień o potencjalnych uderzeniach USA",
+   "summary": "Minister spraw zagranicznych Iranu Abbas Araghchi oświadczył, że kraj jest „przygotowany i gotowy do działania” oraz przygotowany na wojnę. Komentarze te padły po doniesieniach, że prezydent USA Donald Trump rozważa nowe uderzenia wojskowe przeciwko Iranowi.",
+   "whyItMatters": "Oświadczenia te padają w momencie, gdy Trump podobno rozważa nową rundę uderzeń wojskowych po okresie ograniczonych działań na Zatoce.",
+   "location": "Iran"
   },
-  "1f5688cfa46f": {
-   "title": "Trump broni amerykańskiego uderzenia na Kubę, powołując się na „bardzo dobre rozmowy",
-   "summary": "Prezydent Donald Trump bronił amerykańskiego uderzenia na kubański stocznię, twierdząc, że atak był uzasadniony, ponieważ obiekt produkował „bardzo potężną” broń. Trump oświadczył również, że sekretarz stanu Marco Rubio prowadzi „niezwykle dobre rozmowy” z nieujawnionymi kubańskimi urzędnikami.",
-   "whyItMatters": "Prezydent USA nalegał, że uderzenie było konieczne z powodu zagrożenia militarnego ze strony Kuby, pomimo potępienia na arenie międzynarodowej.",
-   "location": "Kuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, której poszukiwania syna zainspirowały film, umiera w wieku 93 lat",
-   "summary": "Philomena Lee, irlandzka matka, zmarła w wieku 93 lat. Jej poszukiwania syna, którego została zmuszona oddać do adopcji, zainspirowały film nominowany do Oscara.",
-   "whyItMatters": "Historia Lee pomogła doprowadzić do rozliczenia z przymusowymi adopcjami w Irlandii i przyniosła zmiany w rzeczywistości.",
-   "location": "Anglia"
-  },
-  "36492c2b0448": {
-   "title": "Kreml twierdzi, że w styczniu możliwe są nowe rozmowy pokojowe z Ukrainą koordynowane przez USA",
-   "summary": "Pomocnik Kremla oświadczył, że nowa runda rozmów pokojowych między Rosją a Ukrainą koordynowanych przez USA mogłaby odbyć się w styczniu, po rozmowie telefonicznej prezydenta Władimira Putina z prezydentem Donaldem Trumpem. Pierwsza runda rozmów pośredniczonych przez USA odbyła się w Abu Zabi w listopadzie, ale nie przyniosła przełomu, a walki trwają.",
-   "whyItMatters": null,
-   "location": "Ukraina"
-  },
-  "4c05a9917392": {
-   "title": "Potężna zimowa burza przynosi powodzie i zamiecie śnieżne do Kalifornii",
-   "summary": "Potężny, wielodniowy system burzowy dotyka Kalifornii, przynosząc zamiecie śnieżne do gór Sierra Nevada i powodzie w miasteczkach północnej Kalifornii. Burza spowodowała uwięzione samochody i uszkodzenia firm, co doprowadziło do wydania ostrzeżeń przed powodziami i lawinami.",
-   "whyItMatters": "Burza spowodowała odwołanie głównych obchodów Sylwestra w Los Angeles.",
-   "location": "Kalifornia"
-  },
-  "1eb759b1ad8f": {
-   "title": "Dyrektor generalny Gucciego przeprasza za nazwanie najważniejszych klientów „szaleńcami” i „wydojenie ich jak krów",
-   "summary": "Prezes Kering Luca de Meo przeprosił po komentarzach skierowanych do pracowników Gucci, w których konsumenci luksusowych produktów hojnie wydający pieniądze określono mianem „szaleńców”, których firma „doiła jak krowy”. Komentarze padły w wycieku wideo nakręconym podczas niedawnego spotkania pracowników.",
-   "whyItMatters": "Kontrowersja spowodowała spadek kursu akcji Kering i zagraża wysiłkom na rzecz ożywienia marki.",
+  "efd1c5c7f5ae": {
+   "title": "Prezydent Francji Macron wykorzystuje ostatnie orędzie noworoczne, by bronić swojego dorobku",
+   "summary": "Prezydent Francji Emmanuel Macron wygłosił w czwartek swoje ostatnie orędzie noworoczne skierowane do narodu. W przemówieniu stwierdził, że historia osądzi jego dziesięć lat urzędowania, które określił jako okres zarówno sukcesów, jak i porażek.",
+   "whyItMatters": "Ten adres jest jego ostatnim tego rodzaju, gdy przygotowuje się do odejścia ze stanowiska w maju.",
    "location": "Francja"
   },
-  "7dc9045969ad": {
-   "title": "Sędzia Sądu Najwyższego Brazylii odrzuca zmniejszenie kary dla Bolsonaro",
-   "summary": "Sędzia Sądu Najwyższego Brazylii Alexandre de Moraes odrzucił wniosek byłego prezydenta Jaira Bolsonaro o zmniejszenie jego 27-letniego wyroku za spiskowanie w celu przeprowadzenia zamachu stanu. Decyzja zapadła w środę i utrzymała w mocy pełny wyrok, mimo przyjęcia ustawy mającej na celu złagodzenie takich kar.",
+  "1ea9664633c0": {
+   "title": "Wypadek autobusu turystycznego w Turcji: 23 ofiary śmiertelne, 25 rannych",
+   "summary": "Autobus turystyczny przewożący turystów uległ wypadkowi we wschodniej Turcji podczas podróży do Gruzji na obchody Nowego Roku. Pojazd stracił panowanie nad pojazdem na oblodzonej górskiej autostradzie i stoczył się z nasypu, w wyniku czego zginęło co najmniej 23 osoby, a 25 zostało rannych.",
    "whyItMatters": null,
-   "location": "Brazylia"
+   "location": "Turcja"
+  },
+  "66c5209b5e7b": {
+   "title": "Mężczyzna został aresztowany po postrzeleniu i zabiciu dziewięcioletniej dziewczynki romskiej na Węgrzech",
+   "summary": "56-letni mężczyzna podejrzewany o wygłaszanie rasistowskich gróźb w internecie postrzelił i zabił dziewięcioletnią dziewczynkę romskiego pochodzenia we wsi w zachodnich Węgrzech. Węgierska policja aresztowała podejrzanego po tym incydencie.",
+   "whyItMatters": "Romowie stanowią największą mniejszość etniczną na Węgrzech i doświadczali udokumentowanej ubóstwa oraz dyskryminacji.",
+   "location": "Węgry"
   }
  }
 }

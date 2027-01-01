@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2026-12-31",
- "overview": "Zu den globalen Ereignissen an diesem Tag zählen laufende militärische Auseinandersetzungen zwischen Russland und der Ukraine sowie politische Entwicklungen in den Vereinigten Staaten und Nordkorea. Berichte schildern Ermittlungen zu früheren Missständen in New Mexico und extreme Wetterbedingungen, die Kalifornien betreffen. Mehrere prominente Persönlichkeiten haben sich zu internationalen Beziehungen und innenpolitischen Angelegenheiten geäußert.",
+ "date": "2027-01-01",
+ "overview": "Zu den globalen Ereignissen des Tages zählen eskalierende Handelsspannungen zwischen den USA und Kanada sowie bedeutende Entwicklungen im Nahen Osten mit Beteiligung des Iran und der USA. Humanitäre Bedenken werden durch eine Lawine im von Indien verwalteten Kaschmir und eine tödliche Schießerei in Ungarn hervorgehoben.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Russische Angriffe treffen die Ukraine, bevor der Waffenstillstand zum Jahreswechsel beginnt",
-   "summary": "Eine russische Bombardierung traf mehrere Regionen der Ukraine und verursachte weitreichende Stromausfälle, auch in der Hauptstadt Kiew. Die Angriffe erfolgten Stunden, bevor eine kurze Neujahrs-Waffenruhe zwischen Russland und der Ukraine nach einem Gefangenenaustausch in Kraft trat. Beide Seiten führten vor dem Waffenstillstand Angriffe durch.",
+  "e01712fd1885": {
+   "title": "Lawine im von Indien verwalteten Kaschmir tötet Dutzende, viele vermisst",
+   "summary": "Eine gewaltige Lawine traf ein Dorf im von Indien verwalteten Kaschmir, während einer der schlimmsten Winterstürme der Region seit mehr als einem halben Jahrhundert tobte. Berichten zufolge wurden 28 Leichen geborgen; die Zahl der vermutlich Toten wird auf zwischen 34 und mindestens 65 Personen geschätzt. Die Rettungsarbeiten im Gurez-Tal dauern an.",
+   "whyItMatters": null,
+   "location": "Von Indien verwaltetes Kaschmir"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump erhöht US-Zölle auf kanadische Autos auf 35 Prozent",
+   "summary": "Präsident Donald Trump erhöhte am Donnerstag die Zölle auf kanadische Personenkraftwagen und Automobilteile von 25 Prozent auf 35 Prozent. Das Weiße Haus erklärte, diese Maßnahme habe die Handelsspannungen zwischen den USA und Kanada wieder angefacht.",
+   "whyItMatters": "Experten vermuten, dass die neuen Abgaben den Automobilsektor Nordamerikas stören könnten, der nach China der zweitgrößte der Welt ist.",
+   "location": "Nordamerika"
+  },
+  "771b83a44ac7": {
+   "title": "Trump ernennt EPA-Chef Lee Zeldin zum amtierenden US-Botschafter bei den Vereinten Nationen",
+   "summary": "Präsident Donald Trump kündigte an, dass der Leiter der Umweltschutzbehörde, Lee Zeldin, als amtierender US-Botschafter bei den Vereinten Nationen fungieren wird. Zeldin ersetzt Mike Waltz, der zum Pressesprecher des Weißen Hauses ernannt wurde.",
+   "whyItMatters": null,
+   "location": "Vereinigte Staaten"
+  },
+  "3a986889b168": {
+   "title": "Russland und Ukraine tauschen Gefangene im Rahmen eines Neujahrswaffenstillstands aus",
+   "summary": "Russland und die Ukraine tauschten am Donnerstag Kriegsgefangene aus, als ein 48-stündiger Waffenstillstand zum Jahreswechsel in Kraft trat. Beide Seiten warfen der anderen Seite vor, den Waffenstillstand zu verletzen; die Ukraine berichtete, dass ein russischer Drohnenangriff in Charkiw einen Fahrer getötet habe.",
    "whyItMatters": null,
    "location": "Ukraine"
   },
-  "0bf7306794a8": {
-   "title": "Mann wegen Mordes angeklagt, nachdem Einsturz eines Gebäudes in Deutschland acht Todesopfer gefordert hat",
-   "summary": "Die deutsche Polizei hat einen 56-jährigen Anwohner wegen Mordes angeklagt, nachdem ein Brand zum Einsturz eines vierstöckigen Wohnhauses in Leverkusen geführt hatte. Die Behörden prüfen die Möglichkeit, dass der Verdächtige absichtlich eine Explosion verursacht hat; er wurde verletzt in der Nähe des Unglücksorts aufgefunden.",
-   "whyItMatters": "Der Vorfall umfasste einen tödlichen Gebäudeeinsturz sowie eine anschließende Untersuchung möglicher vorsätzlicher Handlungen.",
-   "location": "Deutschland"
+  "5996cc172060": {
+   "title": "Al-Jazeera-Kameramann bei Drohnenangriff auf ein Hotel im Sudan getötet",
+   "summary": "Al Jazeera berichtet, dass der Kameramann Al-Tayeb Hassan bei einem Drohnenangriff auf ein Hotel in der Stadt Gedaref im Sudan getötet wurde. Der Angriff ereignete sich vor dem Hintergrund von Berichten über mehrere Explosionen in der gesamten Stadt. Der Sprecher der Vereinten Nationen verurteilte den Drohnenangriff.",
+   "whyItMatters": "Auseinandersetzungen zwischen dem Sudan und Äthiopien bergen das Risiko eines umfassenderen Konflikts zwischen den beiden Ländern.",
+   "location": "Sudan"
   },
-  "0381af071c6a": {
-   "title": "Kim Jong Un verknüpft die Handlungen der USA auf Kuba mit der militärischen Expansion Nordkoreas",
-   "summary": "Der nordkoreanische Führer Kim Jong Un kritisierte die Handlungen der USA in Kuba, einschließlich Angriffen auf die Insel. In einer Rede vor der Obersten Volksversammlung erklärte Kim, die US-Politik gebe Nordkorea einen Grund, sein Atomarsenal auszubauen. Zudem äußerte er positive Gefühle gegenüber Präsident Donald Trump.",
-   "whyItMatters": "Kim Jong Un nutzte die Veranstaltung, um die militärische Expansion Nordkoreas zu rechtfertigen, und kritisierte die USA dafür, dass sie die internationale Ordnung destabilisieren.",
-   "location": "Nordkorea"
+  "2a9c0bcfe629": {
+   "title": "Trump unterzeichnet Gesetz, das chinesische Autoverkäufe in den USA mindestens bis 2042 verbietet",
+   "summary": "Präsident Donald Trump unterzeichnete am Mittwoch ein Gesetz, das den Verkauf chinesischer Automobile in den Vereinigten Staaten bis mindestens 2042 verbietet. Die Maßnahme wird als eine der größten Aktionen Washingtons in der Automobilindustrie seit Jahrzehnten bezeichnet.",
+   "whyItMatters": "Das Verbot wurde als Bemühung dargestellt, den US-amerikanischen Automobilsektor vor billigen Elektrofahrzeugen zu schützen und nationale Sicherheitsbedenken anzugehen, einschließlich der Datenerhebung bei amerikanischen Fahrern.",
+   "location": "Vereinigte Staaten"
   },
-  "e2fb81111904": {
-   "title": "Bericht aus New Mexico verurteilt Versäumnisse bei der Untersuchung von Missbrauch auf Epsteins Ranch",
-   "summary": "Eine Wahrheitskommission für Überlebende in New Mexico hat einen Bericht veröffentlicht, der die Versäumnisse lokaler Behörden darlegt, mutmaßlichen Menschenhandel und sexuellen Missbrauch auf Jeffreys Epsteins Zorro Ranch zu untersuchen. Die Untersuchung ergab, dass Mitarbeiter junge Frauen auf der Ranch sahen, aber nicht annahmen, dass sie in Schwierigkeiten waren, und dass ein Detektiv, der 2011 ein Mädchen traf, von dem er annahm, dass es minderjährig war, keine Antwort vom FBI erhielt.",
-   "whyItMatters": "Der Bericht verurteilt die Behördenvertreter dafür, Meldungen über Menschenhandel und sexuellen Missbrauch nicht weiterverfolgt zu haben, und weist darauf hin, dass weder Epstein noch seine angeklagten Mittäterschaftspartner wegen mutmaßlichen sexuellen Missbrauchs in New Mexico strafrechtlich verfolgt wurden.",
-   "location": "New Mexico"
+  "8b8a16896da2": {
+   "title": "Iran erklärt, er sei „geladen und bereit“, angesichts Berichten über mögliche US-Angriffe",
+   "summary": "Der iranische Außenminister Abbas Araghchi erklärte, das Land sei „geladen und bereit“ und für den Krieg vorbereitet. Diese Äußerungen folgten auf Berichte, wonach der US-Präsident Donald Trump neue Militärschläge gegen den Iran erwäge.",
+   "whyItMatters": "Die Aussagen kommen zu einem Zeitpunkt, da Trump Berichten zufolge eine neue Runde militärischer Angriffe erwägt, nach einer Phase begrenzter Aktionen im Golf.",
+   "location": "Iran"
   },
-  "1f5688cfa46f": {
-   "title": "Trump verteidigt den US-Angriff auf Kuba und beruft sich dabei auf „äußerst gute Gespräche",
-   "summary": "Präsident Donald Trump verteidigte einen US-Angriff auf ein kubanisches Schiffswerk und erklärte, der Angriff sei gerechtfertigt gewesen, weil der Standort „sehr leistungsstarke“ Waffen hergestellt habe. Trump erklärte zudem, Außenminister Marco Rubio führe „äußerst gute Gespräche“ mit nicht namentlich genannten kubanischen Beamten.",
-   "whyItMatters": "Der US-Präsident beharrte darauf, dass der Angriff aufgrund einer militärischen Bedrohung durch Kuba notwendig sei, trotz internationaler Verurteilung.",
-   "location": "Kuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, deren Suche nach ihrem Sohn einen Film inspirierte, stirbt im Alter von 93 Jahren",
-   "summary": "Philomena Lee, eine irische Mutter, ist im Alter von 93 Jahren gestorben. Ihre Suche nach dem Sohn, den sie zur Adoption freigeben musste, inspirierte einen für den Oscar nominierten Film.",
-   "whyItMatters": "Lees Geschichte trug dazu bei, die Debatte über Irlands erzwungene Adoptionen anzustoßen, und führte zu tatsächlichen Veränderungen in der Realität.",
-   "location": "England"
-  },
-  "36492c2b0448": {
-   "title": "Kreml: Neue von den USA koordinierte Friedensgespräche mit der Ukraine könnten im Januar stattfinden",
-   "summary": "Ein Berater des Kremls erklärte, dass eine neue Runde von von den USA koordinierten Friedensgesprächen zwischen Russland und der Ukraine im Januar stattfinden könnte, nach einem Telefonat zwischen Präsident Wladimir Putin und Präsident Donald Trump. Die erste Runde der von den USA vermittelten Gespräche fand im November in Abu Dhabi statt, führte jedoch nicht zu einem Durchbruch, und die Kämpfe haben weiterhin angedauert.",
-   "whyItMatters": null,
-   "location": "Ukraine"
-  },
-  "4c05a9917392": {
-   "title": "Mächtiger Wintersturm bringt Überschwemmungen und Schneestürme nach Kalifornien",
-   "summary": "Ein mächtiges, mehrere Tage andauerndes Sturmsystem betrifft Kalifornien und bringt Schneestürme in die Sierra-Nevada-Berge sowie Überschwemmungen in Städte im Norden Kaliforniens. Der Sturm hat zu strandeten Autos und beschädigten Betrieben geführt, wodurch Warnungen vor Überschwemmungen und Lawinen ausgesprochen wurden.",
-   "whyItMatters": "Der Sturm hat zur Absage der Hauptneujahrsfeier in Los Angeles geführt.",
-   "location": "Kalifornien"
-  },
-  "1eb759b1ad8f": {
-   "title": "Gucci-CEO entschuldigt sich dafür, Top-Kunden als „Verrückte“ bezeichnet und „sie wie Kühe ausgenutzt“ zu haben",
-   "summary": "Der CEO von Kering, Luca de Meo, entschuldigte sich nach Äußerungen gegenüber Gucci-Mitarbeitern, in denen er großzügig ausgebende Luxuskonsumenten als „Verrückte“ bezeichnete, die das Unternehmen „wie Kühe gemolken“ habe. Die Äußerungen stammten aus einem durchgesickerten Video, das bei einer kürzlichen Mitarbeiterbesprechung aufgenommen wurde.",
-   "whyItMatters": "Die Kontroverse hat zu einem Rückgang der Kering-Aktien geführt und gefährdet die Bemühungen, die Marke wiederzubeleben.",
+  "efd1c5c7f5ae": {
+   "title": "Der französische Präsident Macron nutzt seine letzte Neujahrsansprache, um seine Bilanz zu verteidigen",
+   "summary": "Der französische Präsident Emmanuel Macron hielt am Donnerstag seine letzte Neujahrsansprache an die Nation. In der Rede erklärte er, die Geschichte werde seine zehn Jahre im Amt beurteilen, die er als von Erfolgen und Rückschlägen geprägt beschrieb.",
+   "whyItMatters": "Die Adresse ist seine letzte ihrer Art, da er sich darauf vorbereitet, im Mai sein Amt niederzulegen.",
    "location": "Frankreich"
   },
-  "7dc9045969ad": {
-   "title": "Richter am Obersten Gerichtshof Brasiliens lehnt Strafmilderung für Bolsonaro ab",
-   "summary": "Ein Richter am Obersten Gerichtshof Brasiliens, Alexandre de Moraes, lehnte einen Antrag des ehemaligen Präsidenten Jair Bolsonaro ab, seine 27-jährige Haftstrafe wegen Verschwörung zum Putsch zu mildern. Die Entscheidung wurde am Mittwoch getroffen und bestätigte die volle Strafe, obwohl ein Gesetz verabschiedet worden war, das solche Strafen mildern sollte.",
+  "1ea9664633c0": {
+   "title": "Busunfall während Tour in der Türkei: 23 Tote, 25 Verletzte",
+   "summary": "Ein Reisebus mit Touristen verunglückte im Osten der Türkei auf dem Weg nach Georgien zu Neujahrsfeierlichkeiten. Das Fahrzeug geriet auf einer vereisten Bergstraße außer Kontrolle und stürzte von einem Damm, wodurch mindestens 23 Menschen ums Leben kamen und 25 verletzt wurden.",
    "whyItMatters": null,
-   "location": "Brasilien"
+   "location": "Truthahn"
+  },
+  "66c5209b5e7b": {
+   "title": "Mann wird festgenommen, nachdem er in Ungarn ein neunjähriges Roma-Mädchen erschossen und getötet hat",
+   "summary": "Ein 56-jähriger Mann, dem vorgeworfen wird, im Internet rassistische Drohungen ausgesprochen zu haben, hat ein neunjähriges Roma-Mädchen in einem Dorf im Westen Ungarn erschossen. Die ungarische Polizei hat den Verdächtigen nach dem Vorfall festgenommen.",
+   "whyItMatters": "Die Roma bilden die größte ethnische Minderheit Ungarns und waren dokumentierter Armut sowie Diskriminierung ausgesetzt.",
+   "location": "Ungarn"
   }
  }
 }

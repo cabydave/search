@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "es",
- "date": "2026-12-31",
- "overview": "Los acontecimientos globales de hoy incluyen las continuas acciones militares entre Rusia y Ucrania, junto con los avances políticos en Estados Unidos y Corea del Norte. Los informes detallan investigaciones sobre abusos pasados en Nuevo México y condiciones meteorológicas adversas que afectan a California. Varias personalidades de alto perfil han hecho declaraciones sobre relaciones internacionales y asuntos internos.",
+ "date": "2027-01-01",
+ "overview": "Los acontecimientos globales de hoy destacan la escalada de las tensiones comerciales entre EE. UU. y Canadá, junto con avances significativos en Oriente Medio que involucran a Irán y a EE. UU. Las preocupaciones humanitarias se ven puestas de relieve por una avalancha en Cachemira administrada por la India y un tiroteo mortal en Hungría.",
  "events": {
-  "331a0b3ad15a": {
-   "title": "Los ataques rusos golpean Ucrania antes de que comience la tregua de Año Nuevo",
-   "summary": "Un bombardeo ruso alcanzó varias regiones de Ucrania, provocando amplios apagones, incluido en la capital, Kiev. Los ataques se produjeron horas antes de que entrara en vigor una breve tregua de Año Nuevo entre Rusia y Ucrania tras un intercambio de prisioneros. Ambas partes lanzaron ataques previos al alto el fuego.",
+  "e01712fd1885": {
+   "title": "Aludes en Cachemira administrada por India matan a decenas; muchos desaparecidos",
+   "summary": "Una enorme avalancha azotó una aldea en Cachemira administrada por la India, en medio de una de las peores tormentas invernales de la región en más de medio siglo. Los informes indican que se han recuperado 28 cuerpos, con cifras que oscilan entre 34 y al menos 65 personas presuntamente fallecidas. Los esfuerzos de rescate han continuado en el valle de Gurez.",
+   "whyItMatters": null,
+   "location": "Cachemira administrada por la India"
+  },
+  "ba2cda04fabd": {
+   "title": "Trump eleva los aranceles estadounidenses a los automóviles canadienses al 35 por ciento",
+   "summary": "El presidente Donald Trump elevó el jueves los aranceles a los vehículos de pasajeros y a las piezas automotrices canadienses del 25 % al 35 %. La Casa Blanca declaró que esta medida reavivó las tensiones comerciales entre Estados Unidos y Canadá.",
+   "whyItMatters": "Los expertos sugieren que los nuevos gravámenes podrían perturbar el sector automovilístico de Norteamérica, que es el segundo más grande del mundo, solo por detrás de China.",
+   "location": "América del Norte"
+  },
+  "771b83a44ac7": {
+   "title": "Trump nombra al jefe de la EPA, Lee Zeldin, como embajador interino de EE. UU. ante la ONU",
+   "summary": "El presidente Donald Trump anunció que el administrador de la Agencia de Protección Ambiental, Lee Zeldin, actuará como embajador interino de Estados Unidos ante las Naciones Unidas. Zeldin sustituye a Mike Waltz, quien fue nombrado secretario de Prensa de la Casa Blanca.",
+   "whyItMatters": null,
+   "location": "Estados Unidos"
+  },
+  "3a986889b168": {
+   "title": "Rusia y Ucrania intercambian prisioneros en medio de un alto el fuego de Año Nuevo",
+   "summary": "Rusia y Ucrania intercambiaron prisioneros de guerra el jueves, cuando entró en vigor un alto el fuego de Año Nuevo de 48 horas. Ambas partes acusaron a la otra de violar la tregua, y Ucrania informó de que un ataque con dron ruso mató a un conductor en Járkov.",
    "whyItMatters": null,
    "location": "Ucrania"
   },
-  "0bf7306794a8": {
-   "title": "Hombre acusado de asesinato tras el derrumbe de un edificio que mata a ocho personas en Alemania",
-   "summary": "La policía alemana ha acusado de asesinato a un residente de 56 años tras un incendio que provocó el derrumbe de un edificio de apartamentos de cuatro plantas en Leverkusen. Las autoridades investigan la posibilidad de que el sospechoso haya provocado deliberadamente una explosión, y fue encontrado herido cerca del lugar.",
-   "whyItMatters": "El incidente involucró un derrumbe mortal de un edificio y una posterior investigación sobre posibles actos deliberados.",
-   "location": "Alemania"
+  "5996cc172060": {
+   "title": "Cameraman de Al Jazeera muerto en ataque con dron contra un hotel en Sudán",
+   "summary": "Al Jazeera informa de que Al-Tayeb Hassan, un camarógrafo, fue asesinado en un ataque con dron contra un hotel en la ciudad de Gedaref, Sudán. El ataque se produjo en medio de informes de múltiples explosiones por toda la ciudad. El portavoz de la ONU condenó el ataque con dron.",
+   "whyItMatters": "Los enfrentamientos entre Sudán y Etiopía amenazan con desencadenar un conflicto más amplio entre ambos países.",
+   "location": "Sudán"
   },
-  "0381af071c6a": {
-   "title": "Kim Jong Un vincula las acciones de EE. UU. en Cuba con la expansión militar de Corea del Norte",
-   "summary": "El líder norcoreano Kim Jong Un criticó las acciones de EE. UU. en Cuba, incluidos los ataques contra la isla. En un discurso ante la Asamblea Popular Suprema, Kim afirmó que la política estadounidense proporcionaba un motivo para que Corea del Norte ampliara su arsenal nuclear. También expresó sentimientos positivos hacia el presidente Donald Trump.",
-   "whyItMatters": "Kim Jong Un utilizó el evento para justificar la expansión militar de Corea del Norte y criticó a Estados Unidos por desestabilizar el orden internacional.",
-   "location": "Corea del Norte"
+  "2a9c0bcfe629": {
+   "title": "Trump firma legislación que prohíbe las ventas de automóviles chinos en EE. UU. hasta al menos 2042",
+   "summary": "El presidente Donald Trump firmó el miércoles una legislación que prohíbe la venta de automóviles chinos en Estados Unidos al menos hasta 2042. La medida se describe como una de las acciones más importantes emprendidas por Washington en la industria automotriz en décadas.",
+   "whyItMatters": "La prohibición se presentó como un esfuerzo por proteger al sector automovilístico estadounidense de los vehículos eléctricos baratos y para abordar preocupaciones de seguridad nacional, incluida la recopilación de datos de conductores estadounidenses.",
+   "location": "Estados Unidos"
   },
-  "e2fb81111904": {
-   "title": "Informe de Nuevo México condena la falta de investigación sobre los abusos en el rancho de Epstein",
-   "summary": "Una Comisión de la Verdad para los Supervivientes de Nuevo México publicó un informe que detalla las fallas de las autoridades locales al investigar presuntos casos de trata y abuso sexual en el rancho Zorro de Jeffrey Epstein. La investigación determinó que el personal veía a mujeres jóvenes en el rancho, pero no creía que estuvieran en apuros, y que un detective que se encontró con una niña que él creía menor de edad en 2011 no recibió respuesta alguna del FBI.",
-   "whyItMatters": "El informe condena a los funcionarios por no dar seguimiento a las denuncias de trata y abuso sexual, y señala que ni Epstein ni sus presuntos cómplices acusados han sido procesados por el presunto abuso sexual en Nuevo México.",
-   "location": "Nuevo México"
+  "8b8a16896da2": {
+   "title": "Irán afirma estar \"listo y preparado\" ante informes de posibles ataques estadounidenses",
+   "summary": "El ministro de Asuntos Exteriores de Irán, Abbas Araghchi, declaró que el país está \"listo y preparado\" y dispuesto para la guerra. Estos comentarios se produjeron tras informes de que el presidente de Estados Unidos, Donald Trump, estaba considerando nuevos ataques militares contra Irán.",
+   "whyItMatters": "Las declaraciones se producen mientras, según se informa, Trump está considerando una nueva ronda de ataques militares tras un período de acción limitada en el Golfo.",
+   "location": "Irán"
   },
-  "1f5688cfa46f": {
-   "title": "Trump defiende el ataque de EE. UU. contra Cuba mientras menciona \"hablas extremadamente buenas",
-   "summary": "El presidente Donald Trump defendió un ataque estadounidense contra un astillero cubano, afirmando que el ataque estaba justificado porque el sitio producía armas \"muy potentes\". Trump también declaró que el secretario de Estado, Marco Rubio, mantenía \"hablaciones extremadamente buenas\" con funcionarios cubanos no identificados.",
-   "whyItMatters": "El presidente de EE. UU. insistió en que el ataque era necesario debido a una amenaza militar procedente de Cuba, a pesar de la condena internacional.",
-   "location": "Cuba"
-  },
-  "9bdfc9c0d663": {
-   "title": "Philomena Lee, cuya búsqueda de su hijo inspiró una película, fallece a los 93 años",
-   "summary": "Philomena Lee, una madre irlandesa, ha fallecido a los 93 años. Su búsqueda del hijo al que se vio obligada a entregar en adopción inspiró una película nominada al Óscar.",
-   "whyItMatters": "La historia de Lee contribuyó a impulsar un enfrentamiento con las adopciones forzadas en Irlanda y dio lugar a cambios reales.",
-   "location": "Inglaterra"
-  },
-  "36492c2b0448": {
-   "title": "El Kremlin dice que son posibles en enero nuevas conversaciones de paz con Ucrania coordinadas por EE. UU",
-   "summary": "Un asistente del Kremlin declaró que una nueva ronda de conversaciones de paz coordinadas por Estados Unidos entre Rusia y Ucrania podría celebrarse en enero, tras una llamada telefónica entre el presidente Vladímir Putin y el presidente Donald Trump. La primera ronda de conversaciones mediadas por Estados Unidos tuvo lugar en Abu Dabi en noviembre, pero no produjo un avance, y los combates han continuado.",
-   "whyItMatters": null,
-   "location": "Ucrania"
-  },
-  "4c05a9917392": {
-   "title": "Una potente tormenta invernal provoca inundaciones y ventiscas en California",
-   "summary": "Un potente sistema de tormentas de varios días está afectando a California, provocando ventiscas en las montañas de Sierra Nevada e inundaciones en localidades del norte del estado. La tormenta ha dejado coches varados y dañado negocios, lo que ha dado lugar a avisos de inundación y avalancha.",
-   "whyItMatters": "La tormenta ha provocado la cancelación de la principal celebración de Nochevieja de Los Ángeles.",
-   "location": "California"
-  },
-  "1eb759b1ad8f": {
-   "title": "El consejero delegado de Gucci se disculpa por llamar \"locos\" a sus clientes más importantes y por \"ordeñarlos como vacas",
-   "summary": "El consejero delegado de Kering, Luca de Meo, se disculpó tras los comentarios realizados ante empleados de Gucci en los que describía a los consumidores de lujo que gastan mucho como \"locos\" a quienes la compañía ha \"ordeñado como vacas\". Los comentarios se hicieron en un vídeo filtrado grabado en una reciente reunión con empleados.",
-   "whyItMatters": "La polémica ha provocado la caída de las acciones de Kering y amenaza los esfuerzos por reactivar la marca.",
+  "efd1c5c7f5ae": {
+   "title": "El presidente francés Macron utiliza su último discurso de Año Nuevo para defender su trayectoria",
+   "summary": "El presidente francés, Emmanuel Macron, pronunció el jueves su último discurso de Nochevieja ante la nación. En el discurso, afirmó que la historia juzgaría sus diez años en el cargo, que describió como una etapa con tanto éxitos como contratiempos.",
+   "whyItMatters": "Esta dirección es su última de su tipo, ya que se prepara para dejar el cargo en mayo.",
    "location": "Francia"
   },
-  "7dc9045969ad": {
-   "title": "Magistrado del Tribunal Supremo de Brasil rechaza la reducción de la condena para Bolsonaro",
-   "summary": "Un magistrado del Tribunal Supremo brasileño, Alexandre de Moraes, rechazó una solicitud del expresidente Jair Bolsonaro para reducir su condena de 27 años por conspirar para dar un golpe de Estado. La decisión se tomó el miércoles y mantuvo la condena íntegra pese a la aprobación de una ley destinada a reducir ese tipo de penas.",
+  "1ea9664633c0": {
+   "title": "Choque de autobús turístico en Turquía deja 23 muertos y 25 heridos",
+   "summary": "Un autobús turístico que transportaba a turistas se vio implicado en un accidente en el este de Turquía mientras viajaba a Georgia para las celebraciones de Año Nuevo. El vehículo perdió el control en una carretera montañosa helada y se precipitó por un talud, lo que provocó al menos 23 muertes y 25 heridos.",
    "whyItMatters": null,
-   "location": "Brasil"
+   "location": "Turquía"
+  },
+  "66c5209b5e7b": {
+   "title": "Un hombre es arrestado tras disparar y matar a una niña gitana de nueve años en Hungría",
+   "summary": "Un hombre de 56 años sospechoso de hacer amenazas racistas en internet disparó y mató a una niña gitana de nueve años en un pueblo del oeste de Hungría. La policía húngara ha detenido al sospechoso tras el incidente.",
+   "whyItMatters": "Los romaníes constituyen la mayor minoría étnica de Hungría y han afrontado pobreza y discriminación documentadas.",
+   "location": "Hungría"
   }
  }
 }
