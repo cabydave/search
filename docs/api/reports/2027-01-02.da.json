@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "da",
+ "date": "2027-01-02",
+ "overview": "Verdensbegivenheder i dag omfatter militære angreb mellem USA, Israel og Iran, sammen med humanitære kriser i Kasjmir og Den Demokratiske Republik Congo. Handelsspændinger stiger mellem USA og Canada, mens der er rapporteret om alvorlige vejrpåvirkninger i Californien.",
+ "events": {
+  "3445751a3398": {
+   "title": "USA og Israel iværksætter fælles angreb på Iran; Iran gengælder med missiler",
+   "summary": "USA og Israel iværksatte fredag nye militære angreb mod Iran. Som svar affyrede Iran hævnmissiler mod Israel, hvilket forårsagede eksplosioner på steder blandt andet i Teheran, Jerusalem og Tel Aviv. Beretninger indikerede også eksplosioner i De Forenede Arabiske Emirater og Saudi-Arabien.",
+   "whyItMatters": "Handlingerne udgør en genoptagelse af større militære operationer i konflikten.",
+   "location": "Mellemøsten"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Laviner dræber dusinvis i det af Indien administrerede Kasjmir",
+   "summary": "Laviner har begravet afsidesliggende landsbyer i det af Indien administrerede Kashmir, og rapporter indikerer, at mindst 65 til 72 personer frygtes døde. Redningsteams, herunder den indiske hær og lokale beboere, søger gennem dyb sne efter overlevende og genopdager lig.",
+   "whyItMatters": null,
+   "location": "Af Indien administreret Kasjmir"
+  },
+  "eb42f971830c": {
+   "title": "Russland og Ukraine beskylder hinanden for at bryde nyårs våbenhvilen",
+   "summary": "Russland og Ukraine har udvekslet fanger og beskyldt hinanden for at have overtrådt en af USA formidlet nytårsvåbenhvile. Ukraine udtalte, at russiske angreb har dræbt seks civile siden våbenhvilen begyndte, mens Moskva hævder, at Ukraine har begået over 4.000 overtrædelser.",
+   "whyItMatters": "Anklagerne sætter spørgsmålstegn ved den skrøbelige våbenhvile, i takt med at den midlertidige våbenhvile nærmer sig sin afslutning.",
+   "location": "Ukraina"
+  },
+  "28cedea2abcc": {
+   "title": "Trump hæver tolden på canadiske biler og bildele til 35%",
+   "summary": "Præsident Donald Trump har hævet tolden på kanadiske personbiler og bildele til 35 % fra 25 %. Denne handling har genantændt en handelskrig mellem USA og Canada.",
+   "whyItMatters": "Eksperter antyder, at de nye afgifter kan forstyrre Nordamerikas bilsektor, som er den andenstørste i verden efter Kina.",
+   "location": "Nordamerika"
+  },
+  "1270a7b22b65": {
+   "title": "Israelske angreb dræber mellem 14 og 20 palæstinensere i Gaza",
+   "summary": "Israelske angreb i Gaza har ført til døden for mindst 14 til 20 palæstinensere, ifølge rapporter fra forskellige kilder. Angrebene har fortsat næsten dagligt siden Gadi Eisenkot trådte til som Israels premierminister. Det israelske militær oplyste, at det havde dræbt en række palæstinensiske militante.",
+   "whyItMatters": "Dødstallet har været blandt de højeste, der er rapporteret, siden regeringsskiftet i Israel.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Kraftig vinterstorm forårsager oversvømmelser og sne i Californien",
+   "summary": "En kraftig vinterstorm ramte Californien ved årets begyndelse og bragte kraftige skybrud og snestormforhold til delstaten. Stormen forårsagede gadeoversvømmelser og jordskred i hele sydcalifornien, mens tung sne ophobede sig i bjergene.",
+   "whyItMatters": "Eksperter antyder, at et særligt stærkt El Niño måske bidrager til stormvejr på tværs af USA.",
+   "location": "Kalifornien"
+  },
+  "92dd5b3c555f": {
+   "title": "Lastbilexplosion sætter otte personer til skade i East Village i New York City",
+   "summary": "En varevogn eksploderede i East Village-kvarteret i Manhattan, New York, hvor mindst otte personer blev såret, af hvilke to blev alvorligt såret. Myndighederne oplyser, at eksplosionen tilsyneladende var uheldig og forbundet med en improviseret komfur inde i vognen.",
+   "whyItMatters": null,
+   "location": "Forenede Stater"
+  },
+  "b9318ac838ac": {
+   "title": "Overlevende og efterladte markerer årsdagen for den dødelige brand i en bar i Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Angreb fra USA og Israel retter sig mod Irans øverste leder",
+   "summary": "Rapporter indikerer, at nylige angreb fra USA og Israel har målrettet Irans øverste leder. Mojtaba Khamenei, som beskrives som den nye øverste leder, skal ifølge rapporter være blevet alvorligt såret i et angreb, som også dræbte hans far. Han har ikke vist sig offentligt siden skaden.",
+   "whyItMatters": "Angrebene rejser spørgsmål om skæbnen for Irans nye øverste leder.",
+   "location": "Iran"
+  },
+  "67cfdacebd28": {
+   "title": "DR Kongo går ind for en måned lang humanitær våbenhvile med oprørsgrupper",
+   "summary": "Regeringen i Den Demokratiske Republik Congo og oprørsgrupper har aftalt en én måned lang våbenhvile i landets øst. Denne humanitære våbenhvile er ment til at gøre det muligt for hjælp at nå civile, der er fanget i konflikten. Aftalen sigter mod at bidrage til at indsnævre et udbrud af Ebola.",
+   "whyItMatters": "Konflikten i regionen har i høj grad begrænset bestræbelserne på at bekæmpe spredningen af det dødelige virus og andre humanitære bestræbelser.",
+   "location": "Demokratiske Republik Congo"
+  }
+ }
+}

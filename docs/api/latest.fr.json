@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "fr",
- "date": "2027-01-01",
- "overview": "Les événements mondiaux d'aujourd'hui mettent en avant l'escalade des tensions commerciales entre les États-Unis et le Canada, ainsi que des développements majeurs au Moyen-Orient impliquant l'Iran et les États-Unis. Les préoccupations humanitaires sont soulignées par une avalanche au Cachemire administré par l'Inde et une fusillade mortelle en Hongrie.",
+ "date": "2027-01-02",
+ "overview": "Les événements mondiaux de la journée comprennent des frappes militaires entre les États-Unis, Israël et l'Iran, ainsi que des crises humanitaires au Cachemire et en République démocratique du Congo. Les tensions commerciales s'intensifient entre les États-Unis et le Canada, tandis que des impacts liés à des conditions météorologiques sévères ont été signalés en Californie.",
  "events": {
-  "e01712fd1885": {
-   "title": "Une avalanche au Cachemire administré par l'Inde fait des dizaines de morts, de nombreuses personnes portées disparues",
-   "summary": "Une énorme avalanche a frappé un village du Cachemire administré par l'Inde, au milieu de l'une des pires tempêtes hivernales de la région depuis plus d'un demi-siècle. Selon les rapports, 28 corps ont été retrouvés, les chiffres variant entre 34 et au moins 65 personnes présumées mortes. Les opérations de secours se sont poursuivies dans la vallée de Gurez.",
+  "3445751a3398": {
+   "title": "Les États-Unis et Israël lancent des frappes conjointes contre l'Iran ; l'Iran riposte par des missiles",
+   "summary": "Les États-Unis et Israël ont lancé de nouvelles frappes militaires contre l'Iran vendredi. En réponse, l'Iran a tiré des missiles de représailles en direction d'Israël, provoquant des explosions dans des localités dont Téhéran, Jérusalem et Tel-Aviv. Des rapports ont également indiqué des explosions aux Émirats arabes unis et en Arabie saoudite.",
+   "whyItMatters": "Ces actions représentent la reprise de grandes opérations militaires dans le conflit.",
+   "location": "Moyen-Orient"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Des avalanches font des dizaines de morts au Cachemire administré par l'Inde",
+   "summary": "Des avalanches ont enseveli des villages isolés au Cachemire administré par l'Inde, et des rapports indiquent que au moins 65 à 72 personnes sont probablement mortes. Des équipes de secours, dont l'armée indienne et des habitants locaux, recherchent des survivants dans la neige profonde et récupèrent des corps.",
    "whyItMatters": null,
    "location": "Cachemire administré par l'Inde"
   },
-  "ba2cda04fabd": {
-   "title": "Trump porte les droits de douane américains sur les voitures canadiennes à 35 %",
-   "summary": "Le président Donald Trump a porté jeudi les droits de douane sur les véhicules de tourisme et les pièces automobiles canadiens de 25 % à 35 %. La Maison-Blanche a déclaré que cette mesure avait ravivé les tensions commerciales entre les États-Unis et le Canada.",
-   "whyItMatters": "Les experts suggèrent que les nouvelles taxes pourraient perturber le secteur automobile nord-américain, qui est le deuxième plus important au monde, après la Chine.",
-   "location": "Amérique du Nord"
-  },
-  "771b83a44ac7": {
-   "title": "Trump nomme le directeur de l'EPA, Lee Zeldin, ambassadeur des États-Unis par intérim auprès de l'ONU",
-   "summary": "Le président Donald Trump a annoncé que l'administrateur de l'Agence de protection de l'environnement, Lee Zeldin, exercera les fonctions d'ambassadeur des États-Unis par intérim auprès des Nations unies. Zeldin remplace Mike Waltz, qui a été nommé secrétaire à la presse de la Maison-Blanche.",
-   "whyItMatters": null,
-   "location": "États-Unis"
-  },
-  "3a986889b168": {
-   "title": "La Russie et l'Ukraine échangent des prisonniers dans le cadre d'un cessez-le-feu du Nouvel An",
-   "summary": "La Russie et l'Ukraine ont échangé des prisonniers de guerre jeudi, avec l'entrée en vigueur d'un cessez-le-feu du Nouvel An de 48 heures. Les deux parties se sont accusées mutuellement de violer la trêve, l'Ukraine rapportant qu'une attaque par drone russe avait tué un chauffeur à Kharkiv.",
-   "whyItMatters": null,
+  "eb42f971830c": {
+   "title": "La Russie et l'Ukraine s'accusent mutuellement de violer le cessez-le-feu du Nouvel An",
+   "summary": "La Russie et l'Ukraine ont échangé des prisonniers et s'accusent mutuellement d'avoir violé un cessez-le-feu du Nouvel An négocié sous l'égide des États-Unis. L'Ukraine a déclaré que des attaques russes avaient tué six civils depuis le début du cessez-le-feu, tandis que Moscou affirme que l'Ukraine a commis plus de 4 000 violations.",
+   "whyItMatters": "Les accusations remettent en cause la fragile trêve alors que le cessez-le-feu temporaire touche à sa fin.",
    "location": "Ukraine"
   },
-  "5996cc172060": {
-   "title": "Opérateur de caméra d'Al Jazeera tué dans une frappe de drone contre un hôtel au Soudan",
-   "summary": "Al Jazeera rapporte qu'Al-Tayeb Hassan, un caméraman, a été tué dans une frappe de drone contre un hôtel dans la ville de Gedaref, au Soudan. L'attaque s'est produite alors que des informations faisaient état de multiples explosions dans toute la ville. Le porte-parole de l'ONU a condamné la frappe de drone.",
-   "whyItMatters": "Les affrontements entre le Soudan et l'Éthiopie risquent de déclencher un conflit plus large entre les deux pays.",
-   "location": "Soudan"
+  "28cedea2abcc": {
+   "title": "Trump porte les droits de douane sur les voitures et pièces automobiles canadiennes à 35 %",
+   "summary": "Le président Donald Trump a porté les droits de douane sur les véhicules de tourisme et les pièces automobiles canadiens à 35 % contre 25 % auparavant. Cette mesure a ravivé une guerre commerciale entre les États-Unis et le Canada.",
+   "whyItMatters": "Les experts suggèrent que les nouvelles taxes pourraient perturber le secteur automobile nord-américain, qui est le deuxième plus important au monde, derrière la Chine.",
+   "location": "Amérique du Nord"
   },
-  "2a9c0bcfe629": {
-   "title": "Trump signe une loi interdisant les ventes de voitures chinoises aux États-Unis jusqu'au moins 2042",
-   "summary": "Le président Donald Trump a signé mercredi une législation interdisant la vente de voitures chinoises aux États-Unis jusqu'au moins en 2042. Cette mesure est présentée comme l'une des plus importantes actions menées par Washington dans l'industrie automobile depuis plusieurs décennies.",
-   "whyItMatters": "L'interdiction a été présentée comme une tentative de protéger le secteur automobile américain contre les véhicules électriques bon marché et de répondre à des préoccupations en matière de sécurité nationale, notamment la collecte de données auprès des conducteurs américains.",
+  "1270a7b22b65": {
+   "title": "Des frappes israéliennes tuent entre 14 et 20 Palestiniens à Gaza",
+   "summary": "Les frappes israéliennes à Gaza ont entraîné la mort d'au moins 14 à 20 Palestiniens, selon des rapports provenant de diverses sources. Les attaques se sont poursuivies presque quotidiennement depuis que Gadi Eisenkot a pris ses fonctions de Premier ministre d'Israël. L'armée israélienne a déclaré avoir tué un certain nombre de militants palestiniens.",
+   "whyItMatters": "Le bilan humain figure parmi les plus élevés signalés depuis le changement de gouvernement en Israël.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Une puissante tempête hivernale provoque des inondations et de la neige en Californie",
+   "summary": "Une puissante tempête hivernale a frappé la Californie au début de la nouvelle année, apportant des averses torrentielles et des conditions de tempête de neige dans l'État. La tempête a provoqué des inondations dans les rues et des glissements de terrain dans le sud de la Californie, tandis que de fortes chutes de neige se sont accumulées dans les montagnes.",
+   "whyItMatters": "Les experts suggèrent qu'un El Niño particulièrement fort pourrait contribuer aux conditions météorologiques orageuses sur l'ensemble des États-Unis.",
+   "location": "Californie"
+  },
+  "92dd5b3c555f": {
+   "title": "Explosion d'un camion blesse huit personnes dans le East Village de New York",
+   "summary": "Un camion-benne a explosé dans le quartier d'East Village à Manhattan, à New York, blessant au moins huit personnes, dont deux grièvement. Les autorités indiquent que l'explosion semble être accidentelle et liée à une cuisinière de fortune installée à l'intérieur du camion.",
+   "whyItMatters": null,
    "location": "États-Unis"
   },
-  "8b8a16896da2": {
-   "title": "L'Iran affirme être « prêt à tirer » alors que des informations font état de frappes américaines potentielles",
-   "summary": "Le ministre des Affaires étrangères iranien, Abbas Araghchi, a déclaré que le pays était « prêt à tirer » et préparé à la guerre. Ces propos sont intervenus après des informations selon lesquelles le président américain Donald Trump envisagerait de nouvelles frappes militaires contre l'Iran.",
-   "whyItMatters": "Ces déclarations interviennent alors que Trump envisagerait, selon les informations, une nouvelle série de frappes militaires après une période d’actions limitées dans le golfe.",
+  "b9318ac838ac": {
+   "title": "Survivants et personnes endeuillées commémorent l'anniversaire de l'incendie mortel dans un bar à Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Les attaques des États-Unis et d'Israël ciblent le Guide suprême de l'Iran",
+   "summary": "Selon des rapports, les récents attentats menés par les États-Unis et Israël ont visé le guide suprême de l'Iran. Mojtaba Khamenei, décrit comme le nouveau guide suprême, aurait été grièvement blessé dans une frappe qui a également tué son père. Il ne s'est pas montré en public depuis cette blessure.",
+   "whyItMatters": "Ces attaques soulèvent des questions quant au sort du nouveau guide suprême de l'Iran.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Le président français Macron utilise son dernier discours du Nouvel An pour défendre son bilan",
-   "summary": "Le président français Emmanuel Macron a prononcé jeudi son dernier discours du Nouvel An à la nation. Dans ce discours, il a déclaré que l'histoire jugerait ses dix années au pouvoir, qu'il a décrites comme ayant connu à la fois des succès et des revers.",
-   "whyItMatters": "Cette adresse est la dernière de son genre, alors qu'il s'apprête à quitter ses fonctions en mai.",
-   "location": "France"
-  },
-  "1ea9664633c0": {
-   "title": "Accident d'autocar touristique en Turquie : 23 morts et 25 blessés",
-   "summary": "Un autocar touristique transportant des visiteurs a été impliqué dans un accident en Turquie orientale alors qu'il se rendait en Géorgie pour les célébrations du Nouvel An. Le véhicule a perdu le contrôle sur une autoroute montagneuse verglacée et s'est précipité d'un talus, entraînant au moins 23 morts et 25 blessés.",
-   "whyItMatters": null,
-   "location": "Turquie"
-  },
-  "66c5209b5e7b": {
-   "title": "Un homme est arrêté après avoir tiré et tué une fillette rom de neuf ans en Hongrie",
-   "summary": "Un homme de 56 ans soupçonné d'avoir proféré des menaces racistes en ligne a abattu et tué une fillette rom de neuf ans dans un village de l'ouest de la Hongrie. La police hongroise a arrêté le suspect à la suite de l'incident.",
-   "whyItMatters": "Les Roms constituent la plus grande minorité ethnique de Hongrie et ont été confrontés à une pauvreté et à des discriminations documentées.",
-   "location": "Hongrie"
+  "67cfdacebd28": {
+   "title": "La RDC accepte un cessez-le-feu humanitaire d'un mois avec les groupes rebelles",
+   "summary": "Le gouvernement de la République démocratique du Congo et les groupes rebelles ont convenu d'un cessez-le-feu d'un mois dans l'est du pays. Ce répit humanitaire vise à permettre aux aides d'atteindre les civils pris dans le conflit. L'accord a pour objectif d'aider à contenir une épidémie d'Ebola.",
+   "whyItMatters": "Le conflit dans la région a gravement limité les efforts visant à lutter contre la propagation du virus mortel ainsi que les autres actions humanitaires.",
+   "location": "RDC"
   }
  }
 }

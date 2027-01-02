@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nl",
- "date": "2027-01-01",
- "overview": "De wereldwijde gebeurtenissen van vandaag kenmerken zich door toenemende handelsspanningen tussen de VS en Canada, naast belangrijke ontwikkelingen in het Midden-Oosten waarbij Iran en de VS betrokken zijn. Humanitaire zorgen komen naar voren door een lawine in door India bestuurd Kasjmir en een dodelijke schietpartij in Hongarije.",
+ "date": "2027-01-02",
+ "overview": "Wereldwijde gebeurtenissen vandaag omvatten militaire aanvallen tussen de VS, Israël en Iran, naast humanitaire crises in Kasjmir en de Democratische Republiek Congo. De handelsspanningen nemen toe tussen de VS en Canada, terwijl er melding is gemaakt van gevolgen van zwaar weer in Californië.",
  "events": {
-  "e01712fd1885": {
-   "title": "Lawine in door India bestuurd Kasjmir doodt tientallen, velen vermist",
-   "summary": "Een enorme lawine trof een dorp in door India bestuurd Kasjmir, te midden van een van de ergste winterstormen in de regio in meer dan een halve eeuw. Berichten geven aan dat 28 lichamen zijn geborgen, waarbij het aantal doden naar schatting varieert tussen 34 en ten minste 65 personen. De reddingsoperaties zijn voortgezet in het Gurez-dal.",
+  "3445751a3398": {
+   "title": "VS en Israël voeren gezamenlijke aanvallen op Iran uit; Iran vergeldt met raketten",
+   "summary": "De Verenigde Staten en Israël hebben vrijdag nieuwe militaire aanvallen op Iran uitgevoerd. Als reactie daarop heeft Iran vergeldingsraketten op Israël afgevuurd, wat explosies veroorzaakte op onder meer locaties in Teheran, Jeruzalem en Tel Aviv. Er waren ook berichten over explosies in de Verenigde Arabische Emiraten en Saoedi-Arabië.",
+   "whyItMatters": "De acties betekenen een hervatting van grootschalige militaire operaties in het conflict.",
+   "location": "Midden-Oosten"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Lawines doden tientallen mensen in door India bestuurd Kasjmir",
+   "summary": "Lawines hebben afgelegen dorpen begraven in door India bestuurd Kasjmir; berichten wijzen erop dat naar verluidt ten minste 65 tot 72 mensen om het leven zijn gekomen. Reddingsploegen, waaronder het Indiase leger en lokale bewoners, zoeken door diepe sneeuw naar overlevenden en bergen lichamen op.",
    "whyItMatters": null,
    "location": "Door India bestuurd Kasjmir"
   },
-  "ba2cda04fabd": {
-   "title": "Trump verhoogt Amerikaanse tarieven op Canadese auto's naar 35 procent",
-   "summary": "President Donald Trump heeft donderdag de tarieven op Canadese personenauto's en auto-onderdelen verhoogd van 25 procent naar 35 procent. Het Witte Huis verklaarde dat deze maatregel de handelsspanningen tussen de VS en Canada opnieuw heeft aangewakkerd.",
-   "whyItMatters": "Deskundigen suggereren dat de nieuwe heffingen de autosector van Noord-Amerika kunnen verstoren, die na China de op één na grootste ter wereld is.",
-   "location": "Noord-Amerika"
-  },
-  "771b83a44ac7": {
-   "title": "Trump benoemt EPA-chef Lee Zeldin tot waarnemend Amerikaans ambassadeur bij de VN",
-   "summary": "President Donald Trump heeft aangekondigd dat de directeur van de Environmental Protection Agency, Lee Zeldin, als waarnemend Amerikaans ambassadeur bij de Verenigde Naties zal optreden. Zeldin vervangt Mike Waltz, die is benoemd tot perssecretaris van het Witte Huis.",
-   "whyItMatters": null,
-   "location": "Verenigde Staten"
-  },
-  "3a986889b168": {
-   "title": "Rusland en Oekraïne wisselen gevangenen uit te midden van een nieuwjaarswapenstilstand",
-   "summary": "Rusland en Oekraïne wisselden donderdag oorlogsvangers uit toen een staakt-het-vuren voor Nieuwjaar van 48 uur van kracht werd. Beide partijen beschuldigden de ander ervan de wapenstilstand te hebben geschonden, waarbij Oekraïne meldde dat een Russische droneaanval een bestuurder in Charkiv heeft gedood.",
-   "whyItMatters": null,
+  "eb42f971830c": {
+   "title": "Rusland en Oekraïne beschuldigen elkaar van schending van het nieuwjaarswapenstilstand",
+   "summary": "Rusland en Oekraïne hebben gevangenen uitgewisseld en beschuldigen elkaar ervan een door de VS bemiddeld nieuwjaarswapenstilstand te hebben geschonden. Oekraïne verklaarde dat Russische aanvallen sinds het begin van de wapenstilstand zes burgers hebben gedood, terwijl Moskou beweert dat Oekraïne meer dan 4.000 schendingen heeft begaan.",
+   "whyItMatters": "De beschuldigingen werpen twijfel op de kwetsbare wapenstilstand, nu het tijdelijke staakt-het-vuren ten einde loopt.",
    "location": "Oekraïne"
   },
-  "5996cc172060": {
-   "title": "Al Jazeera-cameraman gedood bij droneaanval op hotel in Soedan",
-   "summary": "Al Jazeera meldt dat Al-Tayeb Hassan, een cameraman, is gedood bij een droneaanval op een hotel in de stad Gedaref, Soedan. De aanval vond plaats te midden van berichten over meerdere explosies in de hele stad. De woordvoerder van de VN veroordeelde de droneaanval.",
-   "whyItMatters": "Clashes tussen Soedan en Ethiopië lopen het risico op een bredere conflictsituatie tussen de twee landen.",
-   "location": "Soedan"
+  "28cedea2abcc": {
+   "title": "Trump verhoogt de tarieven op Canadese auto's en auto-onderdelen naar 35%",
+   "summary": "President Donald Trump heeft de tarieven op Canadese personenauto's en auto-onderdelen verhoogd van 25% naar 35%. Deze maatregel heeft een handelsoorlog tussen de Verenigde Staten en Canada opnieuw doen oplaaien.",
+   "whyItMatters": "Deskundigen suggereren dat de nieuwe heffingen de autosector van Noord-Amerika kunnen verstoren, die na China de op een na grootste ter wereld is.",
+   "location": "Noord-Amerika"
   },
-  "2a9c0bcfe629": {
-   "title": "Trump ondertekent wetgeving die Chinese autoverkopen in de VS verbiedt tot ten minste 2042",
-   "summary": "President Donald Trump heeft woensdag wetgeving ondertekend die de verkoop van Chinese auto's in de Verenigde Staten verbiedt tot ten minste 2042. De maatregel wordt beschreven als een van de grootste acties van Washington in de automobielindustrie in decennia.",
-   "whyItMatters": "Het verbod werd gepresenteerd als een poging om de Amerikaanse autosector te beschermen tegen goedkope elektrische voertuigen en om nationale veiligheidszorgen aan te pakken, waaronder gegevensverzameling van Amerikaanse bestuurders.",
+  "1270a7b22b65": {
+   "title": "Israëlische aanvallen doden tussen 14 en 20 Palestijnen in Gaza",
+   "summary": "Israëlische aanvallen in Gaza hebben geleid tot de dood van ten minste 14 tot 20 Palestijnen, volgens berichten uit verschillende bronnen. De aanvallen duren al bijna dagelijks voort sinds Gadi Eisenkot zijn ambt als premier van Israël is aangetreden. Het Israëlische leger verklaarde dat het een aantal Palestijnse militanten heeft gedood.",
+   "whyItMatters": "Het dodental behoort tot de hoogste die sinds de regeringswisseling in Israël zijn gemeld.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Krachtige winterstorm veroorzaakt overstromingen en sneeuw in Californië",
+   "summary": "Een krachtige wintersstorm trof Californië aan het begin van het nieuwe jaar en bracht hevige stortbuien en sneeuwstormomstandigheden naar de staat. De storm veroorzaakte straatoverstromingen en aardverschuivingen in Zuid-Californië, terwijl er veel sneeuw ophoopte in de bergen.",
+   "whyItMatters": "Deskundigen suggereren dat een bijzonder sterke El Niño kan bijdragen aan onweersachtig weer in de hele VS.",
+   "location": "Californië"
+  },
+  "92dd5b3c555f": {
+   "title": "Vrachtwagenexplosie verwondt acht mensen in East Village, New York City",
+   "summary": "Een bakwagen is ontploft in de wijk East Village in Manhattan, New York, waarbij minstens acht mensen gewond zijn geraakt, van wie twee ernstig. De autoriteiten stellen dat de explosie naar verluidt per ongeluk is gebeurd en verband houdt met een provisorische kachel in de vrachtwagen.",
+   "whyItMatters": null,
    "location": "Verenigde Staten"
   },
-  "8b8a16896da2": {
-   "title": "Iran zegt 'klaar en geladen' te zijn te midden van berichten over mogelijke Amerikaanse aanvallen",
-   "summary": "De Iraanse minister van Buitenlandse Zaken, Abbas Araghchi, verklaarde dat het land 'klaar en gewapend' is en voorbereid op oorlog. Deze uitspraken volgden op berichten dat de Amerikaanse president Donald Trump nieuwe militaire aanvallen op Iran overwoog.",
-   "whyItMatters": "De uitspraken komen op een moment dat Trump naar verluidt overweegt een nieuwe ronde militaire aanvallen, na een periode van beperkte actie in de Golf.",
+  "b9318ac838ac": {
+   "title": "Overlevenden en nabestaanden herdenken de dodelijke brand in een bar in Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Aanvallen van de VS en Israël richten zich op de Opperste Leider van Iran",
+   "summary": "Berichten geven aan dat recente aanvallen door de VS en Israël gericht waren op de hoogste leider van Iran. Mojtaba Khamenei, die wordt beschreven als de nieuwe hoogste leider, zou zwaargewond zijn geraakt bij een aanval waarbij ook zijn vader om het leven kwam. Sinds de verwonding is hij niet in het openbaar verschenen.",
+   "whyItMatters": "De aanvallen roepen vragen op over het lot van de nieuwe opperleider van Iran.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Franse president Macron gebruikt zijn laatste nieuwjaarsrede om zijn staat van dienst te verdedigen",
-   "summary": "De Franse president Emmanuel Macron hield donderdag zijn laatste nieuwjaarsrede tot de natie. In de toespraak zei hij dat de geschiedenis zijn tien jaar aan de macht zou beoordelen, die hij omschreef als zowel overwinningen als tegenslagen bevattend.",
-   "whyItMatters": "Het adres is zijn laatste van dien aard, terwijl hij zich voorbereidt om in mei uit zijn ambt te treden.",
-   "location": "Frankrijk"
-  },
-  "1ea9664633c0": {
-   "title": "Busongeluk tijdens rondreis in Turkije kost 23 levens en raakt 25 mensen gewond",
-   "summary": "Een rondreisbus met toeristen raakte betrokken bij een ongeluk in het oosten van Turkije tijdens de reis naar Georgië voor nieuwjaarsvieringen. Het voertuig verloor de controle op een ijzige bergsnelweg en stortte van een dijk af, met ten minste 23 doden en 25 gewonden als gevolg.",
-   "whyItMatters": null,
-   "location": "Turkije"
-  },
-  "66c5209b5e7b": {
-   "title": "Man gearresteerd na schietpartij waarbij negenjarig Roma-meisje in Hongarije om het leven komt",
-   "summary": "Een 56-jarige man die ervan wordt verdacht online racistische dreigementen te hebben geuit, heeft een negenjarig Roma-meisje neergeschoten en gedood in een dorp in West-Hongarije. De Hongaarse politie heeft de verdachte na het incident gearresteerd.",
-   "whyItMatters": "De Roma vormen de grootste etnische minderheid van Hongarije en hebben te maken gehad met gedocumenteerde armoede en discriminatie.",
-   "location": "Hongarije"
+  "67cfdacebd28": {
+   "title": "DRC gaat akkoord met een maand lang humanitair staakt-het-vuren met rebellengroepen",
+   "summary": "De regering van de Democratische Republiek Congo en rebellengroepen hebben een staakt-het-vuren van één maand in het oosten van het land overeengekomen. Dit humanitaire wapenstilstand is bedoeld om hulp te laten doordringen tot burgers die in het conflict verstrikt zijn. Het akkoord is gericht op het helpen indammen van een uitbraak van Ebola.",
+   "whyItMatters": "Het conflict in de regio heeft de inspanningen om de verspreiding van het dodelijke virus tegen te gaan en andere humanitaire inspanningen ernstig beperkt.",
+   "location": "DR Congo"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "id",
- "date": "2027-01-01",
- "overview": "Peristiwa global hari ini menyoroti meningkatnya ketegangan perdagangan antara AS dan Kanada, seiring dengan perkembangan signifikan di Timur Tengah yang melibatkan Iran dan AS. Keprihatinan kemanusiaan ditekankan oleh longsoran salju di Kashmir yang dikelola India dan insiden penembakan mematikan di Hungaria.",
+ "date": "2027-01-02",
+ "overview": "Peristiwa global hari ini mencakup serangan militer antara AS, Israel, dan Iran, disertai krisis kemanusiaan di Kashmir dan Kongo DR. Ketegangan perdagangan semakin meningkat antara AS dan Kanada, sementara dampak cuaca ekstrem telah dilaporkan di California.",
  "events": {
-  "e01712fd1885": {
-   "title": "Longsor di Kashmir yang Diperintah India Menewaskan Puluhan Orang, Banyak yang Hilang",
-   "summary": "Longsor salju raksasa menghantam sebuah desa di Kashmir yang dikelola India, di tengah salah satu badai musim dingin terburuk di wilayah tersebut dalam lebih dari setengah abad. Laporan menunjukkan bahwa 28 jenazah telah ditemukan, dengan angka korban tewas diperkirakan berkisar antara 34 hingga setidaknya 65 orang. Upaya penyelamatan terus berlanjut di Lembah Gurez.",
+  "3445751a3398": {
+   "title": "AS dan Israel Melancarkan Serangan Gabungan terhadap Iran; Iran Membalas dengan Rudal",
+   "summary": "Amerika Serikat dan Israel melancarkan serangan militer baru terhadap Iran pada hari Jumat. Sebagai tanggapan, Iran menembakkan rudal balasan ke arah Israel, menyebabkan ledakan di lokasi-lokasi termasuk Teheran, Yerusalem, dan Tel Aviv. Laporan juga menunjukkan adanya ledakan di Uni Emirat Arab dan Arab Saudi.",
+   "whyItMatters": "Tindakan-tindakan tersebut mencerminkan dimulainya kembali operasi militer utama dalam konflik.",
+   "location": "Timur Tengah"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Longsoran Salju Menewaskan Puluhan Orang di Kashmir yang Diperintah India",
+   "summary": "Longsor salju telah menimbun desa-desa terpencil di Kashmir yang dikelola India, dengan laporan yang menyebutkan setidaknya 65 hingga 72 orang dikhawatirkan tewas. Tim penyelamat, termasuk Tentara India dan warga setempat, sedang mencari korban selamat serta mengeluarkan jenazah di tengah salju tebal.",
    "whyItMatters": null,
    "location": "Kashmir yang diperintah India"
   },
-  "ba2cda04fabd": {
-   "title": "Trump Menaikkan Tarif AS atas Mobil Kanada menjadi 35 Persen",
-   "summary": "Presiden Donald Trump pada hari Kamis menaikkan tarif atas kendaraan penumpang dan suku cadang otomotif Kanada menjadi 35 persen dari 25 persen. Gedung Putih menyatakan bahwa tindakan ini memicu kembali ketegangan perdagangan antara AS dan Kanada.",
-   "whyItMatters": "Para ahli menyarankan bahwa bea baru tersebut dapat mengganggu sektor otomotif Amerika Utara, yang merupakan sektor terbesar kedua di dunia setelah Tiongkok.",
-   "location": "Amerika Utara"
-  },
-  "771b83a44ac7": {
-   "title": "Trump Menunjuk Kepala EPA Lee Zeldin sebagai Duta Besar AS untuk PBB Sementara",
-   "summary": "Presiden Donald Trump mengumumkan bahwa Pengelola Badan Perlindungan Lingkungan Lee Zeldin akan menjabat sebagai duta besar sementara AS untuk Perserikatan Bangsa-Bangsa. Zeldin menggantikan Mike Waltz, yang ditunjuk menjadi sekretaris pers Gedung Putih.",
-   "whyItMatters": null,
-   "location": "Amerika Serikat"
-  },
-  "3a986889b168": {
-   "title": "Rusia dan Ukraina Bertukar Tawanan di Tengah Gencatan Senjata Tahun Baru",
-   "summary": "Rusia dan Ukraina bertukar tawanan perang pada hari Kamis ketika gencatan senjata Tahun Baru selama 48 jam mulai berlaku. Kedua pihak saling menuduh melanggar gencatan senjata, dengan Ukraina melaporkan bahwa serangan drone Rusia menewaskan seorang pengemudi di Kharkiv.",
-   "whyItMatters": null,
+  "eb42f971830c": {
+   "title": "Rusia dan Ukraina Saling Menuduh Melanggar Gencatan Senjata Tahun Baru",
+   "summary": "Rusia dan Ukraina telah bertukar tawanan dan saling menuduh melanggar gencatan senjata Tahun Baru yang dimediasi AS. Ukraina menyatakan bahwa serangan Rusia telah menewaskan enam warga sipil sejak gencatan senjata dimulai, sementara Moskow mengklaim Ukraina telah melakukan lebih dari 4.000 pelanggaran.",
+   "whyItMatters": "Tuduhan-tuduhan itu menimbulkan keraguan terhadap gencatan senjata yang rapuh saat gencatan senjata sementara mendekati berakhirnya.",
    "location": "Ukraina"
   },
-  "5996cc172060": {
-   "title": "Kameramen Al Jazeera Tewas dalam Serangan Drone di Hotel Sudan",
-   "summary": "Al Jazeera melaporkan bahwa Al-Tayeb Hassan, seorang juru kamera, tewas dalam serangan drone terhadap sebuah hotel di kota Gedaref, Sudan. Serangan itu terjadi di tengah laporan adanya beberapa ledakan di seluruh kota. Juru bicara PBB mengecam serangan drone tersebut.",
-   "whyItMatters": "Bentrokan antara Sudan dan Etiopia berisiko memicu konflik yang lebih luas antara kedua negara.",
-   "location": "Sudan"
+  "28cedea2abcc": {
+   "title": "Trump Menaikkan Tarif atas Mobil dan Suku Cadang Otomotif Kanada menjadi 35%",
+   "summary": "Presiden Donald Trump telah menaikkan tarif atas kendaraan penumpang dan suku cadang otomotif Kanada menjadi 35% dari 25%. Tindakan ini telah memicu kembali perang dagang antara Amerika Serikat dan Kanada.",
+   "whyItMatters": "Para ahli menyarankan bahwa pungutan baru dapat mengganggu sektor otomotif Amerika Utara, yang merupakan sektor terbesar kedua di dunia setelah Tiongkok.",
+   "location": "Amerika Utara"
   },
-  "2a9c0bcfe629": {
-   "title": "Trump Menandatangani Undang-Undang yang Melarang Penjualan Mobil Tiongkok di AS Hingga Setidaknya 2042",
-   "summary": "Presiden Donald Trump menandatangani undang-undang pada hari Rabu yang melarang penjualan mobil Tiongkok di Amerika Serikat hingga setidaknya tahun 2042. Langkah tersebut digambarkan sebagai salah satu tindakan terbesar yang dilakukan Washington di industri otomotif dalam beberapa dekade terakhir.",
-   "whyItMatters": "Larangan tersebut diposisikan sebagai upaya untuk melindungi sektor otomotif Amerika dari kendaraan listrik murah dan untuk menangani kekhawatiran keamanan nasional, termasuk pengumpulan data dari pengemudi Amerika.",
+  "1270a7b22b65": {
+   "title": "Serangan Israel Menewaskan 14 hingga 20 Warga Palestina di Gaza",
+   "summary": "Serangan Israel di Gaza telah menyebabkan kematian setidaknya 14 hingga 20 warga Palestina, menurut laporan dari berbagai sumber. Serangan-serangan tersebut terus berlangsung hampir setiap hari sejak Gadi Eisenkot menjabat sebagai perdana menteri Israel. Militer Israel menyatakan telah membunuh sejumlah militan Palestina.",
+   "whyItMatters": "Jumlah korban tewas termasuk yang tertinggi yang dilaporkan sejak perubahan pemerintahan di Israel.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Badai Musim Dingin Kuat Menyebabkan Banjir dan Salju di California",
+   "summary": "Badai musim dingin yang dahsyat melanda California pada awal tahun baru, membawa hujan lebat deras dan kondisi badai salju ke negara bagian tersebut. Badai itu menyebabkan banjir di jalan-jalan dan longsor lumpur di seluruh California Selatan, sementara salju tebal menumpuk di pegunungan.",
+   "whyItMatters": "Para ahli menyarankan bahwa El Niño yang sangat kuat mungkin berkontribusi terhadap cuaca badai di seluruh AS.",
+   "location": "California"
+  },
+  "92dd5b3c555f": {
+   "title": "Ledakan Truk Melukai Delapan Orang di East Village, Kota New York",
+   "summary": "Sebuah truk kotak meledak di kawasan East Village, Manhattan, New York, menyebabkan setidaknya delapan orang terluka, dua di antaranya luka parah. Pihak berwenang menyatakan ledakan tersebut tampaknya tidak disengaja dan terkait dengan kompor improvisasi di dalam truk.",
+   "whyItMatters": null,
    "location": "Amerika Serikat"
   },
-  "8b8a16896da2": {
-   "title": "Iran Menyatakan Siap Tempur 'Sudah Terkunci dan Siap Tembak' di Tengah Laporan Kemungkinan Serangan AS",
-   "summary": "Menteri Luar Negeri Iran, Abbas Araghchi, menyatakan bahwa negara tersebut \"siap tempur\" dan sudah bersiap menghadapi perang. Pernyataan ini muncul setelah laporan bahwa Presiden AS Donald Trump sedang mempertimbangkan serangan militer baru terhadap Iran.",
-   "whyItMatters": "Pernyataan-pernyataan tersebut muncul saat Trump dilaporkan sedang mempertimbangkan serangan militer baru setelah periode tindakan terbatas di Teluk.",
+  "b9318ac838ac": {
+   "title": "Para penyintas yang kehilangan orang tercinta memperingati peringatan tahunan kebakaran maut di bar Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Serangan AS dan Israel Menargetkan Pemimpin Tertinggi Iran",
+   "summary": "Laporan menunjukkan bahwa serangan-serangan terbaru yang dilakukan AS dan Israel telah menargetkan pemimpin tertinggi Iran. Mojtaba Khamenei, yang digambarkan sebagai pemimpin tertinggi baru, dilaporkan mengalami luka parah dalam sebuah serangan yang juga menewaskan ayahnya. Ia belum muncul di depan publik sejak mengalami cedera tersebut.",
+   "whyItMatters": "Serangan-serangan tersebut menimbulkan pertanyaan mengenai nasib pemimpin tertinggi baru Iran.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Presiden Prancis Macron menggunakan pidato Tahun Baru terakhir untuk membela rekam jejaknya",
-   "summary": "Presiden Prancis Emmanuel Macron menyampaikan pidato Tahun Baru Malam terakhirnya kepada bangsa pada hari Kamis. Dalam pidato tersebut, ia menyatakan bahwa sejarah akan menilai sepuluh tahun masa jabatannya, yang ia gambarkan sebagai masa yang memiliki kemenangan sekaligus kemunduran.",
-   "whyItMatters": "Alamat ini adalah yang terakhir semacamnya karena ia bersiap meninggalkan jabatannya pada bulan Mei.",
-   "location": "Prancis"
-  },
-  "1ea9664633c0": {
-   "title": "Bus Wisata Tabrak di Turki, 23 Tewas, 25 Luka-luka",
-   "summary": "Bus wisata yang membawa para turis mengalami kecelakaan di Turki timur saat dalam perjalanan menuju Georgia untuk perayaan Tahun Baru. Kendaraan tersebut kehilangan kendali di jalan pegunungan yang licin karena es dan terjatuh dari tanggul, menyebabkan setidaknya 23 orang tewas dan 25 orang luka-luka.",
-   "whyItMatters": null,
-   "location": "Turki"
-  },
-  "66c5209b5e7b": {
-   "title": "Pria ditangkap setelah menembak dan membunuh gadis Roma berusia sembilan tahun di Hungaria",
-   "summary": "Seorang pria berusia 56 tahun yang diduga membuat ancaman rasis di internet menembak dan membunuh seorang gadis Roma berusia sembilan tahun di sebuah desa di Hungaria barat. Polisi Hungaria telah menangkap tersangka setelah insiden tersebut.",
-   "whyItMatters": "Orang Roma merupakan kelompok minoritas etnis terbesar di Hungaria dan telah menghadapi kemiskinan serta diskriminasi yang terdokumentasi.",
-   "location": "Hongaria"
+  "67cfdacebd28": {
+   "title": "Kongo DR Setuju Gencatan Senjata Kemanusiaan Selama Satu Bulan dengan Kelompok Pemberontak",
+   "summary": "Pemerintah Republik Demokratik Kongo dan kelompok pemberontak telah menyepakati gencatan senjata selama satu bulan di wilayah timur negara tersebut. Gencatan senjata kemanusiaan ini dimaksudkan untuk memungkinkan bantuan sampai kepada warga sipil yang terperangkap dalam konflik. Kesepakatan ini bertujuan membantu menahan wabah Ebola.",
+   "whyItMatters": "Konflik di kawasan tersebut telah sangat membatasi upaya untuk memerangi penyebaran virus mematikan serta upaya kemanusiaan lainnya.",
+   "location": "Kongo DR"
   }
  }
 }

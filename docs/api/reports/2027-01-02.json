@@ -1,0 +1,816 @@
+{
+ "schemaVersion": 1,
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T02:01:20Z",
+ "summarizer": "mixed:9/10",
+ "overview": "Global events this day include military strikes between the US, Israel, and Iran, alongside humanitarian crises in Kashmir and the DR Congo. Trade tensions are rising between the US and Canada, while severe weather impacts have been reported in California.",
+ "stats": {
+  "sources": 25,
+  "articles": 492,
+  "clusters": 339
+ },
+ "languages": [
+  "ar",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "es",
+  "fi",
+  "fr",
+  "he",
+  "hi",
+  "hu",
+  "id",
+  "it",
+  "ja",
+  "ko",
+  "nb",
+  "nl",
+  "pl",
+  "pt-BR",
+  "ro",
+  "ru",
+  "sk",
+  "sv",
+  "th",
+  "tr",
+  "uk",
+  "vi",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "events": [
+  {
+   "id": "3445751a3398",
+   "rank": 1,
+   "score": 10.371,
+   "category": "konflikt",
+   "title": "US and Israel Launch Joint Strikes on Iran; Iran Retaliates with Missiles",
+   "summary": "The United States and Israel launched new military strikes against Iran on Friday. In response, Iran fired retaliatory missiles towards Israel, causing explosions in locations including Tehran, Jerusalem, and Tel Aviv. Reports also indicated explosions in the United Arab Emirates and Saudi Arabia.",
+   "whyItMatters": "The actions represent a resumption of major military operations in the conflict.",
+   "location": "Middle East",
+   "sourceCount": 11,
+   "regions": [
+    "americas",
+    "asia",
+    "europe",
+    "mideast"
+   ],
+   "firstSeen": "2027-01-01T22:59:52Z",
+   "lastSeen": "2027-01-02T01:58:19Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+     "publishedAt": "2027-01-01T23:14:56Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+     "publishedAt": "2027-01-01T23:20:58Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump says US and Israel have resumed strikes on Iran",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+     "publishedAt": "2027-01-01T23:42:40Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+     "publishedAt": "2027-01-02T00:00:00Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Explosions reported in Tel Aviv and Jerusalem",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+     "publishedAt": "2027-01-02T00:24:43Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+     "publishedAt": "2027-01-02T00:34:37Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Iran’s military says it has launched a ‘crushing’ response.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+     "publishedAt": "2027-01-02T00:36:35Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "publishedAt": "2027-01-02T00:48:25Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+     "publishedAt": "2027-01-02T01:29:08Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Trump says US and Israel have launched joint campaign against Iran",
+     "url": "https://www.straitstimes.com/world/middle-east/trump-says-us-and-israel-have-launched-joint-campaign-against-iran",
+     "publishedAt": "2027-01-01T22:59:52Z"
+    },
+    {
+     "source": "NPR",
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "publishedAt": "2027-01-01T23:48:46Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "U.S. and Israel launch new strikes against Iran after monthslong lull",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+     "publishedAt": "2027-01-01T23:04:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+     "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+     "publishedAt": "2027-01-01T23:43:42Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "President Trump says US and Israel have launched joint campaign against Iran",
+     "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+     "publishedAt": "2027-01-02T00:08:13Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+     "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+     "publishedAt": "2027-01-02T00:51:17Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
+     "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+     "publishedAt": "2027-01-02T01:54:05Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "publishedAt": "2027-01-02T01:58:19Z"
+    }
+   ]
+  },
+  {
+   "id": "d38b6a5f9bc9",
+   "rank": 2,
+   "score": 10.133,
+   "category": "katastrofa",
+   "title": "Avalanches Kill Dozens in Indian-Administered Kashmir",
+   "summary": "Avalanches have buried remote villages in Indian-administered Kashmir, with reports indicating at least 65 to 72 people are feared dead. Rescue teams, including the Indian Army and local residents, are searching through deep snow for survivors and recovering bodies.",
+   "whyItMatters": null,
+   "location": "Indian-administered Kashmir",
+   "sourceCount": 11,
+   "regions": [
+    "americas",
+    "europe",
+    "asia",
+    "mideast"
+   ],
+   "firstSeen": "2026-12-31T23:11:08Z",
+   "lastSeen": "2027-01-02T01:41:38Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Washington Post",
+     "title": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+     "publishedAt": "2026-12-31T23:11:08Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+     "publishedAt": "2027-01-01T06:18:54Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Avalache in Indian Kashmir buries Himalaya village",
+     "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+     "publishedAt": "2027-01-01T09:28:10Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+     "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+     "publishedAt": "2027-01-01T17:33:51Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2027-01-01T17:37:50Z"
+    },
+    {
+     "source": "France 24",
+     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+     "publishedAt": "2027-01-01T18:02:14Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+     "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+     "publishedAt": "2027-01-01T18:28:40Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+     "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+     "publishedAt": "2027-01-01T20:25:15Z"
+    },
+    {
+     "source": "South China Morning Post",
+     "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+     "publishedAt": "2027-01-02T01:41:38Z"
+    },
+    {
+     "source": "NPR",
+     "title": "Avalanches kill dozens in the Indian Himalayas",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+     "publishedAt": "2027-01-01T23:13:48Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+     "publishedAt": "2027-01-01T10:07:24Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
+     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
+     "publishedAt": "2027-01-01T14:10:20Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "publishedAt": "2027-01-01T16:45:03Z"
+    }
+   ]
+  },
+  {
+   "id": "eb42f971830c",
+   "rank": 3,
+   "score": 9.189,
+   "category": "konflikt",
+   "title": "Russia and Ukraine Accuse Each Other of Violating New Year Ceasefire",
+   "summary": "Russia and Ukraine have exchanged prisoners and accused each other of violating a US-mediated New Year ceasefire. Ukraine stated that Russian attacks killed six civilians since the ceasefire began, while Moscow claims Ukraine has committed over 4,000 violations.",
+   "whyItMatters": "The accusations cast doubt on the fragile truce as the temporary ceasefire approaches its end.",
+   "location": "Ukraine",
+   "sourceCount": 11,
+   "regions": [
+    "europe",
+    "asia",
+    "mideast",
+    "americas"
+   ],
+   "firstSeen": "2026-12-31T20:15:31Z",
+   "lastSeen": "2027-01-01T23:37:25Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2026-12-31T20:15:31Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+     "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+     "publishedAt": "2027-01-01T13:26:36Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Russia, Ukraine accuse each other of ceasefire violations",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+     "publishedAt": "2027-01-01T16:50:24Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "publishedAt": "2027-01-01T21:59:01Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "publishedAt": "2027-01-01T23:37:25Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+     "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+     "publishedAt": "2027-01-01T07:50:13Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Fragile New Year truce between Ukraine and Russia appears to hold",
+     "url": "https://www.straitstimes.com/world/europe/fragile-new-year-truce-between-ukraine-and-russia-appears-to-hold",
+     "publishedAt": "2027-01-01T19:38:36Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+     "publishedAt": "2026-12-31T23:37:08Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+     "publishedAt": "2027-01-01T01:01:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+     "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+     "publishedAt": "2027-01-01T09:27:06Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
+     "publishedAt": "2027-01-01T11:14:25Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+     "publishedAt": "2027-01-01T12:26:21Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+     "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+     "publishedAt": "2027-01-01T15:20:00Z"
+    },
+    {
+     "source": "ABC News",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://abcnews.com/International/wireStory/ukraine-russian-attacks-kill-6-sides-trade-accusations-139296576",
+     "publishedAt": "2027-01-01T17:20:55Z"
+    },
+    {
+     "source": "Kyiv Independent",
+     "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
+     "url": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/",
+     "publishedAt": "2027-01-01T09:48:54Z"
+    }
+   ]
+  },
+  {
+   "id": "28cedea2abcc",
+   "rank": 4,
+   "score": 7.914,
+   "category": "ekonomika",
+   "title": "Trump Raises Tariffs on Canadian Cars and Auto Parts to 35%",
+   "summary": "President Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%. This action has reignited a trade war between the United States and Canada.",
+   "whyItMatters": "Experts suggest the new levies could disrupt North America's automotive sector, which is the second-largest in the world behind China.",
+   "location": "North America",
+   "sourceCount": 10,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2026-12-31T23:20:27Z",
+   "lastSeen": "2027-01-01T23:53:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "publishedAt": "2026-12-31T23:20:27Z"
+    },
+    {
+     "source": "The Washington Post",
+     "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
+     "url": "https://www.washingtonpost.com/business/2026/12/31/trump-raise-tariffs-canadian-cars-auto-parts-35-percent/",
+     "publishedAt": "2027-01-01T00:19:31Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+     "publishedAt": "2027-01-01T00:21:34Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2027-01-01T04:10:27Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Trump escalates trade war with Canada over vehicle tariffs",
+     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+     "publishedAt": "2027-01-01T15:07:29Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "publishedAt": "2027-01-01T21:28:26Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
+     "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
+     "publishedAt": "2027-01-01T00:10:00Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+     "publishedAt": "2026-12-31T23:43:00Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+     "publishedAt": "2027-01-01T05:23:16Z"
+    },
+    {
+     "source": "Sky News",
+     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "publishedAt": "2027-01-01T07:28:00Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+     "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+     "publishedAt": "2027-01-01T23:53:00Z"
+    },
+    {
+     "source": "CNBC",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "publishedAt": "2026-12-31T23:22:08Z"
+    }
+   ]
+  },
+  {
+   "id": "1270a7b22b65",
+   "rank": 5,
+   "score": 5.646,
+   "category": "konflikt",
+   "title": "Israeli Strikes Kill Between 14 and 20 Palestinians in Gaza",
+   "summary": "Israeli strikes in Gaza have resulted in the deaths of at least 14 to 20 Palestinians, according to reports from various sources. The attacks have continued near daily since Gadi Eisenkot assumed office as Israel's prime minister. The Israeli military stated it killed a number of Palestinian militants.",
+   "whyItMatters": "The death toll has been among the highest reported since the change of government in Israel.",
+   "location": "Gaza",
+   "sourceCount": 6,
+   "regions": [
+    "europe",
+    "americas",
+    "asia"
+   ],
+   "firstSeen": "2027-01-01T07:55:24Z",
+   "lastSeen": "2027-01-01T23:38:05Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "14 killed in Israeli strikes on Gaza",
+     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+     "publishedAt": "2027-01-01T11:43:12Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "publishedAt": "2027-01-01T13:34:34Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+     "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+     "publishedAt": "2027-01-01T15:56:35Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2027-01-01T22:20:53Z"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+     "publishedAt": "2027-01-01T23:38:05Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Israeli strikes kill at least 20 in Gaza, highest daily toll under Eisenkot",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say",
+     "publishedAt": "2027-01-01T07:55:24Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+     "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+     "publishedAt": "2027-01-01T14:10:42Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+     "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+     "publishedAt": "2027-01-01T18:28:11Z"
+    }
+   ]
+  },
+  {
+   "id": "490f0d456d69",
+   "rank": 6,
+   "score": 5.303,
+   "category": "katastrofa",
+   "title": "Powerful Winter Storm Causes Flooding and Snow in California",
+   "summary": "A powerful winter storm impacted California at the start of the new year, bringing torrential downpours and blizzard conditions to the state. The storm caused street flooding and mudslides across southern California, while heavy snow accumulated in the mountains.",
+   "whyItMatters": "Experts suggest an especially strong El Nino may be contributing to stormy weather across the US.",
+   "location": "California",
+   "sourceCount": 5,
+   "regions": [
+    "europe",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2027-01-01T13:06:55Z",
+   "lastSeen": "2027-01-02T01:07:09Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Powerful storm batters California",
+     "url": "https://www.france24.com/en/powerful-storm-batters-california",
+     "publishedAt": "2027-01-01T13:06:55Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "California starts new year drenched by powerful winter storm",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+     "publishedAt": "2027-01-01T19:29:08Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "New year storm hits California",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+     "publishedAt": "2027-01-01T21:46:06Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "California hit by flash floods on New Year’s Day",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+     "publishedAt": "2027-01-02T01:07:09Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "New Year storm batters California, unleashing floods, mudslides and a mountain blizzard",
+     "url": "https://www.straitstimes.com/world/united-states/new-year-storm-batters-california-unleashing-floods-mudslides-and-a-mountain-blizzard",
+     "publishedAt": "2027-01-01T16:45:51Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
+     "url": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow",
+     "publishedAt": "2027-01-01T13:50:42Z"
+    }
+   ]
+  },
+  {
+   "id": "92dd5b3c555f",
+   "rank": 7,
+   "score": 4.9,
+   "category": "katastrofa",
+   "title": "Truck Explosion Injures Eight in New York City East Village",
+   "summary": "A box truck exploded in the East Village neighborhood of Manhattan, New York, injuring at least eight people, two of whom were seriously injured. Authorities state the blast appears to be accidental, linked to a makeshift stove inside the truck.",
+   "whyItMatters": null,
+   "location": "United States",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "mideast",
+    "asia"
+   ],
+   "firstSeen": "2027-01-01T19:58:39Z",
+   "lastSeen": "2027-01-02T01:47:07Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "BBC News",
+     "title": "Truck explosion in New York City injures eight people",
+     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2027-01-01T20:38:39Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+     "publishedAt": "2027-01-01T21:20:29Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Several injured after truck explodes in New York",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+     "publishedAt": "2027-01-01T21:49:52Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Makeshift stove in truck causes blast in New York, eight injured",
+     "url": "https://www.straitstimes.com/world/united-states/truck-explodes-in-new-yorks-east-village-at-least-3-injured-reports",
+     "publishedAt": "2027-01-01T19:58:39Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Makeshift stove in truck causes blast in New York, eight injured",
+     "url": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
+     "publishedAt": "2027-01-02T01:47:07Z"
+    }
+   ]
+  },
+  {
+   "id": "b9318ac838ac",
+   "rank": 8,
+   "score": 4.846,
+   "category": "katastrofa",
+   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null,
+   "sourceCount": 6,
+   "regions": [
+    "europe",
+    "asia",
+    "americas"
+   ],
+   "firstSeen": "2027-01-01T09:30:32Z",
+   "lastSeen": "2027-01-01T17:22:30Z",
+   "aiSummary": false,
+   "articles": [
+    {
+     "source": "France 24",
+     "title": "Crans Montana: Swiss bar fire remembered one year on",
+     "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+     "publishedAt": "2027-01-01T09:30:32Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2027-01-01T12:16:53Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+     "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+     "publishedAt": "2027-01-01T13:49:01Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+     "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+     "publishedAt": "2027-01-01T15:08:50Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "2027-01-01T15:21:46Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "‘You have a right to justice,’ Swiss President tells victims a year after horrific bar fire",
+     "url": "https://www.straitstimes.com/world/europe/you-have-a-right-to-justice-swiss-president-tells-victims-a-year-after-horrific-bar-fire",
+     "publishedAt": "2027-01-01T11:37:00Z"
+    },
+    {
+     "source": "Euronews",
+     "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
+     "url": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire",
+     "publishedAt": "2027-01-01T13:25:24Z"
+    },
+    {
+     "source": "CBS News",
+     "title": "Mourners mark 1 year since deadly Swiss nightclub fire killed 41 people",
+     "url": "https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
+     "publishedAt": "2027-01-01T17:22:30Z"
+    }
+   ]
+  },
+  {
+   "id": "2621ca47a027",
+   "rank": 9,
+   "score": 4.732,
+   "category": "konflikt",
+   "title": "Attacks by US and Israel Target Iran's Supreme Leader",
+   "summary": "Reports indicate that recent attacks by the US and Israel have targeted Iran's supreme leader. Mojtaba Khamenei, who is described as the new supreme leader, was reportedly severely wounded in a strike that also killed his father. He has not appeared in public since the injury.",
+   "whyItMatters": "The attacks raise questions regarding the fate of Iran's new supreme leader.",
+   "location": "Iran",
+   "sourceCount": 4,
+   "regions": [
+    "asia",
+    "americas",
+    "mideast"
+   ],
+   "firstSeen": "2027-01-02T00:04:17Z",
+   "lastSeen": "2027-01-02T01:40:00Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The New York Times",
+     "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+     "publishedAt": "2027-01-02T00:04:17Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+     "publishedAt": "2027-01-02T01:30:16Z"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "Fresh US-Israel attacks raise question over fate of Iran’s new supreme leader",
+     "url": "https://www.straitstimes.com/world/middle-east/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader",
+     "publishedAt": "2027-01-02T01:06:52Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+     "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
+     "publishedAt": "2027-01-02T01:33:34Z"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
+     "publishedAt": "2027-01-02T01:40:00Z"
+    }
+   ]
+  },
+  {
+   "id": "67cfdacebd28",
+   "rank": 10,
+   "score": 4.48,
+   "category": "zdravi",
+   "title": "DR Congo Agrees to One-Month Humanitarian Ceasefire with Rebel Groups",
+   "summary": "The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country's east. This humanitarian truce is intended to allow aid to reach civilians caught in the conflict. The agreement is aimed at helping to contain an outbreak of Ebola.",
+   "whyItMatters": "The conflict in the region has severely limited efforts to combat the spread of the deadly virus and other humanitarian efforts.",
+   "location": "DR Congo",
+   "sourceCount": 4,
+   "regions": [
+    "europe",
+    "asia",
+    "africa"
+   ],
+   "firstSeen": "2026-12-31T23:32:02Z",
+   "lastSeen": "2027-01-01T21:31:53Z",
+   "aiSummary": true,
+   "articles": [
+    {
+     "source": "The Guardian",
+     "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+     "publishedAt": "2027-01-01T15:49:49Z"
+    },
+    {
+     "source": "France 24",
+     "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+     "publishedAt": "2027-01-01T21:31:53Z"
+    },
+    {
+     "source": "The Hindu",
+     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+     "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
+     "publishedAt": "2026-12-31T23:32:02Z"
+    },
+    {
+     "source": "Africanews",
+     "title": "New humanitarian pause in DR Congo already undermined by accusations",
+     "url": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/",
+     "publishedAt": "2027-01-01T18:01:01Z"
+    }
+   ]
+  }
+ ]
+}

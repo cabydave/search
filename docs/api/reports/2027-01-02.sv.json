@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "sv",
+ "date": "2027-01-02",
+ "overview": "Dagens globala händelser inkluderar militära attacker mellan USA, Israel och Iran, tillsammans med humanitära kriser i Kasjmir och Demokratiska republiken Kongo. Handelsspänningar ökar mellan USA och Kanada, medan allvarliga väderpåverkningar har rapporterats i Kalifornien.",
+ "events": {
+  "3445751a3398": {
+   "title": "USA och Israel inleder gemensamma attacker mot Iran; Iran svarar med missiler",
+   "summary": "USA och Israel genomförde i fredags nya militära attacker mot Iran. Som svar avfyrade Iran hämndmissiler mot Israel, vilket orsakade explosioner på platser bland annat i Teheran, Jerusalem och Tel Aviv. Rapporter indikerade också explosioner i Förenade arabemiraten och Saudiarabien.",
+   "whyItMatters": "Åtgärderna utgör en återupptagning av stora militära operationer i konflikten.",
+   "location": "Mellanöstern"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Laviner dödar dussintals i indiskt administrerat Kasjmir",
+   "summary": "Laviner har begravt avlägsna byar i det indiskt administrerade Kasjmir, och rapporter tyder på att minst 65 till 72 personer tros vara omkomna. Räddningsteam, inklusive den indiska armén och lokala invånare, söker i djup snö efter överlevande och hämtar upp kroppar.",
+   "whyItMatters": null,
+   "location": "Av Indien administrerat Kasjmir"
+  },
+  "eb42f971830c": {
+   "title": "Ryssland och Ukraina anklagar varandra för att bryta nyårsvapenvilan",
+   "summary": "Ryssland och Ukraina har utbytt fångar och anklagat varandra för att ha brutit mot en nyårsvapenvila med USA som medlare. Ukraina uppger att ryska attacker har dödat sex civila sedan vapenvilan började, medan Moskva hävdar att Ukraina har begått över 4 000 överträdelser.",
+   "whyItMatters": "Anklagelserna ifrågasätter den sköra vapenvilan när det tillfälliga vapenstilleståndet närmar sig sitt slut.",
+   "location": "Ukraina"
+  },
+  "28cedea2abcc": {
+   "title": "Trump höjer tullarna på kanadensiska bilar och fordonsdelar till 35 %",
+   "summary": "President Donald Trump har höjt tullarna på kanadensiska personbilar och fordonsdelar till 35 procent från 25 procent. Detta drag har återupptänd ett handelskrig mellan USA och Kanada.",
+   "whyItMatters": "Experter menar att de nya avgifterna kan störa Nordamerikas fordonssektor, som är den näst största i världen efter Kina.",
+   "location": "Nordamerika"
+  },
+  "1270a7b22b65": {
+   "title": "Israeliska attacker dödar mellan 14 och 20 palestinier i Gaza",
+   "summary": "Israeliska attacker i Gaza har lett till att minst 14 till 20 palestinier har dött, enligt rapporter från olika källor. Attackerna har fortsatt nästan dagligen sedan Gadi Eisenkot tillträdde som Israels premiärminister. Den israeliska militären uppger att den har dödat ett antal palestinska militanter.",
+   "whyItMatters": "Dödssiffran har varit bland de högsta som rapporterats sedan regimskiftet i Israel.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Kraftig vinterstorm orsakar översvämningar och snö i Kalifornien",
+   "summary": "En kraftig vinterstorm drabbade Kalifornien i början av det nya året och förde skyfall och snöstormförhållanden till delstaten. Stormen orsakade gatuvattensöversvämningar och jordskred över södra Kalifornien, medan tung snö ansamlades i bergen.",
+   "whyItMatters": "Experter menar att en särskilt stark El Niño kan bidra till stormigt väder över hela USA.",
+   "location": "Kalifornien"
+  },
+  "92dd5b3c555f": {
+   "title": "Lastbilsexplosion skadar åtta i East Village i New York City",
+   "summary": "En lastbil exploderade i stadsdelen East Village i Manhattan, New York, och minst åtta personer skadades, varav två svårt. Myndigheterna uppger att explosionen verkar vara en olycka och hänföras till en provisorisk spis inuti lastbilen.",
+   "whyItMatters": null,
+   "location": "Förenta staterna"
+  },
+  "b9318ac838ac": {
+   "title": "Överlevande och sörjande minns årsdagen av den dödliga branden i en bar i Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Anfall från USA och Israel riktar sig mot Irans högste ledare",
+   "summary": "Rapporter indikerar att nyliga attacker från USA och Israel har riktats mot Irans högste ledare. Mojtaba Khamenei, som beskrivs som den nya högste ledaren, ska enligt uppgift ha blivit allvarligt skadad i ett angrepp som också dödade hans far. Han har inte visat sig offentligt sedan skadan.",
+   "whyItMatters": "Anfallen väcker frågor om ödet för Irans nya högste ledare.",
+   "location": "Iran"
+  },
+  "67cfdacebd28": {
+   "title": "Demokratiska republiken Kongo går med på en månads lång humanitär vapenvila med rebellgrupper",
+   "summary": "Regeringen i Demokratiska republiken Kongo och rebellgrupper har kommit överens om en vapenvila på en månad i landets östra del. Denna humanitära vapenvila syftar till att göra det möjligt för hjälp att nå civila som är fast i konflikten. Avtalet syftar till att bidra till att hejda ett utbrott av Ebola.",
+   "whyItMatters": "Konflikten i regionen har i hög grad begränsat insatserna för att bekämpa spridningen av det dödliga viruset och andra humanitära insatser.",
+   "location": "Demokratiska republiken Kongo"
+  }
+ }
+}

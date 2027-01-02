@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "pl",
- "date": "2027-01-01",
- "overview": "Dzisiejsze wydarzenia globalne obejmują narastające napięcia handlowe między USA a Kanadą, a także istotne wydarzenia na Bliskim Wschodzie z udziałem Iranu i USA. Kwestie humanitarne uwypukla lawina w Kaszmirze administrowanym przez Indie oraz śmiertelny strzał w Węgrzech.",
+ "date": "2027-01-02",
+ "overview": "Do globalnych wydarzeń tego dnia należą uderzenia wojskowe między USA, Izraelem a Iranem, a także kryzysy humanitarne w Kaszmirze i Demokratycznej Republice Konga. Narastają napięcia handlowe między USA a Kanadą, natomiast w Kalifornii zgłoszono skutki ekstremalnych warunków pogodowych.",
  "events": {
-  "e01712fd1885": {
-   "title": "Lawina w Kaszmirze pod administracją indyjską zabija dziesiątki osób, wiele osób uznaje się za zaginione",
-   "summary": "Ogromna lawina uderzyła w wieś w Kaszmirze pod administracją indyjską, w trakcie jednej z najgorszych zimowych burz w regionie od ponad pół wieku. Doniesienia wskazują, że odnaleziono 28 ciał, a liczba osób, u których przypuszcza się śmierć, waha się od 34 do co najmniej 65. Akcje ratunkowe trwają nadal w dolinie Gurez.",
+  "3445751a3398": {
+   "title": "USA i Izrael przeprowadzają wspólne uderzenia na Iran; Iran odpowiada rakietami",
+   "summary": "Stany Zjednoczone i Izrael przeprowadziły w piątek nowe uderzenia wojskowe przeciwko Iranowi. W odpowiedzi Iran wystrzelił pociski odwetowe w kierunku Izraela, powodując eksplozje m.in. w Teheranie, Jerozolimie i Tel Awiwie. Doniesienia wskazywały również na eksplozje w Zjednoczonych Emiratach Arabskich i Arabii Saudyjskiej.",
+   "whyItMatters": "Działania stanowią wznowienie dużych operacji wojskowych w konflikcie.",
+   "location": "Bliski Wschód"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Lawiny zabijają dziesiątki osób w Kaszmirze pod administracją Indii",
+   "summary": "Lawiny pogrzebały odległe wioski w Kaszmirze zarządzanym przez Indie; doniesienia wskazują, że obawia się śmierci co najmniej 65–72 osób. Zespoły ratunkowe, w tym armia indyjska i miejscowi mieszkańcy, przeszukują głęboki śnieg w poszukiwaniu ocalałych i wydobywają ciała.",
    "whyItMatters": null,
    "location": "Kaszmir pod administracją indyjską"
   },
-  "ba2cda04fabd": {
-   "title": "Trump podnosi amerykańskie cła na kanadyjskie samochody do 35 procent",
-   "summary": "Prezydent Donald Trump podniósł w czwartek cła na kanadyjskie pojazdy osobowe i części samochodowe z 25 do 35 procent. Biały Dom oświadczył, że ten krok ponownie rozpalił napięcia handlowe między USA a Kanadą.",
+  "eb42f971830c": {
+   "title": "Rosja i Ukraina oskarżają się nawzajem o naruszenie rocznicowego zawieszenia broni",
+   "summary": "Rosja i Ukraina wymieniły jeńców i oskarżyły się nawzajem o naruszenie zawieszenia broni na Nowy Rok pośredniczonego przez USA. Ukraina oświadczyła, że rosyjskie ataki zabiły sześciu cywilów od początku zawieszenia broni, natomiast Moskwa twierdzi, że Ukraina dopuściła się ponad 4000 naruszeń.",
+   "whyItMatters": "Oskarżenia podważają kruchy rozejm, gdy tymczasowe zawieszenie broni zbliża się ku końcowi.",
+   "location": "Ukraina"
+  },
+  "28cedea2abcc": {
+   "title": "Trump podnosi cła na kanadyjskie samochody i części samochodowe do 35%",
+   "summary": "Prezydent Donald Trump podniósł cła na kanadyjskie pojazdy osobowe i części samochodowe do 35% z 25%. To działanie na nowo rozpaliło wojnę handlową między Stanami Zjednoczonymi a Kanadą.",
    "whyItMatters": "Eksperci sugerują, że nowe opłaty mogłyby zakłócić funkcjonowanie sektora motoryzacyjnego Ameryki Północnej, który jest drugim co do wielkości na świecie, ustępując jedynie Chinom.",
    "location": "Ameryka Północna"
   },
-  "771b83a44ac7": {
-   "title": "Trump mianuje szefa EPA Lee Zeldina pełniącym obowiązki ambasadora USA przy ONZ",
-   "summary": "Prezydent Donald Trump ogłosił, że administrator Agencji Ochrony Środowiska Lee Zeldin będzie pełnić funkcję pełniącego obowiązki ambasadora USA przy Organizacji Narodów Zjednoczonych. Zeldin zastępuje Mike'a Waltza, który został mianowany sekretarzem prasowym Białego Domu.",
+  "1270a7b22b65": {
+   "title": "Izraelskie ataki zabijają od 14 do 20 Palestyńczyków w Gazie",
+   "summary": "Izraelskie uderzenia w Gazie doprowadziły do śmierci co najmniej 14–20 Palestyńczyków, według doniesień z różnych źródeł. Ataki trwają niemal codziennie od czasu, gdy Gadi Eisenkot objął urząd premiera Izraela. Wojsko izraelskie poinformowało, że zabiło szereg palestyńskich bojowników.",
+   "whyItMatters": "Liczba ofiar śmiertelnych jest jedną z najwyższych odnotowanych od zmiany rządu w Izraelu.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Potężna zimowa burza powoduje powodzie i opady śniegu w Kalifornii",
+   "summary": "Potężna zimowa burza uderzyła w Kalifornię na początku nowego roku, przynosząc do stanu ulewny deszcz i warunki zamieci śnieżnej. Burza spowodowała zalania ulic i osunięcia błotne w południowej Kalifornii, a w górach nagromadził się obfity śnieg.",
+   "whyItMatters": "Eksperci sugerują, że szczególnie silny El Niño może przyczyniać się do burzowej pogody w całych Stanach Zjednoczonych.",
+   "location": "Kalifornia"
+  },
+  "92dd5b3c555f": {
+   "title": "Wybuch ciężarówki rani ośmioro osób w East Village w Nowym Jorku",
+   "summary": "Furgonetka wybuchła w dzielnicy East Village na Manhattanie w Nowym Jorku, raniąc co najmniej osiem osób, z których dwie odniosły poważne obrażenia. Władze twierdzą, że wybuch wydaje się być przypadkowy i związany z prowizorycznym palnikiem znajdującym się wewnątrz furgonetki.",
    "whyItMatters": null,
    "location": "Stany Zjednoczone"
   },
-  "3a986889b168": {
-   "title": "Rosja i Ukraina wymieniają jeńców w ramach noworocznego rozejmu",
-   "summary": "Rosja i Ukraina wymieniły w czwartek jeńców wojennych, gdy weszło w życie 48-godzinne zawieszenie broni na Nowy Rok. Obie strony oskarżyły drugą o naruszenie rozejmu, a Ukraina poinformowała, że rosyjski atak dronem zabił kierowcę w Charkowie.",
+  "b9318ac838ac": {
+   "title": "Ocalali i osoby po stracie bliskich upamiętniają rocznicę śmiertelnego pożaru w barze w Crans-Montana",
+   "summary": "",
    "whyItMatters": null,
-   "location": "Ukraina"
+   "location": null
   },
-  "5996cc172060": {
-   "title": "Operator Al Jazeery zabity w ataku dronem na hotel w Sudanie",
-   "summary": "Al Jazeera donosi, że Al-Tayeb Hassan, operator kamery, zginął w ataku dronem na hotel w mieście Gedaref w Sudanie. Atak miał miejsce w obliczu doniesień o licznych eksplozjach w całym mieście. Rzecznik ONZ potępił atak dronem.",
-   "whyItMatters": "Starcia między Sudanem a Etiopią grożą szerszym konfliktem między tymi dwoma krajami.",
-   "location": "Sudan"
-  },
-  "2a9c0bcfe629": {
-   "title": "Trump podpisuje ustawę zakazującą sprzedaży chińskich samochodów w USA przynajmniej do 2042 roku",
-   "summary": "Prezydent Donald Trump podpisał w środę ustawę zakazującą sprzedaży chińskich samochodów w Stanach Zjednoczonych co najmniej do 2042 roku. Środek ten określa się jako jedną z największych działań Waszyngtonu w branży motoryzacyjnej od dziesięcioleci.",
-   "whyItMatters": "Zakaz przedstawiono jako działanie mające na celu ochronę amerykańskiego sektora motoryzacyjnego przed tanimi pojazdami elektrycznymi oraz rozwiązanie kwestii związanych z bezpieczeństwem narodowym, w tym gromadzenia danych od amerykańskich kierowców.",
-   "location": "Stany Zjednoczone"
-  },
-  "8b8a16896da2": {
-   "title": "Iran twierdzi, że jest „gotowy do strzału”, w obliczu doniesień o potencjalnych uderzeniach USA",
-   "summary": "Minister spraw zagranicznych Iranu Abbas Araghchi oświadczył, że kraj jest „przygotowany i gotowy do działania” oraz przygotowany na wojnę. Komentarze te padły po doniesieniach, że prezydent USA Donald Trump rozważa nowe uderzenia wojskowe przeciwko Iranowi.",
-   "whyItMatters": "Oświadczenia te padają w momencie, gdy Trump podobno rozważa nową rundę uderzeń wojskowych po okresie ograniczonych działań na Zatoce.",
+  "2621ca47a027": {
+   "title": "Ataki USA i Izraela wymierzone są w Najwyższego Przywódcę Iranu",
+   "summary": "Doniesienia wskazują, że niedawne ataki Stanów Zjednoczonych i Izraela wymierzone były w najwyższego przywódcę Iranu. Mojtaba Chamenei, opisywany jako nowy najwyższy przywódca, miał zostać poważnie ranny w wyniku uderzenia, które zabiło także jego ojca. Od czasu odniesienia obrażeń nie pojawił się publicznie.",
+   "whyItMatters": "Ataki rodzą pytania dotyczące losu nowego najwyższego przywódcy Iranu.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Prezydent Francji Macron wykorzystuje ostatnie orędzie noworoczne, by bronić swojego dorobku",
-   "summary": "Prezydent Francji Emmanuel Macron wygłosił w czwartek swoje ostatnie orędzie noworoczne skierowane do narodu. W przemówieniu stwierdził, że historia osądzi jego dziesięć lat urzędowania, które określił jako okres zarówno sukcesów, jak i porażek.",
-   "whyItMatters": "Ten adres jest jego ostatnim tego rodzaju, gdy przygotowuje się do odejścia ze stanowiska w maju.",
-   "location": "Francja"
-  },
-  "1ea9664633c0": {
-   "title": "Wypadek autobusu turystycznego w Turcji: 23 ofiary śmiertelne, 25 rannych",
-   "summary": "Autobus turystyczny przewożący turystów uległ wypadkowi we wschodniej Turcji podczas podróży do Gruzji na obchody Nowego Roku. Pojazd stracił panowanie nad pojazdem na oblodzonej górskiej autostradzie i stoczył się z nasypu, w wyniku czego zginęło co najmniej 23 osoby, a 25 zostało rannych.",
-   "whyItMatters": null,
-   "location": "Turcja"
-  },
-  "66c5209b5e7b": {
-   "title": "Mężczyzna został aresztowany po postrzeleniu i zabiciu dziewięcioletniej dziewczynki romskiej na Węgrzech",
-   "summary": "56-letni mężczyzna podejrzewany o wygłaszanie rasistowskich gróźb w internecie postrzelił i zabił dziewięcioletnią dziewczynkę romskiego pochodzenia we wsi w zachodnich Węgrzech. Węgierska policja aresztowała podejrzanego po tym incydencie.",
-   "whyItMatters": "Romowie stanowią największą mniejszość etniczną na Węgrzech i doświadczali udokumentowanej ubóstwa oraz dyskryminacji.",
-   "location": "Węgry"
+  "67cfdacebd28": {
+   "title": "Demokratyczna Republika Konga zgadza się na miesięczne humanitarne zawieszenie broni z grupami rebeliantów",
+   "summary": "Rząd Demokratycznej Republiki Konga i grupy rebeliantów zgodziły się na jednomiesięczne zawieszenie broni we wschodniej części kraju. Ten humanitarny rozejm ma umożliwić dotarcie pomocy do cywilów uwięzionych w konflikcie. Porozumienie ma na celu pomoc w opanowaniu wybuchu epidemii Ebola.",
+   "whyItMatters": "Konflikt w regionie poważnie ograniczył wysiłki na rzecz zwalczania rozprzestrzeniania się śmiercionośnego wirusa oraz inne działania humanitarne.",
+   "location": "Demokratyczna Republika Konga"
   }
  }
 }

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "date": "2027-01-02",
+ "overview": "Los acontecimientos globales de hoy incluyen ataques militares entre EE. UU., Israel e Irán, junto con crisis humanitarias en Cachemira y la RDC. Las tensiones comerciales están aumentando entre EE. UU. y Canadá, mientras que se han reportado impactos por condiciones meteorológicas severas en California.",
+ "events": {
+  "3445751a3398": {
+   "title": "EE. UU. e Israel lanzan ataques conjuntos contra Irán; Irán responde con misiles",
+   "summary": "Estados Unidos e Israel lanzaron el viernes nuevos ataques militares contra Irán. En respuesta, Irán disparó misiles de represalia hacia Israel, causando explosiones en lugares como Teherán, Jerusalén y Tel Aviv. Los informes también indicaron explosiones en los Emiratos Árabes Unidos y Arabia Saudita.",
+   "whyItMatters": "Las acciones representan la reanudación de las principales operaciones militares en el conflicto.",
+   "location": "Oriente Medio"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Aludes matan a decenas en Cachemira administrada por la India",
+   "summary": "Las avalanchas han sepultado aldeas remotas en Cachemira administrada por la India, y los informes indican que se teme que al menos 65 a 72 personas hayan muerto. Los equipos de rescate, entre ellos el Ejército indio y residentes locales, buscan supervivientes y recuperan cuerpos entre la nieve profunda.",
+   "whyItMatters": null,
+   "location": "Cachemira administrada por la India"
+  },
+  "eb42f971830c": {
+   "title": "Rusia y Ucrania se acusan mutuamente de violar el alto el fuego de Año Nuevo",
+   "summary": "Rusia y Ucrania han intercambiado prisioneros y se han acusado mutuamente de violar un alto el fuego de Año Nuevo mediado por Estados Unidos. Ucrania afirmó que los ataques rusos han matado a seis civiles desde que comenzó el alto el fuego, mientras que Moscú sostiene que Ucrania ha cometido más de 4.000 violaciones.",
+   "whyItMatters": "Las acusaciones ponen en duda la frágil tregua a medida que el alto el fuego temporal se acerca a su fin.",
+   "location": "Ucrania"
+  },
+  "28cedea2abcc": {
+   "title": "Trump eleva los aranceles a los automóviles y repuestos canadienses al 35 %",
+   "summary": "El presidente Donald Trump ha elevado los aranceles sobre los vehículos de pasajeros y las piezas automotrices canadienses al 35 %, desde el 25 %. Esta medida ha reavivado una guerra comercial entre Estados Unidos y Canadá.",
+   "whyItMatters": "Los expertos sugieren que los nuevos gravámenes podrían perturbar el sector automovilístico de Norteamérica, el segundo más grande del mundo, después del de China.",
+   "location": "Norteamérica"
+  },
+  "1270a7b22b65": {
+   "title": "Los ataques israelíes matan entre 14 y 20 palestinos en Gaza",
+   "summary": "Los ataques israelíes en Gaza han provocado la muerte de al menos entre 14 y 20 palestinos, según informes de diversas fuentes. Los ataques han continuado casi a diario desde que Gadi Eisenkot asumió el cargo de primer ministro de Israel. El ejército israelí declaró que había matado a varios militantes palestinos.",
+   "whyItMatters": "La cifra de muertos ha estado entre las más altas registradas desde el cambio de gobierno en Israel.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Una potente tormenta invernal provoca inundaciones y nieve en California",
+   "summary": "Una poderosa tormenta invernal azotó California al inicio del nuevo año, trayendo lluvias torrenciales y condiciones de ventisca al estado. La tormenta provocó inundaciones en las calles y deslizamientos de tierra por todo el sur de California, mientras que una gran cantidad de nieve se acumulaba en las montañas.",
+   "whyItMatters": "Los expertos sugieren que un El Niño especialmente intenso podría estar contribuyendo al tiempo tormentoso en todo Estados Unidos.",
+   "location": "California"
+  },
+  "92dd5b3c555f": {
+   "title": "Explosión de camión deja ocho heridos en el East Village de Nueva York",
+   "summary": "Un camión furgón explotó en el barrio del East Village de Manhattan, Nueva York, hiriendo al menos a ocho personas, dos de las cuales resultaron gravemente heridas. Las autoridades indican que la explosión parece ser accidental y está relacionada con una estufa improvisada dentro del camión.",
+   "whyItMatters": null,
+   "location": "Estados Unidos"
+  },
+  "b9318ac838ac": {
+   "title": "Supervivientes y familiares en duelo conmemoran el aniversario del mortal incendio en un bar de Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Los ataques de EE. UU. e Israel apuntan al Líder Supremo de Irán",
+   "summary": "Los informes indican que los recientes ataques de Estados Unidos e Israel han tenido como objetivo al líder supremo de Irán. Según se informa, Mojtaba Jameneí, descrito como el nuevo líder supremo, resultó gravemente herido en un ataque en el que también murió su padre. No ha aparecido en público desde la lesión.",
+   "whyItMatters": "Los ataques plantean preguntas sobre el destino del nuevo líder supremo de Irán.",
+   "location": "Irán"
+  },
+  "67cfdacebd28": {
+   "title": "RDC acepta alto el fuego humanitario de un mes con grupos rebeldes",
+   "summary": "El Gobierno de la República Democrática del Congo y los grupos rebeldes han acordado un alto el fuego de un mes en el este del país. Esta tregua humanitaria tiene como objetivo permitir que la ayuda llegue a los civiles atrapados en el conflicto. El acuerdo busca contribuir a contener un brote de ébola.",
+   "whyItMatters": "El conflicto en la región ha limitado gravemente los esfuerzos para combatir la propagación del letal virus y otras iniciativas humanitarias.",
+   "location": "RDC"
+  }
+ }
+}

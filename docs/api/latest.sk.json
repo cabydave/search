@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "sk",
- "date": "2027-01-01",
- "overview": "Medzi dnešnými globálnymi udalosťami dominujú narastajúce obchodné napätia medzi USA a Kanadou spolu so významným vývojom na Blízkom východe, do ktorého sú zapojené Irán a USA. Humanitárne obavy zdôrazňuje lavína v Kašmíre spravovanom Indiou a smrteľná streľba v Maďarsku.",
+ "date": "2027-01-02",
+ "overview": "Medzi globálne udalosti dňa patria vojenské údery medzi USA, Izraelom a Iránom spolu s humanitárnymi krízami v Kašmíre a v Demokratickej republike Kongo. Obchodné napätie medzi USA a Kanadou rastie, zatiaľ čo v Kalifornii boli hlásené dopady extrémneho počasia.",
  "events": {
-  "e01712fd1885": {
-   "title": "Lavína v Kašmíre pod indickou správou si vyžiadala desiatky obetí, mnohí sú nezvestní",
-   "summary": "Masívna lavína zasiahla dedinu v Kašmíre pod indickou správou uprostred jednej z najhorších zimných búr v regióne za viac ako pol storočia. Správy naznačujú, že bolo vykopaných 28 telies, pričom počty sa pohybujú medzi 34 a najmenej 65 ľuďmi, o ktorých sa obáva, že zahynuli. Záchranné práce pokračovali v údolí Gurez.",
+  "3445751a3398": {
+   "title": "USA a Izrael začínajú spoločné údery na Írán; Írán odpovedá raketami",
+   "summary": "Spojené štáty a Izrael v piatok spustili nové vojenské údery proti Iránu. V reakcii na to Irán vystrelil odvetné rakety smerom k Izraelu, čo spôsobilo výbuchy na miestach vrátane Teheránu, Jeruzalema a Tel Avivu. Správy tiež naznačovali výbuchy v Spojených arabských emirátoch a Saudskej Arábii.",
+   "whyItMatters": "Tieto akcie predstavujú obnovenie veľkých vojenských operácií v konflikte.",
+   "location": "Blízky východ"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Lavíny zabijú desiatky ľudí v Kašmíre pod indickou správou",
+   "summary": "Lavíny pohrebli odľahlé dediny v Kašmíre spravovanom Indiou; správy naznačujú, že sa obávajú, že zahynulo najmenej 65 až 72 ľudí. Záchranné tímy vrátane indickej armády a miestnych obyvateľov prehľadávajú hlboký sneh v snahe nájsť preživších a vybrať telá.",
    "whyItMatters": null,
    "location": "Kašmír pod indickou správou"
   },
-  "ba2cda04fabd": {
-   "title": "Trump zvyšuje americké clá na kanadské automobily na 35 percent",
-   "summary": "Prezident Donald Trump vo štvrtok zvýšil clá na kanadské osobné vozidlá a automobilové diely z 25 % na 35 %. Biely dom uviedol, že tento krok znova zažehol obchodné napätie medzi USA a Kanadou.",
+  "eb42f971830c": {
+   "title": "Rusko a Ukrajina sa navzájom obviňujú z porušovania novoročného prímieru",
+   "summary": "Rusko a Ukrajina si vymenili väzňov a obvinili sa navzájom z porušenia novoročného prímieru zprostredkovaného USA. Ukrajina uviedla, že ruské útoky od začiatku prímieru zabili šesť civilistov, zatiaľ čo Moskva tvrdí, že Ukrajina spáchala viac ako 4 000 porušení.",
+   "whyItMatters": "Obvinenia vyvolávajú pochybnosti o krehkom prímieri, keď sa dočasné prestavenie streľby blíži ku koncu.",
+   "location": "Ukrajina"
+  },
+  "28cedea2abcc": {
+   "title": "Trump zvyšuje clá na kanadské autá a autočasti na 35 %",
+   "summary": "Prezident Donald Trump zvýšil clá na kanadské osobné vozidlá a automobilové diely z 25 % na 35 %. Tento krok znova rozžehol obchodnú vojnu medzi Spojenými štátmi a Kanadou.",
    "whyItMatters": "Odborníci naznačujú, že nové poplatky by mohli narušiť automobilový sektor Severnej Ameriky, ktorý je druhým najväčším na svete hneď po Číne.",
    "location": "Severná Amerika"
   },
-  "771b83a44ac7": {
-   "title": "Trump menoval šéfa EPA Leeho Zeldina dočasným americkým veľvyslancom pri OSN",
-   "summary": "Prezident Donald Trump oznámil, že administrátor Agentúry na ochranu životného prostredia Lee Zeldin bude pôsobiť ako úradujúci americký veľvyslanec pri Organizácii Spojených národov. Zeldin nahradzuje Mikea Waltza, ktorý bol menovaný na pozíciu tlačového tajomníka Bieleho domu.",
+  "1270a7b22b65": {
+   "title": "Izraelské údery zabili v Gaze medzi 14 a 20 Palestínčanmi",
+   "summary": "Izraelské údery v Gaze spôsobili smrť najmenej 14 až 20 Palestínčanov, podľa správ z rôznych zdrojov. Útoky pretrvávajú takmer každý deň od chvíle, keď Gadi Eisenkot nastúpil do funkcie izraelského premiéra. Izraelské ozbrojené sily uviedli, že zabili niekoľko palestínskych militantov.",
+   "whyItMatters": "Počet obetí patril medzi najvyššie zaznamenané od zmeny vlády v Izraeli.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Silná zimná búrka spôsobuje povodne a sneh v Kalifornii",
+   "summary": "Silná zimná búrka zasiahla Kaliforniu na začiatku nového roka a priniesla do štátu prudké dažde a podmienky snehovej búrky. Búrka spôsobila zaplavovanie ulíc a sesuvy bahna v južnej Kalifornii, zatiaľ čo vo horách sa nahromadil hustý sneh.",
+   "whyItMatters": "Odborníci naznačujú, že obzvlášť silný El Niño môže prispievať k búrkovému počasiu po celých USA.",
+   "location": "Kalifornia"
+  },
+  "92dd5b3c555f": {
+   "title": "Výbuch nákladného auta zranil osem ľudí vo Východnom Village v New Yorku",
+   "summary": "Nákladný automobil explodoval v štvrti East Village na Manhattane v New Yorku, pričom bolo zranených najmenej osem ľudí, z ktorých dvaja boli vážne zranení. Úrady uvádzajú, že výbuch sa zdá byť náhodný a súvisí s improvizovaným sporákom vo vnútri nákladného automobilu.",
    "whyItMatters": null,
    "location": "Spojené štáty"
   },
-  "3a986889b168": {
-   "title": "Rusko a Ukrajina si vymenia väzňov v rámci novoročného prímieria",
-   "summary": "Rusko a Ukrajina v stredu vymenili vojnových zajatcov, keď nadobudol účinnosť 48-hodinový novoročný prímier. Obe strany obvinili druhú zo porušenia prímieru, pričom Ukrajina oznámila, že ruský útok dronom zabil v Charkive vodiča.",
+  "b9318ac838ac": {
+   "title": "Preživší a pozostalí si pripomínajú výročie smrteľného požiaru v bare v Crans-Montane",
+   "summary": "",
    "whyItMatters": null,
-   "location": "Ukrajina"
+   "location": null
   },
-  "5996cc172060": {
-   "title": "Kameraman Al Jazeery zabitý pri útoku dronom na hotel v Súdane",
-   "summary": "Al Jazeera informuje, že kameraman Al-Tayeb Hassan zahynul pri útoku dronu na hotel v meste Gedaref v Sudáne. Útok sa odohral v čase správ o viacerých výbuchoch po celej obci. Hovorca OSN odsúdil útok dronu.",
-   "whyItMatters": "Strety medzi Súdánom a Etiópiou hrozia širším konfliktom medzi týmito dvoma krajinami.",
-   "location": "Sudán"
-  },
-  "2a9c0bcfe629": {
-   "title": "Trump podpísal legislatívu zakazujúcu predaj čínskych automobilov v USA aspoň do roku 2042",
-   "summary": "Prezident Donald Trump v stredu podpísal legislatívu, ktorá zakazuje predaj čínskych automobilov v Spojených štátoch aspoň do roku 2042. Toto opatrenie sa označuje za jeden z najväčších krokov Washingtonu v automobilovom priemysle za desaťročia.",
-   "whyItMatters": "Zákaz bol prezentovaný ako snaha chrániť americký automobilový sektor pred lacnými elektrickými vozidlami a riešiť obavy z národnej bezpečnosti, vrátane zbierania údajov od amerických vodičov.",
-   "location": "Spojené štáty"
-  },
-  "8b8a16896da2": {
-   "title": "Írán tvrdí, že je „pripravený a nabitý“, v čase správ o možných úderoch USA",
-   "summary": "Iránsky minister zahraničných vecí Abbas Araghchi uviedol, že krajina je „pripravená na akciu“ a pripravená na vojnu. Tieto vyjadrenia nasledovali po správach, že americký prezident Donald Trump zvažuje nové vojenské údery proti Iránu.",
-   "whyItMatters": "Tieto vyhlásenia prichádzajú v čase, keď Trump údajne zvažuje novú sériu vojenských úderov po období obmedzených akcií v Zálive.",
+  "2621ca47a027": {
+   "title": "Útoky USA a Izraela sú namierené proti najvyššiemu vodcovi Iránu",
+   "summary": "Správy naznačujú, že nedávne útoky USA a Izraela boli namierené proti najvyššiemu vodcovi Iránu. Mojtaba Chameneí, ktorý je opisovaný ako nový najvyšší vodca, bol podľa správ ťažko zranený pri útoku, pri ktorom zahynul aj jeho otec. Od zranenia sa verejne neukázal.",
+   "whyItMatters": "Útoky vyvolávajú otázky týkajúce sa osudu nového najvyššieho vodcu Iránu.",
    "location": "Írán"
   },
-  "efd1c5c7f5ae": {
-   "title": "Francúzsky prezident Macron využíva posledný novoročný prejav na obranu svojej bilancie",
-   "summary": "Francúzsky prezident Emmanuel Macron v utorok pronesol svoje posledné novoročné prejavenie k národu. V prejave uviedol, že história posúdi jeho desať rokov vo funkcii, ktoré opísal ako obdobie s úspechmi aj neúspechmi.",
-   "whyItMatters": "Táto funkcia je jeho poslednou svojho druhu, keďže sa pripravuje odísť z úradu v máji.",
-   "location": "Francúzsko"
-  },
-  "1ea9664633c0": {
-   "title": "Nehoda turistického autobusu v Turecku si vyžiadala 23 mŕtvych a 25 zranených",
-   "summary": "Výletný autobus s turistami sa zapletol do nehody vo východnom Turecku počas cesty do Gruzínska na oslavy Nového roka. Vozidlo stratilo kontrolu na ľadovej horskej diaľnici a zrútilo sa z náspu, čo spôsobilo najmenej 23 úmrtí a 25 zranení.",
-   "whyItMatters": null,
-   "location": "Turecko"
-  },
-  "66c5209b5e7b": {
-   "title": "Muž bol zatknutý po tom, čo v Maďarsku postrelil a zabil deväťročnú dievčaťu z rómskej komunity",
-   "summary": "56-ročný muž podozrivý z rasistických výhrúžok na internete postrelil a zabil deväťročnú romskú dievča vo dedine v západnom Maďarsku. Maďarská polícia po tomto incidente zatkla podozrivého.",
-   "whyItMatters": "Rómovia tvoria najväčšiu etnickú menšinu v Maďarsku a čelili zdokumentovanej chudobe a diskriminácii.",
-   "location": "Maďarsko"
+  "67cfdacebd28": {
+   "title": "Demokratická republika Kongo súhlasí s jednomesačným humanitárnym prímierom s povstaleckými skupinami",
+   "summary": "Vláda Demokratickej republiky Kongo a povstalecké skupiny sa dohodli na jednomesačnom prímieri vo východnej časti krajiny. Tento humanitárny prímier má umožniť, aby pomoc dorazila k civilistom, ktorí sa ocitli uprostred konfliktu. Cieľom dohody je pomôcť zastaviť šírenie výskytu eboly.",
+   "whyItMatters": "Konflikt v regióne vážne obmedzil úsilie o boj proti šíreniu smrteľného vírusu aj ďalšie humanitárne úsilie.",
+   "location": "Demokratická republika Kongo"
   }
  }
 }

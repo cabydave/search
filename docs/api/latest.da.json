@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "da",
- "date": "2027-01-01",
- "overview": "Verdensbegivenhederne i dag omfatter eskalerende handelsspændinger mellem USA og Canada samt betydelige udviklinger i Mellemøsten, der involverer Iran og USA. Humanitære bekymringer fremhæves af en lavine i det af Indien administrerede Kashmir og et dødeligt skyderi i Ungarn.",
+ "date": "2027-01-02",
+ "overview": "Verdensbegivenheder i dag omfatter militære angreb mellem USA, Israel og Iran, sammen med humanitære kriser i Kasjmir og Den Demokratiske Republik Congo. Handelsspændinger stiger mellem USA og Canada, mens der er rapporteret om alvorlige vejrpåvirkninger i Californien.",
  "events": {
-  "e01712fd1885": {
-   "title": "Lavine i det af Indien administrerede Kasjmir dræber dusinvis, mange savnes",
-   "summary": "En massiv lavine ramte et landsby i det af Indien administrerede Kashmir midt i en af regionens værste vinterstorme i mere end halvandet århundrede. Beretninger indikerer, at 28 lig er fundet, idet tallene varierer mellem 34 og mindst 65 personer, som frygtes døde. Redningsindsatsen har fortsat i Gurez-dalen.",
+  "3445751a3398": {
+   "title": "USA og Israel iværksætter fælles angreb på Iran; Iran gengælder med missiler",
+   "summary": "USA og Israel iværksatte fredag nye militære angreb mod Iran. Som svar affyrede Iran hævnmissiler mod Israel, hvilket forårsagede eksplosioner på steder blandt andet i Teheran, Jerusalem og Tel Aviv. Beretninger indikerede også eksplosioner i De Forenede Arabiske Emirater og Saudi-Arabien.",
+   "whyItMatters": "Handlingerne udgør en genoptagelse af større militære operationer i konflikten.",
+   "location": "Mellemøsten"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Laviner dræber dusinvis i det af Indien administrerede Kasjmir",
+   "summary": "Laviner har begravet afsidesliggende landsbyer i det af Indien administrerede Kashmir, og rapporter indikerer, at mindst 65 til 72 personer frygtes døde. Redningsteams, herunder den indiske hær og lokale beboere, søger gennem dyb sne efter overlevende og genopdager lig.",
    "whyItMatters": null,
    "location": "Af Indien administreret Kasjmir"
   },
-  "ba2cda04fabd": {
-   "title": "Trump hæver USA's told på canadiske biler til 35 procent",
-   "summary": "Præsident Donald Trump hævede torsdag tolden på canadiske personbiler og bildele fra 25 procent til 35 procent. Det Hvide Hus udtalte, at denne handling genantændte handelsspændingerne mellem USA og Canada.",
-   "whyItMatters": "Eksperter antyder, at de nye afgifter kan forstyrre Nordamerikas bilsektor, som er den anden største i verden efter Kina.",
+  "eb42f971830c": {
+   "title": "Russland og Ukraine beskylder hinanden for at bryde nyårs våbenhvilen",
+   "summary": "Russland og Ukraine har udvekslet fanger og beskyldt hinanden for at have overtrådt en af USA formidlet nytårsvåbenhvile. Ukraine udtalte, at russiske angreb har dræbt seks civile siden våbenhvilen begyndte, mens Moskva hævder, at Ukraine har begået over 4.000 overtrædelser.",
+   "whyItMatters": "Anklagerne sætter spørgsmålstegn ved den skrøbelige våbenhvile, i takt med at den midlertidige våbenhvile nærmer sig sin afslutning.",
+   "location": "Ukraina"
+  },
+  "28cedea2abcc": {
+   "title": "Trump hæver tolden på canadiske biler og bildele til 35%",
+   "summary": "Præsident Donald Trump har hævet tolden på kanadiske personbiler og bildele til 35 % fra 25 %. Denne handling har genantændt en handelskrig mellem USA og Canada.",
+   "whyItMatters": "Eksperter antyder, at de nye afgifter kan forstyrre Nordamerikas bilsektor, som er den andenstørste i verden efter Kina.",
    "location": "Nordamerika"
   },
-  "771b83a44ac7": {
-   "title": "Trump udpeger EPA-chefen Lee Zeldin som USA's varende ambassadør ved FN",
-   "summary": "Præsident Donald Trump meddelte, at lederen af Environmental Protection Agency, Lee Zeldin, vil fungere som USA's vikarierende ambassadør ved De Forenede Nationer. Zeldin erstatter Mike Waltz, som blev udpeget til at blive pressesekretær i Det Hvide Hus.",
+  "1270a7b22b65": {
+   "title": "Israelske angreb dræber mellem 14 og 20 palæstinensere i Gaza",
+   "summary": "Israelske angreb i Gaza har ført til døden for mindst 14 til 20 palæstinensere, ifølge rapporter fra forskellige kilder. Angrebene har fortsat næsten dagligt siden Gadi Eisenkot trådte til som Israels premierminister. Det israelske militær oplyste, at det havde dræbt en række palæstinensiske militante.",
+   "whyItMatters": "Dødstallet har været blandt de højeste, der er rapporteret, siden regeringsskiftet i Israel.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Kraftig vinterstorm forårsager oversvømmelser og sne i Californien",
+   "summary": "En kraftig vinterstorm ramte Californien ved årets begyndelse og bragte kraftige skybrud og snestormforhold til delstaten. Stormen forårsagede gadeoversvømmelser og jordskred i hele sydcalifornien, mens tung sne ophobede sig i bjergene.",
+   "whyItMatters": "Eksperter antyder, at et særligt stærkt El Niño måske bidrager til stormvejr på tværs af USA.",
+   "location": "Kalifornien"
+  },
+  "92dd5b3c555f": {
+   "title": "Lastbilexplosion sætter otte personer til skade i East Village i New York City",
+   "summary": "En varevogn eksploderede i East Village-kvarteret i Manhattan, New York, hvor mindst otte personer blev såret, af hvilke to blev alvorligt såret. Myndighederne oplyser, at eksplosionen tilsyneladende var uheldig og forbundet med en improviseret komfur inde i vognen.",
    "whyItMatters": null,
    "location": "Forenede Stater"
   },
-  "3a986889b168": {
-   "title": "Russland og Ukraine udveksler fanger midt i nyårs våbenhvile",
-   "summary": "Russland og Ukraine udvekslede krigsfanger på torsdag, da en 48-timers nyårs våbenhvile trådte i kraft. Begge sider beskyldte den anden for at bryde våbenhvilen, idet Ukraine rapporterede, at et russisk droneanfald havde dræbt en chauffør i Kharkiv.",
+  "b9318ac838ac": {
+   "title": "Overlevende og efterladte markerer årsdagen for den dødelige brand i en bar i Crans-Montana",
+   "summary": "",
    "whyItMatters": null,
-   "location": "Ukraine"
+   "location": null
   },
-  "5996cc172060": {
-   "title": "Al Jazeera-kameraoperatør dræbt i droneangreb på hotel i Sudan",
-   "summary": "Al Jazeera rapporterer, at Al-Tayeb Hassan, en kameramand, blev dræbt i et dronestrik mod et hotel i byen Gedaref i Sudan. Angrebet fandt sted midt under rapporter om flere eksplosioner i hele byen. FN's talsperson fordømte dronestrikket.",
-   "whyItMatters": "Konfrontationer mellem Sudan og Etiopien risikerer en bredere konflikt mellem de to lande.",
-   "location": "Sudan"
-  },
-  "2a9c0bcfe629": {
-   "title": "Trump underskriver lovgivning, der forbyder salg af kinesiske biler i USA indtil mindst 2042",
-   "summary": "Præsident Donald Trump underskrev onsdag lovgivning, der forbyder salg af kinesiske biler i USA indtil mindst 2042. Foranstaltningen beskrives som en af Washingtons største handlinger i bilindustrien i årtier.",
-   "whyItMatters": "Forbuddet blev præsenteret som et forsøg på at beskytte den amerikanske bilsektor mod billige elbiler og på at håndtere sikkerhedsmæssige bekymringer af national karakter, herunder dataindsamling fra amerikanske bilister.",
-   "location": "Forenede Stater"
-  },
-  "8b8a16896da2": {
-   "title": "Iran siger, at landet er \"låst og klar\", midt i rapporter om potentielle amerikanske angreb",
-   "summary": "Irans udenrigsminister Abbas Araghchi udtalte, at landet er \"låst og klar\" og forberedt på krig. Disse kommentarer kom efter rapporter om, at USA's præsident Donald Trump overvejede nye militære angreb mod Iran.",
-   "whyItMatters": "Udtalelserne kommer, mens Trump ifølge rapporter overvejer en ny runde militære angreb efter en periode med begrænset handling i Golfen.",
+  "2621ca47a027": {
+   "title": "Angreb fra USA og Israel retter sig mod Irans øverste leder",
+   "summary": "Rapporter indikerer, at nylige angreb fra USA og Israel har målrettet Irans øverste leder. Mojtaba Khamenei, som beskrives som den nye øverste leder, skal ifølge rapporter være blevet alvorligt såret i et angreb, som også dræbte hans far. Han har ikke vist sig offentligt siden skaden.",
+   "whyItMatters": "Angrebene rejser spørgsmål om skæbnen for Irans nye øverste leder.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Den franske præsident Macron bruger sin sidste nytårstale til at forsvare sit regnskab",
-   "summary": "Den franske præsident Emmanuel Macron holdt torsdag sin sidste nytårstale til nationen. I talen udtalte han, at historien ville dømme hans ti år i embedet, som han beskrev som både præget af sejre og tilbageslag.",
-   "whyItMatters": "Adresse er hans sidste af sin slags, da han forbereder sig på at træde af fra embedet i maj.",
-   "location": "Frankrig"
-  },
-  "1ea9664633c0": {
-   "title": "Turistbusulykke i Tyrkiet dræber 23 og sårer 25",
-   "summary": "En turistbus med turister var involveret i en ulykke i østlig Tyrkiet, mens den var på vej til Georgien til nytårskalender. køretøjet mistede kontrol på en iset bjergvej og styrtede ned ad en skråning, hvilket resulterede i mindst 23 dødsfald og 25 personskader.",
-   "whyItMatters": null,
-   "location": "Tyrkiet"
-  },
-  "66c5209b5e7b": {
-   "title": "Mand anholdes efter at have skudt og dræbt en ni år gammel romatisk pige i Ungarn",
-   "summary": "En 56-årig mand, der mistænkes for at have udsendt racistiske trusler på nettet, skød og dræbte en ni år gammel romatisk pige i et landsby i vestligt Ungarn. Den ungarske politi har anholdt den mistænkte efter hændelsen.",
-   "whyItMatters": "Roma udgør Ungarns største etniske minoritet og har været udsat for dokumenteret fattigdom og diskrimination.",
-   "location": "Ungarn"
+  "67cfdacebd28": {
+   "title": "DR Kongo går ind for en måned lang humanitær våbenhvile med oprørsgrupper",
+   "summary": "Regeringen i Den Demokratiske Republik Congo og oprørsgrupper har aftalt en én måned lang våbenhvile i landets øst. Denne humanitære våbenhvile er ment til at gøre det muligt for hjælp at nå civile, der er fanget i konflikten. Aftalen sigter mod at bidrage til at indsnævre et udbrud af Ebola.",
+   "whyItMatters": "Konflikten i regionen har i høj grad begrænset bestræbelserne på at bekæmpe spredningen af det dødelige virus og andre humanitære bestræbelser.",
+   "location": "Demokratiske Republik Congo"
   }
  }
 }

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "de",
- "date": "2027-01-01",
- "overview": "Zu den globalen Ereignissen des Tages zählen eskalierende Handelsspannungen zwischen den USA und Kanada sowie bedeutende Entwicklungen im Nahen Osten mit Beteiligung des Iran und der USA. Humanitäre Bedenken werden durch eine Lawine im von Indien verwalteten Kaschmir und eine tödliche Schießerei in Ungarn hervorgehoben.",
+ "date": "2027-01-02",
+ "overview": "Zu den globalen Ereignissen an diesem Tag gehören Militärschläge zwischen den USA, Israel und dem Iran sowie humanitäre Krisen in Kaschmir und der Demokratischen Republik Kongo. Die Handelsspannungen zwischen den USA und Kanada nehmen zu, während in Kalifornien schwerwiegende Auswirkungen durch extremes Wetter gemeldet wurden.",
  "events": {
-  "e01712fd1885": {
-   "title": "Lawine im von Indien verwalteten Kaschmir tötet Dutzende, viele vermisst",
-   "summary": "Eine gewaltige Lawine traf ein Dorf im von Indien verwalteten Kaschmir, während einer der schlimmsten Winterstürme der Region seit mehr als einem halben Jahrhundert tobte. Berichten zufolge wurden 28 Leichen geborgen; die Zahl der vermutlich Toten wird auf zwischen 34 und mindestens 65 Personen geschätzt. Die Rettungsarbeiten im Gurez-Tal dauern an.",
+  "3445751a3398": {
+   "title": "USA und Israel führen gemeinsame Angriffe auf den Iran durch; Iran vergilt mit Raketen",
+   "summary": "Die Vereinigten Staaten und Israel führten am Freitag neue Militärschläge gegen den Iran durch. Als Reaktion feuerte der Iran Vergeltungsraketen auf Israel ab, was zu Explosionen an Orten wie Teheran, Jerusalem und Tel Aviv führte. Berichten zufolge kam es auch zu Explosionen in den Vereinigten Arabischen Emiraten und Saudi-Arabien.",
+   "whyItMatters": "Die Maßnahmen stellen eine Wiederaufnahme größerer Militäroperationen im Konflikt dar.",
+   "location": "Nahe Osten"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Lawinen töten Dutzende im von Indien verwalteten Kaschmir",
+   "summary": "Lawinen haben abgelegene Dörfer im von Indien verwalteten Kaschmir verschüttet; Berichten zufolge werden mindestens 65 bis 72 Tote befürchtet. Rettungsteams, darunter die indische Armee und Anwohner, durchkämmen tiefen Schnee nach Überlebenden und bergen Leichen.",
    "whyItMatters": null,
    "location": "Von Indien verwaltetes Kaschmir"
   },
-  "ba2cda04fabd": {
-   "title": "Trump erhöht US-Zölle auf kanadische Autos auf 35 Prozent",
-   "summary": "Präsident Donald Trump erhöhte am Donnerstag die Zölle auf kanadische Personenkraftwagen und Automobilteile von 25 Prozent auf 35 Prozent. Das Weiße Haus erklärte, diese Maßnahme habe die Handelsspannungen zwischen den USA und Kanada wieder angefacht.",
-   "whyItMatters": "Experten vermuten, dass die neuen Abgaben den Automobilsektor Nordamerikas stören könnten, der nach China der zweitgrößte der Welt ist.",
-   "location": "Nordamerika"
-  },
-  "771b83a44ac7": {
-   "title": "Trump ernennt EPA-Chef Lee Zeldin zum amtierenden US-Botschafter bei den Vereinten Nationen",
-   "summary": "Präsident Donald Trump kündigte an, dass der Leiter der Umweltschutzbehörde, Lee Zeldin, als amtierender US-Botschafter bei den Vereinten Nationen fungieren wird. Zeldin ersetzt Mike Waltz, der zum Pressesprecher des Weißen Hauses ernannt wurde.",
-   "whyItMatters": null,
-   "location": "Vereinigte Staaten"
-  },
-  "3a986889b168": {
-   "title": "Russland und Ukraine tauschen Gefangene im Rahmen eines Neujahrswaffenstillstands aus",
-   "summary": "Russland und die Ukraine tauschten am Donnerstag Kriegsgefangene aus, als ein 48-stündiger Waffenstillstand zum Jahreswechsel in Kraft trat. Beide Seiten warfen der anderen Seite vor, den Waffenstillstand zu verletzen; die Ukraine berichtete, dass ein russischer Drohnenangriff in Charkiw einen Fahrer getötet habe.",
-   "whyItMatters": null,
+  "eb42f971830c": {
+   "title": "Russland und die Ukraine beschuldigen sich gegenseitig, den Neujahrs-Waffenstillstand zu verletzen",
+   "summary": "Russland und die Ukraine haben Gefangene ausgetauscht und sich gegenseitig vorgeworfen, eine von den USA vermittelte Waffenruhe zum Jahreswechsel verletzt zu haben. Die Ukraine erklärte, seit Beginn der Waffenruhe hätten russische Angriffe sechs Zivilisten getötet, während Moskau behauptet, die Ukraine habe mehr als 4.000 Verstöße begangen.",
+   "whyItMatters": "Die Anschuldigungen werfen Zweifel an dem brüchigen Waffenstillstand auf, da die vorübergehende Feuerpause ihrem Ende entgegengeht.",
    "location": "Ukraine"
   },
-  "5996cc172060": {
-   "title": "Al-Jazeera-Kameramann bei Drohnenangriff auf ein Hotel im Sudan getötet",
-   "summary": "Al Jazeera berichtet, dass der Kameramann Al-Tayeb Hassan bei einem Drohnenangriff auf ein Hotel in der Stadt Gedaref im Sudan getötet wurde. Der Angriff ereignete sich vor dem Hintergrund von Berichten über mehrere Explosionen in der gesamten Stadt. Der Sprecher der Vereinten Nationen verurteilte den Drohnenangriff.",
-   "whyItMatters": "Auseinandersetzungen zwischen dem Sudan und Äthiopien bergen das Risiko eines umfassenderen Konflikts zwischen den beiden Ländern.",
-   "location": "Sudan"
+  "28cedea2abcc": {
+   "title": "Trump erhöht Zölle auf kanadische Autos und Autoteile auf 35 %",
+   "summary": "Präsident Donald Trump hat die Zölle auf kanadische Personenkraftwagen und Automobilteile von 25 % auf 35 % erhöht. Diese Maßnahme hat einen Handelskrieg zwischen den Vereinigten Staaten und Kanada wieder entfacht.",
+   "whyItMatters": "Experten vermuten, dass die neuen Abgaben den Automobilsektor Nordamerikas beeinträchtigen könnten, der nach China der zweitgrößte der Welt ist.",
+   "location": "Nordamerika"
   },
-  "2a9c0bcfe629": {
-   "title": "Trump unterzeichnet Gesetz, das chinesische Autoverkäufe in den USA mindestens bis 2042 verbietet",
-   "summary": "Präsident Donald Trump unterzeichnete am Mittwoch ein Gesetz, das den Verkauf chinesischer Automobile in den Vereinigten Staaten bis mindestens 2042 verbietet. Die Maßnahme wird als eine der größten Aktionen Washingtons in der Automobilindustrie seit Jahrzehnten bezeichnet.",
-   "whyItMatters": "Das Verbot wurde als Bemühung dargestellt, den US-amerikanischen Automobilsektor vor billigen Elektrofahrzeugen zu schützen und nationale Sicherheitsbedenken anzugehen, einschließlich der Datenerhebung bei amerikanischen Fahrern.",
+  "1270a7b22b65": {
+   "title": "Israelische Angriffe töten zwischen 14 und 20 Palästinenser im Gazastreifen",
+   "summary": "Israelische Angriffe im Gazastreifen haben laut Berichten aus verschiedenen Quellen mindestens 14 bis 20 Palästinenser getötet. Die Angriffe dauern seit Gadi Eisenkots Amtsantritt als israelischer Ministerpräsident nahezu täglich an. Das israelische Militär erklärte, es habe eine Reihe palästinensischer Kämpfer getötet.",
+   "whyItMatters": "Die Zahl der Todesopfer gehört zu den höchsten, die seit dem Regierungswechsel in Israel gemeldet wurden.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Mächtiger Wintersturm verursacht Überschwemmungen und Schnee in Kalifornien",
+   "summary": "Ein heftiger Wintersturm traf Kalifornien zu Beginn des neuen Jahres und brachte sintflutartige Regenfälle sowie Schneestürme in den Bundesstaat. Der Sturm verursachte Straßenüberflutungen und Erdrutsche im Süden Kaliforniens, während sich in den Bergen viel Schnee ansammelte.",
+   "whyItMatters": "Experten vermuten, dass ein besonders starkes El Niño dazu beiträgt, dass es in den USA stürmisch wird.",
+   "location": "Kalifornien"
+  },
+  "92dd5b3c555f": {
+   "title": "Lastwagenexplosion verletzt acht Personen im East Village von New York City",
+   "summary": "Ein Lieferwagen ist im Stadtteil East Village in Manhattan, New York, explodiert und hat mindestens acht Menschen verletzt, von denen zwei schwer verletzt sind. Die Behörden geben an, die Explosion scheine unfallbedingt zu sein und mit einem provisorischen Herd im Inneren des Lastwagens zusammenzuhängen.",
+   "whyItMatters": null,
    "location": "Vereinigte Staaten"
   },
-  "8b8a16896da2": {
-   "title": "Iran erklärt, er sei „geladen und bereit“, angesichts Berichten über mögliche US-Angriffe",
-   "summary": "Der iranische Außenminister Abbas Araghchi erklärte, das Land sei „geladen und bereit“ und für den Krieg vorbereitet. Diese Äußerungen folgten auf Berichte, wonach der US-Präsident Donald Trump neue Militärschläge gegen den Iran erwäge.",
-   "whyItMatters": "Die Aussagen kommen zu einem Zeitpunkt, da Trump Berichten zufolge eine neue Runde militärischer Angriffe erwägt, nach einer Phase begrenzter Aktionen im Golf.",
+  "b9318ac838ac": {
+   "title": "Überlebende und Hinterbliebene gedenken des tödlichen Barbrandes in Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Angriffe der USA und Israels zielen auf den Obersten Führer des Iran ab",
+   "summary": "Berichten zufolge haben jüngste Angriffe der USA und Israels den Obersten Führer des Iran ins Visier genommen. Mojtaba Khamenei, der als neuer Oberster Führer bezeichnet wird, soll bei einem Angriff schwer verletzt worden sein, bei dem auch sein Vater getötet wurde. Seit der Verletzung ist er nicht mehr in der Öffentlichkeit aufgetreten.",
+   "whyItMatters": "Die Angriffe werfen Fragen zum Schicksal des neuen Obersten Führers des Iran auf.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Der französische Präsident Macron nutzt seine letzte Neujahrsansprache, um seine Bilanz zu verteidigen",
-   "summary": "Der französische Präsident Emmanuel Macron hielt am Donnerstag seine letzte Neujahrsansprache an die Nation. In der Rede erklärte er, die Geschichte werde seine zehn Jahre im Amt beurteilen, die er als von Erfolgen und Rückschlägen geprägt beschrieb.",
-   "whyItMatters": "Die Adresse ist seine letzte ihrer Art, da er sich darauf vorbereitet, im Mai sein Amt niederzulegen.",
-   "location": "Frankreich"
-  },
-  "1ea9664633c0": {
-   "title": "Busunfall während Tour in der Türkei: 23 Tote, 25 Verletzte",
-   "summary": "Ein Reisebus mit Touristen verunglückte im Osten der Türkei auf dem Weg nach Georgien zu Neujahrsfeierlichkeiten. Das Fahrzeug geriet auf einer vereisten Bergstraße außer Kontrolle und stürzte von einem Damm, wodurch mindestens 23 Menschen ums Leben kamen und 25 verletzt wurden.",
-   "whyItMatters": null,
-   "location": "Truthahn"
-  },
-  "66c5209b5e7b": {
-   "title": "Mann wird festgenommen, nachdem er in Ungarn ein neunjähriges Roma-Mädchen erschossen und getötet hat",
-   "summary": "Ein 56-jähriger Mann, dem vorgeworfen wird, im Internet rassistische Drohungen ausgesprochen zu haben, hat ein neunjähriges Roma-Mädchen in einem Dorf im Westen Ungarn erschossen. Die ungarische Polizei hat den Verdächtigen nach dem Vorfall festgenommen.",
-   "whyItMatters": "Die Roma bilden die größte ethnische Minderheit Ungarns und waren dokumentierter Armut sowie Diskriminierung ausgesetzt.",
-   "location": "Ungarn"
+  "67cfdacebd28": {
+   "title": "Demokratische Republik Kongo willigt in einmonatiges humanitäres Waffenstillstandsabkommen mit Rebellengruppen ein",
+   "summary": "Die Regierung der Demokratischen Republik Kongo und Rebellengruppen haben sich auf eine einmonatige Waffenruhe im Osten des Landes geeinigt. Dieser humanitäre Waffenstillstand soll es ermöglichen, Hilfsgüter zu Zivilisten zu bringen, die in den Konflikt verwickelt sind. Mit der Vereinbarung soll ein Ausbruch von Ebola eingedämmt werden.",
+   "whyItMatters": "Der Konflikt in der Region hat die Bemühungen zur Eindämmung der Ausbreitung des tödlichen Virus sowie andere humanitäre Anstrengungen erheblich eingeschränkt.",
+   "location": "Demokratische Republik Kongo"
   }
  }
 }

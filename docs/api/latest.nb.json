@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "nb",
- "date": "2027-01-01",
- "overview": "Verdenshendingane i dag kjenneteiknes av aukande handelsspenningar mellom USA og Canada, saman med betydelege utviklingstrekk i Midtausten som involverer Iran og USA. Humanitære bekymringar blir framheva av ein lavin i det av India styrte Kasjmir og eit dødelig skuddattentat i Ungarn.",
+ "date": "2027-01-02",
+ "overview": "Verdensomspennande hendingar i dag omfattar militære angrep mellom USA, Israel og Iran, saman med humanitære kriser i Kasjmir og Den demokratiske republikken Kongo. Handelsspenningane aukar mellom USA og Canada, medan det er rapportert om alvorlege verknader av vêret i California.",
  "events": {
-  "e01712fd1885": {
-   "title": "Lavinskred i indiskstyrt Kashmir dreper dusinvis, mange savnes",
-   "summary": "Ein massiv snøskred ramma eit landsby i Kashmir som blir styrt av India, midt i ein av dei verste vinterstormane i regionen på meir enn halvannan hundre år. Rapportar tyder på at 28 lik er funne, med tal som varierer mellom 34 og minst 65 personar som fryktes døde. Redningsinnsatsen har halde fram i Gurez-dalen.",
+  "3445751a3398": {
+   "title": "USA og Israel set i gang felles angrep mot Iran; Iran gjengjeld med missiler",
+   "summary": "USA og Israel gjennomførte på fredag nye militære angrep mot Iran. Som svar avfyra Iran hevnmissiler mot Israel, noko som førte til eksplosjonar på stader mellom anna Teheran, Jerusalem og Tel Aviv. Rapportar tyda òg på eksplosjonar i Dei sameinte arabiske emiratane og Saudi-Arabia.",
+   "whyItMatters": "Handlingane representerer ei gjenopptaking av store militære operasjonar i konflikten.",
+   "location": "Midtausten"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Laviner dreper dusinvis i Kashmir styrt av India",
+   "summary": "Laviner har gravd bort avsidesliggjande landsbyar i det av India styrte Kasjmir, og rapportar tyder på at minst 65 til 72 personar fryktes å vere omkomne. Redningsteam, inkludert den indiske hæren og lokale innbyggjarar, leitar gjennom djup snø etter overlevande og gjenopprettar lik.",
    "whyItMatters": null,
    "location": "Kashmir styrt av India"
   },
-  "ba2cda04fabd": {
-   "title": "Trump hevar amerikanske tollar på kanadiske bilar til 35 prosent",
-   "summary": "President Donald Trump heva tollen på kanadiske personbilar og bildelar til 35 prosent frå 25 prosent torsdag. Det hvite huset sa at denne handlinga gjenopptente handelsspenningane mellom USA og Canada.",
-   "whyItMatters": "Ekspertar meiner at dei nye avgiftene kan forstyrre Nord-Amerikas bilsektor, som er den nest største i verda etter Kina.",
-   "location": "Nord-Amerika"
-  },
-  "771b83a44ac7": {
-   "title": "Trump utpeikar EPA-sjefen Lee Zeldin som verkeleg ambassadør for USA til FN",
-   "summary": "President Donald Trump kunngjorde at administratøren i Environmental Protection Agency, Lee Zeldin, vil fungere som USA sin varamannambassadør ved Dei sameinte nasjonane. Zeldin erstattar Mike Waltz, som vart utnemnd til å bli pressesekretær i Det hvite huset.",
-   "whyItMatters": null,
-   "location": "USA"
-  },
-  "3a986889b168": {
-   "title": "Russland og Ukraina bytter fanger i kjølvannet av nyttårsvilkårlig våpenhvile",
-   "summary": "Russland og Ukraina utveksla krigsfanger på torsdag då ei 48-timers våpenhvile til nyttår tok til å gjelde. Begge sider skulda den andre for å bryte våpenhvilen, og Ukraina rapporterte at ein russisk dronearrangement drepte ein sjåfør i Kharkiv.",
-   "whyItMatters": null,
+  "eb42f971830c": {
+   "title": "Russland og Ukraina beskylder kvarandre for å bryte nyttårsvopnhvilen",
+   "summary": "Russland og Ukraina har utveksla fanger og beskyldde kvarandre for å bryte ein nyttårskvileavtale forhandla fram av USA. Ukraina hevda at russiske angrep har drepe seks sivile sidan kvileavtalen tok til, medan Moskva hevdar at Ukraina har begått meir enn 4 000 brot.",
+   "whyItMatters": "Anklagningane kastar tvil på den skjøre våpenhvilen medan den mellombelse våpenstansen nærmar seg slutten.",
    "location": "Ukraina"
   },
-  "5996cc172060": {
-   "title": "Al Jazeera-kameramann drept i droneangrep på Sudan Hotel",
-   "summary": "Al Jazeera rapporterer at Al-Tayeb Hassan, ein kameramann, vart drepen i eit dronetrekk mot eit hotell i byen Gedaref i Sudan. Angrepet skjedde midt i meldingar om fleire eksplosjonar over heile byen. Talspersonen for FN fordømde dronetrekket.",
-   "whyItMatters": "Konfrontasjonar mellom Sudan og Etiopia utgjer ein risiko for eit breiare konflikt mellom dei to landa.",
-   "location": "Sudan"
+  "28cedea2abcc": {
+   "title": "Trump hevar tollen på kanadiske bilar og bildelar til 35 %",
+   "summary": "President Donald Trump har heva tollen på kanadiske personbilar og bildelar til 35 % frå 25 %. Denne handlinga har tenkt opp ein handelskrig mellom USA og Canada.",
+   "whyItMatters": "Eksperter mener at dei nye avgiftene kan forstyrre Nord-Amerikas bilsektor, som er den nest største i verda etter Kina.",
+   "location": "Nord-Amerika"
   },
-  "2a9c0bcfe629": {
-   "title": "Trump underskriv lovgjeving som forbyr sal av kinesiske bilar i USA til minst 2042",
-   "summary": "President Donald Trump signerte lovgjeving på onsdag som forbyr salget av kinesiske bilar i USA fram til i det minste 2042. Tiltaket blir omtalt som ein av dei største handlingane Washington har sett i verk i bilindustrien på tiår.",
-   "whyItMatters": "Forbodet vart framstilt som eit forsøk på å verne den amerikanske bilsektoren mot billige elektriske køyretøy og på å ta tak i nasjonaltryggleikshensyn, inkludert innsamling av data frå amerikanske førarar.",
+  "1270a7b22b65": {
+   "title": "Israelske angrep dreper mellom 14 og 20 palestinarar i Gaza",
+   "summary": "Israelske angrep i Gaza har ført til at minst 14 til 20 palestinarar er dde, ifølgje rapportar frå ulike kjelder. Angripa har halde fram nesten kvar dag sidan Gadi Eisenkot tok over som Israels statsminister. Den israelske militæret oppgav at det drepte ei rekkje palestinske militante.",
+   "whyItMatters": "Dødstalet har vore blant dei høgaste som er rapportert sidan regjeringsskiftet i Israel.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Kraftig vinterstorm fører til flom og snø i California",
+   "summary": "Ein kraftig vinterstorm ramma California ved byrjinga av det nye året og førte kraftige skybrudd og snøstormforhold til delstaten. Stormen førte til flom på gatene og jordskred i heile sørlege California, medan det samla seg mykje snø i fjella.",
+   "whyItMatters": "Eksperter peikar på at ein særleg kraftig El Niño kan bidra til stormvêr over heile USA.",
+   "location": "Kalifornia"
+  },
+  "92dd5b3c555f": {
+   "title": "Lastebilexplosjon skader åtte i East Village i New York City",
+   "summary": "Ein lastebil eksploderte i nabolaget East Village i Manhattan i New York, og minst åtte personar vart skadde, av desse var to alvorleg skadde. Myndigheitene seier at eksplosjonen ser ut til å vere uhell, knytt til ein improvisert komfyr inne i lastebilen.",
+   "whyItMatters": null,
    "location": "USA"
   },
-  "8b8a16896da2": {
-   "title": "Iran hevdar at det er «låst og klar» midt i rapportar om mogelege amerikanske angrep",
-   "summary": "Irans utanriksminister Abbas Araghchi sa at landet er «låst og klar» og klart til krig. Desse kommentarane kom etter rapportar om at USA-president Donald Trump vurderte nye militære angrep mot Iran.",
-   "whyItMatters": "Utsegnene kjem medan Trump ifølgje rapportar vurderer ein ny runde med militære angrep etter ei periode med avgrensa handling i Golfen.",
+  "b9318ac838ac": {
+   "title": "Overlevande og etterlatne markerer årsdagen for den dødelege barenbrannen i Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Angrep frå USA og Israel rettar seg mot Irans øverste leiar",
+   "summary": "Rapportar viser at nylege angrep frå USA og Israel har retta seg mot Irans øverste leiar. Mojtaba Khamenei, som blir skildra som den nye øverste leieren, skal ifølgje rapportar ha vorte alvorleg såra i eit angrep som òg dreiv faren hans. Han har ikkje vore synleg offentleg sidan skaden.",
+   "whyItMatters": "Angrepene reiser spørsmål om skjebnen til Irans nye øverste leiar.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Den franske presidenten Macron brukar sitt siste nyttårstale til å forsvare rekorden sin",
-   "summary": "Den franske presidenten Emmanuel Macron holdt torsdag sin siste nyttårstale til nasjonen. I talen sa han at historia ville dømme dei ti åra hans i embete, som han skildra som både seierer og tilbakeslag.",
-   "whyItMatters": "Adresse er hans siste av sitt slag, medan han forbereder seg på å gå av som embetsperson i mai.",
-   "location": "Frankrike"
-  },
-  "1ea9664633c0": {
-   "title": "Turistbussulykke i Tyrkia: 23 drepte, 25 skadde",
-   "summary": "Ein turistbuss som frakta turistar, vart involvert i ein ulykke i austlege Tyrkia medan han var på veg til Georgia for nyttårshøgtider. køyretøyet mista kontrollen på ein isete fjellveg og stupte nedover ei skråning, noko som førte til minst 23 dødsfall og 25 skadelege.",
-   "whyItMatters": null,
-   "location": "Tyrkia"
-  },
-  "66c5209b5e7b": {
-   "title": "Mann blir arrestert etter å ha skote og drepe ei ni år gammal romaj jente i Ungarn",
-   "summary": "Ein 56 år gammal mann som var mistenkt for å ha gitt rasistiske trugsmål på nettet, skaut og drepte ei ni år gammal romani jente i eit landsby i vestleg Ungarn. Ungarsk politi har arrestert den mistenkte etter hendinga.",
-   "whyItMatters": "Romane utgjer Ungarns største etniske minoritet og har vore utsette for dokumentert fattigdom og diskriminering.",
-   "location": "Ungarn"
+  "67cfdacebd28": {
+   "title": "DR Kongo går med på ein måneds lang humanitær våpenhvile med opprørergrupper",
+   "summary": "Regjeringa i Den demokratiske republikken Kongo og opprørergrupper har blitt einige om eit einmånaders våpenhvile i austlege delar av landet. Denne humanitære våpenhvilen skal gjere det mogleg for hjelp å nå sivile som er fanget i konflikten. Avtalen har som mål å bidra til å begrense eit utbrot av Ebola.",
+   "whyItMatters": "Konflikten i regionen har sterkt avgrensa innsatsane for å bekjempe spreiinga av det dødelege viruset og andre humanitære innsatsar.",
+   "location": "Den demokratiske republikken Kongo"
   }
  }
 }

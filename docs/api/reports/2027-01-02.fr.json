@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "date": "2027-01-02",
+ "overview": "Les événements mondiaux de la journée comprennent des frappes militaires entre les États-Unis, Israël et l'Iran, ainsi que des crises humanitaires au Cachemire et en République démocratique du Congo. Les tensions commerciales s'intensifient entre les États-Unis et le Canada, tandis que des impacts liés à des conditions météorologiques sévères ont été signalés en Californie.",
+ "events": {
+  "3445751a3398": {
+   "title": "Les États-Unis et Israël lancent des frappes conjointes contre l'Iran ; l'Iran riposte par des missiles",
+   "summary": "Les États-Unis et Israël ont lancé de nouvelles frappes militaires contre l'Iran vendredi. En réponse, l'Iran a tiré des missiles de représailles en direction d'Israël, provoquant des explosions dans des localités dont Téhéran, Jérusalem et Tel-Aviv. Des rapports ont également indiqué des explosions aux Émirats arabes unis et en Arabie saoudite.",
+   "whyItMatters": "Ces actions représentent la reprise de grandes opérations militaires dans le conflit.",
+   "location": "Moyen-Orient"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Des avalanches font des dizaines de morts au Cachemire administré par l'Inde",
+   "summary": "Des avalanches ont enseveli des villages isolés au Cachemire administré par l'Inde, et des rapports indiquent que au moins 65 à 72 personnes sont probablement mortes. Des équipes de secours, dont l'armée indienne et des habitants locaux, recherchent des survivants dans la neige profonde et récupèrent des corps.",
+   "whyItMatters": null,
+   "location": "Cachemire administré par l'Inde"
+  },
+  "eb42f971830c": {
+   "title": "La Russie et l'Ukraine s'accusent mutuellement de violer le cessez-le-feu du Nouvel An",
+   "summary": "La Russie et l'Ukraine ont échangé des prisonniers et s'accusent mutuellement d'avoir violé un cessez-le-feu du Nouvel An négocié sous l'égide des États-Unis. L'Ukraine a déclaré que des attaques russes avaient tué six civils depuis le début du cessez-le-feu, tandis que Moscou affirme que l'Ukraine a commis plus de 4 000 violations.",
+   "whyItMatters": "Les accusations remettent en cause la fragile trêve alors que le cessez-le-feu temporaire touche à sa fin.",
+   "location": "Ukraine"
+  },
+  "28cedea2abcc": {
+   "title": "Trump porte les droits de douane sur les voitures et pièces automobiles canadiennes à 35 %",
+   "summary": "Le président Donald Trump a porté les droits de douane sur les véhicules de tourisme et les pièces automobiles canadiens à 35 % contre 25 % auparavant. Cette mesure a ravivé une guerre commerciale entre les États-Unis et le Canada.",
+   "whyItMatters": "Les experts suggèrent que les nouvelles taxes pourraient perturber le secteur automobile nord-américain, qui est le deuxième plus important au monde, derrière la Chine.",
+   "location": "Amérique du Nord"
+  },
+  "1270a7b22b65": {
+   "title": "Des frappes israéliennes tuent entre 14 et 20 Palestiniens à Gaza",
+   "summary": "Les frappes israéliennes à Gaza ont entraîné la mort d'au moins 14 à 20 Palestiniens, selon des rapports provenant de diverses sources. Les attaques se sont poursuivies presque quotidiennement depuis que Gadi Eisenkot a pris ses fonctions de Premier ministre d'Israël. L'armée israélienne a déclaré avoir tué un certain nombre de militants palestiniens.",
+   "whyItMatters": "Le bilan humain figure parmi les plus élevés signalés depuis le changement de gouvernement en Israël.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Une puissante tempête hivernale provoque des inondations et de la neige en Californie",
+   "summary": "Une puissante tempête hivernale a frappé la Californie au début de la nouvelle année, apportant des averses torrentielles et des conditions de tempête de neige dans l'État. La tempête a provoqué des inondations dans les rues et des glissements de terrain dans le sud de la Californie, tandis que de fortes chutes de neige se sont accumulées dans les montagnes.",
+   "whyItMatters": "Les experts suggèrent qu'un El Niño particulièrement fort pourrait contribuer aux conditions météorologiques orageuses sur l'ensemble des États-Unis.",
+   "location": "Californie"
+  },
+  "92dd5b3c555f": {
+   "title": "Explosion d'un camion blesse huit personnes dans le East Village de New York",
+   "summary": "Un camion-benne a explosé dans le quartier d'East Village à Manhattan, à New York, blessant au moins huit personnes, dont deux grièvement. Les autorités indiquent que l'explosion semble être accidentelle et liée à une cuisinière de fortune installée à l'intérieur du camion.",
+   "whyItMatters": null,
+   "location": "États-Unis"
+  },
+  "b9318ac838ac": {
+   "title": "Survivants et personnes endeuillées commémorent l'anniversaire de l'incendie mortel dans un bar à Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Les attaques des États-Unis et d'Israël ciblent le Guide suprême de l'Iran",
+   "summary": "Selon des rapports, les récents attentats menés par les États-Unis et Israël ont visé le guide suprême de l'Iran. Mojtaba Khamenei, décrit comme le nouveau guide suprême, aurait été grièvement blessé dans une frappe qui a également tué son père. Il ne s'est pas montré en public depuis cette blessure.",
+   "whyItMatters": "Ces attaques soulèvent des questions quant au sort du nouveau guide suprême de l'Iran.",
+   "location": "Iran"
+  },
+  "67cfdacebd28": {
+   "title": "La RDC accepte un cessez-le-feu humanitaire d'un mois avec les groupes rebelles",
+   "summary": "Le gouvernement de la République démocratique du Congo et les groupes rebelles ont convenu d'un cessez-le-feu d'un mois dans l'est du pays. Ce répit humanitaire vise à permettre aux aides d'atteindre les civils pris dans le conflit. L'accord a pour objectif d'aider à contenir une épidémie d'Ebola.",
+   "whyItMatters": "Le conflit dans la région a gravement limité les efforts visant à lutter contre la propagation du virus mortel ainsi que les autres actions humanitaires.",
+   "location": "RDC"
+  }
+ }
+}

@@ -1,68 +1,68 @@
 {
  "schemaVersion": 1,
  "language": "it",
- "date": "2027-01-01",
- "overview": "Gli eventi globali di oggi evidenziano l'escalation delle tensioni commerciali tra Stati Uniti e Canada, insieme a sviluppi significativi in Medio Oriente che coinvolgono Iran e Stati Uniti. Le preoccupazioni umanitarie sono messe in risalto da un'avalanche nel Kashmir amministrato dall'India e da una sparatoria mortale in Ungheria.",
+ "date": "2027-01-02",
+ "overview": "Gli eventi globali di oggi includono attacchi militari tra Stati Uniti, Israele e Iran, insieme a crisi umanitarie in Kashmir e nella Repubblica Democratica del Congo. Le tensioni commerciali stanno aumentando tra Stati Uniti e Canada, mentre sono stati segnalati impatti di condizioni meteorologiche avverse in California.",
  "events": {
-  "e01712fd1885": {
-   "title": "Valanga nel Kashmir amministrato dall'India: decine di morti, molti dispersi",
-   "summary": "Un'enorme valanga ha colpito un villaggio nel Kashmir amministrato dall'India, nel mezzo di una delle peggiori tempeste invernali della regione negli ultimi oltre cinquant'anni. Secondo i resoconti, sono stati recuperati 28 corpi, con cifre che oscillano tra 34 e almeno 65 persone ritenute morte. Gli sforzi di soccorso sono proseguiti nella valle di Gurez.",
+  "3445751a3398": {
+   "title": "Stati Uniti e Israele lanciano attacchi congiunti contro l'Iran; l'Iran replica con missili",
+   "summary": "Giovedì gli Stati Uniti e Israele hanno lanciato nuovi attacchi militari contro l'Iran. In risposta, l'Iran ha lanciato missili di rappresaglia verso Israele, causando esplosioni in località tra cui Teheran, Gerusalemme e Tel Aviv. I resoconti indicavano inoltre esplosioni negli Emirati Arabi Uniti e in Arabia Saudita.",
+   "whyItMatters": "Le azioni rappresentano la ripresa di importanti operazioni militari nel conflitto.",
+   "location": "Medio Oriente"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Valanghe uccidono decine di persone nel Kashmir amministrato dall'India",
+   "summary": "Le valanghe hanno sepolto villaggi remoti nel Kashmir amministrato dall'India; secondo i rapporti, si teme che siano morte almeno 65-72 persone. Le squadre di soccorso, tra cui l'Esercito indiano e i residenti locali, stanno cercando sopravvissuti e recuperando corpi nella neve profonda.",
    "whyItMatters": null,
    "location": "Kashmir amministrato dall'India"
   },
-  "ba2cda04fabd": {
-   "title": "Trump aumenta le tariffe statunitensi sulle auto canadesi al 35%",
-   "summary": "Giovedì il presidente Donald Trump ha innalzato le tariffe sui veicoli passeggeri canadesi e sulle parti automobilistiche dal 25% al 35%. La Casa Bianca ha affermato che questa misura ha riacceso le tensioni commerciali tra Stati Uniti e Canada.",
+  "eb42f971830c": {
+   "title": "Russia e Ucraina si accusano a vicenda di violare il cessate il fuoco di Capodanno",
+   "summary": "Russia e Ucraina si sono scambiate prigionieri e si sono accusate a vicenda di aver violato il cessate il fuoco per il Capodanno mediato dagli Stati Uniti. L'Ucraina ha dichiarato che gli attacchi russi hanno ucciso sei civili dall'inizio del cessate il fuoco, mentre Mosca sostiene che l'Ucraina abbia commesso oltre 4.000 violazioni.",
+   "whyItMatters": "Le accuse mettono in dubbio la fragile tregua mentre il cessate il fuoco temporaneo si avvicina alla fine.",
+   "location": "Ucraina"
+  },
+  "28cedea2abcc": {
+   "title": "Trump aumenta le tariffe sulle auto e sui componenti automobilistici canadesi al 35%",
+   "summary": "Il presidente Donald Trump ha aumentato le tariffe sui veicoli passeggeri canadesi e sulle parti automobilistiche dal 25% al 35%. Questa misura ha riacceso una guerra commerciale tra Stati Uniti e Canada.",
    "whyItMatters": "Gli esperti suggeriscono che le nuove tasse potrebbero turbare il settore automobilistico del Nord America, il secondo più grande al mondo dopo quello cinese.",
    "location": "America del Nord"
   },
-  "771b83a44ac7": {
-   "title": "Trump nomina il capo dell'EPA Lee Zeldin ambasciatore statunitense ad interim presso l'ONU",
-   "summary": "Il presidente Donald Trump ha annunciato che l'amministratore dell'Agenzia per la Protezione Ambientale, Lee Zeldin, ricoprirà l'incarico di ambasciatore degli Stati Uniti ad interim presso le Nazioni Unite. Zeldin sostituisce Mike Waltz, nominato segretario stampa della Casa Bianca.",
+  "1270a7b22b65": {
+   "title": "Gli attacchi israeliani uccidono tra 14 e 20 palestinesi a Gaza",
+   "summary": "Gli attacchi israeliani a Gaza hanno causato la morte di almeno 14-20 palestinesi, secondo quanto riportato da varie fonti. Gli attacchi proseguono quasi quotidianamente da quando Gadi Eisenkot ha assunto l'incarico di primo ministro di Israele. L'esercito israeliano ha dichiarato di aver ucciso diversi militanti palestinesi.",
+   "whyItMatters": "Il bilancio delle vittime è stato tra i più alti mai registrati dal cambio di governo in Israele.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Potente tempesta invernale provoca allagamenti e neve in California",
+   "summary": "All'inizio del nuovo anno una potente tempesta invernale ha colpito la California, portando piogge torrenziali e condizioni di bufera di neve nello Stato. La tempesta ha causato allagamenti nelle strade e frane nel sud della California, mentre abbondanti nevicate si sono accumulate sulle montagne.",
+   "whyItMatters": "Gli esperti suggeriscono che un El Niño particolarmente intenso possa contribuire al maltempo in tutti gli Stati Uniti.",
+   "location": "California"
+  },
+  "92dd5b3c555f": {
+   "title": "Esplosione di un camion ferisce otto persone a East Village, a New York",
+   "summary": "Un furgone è esploso nel quartiere di East Village a Manhattan, New York, ferendo almeno otto persone, due delle quali gravemente. Le autorità affermano che l'esplosione sembra essere accidentale e collegata a una stufa improvvisata all'interno del furgone.",
    "whyItMatters": null,
    "location": "Stati Uniti"
   },
-  "3a986889b168": {
-   "title": "Russia e Ucraina si scambiano prigionieri nel quadro del cessate il fuoco di Capodanno",
-   "summary": "Giovedì Russia e Ucraina hanno scambiato prigionieri di guerra con l'entrata in vigore di una tregua di Capodanno di 48 ore. Entrambe le parti hanno accusato l'altra di aver violato la tregua, mentre l'Ucraina ha riferito che un attacco con droni russi ha ucciso un autista a Kharkiv.",
+  "b9318ac838ac": {
+   "title": "Sopravvissuti e familiari in lutto commemorano l'anniversario dell'incendio mortale al bar di Crans-Montana",
+   "summary": "",
    "whyItMatters": null,
-   "location": "Ucraina"
+   "location": null
   },
-  "5996cc172060": {
-   "title": "Operatore di Al Jazeera ucciso in un attacco con drone contro un hotel in Sudan",
-   "summary": "Al Jazeera riferisce che Al-Tayeb Hassan, un operatore cinematografico, è stato ucciso in un attacco con droni contro un hotel nella città di Gedaref, in Sudan. L'attacco è avvenuto mentre si diffondevano notizie di multiple esplosioni in tutta la città. Il portavoce delle Nazioni Unite ha condannato l'attacco con droni.",
-   "whyItMatters": "Gli scontri tra Sudan ed Etiopia rischiano di scatenare un conflitto più ampio tra i due paesi.",
-   "location": "Sudan"
-  },
-  "2a9c0bcfe629": {
-   "title": "Trump firma una legge che vieta le vendite di auto cinesi negli Stati Uniti almeno fino al 2042",
-   "summary": "Il presidente Donald Trump ha firmato mercoledì una normativa che vieta la vendita di automobili cinesi negli Stati Uniti almeno fino al 2042. La misura è descritta come una delle più importanti azioni intraprese da Washington nel settore automobilistico in decenni.",
-   "whyItMatters": "Il divieto è stato presentato come un tentativo di proteggere il settore automobilistico americano dai veicoli elettrici economici e di affrontare le preoccupazioni per la sicurezza nazionale, compresa la raccolta di dati dai conducenti americani.",
-   "location": "Stati Uniti"
-  },
-  "8b8a16896da2": {
-   "title": "L'Iran dichiara di essere \"pronto e armato\" tra le notizie di possibili attacchi statunitensi",
-   "summary": "Il ministro degli Esteri iraniano, Abbas Araghchi, ha dichiarato che il Paese è \"pronto e armato\" e preparato alla guerra. Questi commenti sono seguiti a notizie secondo cui il presidente statunitense Donald Trump stava valutando nuovi attacchi militari contro l'Iran.",
-   "whyItMatters": "Le dichiarazioni arrivano mentre, secondo quanto riportato, Trump starebbe valutando un nuovo ciclo di attacchi militari dopo un periodo di azioni limitate nel Golfo.",
+  "2621ca47a027": {
+   "title": "Gli attacchi degli Stati Uniti e di Israele prendono di mira il leader supremo dell'Iran",
+   "summary": "Secondo i rapporti, gli attacchi recenti degli Stati Uniti e di Israele hanno preso di mira il leader supremo dell'Iran. Mojtaba Khamenei, descritto come il nuovo leader supremo, sarebbe rimasto gravemente ferito in un attacco che ha ucciso anche suo padre. Non si è più fatto vedere in pubblico dal momento della ferita.",
+   "whyItMatters": "Gli attacchi sollevano interrogativi sul destino del nuovo leader supremo dell'Iran.",
    "location": "Iran"
   },
-  "efd1c5c7f5ae": {
-   "title": "Il presidente francese Macron utilizza il suo ultimo discorso di Capodanno per difendere il proprio bilancio",
-   "summary": "Giovedì il presidente francese Emmanuel Macron ha pronunciato il suo ultimo discorso di Capodanno alla nazione. Nel discorso ha affermato che la storia giudicherà i suoi dieci anni in carica, che ha descritto come caratterizzati sia da successi sia da battute d'arresto.",
-   "whyItMatters": "L'incarico è il suo ultimo di questo tipo, mentre si prepara a lasciare l'ufficio a maggio.",
-   "location": "Francia"
-  },
-  "1ea9664633c0": {
-   "title": "Schianto di un autobus turistico in Turchia: 23 morti e 25 feriti",
-   "summary": "Un autobus turistico che trasportava turisti è stato coinvolto in un incidente nell'est della Turchia mentre si dirigeva in Georgia per le celebrazioni di Capodanno. Il veicolo ha perso il controllo su un'autostrada montana ghiacciata ed è precipitato giù da un argine, causando almeno 23 morti e 25 feriti.",
-   "whyItMatters": null,
-   "location": "Turchia"
-  },
-  "66c5209b5e7b": {
-   "title": "Uomo arrestato dopo aver sparato e ucciso una bambina rom di nove anni in Ungheria",
-   "summary": "Un uomo di 56 anni, sospettato di aver lanciato minacce razziste online, ha sparato e ucciso una bambina rom di nove anni in un villaggio nell'Ungheria occidentale. La polizia ungherese ha arrestato il sospetto in seguito all'incidente.",
-   "whyItMatters": "I Rom costituiscono la più grande minoranza etnica dell'Ungheria e hanno affrontato povertà e discriminazioni documentate.",
-   "location": "Ungheria"
+  "67cfdacebd28": {
+   "title": "La Repubblica Democratica del Congo accetta un cessate il fuoco umanitario di un mese con i gruppi ribelli",
+   "summary": "Il governo della Repubblica Democratica del Congo e i gruppi ribelli hanno concordato una tregua di un mese nell'est del paese. Questa tregua umanitaria mira a consentire che gli aiuti raggiungano i civili coinvolti nel conflitto. L'accordo ha l'obiettivo di contribuire a contenere un focolaio di Ebola.",
+   "whyItMatters": "Il conflitto nella regione ha gravemente limitato gli sforzi per combattere la diffusione del virus letale e altri interventi umanitari.",
+   "location": "RC del Congo"
   }
  }
 }

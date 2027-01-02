@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "it",
+ "date": "2027-01-02",
+ "overview": "Gli eventi globali di oggi includono attacchi militari tra Stati Uniti, Israele e Iran, insieme a crisi umanitarie in Kashmir e nella Repubblica Democratica del Congo. Le tensioni commerciali stanno aumentando tra Stati Uniti e Canada, mentre sono stati segnalati impatti di condizioni meteorologiche avverse in California.",
+ "events": {
+  "3445751a3398": {
+   "title": "Stati Uniti e Israele lanciano attacchi congiunti contro l'Iran; l'Iran replica con missili",
+   "summary": "Giovedì gli Stati Uniti e Israele hanno lanciato nuovi attacchi militari contro l'Iran. In risposta, l'Iran ha lanciato missili di rappresaglia verso Israele, causando esplosioni in località tra cui Teheran, Gerusalemme e Tel Aviv. I resoconti indicavano inoltre esplosioni negli Emirati Arabi Uniti e in Arabia Saudita.",
+   "whyItMatters": "Le azioni rappresentano la ripresa di importanti operazioni militari nel conflitto.",
+   "location": "Medio Oriente"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Valanghe uccidono decine di persone nel Kashmir amministrato dall'India",
+   "summary": "Le valanghe hanno sepolto villaggi remoti nel Kashmir amministrato dall'India; secondo i rapporti, si teme che siano morte almeno 65-72 persone. Le squadre di soccorso, tra cui l'Esercito indiano e i residenti locali, stanno cercando sopravvissuti e recuperando corpi nella neve profonda.",
+   "whyItMatters": null,
+   "location": "Kashmir amministrato dall'India"
+  },
+  "eb42f971830c": {
+   "title": "Russia e Ucraina si accusano a vicenda di violare il cessate il fuoco di Capodanno",
+   "summary": "Russia e Ucraina si sono scambiate prigionieri e si sono accusate a vicenda di aver violato il cessate il fuoco per il Capodanno mediato dagli Stati Uniti. L'Ucraina ha dichiarato che gli attacchi russi hanno ucciso sei civili dall'inizio del cessate il fuoco, mentre Mosca sostiene che l'Ucraina abbia commesso oltre 4.000 violazioni.",
+   "whyItMatters": "Le accuse mettono in dubbio la fragile tregua mentre il cessate il fuoco temporaneo si avvicina alla fine.",
+   "location": "Ucraina"
+  },
+  "28cedea2abcc": {
+   "title": "Trump aumenta le tariffe sulle auto e sui componenti automobilistici canadesi al 35%",
+   "summary": "Il presidente Donald Trump ha aumentato le tariffe sui veicoli passeggeri canadesi e sulle parti automobilistiche dal 25% al 35%. Questa misura ha riacceso una guerra commerciale tra Stati Uniti e Canada.",
+   "whyItMatters": "Gli esperti suggeriscono che le nuove tasse potrebbero turbare il settore automobilistico del Nord America, il secondo più grande al mondo dopo quello cinese.",
+   "location": "America del Nord"
+  },
+  "1270a7b22b65": {
+   "title": "Gli attacchi israeliani uccidono tra 14 e 20 palestinesi a Gaza",
+   "summary": "Gli attacchi israeliani a Gaza hanno causato la morte di almeno 14-20 palestinesi, secondo quanto riportato da varie fonti. Gli attacchi proseguono quasi quotidianamente da quando Gadi Eisenkot ha assunto l'incarico di primo ministro di Israele. L'esercito israeliano ha dichiarato di aver ucciso diversi militanti palestinesi.",
+   "whyItMatters": "Il bilancio delle vittime è stato tra i più alti mai registrati dal cambio di governo in Israele.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Potente tempesta invernale provoca allagamenti e neve in California",
+   "summary": "All'inizio del nuovo anno una potente tempesta invernale ha colpito la California, portando piogge torrenziali e condizioni di bufera di neve nello Stato. La tempesta ha causato allagamenti nelle strade e frane nel sud della California, mentre abbondanti nevicate si sono accumulate sulle montagne.",
+   "whyItMatters": "Gli esperti suggeriscono che un El Niño particolarmente intenso possa contribuire al maltempo in tutti gli Stati Uniti.",
+   "location": "California"
+  },
+  "92dd5b3c555f": {
+   "title": "Esplosione di un camion ferisce otto persone a East Village, a New York",
+   "summary": "Un furgone è esploso nel quartiere di East Village a Manhattan, New York, ferendo almeno otto persone, due delle quali gravemente. Le autorità affermano che l'esplosione sembra essere accidentale e collegata a una stufa improvvisata all'interno del furgone.",
+   "whyItMatters": null,
+   "location": "Stati Uniti"
+  },
+  "b9318ac838ac": {
+   "title": "Sopravvissuti e familiari in lutto commemorano l'anniversario dell'incendio mortale al bar di Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Gli attacchi degli Stati Uniti e di Israele prendono di mira il leader supremo dell'Iran",
+   "summary": "Secondo i rapporti, gli attacchi recenti degli Stati Uniti e di Israele hanno preso di mira il leader supremo dell'Iran. Mojtaba Khamenei, descritto come il nuovo leader supremo, sarebbe rimasto gravemente ferito in un attacco che ha ucciso anche suo padre. Non si è più fatto vedere in pubblico dal momento della ferita.",
+   "whyItMatters": "Gli attacchi sollevano interrogativi sul destino del nuovo leader supremo dell'Iran.",
+   "location": "Iran"
+  },
+  "67cfdacebd28": {
+   "title": "La Repubblica Democratica del Congo accetta un cessate il fuoco umanitario di un mese con i gruppi ribelli",
+   "summary": "Il governo della Repubblica Democratica del Congo e i gruppi ribelli hanno concordato una tregua di un mese nell'est del paese. Questa tregua umanitaria mira a consentire che gli aiuti raggiungano i civili coinvolti nel conflitto. L'accordo ha l'obiettivo di contribuire a contenere un focolaio di Ebola.",
+   "whyItMatters": "Il conflitto nella regione ha gravemente limitato gli sforzi per combattere la diffusione del virus letale e altri interventi umanitari.",
+   "location": "RC del Congo"
+  }
+ }
+}

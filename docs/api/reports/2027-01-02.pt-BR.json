@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "pt-BR",
+ "date": "2027-01-02",
+ "overview": "Os eventos globais de hoje incluem ataques militares entre os EUA, Israel e Irã, além de crises humanitárias na Caxemira e na República Democrática do Congo. As tensões comerciais estão aumentando entre os EUA e o Canadá, enquanto impactos de condições climáticas severas foram relatados na Califórnia.",
+ "events": {
+  "3445751a3398": {
+   "title": "EUA e Israel lançam ataques conjuntos contra o Irã; Irã retalia com mísseis",
+   "summary": "Os Estados Unidos e Israel lançaram novos ataques militares contra o Irã na sexta-feira. Em resposta, o Irã disparou mísseis de retaliação em direção a Israel, causando explosões em locais como Teerã, Jerusalém e Tel Aviv. Relatos também indicaram explosões nos Emirados Árabes Unidos e na Arábia Saudita.",
+   "whyItMatters": "As ações representam a retomada de grandes operações militares no conflito.",
+   "location": "Oriente Médio"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Avalanches matam dezenas na Caxemira administrada pela Índia",
+   "summary": "Avalanches soterraram aldeias remotas na Caxemira administrada pela Índia, com relatos indicando que pelo menos 65 a 72 pessoas estão presumidamente mortas. Equipes de resgate, incluindo o Exército indiano e moradores locais, estão vasculhando a neve profunda em busca de sobreviventes e recolhendo corpos.",
+   "whyItMatters": null,
+   "location": "Caxemira administrada pela Índia"
+  },
+  "eb42f971830c": {
+   "title": "Rússia e Ucrânia se Acusam de Violar Trégua de Ano Novo",
+   "summary": "Rússia e Ucrânia trocaram prisioneiros e acusaram uma à outra de violar o cessar-fogo de Ano Novo mediado pelos EUA. A Ucrânia afirmou que ataques russos mataram seis civis desde o início do cessar-fogo, enquanto Moscou sustenta que a Ucrânia cometeu mais de 4.000 violações.",
+   "whyItMatters": "As acusações lançam dúvidas sobre a frágil trégua, à medida que o cessar-fogo temporário se aproxima do fim.",
+   "location": "Ucrânia"
+  },
+  "28cedea2abcc": {
+   "title": "Trump Aumenta Tarifas sobre Carros e Peças Automotivas Canadenses para 35%",
+   "summary": "O presidente Donald Trump aumentou as tarifas sobre veículos de passageiros e peças automotivas canadenses para 35%, ante 25%. Essa ação reacendeu uma guerra comercial entre os Estados Unidos e o Canadá.",
+   "whyItMatters": "Especialistas sugerem que as novas taxas poderiam perturbar o setor automotivo da América do Norte, que é o segundo maior do mundo, atrás da China.",
+   "location": "América do Norte"
+  },
+  "1270a7b22b65": {
+   "title": "Ataques israelenses matam entre 14 e 20 palestinos em Gaza",
+   "summary": "Os ataques israelenses em Gaza resultaram na morte de pelo menos 14 a 20 palestinos, segundo relatos de diversas fontes. Os ataques continuam quase diariamente desde que Gadi Eisenkot assumiu o cargo de primeiro-ministro de Israel. O exército israelense afirmou ter matado vários militantes palestinos.",
+   "whyItMatters": "O número de mortos está entre os mais altos registrados desde a mudança de governo em Israel.",
+   "location": "Gaza"
+  },
+  "490f0d456d69": {
+   "title": "Tempestade de Inverno Poderosa Causa Inundações e Neve na Califórnia",
+   "summary": "Uma poderosa tempestade de inverno atingiu a Califórnia no início do novo ano, trazendo chuvas torrenciais e condições de nevasca para o estado. A tempestade causou alagamentos nas ruas e deslizamentos de terra no sul da Califórnia, enquanto neve intensa se acumulou nas montanhas.",
+   "whyItMatters": "Especialistas sugerem que um El Niño especialmente forte pode estar contribuindo para o tempo tempestuoso em todo os EUA.",
+   "location": "Califórnia"
+  },
+  "92dd5b3c555f": {
+   "title": "Explosão de caminhão fere oito pessoas no East Village, em Nova York",
+   "summary": "Um caminhão-caçamba explodiu no bairro East Village, em Manhattan, Nova York, ferindo pelo menos oito pessoas, duas das quais com ferimentos graves. As autoridades afirmam que a explosão parece ter sido acidental, relacionada a um fogão improvisado dentro do caminhão.",
+   "whyItMatters": null,
+   "location": "Estados Unidos"
+  },
+  "b9318ac838ac": {
+   "title": "Sobreviventes e enlutados comemoram o aniversário do incêndio mortal em bar de Crans-Montana",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Ataques dos EUA e de Israel visam o Líder Supremo do Irã",
+   "summary": "Relatos indicam que ataques recentes dos EUA e de Israel tiveram como alvo o líder supremo do Irã. Mojtaba Khamenei, descrito como o novo líder supremo, teria sofrido ferimentos graves em um ataque que também matou seu pai. Ele não apareceu em público desde o ferimento.",
+   "whyItMatters": "Os ataques levantam questões sobre o destino do novo líder supremo do Irã.",
+   "location": "Irã"
+  },
+  "67cfdacebd28": {
+   "title": "RDC concorda com cessar-fogo humanitário de um mês com grupos rebeldes",
+   "summary": "O governo da República Democrática do Congo e grupos rebeldes chegaram a um acordo de cessar-fogo de um mês no leste do país. Essa trégua humanitária tem como objetivo permitir que ajuda chegue aos civis presos no conflito. O acordo visa ajudar a conter um surto de Ebola.",
+   "whyItMatters": "O conflito na região limitou severamente os esforços para combater a propagação do vírus mortal e outros esforços humanitários.",
+   "location": "RDC"
+  }
+ }
+}

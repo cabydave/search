@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "language": "hu",
+ "date": "2027-01-02",
+ "overview": "A mai globális események közé tartoznak az Egyesült Államok, Izrael és Irán közötti katonai támadások, valamint a kasmíri és a Kongói Demokratikus Köztársaságban uralkodó humanitárius válságok. Növekednek a kereskedelmi feszültségek az Egyesült Államok és Kanada között, miközben Kaliforniában súlyos időjárási hatásokról számoltak be.",
+ "events": {
+  "3445751a3398": {
+   "title": "Az Egyesült Államok és Izrael közös támadásokat indít Irán ellen; Irán rakétákkal válaszol",
+   "summary": "Az Egyesült Államok és Izrael pénteken új katonai támadásokat indított Irán ellen. Válaszként Irán ellentámadó rakétákat lőtt Izrael felé, ami robbanásokat okozott többek között Teheránban, Jeruzsálemben és Tel-Avivban. Jelentések szerint robbanások történtek az Egyesült Arab Emírségekben és Szaúd-Arábiában is.",
+   "whyItMatters": "A műveletek a konfliktusban a nagy katonai műveletek újrakezdését jelentik.",
+   "location": "Közel-Kelet"
+  },
+  "d38b6a5f9bc9": {
+   "title": "Lavinák tucatnyi embert ölnek meg indiai ellenőrzés alatt álló Kaszmirben",
+   "summary": "Hóviharok eltemették a távoli falvakat az indiai kormányzás alatt álló Kaszmirben; jelentések szerint legalább 65–72 ember halálát tartják valószínűnek. A mentőcsapatok, köztük az Indiai Hadsereg és a helyi lakosok, mély hóban keresik az életben maradtakat és kiemelik a holttesteket.",
+   "whyItMatters": null,
+   "location": "India által irányított Kaszmir"
+  },
+  "eb42f971830c": {
+   "title": "Oroszország és Ukrajna egymást vádolja az újévi fegyverszünet megsértésével",
+   "summary": "Oroszország és Ukrajna kicserélte a foglyokat, és egymást vádolta egy amerikai közvetítésű újévi fegyverszünet megsértésével. Ukrajna azt állította, hogy a fegyverszünet kezdete óta orosz támadások hat civil halálát okozták, míg Moszkva szerint Ukrajna több mint 4000 megsértést követett el.",
+   "whyItMatters": "A vádak kétségbe vonják a törékeny fegyverszünetet, ahogy az ideiglenes tűzszünet vége felé közeledik.",
+   "location": "Ukrajna"
+  },
+  "28cedea2abcc": {
+   "title": "Trump a kanadai autókra és autóalkatrészekre kivetett vámokat 35%-ra emeli",
+   "summary": "Donald Trump elnök a kanadai személygépkocsikra és autóipari alkatrészekre kivetett vámokat 25%-ról 35%-ra emelte. Ez az intézkedés újra lángra lobbantotta az Egyesült Államok és Kanada közötti kereskedelmi háborút.",
+   "whyItMatters": "A szakértők szerint az új adók zavart okozhatnak Észak-Amerika autóiparában, amely a világ második legnagyobb autóipara Kína után.",
+   "location": "Észak-Amerika"
+  },
+  "1270a7b22b65": {
+   "title": "Izraeli támadások 14 és 20 közötti palesztin halálát okozták Gázában",
+   "summary": "Különböző források jelentései szerint az izraeli támadások Gázában legalább 14–20 palesztin halálát okozták. A támadások szinte naponta folytatódnak azóta, hogy Gadi Eisenkot beiktatták Izrael miniszterelnökévé. Az izraeli hadsereg azt közölte, hogy több palesztin militánsot ölt meg.",
+   "whyItMatters": "A halálos áldozatok száma Izrael kormányváltása óta jelentett legmagasabbak közé tartozik.",
+   "location": "Gázai övezet"
+  },
+  "490f0d456d69": {
+   "title": "Erős téli vihar áradásokat és havat okoz Kaliforniában",
+   "summary": "Egy erős téli vihar érte Kaliforniát az új év kezdetén, záporos esőt és hóviharos körülményeket hozva az államba. A vihar utcai árvizeket és földcsuszamlásokat okozott Dél-Kaliforniában, miközben a hegyekben nagy mennyiségű hó halmozódott fel.",
+   "whyItMatters": "A szakértők szerint egy különösen erős El Niño hozzájárulhat az Egyesült Államok egész területén tapasztalható viharos időjáráshoz.",
+   "location": "Kalifornia"
+  },
+  "92dd5b3c555f": {
+   "title": "Teherautó-robbanás nyolcanat sérült meg New York City East Village-jában",
+   "summary": "Egy dobozos teherautó robbant fel New Yorkban, Manhattan East Village negyedében, legalább nyolcan sérültek meg, közülük ketten súlyosan. A hatóságok szerint a robbanás látszólag véletlen volt, és összefügg a teherautó belsejében lévő barkácsolt tűzhellyel.",
+   "whyItMatters": null,
+   "location": "Egyesült Államok"
+  },
+  "b9318ac838ac": {
+   "title": "A túlélők és a gyászolók emlékeznek az életveszélyes Crans-Montana-i bár-tűz évfordulójára",
+   "summary": "",
+   "whyItMatters": null,
+   "location": null
+  },
+  "2621ca47a027": {
+   "title": "Az Egyesült Államok és Izrael támadásai az Irán Legfelsőbb vezetőjét célozzák",
+   "summary": "Jelentések szerint az Egyesült Államok és Izrael közelmúltbeli támadásai Irán legfelsőbb vezetőjét célozták. Azt jelentették, hogy Mojtaba Khamenei, akit az új legfelsőbb vezetőnek neveznek, súlyosan megsebesült egy támadásban, amely apját is megölte. A sérülés óta nem jelent meg nyilvánosság előtt.",
+   "whyItMatters": "A támadások kérdéseket vetnek fel Irán új legfelsőbb vezetőjének sorsával kapcsolatban.",
+   "location": "Irán"
+  },
+  "67cfdacebd28": {
+   "title": "A DKongo egy hónapos humanitárius fegyverszünetet fogad el a lázadócsoportokkal",
+   "summary": "A Kongói Demokratikus Köztársaság kormánya és a lázadócsoportok egy hónapos fegyverszünetet kötöttek az ország keleti részén. Ez a humanitárius fegyverszünet arra irányul, hogy lehetővé tegye: a segély eljusson a konfliktusba került civilekhez. A megállapodás célja, hogy hozzájáruljon az Ebola-járvány visszaszorításához.",
+   "whyItMatters": "A térségben zajló konfliktus súlyosan korlátozta a halálos vírus terjedésével szembeni küzdelemre irányuló erőfeszítéseket, valamint egyéb humanitárius erőfeszítéseket.",
+   "location": "DK Kongó"
+  }
+ }
+}
